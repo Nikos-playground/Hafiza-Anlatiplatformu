@@ -1,0 +1,47 @@
+{
+  "id": "ibn-sinacilik",
+  "type": "E5_Event",
+  "title": "İbn Sinacılık",
+  "time_span": {
+    "begin": "2000",
+    "end": "2000"
+  },
+  "actors": [],
+  "place": "Avrupa",
+  "discipline": "felsefe",
+  "core_sentence": "Tüm bunların yanında İbn-i Sinacılık, İşrakiliğin kurucu filozofu Sühreverdi'yi de etkilemiştir.",
+  "detail_sentences": [
+    "Tüm bunların yanında İbn-i Sinacılık, İşrakiliğin kurucu filozofu Sühreverdi'yi de etkilemiştir.",
+    "İbn Sinacılık, İslam felsefesinde İbn-i Sina'nın kurduğu bir felsefe okuludur.",
+    "İbn-i Sina'nın felsefi anlayışı Aristoteles ile doğrudan ilişkili olmakla beraber, Meşşailik'te bir kırılma noktası olması bakımından ondan ayrışır.",
+    "İlk dönem Meşşailikte Aristoteles'i takip eden İslam filozofları, bundan sonra İbn-i Sina'yı takip eder olmuşlardır.",
+    "Bu yönüyle, İbn-i Sinacılığı İslam İbn Sinacılığı ve Avrupa İbn Sinacılığı şeklinde iki koldan okunabilir.",
+    "yüzyılda Thomas Aquinas, Roger Bacon ve Duns Scotus gibi figürlerle Avrupa'da felsefeyi yeniden hareketlendirmeye başlamıştır.",
+    "Ancak, bu dönemde bile İbn-i Sinacılığın İbn-i Rüşdcülükten daha az gözde olduğunu unutmamak gerekir.",
+    "İbn-i Sinacılığın Avrupa'daki düşünce hareketlerine de bir form kazandırmıştır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/%C4%B0bn_Sinac%C4%B1l%C4%B1k?oldid=37371884",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - İbn Sinacılık](https://tr.wikipedia.org/wiki/%C4%B0bn_Sinac%C4%B1l%C4%B1k?oldid=37371884) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "İbn Sinacılık",
+    "oldid": 37371884,
+    "revision_timestamp": "2026-06-22T16:14:10Z",
+    "permalink": "https://tr.wikipedia.org/wiki/%C4%B0bn_Sinac%C4%B1l%C4%B1k?oldid=37371884",
+    "redirected_from": "İbn Sinacılık",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "İbn Sinacılık",
+        "oldid": 37371884,
+        "permalink": "https://tr.wikipedia.org/wiki/%C4%B0bn_Sinac%C4%B1l%C4%B1k?oldid=37371884"
+      }
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "record_id": "pisagorculuk",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "helenistik-felsefe",
+      "title": "Helenistik felsefe",
+      "score": 0.99,
+      "reason": "Ortak kavram: inançlar"
+    },
+    {
+      "id": "theano-filozof",
+      "title": "Theano (filozof)",
+      "score": 0.99,
+      "reason": "Ortak kavram: sonraki"
+    },
+    {
+      "id": "melissa-filozof",
+      "title": "Melissa (filozof)",
+      "score": 0.91,
+      "reason": "Ortak kavram: pisagorcuların"
+    },
+    {
+      "id": "din-sosyolojisi",
+      "title": "Din sosyolojisi",
+      "score": 0.9,
+      "reason": "Ortak kavram: ele"
+    },
+    {
+      "id": "filolaos",
+      "title": "Filolaos",
+      "score": 0.83,
+      "reason": "Ortak kavram: pisagorcuların"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "kalkinma-teorisi",
+      "title": "Kalkınma teorisi",
+      "score": 0.79,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "escinsel-edebiyati",
+      "title": "Eşcinsel edebiyatı",
+      "score": 0.77,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": "islam-ilimleri",
+  "type": "E5_Event",
+  "title": "İslam ilimleri",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "din",
+  "core_sentence": "İslam ilimleri ya da İslami ilimler, İslam'ın ana kaynağı olan Kur'an ve Sünnet'ten doğmuş olan bilim dallarıdır.",
+  "detail_sentences": [
+    "İslam ilimleri ya da İslami ilimler, İslam'ın ana kaynağı olan Kur'an ve Sünnet'ten doğmuş olan bilim dallarıdır.",
+    "Tefsir: Kur'an'ın açıklanması ve açıklanmasına ilişkin usûl bilgisidir.",
+    "Meâl: Kur'an'ı oluşturan sure ve ayetlerin tümünün Arapça dışında bir dile tercüme edilerek açıklanmış halidir.",
+    "Kıraat: Kur'an'ın farklı okunuş biçimlerini ve bu okunuş farklılıklarından kaynaklanan farklı anlam ve yorumlarla ilgilenen ilim dalıdır.",
+    "Tecvid: Kıraat ilmi içinde yer alan Tecvid, Kur'an okuma usulü ve ilmidir.",
+    "Harflerin çıkış yeri, sıfatı, uzun veya kısalığı, genişlik veya darlığı, birleştirme ve ayırma, kalın ve ince vurguları hususları bu ilmin hususlarıdır, aynı zamanda Kur'an'ı kuralına uygun okumaktır.",
+    "Sebeb-i Nüzul: Ayetlerin vahyolunma sebepleri ve buna bağlı örneğin bir emir cümlesinin muhatapları kimlerdir?",
+    "İslami literatürde \"esbab-ı nüzul\" denilen bu durum Kur'an tefsirlerinde önemli bir yer tutar. Îcâz-ül Kur’ân: Bu dal, Kur'an'ın dil ve anlatım gibi estetik yapısını ilgilendiren konuları araştırır, mucize oluş iddialarını ve bunun dayanaklarını inceler.",
+    "Mûkattâ'at: Kur'an'da bazı surelerin başında bulunan, ana metinden ayrı yazılan sessiz harf gruplarına mûkattâ'at harfleri denir.",
+    "Kur'an-ı Kerîm'deki yirmi dokuz surenin başında yer alan ve sadece harflerden oluşan müteşâbih âyetlere verilen isimdir.",
+    "Mûkattâ'at ilim dalının konusu müteşâbih ayetlerden kast edilen anlamları ortaya çıkarabilmektir.",
+    "Hadis: İslam peygamberi Muhammed'in söz ve davranışlarını araştırır.",
+    "En önemli alt dalları şunlardır: Cerh ve Ta'dil: Râvîyi ret veya düzeltmeyi (tâdîl) ele alır.",
+    "Rivayet eden kişilerin birbirlerini görebilme ihtimalleri, ilk râvînin olayı görme ve şahit olma ihtimali gibi konular cerh ve tadilin konusudur.",
+    "İlm-ul Ricâl: Râvîlerin hayatını ele alır, adil ve akil olup olmadıklarını inceler.",
+    "Kişileri tanıyan ve biyografi bilgilerine sahip kişilerin verdikleri bilgileri toplar.",
+    "Hadis ihtilafı: Birbiriyle çelişen, çelişkili hadisleri ele alır.",
+    "İlel-il-hadis: Hadislerin sahih olup olmadığını gösteren konuları tespit eder.",
+    "Üslup, tarih, rivayetlerdeki tutarsızlık ve kopukluklar, râvîlerden birinin güvenilmez oluşu vs. konular ilgi alanıdır.",
+    "Garib-ul hadîs: Hadislerde nadir geçen ve anlaşılması zor deyimleri araştırır.",
+    "Bazı deyimler zaman içerisinde söyleyiş ve anlam kaymaları yaşamış olabilirler.",
+    "Nasih ve Mensuh: Hükmü kalkmış hadisleri araştırır.",
+    "Siyer: İslam dini literatüründe peygamberlerin, halifelerin, sahabelerin ve diğer din büyüklerinin hayatlarını (biyografilerini) inceler.",
+    "Hem Kur'an hem Sünnet ile ilgili olanlar.",
+    "Kelâm: İslam itikadını akli, felsefi yöntemlerle açıklamaya çalışır, inanç ile ilgili konuları inceler.",
+    "Fıkıh: İslam hukuku ve ibadet ile ilgili konuları inceler.",
+    "İslam Mezhepleri Tarihi: Müslümanlar arasında ortaya çıkmış itikadi, fıkhi ve siyasi mezhepleri inceler.",
+    "Tasavvuf: İslam'ın mistik yönüdür; kişileri manevi yönden geliştirecek unsurlar ile ilgilenir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/%C4%B0slam_ilimleri?oldid=37295378",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:23:00Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - İslam ilimleri](https://tr.wikipedia.org/wiki/%C4%B0slam_ilimleri?oldid=37295378) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "İslam ilimleri",
+    "oldid": 37295378,
+    "revision_timestamp": "2026-06-12T11:46:52Z",
+    "permalink": "https://tr.wikipedia.org/wiki/%C4%B0slam_ilimleri?oldid=37295378",
+    "redirected_from": "İslam ilimleri",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "İslam ilimleri",
+        "oldid": 37295378,
+        "permalink": "https://tr.wikipedia.org/wiki/%C4%B0slam_ilimleri?oldid=37295378"
+      }
+    ],
+    "record_id": "islam-ilimleri"
+  }
+}

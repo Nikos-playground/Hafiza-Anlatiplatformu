@@ -1,0 +1,50 @@
+{
+  "record_id": "turkiye-de-medya",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "sam-bahari",
+      "title": "Şam Baharı",
+      "score": 0.99,
+      "reason": "Ortak kavram: devam"
+    },
+    {
+      "id": "guney-afrika-cumhuriyeti-nde-covid-19-pandemisi",
+      "title": "Güney Afrika Cumhuriyeti'nde COVID-19 pandemisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: devam"
+    },
+    {
+      "id": "kahire",
+      "title": "Kahire",
+      "score": 0.99,
+      "reason": "Ortak kavram: devam"
+    },
+    {
+      "id": "jakobenler",
+      "title": "Jakobenler",
+      "score": 0.99,
+      "reason": "Ortak kavram: biçimde"
+    },
+    {
+      "id": "fars-edebiyati",
+      "title": "Fars edebiyatı",
+      "score": 0.99,
+      "reason": "Ortak kavram: ülke"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "mogol-1206",
+      "title": "Moğol İmparatorluğu'nun kuruluşu",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "herkese-bilim-teknoloji-dergi",
+      "title": "Herkese Bilim Teknoloji (dergi)",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

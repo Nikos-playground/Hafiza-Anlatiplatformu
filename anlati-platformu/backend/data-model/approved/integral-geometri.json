@@ -1,0 +1,57 @@
+{
+  "id": "integral-geometri",
+  "type": "E5_Event",
+  "title": "İntegral geometri",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "mantik",
+  "core_sentence": "Matematikte, integral geometri, belirli bir uzayın simetri grubu altındaki geometrik uzay değişmezi üzerindeki ölçü teorisidir.",
+  "detail_sentences": [
+    "Matematikte, integral geometri, belirli bir uzayın simetri grubu altındaki geometrik uzay değişmezi üzerindeki ölçü teorisidir.",
+    "Daha yakın zamanlarda, anlam, bir geometrik uzaydaki fonksiyon uzayından başka bir geometrik uzaydaki fonksiyon uzayına değişmeyen (veya eşdeğer olan) dönüşümlerin bir görünümünü içerecek şekilde genişletildi.",
+    "Bu tür dönüşümler genellikle Radon dönüşümü ve genellemeleri gibi integral dönüşümlerin biçimini alır.",
+    "İntegral geometri ilk olarak geometrik olasılık teorisinin belirli ifadelerini iyileştirme girişimi olarak ortaya çıktı.",
+    "Luis Santaló ve Wilhelm Blaschke'nin ilk çalışmaları bu bağlamdaydı.",
+    "Bir düzlem eğrisinin uzunluğunu rastgele bir çizgi ile kesişme sayısının bir beklentisi olarak ifade eden klasik Crofton teoreminden kaynaklanır.",
+    "Burada \"rastgele\" kelimesi, doğru simetri değerlendirmelerine tabi olarak yorumlanmalıdır.",
+    "Düzlemin afin grubunun etki ettiği bir örnek çizgi uzayı vardır.",
+    "Simetri grubu altında değişmeyen bu uzayda bir olasılık ölçüsü aranır.",
+    "Teorinin içeriği, Lie gruplarının (tercihen tıkız) homojen uzayları üzerindeki değişmez (pürüzsüz) ölçümlerin etkili bir şekilde olması ve diferansiyel formların integrallerinin değerlendirilmesidir.",
+    "Buffon'un iğnesi problemi çok meşhur bir durumdur: kalaslardan yapılmış bir zemine bir iğne bırakın ve iğnenin bir çatlak üzerine denk gelme olasılığını hesaplayın.",
+    "Genelleme, bu teori geometrik ve sıklık sorularıyla ilgili çeşitli stokastik süreçlere uygulanır.",
+    "İntegral geometri formundaki en ilginç teoremlerden biri, Öklid ortamında Hadwiger teoremidir.",
+    "Daha sonra Hadwiger-tipi teoremler, değerleme teorisindeki gelişmiş araçlar kullanılarak, özellikle Hermityen geometride olmak üzere çeşitli ortamlarda oluşturuldu.",
+    "İntegral geometrinin daha yeni anlamı Sigurdur Helgason ve Israel Gelfand'ın tanımladıkları anlamıdır.",
+    "Daha spesifik olarak, Radon dönüşümü üzerine modellenen integral dönüşümlerle ilgilenir.",
+    "Burada altta yatan geometrik geliş ilişkisi (Crofton örneğinde çizgiler üzerinde uzanan noktalar), geliş grafiğine geri çekilme ve daha sonra ileri itme olarak oluşturulmuş integral bir dönüşümün yeri olarak daha özgür bir ışıkta görülür."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/%C4%B0ntegral_geometri?oldid=33965239",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T21:05:44Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - İntegral geometri](https://tr.wikipedia.org/wiki/%C4%B0ntegral_geometri?oldid=33965239) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "İntegral geometri",
+    "oldid": 33965239,
+    "revision_timestamp": "2024-10-07T20:34:56Z",
+    "permalink": "https://tr.wikipedia.org/wiki/%C4%B0ntegral_geometri?oldid=33965239",
+    "redirected_from": "İntegral geometri",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "İntegral geometri",
+        "oldid": 33965239,
+        "permalink": "https://tr.wikipedia.org/wiki/%C4%B0ntegral_geometri?oldid=33965239"
+      }
+    ],
+    "record_id": "integral-geometri"
+  }
+}

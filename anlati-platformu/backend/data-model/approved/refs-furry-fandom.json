@@ -1,0 +1,49 @@
+{
+  "record_id": "furry-fandom",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "ayrimcilik",
+      "title": "Ayrımcılık",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "beklenen-yasam-suresi",
+      "title": "Beklenen yaşam süresi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "gades",
+      "title": "Gadeş",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "goblincore",
+      "title": "Goblincore",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "halk-sagligi",
+      "title": "Halk sağlığı",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "haysiyet",
+      "title": "Haysiyet",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "hippi",
+      "title": "Hippi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

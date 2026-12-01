@@ -1,0 +1,53 @@
+{
+  "id": "yunani-tibbi",
+  "type": "E5_Event",
+  "title": "Yunani Tıbbı",
+  "time_span": {
+    "begin": "1037",
+    "end": "1198"
+  },
+  "actors": [],
+  "place": "İzmir",
+  "discipline": "bilim",
+  "core_sentence": "Yunani ya da Unani tıbbı (Urdu: tıbb yūnānī ) Fars-Arab geleneksel tıbbı için kullanılan bir terim olup Moğol dönemindeki Hindistan'a kadar İslam kültürünün hakim olduğu yerlerde kullanılmıştır.",
+  "detail_sentences": [
+    "Yunani ya da Unani tıbbı (Urdu: tıbb yūnānī ) Fars-Arab geleneksel tıbbı için kullanılan bir terim olup Moğol dönemindeki Hindistan'a kadar İslam kültürünün hakim olduğu yerlerde kullanılmıştır.",
+    "Eski Farsçada İyonya (İzmir ve Aydın kıyıları) için Yauna deniliyordu.",
+    "Anadolu'dan başlayıp Güney Asya'nın en doğusuna kadar uzanan birçok dilde hala Yunan veya Yūnān olarak kullanılan sözcüğün \"Yun\" kısmı hala görülmektedir.",
+    "Avrupa dillerinde ise Grek sözcüğünün esas alındığı görülür.",
+    "İyonyalı hekimler Hipokrat ve Galen'in öğretilerinden büyük ölçüde etkilenen Fars-Arab tıb sistemi&nbsp;için Yunani (ya da Unani) Tıbbı denmektedir.",
+    "Yunani Tıbbı'nın İyonya'ya dayanan köklerini \"temel sıvılar\" bahsinde görmek mümkündür.",
+    "Bunlar: Balgam, Kan, Sarı safra, Kara safra'dır.",
+    "Ayrıca, Hint ve Çin geleneksel tıbbının etkileri de Yunani Tıbbı'nın temellerine katkı sağlamıştır.",
+    "İslam'ın Altın Çağı'nda (8.-14. yüzyıllar), Halifeler Harun Raşid ve Mansûr, Bağdat'taki Beytü'l-Hikme (Bilgelik Evi) aracılığıyla Yunanca ve Sanskritçe tıp eserlerinin Arapça çevirilerini yaptırmışlardır.",
+    "Râzî (yaklaşık 854–925 MS), bu bilgilerden yola çıkarak, Orta Çağ dünyasının en büyük tıp ansiklopedilerinden biri olan Kitab El-Hâviyi (Kapsamlı Kitap) oluşturmuştur; bu kitap, çiçek hastalığı ile kızamık arasında kaydedilen ilk ayrımı da içeren önemli klinik katkılar içeriyordu.",
+    "Bunun ardından İbn Sina (980–1037), engin tıp bilgisini Kitab el-Kanun fi el-Tıbb (Tıp Kanunu) adlı eserinde özetlemiş ve 1037 yılında öldüğü Hemedan'da eserini tamamlamıştır.",
+    "Kitab el-Kanun fi el-Tıbb, yüzyıllar boyunca hem Arap hem de Avrupa kurumlarında temel bir tıp referansı olarak kalan 5 büyük metinden oluşan bir settir.",
+    "İbn Rüşd (1126-1198) daha sonra, Yunani tıbbının kapsamını batıya, Endülüs'e kadar genişleten teorik bir çerçeve olan Kitab al-Kulliyyat fi al-Tibb'i (Colliget) üretmiştir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Yunani_T%C4%B1bb%C4%B1?oldid=37844677",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:57:18Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Yunani Tıbbı](https://tr.wikipedia.org/wiki/Yunani_T%C4%B1bb%C4%B1?oldid=37844677) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Yunani Tıbbı",
+    "oldid": 37844677,
+    "revision_timestamp": "2026-08-29T04:41:49Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Yunani_T%C4%B1bb%C4%B1?oldid=37844677",
+    "redirected_from": "Yunani Tıbbı",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Yunani Tıbbı",
+        "oldid": 37844677,
+        "permalink": "https://tr.wikipedia.org/wiki/Yunani_T%C4%B1bb%C4%B1?oldid=37844677"
+      }
+    ],
+    "record_id": "yunani-tibbi"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "id": "ernest-rutherford",
+  "type": "E5_Event",
+  "title": "Ernest Rutherford",
+  "time_span": {
+    "begin": "1871",
+    "end": "1937"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "bilim",
+  "core_sentence": "Ernest Rutherford (30 Ağustos 1871 - 19 Ekim 1937), Yeni Zelandalı-İngiliz deneysel fizikçidir.",
+  "detail_sentences": [
+    "Ernest Rutherford (30 Ağustos 1871 - 19 Ekim 1937), Yeni Zelandalı-İngiliz deneysel fizikçidir.",
+    "1908 yılı Nobel Kimya Ödülü sahibidir.",
+    "Yeni Zelanda'ya göç etmiş İskoç bir ailenin 12 çocuğundan dördüncüsüydü.",
+    "Yine burslu olarak devam ettiği Christchurch'teki Canterbury College'tan 1892'de lisans, ertesi yıl da üstün başarıyla yüksek lisans derecelerini aldı.",
+    "Bir yıl daha okulda kalarak demirin yüksek frekanslı manyetik alanlardaki mıknatıslanma özellikleri üzerinde araştırmalar yaptı.",
+    "Hertz'in yalnızca birkaç yıl önce bulmuş olduğu elektromanyetik dalgaları sezebilen bir dedektör yapmayı başardı.",
+    "1895'te İngiltere'ye giden Rutherford, Cambridge Universitesi'ndeki Cavendish Laboratuvarı'nda J.J.",
+    "Burada elektromanyetizma üzerindeki deneylerini sürdürdü ve Hertz dalgalarını 3&nbsp;km uzaklıktan gönderip almayı başardı.",
+    "Aralık 1895'te Wilhelm Conrad Röntgen'in X Işını'nı bulduğunu açıklamasının ardından, J.J.",
+    "Thomson ve Rutherford bu konuda çalışmaya başladılar ve X Işını'nın gazlar içinden geçerken çok sayıda artı ve eksi elektrik yüklü parçacık ortaya çıkmasına, yani iyonlaşmaya yol açtığını, bu parçacıkları yeniden birleştirerek nötr atomlar oluşturduğunu buldular.",
+    "Rutherford ayrıca bu iyonların hızını ve birbirleriyle birleşerek yeniden gaz molekülleri oluşturma süresini belirlemeye yönelik bir yöntem geliştirdi.",
+    "İyonlaşma gücü yüksek olan ama kolaylıkla soğurulabilen ışın türünü alfa ışınları, daha az iyonlaşmaya yol açan, ama girim gücü daha yüksek olan ışınları da beta ışınları olarak adlandırdı.",
+    "19. yüzyılın sonuna gelinirken pek çok bilim insanı artık fizikte gerçekleştirilecek bir yenilik kalmadığı kanısındaydı.",
+    "Ama Rutherford üç yıl gibi kısa bir süre içinde tümüyle yeni bir fizik dalı ortaya çıkardı: Radyoaktiflik.",
+    "Radyoaktifliğin bir elementin atomlarının başka bir elementin atomlarına kendiliğinden dönüşme süreci olduğu sonucuna vardı.",
+    "Maddenin değişmezliği kavramına sıkı sıkıya bağlı birçok bilim insanı bu görüşe karşı çıkacak, ama Rutherford'un görüşlerinin doğruluğu kısa sürede anlaşılacaktı.",
+    "Bu büyük başarı üzerine Rutherford 1903'te Royal Society üyeliğine seçildi.",
+    "Ertesi yıl aynı kurumun üstün başarılı bilim adamlarına verdiği özel bir ödül olan Rumford Madalyası ile ödüllendirildi.",
+    "Alfa ışınlarının elektrik ve magnetik alanlarda sapmaya uğradığını 1903'te belirleyen Rutherford, sapmanın yönünü inceleyerek, bu ışınların artı elektrik yüklü parçacıklardan oluştuğu sonucuna vardı.",
+    "Ayrıca bu parçacıkların hızını ve elektrik yükü/kütle oranını ölçmeyi başardı.",
+    "Rutherford'un 1911'de geliştirdiği \"Atom Modeli\" onun bilime en büyük katkısıdır.",
+    "Alfa parçacıklarının ince metal levhalardan geçişini inceleyen Rutherford, alfa parçacığı artı yüklü olduğundan, levhadan geçişi sırasında metal atomlarındaki artı yüklerin banal etkisiyle sapmaya uğrayacağını, ama parçacığın kütlesi çok büyük olduğu için, bu sapmaların çok küçük olacağını düşünüyordu.",
+    "Yapılan deneylerde alfa parçacıklarının gerçekten de genel olarak çok küçük sapmalar gösterdiği (%90 oranında), ama arada büyük açılarla sapan parçacıklarında bulunduğu, hatta bazen bir parçacığın hareket yönünü değiştirip geriye döndüğü gözlendi.",
+    "Böylesine büyük kütleli alfa parçacığını bu kadar saptırabilmesi için atomdaki bütün artı yüklerin ve kütlenin çok küçük bir hacme yoğunlaşmış olması gerekiyordu.",
+    "Buna dayanarak atomun boşluklu bir yapıdan oluştuğunu keşfetti.",
+    "Rutherford'un bu görüşten yola çıkarak oluşturduğu model Rutherford Atom Modeli ya da Çekirdekli Atom Modeli olarak adlandırılır.",
+    "1908'de Nobel Kimya Ödülü' nü alan, 1914'te kendisine Baron unvanı verilen Rutherford, 1922'de Royal Society'nin en büyük ödülü olan Copley Madalyası ile ödüllendirilmiştir.",
+    "1925'te ise bu kurumun başkanlığına seçilmiştir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Ernest_Rutherford?oldid=38387452",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:35:35Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Ernest Rutherford](https://tr.wikipedia.org/wiki/Ernest_Rutherford?oldid=38387452) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Ernest Rutherford",
+    "oldid": 38387452,
+    "revision_timestamp": "2026-10-31T23:29:58Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Ernest_Rutherford?oldid=38387452",
+    "redirected_from": "Ernest Rutherford",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Ernest Rutherford",
+        "oldid": 38387452,
+        "permalink": "https://tr.wikipedia.org/wiki/Ernest_Rutherford?oldid=38387452"
+      }
+    ],
+    "record_id": "ernest-rutherford"
+  }
+}

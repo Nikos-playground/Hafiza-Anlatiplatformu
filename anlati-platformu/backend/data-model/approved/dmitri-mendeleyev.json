@@ -1,0 +1,61 @@
+{
+  "id": "dmitri-mendeleyev",
+  "type": "E5_Event",
+  "title": "Dmitri Mendeleyev",
+  "time_span": {
+    "begin": "1834",
+    "end": "1907"
+  },
+  "actors": [],
+  "place": "Çin",
+  "discipline": "bilim",
+  "core_sentence": "1955 yılında Glenn Seaborg başkanlığındaki Amerikalı fizikçiler tarafından sentezlenen 101 atom numaralı elemente, Dmitri Mendeleyev onuruna \"mendelevyum\" adı verilmiştir.",
+  "detail_sentences": [
+    "1955 yılında Glenn Seaborg başkanlığındaki Amerikalı fizikçiler tarafından sentezlenen 101 atom numaralı elemente, Dmitri Mendeleyev onuruna \"mendelevyum\" adı verilmiştir.",
+    "Petersburg Üniversitesi'nde kendini tanıttı ve doktorasını ilginç bir konu olan \"alkol ve suyun birleşmesi\" tezi üzerinde yaptı. Fransa ve Almanya'daki incelemeleri ona, 1858 Karlsruhe Kimya Konferansı'na katılma olanağını sağladı.",
+    "Ailesinin 17 çocuğundan en küçüğü olan Mendeleyev'in büyük babası Sibirya'nın ilk gazetesini çıkarıyordu; babasıysa bir lise müdürüydü.",
+    "Mendeleyev, ilköğrenimini sürgünde yaptı; babası ölünce annesi ona daha iyi öğrenim koşulları sağlamak amacıyla Batıya göçtü.",
+    "Daha sonra, ilk petrol kuyusunu görmek için Pensilvanya'daki petrol bölgelerini gezdi.",
+    "Bu cetvelden yola çıkarak o zaman henüz bilinmeyen bazı elementlerin bulunacağını ve bunların bazı özelliklerini öngördü.",
+    "Varlığını bildirdiği elementlerden bazıları birkaç yıl sonra bulununca periyodik tablonun önemi anlaşıldı ve Mendeleyev, büyük bir bilgin olarak tanındı.",
+    "Mendeleyev'in çalışmaları 25 büyük kitaptan oluşur. İzomorfizm hakkındaki bilgileri organize etmesi, jeokimyanın gelişmesini sağlamıştır.",
+    "Ayrıca, kritik kaynama noktasını bulup çözeltilerin hidrat teorisini geliştirmesi onun büyük bir fizikokimyacı olarak anılmasına sebep olmuştur.",
+    "Kendi deyimiyle birinci hizmeti bilimsel araştırmaları, ikincisiyse öğretmenlikti.",
+    "Hükûmetin işlerine karışmaması için verilen emri dinlemektense profesörlükten istifa etmeyi uygun buldu.",
+    "Liberal düşünceleri destekliyor, saçlarını kestirmeyi reddediyor ve Çar'ın isteklerine karşı koyuyordu.",
+    "Mendeleyev, ilk periyodik cetveli bastırdığı zaman henüz 63 element biliniyordu.",
+    "Bu konferansta, Avogadro Hipotezi üzerinde ateşli tartışmalar yapıldı.",
+    "Rusya'ya döndükten sonra yeni bir ticari damıtma yöntemi geliştirdi.",
+    "Henüz 32 yaşında Sankt-Peterburg Üniversitesi'nde kimya profesörü oldu.",
+    "Böylece kimyacıların sessiz bilgisayarı olan periyodik tabloyu elde etti.",
+    "Periyodik tablo, Mendeleyev'in yorumculuğu ve kaşifliğinin bir ürünüdür.",
+    "Mendeleyev, 70 kadar akademi ve ilim topluluğunun üyesi idi.",
+    "Buna rağmen \"Ağırlıklar ve Ölçüler Bürosu\" müdürlüğüne atandı.",
+    "Bu hızlı artış, kimyanın en önemli genellemesi olan periyodik cetvel yoluyla sağlanmıştır.",
+    "Ölümünden bir yıl sonra bilinen element sayısı 86'ya çıktı."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Dmitri_Mendeleyev?oldid=38050715",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Dmitri Mendeleyev](https://tr.wikipedia.org/wiki/Dmitri_Mendeleyev?oldid=38050715) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Dmitri Mendeleyev",
+    "oldid": 38050715,
+    "revision_timestamp": "2026-09-23T21:32:32Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Dmitri_Mendeleyev?oldid=38050715",
+    "redirected_from": "Dmitri Mendeleev",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Dmitri Mendeleyev",
+        "oldid": 38050715,
+        "permalink": "https://tr.wikipedia.org/wiki/Dmitri_Mendeleyev?oldid=38050715"
+      }
+    ]
+  }
+}

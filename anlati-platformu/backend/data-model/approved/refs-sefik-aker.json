@@ -1,0 +1,49 @@
+{
+  "record_id": "sefik-aker",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "abdurrahman-seref",
+      "title": "Abdurrahman Şeref",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ahmet-refik-altinay",
+      "title": "Ahmet Refik Altınay",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "fenerbahce-muzesi",
+      "title": "Fenerbahçe Müzesi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ionya-devleti",
+      "title": "İonya Devleti",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "izmir-in-kurtulusu",
+      "title": "İzmir'in Kurtuluşu",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "mavri-mira",
+      "title": "Mavri Mira",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "mehmed-kadri-pasa",
+      "title": "Mehmed Kadri Paşa",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

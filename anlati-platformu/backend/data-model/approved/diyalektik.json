@@ -1,0 +1,71 @@
+{
+  "id": "diyalektik",
+  "type": "E5_Event",
+  "title": "Diyalektik",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "felsefe",
+  "core_sentence": "Diyalektik kavramı, kelime kökü diyalog ve etik kurallı bir şekilde tez ve antitezin ortaya konulmasıyla belli bir konu üzerinden ortak değerlerin inşası anlamına gelir, yani tartışılmış bir şekilde tezden senteze geçmiş, farkında olunmadan tekrar tartışılmasında yine aynı soru ve olası varsayımsal cevaplara ulaşılacak kavram değerlerine verilen genel adlandırmadır.",
+  "detail_sentences": [
+    "Diyalektik kavramı, kelime kökü diyalog ve etik kurallı bir şekilde tez ve antitezin ortaya konulmasıyla belli bir konu üzerinden ortak değerlerin inşası anlamına gelir, yani tartışılmış bir şekilde tezden senteze geçmiş, farkında olunmadan tekrar tartışılmasında yine aynı soru ve olası varsayımsal cevaplara ulaşılacak kavram değerlerine verilen genel adlandırmadır.",
+    "Başlangıçta tartışma sanatı ya da çelişkili yollardan muhataplarını ikna etme sanatı anlamına gelmektedir.",
+    "Karşıtlıkları kullanarak gerçekleştirilen akıl yürütme biçimidir, diyalektik ve Sokratik yöntem, tartışma ve düşünme sanatı olarak diyalektiğin Antik Çağ'daki en yetkin hâlidir.",
+    "Değişimin ve hareketin sürekliliği düşüncesi bu aşamada diyalektik olarak ifade edilmiştir.",
+    "Bir fikirden ya da ilkeden içerdiği olumlu ve olumsuz bütün düşünceleri çıkarma yöntemine diyalektik denilmekteydi.",
+    "Platoncu anlayışta fikirler, gerçek anlamına geldiklerinden diyalektik, fikirlerin diyalektiğidir.",
+    "Ama başka yönlerde, duyulur olandan nesnelerin fikirlerine ulaşma ve giderek bu nesnelerin ve bilgilerin saf değişmez ilkelerini ya da yasalarını bulgulama anlayışı olarak da ortaya çıktığı görülür.",
+    "Herakleitos'un \"aynı ırmakta iki kez yıkanılmaz\" sözü diyalektiğin başlangıç hâlindeki açık tanımını göstermektedir.",
+    "Diyalektik üzerine bütün çalışmaların başlangıç noktası burasıdır.",
+    "Oluş ve değişim kavramları bu noktada diyalektik anlayışın temel kavramları olarak belirirler.",
+    "İlk Çağ filozoflarının birbirine zıt yönlerde de olsalar diyalektikçi oldukları söylenebilir.",
+    "Sokrates'te ve Sofistler'de diyalektik yöntemin belirli şekillerde kullanıldığı bilinmektedir.",
+    "Aristoteles, diyalektiğin babası olarak Herakleitos'u değil Elealı Zenon'u gösterir.",
+    "Zenon'un diyalektiği bir tür özdeşlik düşüncesine dayanır.",
+    "Zenon, diyalektik yöntemi kullanarak hareketin olanaksızlığını bir dizi paradoksla gösterir.",
+    "Ona göre evrende görülen çokluk ve çeşitlilik yanıltıcıdır, tıpkı hareketin yanıltıcı bir görünüm olması gibi.",
+    "Hegel'e gelindiğinde ise tam bir felsefi çalışmayla ortaya konulur diyalektik.",
+    "Bir yöntem olarak içerimleri kuramsal bir açıklamayla ortaya konur.",
+    "Buna göre diyalektik, Mutlak Fikir'in tez-antitez-sentez diyalektik üçlü hareketiyle gerçekleşmesi ve bunun bu şekilde anlaşılması yöntemi olarak değerlendirilir.",
+    "Hegel, düşüncenin hareketinden sezinlediği diyalektiği, evrenin hareketine yöneltmiştir; çünkü Hegel evreni \"maddeleşmiş bir fikir\" olarak görürdü.",
+    "Başka bir açıdan Hegel'e göre düşünce ve varlık özdeştirler aslında.",
+    "Burada diyalektik, bütün düşüncenin ve varlığın gelişim sürecidir.",
+    "Marx, bu düşünüş sürecini tersine çevirir, Hegel'in yolundan giderek diyalektiği maddeci bir temelde değerlendirir.",
+    "Diyalektikte hareket başlangıcından itibaren, çelişki kavramıyla ve dolayısıyla karşıtlık kavramıyla bağlantılı olarak açıklanmaktadır; Marx maddenin hareketinin diyalektik iç çelişkilerinin ürünü olduğunu ileri sürer ve düşüncenin diyalektiği de bu noktada maddenin hareketinin bilince yansıması olarak değerlendirilir.",
+    "Bu nedenle Marksist felsefe diyalektik materyalizm olarak ifade edilecektir.",
+    "Böyle algılandığı için de diyalektik yöntem, giderek diyalektik hareketin bilimi hâline gelmiştir.",
+    "Marx ve Engels ile diyalektik artık tamamen neredeyse bugünkü anlamına kavuşur.",
+    "Bunun en doğru ve akılcı tarifini Engels vermiştir: Diyalektik, \"dış dünyada ve insan düşüncesindeki hareketin genel yasalarını inceleyen bilimdir\".",
+    "Bu tarif ile diyalektiğin gelişmesinin tamamen bilimlerin gelişmesine bağlı olduğu söylenebilir.",
+    "Diyalektik Düşüncenin Tarihi, Selahattin Hilav, Sosyal yayınları.",
+    "Diyalektik Sorunu Üzerine(Lenin) Mantık ve Diyalektik"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Diyalektik?oldid=37143205",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:26:32Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Diyalektik](https://tr.wikipedia.org/wiki/Diyalektik?oldid=37143205) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Diyalektik",
+    "oldid": 37143205,
+    "revision_timestamp": "2026-05-09T18:47:29Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Diyalektik?oldid=37143205",
+    "redirected_from": "Diyalektik",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Diyalektik",
+        "oldid": 37143205,
+        "permalink": "https://tr.wikipedia.org/wiki/Diyalektik?oldid=37143205"
+      }
+    ],
+    "record_id": "diyalektik"
+  }
+}

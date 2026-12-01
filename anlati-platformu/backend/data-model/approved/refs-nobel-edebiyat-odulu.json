@@ -1,0 +1,50 @@
+{
+  "record_id": "nobel-edebiyat-odulu",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "shakespeare-1590",
+      "title": "Shakespeare ve İngiliz tiyatrosu",
+      "score": 0.99,
+      "reason": "Ortak kavram: yazarı"
+    },
+    {
+      "id": "cevdet-kudret-edebiyat-odulu",
+      "title": "Cevdet Kudret Edebiyat Ödülü",
+      "score": 0.99,
+      "reason": "Ortak kavram: ödülü"
+    },
+    {
+      "id": "erdal-oz-edebiyat-odulu",
+      "title": "Erdal Öz Edebiyat Ödülü",
+      "score": 0.99,
+      "reason": "Ortak kavram: ödülü"
+    },
+    {
+      "id": "turk-edebiyati",
+      "title": "Türk edebiyatı",
+      "score": 0.99,
+      "reason": "Ortak kavram: uzun"
+    },
+    {
+      "id": "dostoyevski-1866",
+      "title": "Dostoyevski: Suç ve Ceza",
+      "score": 0.99,
+      "reason": "Ortak kavram: yazarı"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "nobel-ekonomi-odulu-sahipleri-listesi",
+      "title": "Nobel Ekonomi Ödülü sahipleri listesi",
+      "score": 0.98,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "felsefi-sorusturmalar",
+      "title": "Felsefi Soruşturmalar",
+      "score": 0.93,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

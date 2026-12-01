@@ -1,0 +1,58 @@
+{
+  "id": "oulipo",
+  "type": "E5_Event",
+  "title": "Oulipo",
+  "time_span": {
+    "begin": "1932",
+    "end": "2017"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "edebiyat",
+  "core_sentence": "Ouvroir de littérature potentielle) Türkçeye \"Potansiyel Edebiyat Çalışmaları\" olarak çevrilebilecek, Fransızca konuşan yazar ve matematikçilerin oluşturduğu topluluğun adıdır.",
+  "detail_sentences": [
+    "Ouvroir de littérature potentielle) Türkçeye \"Potansiyel Edebiyat Çalışmaları\" olarak çevrilebilecek, Fransızca konuşan yazar ve matematikçilerin oluşturduğu topluluğun adıdır.",
+    "1960 yılında Raymond Queneau ve François Le Lionnais tarafından kurulan Oulipo'ya bağlı sanatçılar, \"önceden belirlenmiş koşullara bağlı olarak\" eser vermeye çalışmıştır.",
+    "Grup La Lipo ile Le Second Manfeste adlı iki manifesto yayımlamıştır.",
+    "Grubun tanınmış üyeleri arasında Georges Perec, Italo Calvino, Oskar Pastior ve Jean Lescure bulunmaktadır.",
+    "1960'tan beri Oulipo'ya yalnızca 6 kadın yazar katılmıştır.",
+    "Bunların sonuncusu, gruba Haziran 2017'de katılan Clémentine Mélois'dır.",
+    "Grubun yaşayan en tanınmış üyesi 1932 doğumlu Jacques Roubaud'dur.",
+    "Georges Perec'in Yaşam Kullanma Kılavuzu'nda kullandığı \"öyküleme makinası\" gibi kısıtlamalar, fikirleri tetikleyecek ilhamı kaynakları olarak görülür.",
+    "Grup lipogram ve palindrom gibi kimi yerleşmiş tekniklerin yanı sıra matematiksel problemleri baz alan yöntemler de üretmiştir.",
+    "Bu tekniklerden birisi de S+7'dir (ya da N+7).",
+    "Bu tekniğe göre, metnin içinde geçen her sözcük, sözlükte kendisinden sonra gelen yedinci sözcükle yer değiştirmelidir.",
+    "Georges Perec, Kayboluş adlı romanını, Fransızcada en çok kullanılan harf olan “e” harfini kullanmadan yazmıştır.",
+    "Perec, İkinci Dünya Savaşı sırasında anne babasının kayboluşuna tanık olan çocuğun yaşadığı eksikliği bir harfi yok ederek ifade etmeye çalışmıştır.",
+    "Kayboluş, Cemal Yardımcı tarafından “e” harfi kullanılmadan Türkçeye çevrilmiştir.",
+    "Oulipo'nun en tanınmış ürünlerinden birisi de, Oulipoyanları, \"kaçmayı planladıkları labirenti inşa eden fareler\" olarak tanımlayan Raymond Queneau'nun Biçem Alıştırmaları adlı eseridir.",
+    "1968 yılında gruptan davet alan Italo Calvino'nun Kesişen Yazgılar Şatosu ve Bir Kış Gecesi Eğer Bir Yolcu adlı eserleri oulipiyen araçlarla yazılmıştır.",
+    "Türk edebiyatında Levent Şentürk, Enis Batur, Cem Akaş ve Ferit Edgü gibi yazarlar Oulipo ile yakından ilişkilendirilmiştir.",
+    "Ferit Edgü'nün Biçem Alıştırmaları 'ndan esinlenerek yazdığı Yazmak Eylemi: Bir Toplumsal Siyasal Olay Üzerine 101 Çeşitleme adlı kitabı bir Oulipo örneği olarak değerlendirilmektedir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Oulipo?oldid=36220056",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:07:53Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Oulipo](https://tr.wikipedia.org/wiki/Oulipo?oldid=36220056) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Oulipo",
+    "oldid": 36220056,
+    "revision_timestamp": "2025-10-19T12:58:01Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Oulipo?oldid=36220056",
+    "redirected_from": "Oulipo",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Oulipo",
+        "oldid": 36220056,
+        "permalink": "https://tr.wikipedia.org/wiki/Oulipo?oldid=36220056"
+      }
+    ],
+    "record_id": "oulipo"
+  }
+}

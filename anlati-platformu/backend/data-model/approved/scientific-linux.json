@@ -1,0 +1,55 @@
+{
+  "id": "scientific-linux",
+  "type": "E5_Event",
+  "title": "Scientific Linux",
+  "time_span": {
+    "begin": "2004",
+    "end": "2004"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "bilim",
+  "core_sentence": "Scientific Linux (kısaca SL), Fermilab laboratuvarları tarafından, bilimsel ve akademik ortamlarda kullanılmak üzere geliştirilen bir Linux dağıtımıdır.",
+  "detail_sentences": [
+    "Scientific Linux (kısaca SL), Fermilab laboratuvarları tarafından, bilimsel ve akademik ortamlarda kullanılmak üzere geliştirilen bir Linux dağıtımıdır.",
+    "6 numaralı sürümüne kadar geliştirilmesi Fermilab ve CERN tarafından ortaklaşa yürütülmüştür.",
+    "Bilim adamları, akademisyenler ve bilimsel verilerle çalışan insanlar için uygun yazılımlar içerir, laboratuvarlardaki deney çalışmalarını yürütmek, kaydetmek ve saklamak gibi amaçlar için kullanılır.",
+    "Dünyada pek çok laboratuvarda ve üniversitelerde kullanılmaktadır.",
+    "Red Hat Enterprise Linux'un kaynak kodları temel alınarak geliştirilmektedir.",
+    "Genellikle yeni Red Hat sürümlerinden birkaç ay sonra yeni sürümü yayınlanır.",
+    "Fermilab'ın RHEL tabanlı Fermi Linux LTS 3.0.1 olarak bilinen bir Linux dağıtımı vardır.",
+    "CERND Fermilab ile ortak bir iş birliği yapma konusunda temasa geçti.",
+    "Connie Sieh ilk prototipin arkasındaki ana geliştirici ve yöneticidir.",
+    "İlk resmi sürümü 10 Mayıs 2004 tarihinde yayınlandı.",
+    "Scientific Linux 3.0.1 sürümü, CERN iş birliği içinde katıldı ve Scientific Linux ortak geliştiriciler oldular.",
+    "Scientific Linux, bilim adamları ve bilimsel verilerle çalışan insanlar için uygun yazılım içerir.",
+    "FITS kütüphaneleri, Graphiz ve R (programlama dili) içerir.",
+    "Red Hat kendi sürümleri için güncellemelerini sürdürdüğü müddetçe, Scientific Linux'un güvenlik güncellemeleri de devam eder.",
+    "Scientific Linux ana sayfası Higgs Bozonu'nun Keşfinde GNU/Linux ve Özgür Yazılımın Rolü"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Scientific_Linux?oldid=38101774",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:19:25Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Scientific Linux](https://tr.wikipedia.org/wiki/Scientific_Linux?oldid=38101774) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Scientific Linux",
+    "oldid": 38101774,
+    "revision_timestamp": "2026-10-01T15:09:36Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Scientific_Linux?oldid=38101774",
+    "redirected_from": "Scientific Linux",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Scientific Linux",
+        "oldid": 38101774,
+        "permalink": "https://tr.wikipedia.org/wiki/Scientific_Linux?oldid=38101774"
+      }
+    ],
+    "record_id": "scientific-linux"
+  }
+}

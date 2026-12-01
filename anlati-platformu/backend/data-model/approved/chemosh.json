@@ -1,0 +1,60 @@
+{
+  "id": "chemosh",
+  "type": "E5_Event",
+  "title": "Chemosh",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "edebiyat",
+  "core_sentence": "Chemosh, Margaret Weis ve Tracy Hickman ikilisinin yazdığı Ejderha Mızrağı evrenindeki hayali karakterlerden biridir.",
+  "detail_sentences": [
+    "Chemosh, Margaret Weis ve Tracy Hickman ikilisinin yazdığı Ejderha Mızrağı evrenindeki hayali karakterlerden biridir.",
+    "Chemosh Krynn dünyasının ölüm tanrısıdır, Ayrıca Ölmemişlerin Efendisi ve Kemiklerin Efendisi olarak da bilinir.",
+    "O genellikle yanlış kurtuluş efendisi olarak nitelendirilir.",
+    "O kişilere ölümsüzlük sunar, ancak bu ölümsüzlüğün bedeli ebedi çürümedir.",
+    "Neredeyse bütün kötü ölmemişler, Chemosh'la ya da onun hizmetkarlarından biriyle bir anlaşma yapmıştır.",
+    "Chemosh'un Rahipleri genellikle siyah cübbe ve insan kafatasına benzeyen beyaz maske giyerler.",
+    "Ölümefendisi olarak da bilinen en yaşlı rahip, Savaş Asasını kullanarak güçlü büyüler yapabilir.",
+    "Son dönemde Chemosh \"Chemosh Sevilenleri\" olarak adlandırılan yeni üyeler almıştır, bunlar kendilerine ona vererek sonsuz bir yaşam isteyen normal insanlardı.",
+    "Bu insanların sol göğsüne verilen vampir öpücüğü onları neredeyse öldürür, bu aşamada ölüm büyüleri ile yaşıyormuş gibi görülürler.",
+    "Gerçek Sevilen olan Mina, Sevilen zincirini başlatmış, bu ritüelden hayatını kurtarabilmiştir.",
+    "Serinin ilk kitabı olan Amber ve Küllerde, Chemosh Mina'nın hayatına son vererek onu Takhisis'in emrinden çıkartır.",
+    "Chemosh onu baştan çıkartarak dünyayı ele geçirmek için kullanmayı planlamıştır.",
+    "İstar Kan Denizindeki kule macerası sırasında, Nuitari'nin iki büyücü asistanının yaptığı büyü nedeniyle, Mina'nın ölümüyle onu kaybettiğini zanneder.",
+    "Serinin ikinci kitabı olan Amber ve Demirde, Chemosh aldatıldığını anlar.",
+    "Mina İstar Kan Denizindeki kuleden kaçmayı başarmıştır.",
+    "Ayrıca Chemosh'un Mina'nın onu aldattığına dair şüphelerini içerir.",
+    "En büyük sürpriz ise Mina'nın İyilik Tanrıçası olduğunun ortaya çıkmasıdır.",
+    "Mina, Takhisis tarafından kandırıldığından, kendisini insan olarak düşünmüştür.",
+    "Ayrıca Sevilenleri sadece masumluğun yok edebileceği ortaya çıkar.",
+    "Ancak Sevilenleri yok etmenin bedeli olarak masumlukta yok olur."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Chemosh?oldid=21444807",
+  "license": "CC-BY-SA-3.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:52:10Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Chemosh](https://tr.wikipedia.org/wiki/Chemosh?oldid=21444807) sayfasından alınmış olup, CC-BY-SA-3.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Chemosh",
+    "oldid": 21444807,
+    "revision_timestamp": "2020-02-02T18:10:38Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Chemosh?oldid=21444807",
+    "redirected_from": "Chemosh",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Chemosh",
+        "oldid": 21444807,
+        "permalink": "https://tr.wikipedia.org/wiki/Chemosh?oldid=21444807"
+      }
+    ],
+    "record_id": "chemosh"
+  }
+}

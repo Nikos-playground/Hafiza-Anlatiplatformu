@@ -1,0 +1,50 @@
+{
+  "record_id": "apollonios-yeni-pisagorcu-filozof",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "melissa-filozof",
+      "title": "Melissa (filozof)",
+      "score": 0.99,
+      "reason": "Ortak kavram: adlı"
+    },
+    {
+      "id": "onatas-filozof",
+      "title": "Onatas (filozof)",
+      "score": 0.99,
+      "reason": "Ortak kavram: adlı"
+    },
+    {
+      "id": "herakleia-pontiki",
+      "title": "Herakleia Pontiki",
+      "score": 0.99,
+      "reason": "Ortak kavram: yazmıştır"
+    },
+    {
+      "id": "platon-mo387",
+      "title": "Platon'un Akademia'sı",
+      "score": 0.99,
+      "reason": "Ortak kavram: yazmıştır"
+    },
+    {
+      "id": "farabi",
+      "title": "Fârâbî",
+      "score": 0.99,
+      "reason": "Ortak kavram: adlı"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "iran-tarihi",
+      "title": "İran tarihi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "gaius-cassius-longinus",
+      "title": "Gaius Cassius Longinus",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

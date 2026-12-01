@@ -1,0 +1,50 @@
+{
+  "record_id": "gaziantep-arkeoloji-muzesi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "alanya-arkeoloji-muzesi",
+      "title": "Alanya Arkeoloji Müzesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: bulunan"
+    },
+    {
+      "id": "sinop-arkeoloji-muzesi",
+      "title": "Sinop Arkeoloji Müzesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: bulunan"
+    },
+    {
+      "id": "troya-muzesi",
+      "title": "Troya Müzesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: nden"
+    },
+    {
+      "id": "kocaeli-arkeoloji-muzesi",
+      "title": "Kocaeli Arkeoloji Müzesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: bulunan"
+    },
+    {
+      "id": "arkeoloji-muzesi",
+      "title": "Arkeoloji müzesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: çıkarılan"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "mta-sehit-cuma-dag-tabiat-tarihi-muzesi",
+      "title": "MTA Şehit Cuma Dağ Tabiat Tarihi Müzesi",
+      "score": 0.94,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "abbasiler-2",
+      "title": "Abbâsîler",
+      "score": 0.87,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

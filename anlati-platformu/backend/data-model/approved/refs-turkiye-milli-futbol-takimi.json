@@ -1,0 +1,50 @@
+{
+  "record_id": "turkiye-milli-futbol-takimi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "turkiye-kupasi",
+      "title": "Türkiye Kupası",
+      "score": 0.99,
+      "reason": "Ortak kavram: itibaren"
+    },
+    {
+      "id": "turkiye-felsefe-kurumu",
+      "title": "Türkiye Felsefe Kurumu",
+      "score": 0.99,
+      "reason": "Ortak kavram: eden"
+    },
+    {
+      "id": "escinsel-edebiyati",
+      "title": "Eşcinsel edebiyatı",
+      "score": 0.99,
+      "reason": "Ortak kavram: olmak"
+    },
+    {
+      "id": "stanford-felsefe-ansiklopedisi",
+      "title": "Stanford Felsefe Ansiklopedisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: olmak"
+    },
+    {
+      "id": "eurovision-sarki-yarismasi-nda-turkiye",
+      "title": "Eurovision Şarkı Yarışması'nda Türkiye",
+      "score": 0.99,
+      "reason": "Ortak kavram: kalan"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "izmir-ekonomi-universitesi",
+      "title": "İzmir Ekonomi Üniversitesi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bilim-akademisi",
+      "title": "Bilim Akademisi",
+      "score": 0.91,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

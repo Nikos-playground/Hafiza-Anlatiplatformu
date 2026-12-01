@@ -1,0 +1,49 @@
+{
+  "record_id": "gruppe-47",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "acik-metin",
+      "title": "Açık metin",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ahmet-necdet-sozer",
+      "title": "Ahmet Necdet Sözer",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "alaaddin-in-lambasi",
+      "title": "Alâaddin'in Lambası",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "albert-camus",
+      "title": "Albert Camus",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "amerikan-kitap-odulleri",
+      "title": "Amerikan Kitap Ödülleri",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "antal-szerb",
+      "title": "Antal Szerb",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "arzi-kiz-efsanesi",
+      "title": "Arzı Kız Efsanesi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

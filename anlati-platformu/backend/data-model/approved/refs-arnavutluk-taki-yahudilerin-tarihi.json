@@ -1,0 +1,31 @@
+{
+  "record_id": "arnavutluk-taki-yahudilerin-tarihi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "alaiye-beyligi",
+      "title": "Alâiye Beyliği",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ermenistan-daki-yahudilerin-tarihi",
+      "title": "Ermenistan'daki Yahudilerin tarihi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ii-mursili",
+      "title": "II. Murşili",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "v-muhammed-girnata-emiri",
+      "title": "V. Muhammed (Gırnata emiri)",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

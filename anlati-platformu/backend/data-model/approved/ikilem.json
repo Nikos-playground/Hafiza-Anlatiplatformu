@@ -1,0 +1,59 @@
+{
+  "id": "ikilem",
+  "type": "E5_Event",
+  "title": "İkilem",
+  "time_span": {
+    "begin": "1976",
+    "end": "1976"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "mantik",
+  "core_sentence": "İkilem ya da dilemma (), ikisi de kesin olarak kabul veya tercih edilemeyen iki olasılıklı bir çelişki durumunu ifade eder.",
+  "detail_sentences": [
+    "İkilem ya da dilemma (), ikisi de kesin olarak kabul veya tercih edilemeyen iki olasılıklı bir çelişki durumunu ifade eder.",
+    "İnsanı istenmeyen seçeneklerden birini, çoğunlukla iki seçenekten birini izlemeye zorlayan tartışma, sorun veya usa vurma durumu.",
+    "Bir ikilem, iki olası çözümü olan bir çatışma, sorun veya durumdur.",
+    "Bir ikilem meydana geldiğinde, bir kişi istenen iki seçenek veya aksine, iki istenmeyen seçenek arasında zor bir seçim yapmak zorundadır.",
+    "Kelime Yunanca dilēmmadan gelir (di “iki kere” + lēmma “öncül”); kişinin iki elverişsiz seçenek arasında seçim yapmasına neden olurken mantık ve söylemde kullanılan bir terimdir.",
+    "Bir ikilem, bir anlatıda öncü bir role sahip olabilir ve anlatıdaki karakterin davranışının arkasındaki neden olabilir - bir çatışma türü olarak, sayısız edebi eserin anahtar parçasıdır.",
+    "Edebiyatta, sinemada ya da tiyatrodaki birçok kahraman bir kişi mi yoksa bir kalabalığımı kurtarmak gibi ya da iki sevgili arasında seçim yapmak gibi ikilemlere maruz kalırlar.",
+    "Kişinin ahlak ya da etik çatışmasıyla karşı karşıya kaldığı “ahlaki ikilem” ya da “etik ikilemdir”.",
+    "Böyle bir ikilemde, bir durumu seçmek diğerini ihlal edecek; ya da, bir şeyi yapmak olumlu sonuçlar verecek ama ahlaki açıdan yanlış olacaktır.",
+    "Örnek olarak Robin Hood'un felsefesi “yoksulları beslemek için zenginlerden çalmak” verilebilir.",
+    "Kişinin seçim yapmakta zorlanacağı ve her iki seçiminin de neden sonuç ilişkisinin birbirine bağlı oduğu durumlardır.",
+    "Örnek olarak Yumurtamı tavuktan yoksa tavuk mu yumurtadan çıktı?",
+    "Eğer önce Tavuk oluştuysa, nereden geldi?",
+    "Tersine, önce yumurta vardıysa, onu ne yumurtladı?",
+    "Tutuklu ikilemi ya da tutsak ikilemi.",
+    "Tutsak ikilemi, oyun teorisinde analiz edilen bir oyunun standart bir örneğidir; bu, tamamen rasyonel iki kişinin kendi menfaatlerine olduğunu bilseler bile neden işbirliği yapmadığını sorgular.",
+    "Bu ikilem, hangi seçim yapılırsa yapılsın sonuçlardan birinin ölüm diğerinin ise yok olma anlamına geldiği durumlar için kullanılır.",
+    "Bu ikilem, William Styron adlı yazarın 1976'da yazdığı aynı isimli kitaptan almaktadır.",
+    "Kitabın kahramanı olan kadın nazi kampına gönderilir ve orada iki çocuğundan birini ölüme, gaz odasına, göndermesi için seçim yapmaya zorlanır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/%C4%B0kilem?oldid=32782175",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:25:45Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - İkilem](https://tr.wikipedia.org/wiki/%C4%B0kilem?oldid=32782175) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "İkilem",
+    "oldid": 32782175,
+    "revision_timestamp": "2024-05-15T15:47:22Z",
+    "permalink": "https://tr.wikipedia.org/wiki/%C4%B0kilem?oldid=32782175",
+    "redirected_from": "İkilem",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "İkilem",
+        "oldid": 32782175,
+        "permalink": "https://tr.wikipedia.org/wiki/%C4%B0kilem?oldid=32782175"
+      }
+    ],
+    "record_id": "ikilem"
+  }
+}

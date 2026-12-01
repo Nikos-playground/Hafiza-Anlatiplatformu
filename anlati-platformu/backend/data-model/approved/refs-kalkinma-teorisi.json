@@ -1,0 +1,50 @@
+{
+  "record_id": "kalkinma-teorisi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "oyun-teorisi",
+      "title": "Oyun teorisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: temel"
+    },
+    {
+      "id": "ekonomi-bilim-dali",
+      "title": "Ekonomi (bilim dalı)",
+      "score": 0.99,
+      "reason": "Ortak kavram: temel"
+    },
+    {
+      "id": "yesil-ekonomi",
+      "title": "Yeşil ekonomi",
+      "score": 0.99,
+      "reason": "Ortak kavram: sosyal"
+    },
+    {
+      "id": "fasizm-ekonomisi",
+      "title": "Faşizm ekonomisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: temel"
+    },
+    {
+      "id": "uluslararasi-iliskiler",
+      "title": "Uluslararası ilişkiler",
+      "score": 0.99,
+      "reason": "Ortak kavram: temel"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "postmodern-felsefe",
+      "title": "Postmodern felsefe",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "siyaset-bilimi",
+      "title": "Siyaset bilimi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

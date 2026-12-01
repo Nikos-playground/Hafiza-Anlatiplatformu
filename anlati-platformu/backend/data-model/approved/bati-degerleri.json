@@ -1,0 +1,60 @@
+{
+  "id": "bati-degerleri",
+  "type": "E5_Event",
+  "title": "Batı değerleri",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "Roma",
+  "discipline": "sosyoloji",
+  "core_sentence": "Batı değerleri, Batı dünyasında, özellikle Avrupa ve Kuzey Amerika'da gelişen ve küresel kültürü, yönetimi ve etiği etkileyen sosyal, siyasi ve felsefi ilkeler kümesini ifade eder.",
+  "detail_sentences": [
+    "Batı değerleri, Batı dünyasında, özellikle Avrupa ve Kuzey Amerika'da gelişen ve küresel kültürü, yönetimi ve etiği etkileyen sosyal, siyasi ve felsefi ilkeler kümesini ifade eder.",
+    "Bu değerler, çeşitlilik gösterse ve zamanla evrilse de, Greko-Romen antik dönem geleneklerinden, Yahudi-Hristiyan etiğinden, Aydınlanma Çağı'ndan ve modern liberal demokrasiden köken alır.",
+    "Batı değerleri, çeşitli tarihsel etkilerle şekillenmiştir: Antik Yunan ve Roma: Demokrasi, cumhuriyet yönetimi ve felsefenin temelleri Sokrates, Platon, Aristoteles gibi düşünürler ve Roma Cumhuriyeti gibi kurumlar tarafından atılmıştır.",
+    "Vatandaşlık, sivil görev ve akılcı sorgulama gibi fikirler bu uygarlıklardan ortaya çıkmıştır.",
+    "Yahudi-Hristiyan Geleneği: Batı dünyasının ahlaki ve etik çerçevesi, Yahudilik ve Hristiyanlık tarafından derinden etkilenmiş; bireysel onur, ahlaki sorumluluk ve yaşamın kutsallığı gibi kavramlar vurgulanmıştır.",
+    "Rönesans ve Reformasyon: Bu hareketler hümanizm, bireycilik ve eleştirel düşünmeyi vurgulamış, geleneksel otoriteleri sorgulamış ve eğitimi ile bilimsel araştırmayı teşvik etmiştir.",
+    "Aydınlanma: 17. ve 18. yüzyıllarda akıl, sekülerizm ve doğal haklar ile siyasi özgürlük fikirleri yükselişe geçmiştir.",
+    "John Locke, Voltaire ve Immanuel Kant gibi düşünürler özgürlük, demokrasi ve insan eşitliği için savunuda bulunmuştur.",
+    "Modern Liberal Demokrasi: Amerikan ve Fransız Devrimleri, anayasal hükümet, kuvvetler ayrılığı ve evrensel insan hakları gibi ilkeleri oluşturmuş ve bunlar günümüzde Batı siyasi düşüncesinin merkezinde yer almaktadır.",
+    "Batı değerleri tek tip olmasa da, birkaç temel ilke genellikle bunlarla ilişkilendirilir: Bireysel Özgürlük: Düşünce, ifade ve eylemde kişisel özgürlüğü vurgular; yalnızca başkalarına zarar vermeyi önlemek için sınırlamalar getirilir (John Stuart Mill gibi düşünürler tarafından ifade edilmiştir).",
+    "Demokrasi ve Hukukun Üstünlüğü: Temsili yönetim, hesap verebilirlik ve tüm vatandaşlara eşit şekilde uygulanan yasal çerçeveyi savunur.",
+    "İnsan Hakları ve Eşitlik: ifade özgürlüğü, din ve yasalar önünde eşit muamele gibi doğuştan gelen hakları destekler.",
+    "Sekülerizm ve Dini Özgürlük: din ve devletin ayrılığını destekler; hem dini ifadeye hem de dini olmayan bakış açılarına izin verir.",
+    "Akılcılık ve Bilimsel Sorgulama: Eleştirel düşünmeyi, deneysel kanıtları ve teknolojik ilerlemeyi teşvik eder.",
+    "Kapitalizm ve Piyasa Ekonomileri: Ekonomik özgürlüğü, özel mülkiyeti ve rekabetçi piyasalar yoluyla yeniliği teşvik eder.",
+    "Batı değerleri devam eden tartışma ve eleştirilere tabidir.",
+    "Bazıları bunların evrensel ilkeler olduğunu ve küresel olarak teşvik edilmesi gerektiğini savunurken diğerleri bunların kültürel emperyalizmi yansıttığını veya Batılı olmayan gelenekleri dışladığını iddia eder.",
+    "Ayrıca, Batı içinden gelen eleştiriler, bu ideallerle bir arada var olan tarihsel sömürgecilik, kölelik ve ekonomik eşitsizlikler gibi çelişkileri öne çıkarır.",
+    "Eleştirilere rağmen, Batı değerleri küresel kurumları, Birleşmiş Milletler'i, insan hakları sözleşmelerini ve modern demokratik hareketleri önemli ölçüde şekillendirmiştir.",
+    "Birçok Batılı olmayan toplum, kendi kültürel geleneklerini korurken Batı yönetişim, eğitim ve ekonomik uygulamalarının bazı yönlerini benimsemiştir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Bat%C4%B1_de%C4%9Ferleri?oldid=36793957",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:13:11Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Batı değerleri](https://tr.wikipedia.org/wiki/Bat%C4%B1_de%C4%9Ferleri?oldid=36793957) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Batı değerleri",
+    "oldid": 36793957,
+    "revision_timestamp": "2026-02-11T23:12:30Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Bat%C4%B1_de%C4%9Ferleri?oldid=36793957",
+    "redirected_from": "Batı değerleri",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Batı değerleri",
+        "oldid": 36793957,
+        "permalink": "https://tr.wikipedia.org/wiki/Bat%C4%B1_de%C4%9Ferleri?oldid=36793957"
+      }
+    ],
+    "record_id": "bati-degerleri"
+  }
+}

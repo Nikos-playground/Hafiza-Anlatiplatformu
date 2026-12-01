@@ -1,0 +1,60 @@
+{
+  "id": "martisor",
+  "type": "E5_Event",
+  "title": "Mărțișor",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "Yunanistan",
+  "discipline": "din",
+  "core_sentence": "Martisor (Rumence telaffuzu ile : [martsişor]), 1 Mart'ta kutlanan ve baharın gelişinin kutlandığı eski bir Rumen geleneğidir.",
+  "detail_sentences": [
+    "Martisor (Rumence telaffuzu ile : [martsişor]), 1 Mart'ta kutlanan ve baharın gelişinin kutlandığı eski bir Rumen geleneğidir.",
+    "Eski takvime göre, yeni yılın başlangıcı olarak kabul edilir.",
+    "Sembolik olarak, hayatın ve onun devamlılığının sembolik olarak kadın ve onun doğurganlığı ile ilişkilendirilir.",
+    "Bu gelenek Romanya, Moldova ve Rumenlerin ve Aromanların yaşadığı bölgelerde otantik olarak kutlanır.",
+    "Tam olarak aynı olmasa da Bulgaristan'da (Martenitsa) ve benzerleri Arnavutluk'da, Yunanistan'da ve İtalya'da kutlanır.",
+    "Martisor ismi, Rumencede \"küçük mart\" veya \"martçık\" anlamına gelmektedir.",
+    "Halk arasında aynı zamanda bu ay için kullanılan isimdir.",
+    "Martisor, mart ve martigus, beyaz ve kırmızı ipliklerin birbirine sarılması ve bağlanması ile oluşturulan küçük dekoratif rozetler ve 1 Mart'ta herkesin birbirlerine sunduğu aksesuarlardır.",
+    "Bu dekoratif şekilleri takanların tüm yıl boyunca güçlü ve sağlıklı olacağına inanılır.",
+    "Aynı zamanda gelmekte olan ilkbaharın sembolleridirler.",
+    "Genelde kadınlar yakalarına iğnelenmiş halde 12 gün boyunca, bazı meyve ağaçlarının çiçekleri açana kadar üzerlerinde taşırlar.",
+    "Bazı bölgelerde gümüş ve altın paraların takıldığı bu iplikler boyunlara takılırlar.",
+    "Belli bir süre üzerlerinde taşındıktan sonra, bunlarla kırmızı şarap ve tatlı peynirler alınır.",
+    "İnanca göre bu kadınların yüzleri bütün yıl boyunca beyaz renkte tatlı peynirler gibi güzel ve beyaz ve yanakları al al kalırlar.",
+    "Modern zamanlarda, şehirlerde arkadaşlığın veya sevginin, saygı ve karşılıklı vefanın göstergesi olarak algılanmaktadır.",
+    "Siyah ve beyaz iplikle hazırlanan aksesuarların, şeytan ve kötülükleri uzak tuttuğuna da inanılır.",
+    "File:Martisor jewel 1.jpg|\"Mărțișor\" - jewel.",
+    "File:Martisor jewel 2.jpg|\"Mărțișor\" - plated jewel.",
+    "File:Martisoare jewels 3.jpg|\"Mărțișoare\" - jewels.",
+    "Romania Welcomes Spring with Martisor Day."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/M%C4%83r%C8%9Bi%C8%99or?oldid=38358393",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:58:19Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Mărțișor](https://tr.wikipedia.org/wiki/M%C4%83r%C8%9Bi%C8%99or?oldid=38358393) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Mărțișor",
+    "oldid": 38358393,
+    "revision_timestamp": "2026-10-29T14:14:40Z",
+    "permalink": "https://tr.wikipedia.org/wiki/M%C4%83r%C8%9Bi%C8%99or?oldid=38358393",
+    "redirected_from": "Mărțișor",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Mărțișor",
+        "oldid": 38358393,
+        "permalink": "https://tr.wikipedia.org/wiki/M%C4%83r%C8%9Bi%C8%99or?oldid=38358393"
+      }
+    ],
+    "record_id": "martisor"
+  }
+}

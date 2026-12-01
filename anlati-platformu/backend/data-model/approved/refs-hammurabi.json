@@ -1,0 +1,50 @@
+{
+  "record_id": "hammurabi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "hammurabi-mo1750",
+      "title": "Hammurabi Kanunları: ilk yazılı hukuk",
+      "score": 0.99,
+      "reason": "Ortak kavram: kitabı"
+    },
+    {
+      "id": "babil-mo539",
+      "title": "Babil'in düşüşü",
+      "score": 0.99,
+      "reason": "Ortak kavram: şehir"
+    },
+    {
+      "id": "ninova-muharebesi-mo-612",
+      "title": "Ninova Muharebesi (MÖ 612)",
+      "score": 0.99,
+      "reason": "Ortak kavram: ele"
+    },
+    {
+      "id": "kutsal-roma-imparatorlugu",
+      "title": "Kutsal Roma İmparatorluğu",
+      "score": 0.99,
+      "reason": "Ortak kavram: kutsal"
+    },
+    {
+      "id": "versay-baris-antlasmasi",
+      "title": "Versay Barış Antlaşması",
+      "score": 0.99,
+      "reason": "Ortak kavram: ocak"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "civi-yazisi-hukuku",
+      "title": "Çivi yazısı hukuku",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "keynesyen-ekonomi",
+      "title": "Keynesyen ekonomi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

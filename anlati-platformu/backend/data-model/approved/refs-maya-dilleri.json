@@ -1,0 +1,50 @@
+{
+  "record_id": "maya-dilleri",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "maya-uygarligi",
+      "title": "Maya uygarlığı",
+      "score": 0.99,
+      "reason": "Ortak kavram: orta"
+    },
+    {
+      "id": "maya-el-yazmalari",
+      "title": "Maya el yazmaları",
+      "score": 0.99,
+      "reason": "Ortak kavram: orta"
+    },
+    {
+      "id": "arkeoloji",
+      "title": "Arkeoloji",
+      "score": 0.99,
+      "reason": "Ortak kavram: kişi"
+    },
+    {
+      "id": "arapca",
+      "title": "Arapça",
+      "score": 0.99,
+      "reason": "Ortak kavram: dili"
+    },
+    {
+      "id": "programlama-dili-teorisi",
+      "title": "Programlama dili teorisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: dili"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "ekonomi",
+      "title": "Ekonomi",
+      "score": 0.86,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "huseyin",
+      "title": "Hüseyin",
+      "score": 0.84,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

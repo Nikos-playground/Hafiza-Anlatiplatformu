@@ -1,0 +1,50 @@
+{
+  "record_id": "istanbul-saglik-ve-teknoloji-universitesi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "izmir-ekonomi-universitesi",
+      "title": "İzmir Ekonomi Üniversitesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: bulunan"
+    },
+    {
+      "id": "ankara-universitesi-dil-ve-tarih-cografya-fakultesi",
+      "title": "Ankara Üniversitesi Dil ve Tarih-Coğrafya Fakültesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: üniversitesi"
+    },
+    {
+      "id": "huari-bumedyen-fen-ve-teknoloji-universitesi",
+      "title": "Huari Bumedyen Fen ve Teknoloji Üniversitesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: eski"
+    },
+    {
+      "id": "istanbul-universitesi-edebiyat-fakultesi",
+      "title": "İstanbul Üniversitesi Edebiyat Fakültesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: stanbul"
+    },
+    {
+      "id": "izmir-yuksek-teknoloji-enstitusu",
+      "title": "İzmir Yüksek Teknoloji Enstitüsü",
+      "score": 0.99,
+      "reason": "Ortak kavram: bulunan"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "turkiye-siyasi-tarihi",
+      "title": "Türkiye siyasi tarihi",
+      "score": 0.97,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "turkiye-de-medya",
+      "title": "Türkiye'de medya",
+      "score": 0.96,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

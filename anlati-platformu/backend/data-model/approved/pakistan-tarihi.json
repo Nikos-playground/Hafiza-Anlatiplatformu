@@ -1,0 +1,65 @@
+{
+  "id": "pakistan-tarihi",
+  "type": "E5_Event",
+  "title": "Pakistan tarihi",
+  "time_span": {
+    "begin": "1947",
+    "end": "1947"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "tarih",
+  "core_sentence": "Pakistan coğrafyasında gerçekleşmiş olayları kapsar.",
+  "detail_sentences": [
+    "Pakistan coğrafyasında gerçekleşmiş olayları kapsar.",
+    "Pakistan 14 Ağustos 1947'de bağımsızlığını kazandı.",
+    "Pakistan'daki ilk medeniyet İndus Vadisi Uygarlığıdır.",
+    "Daha sonraki dönemlerde Aryan göçlerine maruz kalmıştır.",
+    "Mö 600 Civarı Med Kralı Siyaksares(Cyaxares) tarafından Feth edilerek Medlerin bir Eyaleti durumuna Geldi.",
+    "Ahameniş Devleti Pakistan topraklarında satraplıklar kurdu.",
+    "Büyük İskender tarafından Pakistan toprakları fethedildi ve Pers satraplıkları yıkıldı.",
+    "Makedonya istilasından sonra bölgede Maurya İmparatorluğu ve Seleukoslar hakimiyet kurdu.",
+    "Daha sonra İndo-Greek hakimiyeti gerçekleşti.",
+    "Sasani İmparatorluğu ve Gupta İmparatorluğu bölgede hakimiyeti tahsis etti.",
+    "Orta Asya'dan gelen Ak Hun devleti bölgeyi ele geçirdi.",
+    "İslam, Arap Yarımadası'nda İslam inancına göre Allah tarafından Muhammed'e bildirilmiştir.",
+    "Muhammed'in ölümünden sonra İslam çok hızlı bir şekilde yayıldı.",
+    "Bu yayılmalar sonucunda Pakistan'a da, Araplar aracılığı ile ulaştı.",
+    "İslam Devleti, Pakistan topraklarına hakim oldu; ardından ise Gurların hakimiyeti başladı.",
+    "Delhi Sultanlığı tarafından alınan Pakistan daha sonraları Moğol hakimiyetine girdi.",
+    "Moğol İmparatorluğu'nun ardılı olan İlhanlılar tarafından idare edildi.",
+    "Emir Timur da Pakistan coğrafyasını ele geçirdi.",
+    "Timurlular devletinin ardılı olan Babür Devleti tarafından ele geçirildi.",
+    "Birleşik Krallık tarafından kolonizasyona uğradı.",
+    "Pakistan kelimesi ilk defa Rahmat Ali'nin yazdığı bir kitapta Hindistan'da Müslümanların çoğunlukta olduğu yerleri belli etmek için kullanıldı.",
+    "Pakistan, Hindistan topraklarında Hindular ve Müslümanlar arasında çıkan tartışmalar sonucunda Muhammed Ali Cinnah tarafından kuruldu.",
+    "Keşmir hariç Müslümanların çoğunlukta olduğu topraklara sahipti ama Keşmir kendi topraklarını Hindistan'a devretmişti.",
+    "Bu olay Pakistan ile Hindistan arasında Keşmir savaşlarına neden oldu.",
+    "Daha sonrasında ülke Doğu ve Batı diye ikiye bölündü ve Doğu Pakistan, Bangladeş oldu."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Pakistan_tarihi?oldid=33949474",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T21:04:38Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Pakistan tarihi](https://tr.wikipedia.org/wiki/Pakistan_tarihi?oldid=33949474) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Pakistan tarihi",
+    "oldid": 33949474,
+    "revision_timestamp": "2024-10-05T15:53:25Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Pakistan_tarihi?oldid=33949474",
+    "redirected_from": "Pakistan tarihi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Pakistan tarihi",
+        "oldid": 33949474,
+        "permalink": "https://tr.wikipedia.org/wiki/Pakistan_tarihi?oldid=33949474"
+      }
+    ],
+    "record_id": "pakistan-tarihi"
+  }
+}

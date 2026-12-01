@@ -1,0 +1,54 @@
+{
+  "id": "divan-sairi",
+  "type": "E5_Event",
+  "title": "Divan şairi",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "edebiyat",
+  "core_sentence": "Divan şairi, belli kıstasları ve mazmunları bulunan divan edebiyatı içinde eserler veren şairlere verilen addır.",
+  "detail_sentences": [
+    "Divan şairi, belli kıstasları ve mazmunları bulunan divan edebiyatı içinde eserler veren şairlere verilen addır.",
+    "Eski Türk edebiyatını içerdiği gibi İslam coğrafyasındaki diğer dillerin edebiyatlarını da içine alan bu edebiyatta ortak bazı kurallar bulunmaktadır.",
+    "Divan şairleri bu kurallara katiyen riayet etmiştir.",
+    "19. yüzyıla kadar yerel ya da bağımsız bir edebiyat anlayışı türetilmemiştir.",
+    "Klasik Türk edebiyatı içerisinde şiir dışındaki yazı şekilleri rağbet görmüyordu.",
+    "Yazılan her şey nazım- yani şiir şeklindeydi.",
+    "Bu yüzden \"divan şairi\" tamlaması divan edebiyatçılarına işaret edebilir.",
+    "Şairler divan edebiyatının ilk dönemlerinden beri tezkirelerde anılmıştır.",
+    "Bu edebiyat tarihlerinde divan şairlerinin biyografileri, şiirlerinden örnekler bulunmaktadır.",
+    "Osmanlı coğrafyasında yazılan tezkirelerde toplam 3182 şair yer almaktadır.",
+    "Divan şairleri çeşitli mesleklere sahiptiler.",
+    "İlmiye(%36), derviş(%5.7), bürokrat(%2.8), asker(%4), esnaf(%3.7) bunlardan birkaçıdır.",
+    "En çok divan şairi yetiştiren yöreler bürokrasi ve saray eşrafının yoğun olduğu yerlerdir.",
+    "İstanbul 609, Bursa 156, Edirne 150, Konya 69, Diyarbakır 40, Kastamonu 36, Bağdat 35, Gelibolu 30, Bosna 26, Kütahya 24 şairle önemli tezkirelerde yer alan yörelerdir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Divan_%C5%9Fairi?oldid=34218111",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:14:47Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Divan şairi](https://tr.wikipedia.org/wiki/Divan_%C5%9Fairi?oldid=34218111) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Divan şairi",
+    "oldid": 34218111,
+    "revision_timestamp": "2024-11-15T08:36:41Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Divan_%C5%9Fairi?oldid=34218111",
+    "redirected_from": "Divan şairi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Divan şairi",
+        "oldid": 34218111,
+        "permalink": "https://tr.wikipedia.org/wiki/Divan_%C5%9Fairi?oldid=34218111"
+      }
+    ],
+    "record_id": "divan-sairi"
+  }
+}

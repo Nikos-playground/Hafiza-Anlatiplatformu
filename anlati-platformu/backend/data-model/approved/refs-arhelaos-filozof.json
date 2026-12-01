@@ -1,0 +1,50 @@
+{
+  "record_id": "arhelaos-filozof",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "sirianos",
+      "title": "Sirianos",
+      "score": 0.99,
+      "reason": "Ortak kavram: antik"
+    },
+    {
+      "id": "deksippos-filozof",
+      "title": "Deksippos (filozof)",
+      "score": 0.99,
+      "reason": "Ortak kavram: antik"
+    },
+    {
+      "id": "hippo-filozof",
+      "title": "Hippo (filozof)",
+      "score": 0.99,
+      "reason": "Ortak kavram: antik"
+    },
+    {
+      "id": "bizans-imparatorlugu-nda-felsefe",
+      "title": "Bizans İmparatorluğu'nda felsefe",
+      "score": 0.99,
+      "reason": "Ortak kavram: ancak"
+    },
+    {
+      "id": "peripatetik-ekol",
+      "title": "Peripatetik ekol",
+      "score": 0.99,
+      "reason": "Ortak kavram: antik"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "pisagor-mo530",
+      "title": "Pisagor ve sayıların felsefesi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "perikles",
+      "title": "Perikles",
+      "score": 0.9,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

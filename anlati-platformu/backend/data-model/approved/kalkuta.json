@@ -1,0 +1,70 @@
+{
+  "id": "kalkuta",
+  "type": "E5_Event",
+  "title": "Kalküta",
+  "time_span": {
+    "begin": "1690",
+    "end": "1971"
+  },
+  "actors": [],
+  "place": "Hindistan",
+  "discipline": "antropoloji",
+  "core_sentence": "Kalküta, Hindistan'ın Batı Bengal eyaletinin başkenti ve en büyük şehridir.",
+  "detail_sentences": [
+    "Kalküta, Hindistan'ın Batı Bengal eyaletinin başkenti ve en büyük şehridir.",
+    "Hooghly Nehri'nin doğu kıyısında, Bangladeş sınırının 80 km (50 mil) batısında yer almaktadır.",
+    "Doğu Hindistan'ın başlıca finans ve ticaret merkezi ve kuzeydoğu Hindistan'a açılan kapılardan biridir.",
+    "Kalküta, tahmini 4,5 milyonluk şehir nüfusuyla Hindistan'ın yedinci en kalabalık şehridir; metropol bölgesi Kalküta Metropol Alanı ise 15 milyondan fazla metropol nüfusuyla Hindistan'ın üçüncü en kalabalık metropol bölgesidir.",
+    "Kalküta, birçok kaynak tarafından Hindistan'ın kültürel başkenti ve Bengal'in tarihi bölgesinde tarihsel ve kültürel açıdan önemli bir şehir olarak kabul edilmektedir.",
+    "Kalküta'dan önce var olan üç köy, Babür egemenliği altında Bengal Nawab'ı tarafından yönetiliyordu.",
+    "Nawab, 1690 yılında Doğu Hindistan Şirketi'ne ticaret lisansı verdikten sonra, bölge Şirket tarafından Fort William olarak geliştirildi.",
+    "Nawab Siraj ud-Daulah, 1756'da kaleyi işgal etti ancak generali Mir Jafar'ın şirketi desteklemek için isyan etmesinin ardından 1757'deki Plassey Muharebesi'nde yenildi ve daha sonra kısa bir süre için Nawab oldu.",
+    "Şirket ve daha sonra taç yönetimi altında Kalküta, 1911'e kadar Hindistan'ın fiili başkenti olarak hizmet verdi.",
+    "Kalküta, Londra'dan sonra Britanya İmparatorluğu'nun ikinci büyük şehriydi ve Hindistan'da bürokrasi, siyaset, hukuk, eğitim, bilim ve sanatın merkeziydi.",
+    "Şehir, Bengal Rönesansı'nın birçok figürü ve hareketiyle ilişkilendirildi.",
+    "1947'deki Bengal'in bölünmesi şehrin kaderini etkiledi.",
+    "1947'deki bağımsızlığın ardından, bir zamanlar Hindistan ticaretinin, kültürünün ve siyasetinin önde gelen merkezi olan Kalküta, toparlanmadan önce uzun yıllar siyasi şiddet ve ekonomik durgunluk yaşadı.",
+    "20. yüzyılın sonlarında, şehir 1971'deki Bangladeş Kurtuluş Savaşı sırasında Bangladeş sürgün hükümetine ev sahipliği yaptı.",
+    "Ayrıca, 1947'deki Hindistan'ın bölünmesini takip eden on yıllarda Doğu Bengal'den (günümüz Bangladeş'i) gelen Hindu mültecilerle dolup taştı ve bu durum şehrin manzarasını değiştirdi ve siyasetini şekillendirdi.",
+    "Şehir, Hindistan'ın en büyük şehri olarak Mumbai'nin (eski adıyla Bombay) yerini aldı.",
+    "Demografik olarak çeşitlilik gösteren bir şehir olan Kalküta'nın kültürü, kendine özgü, birbirine sıkı sıkıya bağlı mahalleleri (paras) ve serbest konuşmaları (adda) içeren kendine has özelliklere sahiptir.",
+    "Kalküta'nın mimarisi, Victoria Anıtı, Howrah Köprüsü ve Grand Hotel gibi birçok imparatorluk dönemine ait simge yapıyı içerir.",
+    "Şehrin mirası, Hindistan'ın tek Çin mahallesi'ni ve Yahudi, Ermeni, Yunan ve Anglo-Hint topluluklarının kalıntılarını içerir.",
+    "Şehir, Hindu, Müslüman ve kabile aristokratları da dahil olmak üzere Bengal'in Zamindarları ve Bhadralok kültürüyle yakından bağlantılıdır.",
+    "Şehir genellikle Hindistan'ın kültür başkenti olarak kabul edilir.",
+    "Kalküta, Güzel Sanatlar Akademisi, Asya Topluluğu, Hindistan Müzesi ve Hindistan Ulusal Kütüphanesi de dahil olmak üzere ulusal öneme sahip kurumlara ev sahipliği yapmaktadır.",
+    "Güney Asya'nın ilk modern üniversitesi olan Kalküta Üniversitesi ve ona bağlı kolejler, Güney Asya'nın birçok önde gelen ismini yetiştirmiştir.",
+    "Tollywood olarak bilinen Hint Bengal film endüstrisinin merkezidir.",
+    "Bilimsel kurumlar arasında Kalküta, Hindistan Jeolojik Araştırma Kurumu, Hindistan Botanik Araştırma Kurumu, Kalküta Matematik Derneği, Hindistan Bilim Kongresi Derneği, Hindistan Zooloji Araştırma Kurumu, Bahçıvanlık Derneği, Mühendisler Enstitüsü, Hindistan Antropoloji Araştırma Kurumu ve Hindistan Halk Sağlığı Derneği'ne ev sahipliği yapmaktadır.",
+    "Kalküta Limanı, Hindistan'ın en eski faal limanıdır.",
+    "Şehirle bağlantılı dört Nobel ödüllü ve iki Nobel Anma Ödülü sahibi bulunmaktadır.",
+    "Büyük kriket sahalarına ve takımlarına ev sahipliği yapmasına rağmen, Kalküta Hindistan'da futbol merkezi olmasıyla öne çıkmaktadır.",
+    "Kalküta, UNESCO tarafından dünya mirası açısından önemi kabul edilen Hindu festivali Durga Puja'nın görkemli kutlamalarıyla bilinir.",
+    "Kalküta ayrıca \"Neşe Şehri\" olarak da bilinir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Kalk%C3%BCta?oldid=38363971",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:16:45Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Kalküta](https://tr.wikipedia.org/wiki/Kalk%C3%BCta?oldid=38363971) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Kalküta",
+    "oldid": 38363971,
+    "revision_timestamp": "2026-10-29T20:06:41Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Kalk%C3%BCta?oldid=38363971",
+    "redirected_from": "Kalküta",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Kalküta",
+        "oldid": 38363971,
+        "permalink": "https://tr.wikipedia.org/wiki/Kalk%C3%BCta?oldid=38363971"
+      }
+    ],
+    "record_id": "kalkuta"
+  }
+}

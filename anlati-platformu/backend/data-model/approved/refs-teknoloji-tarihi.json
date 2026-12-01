@@ -1,0 +1,50 @@
+{
+  "record_id": "teknoloji-tarihi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "bilim-ve-teknoloji-tarihi",
+      "title": "Bilim ve teknoloji tarihi",
+      "score": 0.99,
+      "reason": "Ortak kavram: tarihi"
+    },
+    {
+      "id": "arkeoloji",
+      "title": "Arkeoloji",
+      "score": 0.99,
+      "reason": "Ortak kavram: tarih"
+    },
+    {
+      "id": "norm-felsefe",
+      "title": "Norm (felsefe)",
+      "score": 0.99,
+      "reason": "Ortak kavram: gelen"
+    },
+    {
+      "id": "filozof",
+      "title": "Filozof",
+      "score": 0.99,
+      "reason": "Ortak kavram: anlamına"
+    },
+    {
+      "id": "tarih-oncesi",
+      "title": "Tarih öncesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: tarih"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "heterodoks-ekonomi",
+      "title": "Heterodoks ekonomi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "antik-teknoloji",
+      "title": "Antik teknoloji",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

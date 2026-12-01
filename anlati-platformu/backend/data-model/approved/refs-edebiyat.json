@@ -1,0 +1,50 @@
+{
+  "record_id": "edebiyat",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "sik-halk-edebiyati",
+      "title": "Âşık halk edebiyatı",
+      "score": 0.99,
+      "reason": "Ortak kavram: sözlü"
+    },
+    {
+      "id": "filozof",
+      "title": "Filozof",
+      "score": 0.99,
+      "reason": "Ortak kavram: şekilde"
+    },
+    {
+      "id": "turk-edebiyati",
+      "title": "Türk edebiyatı",
+      "score": 0.99,
+      "reason": "Ortak kavram: sözlü"
+    },
+    {
+      "id": "fantastik-edebiyat",
+      "title": "Fantastik edebiyat",
+      "score": 0.99,
+      "reason": "Ortak kavram: edebiyat"
+    },
+    {
+      "id": "tarih",
+      "title": "Tarih",
+      "score": 0.99,
+      "reason": "Ortak kavram: şekilde"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "cami",
+      "title": "Cami",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "islam-mitolojisi",
+      "title": "İslam mitolojisi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

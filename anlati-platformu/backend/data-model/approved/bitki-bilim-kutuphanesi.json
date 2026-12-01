@@ -1,0 +1,63 @@
+{
+  "id": "bitki-bilim-kutuphanesi",
+  "type": "E5_Event",
+  "title": "Bitki bilim kütüphanesi",
+  "time_span": {
+    "begin": "1753",
+    "end": "2009"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "bilim",
+  "core_sentence": "Bitki bilim kütüphanesi, botanik disiplinine özgü literatürün yanı sıra çeşitli bitki materyalini de toplayan, muhafaza eden ve nihai fayda olarak kamuoyunun hizmetine sunan (doğası gereği ‘ödünç verme’ özelliği basılı eserler ve varsa basılı eserlerin çevrimiçi kopyaları ile kısıtlı olan) özelleşmiş kütüphanedir.",
+  "detail_sentences": [
+    "Bitki bilim kütüphanesi, botanik disiplinine özgü literatürün yanı sıra çeşitli bitki materyalini de toplayan, muhafaza eden ve nihai fayda olarak kamuoyunun hizmetine sunan (doğası gereği ‘ödünç verme’ özelliği basılı eserler ve varsa basılı eserlerin çevrimiçi kopyaları ile kısıtlı olan) özelleşmiş kütüphanedir.",
+    "Bitki bilim ya da botanik kütüphanesi kavramı, klasik kütüphaneden çok temel bir farkla ayrılır.",
+    "Bu ayrım, her zaman böyle olmamakla birlikte basitçe rafta bulunan matbu bir eserde yer alan bilimsel bilginin ‘kurutulmuş’ karşılığının (bu durumda bir bitki örneğinin) herbaryum adı verilen özelleşmiş alanda ve şartlar elveriyorsa bir de ‘canlı’ karşılığının botanik bahçesi adı verilen alanda muhafaza edilmesi olarak açıklanabilir.",
+    "Şu durumda, bir bitki bilim kütüphanesinin envanterinde modern ikili adlandırma sisteminin kurucusu kabul edilen L.’un (ö.",
+    "1778) 1753 yılında iki cilt hâlinde yayımlanan Species Plantarum adlı eseri varken; bu envanter, eserde yer verilen 5940 farklı türe (en azından bazılarına) ait materyal örneğinin herbaryumda ve yine bu türlere ait canlı örneklerin bahçede sergilenmesi ile desteklenecektir.",
+    "Artık nesli tükenmiş olan bitkilerden oluşan paleobotanik örnekler kütüphanenin görece daha küçük bir bölümünde temsil edilirken kaçınılmaz olarak da duvara asılması için seçilen tablolar da çeşitli bitki ressamlarının eserleri olacaktır.",
+    "Bu sayede kütüphane etkileşimli öğretme olanağına sahip olacak, kitap okuma bölümünde edinilen bir bilginin doğrulaması doğrudan kütüphane içinde ya da bahçesinde yapılabilecektir.",
+    "Örneğin ‘papatya’ kavramı kamuoyu için merkezinde disk çiçekçikleri, merkezin etrafında dilsi çiçekçikleri bulunan bitkilerin adıdır.",
+    "Oysa bilimsel olarak ‘papatya’ kavramı, sadece yukarıdaki tanıma dayanılarak bir sonuca ulaşılmasını sağlamaz.",
+    "Bilimsel teşhis bundan çok daha karmaşıktır; zira papatyagiller, morfolojik olarak birbirinden farklı yüzlerce ayrı türü ifade eder ve bazı durumlarda bu türlerin kesin ayrımı ancak mikroskop yardımıyla yapılabilir.",
+    "Bu durumda da bir papatya türünü araştıran bir araştırmacının, hem o papatyanın bilimsel betiğine hem de herbaryum ya da canlı örneğine ihtiyacı vardır.",
+    "Ayrıca bu türden bir kütüphane sadece akademisyenlere hitap eder bir konumda kalmayacak, doğrudan bitkilerle ilgili olan bahçecilik, bahçıvanlık, fide/fidan/ağaç yetiştiriciliği ve benzeri amatör alanlarda da ilgililere katkı sunmaktadır.",
+    "Bitki bilim kütüphanelerin ilk örnekleri 19. yüzyılda ortaya çıkmıştır.",
+    "Temelleri 1842 yılına kadar uzanan ve 1858 yılında resmen kurulan Harvard Üniversitesi Bitki Kütüphanesi günümüzde beş milyonun üzerinde materyale ev sahipliği yapmaktadır.",
+    "İngiltere’deki Kew Bahçeleri Kütüphanesi, Çekya'daki Charles Üniversitesi Bitki Kütüphanesi ve Amerika Birleşik Devletleri’ndeki Mertz Kütüphanesi materyal bakımından dünyanın en büyük bitki kütüphaneleridir.",
+    "Türkiye’de ise Nezahat Gökyiğit Botanik Bahçesi Kütüphanesi 2002 yılında faaliyetine başlamış ve 2009 yılında resmî kütüphane kimliği kazanmıştır.",
+    "Kütüphanede halihazırda 6000’e yakın eser mevcuttur.",
+    "Bitki bilim kütüphaneleri genellikle botanik bahçeleri bünyesinde ya da Üniversitelerin ilgili enstitülerine bağlı olarak yerleşkelerde faaliyete geçirilen kütüphanelerdir.",
+    "Bu kütüphanelerin gelir ve giderleriyle ilgili işlemler bu bağlamda vakıflar ya da üniversiteler tarafından yürütülmektedir.",
+    "Kütüphane bitki bilim alanındaki araştırmaları destekleyebileceği gibi, araştırmaların sonuçlarından oluşan yayınları da bünyesinde yayımlayabilmektedir.",
+    "Ayrıca klasik kütüphanelerde görev yapan personel portföyüne ek olarak, peyzaj ve bahçe konularında uzman personel ile herbaryum ve botanik bahçesi için bitki bilimcilerle de çalışacaktır.",
+    "1884) göre, “herbaryumu olmayan bir bitki bilim kütüphanesi faydalıdır ancak kütüphanesi olmayan bir herbaryum faydalı değildir”.",
+    "Yine ona göre kütüphanenin, bitki materyalleri ile ‘aynı bina’ içinde olması zorunluluğu vardır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Bitki_bilim_k%C3%BCt%C3%BCphanesi?oldid=38595725",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:19:32Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Bitki bilim kütüphanesi](https://tr.wikipedia.org/wiki/Bitki_bilim_k%C3%BCt%C3%BCphanesi?oldid=38595725) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Bitki bilim kütüphanesi",
+    "oldid": 38595725,
+    "revision_timestamp": "2026-11-14T14:03:07Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Bitki_bilim_k%C3%BCt%C3%BCphanesi?oldid=38595725",
+    "redirected_from": "Bitki bilim kütüphanesi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Bitki bilim kütüphanesi",
+        "oldid": 38595725,
+        "permalink": "https://tr.wikipedia.org/wiki/Bitki_bilim_k%C3%BCt%C3%BCphanesi?oldid=38595725"
+      }
+    ],
+    "record_id": "bitki-bilim-kutuphanesi"
+  }
+}

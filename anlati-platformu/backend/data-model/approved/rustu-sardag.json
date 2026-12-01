@@ -1,0 +1,54 @@
+{
+  "id": "rustu-sardag",
+  "type": "E5_Event",
+  "title": "Rüştü Şardağ",
+  "time_span": {
+    "begin": "1917",
+    "end": "1994"
+  },
+  "actors": [],
+  "place": "Ankara",
+  "discipline": "edebiyat",
+  "core_sentence": "Mehmet Rüştü Şardağ (1917, Halep - 27 Kasım 1994, İzmir), Türk siyasetçi, yazar, besteci ve şairdir.",
+  "detail_sentences": [
+    "Mehmet Rüştü Şardağ (1917, Halep - 27 Kasım 1994, İzmir), Türk siyasetçi, yazar, besteci ve şairdir.",
+    "İstanbul Beylerbeyi'nde ilk ve ortaokuldan sonra öğrenimini Balıkesir Necatibey İlköğretmen Okulunda devam etti ve Ankara Gazi Eğitim Enstitüsü Edebiyat Bölümünü 1938'de bitirdi.",
+    "Türk Ansiklopedisi 'nde danışmanlık yaptı.",
+    "İzmir'e yerleşip 1950'de İzmir Radyosunun kurucuları arasında yer aldı, İzmir Belediyesinde çalıştı, yazı işleri müdürlüğü yaptı, başkan yardımcısıyken 1968'de emekliye ayrıldı.",
+    "Ege Üniversitesi Gazetecilik Yüksek Okulunda ve Manisa Gençlik ve Spor Akademisinde dersler verdi.",
+    "1983-1987 döneminde İzmir milletvekili oldu.",
+    "Daha sonraki yıllarda kendini tümüyle yazmaya, çeviri yapmaya ve beste çalışmalarına adadı.",
+    "Birçok Türk sanat müziği bestesi yaptı.",
+    "Apansız Uyanırsan (beste), Benzemez Kimse Sana (güfte) en meşhur yapıtlarıdır.",
+    "İlk şiir ve öyküleri 1937'de Varlık dergisinde çıktı.",
+    "Daha sonra Seçilmiş Hikâyeler, Yenilik ve Hisar dergilerinde yayımlamayı sürdürdü.",
+    "Deneme ve eleştirilerini de başta Ulus, Cumhuriyet, Vatan, Tan ve Güneş olmak üzere birçok gazetede yayımladı.",
+    "İran edebiyatına duyduğu özel ilgi, ona 1971'de İran'ın Büyük Şükran Madalyası 'nı kazandırdı.",
+    "Üsküdarlı Meşhurlar Ansiklopedisi: Rüştü Şardağ (ss."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/R%C3%BC%C5%9Ft%C3%BC_%C5%9Earda%C4%9F?oldid=35795453",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:00:11Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Rüştü Şardağ](https://tr.wikipedia.org/wiki/R%C3%BC%C5%9Ft%C3%BC_%C5%9Earda%C4%9F?oldid=35795453) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Rüştü Şardağ",
+    "oldid": 35795453,
+    "revision_timestamp": "2025-08-09T07:44:30Z",
+    "permalink": "https://tr.wikipedia.org/wiki/R%C3%BC%C5%9Ft%C3%BC_%C5%9Earda%C4%9F?oldid=35795453",
+    "redirected_from": "Rüştü Şardağ",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Rüştü Şardağ",
+        "oldid": 35795453,
+        "permalink": "https://tr.wikipedia.org/wiki/R%C3%BC%C5%9Ft%C3%BC_%C5%9Earda%C4%9F?oldid=35795453"
+      }
+    ],
+    "record_id": "rustu-sardag"
+  }
+}

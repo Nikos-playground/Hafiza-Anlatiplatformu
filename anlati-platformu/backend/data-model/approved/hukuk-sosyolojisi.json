@@ -1,0 +1,52 @@
+{
+  "id": "hukuk-sosyolojisi",
+  "type": "E5_Event",
+  "title": "Hukuk sosyolojisi",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "bilim",
+  "core_sentence": "Hukuk sosyolojisi, sosyoloji boyutuyla hukuk eksenli araştırmalar yapan bir bilim dalıdır.",
+  "detail_sentences": [
+    "Hukuk sosyolojisi, sosyoloji boyutuyla hukuk eksenli araştırmalar yapan bir bilim dalıdır.",
+    "Hukuk çok boyutlu bir olgu, bir kurumdur.",
+    "Hukukun bir norm düzeni olarak olumlu hukuk niteliğinde uygulama boyutu, sağtöresel değer içermesi bakımından felsefi boyutu, toplumsal bir olgu olması bakımından da sosyolojik boyutu vardır.",
+    "Birincisi hukuk bilimini, ikincisi hukuk felsefesini, üçüncüsü hukuk sosyolojisini ilgilendirmektedir.",
+    "Hukuk sosyolojisi yeni ilkeler yaratmaz, yaratılan ilkelerin gelişimine katkıda bulunur onları düzenler.",
+    "Hukuk bilimiyle etkileşim, işbirliği ve yardımlaşma halindedir.",
+    "Bunun nedenini ise sosyologların, kurumsal gerçekliği ön planda tutmalarıdır.",
+    "Hukuk sosyolojisi açısından değerlendirildiğinde hukuk, basit bir yürürlük problemi olarak ele alınamamaktadır.",
+    "Bir hukuk normunun usulüne uygun çıkartılmış olması onu kendiliğinden etkin hale getirmemektedir.",
+    "Hukukun etkinliğinin öne çıkartılması, hukukun varlığının gözlem yoluyla ve fiili bir ilişki olarak “sonradan” saptanması anlamına gelmekteyken hukuku bir yürürlük problemi çerçevesinde ele alan yaklaşımlar açısından hukuk, ortaya çıktığı andan itibaren var kabul edilmektedir.",
+    "Mahkemelerin ya da yargılamanın hukuk sosyolojisi yaklaşımı açısından hukukun saptanması söz konusu olduğunda özel bir yeri olduğu ilk anda dikkatleri çekmektedir.",
+    "Yargılama, soyut normatif düzenlemenin olgusal olarak görünür olduğu yer; ideal bir tasarım olan hukuksal düzenlemenin gerçek dünyadaki yansıması özelliğini taşımaktadır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Hukuk_sosyolojisi?oldid=32644322",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:25:43Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Hukuk sosyolojisi](https://tr.wikipedia.org/wiki/Hukuk_sosyolojisi?oldid=32644322) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Hukuk sosyolojisi",
+    "oldid": 32644322,
+    "revision_timestamp": "2024-05-01T10:37:35Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Hukuk_sosyolojisi?oldid=32644322",
+    "redirected_from": "Hukuk sosyolojisi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Hukuk sosyolojisi",
+        "oldid": 32644322,
+        "permalink": "https://tr.wikipedia.org/wiki/Hukuk_sosyolojisi?oldid=32644322"
+      }
+    ],
+    "record_id": "hukuk-sosyolojisi"
+  }
+}

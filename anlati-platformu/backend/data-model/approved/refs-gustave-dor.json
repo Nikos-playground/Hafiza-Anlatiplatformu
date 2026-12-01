@@ -1,0 +1,50 @@
+{
+  "record_id": "gustave-dor",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "bilim-tarihi",
+      "title": "Bilim tarihi",
+      "score": 0.99,
+      "reason": "Ortak kavram: oluşan"
+    },
+    {
+      "id": "kafka-1915",
+      "title": "Kafka: Dönüşüm",
+      "score": 0.96,
+      "reason": "Ortak kavram: yaşındayken"
+    },
+    {
+      "id": "mevlana-celaleddin-i-rumi",
+      "title": "Mevlânâ Celâleddîn-i Rûmî",
+      "score": 0.92,
+      "reason": "Ortak kavram: ngilizce"
+    },
+    {
+      "id": "kaiser-wilhelm-antropoloji-enstitusu",
+      "title": "Kaiser Wilhelm Antropoloji Enstitüsü",
+      "score": 0.91,
+      "reason": "Ortak kavram: üzerinde"
+    },
+    {
+      "id": "friedrich-engels",
+      "title": "Friedrich Engels",
+      "score": 0.83,
+      "reason": "Ortak kavram: etti"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "komunist-1848",
+      "title": "Komünist Manifesto",
+      "score": 0.76,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "shakespeare-1590",
+      "title": "Shakespeare ve İngiliz tiyatrosu",
+      "score": 0.74,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

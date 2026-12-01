@@ -1,0 +1,50 @@
+{
+  "record_id": "troya-2",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "troya",
+      "title": "Troya",
+      "score": 0.99,
+      "reason": "Ortak kavram: zaman"
+    },
+    {
+      "id": "yorumsal-arkeoloji",
+      "title": "Yorumsal arkeoloji",
+      "score": 0.99,
+      "reason": "Ortak kavram: zaman"
+    },
+    {
+      "id": "halley-1705",
+      "title": "Halley'in kuyruklu yıldız öngörüsü (1705)",
+      "score": 0.99,
+      "reason": "Ortak kavram: yaklaşık"
+    },
+    {
+      "id": "pamukkale-arkeoloji-muzesi",
+      "title": "Pamukkale Arkeoloji Müzesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: arkeolojik"
+    },
+    {
+      "id": "dinozor",
+      "title": "Dinozor",
+      "score": 0.99,
+      "reason": "Ortak kavram: yaklaşık"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "troya-tarihi-milli-parki",
+      "title": "Troya Tarihî Millî Parkı",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "omer",
+      "title": "Ömer",
+      "score": 0.94,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

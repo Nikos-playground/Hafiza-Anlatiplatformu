@@ -1,0 +1,50 @@
+{
+  "record_id": "bedir-muharebesi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "ali",
+      "title": "Ali",
+      "score": 0.99,
+      "reason": "Ortak kavram: slam"
+    },
+    {
+      "id": "i-muaviye",
+      "title": "I. Muâviye",
+      "score": 0.99,
+      "reason": "Ortak kavram: slam"
+    },
+    {
+      "id": "cuma-namazi",
+      "title": "Cuma namazı",
+      "score": 0.99,
+      "reason": "Ortak kavram: slam"
+    },
+    {
+      "id": "hicret-ms622",
+      "title": "Hicret: Medine'ye göç",
+      "score": 0.99,
+      "reason": "Ortak kavram: slam"
+    },
+    {
+      "id": "huseyin",
+      "title": "Hüseyin",
+      "score": 0.99,
+      "reason": "Ortak kavram: slam"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "muhammed-2",
+      "title": "Muhammed",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "issos-muharebesi",
+      "title": "İssos Muharebesi",
+      "score": 0.95,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

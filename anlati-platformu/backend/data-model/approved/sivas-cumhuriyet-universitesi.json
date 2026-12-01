@@ -1,0 +1,69 @@
+{
+  "id": "sivas-cumhuriyet-universitesi",
+  "type": "E5_Event",
+  "title": "Sivas Cumhuriyet Üniversitesi",
+  "time_span": {
+    "begin": "1788",
+    "end": "2026"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "bilim",
+  "core_sentence": "Sivas Cumhuriyet Üniversitesi (eski ismiyle Cumhuriyet Üniversitesi), Cumhuriyet'in kuruluşunun 50. yılı anısına, 9 Şubat 1974 tarihinde 1788 Sayılı Kanunla Sivas'ta 11.000 dönüm arazi üzerinde kurulmuş bir devlet üniversitesidir.",
+  "detail_sentences": [
+    "Sivas Cumhuriyet Üniversitesi (eski ismiyle Cumhuriyet Üniversitesi), Cumhuriyet'in kuruluşunun 50. yılı anısına, 9 Şubat 1974 tarihinde 1788 Sayılı Kanunla Sivas'ta 11.000 dönüm arazi üzerinde kurulmuş bir devlet üniversitesidir.",
+    "1974 yılında tıp fakültesi ile eğitime başlamıştır.",
+    "Görevdeki rektörü Prof. Dr. Ahmet Şengönül'dür.",
+    "Yerleşke, Sivas merkezinden 5 km uzaklıktadır.",
+    "Yerleşkeye ulaşım belediye otobüsleriyle sağlanmaktadır.",
+    "Yerleşkenin içerisinde kütüphane, kafe, restoran, yurt, market, aile sağlığı merkezi, mediko birimi, spor salonu gibi kurum ve işletmeler de vardır.",
+    "2026 yılı itibarıyla kayıtlı 39.078 öğrencisi vardır.",
+    "Türkiye'nin 50. yılı münasebetiyle 1974 yılında kurulan fakültede teorik ve pratik dersler verilir.",
+    "Öğrenciler ilk 3 dönem teorik, sonraki 3 dönem ise Cumhuriyet Üniversitesi Eğitim ve Araştırma Hastanesi'nde pratik dersler alırlar.",
+    "Çoğu tıp fakültesi gibi \"Komite Sistemi\" uygulanır.",
+    "Geçme ortalaması o dönem için 60'tır.",
+    "Döneme göre farklı sayıda ders kurulu sınavları uygulanır.",
+    "Sene sonu ortalaması 60'ın altında olan öğrenciler yeni döneme geçemezler.",
+    "Cerrahi tıp bilimleri Ana bilim dalları Anesteziyoloji ve reanimasyon Beyin ve Sinir Cerrahisi Çocuk Cerrahisi Genel Cerrahi.",
+    "İktisadi ve İdari Bilimler Fakültesi.",
+    "Finans ve Bankacılık Çalışma Ekonomisi ve Endüstri İlişkileri Ekonometri İktisat İşletme Siyaset Bilimi ve Kamu Yönetimi Maliye Uluslararası Ticaret ve Lojistik Yönetim Bilişim Sistemleri Mimarlık, Güzel Sanatlar ve Tasarım Fakültesi.",
+    "Mimarlık Grafik Sanatlar Şehir ve Bölge Planlama Mühendislik Fakültesi.",
+    "Bilgisayar Mühendisliği Endüstri Mühendisliği Elektrik-Elektronik Mühendisliği Geomatik Mühendisliği Gıda Mühendisliği Harita Mühendisliği İnşaat Mühendisliği Makine Mühendisliği Nanoteknoloji Mühendisliği Kimya Mühendisliği Jeoloji Mühendisliği Eğitim Fakültesi.",
+    "İlköğretim Matematik Öğretmenliği Sosyal Bilgiler Öğretmenliği Okul Öncesi Öğretmenliği Türkçe Öğretmenliği Rehberlik ve Psikolojik Danışmanlık Sınıf Öğretmenliği Fen Bilgisi Öğretmenliği İngilizce Öğretmenliği Fen Fakültesi.",
+    "Biyoloji Biyokimya Fizik Kimya Matematik Moleküler Biyoloji ve Genetik İstatistik ve Bilgisayar Bilimleri Edebiyat Fakültesi.",
+    "Felsefe Psikoloji Sosyal Hizmet Sosyoloji Sanat Tarihi Tarih Alman Dili ve Edebiyatı Fransız Dili ve Edebiyatı İngiliz Dili ve Edebiyatı İngilizce, Fransızca Mütercim ve Tercümanlık Türk Dili ve Edebiyatı Çağdaş Türk Lehçeleri ve Edebiyatları Türk Halkbilimi İlahiyat Fakültesi.",
+    "Turizm İşletmeciliği Gastronomi ve Mutfak Sanatları Teknik Eğitim Fakültesi.",
+    "Makine Eğitimi Elektronik-Bilgisayar Eğitimi Sağlık Bilimleri Fakültesi.",
+    "Beslenme ve Diyetetik Ebelik Hemşirelik Fizyoterapi ve Rehabilitasyon Sağlık Yönetimi İletişim Fakültesi.",
+    "Gazetecilik Halkla İlişkiler ve Tanıtım Radyo, Televizyon ve Sinema Yeni Medya ve İletişim Teknoloji Fakültesi.",
+    "Eğitim Bilimleri Enstitüsü Fen Bilimler Enstitüsü Sağlık Bilimler Enstitüsü Sosyal Bilimler Enstitüsü Meslek Yüksekokulları.",
+    "Cumhuriyet Sosyal Bilimler MYO Divriği Nuri Demirağ MYO Gemerek MYO Gürün MYO Hafik Kamer Örnek MYO İmranlı MYO Kangal MYO Koyulhisar MYO Sağlık Hizmetleri MYO Sivas Teknik Bilimler MYO Suşehri Timur Karabal MYO Şarkışla Aşık Veysel MYO Yabancı Diller Yüksekokulu (Yabancı Diller Yüksekokulu ana yerleşkenin içerisinde yer almaktadır.) Yıldızeli MYO Zara Ahmet Çuhadaroğlu MYO Zara Veysel Dursun Uygulamalı Bilimler Yüksekokulu Konservatuvarlar.",
+    "Türk Müziği Devlet Konservatuvarı Öğrenci toplulukları.",
+    "Genç Tıbbiyeliler Bilim ve Kültür Kulübü Atatürkçü Düşünce Kulübü(ADK) Fotoğraf Amatörleri Topluluğu(CÜFAT) Halk Dansları Topluluğu Kafkas Halkları Akademik Araştırmaları Topluluğu(CÜKAF) Kızılay Kulübü Tiyatro Topluluğu(CÜTOT) Toplum Gönüllüleri topluluğu(CÜTOG) Türk Dünyası Araştırmaları Topluluğu Cumhuriyet Üniversitesi Öğrenci Derneği(CÜDER) Cumhuriyet Üniversitesi Tercümanlık Kulübü (CÜTER) Dış ilişkileri."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Sivas_Cumhuriyet_%C3%9Cniversitesi?oldid=37822251",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:48:11Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Sivas Cumhuriyet Üniversitesi](https://tr.wikipedia.org/wiki/Sivas_Cumhuriyet_%C3%9Cniversitesi?oldid=37822251) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Sivas Cumhuriyet Üniversitesi",
+    "oldid": 37822251,
+    "revision_timestamp": "2026-08-23T22:23:29Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Sivas_Cumhuriyet_%C3%9Cniversitesi?oldid=37822251",
+    "redirected_from": "Sivas Cumhuriyet Üniversitesi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Sivas Cumhuriyet Üniversitesi",
+        "oldid": 37822251,
+        "permalink": "https://tr.wikipedia.org/wiki/Sivas_Cumhuriyet_%C3%9Cniversitesi?oldid=37822251"
+      }
+    ],
+    "record_id": "sivas-cumhuriyet-universitesi"
+  }
+}

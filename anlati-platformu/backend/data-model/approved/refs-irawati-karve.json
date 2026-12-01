@@ -1,0 +1,50 @@
+{
+  "record_id": "irawati-karve",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "sophie-freud",
+      "title": "Sophie Freud",
+      "score": 0.99,
+      "reason": "Ortak kavram: babası"
+    },
+    {
+      "id": "ampirik-sosyoloji",
+      "title": "Ampirik sosyoloji",
+      "score": 0.99,
+      "reason": "Ortak kavram: daki"
+    },
+    {
+      "id": "nermin-erdentug",
+      "title": "Nermin Erdentuğ",
+      "score": 0.99,
+      "reason": "Ortak kavram: nden"
+    },
+    {
+      "id": "muzaffer-senyurek",
+      "title": "Muzaffer Şenyürek",
+      "score": 0.99,
+      "reason": "Ortak kavram: üniversitesi"
+    },
+    {
+      "id": "londra-ekonomi-okulu",
+      "title": "Londra Ekonomi Okulu",
+      "score": 0.99,
+      "reason": "Ortak kavram: dan"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "sosyal-grup",
+      "title": "Sosyal grup",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "sophie-piccard",
+      "title": "Sophie Piccard",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

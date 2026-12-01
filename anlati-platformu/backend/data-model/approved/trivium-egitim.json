@@ -1,0 +1,67 @@
+{
+  "id": "trivium-egitim",
+  "type": "E5_Event",
+  "title": "Trivium (eğitim)",
+  "time_span": {
+    "begin": "1942",
+    "end": "2002"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "mantik",
+  "core_sentence": "Trivium, yedi özgür sanatın alt bölümüdür ve gramer, mantık ve retorikten oluşur.",
+  "detail_sentences": [
+    "Trivium, yedi özgür sanatın alt bölümüdür ve gramer, mantık ve retorikten oluşur.",
+    "Trivium, Martianus Capella'nın De nuptiis Philologiae et Mercurii (\"Filoloji ve Merkür'ün Evliliği Üzerine\") adlı eserinde üstü kapalı bir şekilde yer alır, ancak bu terim daha önceki quadrivium'un taklidi olarak ortaya atıldığı Karolenj Rönesansına kadar kullanılmamıştır.",
+    "Platon'un diyaloglarında açıklandığı üzere, gramer, mantık ve retorik klasik bir eğitimin temel unsurlarıdır.",
+    "Bu üç ders Orta Çağ boyunca trivium kelimesiyle ifade edilmiştir, ancak bu üç dersin ilk olarak öğrenilmesi geleneği Antik Yunan'da kurulmuştur.",
+    "Çağdaş uygulamalar, bazı İngiliz ve Amerikan üniversitelerinde (bazıları Klasik eğitim hareketinin bir parçasıdır) ve Birleşik Krallık'taki bağımsız Oundle Okulu'nda bulunanlar da dahil olmak üzere çeşitli biçimler almıştır.",
+    "Etimolojik olarak Latince trivium kelimesi \"üç yolun birleştiği yer\" anlamına gelir (tri + via), dolayısıyla trivium'un konuları; aritmetik (soyut kavramlar olarak sayılar), geometri (mekandaki sayılar), müzik (zamandaki sayılar) ve astronomiden (mekan ve zamandaki sayılar) oluşan Orta Çağ liberal sanatlar eğitiminin üst bölümü olan quadrivium'un temelini oluşturur.",
+    "Eğitimsel olarak, trivium ve quadrivium öğrenciye klasik antik çağın yedi özgür sanatını aktarırdı. , sağdaki öğrencilerine Latince gramer öğretiyor.",
+    "Gramer öğrenciye dilin mekaniğini öğretir.",
+    "Bu, öğrencinin beş duyu tarafından algılanan nesneleri ve bilgileri tanımlayarak \"terimlere ulaştığı\" adımdır.",
+    "Dolayısıyla, Özdeşlik Yasası: bir ağaç ağaçtır, kedi değil.",
+    "Mantık (aynı zamanda diyalektik), düşüncenin ve analizin \"mekaniği\", sağlam argümanlar oluşturma ve yanlış argümanları ve ifadeleri belirleme ve böylece çelişkileri sistematik olarak ortadan kaldırma ve böylelikle güvenilebilecek olgusal bilgi üretme sürecidir.",
+    "Retorik, dinleyiciyi ve okuyucuyu eğitmek ve ikna etmek için dilin uygulanmasıdır.",
+    "Artık anlaşılan (mantık) ve dışarıya bilgelik (retorik) olarak aktarılan bilgidir (gramer).",
+    "Aristoteles, Retoriği \"her şeyde ikna üretme yeteneğine sahip olanı algılama gücü\" olarak tanımlamıştır.",
+    "Rahibe Miriam Joseph, The Trivium: The Liberal Arts of Logic, Grammar, and Retoric (2002) kitabında triviumu şöyle tanımlar: Gramer, düşünceyi ifade etmek için semboller icat etme ve bunları bir araya getirme sanatıdır; mantık, düşünme sanatıdır; retorik ise düşünceyi bir zihinden diğerine iletme, dili duruma uyarlama sanatıdır. . . .",
+    "Gramer, sembolize edildiği haliyle şeyle ilgilenir.",
+    "Mantık, bilindiği haliyle şeyle ilgilenir.",
+    "Retorik, iletildiği haliyle şeyle ilgilenir.",
+    "John Ayto, Dictionary of Word Origins'de (1990) trivium (gramer, mantık ve retorik) eğitiminin quadrivium (aritmetik, geometri, müzik ve astronomi) eğitimi için gerekli hazırlık olduğunu yazmıştır.",
+    "Orta Çağ öğrencisi için trivium, yedi liberal sanatın kazanılmasının müfredat başlangıcıydı; bu nedenle, temel lisans eğitimiydi.",
+    "Trivial kelimesi, daha basit olan trivium ile daha zor olan quadrivium arasındaki zıtlıktan doğmuştur.",
+    "The Classical Trivium: The Place of Thomas Nashe in the Learning of His Time. (McLuhan's 1942 doctoral dissertation.) Gingko Press.",
+    "Michell, John, Rachel Holley, Earl Fontainelle, Adina Arvatu, Andrew Aberdein, Octavia Wynne, and Gregory Beabout.",
+    "Trivium 21c: Preparing Young People for the Future with Lessons from the Past.",
+    "Essay presented at Oxford University.",
+    "The Culture of Classicism: Ancient Greece and Rome in American Intellectual Life, 1780–1910.",
+    "Baltimore: Johns Hopkins University Press."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Trivium_%28e%C4%9Fitim%29?oldid=36708213",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:26:58Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Trivium (eğitim)](https://tr.wikipedia.org/wiki/Trivium_%28e%C4%9Fitim%29?oldid=36708213) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Trivium (eğitim)",
+    "oldid": 36708213,
+    "revision_timestamp": "2026-01-25T16:40:27Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Trivium_%28e%C4%9Fitim%29?oldid=36708213",
+    "redirected_from": "Trivium (eğitim)",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Trivium (eğitim)",
+        "oldid": 36708213,
+        "permalink": "https://tr.wikipedia.org/wiki/Trivium_%28e%C4%9Fitim%29?oldid=36708213"
+      }
+    ],
+    "record_id": "trivium-egitim"
+  }
+}

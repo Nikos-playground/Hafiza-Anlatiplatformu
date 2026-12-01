@@ -1,0 +1,52 @@
+{
+  "id": "kucuk-burjuvazi",
+  "type": "E5_Event",
+  "title": "Küçük burjuvazi",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "Fransa",
+  "discipline": "sosyoloji",
+  "core_sentence": "Küçük burjuvazi ya da kentsoylu (Fransızca: petite bourgeoisie) yarı özerk köylüler ve küçük ölçekli tüccarlardan oluşan bir sosyal sınıfı ifade eden Fransızca bir terimdir.",
+  "detail_sentences": [
+    "Küçük burjuvazi ya da kentsoylu (Fransızca: petite bourgeoisie) yarı özerk köylüler ve küçük ölçekli tüccarlardan oluşan bir sosyal sınıfı ifade eden Fransızca bir terimdir.",
+    "Bu şekilde adlandırmanın nedeni, istikrar dönemlerindeki politik-ekonomik ideolojik duruşlarının gerçek \"haute bourgeoisie\"yi (yüksek burjuvaziyi veya üst sınıfı) yansıtmasıdır.",
+    "Düzenli zamanlarda küçük burjuvalar kendilerini burjuva ahlakı, davranışları ve yaşam tarzını arzuladıkları ve taklit etmeye çalıştıkları burjuvalarla özdeşleştirmeye çalışırlar.",
+    "Marksist terminolojide \"Burjuva ahlakını alan\" anlamında küçük düşürücü olarak da kullanılmaktadır.",
+    "Fransa'daki devrimci döneme kadar uzanan bu terim, daha erken olmasa da, politik-ekonomiktir ve tarihsel materyalizme işaret eder.",
+    "Başlangıçta 18. ve 19. yüzyıl başlarında Batı Avrupa'da orta sınıfın bir alt tabakasını ifade ediyordu.",
+    "19. yüzyılın ortalarında Alman iktisatçı Karl Marx ve diğer Marksist teorisyenler, burjuvazinin küçük esnaf ve serbest meslek sahibi zanaatkârlardan oluşan sosyo-ekonomik tabakasını akademik olarak tanımlamak için \"küçük burjuvazi\" terimini kullandılar.",
+    "Marx, kalkınma sürecinde küçük burjuva katmanının tarihsel olarak kaybedici bir rol oynadığını belirtmiştir.",
+    "Küçük burjuvazi hayatta kalmak için tamamen kendi emek gücünün satışına güvenir, fakat diğer toplumsal sınıflar olan proletarya ve lümpen proletaryadan farklı olarak, bu sınıfların gücünü de satın alabildiği için bu katmanlardan ayrılır.",
+    "Aynı zamanda büyük üretim araçlarına sahip olmadığı için de burjuva sınıfına dahil edilmez.",
+    "Marx, ünlü yapıtı Komünist Manifesto'da bu durumu incelemiş ve küçük burjuva sınıfının, diğer iki sınıf arasında gidip gelen bir yapı olduğunu yazmıştır; Bu durum, Sovyetler Birliği'nde resmi bir öğreti olarak aktarılmıştır.",
+    "Sovyet edebiyatının ünlü yazarlarından Maksim Gorki'nin \"Küçük Burjuva İdeolojisinin Eleştirisi\" isimli kitabı bu konudaki önemli kaynaklardan biridir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/K%C3%BC%C3%A7%C3%BCk_burjuvazi?oldid=35967027",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:41:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Küçük burjuvazi](https://tr.wikipedia.org/wiki/K%C3%BC%C3%A7%C3%BCk_burjuvazi?oldid=35967027) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Küçük burjuvazi",
+    "oldid": 35967027,
+    "revision_timestamp": "2025-09-03T13:28:58Z",
+    "permalink": "https://tr.wikipedia.org/wiki/K%C3%BC%C3%A7%C3%BCk_burjuvazi?oldid=35967027",
+    "redirected_from": "Küçük burjuvazi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Küçük burjuvazi",
+        "oldid": 35967027,
+        "permalink": "https://tr.wikipedia.org/wiki/K%C3%BC%C3%A7%C3%BCk_burjuvazi?oldid=35967027"
+      }
+    ],
+    "record_id": "kucuk-burjuvazi"
+  }
+}

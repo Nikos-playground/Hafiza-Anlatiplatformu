@@ -1,0 +1,64 @@
+{
+  "id": "bilisim",
+  "type": "E5_Event",
+  "title": "Bilişim",
+  "time_span": {
+    "begin": "2000",
+    "end": "2000"
+  },
+  "actors": [],
+  "place": "Çin",
+  "discipline": "bilim",
+  "core_sentence": "Bilişim, bilişim bilimi ya da bilgisayar bilimi, bilgi ve hesaplamanın kuramsal temellerini ve bunların bilgisayar sistemlerinde uygulanabilmeleri sağlayan pratik teknikleri araştıran bir yapısal bilim dalıdır.",
+  "detail_sentences": [
+    "Bilişim, bilişim bilimi ya da bilgisayar bilimi, bilgi ve hesaplamanın kuramsal temellerini ve bunların bilgisayar sistemlerinde uygulanabilmeleri sağlayan pratik teknikleri araştıran bir yapısal bilim dalıdır.",
+    "Matematiğe benzer şekilde Bilişim Bilimi bilginin, özellikle elektronik makineler aracılığıyla, düzenli ve ussal biçimde işlenmesi bilimidir.",
+    "Bunun yanı sıra bilişim bilimi bilgi işlemlerinde uygulanabilen (soyut) matematiksel yapıları da inceler.",
+    "Bilişim kelimesi bilmek fiilinin bir türevi olan bilişmek fiilinden türetilmiş bir kelimedir ve ilk kez Aydın Köksal tarafından kullanılmıştır.",
+    "Bilişim kelimesinin karşılığı olan , ve bunlardan türetilmiş olan Türkçe enformatik kelimeleri, ve gibi alanları kapsar.",
+    "İskandinav ülkelerinde bilişim biliminin karşılığı olarak datalogi terimi kullanılmaktadır.",
+    "Bir mühendislik alanı olarak bilişim, verileri aktarabilen, depolayabilen ve algoritmalar yardımıyla verileri işleyebilen matematiksel makineler tasarlar.",
+    "Bir \"yardımcı bilim\" olarak düşünüldüğünde bilişim diğer bilimlerdeki olguları soyutlaştırır ve algoritmalar yardımıyla işler.",
+    "Veri işleme ve bununla ilgili iş alanları için genel bir kavram olarak İngilizce \"information technology\" (IT) yerine Türkçede bilişim teknolojisi (BT) kavramı kullanılmaktadır.",
+    "Bilişim çağdaş yaşamın her alanında kendine yer edinmiş durumdadır. İnternetin yoğun kullanımı bu gelişmeyi güçlendirmiştir. Bilgisayarların dünya çapında ağlaşması firmaların iletişiminde, lojistikte, medyada, ev yaşamında ve daha birçok başka alanda devrim niteliğinde değişimler yaratmıştır.",
+    "Bilişim, fark edilmese de çamaşır makinesi, fotoğraf makinesi, müzik sistemleri gibi pek çok aygıttaki gömülü sistemler vasıtasıyla günlük yaşamın bir parçası haline gelmiştir.",
+    "Bu sistemlerin tasarımı ve geliştirilmesi de bilişim biliminin araştırma alanına girer.",
+    "Bilişim Dünya'da hızla gelişmeye devam eden önemli bir teknolojidir.",
+    "Böylelikle bilişim özellikle gerçek süreçlerin simülasyonunu mümkün kılar.",
+    "Bilişim bilimi genel olarak her tür mekanik hesap ve bilgi işlevleri inceleyen bir bilimdir.",
+    "Bilgisayar bilimi, diğer dillerde kullanılan \"computer science\" ya da \"Informatik\" (Bilişim) sözcüklerin manasına daha yakındır ve bilim olarak, mühendislikten genelde daha soyut konuları inceler.",
+    "Bilişim bilimi hesaplama, bilgi verme ve yazılım ve donanım üzerindeki işlemler üzerine çalışmaktadır.",
+    "Bilişimciler ya da bilgisayar bilimcileri bilgi oluşturan, tanımlayan ve dönüştüren algoritmik süreçler icat edip, kompleks sistemleri tasarlamak ve modellemek için uygun soyutlamalar formüle ederler.",
+    "Bilgisayarlar büyük veri yığınlarını kısa sürede yönetebilir, depolayabilir, paylaşabilir ya da işleyebilirler.",
+    "Bilgisayar sistemlerinin sağladığı fayda algoritmik işlemleri büyük veri yığınlarına yüksek bir hızda uygulayabilmeleridir.",
+    "İnsan zekâsı buna karşılık bilişsel algılama (örneğin eksik bilgi ile karar alabilme, şekil, yüz vb. tanıma) bakımından bilgisayarlara göre çok daha üstündür.",
+    "Bu araştırma alanlarının bazılarında önemli sonuçlar elde edilmiş olsa da henüz insan zekâsının tam bir simulasyonundan söz etmeye imkân yoktur.",
+    "Bunu sağlayabilmek için karmaşık donanım ve yazılım sistemleri gereklidir.",
+    "Bilgisayar bilimine bazen bilgisayar mühendisliği denilir ki, bunlar aynı değildir.",
+    "Algoritmalar, formül yapıları, bilgisayar dilleri, yazılım ve bilgisayar donanımları bu konulardan belli başlı olanlarıdır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Bili%C5%9Fim?oldid=38334295",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Bilişim](https://tr.wikipedia.org/wiki/Bili%C5%9Fim?oldid=38334295) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Bilişim",
+    "oldid": 38334295,
+    "revision_timestamp": "2026-10-26T12:37:20Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Bili%C5%9Fim?oldid=38334295",
+    "redirected_from": "Bilişim",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Bilişim",
+        "oldid": 38334295,
+        "permalink": "https://tr.wikipedia.org/wiki/Bili%C5%9Fim?oldid=38334295"
+      }
+    ]
+  }
+}

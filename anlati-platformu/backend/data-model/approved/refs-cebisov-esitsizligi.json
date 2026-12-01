@@ -1,0 +1,25 @@
+{
+  "record_id": "cebisov-esitsizligi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "ibn-vasil",
+      "title": "İbn Vâsıl",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kemaleddin-bin-yunus",
+      "title": "Kemaleddin bin Yunus",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ramon-llull",
+      "title": "Ramon Llull",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

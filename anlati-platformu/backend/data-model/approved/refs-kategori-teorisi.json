@@ -1,0 +1,50 @@
+{
+  "record_id": "kategori-teorisi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "zermelo-fraenkel-kume-teorisi",
+      "title": "Zermelo-Fraenkel küme teorisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: kuramı"
+    },
+    {
+      "id": "kumeler-teorisi",
+      "title": "Kümeler teorisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: matematik"
+    },
+    {
+      "id": "oyun-teorisi",
+      "title": "Oyun teorisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: kuramı"
+    },
+    {
+      "id": "sicim-teorisi",
+      "title": "Sicim teorisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: teorisi"
+    },
+    {
+      "id": "matematiksel-mantik",
+      "title": "Matematiksel mantık",
+      "score": 0.99,
+      "reason": "Ortak kavram: ilgilenen"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "endustri-ekonomi",
+      "title": "Endüstri (ekonomi)",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ekonomi-bilim-dali",
+      "title": "Ekonomi (bilim dalı)",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

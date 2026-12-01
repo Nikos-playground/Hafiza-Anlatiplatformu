@@ -1,0 +1,52 @@
+{
+  "id": "mary-shelley",
+  "type": "E5_Event",
+  "title": "Mary Shelley",
+  "time_span": {
+    "begin": "1797",
+    "end": "1851"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "edebiyat",
+  "core_sentence": "Mary Wollstonecraft Godwin Shelley (30 Ağustos 1797 - 1 Şubat 1851), yazdığı romanlarla ünlü İngiliz yazardır.",
+  "detail_sentences": [
+    "Mary Wollstonecraft Godwin Shelley (30 Ağustos 1797 - 1 Şubat 1851), yazdığı romanlarla ünlü İngiliz yazardır.",
+    "Babası William Godwin, radikal siyasal görüşleriyle tanınan bir yazar, annesi Mary Wollstonecraft ise dönemin etkili bir kadın hakları savunucusuydu.",
+    "Annesi doğumu sırasında ölünce, babası tarafından büyütüldü.",
+    "Babasından ve arkadaş çevresinden etkilenerek edebiyat ve felsefeye ilgi duydu.",
+    "Çocukluğunun büyük bölümünü kitap okuyarak, hikâyeler yazarak geçiren Mary 1814'te, dönemin en gözde romantik şairlerinden Percy Bysshe Shelley'e âşık oldu.",
+    "Percy Shelley'in evli olması nedeniyle İsviçre'ye kaçmak zorunda kaldıklarında Mary henüz 17 yaşındaydı.",
+    "Babası William Godwin bu ilişkiye karşı çıktı.",
+    "İki sevgili, Percy'nin eşinin 1816'da ölümünden sonra Londra'ya dönüp evlendiler.",
+    "1816 yazında yarı uyanık olarak gördüğü bir kabus sayesinde aklına gelen Frankenstein düşüncesini romana çevirdi ve kitap, Frankenstein ya da Modern Prometheus adıyla 1818 başlarında yayımlandı.",
+    "Romanın doğuşunda, İngiltere'deki sanayi devriminin, Locke ve Hobbes gibi düşünürlerin etkisini de görmek mümkündür.",
+    "1822 yılında eşini bir tekne kazasında kaybeden Mary, Londra'ya döndü ve 1851 yılında ölünceye kadar profesyonel yazarlık yaptı.",
+    "Daha çok Frankenstein kitabıyla anılan Mary Shelley ayrıca, Lodore, Falkner (1837),kendi hayatından izler taşıdığı ileri sürülen Mathilda' yı ve Perkin Warbeck ve insanlığın yavaş yavaş yok oluşunu inceleyen ve 1826'da yayımlanan apokaliptik bir roman olan The Last Manin de yazarıdır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Mary_Shelley?oldid=37978232",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:31:19Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Mary Shelley](https://tr.wikipedia.org/wiki/Mary_Shelley?oldid=37978232) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Mary Shelley",
+    "oldid": 37978232,
+    "revision_timestamp": "2026-09-16T18:30:39Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Mary_Shelley?oldid=37978232",
+    "redirected_from": "Mary Shelley",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Mary Shelley",
+        "oldid": 37978232,
+        "permalink": "https://tr.wikipedia.org/wiki/Mary_Shelley?oldid=37978232"
+      }
+    ],
+    "record_id": "mary-shelley"
+  }
+}

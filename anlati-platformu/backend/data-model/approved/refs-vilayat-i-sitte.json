@@ -1,0 +1,43 @@
+{
+  "record_id": "vilayat-i-sitte",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "milli-turk-talebe-birligi-1916",
+      "title": "Millî Türk Talebe Birliği (1916)",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "troya",
+      "title": "Troya",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "troya-2",
+      "title": "Troya",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "turkiye-milli-futbol-takimi",
+      "title": "Türkiye millî futbol takımı",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "turkiye-sosyal-tarih-arastirma-vakfi",
+      "title": "Türkiye Sosyal Tarih Araştırma Vakfı",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "turkiye-yugoslavya-iliskileri",
+      "title": "Türkiye-Yugoslavya ilişkileri",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

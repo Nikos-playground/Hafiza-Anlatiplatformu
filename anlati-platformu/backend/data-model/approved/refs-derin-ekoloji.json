@@ -1,0 +1,49 @@
+{
+  "record_id": "derin-ekoloji",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "antisosyal-kisilik-bozuklugu",
+      "title": "Antisosyal kişilik bozukluğu",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "aromantizm",
+      "title": "Aromantizm",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "aseksuellik",
+      "title": "Aseksüellik",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ayrimcilik",
+      "title": "Ayrımcılık",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "beklenen-yasam-suresi",
+      "title": "Beklenen yaşam süresi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "burjuva-milliyetciligi",
+      "title": "Burjuva milliyetçiliği",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "charles-manson",
+      "title": "Charles Manson",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

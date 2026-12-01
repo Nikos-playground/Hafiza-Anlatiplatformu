@@ -1,0 +1,54 @@
+{
+  "id": "nitelik",
+  "type": "E5_Event",
+  "title": "Nitelik",
+  "time_span": {
+    "begin": "1975",
+    "end": "2004"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "mantik",
+  "core_sentence": "Nitelik mantıkta, bir önermenin olumlu ya da olumsuz oluşu anlamındadır.",
+  "detail_sentences": [
+    "Nitelik mantıkta, bir önermenin olumlu ya da olumsuz oluşu anlamındadır.",
+    "Mantıksal yargı, niteliğine göre evetleyici, değilleyici ve sınırlayıcıdır.",
+    "Felsefede, Aristoteles'ten beri, düşüncenin temel kategorlerinden biri kabul edilmiştir.",
+    "Gerçekliğin niceliğe indirgenemeyen yanı anlamına gelir.",
+    "Demokritos, ardından Skolastikler ve Locke ile Leibniz zorunlu olarak var olan birincil nitelikleri, zorunlu olarak var olmayan ikincil niteliklerden ayırmışlardır.",
+    "Birincil nitelikler şeylerden ayrılmayan, onlara doğrudan bağlı nitelikler; ikincil nitelikler ise, birincillerden türeyen niteliklerdir.",
+    "Bir şeyin niteliği, o şeyin özelliklerine indirgenemez.",
+    "Nitelik her zaman, bir şeyi kendisi yapan temel özelliği dile getirir.",
+    "Nesnelerin, görüngülerin (fenomen) ve süreçlerin hepsine özgü nitelikler vardır.",
+    "Niteliksiz şeyler var olmadığından, niteliğin mutlak karakterli olduğu söylenebilir.",
+    "Öte yandan, nitelik şeylerin değişmez yanlarını dile getirmediği için göreli (İng.",
+    "Nesnelerin çeşitli bağıntılarında ve farklılaşma ya da gelişme evrelerinde farklı nitelikler göstermeleri de, niteliğin göreli karakterini gösterir.",
+    "Bedia Akarsu, TDK Felsefe Terimleri Sözlüğü, 1975.",
+    "Afşar Timuçin, Felsefe Sözlüğü, 2004."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Nitelik?oldid=35092994",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:29:59Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Nitelik](https://tr.wikipedia.org/wiki/Nitelik?oldid=35092994) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Nitelik",
+    "oldid": 35092994,
+    "revision_timestamp": "2025-03-09T14:01:25Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Nitelik?oldid=35092994",
+    "redirected_from": "Nitelik",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Nitelik",
+        "oldid": 35092994,
+        "permalink": "https://tr.wikipedia.org/wiki/Nitelik?oldid=35092994"
+      }
+    ],
+    "record_id": "nitelik"
+  }
+}

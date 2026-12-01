@@ -1,0 +1,50 @@
+{
+  "record_id": "ampirik-sosyoloji",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "kamu-sosyolojisi",
+      "title": "Kamu sosyolojisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: yalnızca"
+    },
+    {
+      "id": "sosyolojinin-onculeri",
+      "title": "Sosyolojinin öncüleri",
+      "score": 0.99,
+      "reason": "Ortak kavram: sosyal"
+    },
+    {
+      "id": "dorothy-e-smith",
+      "title": "Dorothy E. Smith",
+      "score": 0.99,
+      "reason": "Ortak kavram: daki"
+    },
+    {
+      "id": "sanat-sosyolojisi",
+      "title": "Sanat sosyolojisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: sosyal"
+    },
+    {
+      "id": "irawati-karve",
+      "title": "Irawati Karve",
+      "score": 0.99,
+      "reason": "Ortak kavram: daki"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "kita-felsefesi",
+      "title": "Kıta felsefesi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "evrim",
+      "title": "Evrim",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "rebis",
+  "type": "E5_Event",
+  "title": "Rebis",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "felsefe",
+  "core_sentence": "Rebis – simyacıların Felsefe Taşı'dır.",
+  "detail_sentences": [
+    "Rebis – simyacıların Felsefe Taşı'dır.",
+    "Birlik arayışını, zıtlıkların birleşimini, aydınlanmayı ve orta yolu bulmayı sembolize eder.",
+    "Rebis – Güneş'in ve Ay'ın, dişinin ve erkeğin, kükürtün ve cıvanın, ruhun ve bedenin bütünlüğüdür.",
+    "İki zıtlığın birleşerek oluşturduğu bütünlük Hermafroditizm'in oluşum prensiplerinde yatmaktadır.",
+    "Rebis – ilkel mükemmeliyetin taşıyıcısı, dişi ve erkeğin güç birliğidir.",
+    "İkili doğaya sahip olmasına rağmen, tek, bütün bir kişilik oluşturmaktadır.",
+    "Ve alışılmış cinsel niteliklerinden ziyade entelektüel hareketlilik özellikleri baskındır.",
+    "Dünya kültürünü oluşturan gelmiş geçmiş tüm halklar ilk tanrılarını cinssiz veya çift cinsli olarak görmüşlerdir.",
+    "Pers mitolojisinin en büyük örneği zaman tanrısı çift cinsiyetli Zurvan'dır.",
+    "Grekler'de, cins özelliği bakımından nötr olan Chaos ve Erebus var.",
+    "Çin mitolojisindeki çoğu tanrı androjen yani Hermafrodit'tir.",
+    "Hinduizm'deki Şiva, yarı kadın yarı erkek olarak betimlenip, tek bir kişiliği temsil eder.",
+    "Zıtlıkların birleşim prensipleri, Yin ve Yang'da ve kendi külünden doğan Anka Kuşu'nda görebilmekteyiz.",
+    "Simyacılar tarih boyunca, insanları evrensel bütünlüğe geri döndürmek için, mükemmel Rebis yaratmak için uğraşmışlardır.",
+    "Simyacılıkta, Merkür gezegeni gibi önemli bir rol oynar.",
+    "Bilinmeyeni açığa çıkarma gibi özellikleri vardır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Rebis?oldid=36600246",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T21:12:23Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Rebis](https://tr.wikipedia.org/wiki/Rebis?oldid=36600246) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Rebis",
+    "oldid": 36600246,
+    "revision_timestamp": "2026-01-03T14:30:30Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Rebis?oldid=36600246",
+    "redirected_from": "Rebis",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Rebis",
+        "oldid": 36600246,
+        "permalink": "https://tr.wikipedia.org/wiki/Rebis?oldid=36600246"
+      }
+    ],
+    "record_id": "rebis"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "record_id": "uc-filozof",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "grup-periyodik-tablo",
+      "title": "Grup (periyodik tablo)",
+      "score": 0.99,
+      "reason": "Ortak kavram: tablo"
+    },
+    {
+      "id": "periyodik-tablo-tarihi",
+      "title": "Periyodik tablo tarihi",
+      "score": 0.99,
+      "reason": "Ortak kavram: tarihi"
+    },
+    {
+      "id": "friedrich-engels",
+      "title": "Friedrich Engels",
+      "score": 0.92,
+      "reason": "Ortak kavram: rol"
+    },
+    {
+      "id": "komunist-1848",
+      "title": "Komünist Manifesto",
+      "score": 0.87,
+      "reason": "Ortak kavram: biri"
+    },
+    {
+      "id": "perennial-felsefe",
+      "title": "Perennial felsefe",
+      "score": 0.78,
+      "reason": "Ortak kavram: tarihi"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "pamukkale-arkeoloji-muzesi",
+      "title": "Pamukkale Arkeoloji Müzesi",
+      "score": 0.72,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ismail-pasa",
+      "title": "İsmail Paşa",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

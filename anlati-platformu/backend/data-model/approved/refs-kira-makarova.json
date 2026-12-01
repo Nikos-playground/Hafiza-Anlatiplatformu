@@ -1,0 +1,50 @@
+{
+  "record_id": "kira-makarova",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "sovyetler-birligi-ulusal-ekonomi-yuksek-sovyeti",
+      "title": "Sovyetler Birliği Ulusal Ekonomi Yüksek Sovyeti",
+      "score": 0.99,
+      "reason": "Ortak kavram: sovyet"
+    },
+    {
+      "id": "jennifer-doudna",
+      "title": "Jennifer Doudna",
+      "score": 0.99,
+      "reason": "Ortak kavram: aldı"
+    },
+    {
+      "id": "sovyetler-birligi",
+      "title": "Sovyetler Birliği",
+      "score": 0.99,
+      "reason": "Ortak kavram: aldı"
+    },
+    {
+      "id": "insan-biyolojisi",
+      "title": "İnsan biyolojisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: bilgi"
+    },
+    {
+      "id": "bilim-crispr-2012",
+      "title": "CRISPR-Cas9: Gen Düzenleme",
+      "score": 0.99,
+      "reason": "Ortak kavram: sistemi"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "francisco-mojica",
+      "title": "Francisco Mojica",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "amerika-birlesik-devletleri",
+      "title": "Amerika Birleşik Devletleri",
+      "score": 0.97,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "paganizm",
+  "type": "E5_Event",
+  "title": "Paganizm",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "din",
+  "core_sentence": "Paganizm, kökenleri dünyanın kadim doğa dinlerine uzanan spiritüel bir yaşam tarzıdır.",
+  "detail_sentences": [
+    "Paganizm, kökenleri dünyanın kadim doğa dinlerine uzanan spiritüel bir yaşam tarzıdır.",
+    "Temelde kökleri Avrupa'nın eski inanç biçimi ve bu dinlerinin genel adıdır.",
+    "Bu dinlere mensup kişilere ise pagan denir.",
+    "20. yüzyıldan itibaren paganizm terimi (ya da neopaganizm), İbrahimî dinler öncesi eski pagan dinlerinin canlandırılmasıyla yeniden gündeme gelmiştir.",
+    "Pagan terimi çok geniş kapsamlı olduğundan ve tanımları muğlak olduğundan çoğu kez bu başlık altında incelenebilecek bir din tanımlanırken politeizm, şamanizm, animizm, panteizm ve panenteizm gibi daha belirli isimler tercih edilir.",
+    "Sözcük, Latince paganus yani kırsal sözcüğünden türemiştir.",
+    "Özellikle köylü erken dönemlerden beri Hristiyanlık, kırsal kesimlerden ziyade şehirlerde yayılmıştı.",
+    "Böylece kısa bir süre içinde Hristiyan olmayan kişi ile köylü neredeyse eş anlamlı hâle geldi ve modern anlamına yakın olarak kullanılan pagan terimi ortaya çıktı.",
+    "Pagan sözcüğünün kullanımı birçok Batı dilinde çok eski zamanlardan beri var olsa da, paganizm sözcüğünün kullanımı henüz yenidir.",
+    "Örneğin İngilizcede pagan sözcüğüne 14. yüzyılda rastlanırken, paganizm sözcüğüne 17. yüzyıldan önce rastlanmamıştır.",
+    "Isaac Bonewits tarafından yapılmış pagan tasnifi: Paleo-Paganizm: \"Neopaganizm\" teriminin karşıtı olan bir retronim, diğer kültürler tarafından müdahaleye maruz kalmamış pagan kültürlerini tanımlamakta kullanılmaktadır.",
+    "Bu terim Hinduizm, Şinto, göç öncesi Cermen paganizmi, Kelt politeizmi, Yunan ve Roma dinleri.",
+    "Mezo-Paganizm: Monoteistik, düalistik veya teistik olmayan dünya görüşleri, inanç veya öğretilerden etkilenmiş olsa da dinî uygulamalar açısından bağımsızlığını korumuş pagan kültürlerini tanımlar.",
+    "Buna Amerikan yerlileri, Avustralya Aborijinleri, Farmasonluk, Teosofi ve Sihizm vb. dâhildir.",
+    "Neopaganizm: Modern insanlar tarafından çoğunlukla doğa ile (insanlık ve yaşam arasında) yeniden sıkı bir bağ kurmak temelinden yola çıkan, doğal, Hristiyanlık öncesi veya diğer doğa temelli ruhani öğreti ve inançların yeniden canlandırılmaya çalışılması.",
+    "Bu tanıma Slavianstvo, Neo-Druidizm ve Vika dâhildir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Paganizm?oldid=37244088",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:15:57Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Paganizm](https://tr.wikipedia.org/wiki/Paganizm?oldid=37244088) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Paganizm",
+    "oldid": 37244088,
+    "revision_timestamp": "2026-05-31T12:21:38Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Paganizm?oldid=37244088",
+    "redirected_from": "Paganizm",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Paganizm",
+        "oldid": 37244088,
+        "permalink": "https://tr.wikipedia.org/wiki/Paganizm?oldid=37244088"
+      }
+    ],
+    "record_id": "paganizm"
+  }
+}

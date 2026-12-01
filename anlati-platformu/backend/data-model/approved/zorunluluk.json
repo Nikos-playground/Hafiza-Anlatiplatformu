@@ -1,0 +1,52 @@
+{
+  "id": "zorunluluk",
+  "type": "E5_Event",
+  "title": "Zorunluluk",
+  "time_span": {
+    "begin": "1960",
+    "end": "1960"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "mantik",
+  "core_sentence": "Başka türlü olamayan, olumsal olmayan ya da olmaması olanaklı olmayan durum; olduğundan başka türlü olamayacak olma durumunu dillendiren, olduğundan başka türlü olmanın mantıksal bakımdan olanaksızlığını dile getiren felsefi ulam.",
+  "detail_sentences": [
+    "Başka türlü olamayan, olumsal olmayan ya da olmaması olanaklı olmayan durum; olduğundan başka türlü olamayacak olma durumunu dillendiren, olduğundan başka türlü olmanın mantıksal bakımdan olanaksızlığını dile getiren felsefi ulam.",
+    "Öte yandan, mantık diliyle söylendiğinde, bir önerme yanlışlanamıyor ise zorunlu demektir.",
+    "Bu tür önermeler yanlışlığı düşünülemez, değillemesi de çelişik olan, bu nedenle de doğrulukları zorunlu olan önermelerdir.",
+    "Şeylerin gerçekte olmadığı ama olabileceği birçok olanaklı durum tasarlanabilir.",
+    "Eğer bir önerme tasarlanan olanaklı durumların hepsi için doğru ise o önermeye bütün olanaklı dünyalarda doğru ya da zorunlu önerme denir.",
+    "Böyle bir önermenin belli koşulları yerine getirmesi gerekmektedir.",
+    "Öncelikle sözü edilen önerme sözdizim kurallarına öyle uymalıdır ki o önermenin yanlış olduğunun söylenmesi biçimsel olarak çelişik olsun.",
+    "Öte yandan bu türden bir önerme belli anlambilgisel koşulları da sağlamalıdır; yani bütün olanaklı dünyalarda bu önerme doğru, bu önermenin değili ise yanlış olmalıdır.",
+    "Bu anlambilgisel koşullar öncelikle Leibniz'ce önerilmiş, Wittgenstein ile Carnap'ça gözden geçirilmiş, 1960'lardaysa Kripke, Hintikka(), Lewis gibi düşünürler tarafından olanaklı dünyalar kuramı olarak geliştirilmiştir.",
+    "Sözü edilen zorunluluk ilkesini dünyaya uyguladığımızda ise olayların belli bir nedensellik içinde ilerlediği ve olayların olduklarından başka türlü olamayacağı anlamı çıkar.",
+    "Olaylar zamanda nedensel bir sıralılık ile varolmaktadır ve de bunun önüne geçilemez yollu belirlenimci düşünce evrenin önceden düzenlendiği, belirlendiği tasarımına dayanmaktadır.",
+    "Böyle bir düşünce ise kuşkusuz özgür istenç, özgür seçim gibi konularda apaçık sorunlar doğurmaktadır ve bunları kabul etmemektedir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Zorunluluk?oldid=35853000",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:27:57Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Zorunluluk](https://tr.wikipedia.org/wiki/Zorunluluk?oldid=35853000) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Zorunluluk",
+    "oldid": 35853000,
+    "revision_timestamp": "2025-08-17T20:58:04Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Zorunluluk?oldid=35853000",
+    "redirected_from": "Zorunluluk",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Zorunluluk",
+        "oldid": 35853000,
+        "permalink": "https://tr.wikipedia.org/wiki/Zorunluluk?oldid=35853000"
+      }
+    ],
+    "record_id": "zorunluluk"
+  }
+}

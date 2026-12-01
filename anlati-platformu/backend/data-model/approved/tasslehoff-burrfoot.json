@@ -1,0 +1,52 @@
+{
+  "id": "tasslehoff-burrfoot",
+  "type": "E5_Event",
+  "title": "Tasslehoff Burrfoot",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "edebiyat",
+  "core_sentence": "Tasslehoff Burrfoot, Ejderha Mızrağı Destanı serisinin ana karakterlerindendir.",
+  "detail_sentences": [
+    "Tasslehoff Burrfoot, Ejderha Mızrağı Destanı serisinin ana karakterlerindendir.",
+    "Irkı kender olan Burrfoot, Kenderyurdu'nda doğmuştur.",
+    "Doğası itibarı ile sürekli gezmeyi, yeni yerler keşfetmeyi istemektedir.",
+    "Etrafına saçılmış keseleri ve yürüdükçe hareket eden tepe saçı ile dikkat çeker.",
+    "Mızrak Savaşları'ndan önce yolu Solace'a düşmüş ve burada Tanis Yarımelf ve Flint Fireforge ile karşılaşmış; Flint'in ondan kurtulma çabalarına rağmen bir daha da yanlarından ayrılmamıştır.",
+    "Daha sonra Flint ile aralarında güçlü bir dostluk oluşmuştur.",
+    "Paladine, namıdiğer Fizban ile de yakın dostluğu bulunmaktadır.",
+    "Mızrak savaşlarında ve daha sonraki birçok macerada önemli rol oynamıştır.",
+    "Meraklılığı ve korkusuzluğu sayesinde birçok kişinin göremeyeceği şeyleri görmüş, yapamayacağı şeyleri yapmıştır.",
+    "Mesela Afet'in bizzat kendisine şahit olmuştur; cehenneme gitmiş, Karanlık Kraliçe Takhisis ile yüzleşmiştir.",
+    "Tasslehoff Burrfoot ölümlü düzlemde Paladine ve Reorx ile yakın arkadaşlık kurmuş bir kenderdi.",
+    "Kaos'un kendisine karşı verilen mücadelede savaşan Burrfoot, Kaos'un kendisini tarafından ezilerek öldürülmüştür."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Tasslehoff_Burrfoot?oldid=35799946",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:59:02Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Tasslehoff Burrfoot](https://tr.wikipedia.org/wiki/Tasslehoff_Burrfoot?oldid=35799946) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Tasslehoff Burrfoot",
+    "oldid": 35799946,
+    "revision_timestamp": "2025-08-09T09:48:19Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Tasslehoff_Burrfoot?oldid=35799946",
+    "redirected_from": "Tasslehoff Burrfoot",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Tasslehoff Burrfoot",
+        "oldid": 35799946,
+        "permalink": "https://tr.wikipedia.org/wiki/Tasslehoff_Burrfoot?oldid=35799946"
+      }
+    ],
+    "record_id": "tasslehoff-burrfoot"
+  }
+}

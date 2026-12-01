@@ -1,0 +1,19 @@
+{
+  "record_id": "a-priori-ve-a-posteriori",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "aksiyoloji",
+      "title": "Aksiyoloji",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "venn-semasi",
+      "title": "Venn şeması",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

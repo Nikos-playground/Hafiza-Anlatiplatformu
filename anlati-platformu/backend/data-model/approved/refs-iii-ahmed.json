@@ -1,0 +1,50 @@
+{
+  "record_id": "iii-ahmed",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "nevsehirli-damad-ibrahim-pasa",
+      "title": "Nevşehirli Dâmad İbrahim Paşa",
+      "score": 0.99,
+      "reason": "Ortak kavram: ali"
+    },
+    {
+      "id": "kanuni-1520",
+      "title": "Kanuni Sultan Süleyman dönemi",
+      "score": 0.99,
+      "reason": "Ortak kavram: osmanlı"
+    },
+    {
+      "id": "lale-1718",
+      "title": "Lale Devri",
+      "score": 0.99,
+      "reason": "Ortak kavram: osmanlı"
+    },
+    {
+      "id": "ii-mehmed",
+      "title": "II. Mehmed",
+      "score": 0.99,
+      "reason": "Ortak kavram: ali"
+    },
+    {
+      "id": "tanzimat-edebiyati",
+      "title": "Tanzimat edebiyatı",
+      "score": 0.99,
+      "reason": "Ortak kavram: çıkmış"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "mustafa-resid-pasa",
+      "title": "Mustafa Reşid Paşa",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "1515-1577-osmanli-ispanya-savasi",
+      "title": "1515-1577 Osmanlı-İspanya Savaşı",
+      "score": 0.93,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

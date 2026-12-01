@@ -1,0 +1,50 @@
+{
+  "record_id": "libya-daki-yahudilerin-tarihi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "birlesik-arap-emirlikleri-ndeki-yahudilerin-tarihi",
+      "title": "Birleşik Arap Emirlikleri'ndeki Yahudilerin tarihi",
+      "score": 0.99,
+      "reason": "Ortak kavram: tarihi"
+    },
+    {
+      "id": "islam-hakimiyeti-altindaki-yahudilerin-tarihi",
+      "title": "İslam hâkimiyeti altındaki Yahudilerin tarihi",
+      "score": 0.99,
+      "reason": "Ortak kavram: tarihi"
+    },
+    {
+      "id": "latin-amerika-daki-yahudilerin-tarihi",
+      "title": "Latin Amerika'daki Yahudilerin tarihi",
+      "score": 0.99,
+      "reason": "Ortak kavram: varlığı"
+    },
+    {
+      "id": "turkiye-de-yahudilik",
+      "title": "Türkiye'de Yahudilik",
+      "score": 0.99,
+      "reason": "Ortak kavram: kalan"
+    },
+    {
+      "id": "arap-2010",
+      "title": "Arap Baharı",
+      "score": 0.99,
+      "reason": "Ortak kavram: libya"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "holokost-1941",
+      "title": "Holokost",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ms-79-vezuv-yanardagi-patlamasi",
+      "title": "MS 79 Vezüv Yanardağı patlaması",
+      "score": 0.88,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

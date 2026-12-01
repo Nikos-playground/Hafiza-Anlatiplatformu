@@ -1,0 +1,49 @@
+{
+  "record_id": "etnobotanik",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "ahit-ve-tarih",
+      "title": "Ahit ve tarih",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ahnenerbe",
+      "title": "Ahnenerbe",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ailenin-ozel-mulkiyetin-ve-devletin-kokeni",
+      "title": "Ailenin, Özel Mülkiyetin ve Devletin Kökeni",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "andrew-lang",
+      "title": "Andrew Lang",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "avetik-isahakyan",
+      "title": "Avetik İsahakyan",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "carlos-castaneda",
+      "title": "Carlos Castaneda",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "devletin-kokeni",
+      "title": "Devletin kökeni",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

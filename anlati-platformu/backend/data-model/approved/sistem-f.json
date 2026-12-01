@@ -1,0 +1,53 @@
+{
+  "id": "sistem-f",
+  "type": "E5_Event",
+  "title": "Sistem F",
+  "time_span": {
+    "begin": "1972",
+    "end": "1972"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "mantik",
+  "core_sentence": "System F (ayrıca polimorfik lambda hesabı veya ikinci dereceden lambda hesabı), lambda hesaplamalarına dayanan bir biçimsel sistemdir.",
+  "detail_sentences": [
+    "System F (ayrıca polimorfik lambda hesabı veya ikinci dereceden lambda hesabı), lambda hesaplamalarına dayanan bir biçimsel sistemdir.",
+    "Birçok işlevsel programlama dilinin temelini oluşturur ve özellikle programlama dil teorisi alanında önemli bir rol oynar.",
+    "Jean-Yves Girard ve Jean-Jacques Levy tarafından 1972 yılında oluşturulmuştur.",
+    "System F, çok biçimlilikle tanınır ve bu, onu daha ifadeli ve güçlü bir dil yapar.",
+    "Basit lambda hesaplamasını genel nicelik (polimorfizm) ile genişletir ve polimorfik işlevler oluşturmanıza ve soyut veri tipleriyle çalışmanıza olanak tanır.",
+    "System F'nin önemli özellikleri şunlardır: Polimorfizm: System F, hem parametrik hem de ad-hoc polimorfizme destek sağlar.",
+    "Bu, farklı tiplerle çalışan işlevler ve veri yapıları oluşturmanıza ve kodu soyutlama ve yeniden kullanma olanağı sağlar.",
+    "Tip Sistemi: System F'nin güçlü bir tip sistemi vardır ve tipler açıkça belirtilmiştir.",
+    "Bu, değişkenlerin ve işlevlerin tip güvenli bir şekilde kullanılmasını sağlar.",
+    "Lambda Hesaplama Temeli: System F, hesaplamanın ifade edilmesi için kullanılan lambda hesaplamalarına dayanır.",
+    "Lambda hesaplamaları işlevleri tanımlamak için lambda operatörünü içerir.",
+    "İfade Yetisi: Bu sistem, herhangi bir hesaplamayı ifade edebilen Turing tamamlanmış bir sistemdir.",
+    "System F, genellikle programlama dil araştırmalarında teorik bir temel olarak kullanılır ve fikirleri, özellikle Haskell gibi işlevsel programlama dillerinin tasarımını etkilemiştir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Sistem_F?oldid=33571123",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:15:10Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Sistem F](https://tr.wikipedia.org/wiki/Sistem_F?oldid=33571123) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Sistem F",
+    "oldid": 33571123,
+    "revision_timestamp": "2024-07-28T01:17:40Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Sistem_F?oldid=33571123",
+    "redirected_from": "Sistem F",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Sistem F",
+        "oldid": 33571123,
+        "permalink": "https://tr.wikipedia.org/wiki/Sistem_F?oldid=33571123"
+      }
+    ],
+    "record_id": "sistem-f"
+  }
+}

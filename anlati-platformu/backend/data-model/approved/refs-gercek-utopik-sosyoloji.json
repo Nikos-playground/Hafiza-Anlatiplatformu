@@ -1,0 +1,50 @@
+{
+  "record_id": "gercek-utopik-sosyoloji",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "uygulamali-sosyoloji",
+      "title": "Uygulamalı sosyoloji",
+      "score": 0.99,
+      "reason": "Ortak kavram: sosyal"
+    },
+    {
+      "id": "sosyoloji-tarihi",
+      "title": "Sosyoloji tarihi",
+      "score": 0.99,
+      "reason": "Ortak kavram: sosyal"
+    },
+    {
+      "id": "sosyoloji",
+      "title": "Sosyoloji",
+      "score": 0.99,
+      "reason": "Ortak kavram: sosyal"
+    },
+    {
+      "id": "bilim-tarihi",
+      "title": "Bilim tarihi",
+      "score": 0.99,
+      "reason": "Ortak kavram: gerçek"
+    },
+    {
+      "id": "fasizm-ekonomisi",
+      "title": "Faşizm ekonomisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: sosyal"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "sayilar-teorisi",
+      "title": "Sayılar teorisi",
+      "score": 0.98,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kulturel-antropoloji",
+      "title": "Kültürel antropoloji",
+      "score": 0.94,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "record_id": "kamu-sosyolojisi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "ampirik-sosyoloji",
+      "title": "Ampirik sosyoloji",
+      "score": 0.99,
+      "reason": "Ortak kavram: yalnızca"
+    },
+    {
+      "id": "uygulamali-sosyoloji",
+      "title": "Uygulamalı sosyoloji",
+      "score": 0.99,
+      "reason": "Ortak kavram: politik"
+    },
+    {
+      "id": "askeri-sosyoloji",
+      "title": "Askerî sosyoloji",
+      "score": 0.99,
+      "reason": "Ortak kavram: bulunan"
+    },
+    {
+      "id": "tibbi-antropoloji",
+      "title": "Tıbbi antropoloji",
+      "score": 0.99,
+      "reason": "Ortak kavram: ele"
+    },
+    {
+      "id": "sanat-sosyolojisi",
+      "title": "Sanat sosyolojisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: ele"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "felsefe-sosyolojisi",
+      "title": "Felsefe sosyolojisi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "jim-holt-filozof",
+      "title": "Jim Holt (filozof)",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

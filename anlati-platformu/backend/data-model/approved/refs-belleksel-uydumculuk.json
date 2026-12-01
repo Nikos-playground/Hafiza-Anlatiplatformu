@@ -1,0 +1,49 @@
+{
+  "record_id": "belleksel-uydumculuk",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "acil-telefon-numarasi",
+      "title": "Acil telefon numarası",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "algi-yonetimi",
+      "title": "Algı yönetimi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "antisosyal-kisilik-bozuklugu",
+      "title": "Antisosyal kişilik bozukluğu",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "aromantizm",
+      "title": "Aromantizm",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "aseksuellik",
+      "title": "Aseksüellik",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ayrimcilik",
+      "title": "Ayrımcılık",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "baskin-azinlik",
+      "title": "Baskın azınlık",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

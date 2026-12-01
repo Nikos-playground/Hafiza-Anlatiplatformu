@@ -1,0 +1,31 @@
+{
+  "record_id": "roman",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "canzoniere",
+      "title": "Canzoniere",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "gilles-de-rais",
+      "title": "Gilles de Rais",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "in-medias-res",
+      "title": "In medias res",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "mevlid",
+      "title": "Mevlid",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

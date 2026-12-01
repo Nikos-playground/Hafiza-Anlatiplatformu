@@ -1,0 +1,50 @@
+{
+  "record_id": "gorsel-siir",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "dilci-felsefe",
+      "title": "Dilci felsefe",
+      "score": 0.99,
+      "reason": "Ortak kavram: dil"
+    },
+    {
+      "id": "siir",
+      "title": "Şiir",
+      "score": 0.99,
+      "reason": "Ortak kavram: dilin"
+    },
+    {
+      "id": "niceleme-mantik",
+      "title": "Niceleme (mantık)",
+      "score": 0.99,
+      "reason": "Ortak kavram: örneğin"
+    },
+    {
+      "id": "serbest-nazim-ve-toplumcu-siir",
+      "title": "Serbest nazım ve toplumcu şiir",
+      "score": 0.99,
+      "reason": "Ortak kavram: türüdür"
+    },
+    {
+      "id": "matematiksel-mantik",
+      "title": "Matematiksel mantık",
+      "score": 0.98,
+      "reason": "Ortak kavram: gösterir"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "tarih-oncesi",
+      "title": "Tarih öncesi",
+      "score": 0.75,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "saf-kume",
+      "title": "Saf küme",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

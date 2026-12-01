@@ -1,0 +1,25 @@
+{
+  "record_id": "bes-uygar-kabile",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "anarko-ilkelcilik",
+      "title": "Anarko-ilkelcilik",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "g-stanley-hall",
+      "title": "G. Stanley Hall",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kefir",
+      "title": "Kefir",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

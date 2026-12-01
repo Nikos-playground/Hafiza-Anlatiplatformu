@@ -1,0 +1,50 @@
+{
+  "record_id": "bilim-tarihi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "bilim-tarihi-yaziciligi",
+      "title": "Bilim tarihi yazıcılığı",
+      "score": 0.99,
+      "reason": "Ortak kavram: tarihi"
+    },
+    {
+      "id": "oyun-teorisi",
+      "title": "Oyun teorisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: sosyal"
+    },
+    {
+      "id": "heterodoks-ekonomi",
+      "title": "Heterodoks ekonomi",
+      "score": 0.99,
+      "reason": "Ortak kavram: tarihi"
+    },
+    {
+      "id": "formal-bilim",
+      "title": "Formal bilim",
+      "score": 0.99,
+      "reason": "Ortak kavram: gerçek"
+    },
+    {
+      "id": "siyaset-bilimi",
+      "title": "Siyaset bilimi",
+      "score": 0.99,
+      "reason": "Ortak kavram: tarih"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "islam-tarihi",
+      "title": "İslam tarihi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "islami-arastirmalar",
+      "title": "İslami araştırmalar",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

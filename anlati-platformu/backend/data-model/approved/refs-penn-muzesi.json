@@ -1,0 +1,50 @@
+{
+  "record_id": "penn-muzesi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "diyarbakir-arkeoloji-muzesi",
+      "title": "Diyarbakır Arkeoloji Müzesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: birçok"
+    },
+    {
+      "id": "ulusal-arkeoloji-muzesi-tiran",
+      "title": "Ulusal Arkeoloji Müzesi (Tiran)",
+      "score": 0.99,
+      "reason": "Ortak kavram: orta"
+    },
+    {
+      "id": "maya-uygarligi",
+      "title": "Maya uygarlığı",
+      "score": 0.99,
+      "reason": "Ortak kavram: orta"
+    },
+    {
+      "id": "troya-muzesi",
+      "title": "Troya Müzesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: verdi"
+    },
+    {
+      "id": "johannes-gutenberg",
+      "title": "Johannes Gutenberg",
+      "score": 0.99,
+      "reason": "Ortak kavram: den"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "kuzey-kore",
+      "title": "Kuzey Kore",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "populer-bilim",
+      "title": "Popüler bilim",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

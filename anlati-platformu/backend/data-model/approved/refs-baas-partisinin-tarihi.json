@@ -1,0 +1,49 @@
+{
+  "record_id": "baas-partisinin-tarihi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "annales-okulu",
+      "title": "Annales Okulu",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "arnavutluk-demokratik-hukumeti",
+      "title": "Arnavutluk Demokratik Hükûmeti",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "balikesir-hutbesi",
+      "title": "Balıkesir Hutbesi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "buzkiran-kitap",
+      "title": "Buzkıran (kitap)",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "cekya-tarihi",
+      "title": "Çekya tarihi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "cevresel-determinizm",
+      "title": "Çevresel determinizm",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "colonia-dignidad",
+      "title": "Colonia Dignidad",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

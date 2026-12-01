@@ -1,0 +1,50 @@
+{
+  "record_id": "reconquista",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "islam-tarihi",
+      "title": "İslam tarihi",
+      "score": 0.99,
+      "reason": "Ortak kavram: slam"
+    },
+    {
+      "id": "endulus-711",
+      "title": "Endülüs'ün fethi",
+      "score": 0.99,
+      "reason": "Ortak kavram: kesin"
+    },
+    {
+      "id": "osmanli-imparatorlugu",
+      "title": "Osmanlı İmparatorluğu",
+      "score": 0.99,
+      "reason": "Ortak kavram: orta"
+    },
+    {
+      "id": "islam-fetih-636",
+      "title": "Yermük Savaşı",
+      "score": 0.99,
+      "reason": "Ortak kavram: orta"
+    },
+    {
+      "id": "roncevaux-gecidi-muharebesi",
+      "title": "Roncevaux Geçidi Muharebesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: yarımadası"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "arap-kisi",
+      "title": "Arap Kışı",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "issos-muharebesi",
+      "title": "İssos Muharebesi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

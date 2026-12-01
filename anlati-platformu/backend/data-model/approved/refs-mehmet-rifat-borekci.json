@@ -1,0 +1,19 @@
+{
+  "record_id": "mehmet-rifat-borekci",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "hemsinliler",
+      "title": "Hemşinliler",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "servet-akdag",
+      "title": "Servet Akdağ",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

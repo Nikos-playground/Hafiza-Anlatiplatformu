@@ -1,0 +1,46 @@
+{
+  "id": "bicimsel-mantik",
+  "type": "E5_Event",
+  "title": "Biçimsel mantık",
+  "time_span": {
+    "begin": "2000",
+    "end": "2000"
+  },
+  "actors": [],
+  "place": "Dünya",
+  "discipline": "mantik",
+  "core_sentence": "Biçimsel mantık, mantığın geleneksel ya da biçimsel özelliğidir.",
+  "detail_sentences": [
+    "Biçimsel mantık, mantığın geleneksel ya da biçimsel özelliğidir.",
+    "Bir düşüncenin içerik bakımından doğru olup olmadığını değil, biçimsel ya da formel yönden doğru olup olmadığını dikkate alır, bunu önemser.",
+    "Geleneksel mantık olarak da adlandırılır.",
+    "Verili önermelerden başka yeni önermeler çıkarılması, formel mantığın yöntemidir.",
+    "Bu bakımdan da hem ögeler teorisi hem de yöntem teorisi olarak iki bölüme ayrılır.",
+    "İlki kavramları ve mantığın temel ilkelerini, ikincisi ise kanıtlamanın yol ve yöntemlerini araştırır ve ortaya koymaya çalışır.",
+    "Bu yanıyla da düşünce biçimlerinin çözümlemesini içerir denilebilir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Bi%C3%A7imsel_mant%C4%B1k?oldid=38236044",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Biçimsel mantık](https://tr.wikipedia.org/wiki/Bi%C3%A7imsel_mant%C4%B1k?oldid=38236044) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Biçimsel mantık",
+    "oldid": 38236044,
+    "revision_timestamp": "2026-10-13T14:38:37Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Bi%C3%A7imsel_mant%C4%B1k?oldid=38236044",
+    "redirected_from": "Biçimsel mantık",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Biçimsel mantık",
+        "oldid": 38236044,
+        "permalink": "https://tr.wikipedia.org/wiki/Bi%C3%A7imsel_mant%C4%B1k?oldid=38236044"
+      }
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "record_id": "theano-filozof",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "onatas-filozof",
+      "title": "Onatas (filozof)",
+      "score": 0.99,
+      "reason": "Ortak kavram: hayatı"
+    },
+    {
+      "id": "dilci-felsefe",
+      "title": "Dilci felsefe",
+      "score": 0.99,
+      "reason": "Ortak kavram: olduğunu"
+    },
+    {
+      "id": "marksist-ekonomi",
+      "title": "Marksist ekonomi",
+      "score": 0.99,
+      "reason": "Ortak kavram: bazen"
+    },
+    {
+      "id": "iii-fernando",
+      "title": "III. Fernando",
+      "score": 0.99,
+      "reason": "Ortak kavram: ancak"
+    },
+    {
+      "id": "pisagorculuk",
+      "title": "Pisagorculuk",
+      "score": 0.99,
+      "reason": "Ortak kavram: sonraki"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "teknoloji-felsefesi",
+      "title": "Teknoloji felsefesi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "hadis",
+      "title": "Hadis",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

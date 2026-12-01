@@ -1,0 +1,50 @@
+{
+  "record_id": "bilim-akademisi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "turk-tarih-kurumu",
+      "title": "Türk Tarih Kurumu",
+      "score": 0.99,
+      "reason": "Ortak kavram: kanun"
+    },
+    {
+      "id": "canakkale-1915",
+      "title": "Çanakkale Savaşı",
+      "score": 0.99,
+      "reason": "Ortak kavram: stanbul"
+    },
+    {
+      "id": "cumhuriyet-1923",
+      "title": "Türkiye Cumhuriyeti'nin ilanı",
+      "score": 0.99,
+      "reason": "Ortak kavram: kanun"
+    },
+    {
+      "id": "sanayi-ve-teknoloji-bakanligi",
+      "title": "Sanayi ve Teknoloji Bakanlığı",
+      "score": 0.99,
+      "reason": "Ortak kavram: kanun"
+    },
+    {
+      "id": "turkiye-de-arkeoloji",
+      "title": "Türkiye'de arkeoloji",
+      "score": 0.99,
+      "reason": "Ortak kavram: stanbul"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "londra-ekonomi-okulu",
+      "title": "Londra Ekonomi Okulu",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "sovyetler-birligi-ulusal-ekonomi-yuksek-sovyeti",
+      "title": "Sovyetler Birliği Ulusal Ekonomi Yüksek Sovyeti",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

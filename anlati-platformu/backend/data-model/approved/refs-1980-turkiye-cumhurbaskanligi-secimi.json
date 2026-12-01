@@ -1,0 +1,49 @@
+{
+  "record_id": "1980-turkiye-cumhurbaskanligi-secimi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "1950-turkiye-genel-secimleri",
+      "title": "1950 Türkiye genel seçimleri",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "1965-turkiye-genel-secimleri",
+      "title": "1965 Türkiye genel seçimleri",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "1977-turkiye-genel-secimleri",
+      "title": "1977 Türkiye genel seçimleri",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "1991-turkiye-genel-secimleri",
+      "title": "1991 Türkiye genel seçimleri",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "2014-turkiye-cumhurbaskanligi-secimi",
+      "title": "2014 Türkiye cumhurbaşkanlığı seçimi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "adalar-muzesi",
+      "title": "Adalar Müzesi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ahmet-haluk-dursun",
+      "title": "Ahmet Halûk Dursun",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

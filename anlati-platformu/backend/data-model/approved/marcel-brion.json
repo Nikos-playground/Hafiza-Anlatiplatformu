@@ -1,0 +1,57 @@
+{
+  "id": "marcel-brion",
+  "type": "E5_Event",
+  "title": "Marcel Brion",
+  "time_span": {
+    "begin": "1920",
+    "end": "1984"
+  },
+  "actors": [],
+  "place": "Paris",
+  "discipline": "edebiyat",
+  "core_sentence": "23 Ekim 1984, Paris) Fransız deneme yazarı, edebiyat eleştirmeni, romancı ve tarihçidir.",
+  "detail_sentences": [
+    "23 Ekim 1984, Paris) Fransız deneme yazarı, edebiyat eleştirmeni, romancı ve tarihçidir.",
+    "Marcel Brion, bir avukatın oğlu olarak dünyaya geldi ve Aix-en-Provence Fakültesi'nde hukuk eğitimi aldı.",
+    "1920-1924 yılları arasında Marsilya Barosu'nda avukatlık yaptı, ancak kısa süre sonra hukuk alanından uzaklaşarak Avrupa'yı dolaşmaya başladı ve farklı kültürleri yakından tanıma fırsatı buldu.",
+    "Sanat tarihçisi ve usta bir edebiyat eleştirmeni olan Brion, denemelerinde özellikle iki ilgi alanına odaklandı: İtalyan Rönesansı ve Alman romantizmi.",
+    "Giotto (1929), Botticelli (1932), Michelangelo (1939), Leonardo da Vinci (1954) gibi önemli eserlerle Rönesans sanatına katkıda bulunurken; Goethe (1950), Schubert (1960), Fantastik Sanat (1962) ve Romantik Sanat (1963) gibi çalışmalarıyla Alman romantik ruhunu inceledi.",
+    "Ayrıca, Theodoric, Ostrogotların Kralı (1935), Tamerlane (1963) ve Hohenstaufen'li II.",
+    "Frederick (1978) gibi tarihi biyografiler de kaleme aldı.",
+    "Le Monde ve Revue des Deux Mondes için yabancı edebiyat eleştirmeni olarak çalışan Brion, ORTF ve çeşitli dergilere katkıda bulundu.",
+    "Elli yaşına yaklaşırken, edebiyatta yeni bir yön keşfederek roman yazarlığına adım attı.",
+    "Özellikle fantastik anlatılarıyla tanınan Brion, eserlerinde gerçek ile hayali ustalıkla harmanladı.",
+    "Romanları arasında La Folie Céladon (1935), L'Enchanteur (1947), La Ville de sable (1959), Les Miroirs et les Gouffres (1968) ve Bir Ziyaretçinin Günlüğü (1980) gibi yapıtlar bulunur.",
+    "1962'de Académie Française üyeliği için La Force Dükü'nün koltuğuna aday oldu ancak Joseph Kessel'e karşı kaybetti.",
+    "Bununla birlikte, 12 Mart 1964'te Jean-Louis Vaudoyer'in yerine seçilerek Akademi üyesi oldu ve 10 Aralık 1964'te René Huyghe tarafından kabul edildi.",
+    "Asya ve Avrupa'da Hunlar adlı eseriyle Hunları araştırmıştır.",
+    "Brion'a göre Avrupa'daki Avarlar da Hunların bir devamıydı.",
+    "Brion bu eserini yazarken Germen, Bizans, Frank ve Roma kaynaklarından yararlanmıştır.",
+    "Ayrıca Hunlar konusundaki objektifliğiyle de tanınır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Marcel_Brion?oldid=38446804",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T21:11:46Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Marcel Brion](https://tr.wikipedia.org/wiki/Marcel_Brion?oldid=38446804) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Marcel Brion",
+    "oldid": 38446804,
+    "revision_timestamp": "2026-11-03T16:53:50Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Marcel_Brion?oldid=38446804",
+    "redirected_from": "Marcel Brion",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Marcel Brion",
+        "oldid": 38446804,
+        "permalink": "https://tr.wikipedia.org/wiki/Marcel_Brion?oldid=38446804"
+      }
+    ],
+    "record_id": "marcel-brion"
+  }
+}

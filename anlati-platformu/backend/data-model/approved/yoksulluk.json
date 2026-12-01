@@ -1,0 +1,62 @@
+{
+  "id": "yoksulluk",
+  "type": "E5_Event",
+  "title": "Yoksulluk",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "sosyoloji",
+  "core_sentence": "Yoksulluk veya fakirlik, günlük temel ihtiyaçların tamamını veya büyük bir kısmını karşılayacak yeterli gelire sahip olmama durumudur.",
+  "detail_sentences": [
+    "Yoksulluk veya fakirlik, günlük temel ihtiyaçların tamamını veya büyük bir kısmını karşılayacak yeterli gelire sahip olmama durumudur.",
+    "Özellikle yiyecek, içecek, barınma ve giyim gibi temel ihtiyaçlara zor erişmek veya erişememek yoksulluk olarak tanımlanabilmektedir.",
+    "Ancak kimi gelişmiş ülkelerde bu tanımın standartlarında değişiklik görülmektedir.",
+    "Yoksulluk, ülkeden ülkeye veya coğrafyadan coğrafyaya değişik nedenlerle ortaya çıkabilir.",
+    "Başlıca nedenler arasında çevresel nedenler, ekonomik nedenler, siyasi nedenler ve toplumsal nedenler sayılabilmektedir.",
+    "Yoksullaşmanın en bariz belirtilerinden olan çevresel nedenlerin başında, doğal afetler, çölleşme, kuraklık gibi doğal etkenler gelebildiği gibi; aşırı otlatma, ormanların tahrip edilmesi gibi insan tahribatı sonucunda oluşan doğal yıkımlar da yoksulluğa neden olabilmektedir.",
+    "Bunun yanında, yoksulluğa, coğrafik özellikler de neden olabilmektedir.",
+    "Örneğin; enerji üretimine veya tarıma elverişli olmayan bir bölgede yoksulluk görülebilmektedir.",
+    "Kimi zamanlarda, tarımın elverişli olduğu bölgelerde kullanılan yanlış gübreleme, aşırı su israfı, bölgede kıtlığa ve yoksulluğa neden olabilmektedir.",
+    "Zira, suyun ve besinin yetersiz olduğu bölgelerde yoksulluk kaçınılmazdır.",
+    "Yoksulluğun bariz nedenlerinden olan ekonomik nedenler arasında işsizlik en başta yer almaktadır.",
+    "Koşulların yetersizliğinden seçilen kalitesiz yakıtlar, oluşturduğu çevresel sorun gıda israfları, yoksulluğu tetikler.",
+    "Ekonomik yetersizlikler nedeniyle sulamada yapılan su israfları, açtığı tahribat sonucunda yoksulluğu tetiklemektedir.",
+    "Siyasi politikalar, büyük yoksulluklara neden olabilmektedir.",
+    "Özellikle izlenen yanlış politikalar, tarıma ve ağaçlandırmaya yapılan düşük destek, sanayinin çarpıklaşması, kirlilik, yoksulluğu beslemektedir.",
+    "Eğitime verilen desteğin çok az olması, yoksul bir nesil yetişmesine neden olmaktadır.",
+    "Ülke yönetimlerindeki yozlaşmalar ve belirsiz politikalar, Nijerya gibi ülkelerde yaşanan yoksulluğun baş sebepleri arasındadır.",
+    "Yolsuzluklar, yoksulluğun temel nedenlerinden biri olduğu gibi sömürge devletlerinin bir ülkede varlığı, halkın var olduğu kaynakların da sömürülmesine ve insanların bolluk içinde aç yaşamasına neden olmaktadır.",
+    "Aşırı nüfus artışı yaşanan ülkelerde yoksulluğun önemli bir sorun olduğu bilinmektedir.",
+    "Özellikle doğum kontrol konusunda bilinçsiz ve yetersiz bir ülke, aşırı nüfus artışlarına ve çarpık kentleşmeye yol açabilmektedir.",
+    "Beyin göçleri ve tarihteki yönetim biçimleri insanları ve toplulukları yoksul bırakabilmektedir.",
+    "Ayrıca savaşlar, soykırımlar, toplumları uzun süre muhtaç bırakabilmektedir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Yoksulluk?oldid=36720801",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:15:03Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Yoksulluk](https://tr.wikipedia.org/wiki/Yoksulluk?oldid=36720801) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Yoksulluk",
+    "oldid": 36720801,
+    "revision_timestamp": "2026-01-28T12:17:30Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Yoksulluk?oldid=36720801",
+    "redirected_from": "Yoksulluk",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Yoksulluk",
+        "oldid": 36720801,
+        "permalink": "https://tr.wikipedia.org/wiki/Yoksulluk?oldid=36720801"
+      }
+    ],
+    "record_id": "yoksulluk"
+  }
+}

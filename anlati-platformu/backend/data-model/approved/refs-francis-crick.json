@@ -1,0 +1,50 @@
+{
+  "record_id": "francis-crick",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "jennifer-doudna",
+      "title": "Jennifer Doudna",
+      "score": 0.99,
+      "reason": "Ortak kavram: aldı"
+    },
+    {
+      "id": "evrim",
+      "title": "Evrim",
+      "score": 0.99,
+      "reason": "Ortak kavram: yapılan"
+    },
+    {
+      "id": "tractatus-logico-philosophicus",
+      "title": "Tractatus Logico-Philosophicus",
+      "score": 0.99,
+      "reason": "Ortak kavram: cambridge"
+    },
+    {
+      "id": "bilim",
+      "title": "Bilim",
+      "score": 0.99,
+      "reason": "Ortak kavram: crick"
+    },
+    {
+      "id": "dmitri-mendeleyev",
+      "title": "Dmitri Mendeleyev",
+      "score": 0.99,
+      "reason": "Ortak kavram: suyun"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "nermin-erdentug",
+      "title": "Nermin Erdentuğ",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "wac-aw-sierpi-ski",
+      "title": "Wacław Sierpiński",
+      "score": 0.98,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

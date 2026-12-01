@@ -1,0 +1,50 @@
+{
+  "record_id": "semerkant",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "buhara",
+      "title": "Buhara",
+      "score": 0.99,
+      "reason": "Ortak kavram: özbekistan"
+    },
+    {
+      "id": "altin-orda-devleti",
+      "title": "Altın Orda Devleti",
+      "score": 0.99,
+      "reason": "Ortak kavram: altın"
+    },
+    {
+      "id": "kazan-tataristan",
+      "title": "Kazan, Tataristan",
+      "score": 0.99,
+      "reason": "Ortak kavram: başkenti"
+    },
+    {
+      "id": "timur-imparatorlugu",
+      "title": "Timur İmparatorluğu",
+      "score": 0.99,
+      "reason": "Ortak kavram: altın"
+    },
+    {
+      "id": "ninova-muharebesi-mo-612",
+      "title": "Ninova Muharebesi (MÖ 612)",
+      "score": 0.99,
+      "reason": "Ortak kavram: ele"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "iran-tarihi",
+      "title": "İran tarihi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "sovyetler-birligi-ulusal-ekonomi-yuksek-sovyeti",
+      "title": "Sovyetler Birliği Ulusal Ekonomi Yüksek Sovyeti",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

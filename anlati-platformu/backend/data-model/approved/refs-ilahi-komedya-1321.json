@@ -1,0 +1,47 @@
+{
+  "id": "refs-ilahi-komedya-1321",
+  "record_id": "ilahi-komedya-1321",
+  "status": "approved",
+  "created_at": "2026-11-22T21:37:52Z",
+  "Benzer Olaylar": [
+    {
+      "id": "gutenberg-bible-1455",
+      "type": "E5_Event",
+      "title": "Gutenberg Kutsal Kitabı (1455)",
+      "score": 0.5,
+      "reason": "1472'deki ilk basılı nüsha, Gutenberg'in baskı sisteminin edebiyata taşınması."
+    },
+    {
+      "id": "organon-mo4",
+      "type": "E5_Event",
+      "title": "Organon: Aristoteles'in altı kitaplık mantık dizisi",
+      "score": 0.5,
+      "reason": "Dante'nin beslendiği skolastik felsefe ve akıl yürütme geleneği."
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "concept-terza-rima",
+      "type": "E55_Type",
+      "title": "Terza rima",
+      "score": 0.62,
+      "reason": "Şiirin örüldüğü üçlü kafiye düzeni."
+    },
+    {
+      "id": "concept-toskana",
+      "type": "E55_Type",
+      "title": "Toskana lehçesi",
+      "score": 0.62,
+      "reason": "Standart İtalyanca'nın temelini oluşturan dil."
+    },
+    {
+      "id": "concept-alegori",
+      "type": "E55_Type",
+      "title": "Alegori",
+      "score": 0.62,
+      "reason": "Yolculuğun ruhun Tanrı'ya yükselişi olarak okunması."
+    }
+  ],
+  "approved_at": "2026-11-22T21:37:52Z",
+  "approval_note": "Yerel görüntüleme için kullanıcı onayı (2026-11-23)"
+}

@@ -1,0 +1,19 @@
+{
+  "record_id": "baruch-spinoza",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "barok-muzik",
+      "title": "Barok müzik",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "cogito-ergo-sum",
+      "title": "Cogito ergo sum",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

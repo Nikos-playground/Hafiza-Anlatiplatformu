@@ -1,0 +1,49 @@
+{
+  "record_id": "isteksiz-kahraman",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "arzi-kiz-efsanesi",
+      "title": "Arzı Kız Efsanesi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "guvenilmez-anlatici",
+      "title": "Güvenilmez anlatıcı",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kurgu-yazimi",
+      "title": "Kurgu yazımı",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kurgusal-olmayan-roman",
+      "title": "Kurgusal olmayan roman",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "son-soru",
+      "title": "Son Soru",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "super-kahraman-romanlari",
+      "title": "Süper kahraman romanları",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "tefrika",
+      "title": "Tefrika",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

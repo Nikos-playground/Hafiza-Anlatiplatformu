@@ -1,0 +1,50 @@
+{
+  "record_id": "kuzey-kore",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "vietnam-1955",
+      "title": "Vietnam Savaşı",
+      "score": 0.99,
+      "reason": "Ortak kavram: savaş"
+    },
+    {
+      "id": "kore-1950",
+      "title": "Kore Savaşı",
+      "score": 0.99,
+      "reason": "Ortak kavram: savaş"
+    },
+    {
+      "id": "kongre",
+      "title": "Kongre",
+      "score": 0.99,
+      "reason": "Ortak kavram: devlet"
+    },
+    {
+      "id": "turkiye-de-mimarlik",
+      "title": "Türkiye'de mimarlık",
+      "score": 0.99,
+      "reason": "Ortak kavram: lerden"
+    },
+    {
+      "id": "dunya-bellegi-programi",
+      "title": "Dünya Belleği Programı",
+      "score": 0.99,
+      "reason": "Ortak kavram: savaş"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "kadin-haklari",
+      "title": "Kadın hakları",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "japonya",
+      "title": "Japonya",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "metafizik",
+  "type": "E5_Event",
+  "title": "Metafizik",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "mantik",
+  "core_sentence": "Metafizik ya da doğa ötesi , felsefenin bir dalıdır.",
+  "detail_sentences": [
+    "Metafizik ya da doğa ötesi , felsefenin bir dalıdır.",
+    "İlk felsefeciler tarafından, \"fizik bilimlerinin ötesinde olan\" anlamına gelen \"metafizik\" sözcüğü ile felsefeye kazandırılmıştır.",
+    "İncelemeleri varlık, varoluş, evrensel, özellik, ilişki, sebep, uzay, zaman, tanrı, olay gibi kavramlar üzerinedir.",
+    "Metafiziği tanımlamaktaki zorluk Aristoteles'in bu alana ismini verdiği yüzyıldan bu yana bu alanın gösterdiği değişimdir.",
+    "Metafiziğin konusu olmayan konular metafizik içine dahil edilmişlerdir.",
+    "Yüzyıllarca metafiziğin içinde olan Din felsefesi, Mantık felsefesi, Algı felsefesi, Dil felsefesi ve Bilim felsefesi gibi konular kendi alt başlıkları altında incelenmeye başlanmıştır.",
+    "Bir zamanlar metafiziğin konusu içinde yer almış konuların hepsinden söz etmek çok yer tutabilir.",
+    "Temel metafizik sorunları hep metafiziğin konusu olagelmiş konular olarak tanımlamak mümkündür.",
+    "Bu sorunların ortak niteliği ise hepsinin ontolojik (varlıksal) sorunlar olmasıdır.",
+    "Metafizik Mendel'in belirttiğine göre durağanlıktır ve bunun zıddı diyalektik'tir.",
+    "Diyalektik de her şeyin değiştiğini savunan bir felsefi akımdır.",
+    "Hegel'in tanımında metafizik ilkelerini de oluşturmuştur.",
+    "Varlıklar var olan boyutundadır, değiştirilemez.",
+    "Üç varlık vardır, üç boyut vardır ama biz insan oğlu sadece kendi boyutumuz ölçüsünde durabiliriz.",
+    "Başka boyutlara giremeyiz de, başka boyutları göremeyiz de.",
+    "Bu ilkede de varlıkların birbirinden farklı olduğu vurgulanmaktadır.",
+    "Zıt boyutların aynı yapıda boyut değiştirmesi.",
+    "Eski Yunan filozofu Aristoteles Fizik ismi verilen bir seri kitap yazmıştır.",
+    "İlk sürümlerinden birinde Aristoteles'in çalışmaları bazı kitap grupları Fizik 'ten hemen sonra yer almıştır.",
+    "Bu kitaplar felsefi sorgulamanın temel alanı ile ilgilidir ve o dönemde bir ismi yoktur.",
+    "Bu sebeple ilk Aristoteles uzmanları bu kitaplara \"ta meta ta fizika\" yani \"fizik ile ilgili kitaplardan sonra gelen kitaplar\" ismini vermişlerdir.",
+    "Dolayısıyla etimolojik olarak metafizik Aristoteles'in toplu olarak Metafizik adı verilen kitaplarının konusudur.",
+    "Etimolojik anlamda 'metafizik' sadece Aristo'nun Metafizik kitabının çalışma konusu manasına gelmektedir.",
+    "Aristoteles'in bu kitaplarının konusu neydi?"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Metafizik?oldid=35619311",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:20:11Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Metafizik](https://tr.wikipedia.org/wiki/Metafizik?oldid=35619311) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Metafizik",
+    "oldid": 35619311,
+    "revision_timestamp": "2025-07-08T16:23:06Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Metafizik?oldid=35619311",
+    "redirected_from": "Metafizik",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Metafizik",
+        "oldid": 35619311,
+        "permalink": "https://tr.wikipedia.org/wiki/Metafizik?oldid=35619311"
+      }
+    ],
+    "record_id": "metafizik"
+  }
+}

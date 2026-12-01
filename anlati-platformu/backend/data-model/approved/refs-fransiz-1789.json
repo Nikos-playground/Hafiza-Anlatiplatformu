@@ -1,0 +1,35 @@
+{
+  "record_id": "fransiz-1789",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "westphalia-1648",
+      "type": "E5_Event",
+      "title": "Westphalia Barışı: modern devletler",
+      "score": 0.6,
+      "reason": "Egemenlik ve devrim"
+    },
+    {
+      "id": "sanayi-1760",
+      "type": "E5_Event",
+      "title": "Sanayi Devrimi: makine çağı",
+      "score": 0.6,
+      "reason": "Devrim ve sanayi"
+    },
+    {
+      "id": "bagimsizlik-1776",
+      "type": "E5_Event",
+      "title": "Amerikan Bağımsızlık Bildirgesi",
+      "score": 0.6,
+      "reason": "Devrimler"
+    },
+    {
+      "id": "komunist-1848",
+      "type": "E5_Event",
+      "title": "Komünist Manifesto",
+      "score": 0.6,
+      "reason": "Devrim ve ideoloji"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

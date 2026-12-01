@@ -1,0 +1,43 @@
+{
+  "record_id": "jacques-ranciere",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "antonio-negri",
+      "title": "Antonio Negri",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "georges-politzer",
+      "title": "Georges Politzer",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "gilles-deleuze",
+      "title": "Gilles Deleuze",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "jean-paul-sartre",
+      "title": "Jean-Paul Sartre",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "paul-virilio",
+      "title": "Paul Virilio",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "simone-de-beauvoir",
+      "title": "Simone de Beauvoir",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

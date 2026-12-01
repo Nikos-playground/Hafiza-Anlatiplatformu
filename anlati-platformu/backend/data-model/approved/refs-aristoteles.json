@@ -1,0 +1,50 @@
+{
+  "record_id": "aristoteles",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "niceleme-mantik",
+      "title": "Niceleme (mantık)",
+      "score": 0.99,
+      "reason": "Ortak kavram: mantık"
+    },
+    {
+      "id": "klasik-mantik",
+      "title": "Klasik mantık",
+      "score": 0.99,
+      "reason": "Ortak kavram: mantık"
+    },
+    {
+      "id": "hippo-filozof",
+      "title": "Hippo (filozof)",
+      "score": 0.99,
+      "reason": "Ortak kavram: antik"
+    },
+    {
+      "id": "istanbul-fetih-1453",
+      "title": "İstanbul'un Fethi (1453)",
+      "score": 0.99,
+      "reason": "Ortak kavram: modern"
+    },
+    {
+      "id": "organon-mo4",
+      "title": "Organon: Aristoteles'in altı kitaplık mantık dizisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: mantık"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "issos-muharebesi",
+      "title": "İssos Muharebesi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "farabi",
+      "title": "Fârâbî",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

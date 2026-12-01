@@ -1,0 +1,53 @@
+{
+  "id": "kargo-kultu",
+  "type": "E5_Event",
+  "title": "Kargo kültü",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "antropoloji",
+  "core_sentence": "Kargo kültü kolonileşen toplulukların ticari ağları ile temasa geçilince ortaya çıkan, çok çeşitli uygulamaları kapsayan Melanezya binyılcı hareketidir.",
+  "detail_sentences": [
+    "Kargo kültü kolonileşen toplulukların ticari ağları ile temasa geçilince ortaya çıkan, çok çeşitli uygulamaları kapsayan Melanezya binyılcı hareketidir.",
+    "Hareket adını çeşitli seremonik davranışların maddi bolluk getireceği (\"kargo\") inancından almıştır.",
+    "Kargo kültü çoğunlukla krizlerin birleşiminde ortaya çıkar.",
+    "Toplumsal stres altında karizmatik bir figürün liderliğinde bu şekilde bir hareket ortaya çıkabilir.",
+    "Söz konusu lider genellikle geleneksel ahlaka dönüş yapılarak elde edilebileceği düşünülen, geçmişten gelen bir etkiye bağlı olan, gelecekle ilgili bir \"görüye\" (veya \"mit-rüya\") sahip olabilir.",
+    "Bu lider halihazırdaki rejimi, toplumsal hiyerarşi ve ego sınırlarının çöktüğü anlamına gelecek şekilde eski sosyal düzeni ortadan kaldıran bir rejim şeklinde betimleyebilir.",
+    "Kolonileşen gruplarla temas, Melanezya'nın yerli halklarının diğer topluluklar hakkındaki düşüncelerini önemli ölçüde değiştirmiştir.",
+    "Kargo kültü hakkındaki ilk teoriler uygulayıcıların teknoloji, kolonizasyon ve kapitalist reformu anlamakta başarısız olduklarını ileri sürmüştür.",
+    "Bu düşünceye göre kargo kültü, kaynak dağıtımı yapan ticaret ağlarının yanlış anlaşılması ve ticaretin kesilmesinden sonra da söz konusu ürünleri elde etme çabasıdır.",
+    "Ancak pek çok uygulayıcı öncelikle yeni toplumsal ilişkiler oluşturma ve devam ettirmeye yoğunlaşmakta, maddi ilişkiler ikinci planda kalmaktadır.",
+    "20. yüzyılın sonlarında alternatif teoriler ortaya çıkmaya başlamıştır.",
+    "Örneğin Kaplan ve Lindstorm gibi bazı akademisyenler Avrupalıların bu hareketi ticari ürünlere duyulan hayranlıkla betimlemesine ve bu yaklaşımın Batı'nın meta fetişizmi hakkında neler söylediğine yoğunlaşmıştır.",
+    "Diğerleri ise her hareketin belirli tarihsel bağlamları yansıtması ihtiyacına işaret etmiş ve Avrupalılar takas ilişkisi kurmaya çalışmamışsa kargo kültü terimini kullanmaktan kaçınmıştırlar."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Kargo_k%C3%BClt%C3%BC?oldid=33621298",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:19:58Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Kargo kültü](https://tr.wikipedia.org/wiki/Kargo_k%C3%BClt%C3%BC?oldid=33621298) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Kargo kültü",
+    "oldid": 33621298,
+    "revision_timestamp": "2024-08-07T07:48:08Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Kargo_k%C3%BClt%C3%BC?oldid=33621298",
+    "redirected_from": "Kargo kültü",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Kargo kültü",
+        "oldid": 33621298,
+        "permalink": "https://tr.wikipedia.org/wiki/Kargo_k%C3%BClt%C3%BC?oldid=33621298"
+      }
+    ],
+    "record_id": "kargo-kultu"
+  }
+}

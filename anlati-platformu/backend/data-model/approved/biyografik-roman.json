@@ -1,0 +1,52 @@
+{
+  "id": "biyografik-roman",
+  "type": "E5_Event",
+  "title": "Biyografik roman",
+  "time_span": {
+    "begin": "1930",
+    "end": "1930"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "edebiyat",
+  "core_sentence": "Biyografik roman, çağdaş veya tarihsel bir kişinin hayatının kurgusal bir şekilde aktarılmasını sağlayan bir roman türüdür.",
+  "detail_sentences": [
+    "Biyografik roman, çağdaş veya tarihsel bir kişinin hayatının kurgusal bir şekilde aktarılmasını sağlayan bir roman türüdür.",
+    "Bu tür roman, bir kişinin yaşamı boyunca yaşadığı deneyimlere, tanıştığı kişilere ve karşılaştığı olaylara odaklanır.",
+    "Diğer biyografik kurgu biçimleri gibi, ayrıntılar genellikle kurgusal türün, yani romanın sanatsal ihtiyaçlarını karşılamak için kırpılır veya yeniden tasarlanır.",
+    "Bu yeniden tasarlanmış biyografilere, eserin göreceli tarihselliğini diğer biyografik romanlardan ayırmak için bazen yarı biyografik romanlar da denir.",
+    "Tür, Robert Graves, Thomas Mann, Irving Stone ve Lion Feuchtwanger gibi yazarların en çok satan eserleriyle 1930'larda öne çıktı.",
+    "Bu kitaplar en çok satanlar oldu; ancak tür, edebiyat eleştirmenleri tarafından reddedildi.",
+    "Daha sonraki yıllarda daha fazla kabul gördü ve hem popüler hem de eleştirel olarak kabul gören bir tür haline geldi.",
+    "Tarihsel romanlara sadece yüzeysel benzerlik gösteren veya tarihsel anlatının yeniden anlatımının yerini alan diğer tarzların unsurlarını tanıtan bazı biyografik romanlar, örneğin Abraham Lincoln, Vampir Avcısı, bir vampir kurgusunun olay örgüsünü yakından takip eder.",
+    "Biyografik kurgu genellikle tarihsel kurgu veya alternatif tarih türlerine de girer.",
+    "En iyi kurgusal yetenekleri ile bilinen bazı romanlar; ancak okuyucular için daha az açık olan kapsamlı biyografik bilgiler içerir.",
+    "Bu türden çok iyi bir örnek, Goldsmith'in \"The Vicar of Wakefield\" adlı eseridir, bu kitabın yazarın çok yakından tanıdığı ve gözlemlediği bir kişinin biyografisi olduğuna inanılır.",
+    "Biyografik romanlar genellikle biyografik filmin filmografik türüne film uyarlamaları için temel oluşturur."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Biyografik_roman?oldid=36765319",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:09:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Biyografik roman](https://tr.wikipedia.org/wiki/Biyografik_roman?oldid=36765319) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Biyografik roman",
+    "oldid": 36765319,
+    "revision_timestamp": "2026-02-05T08:23:07Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Biyografik_roman?oldid=36765319",
+    "redirected_from": "Biyografik roman",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Biyografik roman",
+        "oldid": 36765319,
+        "permalink": "https://tr.wikipedia.org/wiki/Biyografik_roman?oldid=36765319"
+      }
+    ],
+    "record_id": "biyografik-roman"
+  }
+}

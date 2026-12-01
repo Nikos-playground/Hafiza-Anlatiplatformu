@@ -1,0 +1,56 @@
+{
+  "id": "john-f-hartwig",
+  "type": "E5_Event",
+  "title": "John F. Hartwig",
+  "time_span": {
+    "begin": "1964",
+    "end": "2015"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "bilim",
+  "core_sentence": "1964, Elmhurst), Berkeley'de bulunan Kaliforniya Üniversitesi'nde kimya profesörüdür.",
+  "detail_sentences": [
+    "1964, Elmhurst), Berkeley'de bulunan Kaliforniya Üniversitesi'nde kimya profesörüdür.",
+    "Laboratuvarı, çok çeşitli organik bileşiklerin hazırlanması için yeni yöntemler geliştirmeye odaklanmaktadır.",
+    "Hartwig, 1990'dan günümüze kadar, birçok akademik çalışmada yer alıp 700'den fazla makale yayımlamıştır.",
+    "Hartwig, aminlerin aril halidlerle paladyum katalizli çapraz bağlanması yoluyla karbon-azot bağlarının sentezi için organik kimyada kullanılan bir kimyasal reaksiyon olan Buchwald-Hartwig aminasyonunun geliştirilmesine yardımcı olmuştur.",
+    "Bu reaksiyonun bir örneği: Ayrıca arenlerin sterik olarak yönlendirilmiş C – H borylationu için bir teknik geliştirdi.",
+    "Hartwig, 1986 yılında Princeton Üniversitesi'nden doktorasını aldı.",
+    "1990 yılında Berkeley, Kaliforniya Üniversitesi kimya bölümü'nden mezun oldu.",
+    "1984: General Electric şirketi, AR-GE bölümü, Schenectady, New York 1985: Monsanto şirketi, Kawachi, Japonya 1986-1989: Kaliforniya Üniversitesi, Berkeley, Yüksek Lisans Öğrencisi.",
+    "1990-1992: Massachusetts Teknoloji Enstitüsü, Cambridge, Amerikan Kanser Derneği Doktora Sonrası Yardımcısı.",
+    "1992-1996: Yale Üniversitesi, New Haven, Connecticut Kimya dalında Yardımcı Doçent.",
+    "1996-2006: Yale Üniversitesi, New Haven, Kimya Profesörü.",
+    "2006-2011: Illinois Üniversitesi Urbana – Champaign'de, Kimya Profesörü.",
+    "2011 – günümüz: Lawrence Berkeley Ulusal Laboratuvarı, Berkeley Fakültesi Kıdemli Bilim İnsanı 2011 – günümüz: Kaliforniya Üniversitesi, Berkeley Kimya Profesörü.",
+    "2015: Amerikan Bilim ve Sanat Akademisi Üyesi 2012: Ulusal Bilimler Akademisi Üyesi 2005: Amerikan Bilimi Geliştirme Derneği Üyesi Ödülleri.",
+    "Wolf Kimya Ödülü sahipleri listesi Yayınları.",
+    "Berkeley Üniversitesi Kimya Bölümü, Profesör John F."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/John_F._Hartwig?oldid=38679571",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T21:07:55Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - John F. Hartwig](https://tr.wikipedia.org/wiki/John_F._Hartwig?oldid=38679571) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "John F. Hartwig",
+    "oldid": 38679571,
+    "revision_timestamp": "2026-11-24T00:42:30Z",
+    "permalink": "https://tr.wikipedia.org/wiki/John_F._Hartwig?oldid=38679571",
+    "redirected_from": "John F. Hartwig",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "John F. Hartwig",
+        "oldid": 38679571,
+        "permalink": "https://tr.wikipedia.org/wiki/John_F._Hartwig?oldid=38679571"
+      }
+    ],
+    "record_id": "john-f-hartwig"
+  }
+}

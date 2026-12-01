@@ -1,0 +1,31 @@
+{
+  "record_id": "sonderweg",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "1765",
+      "title": "1765",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "lebensreform",
+      "title": "Lebensreform",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "monroe-doktrini",
+      "title": "Monroe Doktrini",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "uluslararasi-sosyal-tarih-enstitusu",
+      "title": "Uluslararası Sosyal Tarih Enstitüsü",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

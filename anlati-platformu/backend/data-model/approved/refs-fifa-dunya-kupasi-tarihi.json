@@ -1,0 +1,50 @@
+{
+  "record_id": "fifa-dunya-kupasi-tarihi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "2006-fifa-dunya-kupasi",
+      "title": "2006 FIFA Dünya Kupası",
+      "score": 0.99,
+      "reason": "Ortak kavram: uluslararası"
+    },
+    {
+      "id": "fifa-dunya-kupasi",
+      "title": "FIFA Dünya Kupası",
+      "score": 0.99,
+      "reason": "Ortak kavram: kez"
+    },
+    {
+      "id": "turkiye-kupasi",
+      "title": "Türkiye Kupası",
+      "score": 0.99,
+      "reason": "Ortak kavram: sonraki"
+    },
+    {
+      "id": "salihli-siir-ikindileri",
+      "title": "Salihli Şiir İkindileri",
+      "score": 0.99,
+      "reason": "Ortak kavram: kez"
+    },
+    {
+      "id": "kadin-haklari",
+      "title": "Kadın hakları",
+      "score": 0.99,
+      "reason": "Ortak kavram: kez"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "thomas-jefferson",
+      "title": "Thomas Jefferson",
+      "score": 0.83,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "sanayi-1760",
+      "title": "Sanayi Devrimi: makine çağı",
+      "score": 0.75,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "record_id": "mandira-filozofu",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "selahaddin-eyyubi",
+      "title": "Selahaddin Eyyûbî",
+      "score": 0.99,
+      "reason": "Ortak kavram: verdiği"
+    },
+    {
+      "id": "islam-devleti-2",
+      "title": "İslam devleti",
+      "score": 0.99,
+      "reason": "Ortak kavram: verdiği"
+    },
+    {
+      "id": "turkiye-buyuk-millet-meclisi",
+      "title": "Türkiye Büyük Millet Meclisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: yaptığı"
+    },
+    {
+      "id": "wall-street",
+      "title": "Wall Street",
+      "score": 0.98,
+      "reason": "Ortak kavram: şehir"
+    },
+    {
+      "id": "farabi",
+      "title": "Fârâbî",
+      "score": 0.94,
+      "reason": "Ortak kavram: köyünde"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "ask-mantik-intikam",
+      "title": "Aşk Mantık İntikam",
+      "score": 0.94,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "mustafa-resid-pasa",
+      "title": "Mustafa Reşid Paşa",
+      "score": 0.92,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

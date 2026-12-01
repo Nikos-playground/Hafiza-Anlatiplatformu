@@ -1,0 +1,49 @@
+{
+  "record_id": "beklenen-yasam-suresi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "ayrimcilik",
+      "title": "Ayrımcılık",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "degerlerin-degismesi",
+      "title": "Değerlerin değişmesi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ekolojik-sistemler-teorisi",
+      "title": "Ekolojik sistemler teorisi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kantitatif-tarih",
+      "title": "Kantitatif tarih",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "mobbing",
+      "title": "Mobbing",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "modernlesme-teorisi",
+      "title": "Modernleşme teorisi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "odak-grubu",
+      "title": "Odak grubu",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

@@ -1,0 +1,43 @@
+{
+  "record_id": "hudiler",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "ateizm",
+      "title": "Ateizm",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "binyilcilik",
+      "title": "Binyılcılık",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "davet",
+      "title": "Dâvet",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "islam-da-kiyamet",
+      "title": "İslam'da kıyamet",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "macaristan-da-din",
+      "title": "Macaristan'da din",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "yusuf-hemedani",
+      "title": "Yusuf Hemedanî",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

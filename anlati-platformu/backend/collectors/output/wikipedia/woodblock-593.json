@@ -1,0 +1,41 @@
+{
+  "id": "woodblock-593",
+  "type": "E5_Event",
+  "title": "Ağaç oyma baskının ilk matbaası (593)",
+  "time_span": {
+    "begin": "593",
+    "end": "593"
+  },
+  "actors": [
+    "Çinli zanaatkârlar"
+  ],
+  "place": "Çin",
+  "discipline": "tarih",
+  "core_sentence": "593'te Çin'de ağaç oyma tekniğiyle kurulan ilk matbaa, metni tahta kalıplara kazıyıp kâğıda geçirerek bilginin elle kopyalanmasının yerini aldı.",
+  "detail_sentences": [
+    "Bu buluş birden ortaya çıkmadı: Çinliler MÖ 13. yüzyıldan beri belgeleri damgalamak için mühürler kullanıyor, Shang Hanedanlığı'nın sonlarından itibaren bu mühürlerin çerçevesini giderek geliştiriyorlardı.",
+    "Mühürden kalıba geçiş, tek bir işareti tekrar tekrar basma fikrini metnin tamamına taşıdı; 593'teki ilk matbaa bu uzun birikimin ürünü oldu.",
+    "Aynı teknik yüzyıl içinde Pekin'e ulaştı: 700'de ilk basılı gazete çıktı, 868'de ise bugün İngiliz Kütüphanesi'nde korunan Diamond Sutra basıldı.",
+    "Tahta kalıp yalnızca metni değil görseli de taşıyordu; 15. yüzyılda Albrecht Pfister bu yöntemi kitaplarındaki resimler için kullanmaktaydı.",
+    "Baskı fikri buradan Uygurlara, İslam dünyasına ve Avrupa'ya geçerek Gutenberg'in metal harflerine zemin hazırladı."
+  ],
+  "references": [
+    "printed-newspaper-700",
+    "bi-sheng-1040"
+  ],
+  "source_url": "https://tr.wikipedia.org/wiki/Matbaac%C4%B1l%C4%B1k?oldid=37442107",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-22T20:55:13Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Matbaacılık](https://tr.wikipedia.org/wiki/Matbaac%C4%B1l%C4%B1k?oldid=37442107) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Matbaacılık",
+    "oldid": 37442107,
+    "revision_timestamp": "2026-07-07T15:54:53Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Matbaac%C4%B1l%C4%B1k?oldid=37442107",
+    "redirected_from": "Matbaa",
+    "text_modified": true
+  }
+}

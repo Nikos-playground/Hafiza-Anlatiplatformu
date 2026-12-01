@@ -1,0 +1,11 @@
+discipline: felsefe
+tone: "kavramsal, argüman odaklı, sade"
+lead: "{title}: kavram ve argüman"
+core_pattern: "{core_sentence}"
+detail_intro: "Kavramlar ve tartışma"
+detail_pattern: "{sentence}"
+closing: "Kavramsal özet, birincil metnin yerini tutmaz."
+citation_required: true
+forbidden:
+  - "Yorum ile metin içeriğini karıştırma"
+  - "Kaynak dışı felsefi etki iddiası"

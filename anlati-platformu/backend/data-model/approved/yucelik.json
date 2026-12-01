@@ -1,0 +1,44 @@
+{
+  "id": "yucelik",
+  "type": "E5_Event",
+  "title": "Yücelik",
+  "time_span": {
+    "begin": "2000",
+    "end": "2000"
+  },
+  "actors": [],
+  "place": "Dünya",
+  "discipline": "felsefe",
+  "core_sentence": "Yücelik ya da yüce kavramı felsefe, din, estetik ve etik alanlarında kullanılır ve genel anlamda insan ölçülerini aşan ve bu nedenle çok büyük olan, aşkın olan anlamında bir kavramdır.",
+  "detail_sentences": [
+    "Yücelik ya da yüce kavramı felsefe, din, estetik ve etik alanlarında kullanılır ve genel anlamda insan ölçülerini aşan ve bu nedenle çok büyük olan, aşkın olan anlamında bir kavramdır.",
+    "Bu bağlamda kant ya da Kant-dışı estetikte yücelik ya da yüce kavramı, güzellik ya da güzel kavramı ile koşutluk halinde kullanılır ve değerlendirilir.",
+    "Kant'a göre, yücelik ya da yüce olan, duyular dünyasını aştığından dolayı, aynı zamanda estetiğin dışında etik alanla da ilişkilendirilir.",
+    "Yücelik ve güzellik bu anlamda estetiğin temel kavram çiftini oluşturur.",
+    "Özel olarak Kant estetiğinde belirginlik kazanır; Kant'ın estetiğini temellendirirken kullandığı iki ana/temel kavramramdan biridir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Y%C3%BCcelik?oldid=24988000",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Yücelik](https://tr.wikipedia.org/wiki/Y%C3%BCcelik?oldid=24988000) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Yücelik",
+    "oldid": 24988000,
+    "revision_timestamp": "2021-02-27T19:45:37Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Y%C3%BCcelik?oldid=24988000",
+    "redirected_from": "Yücelik",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Yücelik",
+        "oldid": 24988000,
+        "permalink": "https://tr.wikipedia.org/wiki/Y%C3%BCcelik?oldid=24988000"
+      }
+    ]
+  }
+}

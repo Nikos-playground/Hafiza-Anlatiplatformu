@@ -1,0 +1,56 @@
+{
+  "id": "iran-da-din",
+  "type": "E5_Event",
+  "title": "İran'da din",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "İran",
+  "discipline": "din",
+  "core_sentence": "İran'da din, CIA World Factbook'a göre, İranlıların yaklaşık %90-95'i kendilerini resmî devlet mezhebi olan Şiilik ile yaklaşık %5-10'u ise Sünnilik ile ilişkilendiriyor.",
+  "detail_sentences": [
+    "İran'da din, CIA World Factbook'a göre, İranlıların yaklaşık %90-95'i kendilerini resmî devlet mezhebi olan Şiilik ile yaklaşık %5-10'u ise Sünnilik ile ilişkilendiriyor.",
+    "Geri kalan %0,6'sı kendilerini Bahailik, Sâbiîlik, Ehl-i Hak, Zerdüştlük, Yahudilik ve Hristiyanlık dahil İslam dışı dinsel azınlıklarla ilişkilendirmektedir.",
+    "Son üç azınlık dini resmen tanınmış ve korunmuş ve İran parlamentosunda sandalyeleri bulunmaktadır.",
+    "Zerdüştlük bir zamanlar çoğunluk diniydi, oysa bugün Zerdüştler sadece on binlerce kişiden oluşmaktadırlar.",
+    "İran, İslam dünyası ve Orta Doğu'daki en büyük ikinci Yahudi cemaatine ev sahipliği yapıyor.",
+    "İran'ın ikinci en büyük gayrimüslim dini azınlığı olan Bahailik, resmen tanınmadı ve İran'daki varlığı boyunca zulüm gördü.",
+    "İran hükûmeti, dini olmayan İranlıların varlığını resmî olarak tanımıyor.",
+    "Moğol istilalarından önce İran'da Sünnilik baskın bir mezhep idi, ancak daha sonra Safevîlerin ortaya çıkışı ile Şiilik İran'ın ve günümüz Azerbaycan'ının tamamında hâkim oldu.",
+    "İslam, 640 dolaylarında Arap fethinden bu yana İran'ın bir parçası olmuştur.",
+    "Şiilik'in güçlenip İran'da dini ve siyasi bir güç haline gelmesi birkaç yüz yıl sonra gerçekleşmiştir.",
+    "Şii İslam tarihinde ilk Şii devleti 780'de kurulan kuzeybatı Afrika'nın bir bölgesi olan Mağrip'teki İdrisîler hanedanıydı.",
+    "Ardından 864'te Zeydi Şii olan Alaviler hanedanı kuzey İran'da Mazenderan'da (Taberistan) kurulmuştur.",
+    "Ancak bunları iki büyük ve güçlü hanedan takip etti: 909'da İfrikiye'de kurulan Fâtımî Devleti ve 930'da Deyleman'da ortaya çıkan Zeydi Şii Büveyhîler ortadoğu ve batı İran'ı ve daha sonra Irak'ı egemenliği altına almıştır.",
+    "Daha sonra Sünnilik, Gazneliler dönemi boyunca İran'a hakim olmuştur.",
+    "İlhanlılar devrinde Müslüman olup Sünnilik mezhebinini seçen Gazan Han'dan sonra yerine geçen oğlu Olcaytu Şiilik'i seçmiştir.",
+    "İslam'ın ilk günlerinden beri Şiiler İran'da yaşasa da ve 10. ve 11. yüzyıllar boyunca İran'ın bazı bölgelerinde Şii hanedanları olmuş olsa da, Murtaza Mutahhari'ye göre Müslüman alimlerin ve kitlelerin büyük çoğunluğu Safevilerin vaktine kadar Sünni kaldı."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/%C4%B0ran%27da_din?oldid=38506117",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:15:57Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - İran'da din](https://tr.wikipedia.org/wiki/%C4%B0ran%27da_din?oldid=38506117) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "İran'da din",
+    "oldid": 38506117,
+    "revision_timestamp": "2026-11-07T07:27:30Z",
+    "permalink": "https://tr.wikipedia.org/wiki/%C4%B0ran%27da_din?oldid=38506117",
+    "redirected_from": "İran'da din",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "İran'da din",
+        "oldid": 38506117,
+        "permalink": "https://tr.wikipedia.org/wiki/%C4%B0ran%27da_din?oldid=38506117"
+      }
+    ],
+    "record_id": "iran-da-din"
+  }
+}

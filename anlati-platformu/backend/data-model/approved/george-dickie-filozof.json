@@ -1,0 +1,43 @@
+{
+  "id": "george-dickie-filozof",
+  "type": "E5_Event",
+  "title": "George Dickie (filozof)",
+  "time_span": {
+    "begin": "1926",
+    "end": "2020"
+  },
+  "actors": [],
+  "place": "Dünya",
+  "discipline": "felsefe",
+  "core_sentence": "George Dickie (12 Ağustos 1926, Florida - 24 Mart 2020), Amerikalı filozof.",
+  "detail_sentences": [
+    "George Dickie (12 Ağustos 1926, Florida - 24 Mart 2020), Amerikalı filozof.",
+    "Önemli eserleri Türkçeye çevrilmemiş olup Aesthetics: An Introduction (Pegasus, 1971), Art and the Aesthetic: An Institutional Analysis (Cornell University Press, 1974), The Art Circle (Haven Publications, 1984), Evaluating Art (Temple University Press, 1988), Art and Value (Blackwell, 2001) şeklinde özetlenebilir.",
+    "Analitik sanat felsefesi geleneğinin en etkili filozoflarından olup University of Illinois'da emeritus profesörlük yapmıştır.",
+    "Kurucularından olduğu kurumsal sanat teorisi ile birçok destekleyicinin yanında pek çok tepki de almıştır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/George_Dickie_(filozof)?oldid=38651911",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - George Dickie (filozof)](https://tr.wikipedia.org/wiki/George_Dickie_(filozof)?oldid=38651911) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "George Dickie (filozof)",
+    "oldid": 38651911,
+    "revision_timestamp": "2026-11-21T20:15:41Z",
+    "permalink": "https://tr.wikipedia.org/wiki/George_Dickie_(filozof)?oldid=38651911",
+    "redirected_from": "George Dickie (filozof)",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "George Dickie (filozof)",
+        "oldid": 38651911,
+        "permalink": "https://tr.wikipedia.org/wiki/George_Dickie_(filozof)?oldid=38651911"
+      }
+    ]
+  }
+}

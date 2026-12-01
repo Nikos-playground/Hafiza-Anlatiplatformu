@@ -1,0 +1,61 @@
+{
+  "id": "arhelaos-filozof",
+  "type": "E5_Event",
+  "title": "Arhelaos (filozof)",
+  "time_span": {
+    "begin": "2000",
+    "end": "2000"
+  },
+  "actors": [],
+  "place": "Dünya",
+  "discipline": "felsefe",
+  "core_sentence": "Arkhelaos (Grekçe: Ἀρχέλᾱος, Arkhélāos) (MÖ 5.yüzyıl) Anaksagoras'ın öğrencisi olan bir Antik Yunan filozofuydu.",
+  "detail_sentences": [
+    "Arkhelaos (Grekçe: Ἀρχέλᾱος, Arkhélāos) (MÖ 5.yüzyıl) Anaksagoras'ın öğrencisi olan bir Antik Yunan filozofuydu.",
+    "Kimilerince Apollodoros'un kimilerinceyse Mydon, Midon veya Mison'un oğluydu. Anaksagoras'ın öğrencisiydi ve Atina'da ders vermeye başlamadan önce kısa süre Lampsakos'ta hocalık yaptı.",
+    "Ancak bunun doğru olması halinde Platon, Ksenofon ve Aristoteles'te bahsedileceği göz ardı edilmemelidir.",
+    "Kimi yorumcular bu anlatının İyonya Okulu ile Sokrates arasında bir bağ oluşturmak için uydurulduğunu söyler.",
+    "Onun öğretisini Diogenes Laertios, Simplikios, Sözde-Plutarkhos ve Hippolytos'un yazdıklarından öğreniyoruz.",
+    "Bunu yaparak Anaksagoras'ın en önemli öğretisi olan aklı devre dışı bırakmaya çalışmıştır.",
+    "Yalnızca aklın değil, ona eşlik eden materyalistik bir öğe olan havanın da arkhe olması onun öğretisini daha güvenli bir alana taşıyor.",
+    "Arkhelaos'un başka bir öğretisi Dünya'nın düz olduğu ancak yüzeyin merkeze doğru bastırılması gerektiğidir.",
+    "Çünkü tam anlamıyla düz olsaydı, Güneş aynı anda her yerde doğar hem de batardı.",
+    "Daha sonra Sokrates'e hocalık yapmış olabilir.",
+    "O, hareket ilkesince sıcağın soğuktan ayrıldığını savundu.",
+    "Arkhelaos, bir İyonya Okulu filozofudur.",
+    "Atina'da doğa felsefesi eğitimi veren ilk filozoftur.",
+    "Kilikyalı Simplikios'a göre, Arkhelaos Atina'nın yerlisiydi.",
+    "Ancak Diogenes Laertios'a göre Miletosludur.",
+    "Uzlaşılmış görüşe göre Sokrates ve Euripides'in hocasıdır.",
+    "Arkhelaos'tan bize hiçbir fragman kalmadı.",
+    "Arkhelaos, her şeyin ilkesinin hava ve sonsuzluk olduğunu savundu.",
+    "Sözde-Plutarkhos'a göre sonsuzluk ifadesi \"akıl\"a karşılık geliyor.",
+    "Aynı zamanda Kilikyalı Simplikios ile fikir birliği etmiş görünüyor.",
+    "Aynı zamanda Güneş'in en büyük yıldızlardan olduğunu söyledi.",
+    "Bunun için Anaksagoras'ın görüşlerini benimsemiş gibi görünüyor."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Arhelaos_(filozof)?oldid=35885132",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Arhelaos (filozof)](https://tr.wikipedia.org/wiki/Arhelaos_(filozof)?oldid=35885132) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Arhelaos (filozof)",
+    "oldid": 35885132,
+    "revision_timestamp": "2025-08-22T20:39:16Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Arhelaos_(filozof)?oldid=35885132",
+    "redirected_from": "Arhelaos (filozof)",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Arhelaos (filozof)",
+        "oldid": 35885132,
+        "permalink": "https://tr.wikipedia.org/wiki/Arhelaos_(filozof)?oldid=35885132"
+      }
+    ]
+  }
+}

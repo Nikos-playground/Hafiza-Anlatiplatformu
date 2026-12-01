@@ -1,0 +1,66 @@
+{
+  "id": "divan-edebiyat",
+  "type": "E5_Event",
+  "title": "Divan (edebiyat)",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "edebiyat",
+  "core_sentence": "Divan (), Divan edebiyatı şairlerinin belli bir düzene göre şiirlerini topladıkları yapıt.",
+  "detail_sentences": [
+    "Divan (), Divan edebiyatı şairlerinin belli bir düzene göre şiirlerini topladıkları yapıt.",
+    "Sözcük Farsçadan Arapça, Türkçe, Urduca ve diğer İslam milletlerinin dillerine girmiş, oralardan da komşuları olan gayrimüslim unsurlara ve Batı dillerine yayılmıştır.",
+    "Farsçadaki \"yazan, yazmak\" anlamındaki dibir kelimesinden gelen kelimenin edebîyatta iki anlamı vardır: Belli bir kalıpla yazılan ve besteyle okunan şiir türü.",
+    "Kalıp \"fâilâtün fâilâtün fâilâtün fâilün\" şeklindedir.",
+    "Divan edebiyatı şairlerinin eserlerini topladıkları antolojik eser.",
+    "Divan şairlerinin, eserlerini önceleri serbest, daha sonra belli bir düzen içinde topladıkları kitaplar divanlar, divançeler ve hamselerdir.",
+    "Divan, divançe ve hamseler, yazarlarının adlarıyla anılırlar.",
+    "Örneğin Nedîm Divanı, Fuzulî Divanı gibi.",
+    "Bir tür antoloji olarak görülebilir.",
+    "Zamanla divanlarda şiirler belli bir düzene göre sıralanmaya başladı.",
+    "Bu elemeye \"divan tertibi\" bu tür divanlara da \"mürettep divan\" adı verilir.",
+    "Tam bir divanda sırasıyla, kaside (tevhid, münacat, na't, medhiye), tarih, musammat, gazel bölümleri yer alır.",
+    "En sonda da lugazlar, muammalar, müfredler, azadeler bulunur.",
+    "Divanda gazeller kafiye ve rediflerinin son harfinin Arap alfabesindeki sırasına göre dizilir.",
+    "Yani elif'ten başlayıp ye harfine kadar.",
+    "Her harften en az bir şiir olması şarttır.",
+    "Ama buna uymayan şairler de olmuştur.",
+    "Her divan belli bir nizama göre düzenlenir.",
+    "Divan edebiyatında bu sıralama ortaktır ve çoğu zaman bunlara uyulur.",
+    "Bazen şairler bu bölümlerin her birinde ayrı ayrı eser vermez.",
+    "O zaman kitabı \"divânçe\" adıyla anılır.",
+    "Bölüm: Kasideler: Tevhîd, münâcaat, na't- Çeşitli övgüler.",
+    "Bölüm: Tarihler: Ebced hesabıyla hazırlanan önemli tarih olaylarını kasteden şiirler.",
+    "Bölüm: Musammatlar: Terkîb-i bend, murabba, tahmisler.",
+    "Bölüm: Gazeller: Her beytin son harfi ile sıralanan alfabetik sıralı gazeller.",
+    "Bölüm: Kıt'alar: Kıt'a, matla', muamma, lügaz, müf-red, azade gibi daha küçük nazım birimleri."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Divan_%28edebiyat%29?oldid=35736364",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:13:10Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Divan (edebiyat)](https://tr.wikipedia.org/wiki/Divan_%28edebiyat%29?oldid=35736364) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Divan (edebiyat)",
+    "oldid": 35736364,
+    "revision_timestamp": "2025-07-28T17:18:53Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Divan_%28edebiyat%29?oldid=35736364",
+    "redirected_from": "Divan (edebiyat)",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Divan (edebiyat)",
+        "oldid": 35736364,
+        "permalink": "https://tr.wikipedia.org/wiki/Divan_%28edebiyat%29?oldid=35736364"
+      }
+    ],
+    "record_id": "divan-edebiyat"
+  }
+}

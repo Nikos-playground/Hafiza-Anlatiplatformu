@@ -1,0 +1,67 @@
+{
+  "id": "negatif-ozgurluk",
+  "type": "E5_Event",
+  "title": "Negatif özgürlük",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "Berlin",
+  "discipline": "felsefe",
+  "core_sentence": "Negatif özgürlük, bireyin başkalarının otoritesine maruz kalmadan özgür olması anlamına gelen siyaset felsefesi kavramıdır.",
+  "detail_sentences": [
+    "Negatif özgürlük, bireyin başkalarının otoritesine maruz kalmadan özgür olması anlamına gelen siyaset felsefesi kavramıdır.",
+    "Bu anlayışta, kişinin eylemlerini kimse tarafından karışılmadan özgürce gerçekleştirebileceği düşünülür.",
+    "Kavram, bireyin eylemleri üzerindeki dışsal müdahalelerin olmamasını vurgular.",
+    "Bu açıdan, bireyin kendi iradesini gerçekleştirebilmesi için sahip olduğu imkânlar, yetenekler ve toplumsal koşullar üzerinde duran pozitif özgürlük anlayışından farklıdır.",
+    "Negatif özgürlük ile pozitif özgürlük arasındaki fark, Isaiah Berlin tarafından, \"Two Concepts of Liberty\" (İki Özgürlük Kavramı) isimli metninde belirtilmiştir.",
+    "Berlin'e göre, negatif özgürlük kavramı, en belirgin olarak İngiliz politik filozoflarıyla (örneğin, Locke, Hobbes ve Smith) ilişkilidir; bunun karşılığında pozitif özgürlük kavramı ise Hegel, Rousseau, Herder gibi kıtasal Avrupa düşünürlerinin felsefelerinde görülür.",
+    "Dolayısıyla bu iki kavram liberal düşünce nin iki farklı kanadını oluşturur.",
+    "Negatif özgürlük fikri, klasik liberalizm e yakındır.",
+    "Negatif özgürlük yasaların yokluğunu tanımlar.",
+    "Berlin'in ifadesiyle, \"negatif anlamı ile özgürlük, öznenin yapabileceği veya olabileceği şeyi diğer kişilerin müdahalesi olmadan yapabilmesi veya olabilmesi\"dir.",
+    "Ayrıca negatif özgürlük dahilindeki kısıtlama, doğal ya da kapasite yetersizliğini ifade etmez; kişinin kendisinden kaynaklanır.",
+    "Hobbes ve Locke, her bireyin zevklerine ve isteklerine göre rahatça hareket edebileceği alanların net şekilde çizilmesi gerektiğinde hemfikirlerdir.",
+    "Bu bölge, kişisel özgürlüğün dokunulmaz ve kutsal alanını oluşturur.",
+    "Ama otorite olmadan toplumun olamayacağına da inanırlar.",
+    "Bu tanımda otoritenin amacı, farklı yönelmeler üzerine olan çarpışmaları engellemek ve kişilerin özgürlük alanlarının başladığı ve bittiği sınırları ayırmaktır.",
+    "Hobbes ile Locke'un zıt düştüğü nokta ise insan doğasının niteliğidir.",
+    "İnsan doğasının nispeten kötü yönlerini ele alan Hobbes'a göre, kişinin içgüdüsel olan vahşi, yırtıcı ve yıkıcı yönlerini bastırmak için güçlü bir otorite gerekmektedir.",
+    "Kalıcı ve sürekli olası anarşi tehdidini savurmayı sadece güçlü bir otorite yapabilir.",
+    "Locke ise insanların genel olarak kötüden fazla iyi olduklarına inandı ve bireysel özgürlük sınırlarının daha geniş bırakılmasının gerekliliğini savundu.",
+    "Negatif özgürlük, özellikle Amerika Birleşik Devletleri'nin kuruluş süreci tartışmalarında sıkça anılmıştır.",
+    "John Jay'e göre \"hükümet gereksinimi vazgeçilmezdir, ve ne zaman veya nasıl oluşturulursa oluşturulsun, insanların doğal haklarının bir kısmını feda etmelerinin, güçlenmesi açısından çok önemli olduğu da bir o kadar reddedilemezdir.\" Jay'in cümlesinde \"doğal haklar\" yerine \"negatif özgürlük\" yazılırsa, savunulan görüş daha net anlaşılır.",
+    "Çünkü burada güçlü bir otoritenin oluşumunun, bireyin negatif özgürlüğü üzerinde yaptığı kısıtlamalar üzerinde kurulduğu vurgulanmaktadır.",
+    "Thomas Paine, Common Sense isimli risalesinde, toplum ve hükûmet arasındaki farkı, pozitif ve negatif özgürlük arasındaki fark aracılığı ile ayırt eder: \"Toplum isteklerimizle, hükûmet içimizdeki kötülükle kurulur; eski, bağlılığımızı perçinlemek aracılığıyla mutluluğumuzu pozitif yönde etkilerken, yeni, ahlaksızlığımızı engelleyerek negatif yönde etkiler.",
+    "Liberteryen düşünür Tibor Machan negatif özgürlüğü \"ahlaki seçim, ve dolayısıyla insanlığın gelişimi için gerekli\" şeklinde savunur ve \"bir insan toplumunun, yaşama, gönüllü hareket edebilme ve mülkiyetine olan haklarına evrensel bir şekilde saygı gösterildiğinde, anlaşıldığında ve savunulduğunda\" güven altında olduğunu belirtir.",
+    "Pozitif ve negatif özgürlük ikilemi, sosyalizm, sosyal demokrasi, liberter sosyalizm ve marksizm yandaşı filozoflarca sahte bulunur.",
+    "Kimilerine göre pozitif ve negatif özgürlük, uygulamada ayırt edilemez, kimisine göre ise bir özgürlük türü diğerinden bağımsız olarak var olamaz.",
+    "Genel bir kanı ise negatif özgürlüğün korunması için hükûmetin veya toplumun pozitif hareketler yapması, aksi takdirde bireylerin birbirlerinin özgürlüğünü almasının engellenemeyeceği yönündedir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Negatif_%C3%B6zg%C3%BCrl%C3%BCk?oldid=38620808",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:05:10Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Negatif özgürlük](https://tr.wikipedia.org/wiki/Negatif_%C3%B6zg%C3%BCrl%C3%BCk?oldid=38620808) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Negatif özgürlük",
+    "oldid": 38620808,
+    "revision_timestamp": "2026-11-18T10:48:48Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Negatif_%C3%B6zg%C3%BCrl%C3%BCk?oldid=38620808",
+    "redirected_from": "Negatif özgürlük",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Negatif özgürlük",
+        "oldid": 38620808,
+        "permalink": "https://tr.wikipedia.org/wiki/Negatif_%C3%B6zg%C3%BCrl%C3%BCk?oldid=38620808"
+      }
+    ],
+    "record_id": "negatif-ozgurluk"
+  }
+}

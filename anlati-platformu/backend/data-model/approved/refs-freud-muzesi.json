@@ -1,0 +1,50 @@
+{
+  "record_id": "freud-muzesi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "sophie-freud",
+      "title": "Sophie Freud",
+      "score": 0.99,
+      "reason": "Ortak kavram: sigmund"
+    },
+    {
+      "id": "berlin",
+      "title": "Berlin",
+      "score": 0.99,
+      "reason": "Ortak kavram: bulunan"
+    },
+    {
+      "id": "sigmund-freud",
+      "title": "Sigmund Freud",
+      "score": 0.99,
+      "reason": "Ortak kavram: hayatının"
+    },
+    {
+      "id": "ulusal-antropoloji-muzesi-ispanya",
+      "title": "Ulusal Antropoloji Müzesi (İspanya)",
+      "score": 0.99,
+      "reason": "Ortak kavram: bulunan"
+    },
+    {
+      "id": "usak-arkeoloji-muzesi",
+      "title": "Uşak Arkeoloji Müzesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: bulunan"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "felix-hausdorff",
+      "title": "Felix Hausdorff",
+      "score": 0.98,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "descartes-1637",
+      "title": "Descartes: 'Düşünüyorum, öyleyse varım'",
+      "score": 0.95,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

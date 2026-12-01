@@ -1,0 +1,71 @@
+{
+  "id": "anakronizm",
+  "type": "E5_Event",
+  "title": "Anakronizm",
+  "time_span": {
+    "begin": "1520",
+    "end": "1999"
+  },
+  "actors": [],
+  "place": "Mısır",
+  "discipline": "edebiyat",
+  "core_sentence": "Anakronizm, kişi, nesne veya olayların kendi gerçek zaman ve mekânlarından kopartılıp farklı bir çerçeveye oturtulmasıdır.",
+  "detail_sentences": [
+    "Anakronizm, kişi, nesne veya olayların kendi gerçek zaman ve mekânlarından kopartılıp farklı bir çerçeveye oturtulmasıdır.",
+    "Edebiyatta kasıtlı olarak abartı, propaganda, komedi veya şok amacıyla da kullanılabilir.",
+    "Bir yazar, sanatçı veya icracı; teknoloji, terminoloji ve dil; gelenek ve tutumlar ve hatta farklı tarihsel dönemler arasındaki moda farklılıklarının farkında olmadığında kasıtsız anakronizmler meydana gelebilir.",
+    "Örneğin İbrani peygamber Yusuf'un ünlü hikâyesinde Mısırlı tüccarlar tarafından bulunarak kuyudan çıkarılan Yusuf, Mısır'a götürülür ve birkaç dirheme asillere satılır.",
+    "Oysa dirhem, Yunanca kökenli drahmi sözcüğünden türetilen ve İslam'ın çıkış yıllarında da Sasaniler tarafından kullanılan bir para birimidir.",
+    "Yusuf'un döneminde ise Mısır'da resmî olarak kullanılan bir para birimi yoktur.",
+    "Yunancadaki \"karşısında\" anlamına gelen ανά ile \"zaman\" anlamına gelen χρόνος kelimelerinin birleştirilmesiyle oluşturulan \"anakronizm\" kavramı, Türkçeye Fransızca anachronisme sözcüğünden geçmiştir.",
+    "Gazeteci ve yazar Emre Aköz, herhangi bir şeyin, kasıtlı veya kasıtsız olarak, başka bir tarihe taşınması demek olan ve bilgi hatalarından çok, dönemler arasındaki zıplamalar anlamına gelen Yunanca kökenli \"anakronizm\" sözcüğüne Türkçe bir karşılık bulabilmek için okuyucuları arasında bir soruşturma başlatmış, bu arada kendisi de zaman–bozum sözcüğünü önermiştir.",
+    "1987 yapımı Alex Cox filmi Walker'ın konusu 1850'lerde geçmesine rağmen filmin çekildiği yıllarda Nikaragua'da yaşanan benzer olaylara dikkat çekmek için bilerek anakronizme başvurulmuştu.",
+    "Acid Western türündeki bu filmde 1850'lerin dekorunda zaman zaman görüntüye o yıllarda olmaması gereken Marlboro sigarası paketi, Coca Cola şişesi, Zippo çakmak, Newsweek dergisi vb girer, hatta birdenbire bir Mercedes otomobil ve helikopter ortaya çıkıverir.",
+    "1999 Türkiye yapımı tarihsel parodi filmi Kahpe Bizans'ta taraflar bir kalenin burcunda kılıçlarla kıyasıya bir mücadele içindeyken üzerlerinden uçak geçer.",
+    "Oysa uçak Doğu Roma'nın çöküşünden yüzlerce yıl sonra icat edilmiştir.",
+    "Don Siegel'ın Türkiye'de El Torida adıyla gösterilen \"Two Mules for Sister Sara\" adlı 1971 yapımı filminde Clint Eastwood'un bolca kullandığı bir patlayıcı olan dinamit, filmin konusunun geçtiği yıllarda (1861-1866) henüz kullanıma sunulmamıştı.",
+    "İsveçli kimyager Alfred Nobel dinamiti 1866'da icat etmiş, 1867'de de patentini almıştı.",
+    "Filmde dinamitin adı da zikrediliyordu.",
+    "Oysa isim patenti de buluş patentiyle aynı anda alınmıştı.",
+    "TV dizisi Muhteşem Yüzyıl'da olaylar 1520 ilâ 1566 yılları arasında geçmesine rağmen çok daha sonraki yıllara ait nesneler ve coğrafi adlara yer verilmiştir.",
+    "Örneğin Pargalı İbrahim Paşa birçok sahnede masa başında çalışırken gösterilmiştir.",
+    "Oysa Osmanlı Sarayı'na masanın girmesi Abdülmecid'in (1823-1861) saltanatına rastlar.",
+    "Sarayın mutfağında aşçı yamağı domates doğrarken gösterilmiştir.",
+    "Oysa anavatanı Güney ve Orta Amerika olan bu meyve Kristof Kolomb'un Amerika'yı keşfinden sonra Avrupa'da tanınmış ve yetiştirilmeye başlamıştır.",
+    "Domatesin Osmanlı topraklarına girişi ise 1835'ten sonradır.",
+    "Ayrıca, daha eski dönemlerdeki isimleri Karaamid, Amidiye veya Diyar-ı Bekir olan Diyarbakır'dan Muhteşem Yüzyıl'da \"Diyarbakır\" diye bahsedilmiştir, Kanuni Sultan Süleyman'ın Şehzade Mehmet'i ziyaret için gittiği Manisa Sarayı'nda yerlerde parke olduğu görülmüştür.",
+    "Oysa parke (parquet de menuiserie) ilk kez 1684'te Versailles Sarayı'nda ortaya çıkmıştır.",
+    "İtalyan Barok dönemi ressamı Cesare Gennari'nin Klasik Yunan mitolojisinde yer alan Orfe söylencesiyle ilgili tablosunda bir keman resmedilmiştir.",
+    "Oysa keman 16. yüzyıldan önce yoktu.",
+    "19. yüzyılda yaşamış Romen ressam Constantin Lecca'nın 1506'daki bir olayı resmeden \"Moldavyalılar ve Muntenyalılar kardeş oluyorlar\" adlı tablosunda görülen bayraklar 19. yüzyılda ortaya çıkmıştı.",
+    "Leonardo da Vinci'nin 1498 tarihli Son Akşam Yemeği adlı tablosunda İsa ve havarileri masada portakal yerken resmedilmiştir.",
+    "Oysa bu meyve Avrupa'ya Hindistan'dan 15. yüzyılda Portekizli tacirler tarafından getirilmişti ve tablonun konusunun geçtiği çağda ve yerde henüz bilinmiyordu.",
+    "Dosya:Cesare Gennari Orfeo.jpg|Cesare Gennari'nin Klasik Yunan mitolojisinde yer alan Orfe söylencesiyle ilgili tablosunda bir keman resmedilmiştir.",
+    "Dosya:Constantin Lecca - Infratirea moldovenilor si muntenilor.jpg|Constantin Lecca'nın 1506'daki bir olayı resmeden \"Moldavyalılar ve Muntenyalılar kardeş oluyorlar\" adlı tablosunda görülen bayraklar 16. yüzyılda yoktu, çok sonra 19. yüzyılda ortaya çıktı."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Anakronizm?oldid=36694390",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:03:35Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Anakronizm](https://tr.wikipedia.org/wiki/Anakronizm?oldid=36694390) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Anakronizm",
+    "oldid": 36694390,
+    "revision_timestamp": "2026-01-22T22:01:44Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Anakronizm?oldid=36694390",
+    "redirected_from": "Anakronizm",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Anakronizm",
+        "oldid": 36694390,
+        "permalink": "https://tr.wikipedia.org/wiki/Anakronizm?oldid=36694390"
+      }
+    ],
+    "record_id": "anakronizm"
+  }
+}

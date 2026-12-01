@@ -1,0 +1,56 @@
+{
+  "id": "georg-simmel",
+  "type": "E5_Event",
+  "title": "Georg Simmel",
+  "time_span": {
+    "begin": "1858",
+    "end": "1918"
+  },
+  "actors": [],
+  "place": "Roma",
+  "discipline": "sosyoloji",
+  "core_sentence": "Georg Simmel (; 1 Mart 1858 - 26 Eylül 1918), Ferdinand Tönnies ile birlikte Alman Sosyolojisi'nin kurucularından biri olan sosyolog, filozof ve eleştirmen.",
+  "detail_sentences": [
+    "Georg Simmel (; 1 Mart 1858 - 26 Eylül 1918), Ferdinand Tönnies ile birlikte Alman Sosyolojisi'nin kurucularından biri olan sosyolog, filozof ve eleştirmen.",
+    "Simmel, Alman sosyologların ilklerinden biriydi.",
+    "Neo-Kantçı yaklaşımı ile sosyolojik antipositivizmin temellerini attı ve sordu, Toplum nedir? — doğrudan Kant'ın, doğa nedir?ine atıfta bulundu ve sosyal bireysellik ve parçalanma konusunda öncü analizler sundu.",
+    "Simmel, 1858'de Berlin'de, Yahudi bir ailenin oğlu olarak dünyaya geldi.",
+    "Başarılı bir iş insanı olan ve Roma Katolik Kilisesine geçen babası Eduard Simmel, gelecekte bir çikolata üreticisi tarafından satın alınacak olan \"Felix & Sarotti\" adında bir şekerleme dükkânı kurmuştu.",
+    "Annesi, Yahudi bir ailede dünyaya geldi ancak Luteryanizm inancına sahipti.",
+    "Modern şehirleri coğrafi bir yerleşme mekanı ve yaşama alanı olmaktan çok, toplumsal sosyal ilişkiler ve bu ilişkiler doğrultusunda alışverişin yaşandığı sosyolojik bir olgu olarak ele alır.",
+    "En çok \"birey kent yaşamında kendisini nasıl üretmekte?\" ve \"kentsel yaşamın çelişkilerini aşmak için hangi tür stratejilere başvurmaktadır?\" sorularına cevap aramıştır.",
+    "Çalışmaları toplumsal form kavramının sosyoloji literatürüne kazandırılmasını sağlamıştır.",
+    "Bu yüzden uluslararası litaratürde formların sosyoloğu olarak bilinir.",
+    "Daha çok toplumsal etkileşimcilik kavramı üzerinde durmuştur.",
+    "Türkçeye tercüme edilmiş eserleri arasında en bilineni Paranın Felsefesi'dir (Philosophie des Geldes).",
+    "Simmel'in 20. yüzyıl boyunca, kent ve modernite sosyolojisi, kültürel kuram ve eleştirel düşünce üzerindeki etkisi, 21. yüzyılda da özellikle \"kültürel çalışmalar\" alanında ve Zygmunt Bauman'ınki gibi \"postmodernite kuramları\" aracılığıyla sürmektedir.",
+    "Kendisi aynı zamanda mikro sosyoloji kavramını da litaratüre kazandırmıştır.",
+    "Bireyin ve toplumun incelenmesi sırasında daha küçük olguların da incelenmesi gerektiğini savunmuştur.",
+    "Ona göre moda bireyi hem ayrıştıran hem de diğerlerine benzeten bir olgu olarak modern insana hitap etmektedir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Georg_Simmel?oldid=36177265",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:29:27Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Georg Simmel](https://tr.wikipedia.org/wiki/Georg_Simmel?oldid=36177265) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Georg Simmel",
+    "oldid": 36177265,
+    "revision_timestamp": "2025-10-13T20:34:21Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Georg_Simmel?oldid=36177265",
+    "redirected_from": "Georg Simmel",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Georg Simmel",
+        "oldid": 36177265,
+        "permalink": "https://tr.wikipedia.org/wiki/Georg_Simmel?oldid=36177265"
+      }
+    ],
+    "record_id": "georg-simmel"
+  }
+}

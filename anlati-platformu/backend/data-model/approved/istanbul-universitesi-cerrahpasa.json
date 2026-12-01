@@ -1,0 +1,58 @@
+{
+  "id": "istanbul-universitesi-cerrahpasa",
+  "type": "E5_Event",
+  "title": "İstanbul Üniversitesi-Cerrahpaşa",
+  "time_span": {
+    "begin": "1453",
+    "end": "2019"
+  },
+  "actors": [],
+  "place": "İstanbul",
+  "discipline": "bilim",
+  "core_sentence": "İstanbul Üniversitesi-Cerrahpaşa, İstanbul'da yer alan bir devlet üniversitesidir.",
+  "detail_sentences": [
+    "İstanbul Üniversitesi-Cerrahpaşa, İstanbul'da yer alan bir devlet üniversitesidir.",
+    "5 Mayıs 2018 tarihli, 30425 sayılı Resmî Gazete'de yayımlanarak yürürlüğe giren 7141 sayılı kanun ile İstanbul Üniversitesinin bazı fakülte, enstitü, yüksekokul ve meslek yüksekokulları bu üniversiteden ayrılarak \"İstanbul Üniversitesi-Cerrahpaşa\" adıyla kurulan yeni üniversitenin çatısı altında faaliyet göstermeye başlamıştır.",
+    "İsmini İstanbul'daki Cerrahpaşa semtine de adını veren Cerrah Mehmed Paşa'dan almaktadır.",
+    "Türkçe ve İngilizce olmak üzere iki dilde eğitim verir.",
+    "Üniversitenin sekiz yerleşkesi vardır; rektörlüğü Avcılar Yerleşkesi'ndedir.",
+    "Bünyesinde 12 fakülte, 6 enstitü, 1 yüksekokul, 5 meslek yüksekokulu ve 17 araştırma merkezi bulunur.",
+    "Bu kuruma bağlı olan Cerrahpaşa Tıp Fakültesi, en çok spesifik bilim dalı bulunduran tıp fakültesidir, birçok tıbbi teknolojik yeniliği ülkeye getirmesiyle bilinir.",
+    "Üniversite'nin kuruluş tarihi logosunda \"1453\" olarak duyurulmaktadır.",
+    "Tıp Fakültesi'nin kuruluş tarihi ise, 2019 yılında üniversite senatosu tarafından alınan kararla 1827 olarak kabul edilmiştir.",
+    "26 Eylül 2017 tarihinde Cumhurbaşkanlığı Külliyesi'nde düzenlenen 2017-2018 Akademik Yılı Açılış Töreni'nde İstanbul Üniversitesi-Cerrahpaşa'nın, YÖK tarafından yükseköğretime çeşitliliği getiren “Misyon Farklılaşması ve İhtisaslaşma Projesi” kapsamında belirlenen “Araştırma ve Aday Araştırma Üniversitelerinden biri olduğu Cumhurbaşkanı Recep Tayyip Erdoğan tarafından ilan edilmiştir.",
+    "Üniversite 8 yerleşkeye ev sahipliği yapmaktadır.",
+    "Temel Tıp Birimleri Bölümleri Anatomi Ana Bilim Dalı Biyofizik Ana Bilim Dalı Biyoistatistik Ana Bilim Dalı Fizyoloji Ana Bilim Dalı Histoloji ve Embriyoloji Ana Bilim Dalı Tıbbi Biyokimya Ana Bilim Dalı Tıbbi Biyoloji Ana Bilim Dalı Tıbbi Mikrobiyoloji Ana Bilim Dalı Tıp Eğitimi Ana Bilim Dalı Tıp Tarihi ve Etik Ana Bilim Dalı Diş Hekimliği Fakültesi.",
+    "Klinik Bilimler Bölümü Mühendislik Fakültesi.",
+    "Bilgisayar ve Öğretim Teknolojileri Eğitimi Bölümü Eğitim Bilimleri Bölümü Matematik ve Fen Bilimleri Eğitimi Bölümü Özel Eğitim Bölümü Temel Eğitim Bölümü Türkçe ve Sosyal Bilimler Eğitimi Bölümü Yabancı Diller Eğitimi Bölümü Sağlık Bilimleri Fakültesi.",
+    "Ebelik Bölümü Fizyoterapi ve Rehabilitasyon Bölümü Gerontoloji Bölümü Odyoloji Bölümü Sağlık Yönetimi Bölümü Sosyal Hizmet Bölümü Florence Nightingale Hemşirelik Fakültesi.",
+    "Hemşirelik Bölümü Cerrahi Hastalıkları Hemşireliği Ana Bilim Dalı Çocuk Sağlığı ve Hastalıkları Hemşireliği Ana Bilim Dalı Halk Sağlığı Hemşireliği Ana Bilim Dalı Hemşirelik Esasları Ana Bilim Dalı Hemşirelikte Eğitim Ana Bilim Dalı Hemşirelikte Yönetim Ana Bilim Dalı İç Hastalıkları Hemşireliği Ana Bilim Dalı Kadın Sağlığı ve Hastalıkları Hemşireliği Ana Bilim Dalı Ruh Sağlığı ve Psikiyatri Hemşireliği Ana Bilim Dalı Spor Bilimleri Fakültesi.",
+    "Antrenörlük Eğitimi Ana Bilim Dalı Beden Eğitimi ve Spor Eğitimi Bölümü Spor Yöneticiliği Bölümü Eczacılık Fakültesi.",
+    "Eczacılık Meslek Bilimleri Bölümü Eczacılık Teknolojisi Bölümü Temel Eczacılık Bilimleri Bölümü İktisat Fakültesi ve İşletme Fakültesi hâlen kurulum aşamasındadır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/%C4%B0stanbul_%C3%9Cniversitesi-Cerrahpa%C5%9Fa?oldid=38511598",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:16:16Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - İstanbul Üniversitesi-Cerrahpaşa](https://tr.wikipedia.org/wiki/%C4%B0stanbul_%C3%9Cniversitesi-Cerrahpa%C5%9Fa?oldid=38511598) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "İstanbul Üniversitesi-Cerrahpaşa",
+    "oldid": 38511598,
+    "revision_timestamp": "2026-11-07T16:19:42Z",
+    "permalink": "https://tr.wikipedia.org/wiki/%C4%B0stanbul_%C3%9Cniversitesi-Cerrahpa%C5%9Fa?oldid=38511598",
+    "redirected_from": "İstanbul Üniversitesi-Cerrahpaşa",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "İstanbul Üniversitesi-Cerrahpaşa",
+        "oldid": 38511598,
+        "permalink": "https://tr.wikipedia.org/wiki/%C4%B0stanbul_%C3%9Cniversitesi-Cerrahpa%C5%9Fa?oldid=38511598"
+      }
+    ],
+    "record_id": "istanbul-universitesi-cerrahpasa"
+  }
+}

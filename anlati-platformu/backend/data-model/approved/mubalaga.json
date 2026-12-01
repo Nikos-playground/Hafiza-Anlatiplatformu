@@ -1,0 +1,55 @@
+{
+  "id": "mubalaga",
+  "type": "E5_Event",
+  "title": "Mübalağa",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "edebiyat",
+  "core_sentence": "Abartıcılık ya da mübalağacılık; bir şeyi mantıksal olarak zorlayacak şekilde olduğundan daha büyük, daha önemli, daha çok veya daha az, daha önemsiz gibi gösterme tutumudur.",
+  "detail_sentences": [
+    "Abartıcılık ya da mübalağacılık; bir şeyi mantıksal olarak zorlayacak şekilde olduğundan daha büyük, daha önemli, daha çok veya daha az, daha önemsiz gibi gösterme tutumudur.",
+    "Türk dili ve edebiyatı nda abartma kelimesi, bir düşünce yi aşırı derecede büyülterek ya da küçülterek anlatma eylemini belirten sözbilim terimi olarak hikâye, şiir, tiyatro, şaka, eleştiri ve övgü gibi günlük iletişim esnasında ve edebi eser lerde kullanılır.",
+    "Türk Dil Kurumu na göre sanatsal amaçla yapılan mübalağanın mantık ve gelenek lere uyup uymama durumuna göre tebliğ, iğrak ve gulüv olarak adlandırılan 3 çeşidi bulunmaktadır.",
+    "Abartının yönüne göre ise ifrat ve tefrit olarak adlandırılır.",
+    "Yunan ve Latin yazınlarında, abartıcılığın iki modeli, olmayacak bir dileğ in gerçekleşmesiyle , sayılamayacak sayı biçiminde karşımıza çıkar.",
+    "Olmayacak dileği olağanüstü bir kahraman gerçekleştirir.",
+    "Sayılamayacak sayı izleği, kıyıdaki kumlar, gökteki yıldızlar, denizin dalga ları biçimlerinde görülür.",
+    "Orta Çağ Avrupa yazınında abartıcılık biraz azalır.",
+    "Örneğin düşlemsel anlatıya Petrarca buna öncülük eder.",
+    "Günlük İngilizce ve İngilizce edebiyat terminoloji sinde mübalağa hiperbol(hyperbole) olarak adlandırılmakta olup duygu, deneyim veya tepki lerin yoğunluğunu vurgulamak için kullanılır.",
+    "Örneğin “Seni bin yıldır görmedim” gibi bir ifade, mantık dışı gerçek anlamıyla anlaşılmak için değil, konuşanın tepkisini abartılı biçimde aktarmak içindir.",
+    "Bunun karşıtı olarak ele alınan alttan alma ya da alçak gönüllü ifade edebileceğimiz understatement ile ifade edilir ve bir şeyi olduğundan daha küçük, daha az önemli veya daha az değerli göstererek anlatmak demektir.",
+    "Bu anlatım biçimi, önemsizleştirdiği durumu dolaylı olarak vurgulayabilir; mizah, hiciv ve sözel ironi amacıyla kullanılabilir.",
+    "Bir niteliğin karşıtını olumsuzl ayarak ifade edilmesiyle oluşan litotes ise bu anlatımın özel bir türüdür.",
+    "Çok iyi bir şey için “fena değil” denmesi buna örnektir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/M%C3%BCbala%C4%9Fa?oldid=38323123",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:04:57Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Mübalağa](https://tr.wikipedia.org/wiki/M%C3%BCbala%C4%9Fa?oldid=38323123) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Mübalağa",
+    "oldid": 38323123,
+    "revision_timestamp": "2026-10-25T04:57:36Z",
+    "permalink": "https://tr.wikipedia.org/wiki/M%C3%BCbala%C4%9Fa?oldid=38323123",
+    "redirected_from": "Mübalağa",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Mübalağa",
+        "oldid": 38323123,
+        "permalink": "https://tr.wikipedia.org/wiki/M%C3%BCbala%C4%9Fa?oldid=38323123"
+      }
+    ],
+    "record_id": "mubalaga"
+  }
+}

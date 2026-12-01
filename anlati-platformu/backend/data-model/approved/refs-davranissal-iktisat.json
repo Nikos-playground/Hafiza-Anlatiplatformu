@@ -1,0 +1,50 @@
+{
+  "record_id": "davranissal-iktisat",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "ekonomi-bilim-dali",
+      "title": "Ekonomi (bilim dalı)",
+      "score": 0.99,
+      "reason": "Ortak kavram: ekonomik"
+    },
+    {
+      "id": "1968-kusagi-protestolari",
+      "title": "1968 kuşağı protestoları",
+      "score": 0.99,
+      "reason": "Ortak kavram: sosyal"
+    },
+    {
+      "id": "makroekonomi",
+      "title": "Makroekonomi",
+      "score": 0.99,
+      "reason": "Ortak kavram: ekonomik"
+    },
+    {
+      "id": "matematiksel-sosyoloji",
+      "title": "Matematiksel sosyoloji",
+      "score": 0.99,
+      "reason": "Ortak kavram: sosyal"
+    },
+    {
+      "id": "ekonomi-egitimi",
+      "title": "Ekonomi eğitimi",
+      "score": 0.99,
+      "reason": "Ortak kavram: ekonomik"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "siyaset-bilimi",
+      "title": "Siyaset bilimi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "oyun-teorisi",
+      "title": "Oyun teorisi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

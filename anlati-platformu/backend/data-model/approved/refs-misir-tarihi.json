@@ -1,0 +1,50 @@
+{
+  "record_id": "misir-tarihi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "babil-in-dususu",
+      "title": "Babil'in Düşüşü",
+      "score": 0.99,
+      "reason": "Ortak kavram: eski"
+    },
+    {
+      "id": "arap-2010",
+      "title": "Arap Baharı",
+      "score": 0.99,
+      "reason": "Ortak kavram: mısır"
+    },
+    {
+      "id": "ninova-muharebesi-mo-612",
+      "title": "Ninova Muharebesi (MÖ 612)",
+      "score": 0.99,
+      "reason": "Ortak kavram: mezopotamya"
+    },
+    {
+      "id": "arap-bizans-savaslari",
+      "title": "Arap-Bizans savaşları",
+      "score": 0.99,
+      "reason": "Ortak kavram: dan"
+    },
+    {
+      "id": "emeviler-2",
+      "title": "Emevîler",
+      "score": 0.99,
+      "reason": "Ortak kavram: döneminde"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "atom-1945",
+      "title": "Hiroşima ve Nagasaki",
+      "score": 0.92,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "turkiye-de-anayasal-surec",
+      "title": "Türkiye'de anayasal süreç",
+      "score": 0.87,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

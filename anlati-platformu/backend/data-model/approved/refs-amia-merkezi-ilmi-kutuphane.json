@@ -1,0 +1,19 @@
+{
+  "record_id": "amia-merkezi-ilmi-kutuphane",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "padova-universitesi",
+      "title": "Padova Üniversitesi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "roger-bacon",
+      "title": "Roger Bacon",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

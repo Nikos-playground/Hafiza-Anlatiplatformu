@@ -1,0 +1,52 @@
+{
+  "id": "fusang",
+  "type": "E5_Event",
+  "title": "Fusang",
+  "time_span": {
+    "begin": "1875",
+    "end": "1875"
+  },
+  "actors": [],
+  "place": "Çin",
+  "discipline": "antropoloji",
+  "core_sentence": "Fusang (), Antik Çin edebiyatında anlatılan çoğunlukla Çin'in doğusundaki efsanevi bir ağaç veya konum gibi çeşitli varlıklardır.",
+  "detail_sentences": [
+    "Fusang (), Antik Çin edebiyatında anlatılan çoğunlukla Çin'in doğusundaki efsanevi bir ağaç veya konum gibi çeşitli varlıklardır.",
+    "Dağlar ve Denizler Klasiği ve birçok çağdaş metinde bu terim, alternatif olarak dut veya ebegümeci olarak tanımlanan, iddiaya göre Çin'in uzak bir doğusunda ve belki de Çin'in çeşitli daha somut bölgelerinde yetişen mitolojik bir hayat ağacını tanımlamaktadır.",
+    "Fusang adı verilen ülke, MS 499 yılında yerli Budist misyoner Hui Shen tarafından Da-han'ın 20.000 Çin lisi doğusunda ve aynı zamanda Çin'in doğusunda yer alan bir yer olarak tanımlanmıştır.",
+    "Needham'a göre Da-han, Sibirya'nın Buryat bölgesine karşılık gelir.",
+    "Hui Shen, MS 450'de Kabil'den Çin'e geldi ve MS 458'de gemiyle Fusang'a gitti ve MS 499'da geri döndüğünde bulgularını Çin imparatoruna bildirdi.",
+    "Onun açıklamaları, Yao Silian'ın 7. yüzyıldan kalma Liang Kitabı'nda kayıtlıdır ve Fusang ülkesinde yaşayan bir medeniyeti anlatmaktadır.",
+    "Shen tarafından tanımlanan Fusang'ın Amerika kıtası, Sahalin Adası, Kamçatka Yarımadası veya Kuril Adaları olduğu çeşitli şekillerde öne sürülmüştür.",
+    "Amerika kıtası hipotezi, Joseph de Guignes'in 18. yüzyıl yazılarının 1875'te Charles Godfrey Leland tarafından yeniden basılıp dağıtılmasından sonra, 19. yüzyılın sonları ve 20. yüzyılın başlarında en hararetle tartışılan hipotezdi.",
+    "Ancak aralarında Emil Bretschneider, Berthold Laufer ve Henri Cordier'in de bulunduğu sinologlar bu hipotezi çürüttüler ve Joseph Needham'a göre Amerikan hipotezi I.",
+    "Dünya Savaşı sırasında neredeyse tamamen çürütülmüştü.",
+    "Daha sonraki Çin kayıtlarında, daha az iyi tanımlanmış diğer yerlere Fusang adı verildi.",
+    "Description of Fusang in ancient Chinese literature 《梁書•五十四•列傳四十八》"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Fusang?oldid=38268991",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:57:54Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Fusang](https://tr.wikipedia.org/wiki/Fusang?oldid=38268991) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Fusang",
+    "oldid": 38268991,
+    "revision_timestamp": "2026-10-15T18:31:53Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Fusang?oldid=38268991",
+    "redirected_from": "Fusang",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Fusang",
+        "oldid": 38268991,
+        "permalink": "https://tr.wikipedia.org/wiki/Fusang?oldid=38268991"
+      }
+    ],
+    "record_id": "fusang"
+  }
+}

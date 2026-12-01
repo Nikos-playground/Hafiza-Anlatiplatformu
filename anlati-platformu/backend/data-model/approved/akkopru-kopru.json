@@ -1,0 +1,56 @@
+{
+  "id": "akkopru-kopru",
+  "type": "E5_Event",
+  "title": "Akköprü (köprü)",
+  "time_span": {
+    "begin": "1158",
+    "end": "1997"
+  },
+  "actors": [],
+  "place": "Ankara",
+  "discipline": "tarih",
+  "core_sentence": "Akköprü; Ankara'nın Yenimahalle ilçesinde bulunan tarihi bir köprüdür.",
+  "detail_sentences": [
+    "Akköprü; Ankara'nın Yenimahalle ilçesinde bulunan tarihi bir köprüdür.",
+    "İstanbul Yolu güzergâhında bulunan köprünün altından Ankara Çayı geçer.",
+    "1222 yılında dönemin Ankara valisi Kızıl Bey tarafından yaptırılan köprü eskiden kullanılan Bağdat ticaret yolunun Ankara kavşağında yer almaktadır.",
+    "Osmanlı döneminde kervanların yanı sıra askere ve hacca giden insanların uğurlandığı ve yola çıktıkları nokta olmuştur.",
+    "8 Ağustos 1959 tarihinde kentsel sit alanı olarak tescillendikten sonra çeşitli dönemlerde tadilattan geçmiştir.",
+    "1960'lı yıllarda Karayolları Genel Müdürlüğü tarafından yapılan onarımlar sırasında beton dolgu ile yenilenmiş ve taşıt trafiğine kapanmıştır.",
+    "Uzun yıllar boyunca önemli bir taşımacılık güzergahının parçası olan Akköprü günümüzde sadece yayaların kullanımına açıktır.",
+    "Akköprü ağırlıklı olarak andezit taşından inşa edilmiştir.",
+    "Yapılan çalışmalarda yer yer devşirme taşlar da kullanıldığı ve bazı dönemlerde çimento içerikli harçlarla yapıya müdahale edildiği anlaşılmıştır.",
+    "Yedi adet kemer gözden oluşan köprünün güney ucunda bulunan iki kemer belediye tarafından yapılan çalışmalar sonucunda toprak dolgusu altında kalarak kapanmıştır.",
+    "Gövde taşları büyük oranda yenilenmiş ve zemini betonla kaplanmıştır.",
+    "Sonradan metal korkulukların da eklendiği köprünün batı kısmında çoğu silinmiş ve hasara uğramış olan iki yazıt bulunmaktadır.",
+    "Akköprü, Ankara'nın Yenimahalle ilçesinde, Varlık mahallesinde bulunur.",
+    "ANKAmall alışveriş merkezinin karşısındadır ve 1997 yılında açılan Ankara metrosu'nun 1. aşamasının 12 durağından birinin önünde bulunur.",
+    "Metronun 12 istasyonundan biri Akköprü olarak adlandırılmıştır.",
+    "İstasyon hemzemin olup İvedik istasyonuna 1689, Atatürk Kültür Merkezi istasyonuna 1158 metre uzaklıktadır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Akk%C3%B6pr%C3%BC_%28k%C3%B6pr%C3%BC%29?oldid=36879298",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:27:13Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Akköprü (köprü)](https://tr.wikipedia.org/wiki/Akk%C3%B6pr%C3%BC_%28k%C3%B6pr%C3%BC%29?oldid=36879298) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Akköprü (köprü)",
+    "oldid": 36879298,
+    "revision_timestamp": "2026-03-08T00:02:45Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Akk%C3%B6pr%C3%BC_%28k%C3%B6pr%C3%BC%29?oldid=36879298",
+    "redirected_from": "Akköprü (köprü)",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Akköprü (köprü)",
+        "oldid": 36879298,
+        "permalink": "https://tr.wikipedia.org/wiki/Akk%C3%B6pr%C3%BC_%28k%C3%B6pr%C3%BC%29?oldid=36879298"
+      }
+    ],
+    "record_id": "akkopru-kopru"
+  }
+}

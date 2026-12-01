@@ -1,0 +1,50 @@
+{
+  "record_id": "ninova-muharebesi-mo-612",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "osmanli-imparatorlugu",
+      "title": "Osmanlı İmparatorluğu",
+      "score": 0.99,
+      "reason": "Ortak kavram: karşı"
+    },
+    {
+      "id": "babil-mo539",
+      "title": "Babil'in düşüşü",
+      "score": 0.99,
+      "reason": "Ortak kavram: mparatorluğu"
+    },
+    {
+      "id": "semerkant",
+      "title": "Semerkant",
+      "score": 0.99,
+      "reason": "Ortak kavram: ele"
+    },
+    {
+      "id": "hammurabi",
+      "title": "Hammurabi",
+      "score": 0.99,
+      "reason": "Ortak kavram: ele"
+    },
+    {
+      "id": "baburluler",
+      "title": "Babürlüler",
+      "score": 0.99,
+      "reason": "Ortak kavram: mparatorluğu"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "hacims-seferleri-1095",
+      "title": "Haçlı Seferleri'nin ilanı",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "mescid-i-aksa",
+      "title": "Mescid-i Aksa",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

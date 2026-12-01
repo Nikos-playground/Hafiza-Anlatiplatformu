@@ -1,0 +1,49 @@
+{
+  "record_id": "yurdusev-ozsokmenler",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "adana-arkeoloji-muzesi",
+      "title": "Adana Arkeoloji Müzesi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ankara-universitesi-dil-ve-tarih-cografya-fakultesi",
+      "title": "Ankara Üniversitesi Dil ve Tarih-Coğrafya Fakültesi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "apacik-radyo",
+      "title": "Apaçık Radyo",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "aydin-arkeoloji-muzesi",
+      "title": "Aydın Arkeoloji Müzesi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "fusun-ertug",
+      "title": "Füsun Ertuğ",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "guven-arsebuk",
+      "title": "Güven Arsebük",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kon-tiki-kitap",
+      "title": "Kon-Tiki (kitap)",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

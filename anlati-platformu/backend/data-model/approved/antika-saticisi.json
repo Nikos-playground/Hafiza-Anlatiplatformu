@@ -1,0 +1,52 @@
+{
+  "id": "antika-saticisi",
+  "type": "E5_Event",
+  "title": "Antika satıcısı",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "tarih",
+  "core_sentence": "Antikacı eski ya da onarılmış sanat eseri, mobilya ya da süs eşyasının ticaretini yapan bir kimsedir.",
+  "detail_sentences": [
+    "Antikacı eski ya da onarılmış sanat eseri, mobilya ya da süs eşyasının ticaretini yapan bir kimsedir.",
+    "Sattığı eşyanın tarih ve sanat değeri oldukça büyüktür.",
+    "Eskiciler rastgele eski eşya satan kimselerdir.",
+    "Hâlbuki antikacı ender bulunan ve sanat açısından çok değerli olan eski eşyayı satar.",
+    "Profesyonel antikacının sanat tarihi ve arkeolojiden anlaması gerekir.",
+    "Zevk sahibi kimseler olan antikacılar kimi zaman belli türde, belli bir dönemdeki ya da belli bir tarzdaki eserlerde uzmanlaşır.",
+    "Genellikle taşradan eski ve hakiki eserleri arar ve bunları, bazen bir şatonun tavanarasında, bazen bir köylünün evinde bulur.",
+    "Sonra bulduklarının, büyük bir titizlikle hangi tarihten, hangi devirden kaldıklarını tespite çalışır.",
+    "Dükkânına dönünce de bunları değerlendirmeyi bilir.",
+    "Antikacı, bulduğu eşyayı ya temizlemeyip oldukları gibi muhafaza eder ya da bunları onarır.",
+    "Son zamanlarda halkın eski ya da yabancı stillere olan merakı yüzünden antika eşya alım satımı yaygınlaşmıştır.",
+    "Abd-al Latif al-Baghdadi Ma'ad al-Mustansir Billah Ibn Abd-el-Hakem Muhammad al-Idrisi Nasir Khusrav Al-Kindi Al-Maqrizi Ahmad İbn Tulun Olaus Wormius Shen Kuo John Leland"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Antika_sat%C4%B1c%C4%B1s%C4%B1?oldid=34535740",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:17:09Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Antika satıcısı](https://tr.wikipedia.org/wiki/Antika_sat%C4%B1c%C4%B1s%C4%B1?oldid=34535740) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Antika satıcısı",
+    "oldid": 34535740,
+    "revision_timestamp": "2024-12-24T18:41:51Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Antika_sat%C4%B1c%C4%B1s%C4%B1?oldid=34535740",
+    "redirected_from": "Antika satıcısı",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Antika satıcısı",
+        "oldid": 34535740,
+        "permalink": "https://tr.wikipedia.org/wiki/Antika_sat%C4%B1c%C4%B1s%C4%B1?oldid=34535740"
+      }
+    ],
+    "record_id": "antika-saticisi"
+  }
+}

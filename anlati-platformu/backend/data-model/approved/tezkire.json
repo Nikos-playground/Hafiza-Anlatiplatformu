@@ -1,0 +1,72 @@
+{
+  "id": "tezkire",
+  "type": "E5_Event",
+  "title": "Tezkire",
+  "time_span": {
+    "begin": "1220",
+    "end": "1220"
+  },
+  "actors": [],
+  "place": "İran",
+  "discipline": "edebiyat",
+  "core_sentence": "Tezkire, sözcük anlamıyla \"zikredilen, zikri geçen\" anlamına gelen, Fars ve Türk edebiyatlarında kişilerin yaşamlarını, eserlerini ve edebi kişiliklerini anlatan eserlere verilen ortak addır.",
+  "detail_sentences": [
+    "Tezkire, sözcük anlamıyla \"zikredilen, zikri geçen\" anlamına gelen, Fars ve Türk edebiyatlarında kişilerin yaşamlarını, eserlerini ve edebi kişiliklerini anlatan eserlere verilen ortak addır.",
+    "Tezkireler ilk kez İran edebiyatında ortaya çıkmıştır.",
+    "Şairlerin biyografilerinden oluşan tezkirelere \"Şuarâ tezkireleri\" denir ve genellikle şairlerin isimleri veya mahlasları dikkate alınarak alfabetik düzenlenmiştir.",
+    "Birkaç nadir örneği olmakla birlikte şairler dışındaki sanatçılar için de tezkireler yazılmıştır.",
+    "Hattat tezkirelerine Tezkiretü'l–Hattatin; evliya tezkirelerine Tezkiretü'l–Evliya denilmektedir.",
+    "Mensur yazılmakla birlikte içinde manzum kısımların yer aldığı örnekler de vardır.",
+    "Tezkireler bugünkü edebiyat tarihlerinin ve şiir antolojilerin yerini tutmaktadır.",
+    "İçlerinde en az yüz civarında şair bulunur ve bu yönleriyle şekil olarak günümüzdeki, yazarlar veya şairler sözlüğü gibi eserlere benzerler.",
+    "Konularını şairlerin hayatları, kişilikleri, edebî faaliyetleri ve eserleri oluşturmaktadır.",
+    "Tezkireler, çok ayrıntılı olmamakla beraber, biyografi eserleri olarak da kabul edilebilirler.",
+    "Tezkirelerde şairlerin hayatı hakkında bilgi verilir, kişilikleri ve eserleri üzerine değerlendirmeler yapılır ve eserlerinden örnekler verilir.",
+    "Bu yönüyle edebî eleştiriler içerdiği söylenebilir.",
+    "Tezkireciler bunu yaparken uslûbun sanatlı ve ahenkli olmasına da özen göstermektedir.",
+    "Öyle ki, bu yönleriyle tezkireler aynı zamanda birer edebî eser niteliği taşımaktadır.",
+    "Şairlerin gerek tezkireye alınışlarında, gerekse eser ve şiirlerinden verilen örneklerin belirlenmesinde tezkirecinin zevk ve tercihi rol oynamaktadır.",
+    "Tezkireler çağının bir edebiyat ve kültür ürünüdür.",
+    "Yazıldığı çağın sosyal, kültürel, sanatsal ortamını içerir.",
+    "Aynı zamanda günümüz araştırmaları için değerli birer belge ve kaynak durumundadır.",
+    "Fars edebiyatındaki ilk tezkire Ferîdüddin Attâr'ın 1220 yılında yazdığı ve yetmiş iki sûfînin biyografisini içeren Tezkiretü'l-evliyâ adlı Farsça eserdir.",
+    "Bazı bölümlerinde kadın şairlere yer verilen tezkireler olduğu gibi sadece kadın şairlerin biyografilerinden oluşan tezkireler de yazılmıştır.",
+    "Farsça dilinde ve yirmi üç kadın şairin yaşamlarından oluşan ilk kadın şuarâ tezkiresi olan Cevâhirü’l-ʿacâʾib Fahrî-i Herâtî tarafından yazılmıştır.",
+    "Eser Teẕkiretü’n-nisâ adıyla da bilinmektedir.",
+    "Türk edebiyatında ise şair tezkiresi yazma geleneği 15. yüzyılda Çağatay sahasında Ali Şir Nevaî tarafından kaleme alınan Mecâlisü'n-Nefâis ile Anadolu sahasında ise Sehi Bey'in yazdığı Heşt Behişt ile başlayarak, asırlarca kesintiye uğramadan devam etmiştir.",
+    "Türk edebiyatındaki ilk tezkire Ali Şir Nevaî'nin 461 kişinin yer aldığı Mecâlisü'n-Nefâis adlı eseridir ve tezkire yazma geleneği bu esere dayanır.",
+    "Türk edebiyatında sırasıyla 16. yüzyılda Sehi Bey, Latifî, Aşık Çelebi, Kınalızâde Hasan Çelebi, Ahdî ve Beyanî; 17. yüzyılda Sâdıkî, Riyâzî, Fâizî, Rızâ, Yümnî, Asımm ve Güftî; 18. yüzyılda Mûcib, Safâyî, Sâlim, Beliğ, Safvet, Râmiz; 19. yüzyılda da Fatin gibi belli başlı tezkire yazarları mevcuttur.",
+    "Bunların dışında da yazılmış çok sayıda tezkire mevcuttur.",
+    "Anadolu sahasında yazılan ilk tezkire Sehi Bey'e ait olup Heşt Behişt (Sekiz Cennet) ismini taşımaktadır.",
+    "16. yüzyılda yaşayan Latifi (1491-1582) şiirleri de bulunmasına rağmen Türk edebiyatında tezkiresiyle ünlü bir yazardır.",
+    "Latifi tezkiresinde 310 şaire yer vermiştir ve sanatçıları objektif olarak değerlendirmemiştir.",
+    "Latifi tezkiresi bu yönüyle edebi tenkit örneğidir.",
+    "Süleyman'a sunduğu kendi adıyla anılan tezkiresi, 1896'da Şuarâ Tezkiresi adıyla yayınlanmıştır.",
+    "Cumhuriyet döneminde bu tezkireler üzerinde birçok çalışmalar yapılmış, bazı tezkireler latinize edilerek basılmıştır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Tezkire?oldid=36046381",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:00:11Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Tezkire](https://tr.wikipedia.org/wiki/Tezkire?oldid=36046381) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Tezkire",
+    "oldid": 36046381,
+    "revision_timestamp": "2025-09-19T20:03:05Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Tezkire?oldid=36046381",
+    "redirected_from": "Tezkire",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Tezkire",
+        "oldid": 36046381,
+        "permalink": "https://tr.wikipedia.org/wiki/Tezkire?oldid=36046381"
+      }
+    ],
+    "record_id": "tezkire"
+  }
+}

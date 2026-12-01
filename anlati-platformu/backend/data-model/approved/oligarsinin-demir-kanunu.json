@@ -1,0 +1,59 @@
+{
+  "id": "oligarsinin-demir-kanunu",
+  "type": "E5_Event",
+  "title": "Oligarşinin Demir Kanunu",
+  "time_span": {
+    "begin": "1911",
+    "end": "1911"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "sosyoloji",
+  "core_sentence": "Oligarşinin Demir Kanunu, Alman doğumlu İtalyan sosyolog Robert Michels tarafından 1911 yılında geliştirilen bir politik teoridir.",
+  "detail_sentences": [
+    "Oligarşinin Demir Kanunu, Alman doğumlu İtalyan sosyolog Robert Michels tarafından 1911 yılında geliştirilen bir politik teoridir.",
+    "Bu teori, herhangi bir demokratik organizasyonda yönetimin bir elit grup ya da oligarşi tarafından icra edilmesinin organizasyonun 'taktiksel ve teknik gereklilikleri' kapsamında kaçınılmaz olduğunu öne sürer.",
+    "Oligarşinin Demir Kanunu göre, karar vericiler, doğrulanmak ihtiyacı içinde olduklarından dolayı, destek elde etmek için bilgiyi manipüle etmektedirler.",
+    "Liderin etrafındaki insanlar doğru bilgiyi (nüfus sayımları, propaganda gibi) engellemektedirler.",
+    "İktidar gücü gerçekleri görmeyi engellemektedir.",
+    "Meselâ, bir kişi sadece halihazırda iktidarda olması sebebiyle seçilebilmektedir.",
+    "Başarısızlığına rağmen sırf kendi temsilcileri olduğu için, kendi seçim bölgesinde takdir edilmektedir.",
+    "Seçilmişlerin seçmenler, vekillerin vekalet verenler, delegelerin delege edenler üzerinde egemenlik kurmasına yol açan örgütün kendisidir.",
+    "Örgütten bahseden gerçekte oligarşiden bahsediyor demektir.",
+    "İlk kez 1911'de yayınlanan bu sözler Michels'e ait ünlü “oligarşinin tunç (demir) kanunu”nu özetlemektedir.",
+    "O zamanlar genç bir Alman sosyoloğu olan Robert Michels, Siyasal Partiler isimli eserinde, geleneksel demokrasi ve sosyalizm teorisinin dayandığı ve Rouseau'nun doğrudan halk demokrasisi kavramına karşıt olan böyle bir temel siyasi görüşü ortaya koymuş oluyordu.",
+    "Michels'e göre modern insan çözümsüz bir kısır döngü ile karşı karşıyadır; şöyle ki, insanın ulus devletler, sendikalar, siyasi partiler ya da kilise gibi büyük kurumların tepesindeki az sayıda yöneticiye etkin bir güç devretmeksizin bu çeşit kurumlara kurup yaşatması mümkün değildir.",
+    "Demokrasi ile büyük çaplı sosyal örgütlerin bağdaşamadığını göstermek amacıyla Michels Almanya'daki ve diğer ülkelerdeki Sosyalist partilerin davranışlarını incelemiştir.",
+    "O dönemde bu partiler demokrasinin yaygınlaştırılması fikrine en bağlı kurumları temsil etmekteydiler.Uzun bir süre Alman sosyalist hareketinde bizzat etkinlik göstermiş biri olarak Michels, o zaman dünyadaki en büyük sosyalist parti olan Alman Sosyal Demokrat Partisi'nin oligarşik yapısına ilişkin ayrıntılı bir analiz sunmuştur.",
+    "Tutucu sağ partilerin iç yapılarında demokratik olmadıklarını göstermeye yönelik bir iddia Michels'in tezini kanıtlaması açısından uygun değildi, çünkü Almanya'daki ve diğer Avrupa ülkelerindeki tutucuların çoğu, demokrasiye yani çoğunluğun sosyal politikayı belirleme hakkı ya da gücü olduğuna zaten inanmıyorlardı.",
+    "Buna karşılık sosyalistler yetişkinlerin oy hakkı, ifade özgürlüğü ve her düzeydeki kamusal ve ekonomik kurumların işleyişine halkın katılımı için mücadele veriyorlardı.",
+    "Bu partiler kendi iç yapılarında demokratik olmadıkları takdirde toplumu demokratikleştirme çabalarının tümüyle başarısız kalması kaçınılmaz olacaktı.",
+    "Demokrasi ve Oligarşinin Tunç Kanunu 15 Oligarşi yönündeki bu eğilimin sebepleri nelerdir?",
+    "Michels işte bu soruya cevap aramıştır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Oligar%C5%9Finin_Demir_Kanunu?oldid=36387867",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:10:16Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Oligarşinin Demir Kanunu](https://tr.wikipedia.org/wiki/Oligar%C5%9Finin_Demir_Kanunu?oldid=36387867) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Oligarşinin Demir Kanunu",
+    "oldid": 36387867,
+    "revision_timestamp": "2025-11-13T12:00:39Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Oligar%C5%9Finin_Demir_Kanunu?oldid=36387867",
+    "redirected_from": "Oligarşinin Demir Kanunu",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Oligarşinin Demir Kanunu",
+        "oldid": 36387867,
+        "permalink": "https://tr.wikipedia.org/wiki/Oligar%C5%9Finin_Demir_Kanunu?oldid=36387867"
+      }
+    ],
+    "record_id": "oligarsinin-demir-kanunu"
+  }
+}

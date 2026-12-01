@@ -1,0 +1,56 @@
+{
+  "id": "misirbilim",
+  "type": "E5_Event",
+  "title": "Mısırbilim",
+  "time_span": {
+    "begin": "1809",
+    "end": "2008"
+  },
+  "actors": [],
+  "place": "Mısır",
+  "discipline": "tarih",
+  "core_sentence": "Mısırbilim, Mısıroloji veya Ejiptoloji, Antik Mısır ve Mısır'ın tarihi konularını inceleyen bir bilim dalıdır.",
+  "detail_sentences": [
+    "Mısırbilim, Mısıroloji veya Ejiptoloji, Antik Mısır ve Mısır'ın tarihi konularını inceleyen bir bilim dalıdır.",
+    "Antik çağ tarihi ve arkeoloji bilimlerinin bir alt koludur.",
+    "Mısırbilimi ile uğraşan kişilere Mısırbilimci ya da Mısırolog adı verilmektedir.",
+    "Bilim dalının doğuşuna neden olan en önemli olay, Fransa'nın Mısır Seferi takip eden dönemde Fransız bilim insanı Jean François Champollion'un 3 dilli (Antik Yunanca, Demotik, Hiyeroglif) Rosetta taşı yardımı ile hiyeroglifler i deşifre etmesi olmuştur.",
+    "Napolyon'un bu sefere çıkarken 35000 adamının arasında 167 önemli bilim insanını götürdüğü ve bu bilim insanlarının karşılaştıkları zengin antik kültürü çalıştıkları bilinmektedir.",
+    "1809 yılından başlayarak 1829 yılına kadar seriler halinde yayınlanan Description de l'Égypte adlı eser, batılı bilim insanlarının Mısır ile bilimsel olarak ilgilendiği ilk önemli eserdir.",
+    "19. yüzyılda koleksiyonlar, sergiler ve müzeler ile birlikte yükselerek artan Mısır tarihine duyulan ilgi, 1831 yılında Paris'te kurulan ve Champollion'un yönettiği Mısırbilim kürsüsü ve daha sonraları 1846'da Berlin'de kurulan ve yönetimi Karl Richard Lepsius'a verilen Mısırbilim kürsüsü ile bilimsel bir zemin kazanır.",
+    "Lepsius tarafından 1842-1845 yıllarında gerçekleştirilen bilimsel Mısır seyahatleri, 67 yeni piramidin keşfi ile sonuçlanır.",
+    "Buluntuların çoğalması ile eşdeğerli artan Mısır ilgisi, 1867 yılında Göttingen'de yeni bir Mısırbilim kürsüsü kurulması ile sonuçlanır.",
+    "Bu bölümün başına Brugsch Paşa lakabı ile bilinen Heinrich Brugsch atanır ve bu bölüm Almanya'da kurulan ikinci Mısırbilim dalı olur.",
+    "20. yüzyıla gelindiğinde artık Mısırbilim'in başucu kitapları olarak adlandırılabilecek Mısır dili sözlükleri ve ansiklopedileri yayınlanır.",
+    "Bu zamana değin filolojik konulara yoğunlaşmış olan bölüm, arkeolojik araştırmalara da ağırlık vermeye başlar.",
+    "Bunun dışında Jsesh, WinGlyph ve Visual Glyph gibi hiyeroglifler ile çalışmayı kolaylaştıran programlar yazılır.",
+    "Erik Hornung, Mısırbilime Giriş, [2004, İstanbul] Erik Hornung, Mısır Tarihi, [2008, İstanbul] Edebiyat.",
+    "Erik Hornung, Kadim Mısır Ötedünya Kitapları [2006, İstanbul] Ezoterizm.",
+    "Liste, Mısıroloji topluluklarını ve Enstitülerini gösterir"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/M%C4%B1s%C4%B1rbilim?oldid=35205861",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:22:53Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Mısırbilim](https://tr.wikipedia.org/wiki/M%C4%B1s%C4%B1rbilim?oldid=35205861) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Mısırbilim",
+    "oldid": 35205861,
+    "revision_timestamp": "2025-04-10T21:31:59Z",
+    "permalink": "https://tr.wikipedia.org/wiki/M%C4%B1s%C4%B1rbilim?oldid=35205861",
+    "redirected_from": "Mısırbilim",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Mısırbilim",
+        "oldid": 35205861,
+        "permalink": "https://tr.wikipedia.org/wiki/M%C4%B1s%C4%B1rbilim?oldid=35205861"
+      }
+    ],
+    "record_id": "misirbilim"
+  }
+}

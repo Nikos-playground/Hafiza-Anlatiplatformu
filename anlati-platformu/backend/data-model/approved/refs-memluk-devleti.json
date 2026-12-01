@@ -1,0 +1,50 @@
+{
+  "record_id": "memluk-devleti",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "eyyubiler",
+      "title": "Eyyûbîler",
+      "score": 0.99,
+      "reason": "Ortak kavram: devleti"
+    },
+    {
+      "id": "delhi-sultanligi",
+      "title": "Delhi Sultanlığı",
+      "score": 0.99,
+      "reason": "Ortak kavram: yılları"
+    },
+    {
+      "id": "altin-orda-devleti",
+      "title": "Altın Orda Devleti",
+      "score": 0.98,
+      "reason": "Ortak kavram: devleti"
+    },
+    {
+      "id": "selahaddin-eyyubi",
+      "title": "Selahaddin Eyyûbî",
+      "score": 0.95,
+      "reason": "Ortak kavram: almıştır"
+    },
+    {
+      "id": "islam-tarihi",
+      "title": "İslam tarihi",
+      "score": 0.92,
+      "reason": "Ortak kavram: devleti"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "ninova-muharebesi-mo-612",
+      "title": "Ninova Muharebesi (MÖ 612)",
+      "score": 0.77,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "tekkekoy-magaralari-arkeoloji-vadisi",
+      "title": "Tekkeköy Mağaraları Arkeoloji Vadisi",
+      "score": 0.76,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

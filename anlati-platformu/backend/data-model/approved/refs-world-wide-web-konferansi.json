@@ -1,0 +1,50 @@
+{
+  "record_id": "world-wide-web-konferansi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "bilim-internet-1991",
+      "title": "World Wide Web: Berners-Lee",
+      "score": 0.99,
+      "reason": "Ortak kavram: çapında"
+    },
+    {
+      "id": "bilim-web-1991",
+      "title": "World Wide Web: Tim Berners-Lee",
+      "score": 0.99,
+      "reason": "Ortak kavram: çapında"
+    },
+    {
+      "id": "internet-1991",
+      "title": "World Wide Web'in doğuşu",
+      "score": 0.99,
+      "reason": "Ortak kavram: çapında"
+    },
+    {
+      "id": "tim-berners-lee",
+      "title": "Tim Berners-Lee",
+      "score": 0.99,
+      "reason": "Ortak kavram: çapında"
+    },
+    {
+      "id": "internetin-tarihi",
+      "title": "İnternetin tarihi",
+      "score": 0.99,
+      "reason": "Ortak kavram: yıl"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "turkiye",
+      "title": "Türkiye",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "postmodern-felsefe",
+      "title": "Postmodern felsefe",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

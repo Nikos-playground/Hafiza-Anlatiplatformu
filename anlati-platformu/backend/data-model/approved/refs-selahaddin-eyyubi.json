@@ -1,0 +1,50 @@
+{
+  "record_id": "selahaddin-eyyubi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "eyyubiler",
+      "title": "Eyyûbîler",
+      "score": 0.99,
+      "reason": "Ortak kavram: müslüman"
+    },
+    {
+      "id": "hacims-seferleri-1095",
+      "title": "Haçlı Seferleri'nin ilanı",
+      "score": 0.99,
+      "reason": "Ortak kavram: müslüman"
+    },
+    {
+      "id": "arap-bizans-savaslari",
+      "title": "Arap-Bizans savaşları",
+      "score": 0.99,
+      "reason": "Ortak kavram: arapların"
+    },
+    {
+      "id": "kuzey-hacli-seferleri",
+      "title": "Kuzey Haçlı Seferleri",
+      "score": 0.99,
+      "reason": "Ortak kavram: seferi"
+    },
+    {
+      "id": "mescid-i-aksa",
+      "title": "Mescid-i Aksa",
+      "score": 0.99,
+      "reason": "Ortak kavram: kudüs"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "amerika-birlesik-devletleri",
+      "title": "Amerika Birleşik Devletleri",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "mandira-filozofu",
+      "title": "Mandıra Filozofu",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

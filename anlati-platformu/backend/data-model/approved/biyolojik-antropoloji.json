@@ -1,0 +1,53 @@
+{
+  "id": "biyolojik-antropoloji",
+  "type": "E5_Event",
+  "title": "Biyolojik antropoloji",
+  "time_span": {
+    "begin": "2000",
+    "end": "2000"
+  },
+  "actors": [],
+  "place": "Dünya",
+  "discipline": "antropoloji",
+  "core_sentence": "Biyolojik antropoloji veya Fiziksel antropoloji, insanların, Homininilerin ve Primatların biyolojik evrim ve davranışsal yönlerini evrimsel bir bakış açısıyla inceleyen bilimsel bir disiplindir.",
+  "detail_sentences": [
+    "Biyolojik antropoloji veya Fiziksel antropoloji, insanların, Homininilerin ve Primatların biyolojik evrim ve davranışsal yönlerini evrimsel bir bakış açısıyla inceleyen bilimsel bir disiplindir.",
+    "Antropolojinin bir alt alanı olan Biyolojik antropoloji, insanları sistematik olarak biyolojik bir perspektiften inceler.",
+    "Antropolojinin bir alt alanı olan Biyolojik antropoloji, kendi içinde de birçok alt dala bölünmüştür.",
+    "Adli antropoloji: Fiziksel antropoloji ve insan osteolojisi biliminin yasal bir ortamda, çoğunlukla mağdurun kalıntılarının ayrışmanın ileri aşamalarında olduğu ceza davalarında uygulandığı alt daldır.",
+    "İnsan biyolojisi: İnsanları genetik, evrim, fizyoloji, anatomi, epidemiyoloji, antropoloji, ekoloji, beslenme, popülasyon genetiği ve sosyokültürel etkiler gibi birçok farklı bilgi alanının etkileri ve etkileşimi yoluyla inceleyen alt daldır.",
+    "Hominini canlılarının neslinin tükenmesi nedeniyle fosil kayıtlardan sıkça yararlanılır.",
+    "Biyoarkeoloji: Geçmiş insan kültürlerinin incelenmesi adına arkeolojik bağlamda ele geçirilen insan kalıntılarını inceleyen alt daldır.",
+    "Bu çalışmalarda ele geçirilen kalıntılar sıklıkla kemikler olsa da kendini korumuş dokularıda içerebilmektedir.",
+    "Evrimsel biyoloji: Tek bir ortak atadan başlayarak, dünyadaki yaşam çeşitliliğini üreten evrimsel süreçlerin inceleyen alt daldır.",
+    "Evrimsel psikoloji: Psikolojik özellikleri çağdaş evrimsel bir bakış açısıyla inceleyen alt daldır.",
+    "Paleoantropoloji: İnsan soyunun yanı sıra insan evriminin gerçekleştiği çevredeki morfolojik ve davranışsal değişiklikleri belirlemek için esas olarak soyu tükenmiş hominin ve diğer primat türlerinin kalıntılarını kullanan, insan evrimine ilişkin fosil kanıtlarının inceleyen alt daldır.",
+    "Paleopatoloji: Fosilleri ve kemik kalıntılarını inceleyerek, geçmişteki insan ve hayvan bedenlerini etkilemiş olan hastalıkları inceleyen alt daldır.",
+    "Primatoloji: İnsan dışı primatların davranışlarını, morfolojisini ve genetiğini inceleyen alt daldır.",
+    "Bu süreçler doğal seçilim, ortak soy ve türleşmeyi içerir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Biyolojik_antropoloji?oldid=38375887",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Biyolojik antropoloji](https://tr.wikipedia.org/wiki/Biyolojik_antropoloji?oldid=38375887) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Biyolojik antropoloji",
+    "oldid": 38375887,
+    "revision_timestamp": "2026-10-30T22:30:22Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Biyolojik_antropoloji?oldid=38375887",
+    "redirected_from": "Biyolojik antropoloji",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Biyolojik antropoloji",
+        "oldid": 38375887,
+        "permalink": "https://tr.wikipedia.org/wiki/Biyolojik_antropoloji?oldid=38375887"
+      }
+    ]
+  }
+}

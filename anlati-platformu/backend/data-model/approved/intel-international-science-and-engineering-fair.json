@@ -1,0 +1,71 @@
+{
+  "id": "intel-international-science-and-engineering-fair",
+  "type": "E5_Event",
+  "title": "Intel International Science and Engineering Fair",
+  "time_span": {
+    "begin": "1500",
+    "end": "2018"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "bilim",
+  "core_sentence": "Regeneron International Science and Engineering Fair(Regeneron ISEF) (Türkçe: Regeneron Uluslararası Bilim ve Mühendislik Fuarı), Dünyanın en büyük üniversite öncesi bilimsel araştırma fuarıdır.",
+  "detail_sentences": [
+    "Regeneron International Science and Engineering Fair(Regeneron ISEF) (Türkçe: Regeneron Uluslararası Bilim ve Mühendislik Fuarı), Dünyanın en büyük üniversite öncesi bilimsel araştırma fuarıdır.",
+    "Society for Science and the Public tarafından idare edilmektedir.",
+    "Her Mayıs, yaklaşık 70 ülke ve bölgede 1500'den fazla öğrenci; burs ve öğrenim için fuara rekabet gelmektedir.",
+    "Bilimsel geziler yapılmakta, üniversite bursu ve 50.000$'dan büyük ödüller verilmektedir.",
+    "Her sene verilen ödüllerin toplam değeri 4 000 000$'ı aşmaktadır.",
+    "Regeneron Uluslararası Bilim ve Mühendislik Fuarı, 1950 yılında Science Service(şimdiki adı Society for Science and the Public) tarafından açıldı.",
+    "Şu an ise ana sponsorluğunu Regeneron ilaç şirketi üstlenmektedir.",
+    "2012'ye gelindiğinde 7 ISEF ödülü alan bilim insanı Nobel Ödülü'nü almıştır.",
+    "Ev sahibi şehir bir kongre merkezi hazırlar ve etkinlik için otel konaklama düzenler.",
+    "Etkinlikleri düzenleyip, kongre merkezi etrafında turları yönetir.",
+    "INTEL ISEF'e ev sahipliği yapması planlanan bölgeler.",
+    "2005 yılında düzenlenen Phoenix, Arizona, 08-14 Mayıs.",
+    "2006 yılında düzenlenen Indianapolis, Indiana, 07-12 Mayıs.",
+    "2007 yılında düzenlenen Albuquerque, New Mexico, 13-19 Mayıs.",
+    "2008 yılında düzenlenen Atlanta, Georgia, 11-17 Mayıs.",
+    "2009 yılında düzenlenen Reno, Nevada, 10-15 Mayıs.",
+    "2010 yılında düzenlenen San Jose, Kaliforniya, 09-14 Mayıs.",
+    "2011 yılında düzenlenen Los Angeles, Kaliforniya, 08-13 Mayıs.",
+    "2012 yılında düzenlenen Pittsburgh, Pennsylvania, 13-18 Mayıs.",
+    "2013 yılında düzenlenen Phoenix, Arizona, 12-17 Mayıs.",
+    "2014 yılında düzenlenen Los Angeles, Kaliforniya, 11-16 Mayıs.",
+    "2015 yılında düzenlenecek olan Pittsburgh, Pennsylvania, 10-15 Mayıs.",
+    "2016 yılında düzenlenecek olan Phoenix, Arizona, 08-13 Mayıs.",
+    "2017 yılında düzenlenecek olan Los Angeles, Kaliforniya, 14-19 Mayıs.",
+    "2018 yılında düzenlenecek olan Pittsburgh, Pennsylvania, 13-19 Mayıs.",
+    "2019 yılında düzenlenecek olan Phoenix, Arizona, 12-17 Mayıs.",
+    "Moore Ödülü 75 000$ burs ödülü verilmektedir.",
+    "Kategoride En İyi Ödülü'nü alanlardan seçilir.",
+    "Intel Vakfı Genç Bilim İnsanı Ödülü Bu ödülü kazanan 50.000 dolar para ödülü alır.",
+    "Herschbach SIYSS Ödülü Genç Bilginler Avrupa Birliği Yarışması Intel Kategoride En İyi Ödülü Kategori kazananlarına 5 000 dolar okul bursu verilir.",
+    "Kazanaların temsil ettikleri okula 1 000$ verilir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Intel_International_Science_and_Engineering_Fair?oldid=37414500",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:28:44Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Intel International Science and Engineering Fair](https://tr.wikipedia.org/wiki/Intel_International_Science_and_Engineering_Fair?oldid=37414500) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Intel International Science and Engineering Fair",
+    "oldid": 37414500,
+    "revision_timestamp": "2026-06-30T23:44:10Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Intel_International_Science_and_Engineering_Fair?oldid=37414500",
+    "redirected_from": "Intel International Science and Engineering Fair",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Intel International Science and Engineering Fair",
+        "oldid": 37414500,
+        "permalink": "https://tr.wikipedia.org/wiki/Intel_International_Science_and_Engineering_Fair?oldid=37414500"
+      }
+    ],
+    "record_id": "intel-international-science-and-engineering-fair"
+  }
+}

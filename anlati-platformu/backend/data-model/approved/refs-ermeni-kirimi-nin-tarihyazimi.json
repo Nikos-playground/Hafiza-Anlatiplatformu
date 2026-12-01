@@ -1,0 +1,49 @@
+{
+  "record_id": "ermeni-kirimi-nin-tarihyazimi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "cin-turkiye-iliskileri",
+      "title": "Çin-Türkiye ilişkileri",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "cokparti-1946",
+      "title": "Çok partili hayata geçiş",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "dunya-bankasi",
+      "title": "Dünya Bankası",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "milli-turk-talebe-birligi-1916",
+      "title": "Millî Türk Talebe Birliği (1916)",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "post-kemalizm",
+      "title": "Post-Kemalizm",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "troya",
+      "title": "Troya",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "troya-2",
+      "title": "Troya",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

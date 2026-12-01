@@ -1,0 +1,50 @@
+{
+  "record_id": "apollo-ay-modulu",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "ay-a-aslinda-gidilmedigi-iddiasi",
+      "title": "Ay'a aslında gidilmediği iddiası",
+      "score": 0.99,
+      "reason": "Ortak kavram: alır"
+    },
+    {
+      "id": "bilim-uzay-1969",
+      "title": "Ay'a İniş: Apollo 11",
+      "score": 0.99,
+      "reason": "Ortak kavram: uzay"
+    },
+    {
+      "id": "galileo-uzay-araci",
+      "title": "Galileo (uzay aracı)",
+      "score": 0.99,
+      "reason": "Ortak kavram: edilmiştir"
+    },
+    {
+      "id": "ay-1969",
+      "title": "Ay'a iniş",
+      "score": 0.96,
+      "reason": "Ortak kavram: uzay"
+    },
+    {
+      "id": "turbofan",
+      "title": "Turbofan",
+      "score": 0.88,
+      "reason": "Ortak kavram: oluşan"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "nazi-almanyasi",
+      "title": "Nazi Almanyası",
+      "score": 0.73,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "cin-ay-kesif-programi",
+      "title": "Çin Ay Keşif Programı",
+      "score": 0.68,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

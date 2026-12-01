@@ -1,0 +1,54 @@
+{
+  "id": "sosyal-muhafazakarlik",
+  "type": "E5_Event",
+  "title": "Sosyal muhafazakârlık",
+  "time_span": {
+    "begin": "1800",
+    "end": "1800"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "felsefe",
+  "core_sentence": "Sosyal muhafazakârlık, sosyal çoğulculuk yerine geleneksel güç yapılarına vurgu yapan bir politik felsefe ve muhafazakârlık çeşididir.",
+  "detail_sentences": [
+    "Sosyal muhafazakârlık, sosyal çoğulculuk yerine geleneksel güç yapılarına vurgu yapan bir politik felsefe ve muhafazakârlık çeşididir.",
+    "Kuzey Amerika'daki sosyal muhafazakârlık, 1800'lerin başında, William Wilberforce ve Abraham Lincoln tarafından ifade edildiği gibi, köleliğin, Hristiyanlık ve anayasa karşıtı yönlerine bir tepki olarak yükseldi.",
+    "Ayrıca alt sınıf Protestan Amerikalıların ekonomik güvensizliği, McCarthycilik ve sosyal kurumlara yönelik diğer zorluklarla da uğraştılar.",
+    "Sosyal muhafazakârlar genellikle sosyal konuların örgütlenmesini ve siyasallaştırılmasını desteklediler.",
+    "Dahms, sosyal muhafazakârlığın aile yapıları, cinsel ilişkiler, vatanseverlik, silah sahipliği ve askeri işgallerle ilgili geleneksel değerlere \"bağlılık\" ile ilişkili olduğunu öne sürerek, Hristiyan doktrinel muhafazakârları (kürtaj karşıtı, eşcinsel evlilik karşıtı) ve silahlı muhafazakârları (NRA [Ulusal Tüfek Birliği] yanlısı) ideolojinin iki alanı olarak tanımlar.",
+    "Sosyal muhafazakârlar ayrıca dini kurumların kamusal alana katılma haklarına değer verirler, böylece hükûmet-din birliğini destekler ve devlet ateizmine karşı çıkarlar.",
+    "Sosyal muhafazakârlık ve diğer ideolojik görüşler.",
+    "Sosyal muhafazakârlık ile paleomuhafazakârlık arasında geleneksel toplumsal formları destekleyen ve değer veren ortak noktalar bulunmaktadır.",
+    "Sosyal muhafazakârlık, bazı Avrupalı muhafazakârlarının (örneğin Birleşik Krallık'taki tek ulusçu muhafazakârlar, Fransa'daki Gaullistler gibi) Keynesyen ekonomi ve refah devleti ile birleştirilen ekonomik müdahaleci muhafazakârlıktan ayrılmalıdır.",
+    "Bazı sosyal muhafazakârlar, ekonomik ve mali konularda serbest ticareti ve laissez-faire piyasa yaklaşımlarını desteklerken, sosyal muhafazakârlar aynı zamanda müdahaleci ekonomik politikaları da destekleyebilir, ancak bu müdahalenin ahlaki veya kültürel amaçları desteklediği durumlarda olabilir.",
+    "Tarihçi Jon Wiener, sosyal muhafazakârlığı tarihsel olarak \"elitist koruyucuların\" daha düşük sınıf işçilere, göçmenlikten kaynaklanan zenginliği 'korumalarını' istemeleriyle ilgili bir çekim olarak tanımlamıştır.",
+    "Birçok sosyal muhafazakâr, korumacılık ve serbest piyasa arasında bir dengeyi destekler.",
+    "Bu, maddi refahın korunması konusundaki endişe, geleneksel değerlerin savunulması gibi genellikle dini bir temele sahip olabilir.",
+    "Örnekler arasında Bavyera Hristiyan Sosyal Birliği, Önce Aile Partisi ve Katter'in Avusturalyalı Partisi ile Amerika Birleşik Devletleri'ndeki toplumculuk hareketi bulunmaktadır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Sosyal_muhafazak%C3%A2rl%C4%B1k?oldid=37424269",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:50:01Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Sosyal muhafazakârlık](https://tr.wikipedia.org/wiki/Sosyal_muhafazak%C3%A2rl%C4%B1k?oldid=37424269) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Sosyal muhafazakârlık",
+    "oldid": 37424269,
+    "revision_timestamp": "2026-07-03T08:26:32Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Sosyal_muhafazak%C3%A2rl%C4%B1k?oldid=37424269",
+    "redirected_from": "Sosyal muhafazakârlık",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Sosyal muhafazakârlık",
+        "oldid": 37424269,
+        "permalink": "https://tr.wikipedia.org/wiki/Sosyal_muhafazak%C3%A2rl%C4%B1k?oldid=37424269"
+      }
+    ],
+    "record_id": "sosyal-muhafazakarlik"
+  }
+}

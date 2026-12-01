@@ -1,0 +1,50 @@
+{
+  "record_id": "imhotep",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "arkhimedes-mo250",
+      "title": "Arşimet'in kaldıraç ve hidrostatik",
+      "score": 0.99,
+      "reason": "Ortak kavram: antik"
+    },
+    {
+      "id": "tibbi-antropoloji",
+      "title": "Tıbbi antropoloji",
+      "score": 0.99,
+      "reason": "Ortak kavram: içinde"
+    },
+    {
+      "id": "astronom-kopernik-veya-tanri-ile-sohbetler",
+      "title": "Astronom Kopernik veya Tanrı ile Sohbetler",
+      "score": 0.99,
+      "reason": "Ortak kavram: yapan"
+    },
+    {
+      "id": "troya-mo1200",
+      "title": "Troya Savaşı: efsane ve arkeoloji",
+      "score": 0.99,
+      "reason": "Ortak kavram: gelen"
+    },
+    {
+      "id": "kudus-arkeoloji-parki",
+      "title": "Kudüs Arkeoloji Parkı",
+      "score": 0.97,
+      "reason": "Ortak kavram: antik"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "astronomi",
+      "title": "Astronomi",
+      "score": 0.96,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "herkese-bilim-teknoloji-dergi",
+      "title": "Herkese Bilim Teknoloji (dergi)",
+      "score": 0.94,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

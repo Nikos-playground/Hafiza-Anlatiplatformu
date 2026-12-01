@@ -1,0 +1,60 @@
+{
+  "id": "giybet",
+  "type": "E5_Event",
+  "title": "Gıybet",
+  "time_span": {
+    "begin": "2010",
+    "end": "2010"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "antropoloji",
+  "core_sentence": "Gıybet etmek veya dedikodu yapmak, bir kimseye iftira etmek, onun arkasından konuşmaktır.",
+  "detail_sentences": [
+    "Gıybet etmek veya dedikodu yapmak, bir kimseye iftira etmek, onun arkasından konuşmaktır.",
+    "Başlangıçta gıybet, arkadan yapılan sportmenlik dışı saldırı anlamına geliyordu.",
+    "Gıybet, bir yüzleşmeden sonra bir tür kurtuluş olarak ortaya çıkabilir.",
+    "Gıybet eden kişi, karşı tarafa hakaret ederek onu küçültür ve böylece kendi öz saygısını geri kazanır.",
+    "Düşmanca yoruma açık olmaları durumunda sırdaşla da bir bağ kurulabilir.",
+    "İnsanlar suçu başka yöne çekmeye ve egemenlik hiyerarşisindeki yerlerini kurmaya çalıştıklarından bu tür dedikodular toplumda yaygındır.",
+    "Ancak gıybet, aşağılık kompleksi nedeniyle bir tür suçlu davranış olarak algılanabilir.",
+    "Çoğu büyük dinde gıybet, günah olarak kabul edilir.",
+    "Bahâîlik dininin liderleri, 'ruhun yaşamını' mahvettiği ve ilahi gazabı kışkırttığı için bunu günahların en kötüsü olarak kınadılar.",
+    "Budizm'de gıybet, doğru konuşma idealine aykırıdır.",
+    "Aziz Thomas Aquinas, diğer ölümcül günahlarda olduğu gibi eylemin mükemmelliğe ulaşması, yani eylemin tam bilgi ve iradenin tam rızası ile işlenmesi nedeniyle bunu ölümcül bir günah olarak sınıflandırmıştır.",
+    "İslam gıybeti büyük bir günah olarak kabul eder ve Kur'an bunu, kişinin ölü kardeşinin etini yemesine benzetir.",
+    "Ayrıca kimsenin susması ve gıybeti dinlemesi de caiz değildir.",
+    "Yahudilikte gıybet, hotzaat şem ra (kötü isim yaymak) olarak bilinir ve ağır bir günah sayılır.",
+    "19. yüzyılda Charlotte Elizabeth, Pazar okulu gibi yerlerde çocukların ahlaki eğitimi için bir gıybet öyküsü yazdı.",
+    "Sayılar Kitabı'nda Musa'nın büyük kardeşleri Meryem ve Harun birlikte ona karşı konuşurlar.",
+    "Tanrı öfkelenir ve Meryem'i cüzzamla cezalandırır.",
+    "Gordon Brown, 2010 seçim kampanyası sırasında onunla hoş bir şekilde sohbet ettikten sonra, Gillian Duffy'den \"bağnaz bir kadın\" olarak söz etmişti.",
+    "Bu sözler, kendisi uzaklaşırken personeline söylendi ancak bir mikrofona yakalandı.",
+    "Bu olay onu çok utandırdı ve \"tövbekar bir günahkar\" olduğunu ilan ederek özür dilemek için geri döndü."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/G%C4%B1ybet?oldid=36721809",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:36:07Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Gıybet](https://tr.wikipedia.org/wiki/G%C4%B1ybet?oldid=36721809) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Gıybet",
+    "oldid": 36721809,
+    "revision_timestamp": "2026-01-28T18:39:56Z",
+    "permalink": "https://tr.wikipedia.org/wiki/G%C4%B1ybet?oldid=36721809",
+    "redirected_from": "Gıybet",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Gıybet",
+        "oldid": 36721809,
+        "permalink": "https://tr.wikipedia.org/wiki/G%C4%B1ybet?oldid=36721809"
+      }
+    ],
+    "record_id": "giybet"
+  }
+}

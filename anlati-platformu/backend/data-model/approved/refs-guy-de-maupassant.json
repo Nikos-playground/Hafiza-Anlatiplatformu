@@ -1,0 +1,43 @@
+{
+  "record_id": "guy-de-maupassant",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "andre-gide",
+      "title": "André Gide",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "d-h-lawrence",
+      "title": "D. H. Lawrence",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "gustave-flaubert",
+      "title": "Gustave Flaubert",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "maurice-maeterlinck",
+      "title": "Maurice Maeterlinck",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "parnasizm",
+      "title": "Parnasizm",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "saint-john-perse",
+      "title": "Saint-John Perse",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

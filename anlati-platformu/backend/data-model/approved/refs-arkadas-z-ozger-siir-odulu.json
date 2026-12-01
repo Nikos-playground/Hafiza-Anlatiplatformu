@@ -1,0 +1,50 @@
+{
+  "record_id": "arkadas-z-ozger-siir-odulu",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "cemal-sureya-siir-odulu",
+      "title": "Cemal Süreya Şiir Ödülü",
+      "score": 0.99,
+      "reason": "Ortak kavram: kitap"
+    },
+    {
+      "id": "cevdet-kudret-edebiyat-odulu",
+      "title": "Cevdet Kudret Edebiyat Ödülü",
+      "score": 0.99,
+      "reason": "Ortak kavram: yıl"
+    },
+    {
+      "id": "eksik-siir",
+      "title": "Eksik Şiir",
+      "score": 0.99,
+      "reason": "Ortak kavram: kitap"
+    },
+    {
+      "id": "yenibutuncu-siir",
+      "title": "Yenibütüncü Şiir",
+      "score": 0.99,
+      "reason": "Ortak kavram: hikmet"
+    },
+    {
+      "id": "turk-edebiyatinda-siir",
+      "title": "Türk edebiyatında şiir",
+      "score": 0.99,
+      "reason": "Ortak kavram: adlı"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "nobel-ekonomi-odulu-sahipleri-listesi",
+      "title": "Nobel Ekonomi Ödülü sahipleri listesi",
+      "score": 0.93,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "tubitak-bilim-odulu",
+      "title": "TÜBİTAK Bilim Ödülü",
+      "score": 0.88,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

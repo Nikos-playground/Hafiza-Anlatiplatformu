@@ -1,0 +1,25 @@
+{
+  "record_id": "alexandre-koyre",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "bilim-periodik-1869",
+      "title": "Periyodik Tablo: Mendeleev",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "jores-alfyorov",
+      "title": "Jores Alfyorov",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "vitali-ginzburg",
+      "title": "Vitali Ginzburg",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

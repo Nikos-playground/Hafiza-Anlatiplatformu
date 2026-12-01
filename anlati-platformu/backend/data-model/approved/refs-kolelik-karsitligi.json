@@ -1,0 +1,50 @@
+{
+  "record_id": "kolelik-karsitligi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "irak-2003",
+      "title": "Irak Savaşı",
+      "score": 0.99,
+      "reason": "Ortak kavram: savaş"
+    },
+    {
+      "id": "abolisyon-1833",
+      "title": "Köleliğin kaldırılması (İngiltere)",
+      "score": 0.99,
+      "reason": "Ortak kavram: kaldırılması"
+    },
+    {
+      "id": "ww1-1914",
+      "title": "Birinci Dünya Savaşı",
+      "score": 0.99,
+      "reason": "Ortak kavram: savaş"
+    },
+    {
+      "id": "dokuzeylul-2001",
+      "title": "11 Eylül saldırıları",
+      "score": 0.99,
+      "reason": "Ortak kavram: savaş"
+    },
+    {
+      "id": "2015-modern-kolelik-yasasi",
+      "title": "2015 Modern Kölelik Yasası",
+      "score": 0.99,
+      "reason": "Ortak kavram: birleşik"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "japonya",
+      "title": "Japonya",
+      "score": 0.97,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "thomas-jefferson",
+      "title": "Thomas Jefferson",
+      "score": 0.97,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

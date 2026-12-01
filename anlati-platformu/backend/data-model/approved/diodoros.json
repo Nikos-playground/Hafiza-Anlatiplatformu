@@ -1,0 +1,57 @@
+{
+  "id": "diodoros",
+  "type": "E5_Event",
+  "title": "Diodoros",
+  "time_span": {
+    "begin": "1968",
+    "end": "1968"
+  },
+  "actors": [],
+  "place": "Mısır",
+  "discipline": "tarih",
+  "core_sentence": "Diodorus Siculus veya Sicilyalı Diodorus ya da kısaca Diodoros (, romanizasyon: Diódōros;&nbsp;d.",
+  "detail_sentences": [
+    "Diodorus Siculus veya Sicilyalı Diodorus ya da kısaca Diodoros (, romanizasyon: Diódōros;&nbsp;d.",
+    "MÖ 1. yüzyıl), Sicilyalı antik Yunan tarihçi.",
+    "MÖ 60 ila 30 arasında, kırk kitaptan oluşan anıtsal evrensel tarih eseri Bibliotheca Historicayı yazmasıyla tanınır; bu eserlerden on beşi günümüze eksiksiz ulaşmıştır.",
+    "İlk bölüm, mitolojik tarihi Truva'nın düşüşüne kadar kapsar ve coğrafi olarak düzenlenmiştir; Mısır, Hindistan ve Arabistan'dan Avrupa'ya kadar dünyadaki bölgeleri tarif eder.",
+    "İkinci bölüm, Truva Savaşı'ndan Büyük İskender'in ölümüne kadar olan dönemi içerir.",
+    "Üçüncü bölüm ise yaklaşık MÖ 60'a kadar olan dönemi kapsar.",
+    "Bibliotheca, 'kütüphane' anlamına gelir ve Diodoros'un birçok başka yazarın eserlerinden yararlandığını kabul ettiğini gösterir.",
+    "Kendi eserine göre, Diodorus Siculus Sicilya'daki Agyrium'da (günümüzde Agira) doğmuştur.",
+    "Bir istisna dışında, antik çağ onun yaşamı ve faaliyetleri hakkında yazılı eserlerinin ötesinde başka bir bilgi sunmaz.",
+    "Yalnızca Hieronymus (Jerome), Chronicon adlı eserinde \"İbrahim'in 1968. yılı\" (MÖ 49) altında şu notu düşer: \"Sicilyalı Diodorus, Yunan tarihi yazarı, ün kazandı.\" Ancak, İngilizce çevirmeni Charles Henry Oldfather, Agyrium'dan bilinen yalnızca iki Yunan yazıtından birinin (Inscriptiones Graecae XIV, 588) \"Diodorus, Apollonius'un oğlu\" (“Διόδωρος ∙ Ἀπολλωνίου”) adlı birine ait mezar taşı olmasıyla ilgili bu \"şaşırtıcı tesadüf\"e işaret eder.",
+    "Ona atfedilen son eser MÖ 21 tarihlidir.",
+    "Diodorus'un evrensel tarihi, ki ona Bibliotheca Historica (Antik Yunanca: Βιβλιοθήκη Ἱστορική, \"Tarih Kütüphanesi\") adını vermiştir, oldukça kapsamlıydı ve 40 kitaptan oluşuyordu; bunlardan 1-5 ve 11-20 numaralı kitaplar günümüze ulaşmıştır.",
+    "Konstantinos'un Excerpta Constantiniana adlı eserlerinde korunmuştur.",
+    "İlk altı kitap, Yunan ve Yunan olmayan halkların mitolojik tarihini Truva'nın düşüşüne kadar ele alır ve coğrafi bir temaya sahiptir; bu bölümde Antik Mısır'ın (I.",
+    "Eserine \"Bibliotheca\" adını vermesi, birçok kaynaktan derlenmiş bir bileşim oluşturduğunu kabul ettiğinin bir göstergesidir.",
+    "Eserinde yararlandığı bilinen yazarlar arasında Abderalı Hekataios, Knidoslu Ktesias, Kymeli Ephoros, Sakızlı Theopompus, Kardiyalı Hieronymus, Sisamlı Duris, Atinalı Diyllus, Siraküzalı Philistus, Taorminalı Timaios, Polybius ve Poseidonius yer alır.",
+    "Gaius Plinius Secundus Strabon Notlar."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Diodoros?oldid=36795157",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:48:06Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Diodoros](https://tr.wikipedia.org/wiki/Diodoros?oldid=36795157) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Diodoros",
+    "oldid": 36795157,
+    "revision_timestamp": "2026-02-12T10:38:57Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Diodoros?oldid=36795157",
+    "redirected_from": "Diodoros",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Diodoros",
+        "oldid": 36795157,
+        "permalink": "https://tr.wikipedia.org/wiki/Diodoros?oldid=36795157"
+      }
+    ],
+    "record_id": "diodoros"
+  }
+}

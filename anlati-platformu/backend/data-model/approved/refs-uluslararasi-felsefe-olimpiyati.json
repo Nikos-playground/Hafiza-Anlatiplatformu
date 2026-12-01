@@ -1,0 +1,50 @@
+{
+  "record_id": "uluslararasi-felsefe-olimpiyati",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "turkiye-felsefe-olimpiyati",
+      "title": "Türkiye Felsefe Olimpiyatı",
+      "score": 0.99,
+      "reason": "Ortak kavram: felsefe"
+    },
+    {
+      "id": "turkiye-felsefe-kurumu",
+      "title": "Türkiye Felsefe Kurumu",
+      "score": 0.99,
+      "reason": "Ortak kavram: felsefe"
+    },
+    {
+      "id": "teknoloji-felsefesi",
+      "title": "Teknoloji felsefesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: felsefe"
+    },
+    {
+      "id": "tubitak-bilim-odulu",
+      "title": "TÜBİTAK Bilim Ödülü",
+      "score": 0.99,
+      "reason": "Ortak kavram: dan"
+    },
+    {
+      "id": "felsefe-arkivi",
+      "title": "Felsefe Arkivi",
+      "score": 0.99,
+      "reason": "Ortak kavram: felsefe"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "dunya-bellegi-programi",
+      "title": "Dünya Belleği Programı",
+      "score": 0.95,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "egitim-kultur-spor-bilim-ve-teknoloji-bakanligi",
+      "title": "Eğitim, Kültür, Spor, Bilim ve Teknoloji Bakanlığı",
+      "score": 0.92,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

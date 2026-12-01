@@ -1,0 +1,50 @@
+{
+  "record_id": "teknoloji-transferi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "intel",
+      "title": "Intel",
+      "score": 0.99,
+      "reason": "Ortak kavram: itibarıyla"
+    },
+    {
+      "id": "sanayi-1760",
+      "title": "Sanayi Devrimi: makine çağı",
+      "score": 0.91,
+      "reason": "Ortak kavram: edilen"
+    },
+    {
+      "id": "matematiksel-sosyoloji",
+      "title": "Matematiksel sosyoloji",
+      "score": 0.84,
+      "reason": "Ortak kavram: yürütülen"
+    },
+    {
+      "id": "bilim-ve-teknoloji-tarihi",
+      "title": "Bilim ve teknoloji tarihi",
+      "score": 0.82,
+      "reason": "Ortak kavram: teknoloji"
+    },
+    {
+      "id": "bilim-bilgisayar-1945",
+      "title": "Bilgisayar: ENIAC",
+      "score": 0.81,
+      "reason": "Ortak kavram: patent"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "magna-carta-1215",
+      "title": "Magna Carta: kralın yetkisinin sınırlandırılması",
+      "score": 0.79,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "autodesk-maya",
+      "title": "Autodesk Maya",
+      "score": 0.77,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "record_id": "mark-oliphant",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "bilim-elektromanyetizma-1865",
+      "title": "Elektromanyetizma: Maxwell",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bilim-evrim-1859",
+      "title": "Evrim Kuramı: Darwin ve doğal seçilim",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "nature-dergi",
+      "title": "Nature (dergi)",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

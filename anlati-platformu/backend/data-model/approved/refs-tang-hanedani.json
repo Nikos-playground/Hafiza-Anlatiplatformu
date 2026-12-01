@@ -1,0 +1,50 @@
+{
+  "record_id": "tang-hanedani",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "song-hanedani",
+      "title": "Song Hanedanı",
+      "score": 0.99,
+      "reason": "Ortak kavram: yıl"
+    },
+    {
+      "id": "dunhuang",
+      "title": "Dunhuang",
+      "score": 0.99,
+      "reason": "Ortak kavram: döneminde"
+    },
+    {
+      "id": "han-mo206",
+      "title": "Han Hanedanı'nın kuruluşu",
+      "score": 0.99,
+      "reason": "Ortak kavram: üzerinde"
+    },
+    {
+      "id": "qin-mo221",
+      "title": "Qin Shi Huang: Çin'in birleşmesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: yıl"
+    },
+    {
+      "id": "ms-79-vezuv-yanardagi-patlamasi",
+      "title": "MS 79 Vezüv Yanardağı patlaması",
+      "score": 0.99,
+      "reason": "Ortak kavram: yaklaşık"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "delhi-sultanligi",
+      "title": "Delhi Sultanlığı",
+      "score": 0.96,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "eyyubiler",
+      "title": "Eyyûbîler",
+      "score": 0.96,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

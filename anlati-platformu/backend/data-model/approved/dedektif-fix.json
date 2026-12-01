@@ -1,0 +1,54 @@
+{
+  "id": "dedektif-fix",
+  "type": "E5_Event",
+  "title": "Dedektif Fix",
+  "time_span": {
+    "begin": "2021",
+    "end": "2021"
+  },
+  "actors": [],
+  "place": "İngiltere",
+  "discipline": "edebiyat",
+  "core_sentence": "Dedektif Fix, Jules Verne'in 80 Günde Devrialem romanının kahramanlarından biridir.",
+  "detail_sentences": [
+    "Dedektif Fix, Jules Verne'in 80 Günde Devrialem romanının kahramanlarından biridir.",
+    "İngiltere Bankasında gerçekleşen soygun üzerine hırsızı gözetlemek için çeşitli limanlara gönderilen Scotland Yard dedektiflerinden biridir.",
+    "Hırsızın yakalanması durumunda verilecek ödülle baştan çıkan Fix Süveyş'e gönderilmiştir.",
+    "Konsolos binasında yolcuları kontrol ederken eşkali hırsızınkine uyan Phileas Fogg dikkatin çekmiş, uşağı Jean Passepartout'dan öğrendiği 80 günde dünya gezisi bahsi ve yanındaki para dolu çanta şüphelerini arttırmıştır.",
+    "Bu bahsin polisten kaçmak için bir bahane olduğunu düşünen Fix hemen Fogg için bir tutuklama emri talep etmiş, ama emir zamanında eline geçemeyince Fogg'u yolculuğunda takip edip emir eline geçene kadar onu durdurmak için çeşitli tuzaklar kurmuştur.",
+    "Ancak Fogg Amerika'ya varınca taktik değiştirmiş, onu tutuklamak için İngiliz topraklarında olması gerektiğinden onun İngiltere'ye dönüşünü hızlandırmaya çalışır.",
+    "Bu yolculuk boyunca Fogg, dedektifin kurnazlıklarını fark etmemiş gibi görünür ve ödünç aldığı gemilerde bir yer edinmesi için her aşamada ona yardımını sunar.",
+    "Doğrusu, bazen Fix'in dikkatini çeker dünya çapındaki seyahatini soğukkanlılıkla sürdüren beyefendinin tavrını merak eder ve banka soygununda işlediği suç hakkında şüpheler duyar.",
+    "Ancak, profesyonel vicdanı hızla devreye girer ve Liverpool'da Fogg'u tutuklar, ama birkaç saat sonra Dedektif gerçek suçlunun yakalandığını öğrenip özür dileyerek, Fogg'u serbest bırakır.",
+    "İlk kez soğukkanlılığını bırakan Fogg Fix'e yumruk atar.",
+    "Daha sonra Fogg yaptığı bir günlük hatayı anlayıp bahsi kazanınca yol parasından kalan bin poundu artık kızmadığı Fix ve Passepartout arasında bölüştürür.",
+    "Sinema, tiyatro, televizyon ve radyoda Robert Newton, Jean Pierre Darnas,Rafael De Penagos, Leonie Besech, Anthony Flanagan gibi oyuncular tarafından canlandırılmıştır.2021 yapımı dizi uyarlamasında karakter, 19.yüzyılda gerçekten yaşamış gezgin Nellie Bly'la birleştirerek kadın gazeteci Abigail Fix olarak yer almış ve Fogg'un müttefiki olmuştur.",
+    "Fogg'u durdurmak için Reform Club'teki rakiplerinin görevlendirdiği Thomas Kneedling adlı bir sabotajcı ayrıca yer almıştır.",
+    "Çoğu uyarlamada böyle bir sabotajcı karakter yer almış, romandaysa bu ihtimal Passepartout tarafından dile getirilmiştir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Dedektif_Fix?oldid=34630052",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:02:00Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Dedektif Fix](https://tr.wikipedia.org/wiki/Dedektif_Fix?oldid=34630052) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Dedektif Fix",
+    "oldid": 34630052,
+    "revision_timestamp": "2025-01-13T14:00:23Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Dedektif_Fix?oldid=34630052",
+    "redirected_from": "Dedektif Fix",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Dedektif Fix",
+        "oldid": 34630052,
+        "permalink": "https://tr.wikipedia.org/wiki/Dedektif_Fix?oldid=34630052"
+      }
+    ],
+    "record_id": "dedektif-fix"
+  }
+}

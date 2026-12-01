@@ -1,0 +1,44 @@
+{
+  "id": "dirac-arkeoloji-muzesi",
+  "type": "E5_Event",
+  "title": "Dıraç Arkeoloji Müzesi",
+  "time_span": {
+    "begin": "1951",
+    "end": "2015"
+  },
+  "actors": [],
+  "place": "Dünya",
+  "discipline": "antropoloji",
+  "core_sentence": "Dıraç Arkeoloji Müzesi , Arnavutluk'un Dıraç kentinde bulunan bir arkeoloji müzesidir.",
+  "detail_sentences": [
+    "Dıraç Arkeoloji Müzesi , Arnavutluk'un Dıraç kentinde bulunan bir arkeoloji müzesidir.",
+    "Müze, 1951 yılında kurulmuş olup ülkenin en büyük arkeoloji müzesidir.",
+    "1997 Arnavutluk'taki iç karışıklıklar sırasında müze yağmalandı ve ağır zarar gördü.",
+    "2010 yılında müzenin yeniden inşa edilmesi kararlaştırıldı ve 2015 yılında yeniden açıldı.",
+    "Müzenin büyük bölümü, yakınlardaki Dyrrhachium antik bölgesinde bulunan 3204 eserden oluşmaktadır ve Antik Yunan, Helenistik ve Roma dönemlerinden geniş bir koleksiyon içermektedir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/D%C4%B1ra%C3%A7_Arkeoloji_M%C3%BCzesi?oldid=30803002",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Dıraç Arkeoloji Müzesi](https://tr.wikipedia.org/wiki/D%C4%B1ra%C3%A7_Arkeoloji_M%C3%BCzesi?oldid=30803002) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Dıraç Arkeoloji Müzesi",
+    "oldid": 30803002,
+    "revision_timestamp": "2023-12-19T16:20:06Z",
+    "permalink": "https://tr.wikipedia.org/wiki/D%C4%B1ra%C3%A7_Arkeoloji_M%C3%BCzesi?oldid=30803002",
+    "redirected_from": "Dıraç Arkeoloji Müzesi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Dıraç Arkeoloji Müzesi",
+        "oldid": 30803002,
+        "permalink": "https://tr.wikipedia.org/wiki/D%C4%B1ra%C3%A7_Arkeoloji_M%C3%BCzesi?oldid=30803002"
+      }
+    ]
+  }
+}

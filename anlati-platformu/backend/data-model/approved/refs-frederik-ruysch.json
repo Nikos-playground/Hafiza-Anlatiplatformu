@@ -1,0 +1,31 @@
+{
+  "record_id": "frederik-ruysch",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "giambattista-vico",
+      "title": "Giambattista Vico",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "newport-kulesi",
+      "title": "Newport Kulesi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "rus-felsefesi",
+      "title": "Rus felsefesi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "sosyobiyoloji",
+      "title": "Sosyobiyoloji",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

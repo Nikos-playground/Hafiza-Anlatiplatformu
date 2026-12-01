@@ -1,0 +1,50 @@
+{
+  "record_id": "evrimsel-antropoloji",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "insan-biyolojisi",
+      "title": "İnsan biyolojisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: birçok"
+    },
+    {
+      "id": "biyolojik-antropoloji",
+      "title": "Biyolojik antropoloji",
+      "score": 0.99,
+      "reason": "Ortak kavram: birçok"
+    },
+    {
+      "id": "ekonomi-bilim-dali",
+      "title": "Ekonomi (bilim dalı)",
+      "score": 0.99,
+      "reason": "Ortak kavram: arasındaki"
+    },
+    {
+      "id": "antropoloji",
+      "title": "Antropoloji",
+      "score": 0.99,
+      "reason": "Ortak kavram: kültürel"
+    },
+    {
+      "id": "tibbi-antropoloji",
+      "title": "Tıbbi antropoloji",
+      "score": 0.99,
+      "reason": "Ortak kavram: kültürel"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "uluslararasi-politik-ekonomi",
+      "title": "Uluslararası politik ekonomi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "sosyal-bilimler",
+      "title": "Sosyal bilimler",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

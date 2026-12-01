@@ -1,0 +1,57 @@
+{
+  "id": "tim-berners-lee",
+  "type": "E5_Event",
+  "title": "Tim Berners-Lee",
+  "time_span": {
+    "begin": "1955",
+    "end": "2004"
+  },
+  "actors": [],
+  "place": "Dünya",
+  "discipline": "antropoloji",
+  "core_sentence": "1989'da CERN, Avrupa'nın en büyük internet düğümüne sahip olduğundan Tim Berners-Lee, hiper metine internet ile katılma fırsatı buldu.",
+  "detail_sentences": [
+    "1989'da CERN, Avrupa'nın en büyük internet düğümüne sahip olduğundan Tim Berners-Lee, hiper metine internet ile katılma fırsatı buldu.",
+    "Mezun olduktan sonra Tim Berners-Lee, Dorset'taki telekomünikasyon şirketi Plessey'de mühendis olarak çalıştı.",
+    "Tim Berners-Lee burada hiper metin fikrini TCP protokolü ve alan adı sistemi ile birleştirerek World Wide Web'in doğmasını sağladı. NextStep işletim sistemi için yaptığı ilk web tarayıcısı yazılımı için, daha önce yaptığı ENQUIRE'ye benzer bir sistem olan Word Wide Web'i kullanmıştır.",
+    "1994'te Berners-Lee, MIT'te Dünya Çapında Ağ Konsorsiyumu'nu kurmuştur.",
+    "Mary Lee Woods ve Conway Berners-Lee'nin dört çocuğundan biridir.",
+    "Berners-Lee fikirlerini, hiçbir patent ve telif hakkı ödenmeden serbestçe kullanılabilir hale getirdi.",
+    "1973-1976 yılları arasında Oxford The Queen's College'inde okumuştur ve fizikte birinci sınıf lisans diploması almıştır.",
+    "1978'de Dorset'ta başka bir şirkette yazıcılar için bir tür yazılımın geliştirilmesine yardımcı oldu.",
+    "Haziran 1980'den Aralık 1980'e kadar CERN'de bir şirkette bağımsız yüklenici olarak çalıştı. Cenevre'de iken araştırmacıların aralarında bilgi paylaşımı ve güncellemelerini kolaylaştırma amacıyla hiper metin kavramına dayalı bir proje önerdi.",
+    "1980'nin sonlarında Cenevre'den ayrıldıktan sonra Dorset'ta John Poole's Image Computer Systems şirketinde çalışmaya başladı.",
+    "8 Haziran 1955, Londra ), İngiliz mühendis ve bilgisayar bilimi profesörü.",
+    "Aralık 2004'te, anlamsal ağ üzerinde çalışmak üzere Southampton Üniversitesi'nde bilgisayar bilimleri alanında başkanlık yaptı.",
+    "Ebeveynleri üretilmiş ilk ticari bilgisayar Ferranti Mark 1 üzerinde çalışmıştır.",
+    "Kolejdeyken, bir tamirhaneden aldığı eski bir televizyon setinden bir bilgisayar yapmıştır.",
+    "Bunu sunmak için ENQUIRE adında WWW'nun da temellerini oluşturan bir prototip sistem yaptı.",
+    "\"Gerçek zamanlı uzaktan yordam çağrısı\" projesi üzerinde çalışması kendisine bilgisayar ağı hakkında tecrübeler kazandırdı.",
+    "Burası web'in kalitesini iyileştirmek için standartlar ve öneriler sunan çeşitli şirketlerden oluşuyordu.",
+    "Dünya Çapında Ağ Konsorsiyumu, standartlarının telifsiz teknolojiye dayanması gerektiğine karar verdi."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Tim_Berners-Lee?oldid=38661697",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Tim Berners-Lee](https://tr.wikipedia.org/wiki/Tim_Berners-Lee?oldid=38661697) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Tim Berners-Lee",
+    "oldid": 38661697,
+    "revision_timestamp": "2026-11-22T15:49:12Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Tim_Berners-Lee?oldid=38661697",
+    "redirected_from": "Tim Berners-Lee",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Tim Berners-Lee",
+        "oldid": 38661697,
+        "permalink": "https://tr.wikipedia.org/wiki/Tim_Berners-Lee?oldid=38661697"
+      }
+    ]
+  }
+}

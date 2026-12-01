@@ -1,0 +1,50 @@
+{
+  "record_id": "ekonomik-metodoloji",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "ekonomi-egitimi",
+      "title": "Ekonomi eğitimi",
+      "score": 0.99,
+      "reason": "Ortak kavram: ekonomik"
+    },
+    {
+      "id": "turkish-journal-of-mathematics",
+      "title": "Turkish Journal of Mathematics",
+      "score": 0.99,
+      "reason": "Ortak kavram: journal"
+    },
+    {
+      "id": "davranissal-iktisat",
+      "title": "Davranışsal iktisat",
+      "score": 0.99,
+      "reason": "Ortak kavram: ekonomik"
+    },
+    {
+      "id": "klasik-arkeoloji",
+      "title": "Klasik arkeoloji",
+      "score": 0.91,
+      "reason": "Ortak kavram: saha"
+    },
+    {
+      "id": "sosyoloji-bibliyografyasi",
+      "title": "Sosyoloji bibliyografyası",
+      "score": 0.9,
+      "reason": "Ortak kavram: journal"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "arkeoloji-felsefesi",
+      "title": "Arkeoloji felsefesi",
+      "score": 0.84,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "matematigin-ana-hatlari",
+      "title": "Matematiğin ana hatları",
+      "score": 0.84,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

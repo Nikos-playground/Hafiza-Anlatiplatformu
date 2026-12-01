@@ -1,0 +1,63 @@
+{
+  "id": "marcus-junius-brutus",
+  "type": "E5_Event",
+  "title": "Marcus Junius Brutus",
+  "time_span": {
+    "begin": "2000",
+    "end": "2000"
+  },
+  "actors": [],
+  "place": "Dünya",
+  "discipline": "tarih",
+  "core_sentence": "Octavian ve Marcus Antonius toplam 19 lejyonla ona müdahale etti ve savaş sonunda Brutus kaybetti.",
+  "detail_sentences": [
+    "Octavian ve Marcus Antonius toplam 19 lejyonla ona müdahale etti ve savaş sonunda Brutus kaybetti.",
+    "Caesar savaş sırasında kendi subaylarına Brutus'u kulübeye kapatılma konusunda emir verdi.",
+    "Savaşı Caesar kazandıktan sonra Brutus özürlerle dolu bir mektup göndererek af diledi.",
+    "Brutus'un Caesar'a bağlılığını bildirmesi ile Caesar kendisine üst düzey yöneticilik verdi.",
+    "Bu senatörlerden Brutus, Porcia ve diğerleri MÖ 44'te Caesar'a karşı hareket etmeyi kararlaştırdı.",
+    "Suikastten sonra Brutus bir ikilemde kaldı: eğer Caesar tiran ilan edilirse yaptığı hiçbir şey geçerli sayılmayacak, aynı şekilde kendi senatörlüğü de düşecekti.",
+    "Brutus bu savaş sırasında senato konsülü Pompey'in tarafını tuttu.",
+    "Fakat Brutus kararlıydı ve Caesar senatoya gelene kadar bekleyecekti.",
+    "Brutus, Caesar'ı tiran olarak ilan edemedi ve Roma'yı terk etmek zorunda kaldı.",
+    "Onu takip eden Marcus Antonius tarafından yakalanacağını fark ettiği zaman intihar ederek kendini öldürdü.",
+    "Brutus toplam 17 lejyonu ile Roma üzerine yürümeye başladı.",
+    "MÖ 49 – Brutus, Pompey'i takip ederek Yunanistan'a geçti.",
+    "MÖ 48 – Brutus, Caesar'a mektup yazarak ondan af diledi.",
+    "Caesar'ın yönetimi sırasında, birçok senatör Caesar'ın güçlenmesinden ve tüm gücü elinde bulundurmasından korkmaya başladı.",
+    "Komplocular ilk komployu mart ayının ortasında yapmayı planladılar ama Caesar planlanan günde senatoya gitmedi.",
+    "Diğer tarafta ise eğer Caesar tiran ilan edilemezse, kendisi ve arkadaşları katil ilan edilecek, ancak kendilerine genel bir af çıkarıldığı takdirde kurtulabileceklerdi.",
+    "MÖ 43'te, Octavian, Roma senatosunun konsülü olduktan sonra Caesar'a suikast düzenleyenlerin hepsinin Roma'nın düşmanı olduğunu ilan etti.",
+    "MÖ 49 yılında Pompey ile Caesar arasında bir savaş patladı.",
+    "Çünkü Caesar'ın eşi onu senatoya gitmemesi yönünde ikna etmişti.",
+    "Caesar sonunda senatoya geldi ve gelir gelmez Caesar'a saldırıldı.",
+    "Caesar ilk atağı karşıladı; ama diğerlerine karşı koyamadı.",
+    "Yüzüne ve vücuduna aldığı darbelerle senato içinde öldü.",
+    "Savaş sonrası elinde kalan 4 lejyonla yakındaki dağlara saklandı.",
+    "MÖ 44 – Caesar'ı öldürdü ve Yunanistan'a gitmek zorunda kaldı."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Marcus_Junius_Brutus?oldid=38373957",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Marcus Junius Brutus](https://tr.wikipedia.org/wiki/Marcus_Junius_Brutus?oldid=38373957) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Marcus Junius Brutus",
+    "oldid": 38373957,
+    "revision_timestamp": "2026-10-30T16:39:48Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Marcus_Junius_Brutus?oldid=38373957",
+    "redirected_from": "Marcus Brutus",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Marcus Junius Brutus",
+        "oldid": 38373957,
+        "permalink": "https://tr.wikipedia.org/wiki/Marcus_Junius_Brutus?oldid=38373957"
+      }
+    ]
+  }
+}

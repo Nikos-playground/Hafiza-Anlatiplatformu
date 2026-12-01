@@ -1,0 +1,50 @@
+{
+  "record_id": "ebu-bekir",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "omer",
+      "title": "Ömer",
+      "score": 0.99,
+      "reason": "Ortak kavram: peygamberi"
+    },
+    {
+      "id": "muhammed-2",
+      "title": "Muhammed",
+      "score": 0.99,
+      "reason": "Ortak kavram: babası"
+    },
+    {
+      "id": "hilafet",
+      "title": "Hilâfet",
+      "score": 0.99,
+      "reason": "Ortak kavram: slam"
+    },
+    {
+      "id": "i-muaviye",
+      "title": "I. Muâviye",
+      "score": 0.99,
+      "reason": "Ortak kavram: babası"
+    },
+    {
+      "id": "ali",
+      "title": "Ali",
+      "score": 0.99,
+      "reason": "Ortak kavram: slam"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "arap-2010",
+      "title": "Arap Baharı",
+      "score": 0.84,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "mansa-musa",
+      "title": "Mansa Musa",
+      "score": 0.8,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

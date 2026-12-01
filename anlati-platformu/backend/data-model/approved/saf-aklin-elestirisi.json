@@ -1,0 +1,61 @@
+{
+  "id": "saf-aklin-elestirisi",
+  "type": "E5_Event",
+  "title": "Saf Aklın Eleştirisi",
+  "time_span": {
+    "begin": "1781",
+    "end": "1790"
+  },
+  "actors": [],
+  "place": "Dünya",
+  "discipline": "mantik",
+  "core_sentence": "Saf Aklın Eleştirisi ya da Arı Usun Eleştirisi (Almanca: Kritik der reinen Vernunft) Immanuel Kant'ın 1781'de basılan ve en önemli eserleri arasında kabul edilen kitabıdır.",
+  "detail_sentences": [
+    "Saf Aklın Eleştirisi ya da Arı Usun Eleştirisi (Almanca: Kritik der reinen Vernunft) Immanuel Kant'ın 1781'de basılan ve en önemli eserleri arasında kabul edilen kitabıdır.",
+    "Bunun dışında Saf Aklın Eleştirisi'nde analitik ve sentetik yargılar olmak üzere iki ayrı kavram daha tanımlanır.",
+    "\"İlk Eleştiri\" olarak da anılan bu eseri, Pratik Aklın Eleştirisi (1788) ve Yargı Gücünün Eleştirisi (1790) eserleri takip etmiştir.",
+    "Temel olarak Hume'un, olayların arasında bir neden-sonuç ilişkisi olduğu önermesinin kanıtlanamaz olduğu fikrinden yola çıkarak saf aklın mümkün olamayacağına dair ürettiği skeptik bakışına çözüm getirmeye çalışır.",
+    "Bu aslında hem emprisizm hem de rasyonalizm eleştirisi olarak görülebilir: Bilincin dünyayı pasif olarak algıladığına dair emprisist görüş yanlış olduğu gibi her bilgiye saf akılla ulaşılabileceğine dair rasyonalist görüş de yanlıştır.",
+    "Kant, öncelikle saf ve ampirik (deneysel) bilgi arasındaki ayrımı belirler.",
+    "Saf bilgi ise içinde ampirik ögeler bulundurmayan bilgidir.",
+    "Tüm bilgiler tecrübe ile başlasa da, bu tüm bilgilerin tecrübeden kaynaklandığı anlamına gelmez.",
+    "Matematik, a priori bilginin deneyden bağımsız olarak gelebileceği noktaya bir örnektir.",
+    "Doğruluğu sadece tecrübeye dayalı olarak belirlenebilen önermeler için ise a posteriori terimini kullanır.",
+    "Analitik bir önerme, B yükleminin A öznesinin zaten tanım olarak bir özelliği olduğu önermelerdir.",
+    "\"Tüm insanlar 5 metreden kısadır\" önermesi her ne kadar doğru olsa da 'insan' tanım olarak böyle bir boy limitini içermediği için sentetik bir önermedir; bize kavramlar değil dünya hakkında bilgi verir.",
+    "Kant'a göre çözülmesi gereken problem, sentetik bir önermenin nasıl a priori olabileceğidir.",
+    "Sentetik yargıların çoğu a posteriori olsa da Geometri ile ilgili önermeleri ve \"Her olayın bir nedeni vardır.\" gibi önermelerin bu kategoriye girdiğini söyler.",
+    "Gözlediğimiz şekliyle Dünya, nesnelerin bir toplamı değil; algılarımızdan bağımsız düşünemeyeceğimiz bir temsildir.",
+    "Uzay ve zaman da algılardan bağımsız düşünülemez. Numenler Dünyası (bize gözüktüğü şekliyle değil kendi olduğu şekliyle Dünya) uzay ve zamandan bağımsızdır.",
+    "Kant, tecrübe ve algıdan bağımsız olarak edinilen bilgiye a priori adını verir.",
+    "Sentetik önermelerde ise A öznesi, içinde B yüklemini barındırmaz.",
+    "Bu tanımlara göre tüm analitik önermeler a prioridir.",
+    "Bunun nasıl mümkün olacağını açıklarken Kant algıyı/sezgileri devreye sokar.",
+    "Bunun nedeni bilginin hem algılar tarafından alınan ham verilere hem de kavramlara dayalı olmasıdır.",
+    "Teorik bilgi sadece gözüktüğü şekliyle dünyaya dair olabilir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Saf_Akl%C4%B1n_Ele%C5%9Ftirisi?oldid=37205711",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Saf Aklın Eleştirisi](https://tr.wikipedia.org/wiki/Saf_Akl%C4%B1n_Ele%C5%9Ftirisi?oldid=37205711) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Saf Aklın Eleştirisi",
+    "oldid": 37205711,
+    "revision_timestamp": "2026-05-23T10:54:32Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Saf_Akl%C4%B1n_Ele%C5%9Ftirisi?oldid=37205711",
+    "redirected_from": "Saf Aklın Eleştirisi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Saf Aklın Eleştirisi",
+        "oldid": 37205711,
+        "permalink": "https://tr.wikipedia.org/wiki/Saf_Akl%C4%B1n_Ele%C5%9Ftirisi?oldid=37205711"
+      }
+    ]
+  }
+}

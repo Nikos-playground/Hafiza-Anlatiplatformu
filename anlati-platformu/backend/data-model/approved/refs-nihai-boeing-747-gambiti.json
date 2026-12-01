@@ -1,0 +1,37 @@
+{
+  "record_id": "nihai-boeing-747-gambiti",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "apateizm",
+      "title": "Apateizm",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "jineoloji",
+      "title": "Jineoloji",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "pastafaryanizm",
+      "title": "Pastafaryanizm",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "proto-hint-avrupa-mitolojisi",
+      "title": "Proto-Hint-Avrupa mitolojisi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "seytani-kitab-i-mukaddes",
+      "title": "Şeytani Kitâb-ı Mukaddes",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

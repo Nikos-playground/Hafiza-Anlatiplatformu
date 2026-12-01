@@ -1,0 +1,50 @@
+{
+  "record_id": "tasavvuf",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "formal-bilim",
+      "title": "Formal bilim",
+      "score": 0.97,
+      "reason": "Ortak kavram: arasındaki"
+    },
+    {
+      "id": "tasavvuf-edebiyati",
+      "title": "Tasavvuf edebiyatı",
+      "score": 0.82,
+      "reason": "Ortak kavram: tasavvuf"
+    },
+    {
+      "id": "postmodern-felsefe",
+      "title": "Postmodern felsefe",
+      "score": 0.72,
+      "reason": "Ortak kavram: başka"
+    },
+    {
+      "id": "muhammed",
+      "title": "Muhammed",
+      "score": 0.7,
+      "reason": "Ortak kavram: ait"
+    },
+    {
+      "id": "saf-sosyoloji",
+      "title": "Saf sosyoloji",
+      "score": 0.68,
+      "reason": "Ortak kavram: kişilerin"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "yeni-ekonomi",
+      "title": "Yeni ekonomi",
+      "score": 0.62,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "tevhit-edebiyat",
+      "title": "Tevhit (edebiyat)",
+      "score": 0.62,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "record_id": "anadolu-tarihi-kronolojisi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "anadolu-selcuklu-devleti",
+      "title": "Anadolu Selçuklu Devleti",
+      "score": 0.99,
+      "reason": "Ortak kavram: devleti"
+    },
+    {
+      "id": "yedinci-hacli-seferi",
+      "title": "Yedinci Haçlı Seferi",
+      "score": 0.99,
+      "reason": "Ortak kavram: seferi"
+    },
+    {
+      "id": "malazgirt-meydan-muharebesi-2",
+      "title": "Malazgirt Meydan Muharebesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: devleti"
+    },
+    {
+      "id": "malazgirt-1071",
+      "title": "Malazgirt Savaşı",
+      "score": 0.99,
+      "reason": "Ortak kavram: muharebesi"
+    },
+    {
+      "id": "hacims-seferleri-1095",
+      "title": "Haçlı Seferleri'nin ilanı",
+      "score": 0.99,
+      "reason": "Ortak kavram: devleti"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "selahaddin-eyyubi",
+      "title": "Selahaddin Eyyûbî",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "turkiye-de-medya",
+      "title": "Türkiye'de medya",
+      "score": 0.95,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

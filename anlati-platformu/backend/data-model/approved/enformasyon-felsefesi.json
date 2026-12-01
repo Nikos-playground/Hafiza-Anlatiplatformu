@@ -1,0 +1,54 @@
+{
+  "id": "enformasyon-felsefesi",
+  "type": "E5_Event",
+  "title": "Enformasyon felsefesi",
+  "time_span": {
+    "begin": "2000",
+    "end": "2000"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "felsefe",
+  "core_sentence": "Enformasyon felsefesi ya da Bilgi felsefesi, bilgi işleme, temsil sistemi ve bilinç, bilgisayar bilimi, bilgi bilimi ve bilgi teknolojisi ile ilgili konuları inceleyen bir felsefe dalıdır.",
+  "detail_sentences": [
+    "Enformasyon felsefesi ya da Bilgi felsefesi, bilgi işleme, temsil sistemi ve bilinç, bilgisayar bilimi, bilgi bilimi ve bilgi teknolojisi ile ilgili konuları inceleyen bir felsefe dalıdır.",
+    "Enformasyon felsefesinin inceleme konuları: Dinamikleri, kullanımı ve bilimleri dahil olmak üzere, bilginin kavramsal doğasının ve temel ilkelerinin eleştirel olarak incelenmesi.",
+    "Felsefi problemlere bilgi teorisi ve hesaplama metodolojilerinin detaylandırılması ve uygulanması.",
+    "Bilgi felsefesi, yapay zeka, bilgi mantığı, sibernetik, sosyal teori, etik ve dil ve bilgi çalışmasından gelişmiştir.",
+    "Bilgi teorisi olarak da bilinen bilgi mantığı, başlangıçta Charles Sanders Peirce tarafından geliştirilen satırlar boyunca mantıksal işaretlerin ve ifadelerin bilgi içeriğini dikkate alır.",
+    "Bilgi felsefesi için araştırma kaynakları Norbert Wiener, Alan Turing, William Ross Ashby, Claude Shannon, Warren Weaver ve üzerinde çalışan diğer birçok bilim insanının teknik çalışmasında bulunabilir.",
+    "Bilgi ve iletişim üzerine bazı önemli çalışmalar Gregory Bateson ve meslektaşları tarafından yapıldı.",
+    "Bilgi kavramı birçok teorisyen tarafından tanımlanmıştır.",
+    "Charles S. Peirce'in enformasyon teorisi, semiyotik olarak adlandırdığı daha geniş sembolik iletişim teorisine gömülüydü, şimdiyse göstergebilimin önemli bir parçasıdır.",
+    "Peirce'e göre bilgi, bir yanda düz anlam ve uzam kavramları, diğer yanda yan anlam ve kavrayış kavramlarıyla ayrı ayrı kapsanan işaret ve ifadelerin yönlerini bütünleştirir.",
+    "Gregory Bateson, Donald M. MacKay'den yola çıkarak bilgiyi \"fark yaratan bir fark\" olarak tanımladı: Bilgi, fark yaratan bir ayrımdır.",
+    "IEG site , the Oxford University research group on the philosophy of information.",
+    "On the origin and impact of information in the average evolution - from bit to atom and ecosystem.",
+    "Information philosophy which covers not only the physics of information, but also how life forms originate and from there evolve to become more and more complex, including evolution of genes and memes, into the complex memetics from organisations and multinational corporations and a \"global brain\", (Yves Decadt, 2000)."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Enformasyon_felsefesi?oldid=37487995",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:28:28Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Enformasyon felsefesi](https://tr.wikipedia.org/wiki/Enformasyon_felsefesi?oldid=37487995) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Enformasyon felsefesi",
+    "oldid": 37487995,
+    "revision_timestamp": "2026-07-20T04:25:26Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Enformasyon_felsefesi?oldid=37487995",
+    "redirected_from": "Enformasyon felsefesi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Enformasyon felsefesi",
+        "oldid": 37487995,
+        "permalink": "https://tr.wikipedia.org/wiki/Enformasyon_felsefesi?oldid=37487995"
+      }
+    ],
+    "record_id": "enformasyon-felsefesi"
+  }
+}

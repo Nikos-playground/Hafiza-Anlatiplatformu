@@ -1,0 +1,52 @@
+{
+  "id": "tacik-edebiyati",
+  "type": "E5_Event",
+  "title": "Tacik edebiyatı",
+  "time_span": {
+    "begin": "1878",
+    "end": "1977"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "edebiyat",
+  "core_sentence": "Tacik edebiyatı, Tacik dilinin standartlaştırılmasıyla yakından ilişkilidir.",
+  "detail_sentences": [
+    "Tacik edebiyatı, Tacik dilinin standartlaştırılmasıyla yakından ilişkilidir.",
+    "Tacik edebiyatının merkezleri arasında, günümüzde Özbekistan sınırları içinde yer alan ancak çoğunluğu Tacik nüfusa sahip olan Buhara ve Semerkand şehirleri ile Afganistan'daki Belh ve Herat bulunur.",
+    "Sovyet döneminde, edebi üretimin ana teması sosyalist realizmdi.",
+    "Sovyet Tacik edebiyatının ilk kuşağında üç yazar öne çıkmıştır.",
+    "Sadriddin Ayni (1878–1954), başlangıçta bir Cedidist yazar ve eğitimciydi, ancak daha sonra komünist oldu.",
+    "Ayni, şiirle başladığı kariyerinde Sovyet döneminde ağırlıklı olarak düzyazı yazdı.",
+    "Eserleri arasında bölgedeki sosyal sorunları ele alan üç büyük roman ve Buhara Hanlığı'ndaki yaşamı anlatan anılar bulunur.",
+    "Ayni, Tacikistan Bilimler Akademisi'nin ilk başkanı olmuştur.",
+    "Abu'l-Qasem Lahuti (1887–1957), siyasi nedenlerle Sovyetler Birliği'ne göç eden ve sonunda Tacikistan'a yerleşen İranlı bir şairdir.",
+    "Hem lirik şiirler hem de \"sosyalist realist\" şiirler yazmıştır.",
+    "Bir diğer şair olan Mirzo Tursunzoda (1911–1977), Tacik sözlü edebiyatını derlemiş, Tacikistan'daki sosyal değişimler hakkında kendi şiirlerini yazmış ve dönemin popüler siyasi temalarını ele alan çeşitli eserler üretmiştir.",
+    "Bu üç yazarın yer aldığı kuşaktan sonra, Tacikistan çok sayıda şair, romancı, kısa öykü yazarı ve oyun yazarı yetiştirmiştir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Tacik_edebiyat%C4%B1?oldid=35245459",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:05:47Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Tacik edebiyatı](https://tr.wikipedia.org/wiki/Tacik_edebiyat%C4%B1?oldid=35245459) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Tacik edebiyatı",
+    "oldid": 35245459,
+    "revision_timestamp": "2025-04-21T10:40:12Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Tacik_edebiyat%C4%B1?oldid=35245459",
+    "redirected_from": "Tacik edebiyatı",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Tacik edebiyatı",
+        "oldid": 35245459,
+        "permalink": "https://tr.wikipedia.org/wiki/Tacik_edebiyat%C4%B1?oldid=35245459"
+      }
+    ],
+    "record_id": "tacik-edebiyati"
+  }
+}

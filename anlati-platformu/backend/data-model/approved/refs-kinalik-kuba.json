@@ -1,0 +1,31 @@
+{
+  "record_id": "kinalik-kuba",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "bulgaristan-daki-yahudilerin-tarihi",
+      "title": "Bulgaristan'daki Yahudilerin tarihi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "cebelitarik-taki-yahudilerin-tarihi",
+      "title": "Cebelitarık'taki Yahudilerin tarihi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "prag",
+      "title": "Prag",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "v-muhammed-girnata-emiri",
+      "title": "V. Muhammed (Gırnata emiri)",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

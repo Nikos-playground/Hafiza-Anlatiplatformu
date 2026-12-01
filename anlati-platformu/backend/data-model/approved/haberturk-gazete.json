@@ -1,0 +1,56 @@
+{
+  "id": "haberturk-gazete",
+  "type": "E5_Event",
+  "title": "Habertürk (gazete)",
+  "time_span": {
+    "begin": "2009",
+    "end": "2011"
+  },
+  "actors": [],
+  "place": "Türkiye",
+  "discipline": "tarih",
+  "core_sentence": "Habertürk, 1 Mart 2009 tarihinde yayın hayatına başlayan günlük gazeteydi.",
+  "detail_sentences": [
+    "Habertürk, 1 Mart 2009 tarihinde yayın hayatına başlayan günlük gazeteydi.",
+    "Genel yayın yönetmenliğini Yavuz Barlas yapmaktadır.",
+    "Gazete, ilk gün tüm Türkiye'de saat 10 civarında tüm bayilerde tükendi ve 360 bin adet sattı.",
+    "İkinci gün ise 202 bin adet satıldı.",
+    "365. sayısı yaklaşık 380.000 satarak gazete kendi rekorunu kırmıştır.",
+    "Broadsheet formatını uygulayan pek çok gazetenin aksine Habertürk, Türkiye'de Berliner formatını uygulayan ilk gazete olmuştur.",
+    "Normal Berliner formatı 315&nbsp;mm'ye 470&nbsp;mm iken, Habertürk ün boyutları 350&nbsp;mm'ye 500&nbsp;mm olarak basılmıştır.",
+    "İstanbul, Ankara ve İzmir'de HT Spor, HT Magazin+Bulmaca ve HT İstanbul/Ankara/İzmir (bölgeye ve ile göre) olmak üzere 4; diğer illerde ise HT Spor, HT Magazin+Bulmaca olmak üzere 2 ek gazeteyle beraber satılmaktadır.",
+    "Salı ve cuma günleri tüm Türkiye'de İddaa rehberi eki verilmektedir.",
+    "İstanbul, Ankara ve İzmir'de, HT Spor, HT Magazin+Bulmaca, HT İstanbul/Ankara/İzmir (bölgeye ve ile göre) ve HT Cumartesi olmak üzere 5; diğer illerde ise HT Spor, HT Magazin+Bulmaca ve HT Cumartesi olmak üzere 3 ek gazeteyle beraber satılmaktadır.",
+    "İstanbul, Ankara ve İzmir'de, HT Spor, HT Pazar+Bulmaca, HT İstanbul/Ankara/İzmir (bölgeye ve ile göre) ve HT Kariyer olmak üzere 5, diğer illerde HT Spor ve HT Pazar+Bulmaca olmak üzere 3 ek gazeteyle beraber satılmaktadır.",
+    "30 Mayıs 2010 ilâ 22 Mayıs 2011 tarihleri arasında gazetenin pazar eki olarak, popüler tarih içeriği barındıran Habertürk Tarih de dağıtıldı.",
+    "24 sayfa gazete boyutunda gazete kâğıdına basılmış olan Habertürk Tarih, Tarihin Arka Odası sloganıyla çıkan dergi kendinden önceki popüler tarih dergileri gibi her kesimden tarih meraklısına hitap edecek şekilde düzenlenmişti.",
+    "Derginin künyesinde yayın yönetmeninin ise Murat Bardakçı olduğu, yazarları arasında İlber Ortaylı, Erhan Afyoncu, Vahdettin Engin, Nezih Uzel, Ayşe Özek, Pelin Batu, Önder Kaya, Nihal Metin, Saro Dadyan, Uğur Demir, Beyiz Karabulut ve Aykut Can gibi isimlerin bulunduğu dergidir.",
+    "Gazete Habertürkte 22, HT Spor ekinde 19, HT Magazinde 11, HT Ekonomide 12, HT İstanbulda 1 ve HT Cumartesi - Pazar eklerinde 3 olmak üzere toplam 68 köşe yazarı yazmaktadır.",
+    "Gazete Habertürk'ün ilk reklam filmi"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında. Artık cümleler denetimde kaldırıldı.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Habert%C3%BCrk_%28gazete%29?oldid=38235386",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:16:08Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Habertürk (gazete)](https://tr.wikipedia.org/wiki/Habert%C3%BCrk_%28gazete%29?oldid=38235386) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Habertürk (gazete)",
+    "oldid": 38235386,
+    "revision_timestamp": "2026-10-13T13:16:17Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Habert%C3%BCrk_%28gazete%29?oldid=38235386",
+    "redirected_from": "Habertürk (gazete)",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Habertürk (gazete)",
+        "oldid": 38235386,
+        "permalink": "https://tr.wikipedia.org/wiki/Habert%C3%BCrk_%28gazete%29?oldid=38235386"
+      }
+    ],
+    "record_id": "haberturk-gazete"
+  }
+}

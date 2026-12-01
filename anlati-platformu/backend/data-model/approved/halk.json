@@ -1,0 +1,43 @@
+{
+  "id": "halk",
+  "type": "E5_Event",
+  "title": "Halk",
+  "time_span": {
+    "begin": "2000",
+    "end": "2000"
+  },
+  "actors": [],
+  "place": "Dünya",
+  "discipline": "antropoloji",
+  "core_sentence": "Halkı milletten ayıran en önemli özellik; halk, bir toplumda hâlen yaşamakta olan çeşitli toplum kesimlerini kapsamaktadır. Millet ise geçmişten geleceğe doğru belirli bir soyu ifade etmektedir.",
+  "detail_sentences": [
+    "Halkı milletten ayıran en önemli özellik; halk, bir toplumda hâlen yaşamakta olan çeşitli toplum kesimlerini kapsamaktadır. Millet ise geçmişten geleceğe doğru belirli bir soyu ifade etmektedir.",
+    "Daha milliyetçi bir ifadedir ve aynı toplumda yaşayan gruplar arasındaki farklılığı öne çıkarmaktadır.",
+    "Ayrıca milliyetçi söylemleri daha geri plana itmesi amacıyla tercih edilebilmektedir.",
+    "Örneğin İstanbul halkı, Sovyet halkı..."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Halk?oldid=35248741",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Halk](https://tr.wikipedia.org/wiki/Halk?oldid=35248741) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Halk",
+    "oldid": 35248741,
+    "revision_timestamp": "2025-04-22T03:46:09Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Halk?oldid=35248741",
+    "redirected_from": "Halk",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Halk",
+        "oldid": 35248741,
+        "permalink": "https://tr.wikipedia.org/wiki/Halk?oldid=35248741"
+      }
+    ]
+  }
+}

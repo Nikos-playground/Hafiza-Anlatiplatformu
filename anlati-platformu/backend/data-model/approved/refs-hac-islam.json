@@ -1,0 +1,50 @@
+{
+  "record_id": "hac-islam",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "kible",
+      "title": "Kıble",
+      "score": 0.99,
+      "reason": "Ortak kavram: erken"
+    },
+    {
+      "id": "islam-tarihi",
+      "title": "İslam tarihi",
+      "score": 0.99,
+      "reason": "Ortak kavram: erken"
+    },
+    {
+      "id": "kur-an",
+      "title": "Kur'an",
+      "score": 0.99,
+      "reason": "Ortak kavram: mekke"
+    },
+    {
+      "id": "sunnilik",
+      "title": "Sünnilik",
+      "score": 0.99,
+      "reason": "Ortak kavram: slam"
+    },
+    {
+      "id": "mansa-musa",
+      "title": "Mansa Musa",
+      "score": 0.99,
+      "reason": "Ortak kavram: slam"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "iran-tarihi",
+      "title": "İran tarihi",
+      "score": 0.95,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "istanbul-tarihi",
+      "title": "İstanbul tarihi",
+      "score": 0.86,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

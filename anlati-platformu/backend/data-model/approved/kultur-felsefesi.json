@@ -1,0 +1,43 @@
+{
+  "id": "kultur-felsefesi",
+  "type": "E5_Event",
+  "title": "Kültür felsefesi",
+  "time_span": {
+    "begin": "2000",
+    "end": "2000"
+  },
+  "actors": [],
+  "place": "Çin",
+  "discipline": "antropoloji",
+  "core_sentence": "Kültür felsefesi, genel anlamda kültürün özünü, yapısını ve gelişimini açıklamaya yönelik felsefe çabaları adlandırmak için kullanılır. Tarih felsefesi ile ortak bir alana yönelik ilgileri vardır.",
+  "detail_sentences": [
+    "Kültür felsefesi, genel anlamda kültürün özünü, yapısını ve gelişimini açıklamaya yönelik felsefe çabaları adlandırmak için kullanılır. Tarih felsefesi ile ortak bir alana yönelik ilgileri vardır.",
+    "Kültür felsefesi adlandırması çok sonraları söz konusu olakla birlikte, bu alanda görülen türde etkinlikler daha Sokrates-öncesi filozoflara kadar uzanmaktadır. Sofistlerde görülen doğal olan ile yapıntısal olanın ayrıştırılması girişimi bu tür bir etkinliğin başlangıcı olarak değerlendirilebilir.",
+    "Özellikle kültür felsefesinin sistemleşmesinde Dilthey'in bu noktada ismini anmak gerekir. Rousseau gibi filozoflarda kültür felsefesi bir tür kültür eleştirisi ve reddiyesi biçimine büründüğüde olur.",
+    "Bu yönelim Nietzsche ile derinleşecektir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/K%C3%BClt%C3%BCr_felsefesi?oldid=34234698",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Kültür felsefesi](https://tr.wikipedia.org/wiki/K%C3%BClt%C3%BCr_felsefesi?oldid=34234698) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Kültür felsefesi",
+    "oldid": 34234698,
+    "revision_timestamp": "2024-11-20T14:24:35Z",
+    "permalink": "https://tr.wikipedia.org/wiki/K%C3%BClt%C3%BCr_felsefesi?oldid=34234698",
+    "redirected_from": "Kültür felsefesi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Kültür felsefesi",
+        "oldid": 34234698,
+        "permalink": "https://tr.wikipedia.org/wiki/K%C3%BClt%C3%BCr_felsefesi?oldid=34234698"
+      }
+    ]
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "id": "tum-atlar-ayni-renktedir",
+  "type": "E5_Event",
+  "title": "Tüm atlar aynı renktedir",
+  "time_span": {
+    "begin": "1954",
+    "end": "1961"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "mantik",
+  "core_sentence": "Tüm atlar aynı renktedir, matematiksel tümevarım yönteminin hatalı uygulanmasından kaynaklanan bir sahte paradokstur.",
+  "detail_sentences": [
+    "Tüm atlar aynı renktedir, matematiksel tümevarım yönteminin hatalı uygulanmasından kaynaklanan bir sahte paradokstur.",
+    "Gerçekte ortada bir çelişki yoktur; zira ispatın mantık örgüsü, onu geçersiz kılan temel bir hata barındırır.",
+    "Bu örnek ilk kez 1954'te George Pólya tarafından bir matematiksel tümevarım alıştırması olarak; \"Herhangi n sayı eşit midir?\" ve \"Herhangi n kızın gözleri aynı renk midir?\" sorularıyla ortaya konmuştur.",
+    "Benzer bir yaklaşım \"Tüm inekler aynı renktedir\" şeklinde de ifade edilmiştir.",
+    "Paradoksun \"atlar\" versiyonu, 1961'de Joel E.",
+    "Cohen tarafından kaleme alınan hicivli bir makalede sunulmuştur.",
+    "Bu örnek, yazarın Büyük İskender'in hiç var olmadığını ve sonsuz sayıda uzvu bulunduğunu \"ispatlamasına\" olanak tanıyan bir lemma olarak kullanılmıştır.",
+    "Argüman, tümevarımla ispat yöntemine dayanır.",
+    "Önce tek bir at için ( n=1 ) temel durumun doğruluğu gösterilir.",
+    "Ardından, eğer n at aynı renkteyse, n+1 atın da aynı renkte olacağı iddia edilir.",
+    "Sadece bir atın bulunduğu bir grupta, tüm atların aynı renkte olduğu aşikardır.",
+    "Renk karşılaştırması yapılabilecek ikinci bir at bulunmadığından, \"tüm atlar aynı renktedir\" önermesi n=1 için doğru kabul edilir.",
+    "Herhangi bir n sayıda atın aynı renkte olduğunu varsayalım.",
+    "Şimdi n+1 attan oluşan bir küme ele alalım.",
+    "Bu kümeden bir atı dışarı çıkaralım; geriye kalan n at, varsayımımız gereği aynı renktedir.",
+    "Daha sonra, çıkarılan bu atı geri koyup kümeden başka bir at çıkaralım.",
+    "Geriye kalan n at yine varsayım gereği kendi içinde aynı renktedir.",
+    "Mantığa göre birinci durumda kalan atlar ile ikinci durumda kalan atlar renk özelliğini koruduğuna ve birbirleriyle kesiştiğine göre, çıkarılan ilk at ile son atın da rengi aynı olmalıdır.",
+    "Sonuç olarak: Eğer n at aynı renkteyse, n+1 at da aynı renktedir.",
+    "Temel durumda önermenin n=1 için doğru olduğu görülmüştü.",
+    "Tümevarım adımı ise bu kuralın n=2 , n=3 ve dolayısıyla tüm doğal sayılar için geçerli olduğunu ima eder.",
+    "Böylece tüm atların aynı renkte olduğu sonucu çıkarılır.",
+    "Yukarıdaki akıl yürütme, n+1 at kümesinin en az üç elemanlı olduğunu ve dolayısıyla oluşturulan iki alt kümenin ortak bir eleman paylaşacağını örtük olarak varsayar.",
+    "Ancak bu varsayım, tümevarımın ilk adımı olan n=1 'den n+1=2 'ye geçişte çöker.",
+    "İki atın bulunduğu bir kümede atlara A ve B diyelim.",
+    "A çıkarıldığında geriye B kalır ve \"kalan atlar aynı renktedir\" önermesi (tek eleman olduğu için) doğrudur.",
+    "B çıkarıldığında da kalan A için aynısı geçerlidir.",
+    "Ancak, A'nın rengini B'ye (veya tam tersi) taşıyacak ortak bir at (kesişim kümesi) yoktur.",
+    "Tümevarım zinciri, n=1 'den n=2 'ye geçişte koptuğu için ispat geçersizdir.",
+    "Akıl yürütme ilk bakışta tutarlı görünse de bu istisnai durumu göz ardı ettiği için bir sahte paradoks örneğidir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/T%C3%BCm_atlar_ayn%C4%B1_renktedir?oldid=36996670",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T21:05:29Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Tüm atlar aynı renktedir](https://tr.wikipedia.org/wiki/T%C3%BCm_atlar_ayn%C4%B1_renktedir?oldid=36996670) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Tüm atlar aynı renktedir",
+    "oldid": 36996670,
+    "revision_timestamp": "2026-04-02T22:04:38Z",
+    "permalink": "https://tr.wikipedia.org/wiki/T%C3%BCm_atlar_ayn%C4%B1_renktedir?oldid=36996670",
+    "redirected_from": "Tüm atlar aynı renktedir",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Tüm atlar aynı renktedir",
+        "oldid": 36996670,
+        "permalink": "https://tr.wikipedia.org/wiki/T%C3%BCm_atlar_ayn%C4%B1_renktedir?oldid=36996670"
+      }
+    ],
+    "record_id": "tum-atlar-ayni-renktedir"
+  }
+}

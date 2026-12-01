@@ -1,0 +1,63 @@
+{
+  "id": "aile-degisim-kurami",
+  "type": "E5_Event",
+  "title": "Aile Değişim Kuramı",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "sosyoloji",
+  "core_sentence": "Aile Değişim Kuramı, sosyal psikolog Çiğdem Kağıtçıbaşı tarafından kültür, aile ve benlik arasındaki bağları anlamak için geliştirilmiş bir modeldir.",
+  "detail_sentences": [
+    "Aile Değişim Kuramı, sosyal psikolog Çiğdem Kağıtçıbaşı tarafından kültür, aile ve benlik arasındaki bağları anlamak için geliştirilmiş bir modeldir.",
+    "Kağıtçıbaşı, benlik-aile-toplum üçgenini anlamanın, aileyi anlamakla mümkün olduğunu öne sürmüş ve modernleşme teorisi’nin öngördüğü şekilde, sosyal gelişimle birlikte her toplumda aile yapısının Batı toplumlarındaki gibi akrabalardan bağımsız, çekirdek bir birim teşkil eden aile modeline doğru değişeceği fikrini reddetmiştir.",
+    "Psikoloji literatüründe sıkça, birbirine karşıt iki aile modeli tanıtılır: Bağımlı aile modeli (geleneksel aile) ve bağımsız aile modeli.",
+    "Aile Değişim Kuramı ise üçüncü bir aile modeli olduğunu ileri sürer: Bağımlı aile modeli ve onun karşıtı bağımsız aile modelinin yanı sıra sosyoekonomik gelişme geçiren ailelerde görülen \"duygusal/psikolojik\" bağımlılık modeli.",
+    "Ataerkil aile yapısına sahip, sıkı bağlarla dokunmuş insan ve aile ilişkilerinin görüldüğü aile tipidir.",
+    "Kırsal ve geleneksel toplumlarda rastlanmaktadır.",
+    "Bu tip aileler yapısal-geniş aile ya da işlevsel-geniş aile özelliği sergilemektedirler.",
+    "Yani hane halkı yapısal olarak çekirdek aile yapısına sahip olsa bile çocuk bakımı, üretim ve tüketim gibi aile işlevlerini paylaştıkları için geniş aile gibidirler.",
+    "Çocuklara atfedilen ekonomik değerden ötürü bağımlı aile modelinde doğurganlık yüksektir.",
+    "Bu tip ailede evlatlar bir yaşlılık sigortası olarak görüldüğü için erkek evlat tercihi hep ön planda gelmektedir.",
+    "Bağımlı aile modelinde çocuklardan sorgusuz sualsiz bir itaat beklentisi olduğu için genellikle yetkeci ebeveyn tarzı benimsenmektedir.",
+    "Bu modelde nesiller arası bağımlılık zamanla yön değiştirmektedir; başlangıçta çocuk ebeveyne bağımlı olur, ilerleyen yıllarda yaşlanmış anne-babanın büyümüş çocuklarına bağımlı olmasıyla bağımlılık yön değiştirir.",
+    "Kentleşmiş, refahı yüksek, bireyci kültüre sahip sanayi toplumlarında görülür.",
+    "Bu aile modelinde ailenin üyeleri birbirinden ve geniş aile bireylerinden görece bağımsızdırlar.",
+    "Çocuklara ekonomik değer değil, psikolojik değer atfedilir, doğurganlık düşüktür.",
+    "Modernleşme kuramı kırsal, tarımla uğraşan düşük refah toplumlarında sosyoekonomik gelişmeyle birlikte bağımlı aile modelinden bağımsız aile modeline doğru değişim görüleceğini varsayar.",
+    "Aile Değişim Kuramına göre bağlılık kültürüne sahip toplumlarda sosyoekonomik gelişmeyle ortaya çıkan değişimler sonucu çocuğun ekonomik değeri azalmakta fakat psikolojik değeri yükselmekte; dolayısıyla aile içinde kuşaklararası maddi bağımlılıkların zayıflamasına karşın duygusal bağımlılıklar devam etmektedir ve bunun sonucu olarak farklı bir aile modeli ortaya çıkar: Duygusal/psikolojik Bağımlılık Modeli.",
+    "Bu modelde yakın aile ilişkilerine önem verilmekle beraber bireyleşmeye ve özerkliğe de yer verilmektedir.",
+    "Özerkliğin ortaya çıkışının en az iki sebebi vardır.",
+    "Birincisi, artan yaşlılık güvencesi olanaklarıyla birlikte anne babaların evlatlarından maddi destek beklentisi azalmakta; çocukların özerkliğini tehdit olarak görülmemektedir.",
+    "İkincisi, okul başarısı ve büyük şehirlerde iş hayatı ‘için kendi başına karar verme itaatten daha önemli bir değer haline gelir.",
+    "Yine de evladın yakınlığı çok değerli görülür; ailesel ve kişilerarası ilişkiler, duygusal alanda birbirine bağlı olarak sürdürülür.",
+    "Böylelikle yaranan ve oluşan benlik, özerkliği de benimseyen ilişkisel bir benliktir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Aile_De%C4%9Fi%C5%9Fim_Kuram%C4%B1?oldid=36321990",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:31:27Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Aile Değişim Kuramı](https://tr.wikipedia.org/wiki/Aile_De%C4%9Fi%C5%9Fim_Kuram%C4%B1?oldid=36321990) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Aile Değişim Kuramı",
+    "oldid": 36321990,
+    "revision_timestamp": "2025-11-01T09:25:00Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Aile_De%C4%9Fi%C5%9Fim_Kuram%C4%B1?oldid=36321990",
+    "redirected_from": "Aile Değişim Kuramı",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Aile Değişim Kuramı",
+        "oldid": 36321990,
+        "permalink": "https://tr.wikipedia.org/wiki/Aile_De%C4%9Fi%C5%9Fim_Kuram%C4%B1?oldid=36321990"
+      }
+    ],
+    "record_id": "aile-degisim-kurami"
+  }
+}

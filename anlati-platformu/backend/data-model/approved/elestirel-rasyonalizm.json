@@ -1,0 +1,67 @@
+{
+  "id": "elestirel-rasyonalizm",
+  "type": "E5_Event",
+  "title": "Eleştirel rasyonalizm",
+  "time_span": {
+    "begin": "1934",
+    "end": "1934"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "felsefe",
+  "core_sentence": "Kritik rasyonalizm ya da Eleştirel rasyonalizm, Karl Popper tarafından “Bir ifadeye bilinenlerden mantıken ulaşılamıyorsa yine de onu mantıken yanlışlamak mümkün olabilir.” temelinde geliştirilen epistemolojik bir felsefedir.",
+  "detail_sentences": [
+    "Kritik rasyonalizm ya da Eleştirel rasyonalizm, Karl Popper tarafından “Bir ifadeye bilinenlerden mantıken ulaşılamıyorsa yine de onu mantıken yanlışlamak mümkün olabilir.” temelinde geliştirilen epistemolojik bir felsefedir.",
+    "Hume’u takiben Popper; zaten bilinenlere (temelsizce yeni varsayımsal bilgiler) ekleyerek genişleten, spesifik gözlem bütünlerine dayanarak genel prensipler türeten, geniş genellemeler yapan, hükmünün doğruluğu öncülerinin kanıtlarına (kantitatif yahut kalitatif karakterleri göz önüne alınarak) dayalı olarak ‘olası’ olan herhangi bir tümevarımsal muhakemeyi yani tümdengelimsel mantıktan daha fazla bilgi temin edebilen herhangi bir mantığı reddetti.",
+    "Diğer bir deyişle eğer bir şeyi mantıken ileri süremiyorsak en azından mantıken yanlışlamaya çalışmalıyız.",
+    "Bu da Popper'i yanlışlanabilirlik kriterine götürdü.",
+    "Yanlışlanabilirlik , Popper'in Bilimsel Araştırmanın Mantığı (1934) isimli kitabında tanıttığı bilimsel teori ve hipotezlerin tümdengelimsel bir değerlendirme standardıdır.",
+    "Popper yanlışlamacılığı hem siyah kuğu problemi olarak da bilinen hem de köşe taşı çözümü olarak önerdi.",
+    "Tümevarım Problemi (Siyah Kuğu Problemi).",
+    "Hume tarafından formüle edilen tümevarım problemi , geleceğin geçmişe benzeyeceğine inanma nedenlerimizi veya daha genel olarak önceki gözlemlere dayalı olarak gözlemlenmemiş şeyler hakkındaki tahminleri sorgular.",
+    "Gözlemlenenden gözlemlenmeyene yapılan bu çıkarım tümevarımsal çıkarımlar olarak bilinir ve Hume herkesin bu tür çıkarımlar yaptığını ve yapması gerektiğini kabul ederken bunları haklı çıkarmanın olmayan bir yolu olmadığını savunarak rasyonalitenin aydınlanma sütunlarından birinin altını oyar.",
+    "Geleneksel tümevarımcı görüş, iddia edilen tüm ampirik yasaların -gerek günlük yaşamda gerekse bilimsel metot vasıtasıyla- bir tür akıl yürütme yoluyla savunulabileceğidir.",
+    "Sorun şu ki birçok filozof böyle bir meşruiyet bulmaya çalıştı ancak önergeleri başkaları tarafından kabul edilmedi.",
+    "Tümevarımcı görüşü bilimsel görüş olarak tanımlayan , bir keresinde tümevarımın “bilimin zaferi ve felsefenin skandalı” olduğunu söylemişti.",
+    "Binaenaleyh Popper'in kritik rasyonalizmi, tümevarımsal gerekçelendirmelerin bilimde asla kullanılmadığını iddia etti ve bunun yerine bilimin hipotezleri tahmin etme, tümdengelimsel olarak sonuçları hesaplama ve ardından ampirik olarak onları yanlışlamaya çalışma prosedürüne dayandığını öne sürdü.",
+    "Ek olarak ni özetleyecek olursak: Siyah kuğular vardır ancak “Bütün kuğular beyazdır.” ifadesini yanlışlayan siyah kuğular var olmasaydı bile farzımuhal bir siyah kuğu bulunma ihtimali bu ifadeyi yanlışlanABİLİR kılardı.",
+    "Bilim felsefesinde ve epistemolojide sınır belirleme problemi , bilim ile arasında nasıl ayrım yapılacağı sorusudur.",
+    "Bilim ile sözde-bilim, sanat, edebiyat ve inançlar gibi insan faaliyetinin diğer ürünleri arasındaki sınırları inceler.",
+    "Tartışma, bilim felsefecileri ve çeşitli alanlardaki bilim insanları arasındaki iki milenyumu aşkın diyalogdan sonra devam ediyor.",
+    "Bir teori yahut hipotez mevcut teknolojilerle yetinen bir tarafından mantıken aksi iddia edilebilir yapıdaysa yanlışlanabilir yapıdadır.",
+    "Popper, mantıki bir kriter olarak yanlışlanabilirliğin nda tartışılan ilgili “yanlışlığı kanıtlanma kapasitesi” konseptinden müstakil olduğu hususunda ısrar etmiştir.",
+    "Mantıki bir kriter olsa bile maksadı teoriyi öngörebilir ve nitekim pratikte kullanışlı hale getirmektir.",
+    "Popper, yanlışlanabilirliği zamanında mantıksal pozitivizmde geçerli ve sezgisel olarak kendi kavramına benzer olan konseptine muhalefeten çıkarmıştı.",
+    "Argümanı, “Tüm kuğular beyazdır.” gibi bir iddiayı doğrulamanın tek yolunun birinin teorik olarak tüm kuğuları gözlemlemesiyle olacağı yönündedir ki bu mümkün değildir.",
+    "Bunun yerine yanlışlanabilirlik, tek bir siyah kuğu gözlemlemek gibi teorik açıdan iddiayı mantıksal olarak yanlışlamak için makul ve yeterli olacak anormal örneği arar.",
+    "Öte yandan&#8239;&#8239;kesin deneysel yanlışlamaların imkansız olduğunu ve hiçbir bilimsel hipotezin kendi başına tahminlerde bulunamayacağını çünkü&#8239;hipotezin ampirik&#8239;testinin bir veya daha fazla arka plan varsayımı gerektirdiğini söyler.",
+    "Popper'a göre mantıksal tarafta açık bir asimetri vardır ve yanlışlanabilirlik, mantıksal bir kriter olduğu için Duhem sorununa sahip değildir.",
+    "Deneysel araştırmanın Duhem sorunu ve tümevarım gibi diğer sorunları vardır fakat Popper'a göre yalnızca bir teori yanlışlanabilir olduğunda mümkün olan istatistiksel testler eleştirel bir tartışmada yine de yararlı olabilir. &#8239;gibi filozoflar Popper'ın istatistiksel ve veri modellerinin bilimsel rolüne ilişkin açıklamasına “boyunun yetmediğini” düşünürler.",
+    "Bilimi, bilim-dışı&#8239;ve&#8239;sözde-bilimden ayırmada anahtar bir kavram olarak yanlışlanabilirlik, birçok bilimsel tartışmada ve uygulamada belirgin bir şekilde rol oynamıştır hatta yasal emsal olarak kullanılmıştır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Ele%C5%9Ftirel_rasyonalizm?oldid=35858228",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:14:52Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Eleştirel rasyonalizm](https://tr.wikipedia.org/wiki/Ele%C5%9Ftirel_rasyonalizm?oldid=35858228) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Eleştirel rasyonalizm",
+    "oldid": 35858228,
+    "revision_timestamp": "2025-08-18T14:44:51Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Ele%C5%9Ftirel_rasyonalizm?oldid=35858228",
+    "redirected_from": "Eleştirel rasyonalizm",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Eleştirel rasyonalizm",
+        "oldid": 35858228,
+        "permalink": "https://tr.wikipedia.org/wiki/Ele%C5%9Ftirel_rasyonalizm?oldid=35858228"
+      }
+    ],
+    "record_id": "elestirel-rasyonalizm"
+  }
+}

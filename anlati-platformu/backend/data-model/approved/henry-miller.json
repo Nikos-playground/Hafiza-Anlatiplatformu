@@ -1,0 +1,64 @@
+{
+  "id": "henry-miller",
+  "type": "E5_Event",
+  "title": "Henry Miller",
+  "time_span": {
+    "begin": "1928",
+    "end": "1980"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "edebiyat",
+  "core_sentence": "7 Haziran 1980, Kaliforniya, ABD) Amerikalı yazar.",
+  "detail_sentences": [
+    "7 Haziran 1980, Kaliforniya, ABD) Amerikalı yazar.",
+    "Yaşadığı dönemdeki edebiyat formlarının dışına çıkarak roman, otobiyografi, felsefe ve mistizmi karıştırarak kendi tarzını yaratmıştır.",
+    "Kendi hayatından aldığı gerçekleri yeniden kurgulayarak kitaplarına aktarmıştır.",
+    "Alman göçmeni katolik bir ailenin çocuğu olarak dünyaya geldi.",
+    "Babası terzi Heinrich Miller, annesi ise Louise Marie Neiting'di.",
+    "Gençliğinde çeşitli işlerde çalıştı ve kısa bir süre New York Şehir Üniversitesi'nde okudu.",
+    "1928 ve 1929 yıllarında ikinci karısı June Edith Smith (June Miller) ile birlikte birkaç ay Paris'te geçirdi.",
+    "1930 yılında tek başına Paris'e taşındı ve II.",
+    "Dünya Savaşı patlak verene kadar burada yaşadı.",
+    "Bu dönemde meteliksiz bir şekilde arkadaşlarından geçinerek avare bir hayat sürdü.",
+    "Anais Nin, Alfred Perles ve Lawrence Durrell gibi yazarlarla dostluk kurdu.",
+    "1931'in sonbaharında Alfred Perlés vasıtasıyla Chicago Tribuneun Paris baskısında bir iş buldu.",
+    "Sevgilisi Anais Nin'in desteğiyle 1934 yılında ilk kitabı Yengeç Dönencesini (Tropic of Cancer) yayımladı.",
+    "Ardından Kara İlkbahar (Black Spring) (1936) ve Oğlak Dönencesini (Tropic of Capricorn) (1939) yazdı.",
+    "Kitapları ABD'de müstehcen bulunduğu için yasaklandı.",
+    "Ancak elden ele ulaştırılan kitapları ona belli bir ün kazandırdı.",
+    "1940'ta ABD'ye döndü ve Kaliforniya'da Big Sur'a yerleşti.",
+    "ABD'nin kültürel değerlerine ve ahlâkî tavrına meydan okuyan çalışmalarına devam etti.",
+    "Hayatının son yıllarını Pacific Palisades'de geçirdi.",
+    "Yengeç Dönencesinin 1961 yılında ABD'de yayımlanması bir müstehcenlik davasına neden oldu.",
+    "1964 yılında ABD Yüksek Mahkemesi kitabın bir edebiyat çalışması olduğuna karar verdi.",
+    "Bu olay cinsel devrimin kilometre taşlarından biriydi.",
+    "Kitabın basılmasını savunan avukat Elmer Gertz ve Miller sonraki yıllarda yakın arkadaş oldular.",
+    "Edebiyat çalışmalarının yanında Miller bir ressam ve amatör bir piyanistti."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Henry_Miller?oldid=38116162",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:07:18Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Henry Miller](https://tr.wikipedia.org/wiki/Henry_Miller?oldid=38116162) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Henry Miller",
+    "oldid": 38116162,
+    "revision_timestamp": "2026-10-03T10:39:59Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Henry_Miller?oldid=38116162",
+    "redirected_from": "Henry Miller",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Henry Miller",
+        "oldid": 38116162,
+        "permalink": "https://tr.wikipedia.org/wiki/Henry_Miller?oldid=38116162"
+      }
+    ],
+    "record_id": "henry-miller"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "record_id": "turkish-journal-of-mathematics",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "felsefe-arkivi",
+      "title": "Felsefe Arkivi",
+      "score": 0.99,
+      "reason": "Ortak kavram: araştırma"
+    },
+    {
+      "id": "fundamenta-mathematicae",
+      "title": "Fundamenta Mathematicae",
+      "score": 0.99,
+      "reason": "Ortak kavram: dergi"
+    },
+    {
+      "id": "tubitak-bilim-odulu",
+      "title": "TÜBİTAK Bilim Ödülü",
+      "score": 0.99,
+      "reason": "Ortak kavram: türk"
+    },
+    {
+      "id": "populer-bilim",
+      "title": "Popüler bilim",
+      "score": 0.99,
+      "reason": "Ortak kavram: yılından"
+    },
+    {
+      "id": "bilim-cocuk",
+      "title": "Bilim Çocuk",
+      "score": 0.99,
+      "reason": "Ortak kavram: itibaren"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "turk-tarih-kurumu",
+      "title": "Türk Tarih Kurumu",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "uygulamali-sosyoloji",
+      "title": "Uygulamalı sosyoloji",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

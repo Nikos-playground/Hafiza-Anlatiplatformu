@@ -1,0 +1,55 @@
+{
+  "id": "fetis",
+  "type": "E5_Event",
+  "title": "Fetiş",
+  "time_span": {
+    "begin": "1757",
+    "end": "1757"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "din",
+  "core_sentence": "Fetiş, doğaüstü veya büyüsel gücü olduğuna inanılan tapınma nesnesidir.",
+  "detail_sentences": [
+    "Fetiş, doğaüstü veya büyüsel gücü olduğuna inanılan tapınma nesnesidir.",
+    "Terim, Portekizce büyü, tılsım ya da muska anlamında feitiçodan kaynaklanır.",
+    "Deniz kabuğu, vb. doğal bir nesne veya tahtadan yontulmuş bir heykelcik gibi yapay, cansız bir nesne fetiş olabilir.",
+    "En önemli özellikleri, kutsal olanın gücünü içerdiğine inanılması, taşınabilir olması ve taşıyanın her zaman ulaşabileceği yerde bulunmasıdır.",
+    "Auguste Comte ve Charles de Brosses, fetişi dinin kaynağını açıklayan kuramlarında temel olarak kullanmışlardır.",
+    "Portekizliler ilk başlarda Batı Afrika yerlilerinin dini uygulamalarında kullanılan nesneleri ifade etmek için feitiço (fetiş) kavramını geliştirdiler.",
+    "Fetiş, cazibe ve efsun gibi daha nötr terimleri veya juju, büyücülük veya ruh çağırma gibi popüler terimleri ifade edebilir.",
+    "Fetiş kavramı Charles de Brosses tarafından Batı Afrika dinini eski Mısır dininin büyülü yönleriyle karşılaştırırken 1757'de Avrupa'da popüler hale geldi.",
+    "Daha sonra Auguste Comte, dinin evrimi teorisinde kavramı kullandı, burada fetişizmi en erken (en ilkel) aşama olarak gösterdi, ardından ise çoktanrıcılık ve tektanrıcılık.",
+    "Bununla birlikte, etnografi ve antropoloji, tek tanrılı dinlerin bazı eserlerini fetiş olarak sınıflandırır.",
+    "Örneğin, Kutsal Haç ve bazı Hristiyanlık formlarında bulunan kutsanmış ev sahibi veya cemaat simgeleri burada fetişizmin örnekleri olarak kabul edilir.",
+    "Fetişizm teorisi 18. yüzyılın sonunda Hegel tarafından kutsandı.",
+    "Hegel'e göre, Afrikalılar soyut düşünceden acizdi, fikirleri ve eylemleri dürtü ile yönetildi ve bu nedenle fetiş bir nesne, o zamanlar keyfi olarak hayali güçlerle dolu olan herhangi bir şey olabilirdi.",
+    "19. ve 20. yüzyıllarda din tarihçileri Tylor ve McLennan, fetişizm kavramının, insanlar ve maddi nesneler arasındaki ilişkiye odaklanmak için insanlar ve Tanrı arasındaki ilişkiden uzaklaşmaya ve bunun sırayla, doğal olaylar için yanlış nedensellik modellerinin oluşturulmasına izin verdiğine dikkat çekti.",
+    "Bunu tarihsel ve sosyolojik olarak merkezi bir sorun olarak gördüler."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Feti%C5%9F?oldid=35824722",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:58:19Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Fetiş](https://tr.wikipedia.org/wiki/Feti%C5%9F?oldid=35824722) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Fetiş",
+    "oldid": 35824722,
+    "revision_timestamp": "2025-08-14T00:00:16Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Feti%C5%9F?oldid=35824722",
+    "redirected_from": "Fetiş",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Fetiş",
+        "oldid": 35824722,
+        "permalink": "https://tr.wikipedia.org/wiki/Feti%C5%9F?oldid=35824722"
+      }
+    ],
+    "record_id": "fetis"
+  }
+}

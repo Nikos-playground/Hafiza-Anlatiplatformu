@@ -1,0 +1,50 @@
+{
+  "record_id": "kayseri-arkeoloji-muzesi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "kocaeli-arkeoloji-muzesi",
+      "title": "Kocaeli Arkeoloji Müzesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: bulunan"
+    },
+    {
+      "id": "troya-muzesi",
+      "title": "Troya Müzesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: üniversitesi"
+    },
+    {
+      "id": "konya-arkeoloji-muzesi",
+      "title": "Konya Arkeoloji Müzesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: bulunan"
+    },
+    {
+      "id": "alanya-arkeoloji-muzesi",
+      "title": "Alanya Arkeoloji Müzesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: bulunan"
+    },
+    {
+      "id": "tekkekoy-magaralari-arkeoloji-vadisi-muze-evi",
+      "title": "Tekkeköy Mağaraları Arkeoloji Vadisi Müze Evi",
+      "score": 0.99,
+      "reason": "Ortak kavram: bulunan"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "cumhuriyet-bilim-ve-teknoloji",
+      "title": "Cumhuriyet Bilim ve Teknoloji",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "cevdet-kudret-edebiyat-odulu",
+      "title": "Cevdet Kudret Edebiyat Ödülü",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

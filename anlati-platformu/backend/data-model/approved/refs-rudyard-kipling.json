@@ -1,0 +1,25 @@
+{
+  "record_id": "rudyard-kipling",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "abdulrazak-gurnah",
+      "title": "Abdulrazak Gurnah",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "elias-canetti",
+      "title": "Elias Canetti",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ihsan-oktay-anar",
+      "title": "İhsan Oktay Anar",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

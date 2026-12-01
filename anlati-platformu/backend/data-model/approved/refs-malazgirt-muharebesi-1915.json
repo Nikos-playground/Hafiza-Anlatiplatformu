@@ -1,0 +1,50 @@
+{
+  "record_id": "malazgirt-muharebesi-1915",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "canakkale-1915",
+      "title": "Çanakkale Savaşı",
+      "score": 0.99,
+      "reason": "Ortak kavram: paşa"
+    },
+    {
+      "id": "osmanli-imparatorlugu",
+      "title": "Osmanlı İmparatorluğu",
+      "score": 0.99,
+      "reason": "Ortak kavram: batı"
+    },
+    {
+      "id": "2006-fifa-dunya-kupasi",
+      "title": "2006 FIFA Dünya Kupası",
+      "score": 0.99,
+      "reason": "Ortak kavram: fazla"
+    },
+    {
+      "id": "berlin-duvari-nin-yikilisi",
+      "title": "Berlin Duvarı'nın Yıkılışı",
+      "score": 0.99,
+      "reason": "Ortak kavram: batı"
+    },
+    {
+      "id": "turk-kurtulus-savasi",
+      "title": "Türk Kurtuluş Savaşı",
+      "score": 0.99,
+      "reason": "Ortak kavram: muharebesi"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "mustafa-resid-pasa",
+      "title": "Mustafa Reşid Paşa",
+      "score": 0.91,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "yedinci-hacli-seferi",
+      "title": "Yedinci Haçlı Seferi",
+      "score": 0.81,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "id": "camasir-topu",
+  "type": "E5_Event",
+  "title": "Çamaşır topu",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "bilim",
+  "core_sentence": "Laundry ball, Wash ball); çamaşır yıkamada deterjan yerine önerilen bir üründür.",
+  "detail_sentences": [
+    "Laundry ball, Wash ball); çamaşır yıkamada deterjan yerine önerilen bir üründür.",
+    "Topların üreticileri genellikle ürünlerinin nasıl çalıştığı konusunda pseudoscientific (sözdebilimsel) iddialar ileri sürerler ve faydaları konusunu abartırlar.",
+    "Birçok insanın bu toplarla çamaşır yıkamanın deterjansız yıkama ile aynı derecede veya daha düşük etkinlikte olduğunu bildirirken etkilerin birçoğu mekanik etkiye veya soğuk yerine sıcak suyla yıkama fonksiyonlarına bağlanabilir.",
+    "Değişik imalat tiplerine sahip toplar içlerinde etkili olduğu söylenen nanoteknolojik seramik parçalar, magnetik materyal veya aktif su olduğu belirtilen renkli sıvı taşırlar.",
+    "Çalışmalar bu topların yıkama etkisi konusunda fark olmadığını belirtse de üreticiler bu bileşenlerin yıkamada özel etkileri olduğunu iddia ederler.",
+    "Bazı toplar özel deterjan pelletleri veya diğer içerik malzemeleri ile doldurulmuş olabilir.",
+    "Üreticiler tarafından ileri sürülen faydalar.",
+    "Çamaşır topları üreticileri tarafından daha ucuz, genel yıkama tozları veya sıvılarına karşı çevreci, alerji yapmayan sağlıklı ürünler olarak lanse edilir.",
+    "Buna göre toplar deterjanlar kadar veya ona yakın derecede etkindirler.",
+    "Su kullanımının azaltılmasında, Enerji kullanımının azaltılmasında, Bakteri ve sporların uzaklaştırılmasında, Sert suyun yumuşatılmasında, Suyun pH'ının değiştirilmesinde etkilidir.",
+    "Seramik içeren topların parçalanması makina parçalarına zarar verebilir.",
+    "İddiaların bir kısmı bilimsel olarak desteklenmeyen, diğerleri ise abartılan iddialar olarak görülmüştür.",
+    "İçeriğinde deterjan bulunan toplar tek başına suyla yıkamadan daha etkili olabilirler.",
+    "İddiaya göre deterjan üreticileri ihtiyaç olandan fazla deterjan önermekte ve deterjanlar gereksiz dolgu maddeleri içermektedirler.",
+    "Bazı üreticiler çamaşır toplarının daha az enerji kullanımı gerektiğini söylese de çamaşırların sıcak suyla yıkanmasını önererek lekelerin temizlenmesini, böylece de tüketicinin yanılarak topun işe yaradığını söylemelerine yol açabilirler."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/%C3%87ama%C5%9F%C4%B1r_topu?oldid=36388654",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:58:55Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Çamaşır topu](https://tr.wikipedia.org/wiki/%C3%87ama%C5%9F%C4%B1r_topu?oldid=36388654) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Çamaşır topu",
+    "oldid": 36388654,
+    "revision_timestamp": "2025-11-13T13:38:36Z",
+    "permalink": "https://tr.wikipedia.org/wiki/%C3%87ama%C5%9F%C4%B1r_topu?oldid=36388654",
+    "redirected_from": "Çamaşır topu",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Çamaşır topu",
+        "oldid": 36388654,
+        "permalink": "https://tr.wikipedia.org/wiki/%C3%87ama%C5%9F%C4%B1r_topu?oldid=36388654"
+      }
+    ],
+    "record_id": "camasir-topu"
+  }
+}

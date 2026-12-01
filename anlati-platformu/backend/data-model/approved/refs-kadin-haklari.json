@@ -1,0 +1,50 @@
+{
+  "record_id": "kadin-haklari",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "amerika-birlesik-devletleri",
+      "title": "Amerika Birleşik Devletleri",
+      "score": 0.99,
+      "reason": "Ortak kavram: nda"
+    },
+    {
+      "id": "tarih-vakfi",
+      "title": "Tarih Vakfı",
+      "score": 0.99,
+      "reason": "Ortak kavram: sonrasında"
+    },
+    {
+      "id": "dunya-bellegi-programi",
+      "title": "Dünya Belleği Programı",
+      "score": 0.99,
+      "reason": "Ortak kavram: yana"
+    },
+    {
+      "id": "turkiye-de-kadinlara-secme-ve-secilme-hakkinin-taninmasi",
+      "title": "Türkiye'de kadınlara seçme ve seçilme hakkının tanınması",
+      "score": 0.99,
+      "reason": "Ortak kavram: genel"
+    },
+    {
+      "id": "birlesmis-milletler-anit-mezarligi",
+      "title": "Birleşmiş Milletler Anıt Mezarlığı",
+      "score": 0.99,
+      "reason": "Ortak kavram: nda"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "fifa-dunya-kupasi",
+      "title": "FIFA Dünya Kupası",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "vietnam-1955",
+      "title": "Vietnam Savaşı",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

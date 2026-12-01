@@ -1,0 +1,31 @@
+{
+  "record_id": "ibn-bacce",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "biyocografya",
+      "title": "Biyocoğrafya",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kitap",
+      "title": "Kitap",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "naftalan-yagi",
+      "title": "Naftalan yağı",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "varyasyon-prensibi",
+      "title": "Varyasyon prensibi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

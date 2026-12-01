@@ -1,0 +1,50 @@
+{
+  "record_id": "nevsehirli-damad-ibrahim-pasa",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "iii-ahmed",
+      "title": "III. Ahmed",
+      "score": 0.99,
+      "reason": "Ortak kavram: ali"
+    },
+    {
+      "id": "lale-1718",
+      "title": "Lale Devri",
+      "score": 0.99,
+      "reason": "Ortak kavram: brahim"
+    },
+    {
+      "id": "mekke",
+      "title": "Mekke",
+      "score": 0.99,
+      "reason": "Ortak kavram: ali"
+    },
+    {
+      "id": "mustafa-resid-pasa",
+      "title": "Mustafa Reşid Paşa",
+      "score": 0.89,
+      "reason": "Ortak kavram: ali"
+    },
+    {
+      "id": "ataturk-1919",
+      "title": "Mustafa Kemal ve Kurtuluş Savaşı",
+      "score": 0.81,
+      "reason": "Ortak kavram: ali"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "islam-ve-yahudilik",
+      "title": "İslam ve Yahudilik",
+      "score": 0.62,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "fihi-ma-fih",
+      "title": "Fîhi Mâ Fîh",
+      "score": 0.61,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

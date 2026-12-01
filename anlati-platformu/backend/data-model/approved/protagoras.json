@@ -1,0 +1,59 @@
+{
+  "id": "protagoras",
+  "type": "E5_Event",
+  "title": "Protagoras",
+  "time_span": {
+    "begin": "MÖ 481",
+    "end": "MÖ 411"
+  },
+  "actors": [],
+  "place": "Yunanistan",
+  "discipline": "felsefe",
+  "core_sentence": "Protagoras (Yunanca: Πρωταγόρας; MÖ 481 - MÖ 420), Sofistlerin en önemli ve kurucu filozoflarındandır.",
+  "detail_sentences": [
+    "Protagoras (Yunanca: Πρωταγόρας; MÖ 481 - MÖ 420), Sofistlerin en önemli ve kurucu filozoflarındandır.",
+    "MÖ 481 yılında, Yunanistan'ın Abdera şehrinde doğmuştur.",
+    "Hayatının bir döneminde Atina'ya taşındı ve orada Perikles'e danışmanlık yaptı.",
+    "Perikles MÖ 444'te onu Thurii sömürgesi için bir anayasa yazma işini verdi.",
+    "Atina'da uzun süre yaşamış ve etkinliklerde bulunmuş, agnostisizmin takipçisi olduğu için idam emri verilmiş, kitapları toplanıp yakılmıştır.",
+    "Tahminen MÖ 411 yılında idam edilmekten gemiyle kaçarken boğularak ölmüştür.",
+    "Sofist düşüncenin genel bir eğilimi olarak Protagoras doğa felsefesine ilgi göstermez, aksine ona karşı önermelerini geliştirir.",
+    "Objektif anlamda geçerli bir bilginin olmadığı, yani genelgeçer bir doğrunun olamayacağı önermesi sofist felsefenin genel düşüncesidir ve Protagoras bunu, Herakleitos'un \"Her şey değişir\" sözünden hareketle kanıtlar.",
+    "Bundan Protagoras, eğer her şey değişiyorsa hiçbir şey kesin anlamda belirli bir şey olamaz sonucunu çıkarır.",
+    "Dolayısıyla belirli bir bilginin herkes için aynı anlamda bir kesinlik taşıması ve doğru olması söz konusu olamaz.",
+    "Bilgilerimiz, nesnelerin değişimlerine ve o andaki duyumlarımıza bağlı olarak meydana gelir.",
+    "Bu nedenle Protagoras bunları doksa'lar (sanılar) olarak adlandırmaktadır.",
+    "Her sanı, belirli duyumlarla onu ortaya koyan kişi için doğrudur.",
+    "Bunun anlamı bilginin görelileştirilmesi ve merkeze insan ögesinin konulmasıdır.",
+    "Nitekim Protagoras'ın ünlü sözü; \"İnsan her şeyin, var olan şeylerin var olduklarının ve var olmayan şeylerin var olmadıklarının, ölçüsüdür\" şeklindedir.",
+    "Protagoras, insan aklını sorguya çekmiş, bir yandan soyut spekülasyonun önüne geçerken, bir yandan da insan aklının kendi üzerine düşünme gücünü gözler önüne sermiştir.",
+    "Pratik bir bilgeliğe sahip bir kişi olarak da, insana boş, sonuçsuz araştırmalardan, kendisine dönme çağrısı yapmış ve insanı dünyasının merkezine yerleştirmiştir.",
+    "Felsefe tarihi içinde insan felsefesi olarak adlandırılan eğilimin öncüsü bu anlamda Protagoras'tır.",
+    "Bilgi, doğruluk ve değeri tümüyle göreli kılan, şeylerin insanlara göründüğü gibi olduğunu savunan Protagoras, Tanrı konusunda agnostik bir tavır almıştır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Protagoras?oldid=37118719",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:41:59Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Protagoras](https://tr.wikipedia.org/wiki/Protagoras?oldid=37118719) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Protagoras",
+    "oldid": 37118719,
+    "revision_timestamp": "2026-05-03T20:04:20Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Protagoras?oldid=37118719",
+    "redirected_from": "Protagoras",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Protagoras",
+        "oldid": 37118719,
+        "permalink": "https://tr.wikipedia.org/wiki/Protagoras?oldid=37118719"
+      }
+    ],
+    "record_id": "protagoras"
+  }
+}

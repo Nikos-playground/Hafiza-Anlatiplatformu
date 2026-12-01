@@ -1,0 +1,50 @@
+{
+  "record_id": "ilimli-islam",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "turkiye-de-tek-partili-donem",
+      "title": "Türkiye'de tek partili dönem",
+      "score": 0.99,
+      "reason": "Ortak kavram: ilgili"
+    },
+    {
+      "id": "maturidilik",
+      "title": "Mâtürîdîlik",
+      "score": 0.99,
+      "reason": "Ortak kavram: slam"
+    },
+    {
+      "id": "islami-demokrasi",
+      "title": "İslami demokrasi",
+      "score": 0.99,
+      "reason": "Ortak kavram: çağdaş"
+    },
+    {
+      "id": "islam-da-kadin",
+      "title": "İslam'da kadın",
+      "score": 0.99,
+      "reason": "Ortak kavram: slam"
+    },
+    {
+      "id": "islam-tarihi",
+      "title": "İslam tarihi",
+      "score": 0.99,
+      "reason": "Ortak kavram: slam"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "bilim-akademisi",
+      "title": "Bilim Akademisi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "theano-filozof",
+      "title": "Theano (filozof)",
+      "score": 0.97,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

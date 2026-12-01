@@ -1,0 +1,50 @@
+{
+  "record_id": "kafatasi-olcumu",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "kulturel-antropoloji",
+      "title": "Kültürel antropoloji",
+      "score": 0.99,
+      "reason": "Ortak kavram: yılları"
+    },
+    {
+      "id": "bronis-aw-malinowski",
+      "title": "Bronisław Malinowski",
+      "score": 0.99,
+      "reason": "Ortak kavram: antropoloji"
+    },
+    {
+      "id": "philosophi-naturalis-principia-mathematica",
+      "title": "Philosophiæ Naturalis Principia Mathematica",
+      "score": 0.99,
+      "reason": "Ortak kavram: insan"
+    },
+    {
+      "id": "biyolojik-antropoloji",
+      "title": "Biyolojik antropoloji",
+      "score": 0.97,
+      "reason": "Ortak kavram: insan"
+    },
+    {
+      "id": "antik-teknoloji",
+      "title": "Antik teknoloji",
+      "score": 0.87,
+      "reason": "Ortak kavram: yılları"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "sophie-freud",
+      "title": "Sophie Freud",
+      "score": 0.78,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bilim",
+      "title": "Bilim",
+      "score": 0.71,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

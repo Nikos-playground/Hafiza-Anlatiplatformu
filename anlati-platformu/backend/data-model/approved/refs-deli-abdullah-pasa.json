@@ -1,0 +1,25 @@
+{
+  "record_id": "deli-abdullah-pasa",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "iran-sefaretnamesi",
+      "title": "İran Sefaretnâmesi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "tarih-i-devlet-i-aliyye-i-osmaniyye",
+      "title": "Târîh-i Devlet-i Aliyye-i Osmâniyye",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "yunanistan-daki-yahudilerin-tarihi",
+      "title": "Yunanistan'daki Yahudilerin tarihi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

@@ -1,0 +1,71 @@
+{
+  "id": "peter-pan",
+  "type": "E5_Event",
+  "title": "Peter Pan",
+  "time_span": {
+    "begin": "1860",
+    "end": "2002"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "edebiyat",
+  "core_sentence": "Peter Pan, İskoç roman ve oyun yazarı J.",
+  "detail_sentences": [
+    "Peter Pan, İskoç roman ve oyun yazarı J.",
+    "M. Barrie'nin (1860-1937) yarattığı en ünlü karakter Peter Pan'ın maceralarını konu alan çocuk kitabıdır.",
+    "Barrie, yarattığı kahramana Peter Pan adını, tanıdığı bir çocuktan esinlenerek vermiştir.",
+    "Wendy ise kendi koyduğu bir isimdir.",
+    "Ayrıca heykeltıraş George Frampton'a bir Peter Pan heykeli sipariş etti.",
+    "Bu heykeli ise Londra'daki çocuklara 30 Nisan 1912'de armağan etti.",
+    "2002 yılında ise Barrie'nin Peter Pan karakteri yaratmasının yüzüncü yılına özel Royal Mail tarafından üretilen bir dizi posta puluna basıldı.",
+    "Peter Pan, büyümeyi reddeden haylaz bir çocuktur.",
+    "Bitmeyen çocukluğunu, Varolmayan Ülke (Neverland) adındaki küçük adada, peri arkadaşı Tinker Bell ve Kayıp Çocuklar adlı çocuk çetesiyle, maceradan maceraya atılarak Korsan Kaptan Hook ve mürettebatına meydan okuyarak geçirmektedir.",
+    "Bu maceralarında ona Kızılderili prensesi Kaplan Lily ve kabilesi de eşlik etmektedir.",
+    "Peter Pan ilk kez Barrie'nin 1902 yılında yayımlanan Küçük Beyaz Kuş (The Little White Bird) adlı romanında görülür.",
+    "Fakat o romanda henüz daha bebektir.",
+    "Kensington bahçelerinde periler ve kuşların arasında uçmayı öğrenmektedir.",
+    "James Barrie, “Peter Pan ya da Büyümeyen Çocuk” adı ile 1904'te sahnelenmeye başlayan oyununu 1911 yılında “Peter Pan ve Wendy” adı ile romanlaştırdı.",
+    "M. Barrie, kitabın tüm yayın haklarını 1929 yılında bir çocuk hastanesi olan Great Ormond Street Hospital’a (G.O.S.H.) devretmesiyle çocuklara sadece hayal dünyalarında değil gerçek hayatta da destek olmaya devam etti.",
+    "Dünya çocuk edebiyatının en başarılı örneklerinden biri olan \"Peter Pan ve Wendy\" adlı kitap dünya üzerindeki dillerin hemen hemen tamamına çevrilmiştir.",
+    "Zamanla sadece \"Peter Pan\" adı ile yayınlanmaya başlanmıştır.",
+    "Peter Pan kitabı, Kızılderililerin barbar resmedilişi nedeniyle sık sık ırkçılık suçlamalarıyla karşı karşıya kalmıştır.",
+    "Ancak bazı araştırmacı ve yazarlar, kitabın yazıldığı dönemin atmosferi içerisinde değerlendirilmesi gerektiğini savunmuşlardır.",
+    "Kitabın ve sinema uyarlamalarının güncel versiyonlarında bu soruna pek rastlanılmaz.",
+    "Peter Pan, birçok kez sinemaya uyarlanmıştır.",
+    "İlk sinema uyarlaması 1929 yılında yapılan romanın en meşhur versiyonu 1953 tarihli, Disney yapımı çizgi uyarlamasıdır.",
+    "Bunu takiben birçok farklı çizgi uyarlaması yapıldı.",
+    "Bunların en meşhurlarından biri Fox Kids yapımı 1989 tarihli Peter Pan & the Pirates'dır.",
+    "1991 yılında Steven Spielberg orijinal hikâyenin devamı niteliğindeki Kanca filmini çeker.",
+    "2002 yılında Disney 1953 yapımı filmin devamı niteliğindeki Peter Pan: Varolmayan Ülke'de 'yi çeker.",
+    "Hogan romanın yüzüncü yılı için romanın uyarlaması olan Peter Pan'ı çeker.Disney de Peter Pan'a yeniden önem verir ve Tinkerbell'in maceralarını anlatan yeni bir animasyon serisi çeker.",
+    "2011'de de Disney Junior kanalı için Jake ve Varolmayan Ülke'nin Korsanları'nı hazırlar.",
+    "Peter Pan'ın geçmişini anlatan filmler arasında en son çekilenlerden biri 2015 yapımı Pan filmidir.",
+    "Peter Pan'ın arkadaşının adı olan Wendy, yazarın ürettiği hayali bir isim olmasına rağmen sonradan çok tutulmuş, birçok kimse bu ismi kız çocuklarına vermiştir.",
+    "Kaptan Hook (Kanca), Barbekü' nün (Define Adası'nın kahramanı Long John Silver) korktuğu tek kişi olarak anılmıştır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Peter_Pan?oldid=37966325",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:03:23Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Peter Pan](https://tr.wikipedia.org/wiki/Peter_Pan?oldid=37966325) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Peter Pan",
+    "oldid": 37966325,
+    "revision_timestamp": "2026-09-15T14:14:04Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Peter_Pan?oldid=37966325",
+    "redirected_from": "Peter Pan",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Peter Pan",
+        "oldid": 37966325,
+        "permalink": "https://tr.wikipedia.org/wiki/Peter_Pan?oldid=37966325"
+      }
+    ],
+    "record_id": "peter-pan"
+  }
+}

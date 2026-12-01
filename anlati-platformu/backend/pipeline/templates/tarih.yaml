@@ -1,0 +1,11 @@
+discipline: tarih
+tone: "zaman, aktör ve yer odaklı, kronolojik"
+lead: "{title}: tarihsel dönüm noktası"
+core_pattern: "{core_sentence}"
+detail_intro: "Zaman çizgisi ve bağlam"
+detail_pattern: "{sentence}"
+closing: "Kaynak revizyonu ve lisans atfı korunur."
+citation_required: true
+forbidden:
+  - "Kaynakla desteklenmeyen neden-sonuç iddiası"
+  - "Anonim kayıtta kişi adını yeniden ekleme"

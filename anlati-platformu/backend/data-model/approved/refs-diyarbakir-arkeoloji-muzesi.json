@@ -1,0 +1,50 @@
+{
+  "record_id": "diyarbakir-arkeoloji-muzesi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "bursa-arkeoloji-muzesi",
+      "title": "Bursa Arkeoloji Müzesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: eser"
+    },
+    {
+      "id": "chapultepec",
+      "title": "Chapultepec",
+      "score": 0.99,
+      "reason": "Ortak kavram: kalesi"
+    },
+    {
+      "id": "pamukkale-arkeoloji-muzesi",
+      "title": "Pamukkale Arkeoloji Müzesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: tarihi"
+    },
+    {
+      "id": "usak-arkeoloji-muzesi",
+      "title": "Uşak Arkeoloji Müzesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: bulunan"
+    },
+    {
+      "id": "ulusal-arkeoloji-muzesi-tiran",
+      "title": "Ulusal Arkeoloji Müzesi (Tiran)",
+      "score": 0.99,
+      "reason": "Ortak kavram: eser"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "ahmet-arif-edebiyat-muzesi",
+      "title": "Ahmet Arif Edebiyat Müzesi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "johannes-gutenberg",
+      "title": "Johannes Gutenberg",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

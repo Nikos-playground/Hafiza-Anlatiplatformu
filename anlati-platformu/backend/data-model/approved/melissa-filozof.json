@@ -1,0 +1,52 @@
+{
+  "id": "melissa-filozof",
+  "type": "E5_Event",
+  "title": "Melissa (filozof)",
+  "time_span": {
+    "begin": "2000",
+    "end": "2000"
+  },
+  "actors": [],
+  "place": "Dünya",
+  "discipline": "felsefe",
+  "core_sentence": "Adı, bal anlamına gelen Yunanca \"melli\" kelimesinden türetilen Yunanca μέλισσα (melissa), \"bal arısı\"ndan gelmektedir.",
+  "detail_sentences": [
+    "Adı, bal anlamına gelen Yunanca \"melli\" kelimesinden türetilen Yunanca μέλισσα (melissa), \"bal arısı\"ndan gelmektedir.",
+    "yüzyıl), Pisagorcu bir kadın matematikçi ve filozof.",
+    "İlk Pisagorcuların çoğu matematikçi olduğu için, muhtemelen o alana ilgi duyduğu varsayılıyor.",
+    "Thesleff'in Helenistik Dönem Pisagor Metinleri'nde, Cleareta (veya Clearete) adlı başka bir kadına yazılan bir mektuptan tanınır.",
+    "Sadece Clareta, bu mektupta, bir kadının alçak gönüllü ve erdemli olması gerektiğini tartışır ve kocasına itaat etmesi gerektiğini vurgular.",
+    "Dürüst kadınların yüzünün sadece kırmızı renkle süslenmesi gerektiği de teyit edilir, çünkü bu alçak gönüllülüğü temsil eder, çünkü güzellik hastalıkla silinebilir.",
+    "Öte yandan, mektubun yazarı, bir kadının doğal olarak aşağı ya da zayıf olduğunu ya da erdemli olmak için bir erkeğin kuralına ihtiyacı olduğunu öne sürmez.",
+    "Kesin olarak bilinmemekle birlikte Pisagor'un öğrencisi olduğu ve \" \" adlı eseri yazdığı düşünülmektedir.",
+    "Pythagorean Pseudepigrapha - Holger Thesleff: The Pythagorean Texts of the Hellenistic Period collected and edited.",
+    "Hayatı hakkında hiçbir şey bilinmiyor.",
+    "İlk Pisagorculardan ve Theano, Myia ile Damo'nun çağdaşı olabilir.",
+    "yüzyıla tarihlenen Dor Yunanca lehçesiyle yazılmıştır.",
+    "İçerik, bir erkek tarafından takma adla yazıldığı iddiasına yol açmıştır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Melissa_(filozof)?oldid=32953989",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Melissa (filozof)](https://tr.wikipedia.org/wiki/Melissa_(filozof)?oldid=32953989) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Melissa (filozof)",
+    "oldid": 32953989,
+    "revision_timestamp": "2024-05-30T21:35:05Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Melissa_(filozof)?oldid=32953989",
+    "redirected_from": "Melissa (filozof)",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Melissa (filozof)",
+        "oldid": 32953989,
+        "permalink": "https://tr.wikipedia.org/wiki/Melissa_(filozof)?oldid=32953989"
+      }
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "lehistan-kralligi",
+  "type": "E5_Event",
+  "title": "Lehistan Krallığı",
+  "time_span": {
+    "begin": "1025",
+    "end": "1569"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "tarih",
+  "core_sentence": "Lehistan Krallığı veya Polonya Krallığı, günümüzdeki Polonyalıların atalarının Orta Çağ'da kurduğu bir devlettir.",
+  "detail_sentences": [
+    "Lehistan Krallığı veya Polonya Krallığı, günümüzdeki Polonyalıların atalarının Orta Çağ'da kurduğu bir devlettir.",
+    "Bu krallığın başlangıç tarihi olarak 18 Nisan 1025 tarihinde Lehistan dükü I.",
+    "Bolesław'ın Gniezno Katedrali'nde taç giyerek kendini kral ilan etmesi verilmektedir.",
+    "1385 yılında Lehistan'ın başına Litvan Jagiellon Hanedanı geçerek her iki devleti de birlikte yönetmeye başlamışlar, 1569 yılından sonra ise Lehistan ve Litvanya ülkeleri resmen tek bayrak altında birleşerek Lehistan-Litvanya Birliği'ni kurmuşlardır.",
+    "Polonya'daki Oder ve Vistül nehirlerinin boyları tarihçiler tarafından dünyadaki Slav ırkının anavatanı olarak kabul edilmektedir.",
+    "Buradan Avrupa'nın diğer bölgelerine dağılan Slavlar günümüzdeki Slav-kökenli ulusları oluşturmuşlardır.",
+    "MS 800 yılına doğru Doğu Slavlar Rusya, Ukrayna ve Belarus'a yerleşmiş, Güney Slavlar ise Sırbistan, Hırvatistan ve Bulgaristan gibi Balkan ülkelerine yerleşmiş, Batı Slavlar da Polonya, Çekya, Slovakya ve Doğu Almanya civarına yayılmışlardır.",
+    "Mieszko'nun 966 yılında Hristiyanlığı kabul ederek Piast Hanedanını kurması Polonya tarihinin başlangıcı olarak kabul edilir.",
+    "Polonyalılar 11. yüzyıl boyunca güçlü bir devlet kurdular.",
+    "Bolesław'ın 1138 yılındaki ölümünden sonra bu krallık parçalandı.",
+    "1241 ve 1259 yıllarındaki Moğol istilaları Polonya'yı daha da zayıflattı.",
+    "Bu dönemde Polonya büyük bir Alman göçüne sahne oldu.",
+    "Almanlar bu bölgede 20. yüzyıla kadar varlık gösteren büyük bir azınlık oluşturdular ve Polonya kültürüne geniş bir etkide bulundular."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Lehistan_Krall%C4%B1%C4%9F%C4%B1?oldid=37459606",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:27:02Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Lehistan Krallığı](https://tr.wikipedia.org/wiki/Lehistan_Krall%C4%B1%C4%9F%C4%B1?oldid=37459606) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Lehistan Krallığı",
+    "oldid": 37459606,
+    "revision_timestamp": "2026-07-13T07:38:31Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Lehistan_Krall%C4%B1%C4%9F%C4%B1?oldid=37459606",
+    "redirected_from": "Lehistan Krallığı",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Lehistan Krallığı",
+        "oldid": 37459606,
+        "permalink": "https://tr.wikipedia.org/wiki/Lehistan_Krall%C4%B1%C4%9F%C4%B1?oldid=37459606"
+      }
+    ],
+    "record_id": "lehistan-kralligi"
+  }
+}

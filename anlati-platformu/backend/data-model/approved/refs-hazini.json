@@ -1,0 +1,25 @@
+{
+  "record_id": "hazini",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "aritmetik-tasma",
+      "title": "Aritmetik taşma",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "temel-oran-safsatasi",
+      "title": "Temel oran safsatası",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "yanal-dusunme",
+      "title": "Yanal düşünme",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

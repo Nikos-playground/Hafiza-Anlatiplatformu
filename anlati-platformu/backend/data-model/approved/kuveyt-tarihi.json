@@ -1,0 +1,62 @@
+{
+  "id": "kuveyt-tarihi",
+  "type": "E5_Event",
+  "title": "Kuveyt tarihi",
+  "time_span": {
+    "begin": "1756",
+    "end": "1899"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "tarih",
+  "core_sentence": "Kuveyt tarihi Kuveyt coğrafyasında geçen olayları kapsar.",
+  "detail_sentences": [
+    "Kuveyt tarihi Kuveyt coğrafyasında geçen olayları kapsar.",
+    "Kuveyt tarihi boyunca birçok uygarlığa ev sahipliği yapmıştır.",
+    "Kuveyt’teki ilk insan izleri MÖ 8000’e kadar dayanmaktadır.",
+    "Burgan’da Mezolitik dönemden kalma aletler bulundu.",
+    "Kuveyt daha sonraları Dilmun İmparatorluğunun kontrolüne geçti.",
+    "Babil İmparatorluğu tarafından Dilmun İmparatorluğunu yıkınca Kuveyt Babil kontrolüne girdi.",
+    "Kuveyt daha sonraları Asur kontrolüne girdi.",
+    "Daha sonrasında Babil devleti tekrar kurularak Kuveyt’i ele geçirdi.",
+    "Babil devleti daha sonraları Ahameniş devleti tarafından ele geçirildi.",
+    "Büyük İskender’in döneminde Yunanlar MÖ 4. yüzyılda Katar’ı kolonileştirdi.",
+    "Sâsânîler zamanında Arap akınlarına karşı Fırat nehri üzerindeki Hit’ten itibaren kazdırılan büyük hendek Küveyt körfezinin kuzey kıyılarına kadar uzanmaktaydı.",
+    "Velîd’in Sâsânî kuvvetlerini bu bölgede bozguna uğrattığı bilinmektedir.",
+    "Bölge belli bir süre boyunca Portekiz hakimiyetinde kaldı.",
+    "Daha sonrasında Osmanlı hakimiyetine girdi.",
+    "Kuveyt hakkındaki tarihi bilgiler 16. yüzyıldan itibaren artmaya başlıyor.",
+    "1756 Yılında Kuveyt özerk olarak Osmanlı sınırları içinde kuruldu.",
+    "Yüzyılda ticaret konusunda Kuveyt gelişti.",
+    "1899’da Birleşik Krallık sömürgesi oldu.",
+    "Kuveyt 1899’da Birleşik Krallık sömürgesine girdi.",
+    "Sömürge zamanlarında Osmanlı Kuveyt topraklarında hak iddia etmeye devam etti.",
+    "Daha sonraları Irak tarafından işgal edildi.",
+    "Irak’ın işgalinin ardından ABD önderliğinde toplanan bir ordu tarafından Kuveyt yeniden bağımsızlığını kazandı."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Kuveyt_tarihi?oldid=36018145",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:31:36Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Kuveyt tarihi](https://tr.wikipedia.org/wiki/Kuveyt_tarihi?oldid=36018145) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Kuveyt tarihi",
+    "oldid": 36018145,
+    "revision_timestamp": "2025-09-12T17:54:46Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Kuveyt_tarihi?oldid=36018145",
+    "redirected_from": "Kuveyt tarihi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Kuveyt tarihi",
+        "oldid": 36018145,
+        "permalink": "https://tr.wikipedia.org/wiki/Kuveyt_tarihi?oldid=36018145"
+      }
+    ],
+    "record_id": "kuveyt-tarihi"
+  }
+}

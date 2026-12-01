@@ -1,0 +1,50 @@
+{
+  "record_id": "pamukkale-arkeoloji-muzesi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "alanya-arkeoloji-muzesi",
+      "title": "Alanya Arkeoloji Müzesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: biri"
+    },
+    {
+      "id": "tekkekoy-magaralari-arkeoloji-vadisi",
+      "title": "Tekkeköy Mağaraları Arkeoloji Vadisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: arkeolojik"
+    },
+    {
+      "id": "troya-muzesi",
+      "title": "Troya Müzesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: antik"
+    },
+    {
+      "id": "makedonya-ulusal-arkeoloji-muzesi",
+      "title": "Makedonya Ulusal Arkeoloji Müzesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: eserlerin"
+    },
+    {
+      "id": "usak-arkeoloji-muzesi",
+      "title": "Uşak Arkeoloji Müzesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: yılları"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "mta-sehit-cuma-dag-tabiat-tarihi-muzesi",
+      "title": "MTA Şehit Cuma Dağ Tabiat Tarihi Müzesi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "lale-devri-dizi",
+      "title": "Lale Devri (dizi)",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

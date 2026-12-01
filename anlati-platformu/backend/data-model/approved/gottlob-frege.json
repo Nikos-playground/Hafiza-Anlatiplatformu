@@ -1,0 +1,68 @@
+{
+  "id": "gottlob-frege",
+  "type": "E5_Event",
+  "title": "Gottlob Frege",
+  "time_span": {
+    "begin": "1848",
+    "end": "2008"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "mantik",
+  "core_sentence": "Friedrich Ludwig Gottlob Frege (8 Kasım 1848 - 26 Temmuz 1925), modern matematiksel mantığın ve analitik felsefenin kurucusu sayılan Alman matematikçi, mantıkçı ve filozof.",
+  "detail_sentences": [
+    "Friedrich Ludwig Gottlob Frege (8 Kasım 1848 - 26 Temmuz 1925), modern matematiksel mantığın ve analitik felsefenin kurucusu sayılan Alman matematikçi, mantıkçı ve filozof.",
+    "1869'da Jena Üniversitesi'nde öğrenime başladı ve iki yıl sonra, 1873'te Felsefe Doktoru unvanını aldığı Göttingen'e taşındı.",
+    "İki yıl sonra Jena'ya döndü ve matematik dersleri vermeye başladı.",
+    "Matematik alanında 1879'da doçent ve 1896'da profesör oldu.",
+    "Aristo'dan sonraki zamanların en büyük mantıkçısı kabul edilir.",
+    "1879'da yayınladığı, devrim niteliğindeki Begriffsschrift veya Kavram Yazısı, Aristo'dan beri nüfuzunda bir değişiklik olmayan eski Terim Mantığı'nın yerini alarak mantığın tarihinde yeni bir dönemi haber veriyordu.",
+    "Begriffsschrift bugün matematiğin her alanında kullanılan niceleme gibi, Orta Çağ'ın Çoklu Genelleme Problemi'ne çözüm getiren kavramlar ve fonksiyon ve değişkenlerin açık bir şekilde konumlandırılması gibi özellikleriyle temelleri sarstı.",
+    "Frege, önermeler mantığı ve kendi icadı yüklemler mantığının aksiyomatikleştirilmesini oluşturan kişidir.",
+    "Bertrand Russell'ın Tarifler Teorisi ve Russell ile Alfred North Whitehead'in Principia Mathematica 'sı için son derece temel bir kavram olan niceleme de yine Frege'ye aittir.",
+    "Çalışmaları kendi döneminde geniş ölçüde tanınmamış ve fikirleri, özellikle Giuseppe Peano ve Russell gibi, etkilediği insanlar aracılığıyla yayılmıştır.",
+    "Ludwig Wittgenstein ve Edmund Husserl da felsefî açıdan etkilediği kayda değer insanlardır.",
+    "Frege, en temelinde önerme'nin fonksiyon-argüman analizi, özel isimlerin anlam ve gönderim ayrımı, kavram ve nesne ayrımı ve bağlam prensibinin geliştirilmesi bulunan, Dil felsefesi'ne yaptığı derin sistematik katkılarla Analitik Felsefe'nin kurucularından sayılır.",
+    "Edmund Husserl ve Max Schröder gibi zamanının önde gelen birçok mantıkçı ve felsefecisiyle yazışmıştır.",
+    "Frege, mantıkçılığın, matematiğin mantığa indirgenebileceği düşüncesinin önde gelen ilk savunucusudur.",
+    "Grundgesetze der Arithmetik isimli çalışmasında, aritmetiğin kanunlarını mantıktan çıkarmaya çalışır. (Masraflarını kendi karşıladığı) ilk cildi yayınladığında, Russell, ismiyle anılan paradoksu keşfetmiş ve Grundgesetzenin aksiyomlarının bu çelişkiye yol açtığını ifade etmiştir.",
+    "Frege, bu paradoksun varlığını kabul edip, kitabın ikinci cildinin ek kısmında bu soruna yol açtığını düşündüğü aksiyomu belirtmişse de, aksiyomlarında tatmin edici bir değişikliğe gidememiştir.",
+    "Russell ve John Von Neumann'ın sonraki çalışmalarında, bu problemin nasıl çözümleneceği yer almıştır.",
+    "Frege ayrıca kesişim ve bileşimi de bulmuştur.",
+    "Buna ve Russell'ın Frege'ye olan övgüsündeki cömertliğe karşın, yaşamı boyunca üne kavuşmamış ve --Tractatus ve Felsefî Soruşturmalar'da fikirleri Frege'nin mantık ve dil alanındaki kavramları etrafında dönen-Ludwig Wittgenstein üzerindeki etkisi olmasa, bir filozof olarak değerinin hiçbir zaman anlaşılmayabileceği düşünülmüştür.",
+    "Frege üzerindeki önemli otoriteler arasında Michael Dummett, Günther Patzig, Hans Sluga, Terence Parsons ve Vincent Riolo sayılabilir.",
+    "Begriffsschrift (Kavram Yazısı), eine der arithmetischen nachgebildete Formelsprache des reinen Denkens, Halle a.",
+    "1975'te, ölümünden sonra en azından İngilizce tercümeleri Logical Investigations adıyla yayınlanmıştır.",
+    "Türkçeye çevrilen yapıtları. (2008), Aritmetiğin Temelleri, Yapı Kredi Yayınları.",
+    "A comprehensive guide to Fregean material available on the web by Brian Carver.",
+    "Stanford Encyclopedia of Philosophy: \"Gottlob Frege \"&nbsp;- by Edward Zalta.",
+    "Frege and Language &nbsp;- by Dorothea Lotter.",
+    "Frege on Being, Existence and Truth.",
+    "Begriff, a LaTeX package for typesetting Frege's logic notation."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Gottlob_Frege?oldid=38624799",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:38:31Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Gottlob Frege](https://tr.wikipedia.org/wiki/Gottlob_Frege?oldid=38624799) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Gottlob Frege",
+    "oldid": 38624799,
+    "revision_timestamp": "2026-11-18T19:28:30Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Gottlob_Frege?oldid=38624799",
+    "redirected_from": "Gottlob Frege",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Gottlob Frege",
+        "oldid": 38624799,
+        "permalink": "https://tr.wikipedia.org/wiki/Gottlob_Frege?oldid=38624799"
+      }
+    ],
+    "record_id": "gottlob-frege"
+  }
+}

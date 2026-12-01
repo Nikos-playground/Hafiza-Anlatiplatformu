@@ -1,0 +1,49 @@
+{
+  "record_id": "franklin-in-kayip-seferi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "anisinabeler",
+      "title": "Anişinabeler",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ari-irk",
+      "title": "Ari ırk",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ataerkillik",
+      "title": "Ataerkillik",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "cerkes-guzeli",
+      "title": "Çerkes güzeli",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "cimmesyanlar",
+      "title": "Çimmesyanlar",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "escinsellik",
+      "title": "Eşcinsellik",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "genesis-felsefesi",
+      "title": "Genesis Felsefesi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

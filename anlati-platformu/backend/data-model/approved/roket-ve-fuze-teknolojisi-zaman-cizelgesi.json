@@ -1,0 +1,54 @@
+{
+  "id": "roket-ve-fuze-teknolojisi-zaman-cizelgesi",
+  "type": "E5_Event",
+  "title": "Roket ve füze teknolojisi zaman çizelgesi",
+  "time_span": {
+    "begin": "1947",
+    "end": "1988"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "tarih",
+  "core_sentence": "1947, Charles Yeager bir uçakla ses duvarını aştı.",
+  "detail_sentences": [
+    "1947, Charles Yeager bir uçakla ses duvarını aştı.",
+    "4 Ekim 1957, SSCB uydusu Sputnik I dünya çevresinde dönen ilk yapay uydu oldu.",
+    "3 Kasım 1957, Laika adlı köpek Sputnik 2 ile uzayda dolaştı ve geldi.",
+    "1960, İlk meteoroloji uydusu Tiros gönderildi.",
+    "12 Nisan 1961, SSCB'li Yuri Gagarin dünyanın yörüngesinde dolaşan ilk insan oldu.",
+    "21 Temmuz 1969, SSCB'li Valentina Tereşkova uzaya ilk çıkan kadın oldu.",
+    "18 Mart 1965, SSCB'li kozmonot Aleksei Leonov uzayda yürüyen ilk insan oldu.",
+    "18 Ekim 1967, SSCB'nin Venere 4 aracı Venüs'e inen ilk uzay aracı oldu.",
+    "20 Temmuz 1969, Apollo 11 kozmonotları Neil Armstrong ve Edwin Aldrin aya ayak bastı.",
+    "1971, SSCB'nin Mars 2 aracı Mars'a inen ilk araç oldu.",
+    "Araç Mars'a iniş yaparken çarptı ve parçalandı.",
+    "28 Ocak 1986, Uzay mekiği fırlatıldıktan sonra havada patladı.",
+    "7 Amerikalı kozmonot yaşamını yitirdi.",
+    "20 Kasım 1988, Uluslararası Uzay İstasyonu'nun ilk bölümü gönderildi."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Roket_ve_f%C3%BCze_teknolojisi_zaman_%C3%A7izelgesi?oldid=35794847",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:49:18Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Roket ve füze teknolojisi zaman çizelgesi](https://tr.wikipedia.org/wiki/Roket_ve_f%C3%BCze_teknolojisi_zaman_%C3%A7izelgesi?oldid=35794847) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Roket ve füze teknolojisi zaman çizelgesi",
+    "oldid": 35794847,
+    "revision_timestamp": "2025-08-09T07:30:55Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Roket_ve_f%C3%BCze_teknolojisi_zaman_%C3%A7izelgesi?oldid=35794847",
+    "redirected_from": "Roket ve füze teknolojisi zaman çizelgesi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Roket ve füze teknolojisi zaman çizelgesi",
+        "oldid": 35794847,
+        "permalink": "https://tr.wikipedia.org/wiki/Roket_ve_f%C3%BCze_teknolojisi_zaman_%C3%A7izelgesi?oldid=35794847"
+      }
+    ],
+    "record_id": "roket-ve-fuze-teknolojisi-zaman-cizelgesi"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "record_id": "belarus-taki-yahudilerin-tarihi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "besarabya-daki-yahudilerin-tarihi",
+      "title": "Besarabya'daki Yahudilerin tarihi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "derbent-dagistan",
+      "title": "Derbent, Dağıstan",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "finlandiya-tarihi",
+      "title": "Finlandiya tarihi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "fransizca-felsefenin-tarihi",
+      "title": "Fransızca felsefenin tarihi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kibris-taki-yahudilerin-tarihi",
+      "title": "Kıbrıs'taki Yahudilerin tarihi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "maltaca",
+      "title": "Maltaca",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "misis",
+      "title": "Misis",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

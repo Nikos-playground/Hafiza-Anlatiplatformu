@@ -1,0 +1,50 @@
+{
+  "record_id": "istanbul-tarihi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "osmanli-imparatorlugu-yukselme-donemi",
+      "title": "Osmanlı İmparatorluğu yükselme dönemi",
+      "score": 0.99,
+      "reason": "Ortak kavram: mparatorluğu"
+    },
+    {
+      "id": "islam-fetih-636",
+      "title": "Yermük Savaşı",
+      "score": 0.99,
+      "reason": "Ortak kavram: boyunca"
+    },
+    {
+      "id": "istanbul-fetih-1453",
+      "title": "İstanbul'un Fethi (1453)",
+      "score": 0.99,
+      "reason": "Ortak kavram: mparatorluğu"
+    },
+    {
+      "id": "turkiye-de-lgbti-tarihi",
+      "title": "Türkiye'de LGBTİ+ tarihi",
+      "score": 0.99,
+      "reason": "Ortak kavram: mparatorluğu"
+    },
+    {
+      "id": "yedinci-hacli-seferi",
+      "title": "Yedinci Haçlı Seferi",
+      "score": 0.99,
+      "reason": "Ortak kavram: bulunan"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "buhara",
+      "title": "Buhara",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "nobel-edebiyat-odulu-sahipleri-listesi",
+      "title": "Nobel Edebiyat Ödülü sahipleri listesi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

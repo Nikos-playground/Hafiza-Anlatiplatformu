@@ -1,0 +1,50 @@
+{
+  "record_id": "2015-modern-kolelik-yasasi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "abolisyon-1833",
+      "title": "Köleliğin kaldırılması (İngiltere)",
+      "score": 0.99,
+      "reason": "Ortak kavram: köle"
+    },
+    {
+      "id": "elek-teorisi",
+      "title": "Elek teorisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: modern"
+    },
+    {
+      "id": "bilim-akademisi",
+      "title": "Bilim Akademisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: bağımsız"
+    },
+    {
+      "id": "kolelik-karsitligi",
+      "title": "Kölelik karşıtlığı",
+      "score": 0.99,
+      "reason": "Ortak kavram: birleşik"
+    },
+    {
+      "id": "seriat",
+      "title": "Şeriat",
+      "score": 0.92,
+      "reason": "Ortak kavram: modern"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "stoacilik",
+      "title": "Stoacılık",
+      "score": 0.9,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "sovyetler-birligi-2",
+      "title": "Sovyetler Birliği",
+      "score": 0.82,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "record_id": "latin-edebiyati",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "fars-edebiyati",
+      "title": "Fars edebiyatı",
+      "score": 0.99,
+      "reason": "Ortak kavram: antik"
+    },
+    {
+      "id": "bati-edebiyati",
+      "title": "Batı edebiyatı",
+      "score": 0.99,
+      "reason": "Ortak kavram: verilen"
+    },
+    {
+      "id": "homeros-mo800",
+      "title": "Homeros ve epik şiir",
+      "score": 0.99,
+      "reason": "Ortak kavram: antik"
+    },
+    {
+      "id": "perikles",
+      "title": "Perikles",
+      "score": 0.99,
+      "reason": "Ortak kavram: erken"
+    },
+    {
+      "id": "servet-i-funun-edebiyati",
+      "title": "Servet-i Fünûn edebiyatı",
+      "score": 0.99,
+      "reason": "Ortak kavram: edebiyatı"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "sokrates-mo399",
+      "title": "Sokrates'in yargılanması",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "helenistik-felsefe",
+      "title": "Helenistik felsefe",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

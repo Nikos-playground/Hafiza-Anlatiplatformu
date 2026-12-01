@@ -1,0 +1,50 @@
+{
+  "record_id": "dna",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "bilim-insani",
+      "title": "Bilim insanı",
+      "score": 0.99,
+      "reason": "Ortak kavram: etti"
+    },
+    {
+      "id": "bilim-crispr-2012",
+      "title": "CRISPR-Cas9: Gen Düzenleme",
+      "score": 0.98,
+      "reason": "Ortak kavram: sistemi"
+    },
+    {
+      "id": "mana",
+      "title": "Mana",
+      "score": 0.94,
+      "reason": "Ortak kavram: kez"
+    },
+    {
+      "id": "bilim-dna-1953",
+      "title": "DNA Yapısı: Watson ve Crick",
+      "score": 0.91,
+      "reason": "Ortak kavram: içinde"
+    },
+    {
+      "id": "kira-makarova",
+      "title": "Kira Makarova",
+      "score": 0.9,
+      "reason": "Ortak kavram: sistemi"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "adli-antropoloji",
+      "title": "Adli antropoloji",
+      "score": 0.84,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "dilci-felsefe",
+      "title": "Dilci felsefe",
+      "score": 0.84,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

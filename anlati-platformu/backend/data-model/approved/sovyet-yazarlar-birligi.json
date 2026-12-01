@@ -1,0 +1,53 @@
+{
+  "id": "sovyet-yazarlar-birligi",
+  "type": "E5_Event",
+  "title": "Sovyet Yazarlar Birliği",
+  "time_span": {
+    "begin": "1932",
+    "end": "1990"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "edebiyat",
+  "core_sentence": "Sovyet Yazarlar Birliği, SSCB Yazarlar Birliği ya da Sovyetler Birliği Yazarları () Sovyetler Birliği'nde profesyonel yazarların sanatçı birliğidir.",
+  "detail_sentences": [
+    "Sovyet Yazarlar Birliği, SSCB Yazarlar Birliği ya da Sovyetler Birliği Yazarları () Sovyetler Birliği'nde profesyonel yazarların sanatçı birliğidir.",
+    "RAPP, Proletkult ve VOAPP gibi diğer yazar kuruluşlarının kaldırılmasından sonra Sovyetler Birliği Komünist Partisi Merkez Komitesi'nin bir inisiyatifi olarak 1932 yılında kurulmuştur.",
+    "Birliğin amacı, edebiyat alanında parti ve devletin kontrolünü sağlamaktı.",
+    "Profesyonel yazarlar için Birlik üyesi olmak etkin bir şekilde zorunluydu ve üye olmayanların eserlerini bastırabilme imkanları sınırlıydı.",
+    "Birlik'ten ihraç, gerçekte yayın yapmakta yasak anlamına geliyordu.",
+    "Buna rağmen, Yazarlar Birliği'nin tarihinde çekirdek kadrodan gönüllü ayrılmalarda görülmüştür.",
+    "Örneğin, Victor Yerofeev ve Yevgeny Popov'un kendilerinin eserlerini bastırmaları nedeniyle ceza olarak ihraç edilmelerinden sonra, Vasily Aksenov, Simeon Lipkin ve Inna Lisnyanskaya dayanışma amacıyla Yazarlar Birliği'nden ayrılmışlardır.",
+    "Sovyetler Birliği'nin yıkılmasından sonra, Sovyet Yazarlar Birliği, Sovyet sonrası kurulan her bir devlete karşılık gelecek şekilde bölündü.",
+    "Rus bölümü, Rus Yazarlar Birliği dönüştü.",
+    "Ocak 1946'dan Aralık 1990'a kadar, Birlik Sovyet Edebiyatı Aylık isimli bir dergi yayınlamıştır.",
+    "Ad daha sonra Sovyet Edebiyatı olarak kısaltılmıştır.",
+    "Dergi İngilizce, Fransızca, Almanca, İspanyolca, Macarca, Lehçe, Çekçe ve Slovça baskıları vardı.",
+    "Spartacus Educational Encyclopedia of Soviet Writers"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Sovyet_Yazarlar_Birli%C4%9Fi?oldid=35427941",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:07:20Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Sovyet Yazarlar Birliği](https://tr.wikipedia.org/wiki/Sovyet_Yazarlar_Birli%C4%9Fi?oldid=35427941) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Sovyet Yazarlar Birliği",
+    "oldid": 35427941,
+    "revision_timestamp": "2025-06-02T15:21:22Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Sovyet_Yazarlar_Birli%C4%9Fi?oldid=35427941",
+    "redirected_from": "Sovyet Yazarlar Birliği",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Sovyet Yazarlar Birliği",
+        "oldid": 35427941,
+        "permalink": "https://tr.wikipedia.org/wiki/Sovyet_Yazarlar_Birli%C4%9Fi?oldid=35427941"
+      }
+    ],
+    "record_id": "sovyet-yazarlar-birligi"
+  }
+}

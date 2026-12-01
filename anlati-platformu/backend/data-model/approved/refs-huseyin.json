@@ -1,0 +1,50 @@
+{
+  "record_id": "huseyin",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "ali",
+      "title": "Ali",
+      "score": 0.99,
+      "reason": "Ortak kavram: slam"
+    },
+    {
+      "id": "kerbela-olayi",
+      "title": "Kerbelâ Olayı",
+      "score": 0.99,
+      "reason": "Ortak kavram: slam"
+    },
+    {
+      "id": "siilik",
+      "title": "Şiilik",
+      "score": 0.99,
+      "reason": "Ortak kavram: slam"
+    },
+    {
+      "id": "dort-halife",
+      "title": "Dört Halife",
+      "score": 0.99,
+      "reason": "Ortak kavram: slam"
+    },
+    {
+      "id": "sezar-mo44",
+      "title": "Sezar'ın öldürülmesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: asker"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "sophie-freud",
+      "title": "Sophie Freud",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "mustafa-resid-pasa",
+      "title": "Mustafa Reşid Paşa",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

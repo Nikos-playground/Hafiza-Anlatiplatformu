@@ -1,0 +1,50 @@
+{
+  "record_id": "bizans-imparatorlugu-nda-felsefe",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "feminist-felsefe",
+      "title": "Feminist felsefe",
+      "score": 0.99,
+      "reason": "Ortak kavram: felsefe"
+    },
+    {
+      "id": "erdal-oz-edebiyat-odulu",
+      "title": "Erdal Öz Edebiyat Ödülü",
+      "score": 0.99,
+      "reason": "Ortak kavram: dünyasında"
+    },
+    {
+      "id": "arhelaos-filozof",
+      "title": "Arhelaos (filozof)",
+      "score": 0.99,
+      "reason": "Ortak kavram: ancak"
+    },
+    {
+      "id": "s-ren-kierkegaard",
+      "title": "Søren Kierkegaard",
+      "score": 0.99,
+      "reason": "Ortak kavram: felsefe"
+    },
+    {
+      "id": "norm-felsefe",
+      "title": "Norm (felsefe)",
+      "score": 0.99,
+      "reason": "Ortak kavram: felsefe"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "roma-imparatoru",
+      "title": "Roma imparatoru",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bilim-tarihi-yaziciligi",
+      "title": "Bilim tarihi yazıcılığı",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "record_id": "irk-bitig",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "ara-nesil-edebiyat",
+      "title": "Ara nesil (edebiyat)",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "cocuk-siirleri",
+      "title": "Çocuk Şiirleri",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "franz-kafka",
+      "title": "Franz Kafka",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "husun-ve-siir",
+      "title": "Hüsün ve Şiir",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ikinci-yeni",
+      "title": "İkinci Yeni",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kaliforniya-universitesi-los-angeles",
+      "title": "Kaliforniya Üniversitesi (Los Angeles)",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kuantum-termodinamigi",
+      "title": "Kuantum termodinamiği",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

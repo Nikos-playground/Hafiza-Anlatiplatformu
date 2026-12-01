@@ -1,0 +1,56 @@
+{
+  "id": "borsa-istanbul",
+  "type": "E5_Event",
+  "title": "Borsa İstanbul",
+  "time_span": {
+    "begin": "1986",
+    "end": "2026"
+  },
+  "actors": [],
+  "place": "Türkiye",
+  "discipline": "tarih",
+  "core_sentence": "İstanbul Menkul Kıymetler Borsası (İMKB) olan adı 5 Nisan 2013 tarihinde Borsa İstanbul olarak değiştirilmiştir.",
+  "detail_sentences": [
+    "İstanbul Menkul Kıymetler Borsası (İMKB) olan adı 5 Nisan 2013 tarihinde Borsa İstanbul olarak değiştirilmiştir.",
+    "Ayrıca \"Yatırıma değer!\" resmî slogan olarak kabul edilmiştir.",
+    "24 Şubat 2017 tarihinde yayımlanan kararname ile devlete ait bütün hisselerinin Türkiye Varlık Fonuna devredilmesi kararlaştırılmıştır.",
+    "Borsa İstanbul'un 2026 yılı itibarıyla Türkiye Varlık Fonu %80,6, QH Petrol Yatırımları LLC %10, Türkiye Sermaye Piyasaları Birliği (TCMA) %1,3, Borsa İstanbul A.Ş. %2,32 ve diğer hissedarlar %5,78 paya sahiptir.",
+    "13 Haziran 2017 tarihinde BİST 100 endeksi 100.000 puanı gördü.",
+    "27 Temmuz 2020 tarihinden itibaren endeks 23 yıl önceki haline döndürülerek iki sıfır atılmıştır.",
+    "İlk işlemler 3 Ocak 1986 tarihinde 19 hisse senedi ile başladı.",
+    "Borsa İstanbul, genel kurulca 3 yıl için seçilen ve 9 üyeden oluşan bir yönetim kurulu tarafından yönetilir.",
+    "Yönetim kurulu başkanı yönetim kurulu tarafından seçilir.",
+    "BİST, bir meslek kuruluşu olarak yatırım ve kalkınma bankaları, ticari bankalar ve aracı kurumlardan oluşan üyelere sahip olup, hisse senetleri Piyasası'nda dört sürekli pazar bulunmaktadır.",
+    "Bunlar; ulusal pazar, ikinci ulusal pazar, yeni ekonomi pazarı ve gözaltı pazarıdır.",
+    "BİST tahvil ve bono piyasasında ise kesin alım satım pazarı, repo-ters repo pazarı ve gayrimenkul sertifikaları pazarı bulunmaktadır.",
+    "Borsada ortaklık hakkı veya alacaklılık hakkı sağlayan ve Sermaye Piyasası Kurulunca menkul kıymet olarak kabul edilen sermaye piyasası araçları işlem görebilmektedir.",
+    "BIST'de hisse senedi, devlet tahvili ve hazine bonosu işlem görmekte ve Yatırımcıları Koruma Fonu'ndan aracı kuruluşların yaptıkları sermaye piyasası faaliyetleri nedeniyle müşterilerine karşı sadece hisse senedi işlemlerinden doğan nakit ödeme ve hisse senedi teslim yükümlülükleri için ödeme yapılabilmektedir.",
+    "5 Nisan 2013'te Borsa İstanbul adını almıştır.",
+    "2023 itibarıyla BIST100'de işlem gören şirketler."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Borsa_%C4%B0stanbul?oldid=38714196",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:06:43Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Borsa İstanbul](https://tr.wikipedia.org/wiki/Borsa_%C4%B0stanbul?oldid=38714196) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Borsa İstanbul",
+    "oldid": 38714196,
+    "revision_timestamp": "2026-11-27T17:38:05Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Borsa_%C4%B0stanbul?oldid=38714196",
+    "redirected_from": "Borsa İstanbul",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Borsa İstanbul",
+        "oldid": 38714196,
+        "permalink": "https://tr.wikipedia.org/wiki/Borsa_%C4%B0stanbul?oldid=38714196"
+      }
+    ],
+    "record_id": "borsa-istanbul"
+  }
+}

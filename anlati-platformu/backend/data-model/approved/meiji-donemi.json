@@ -1,0 +1,57 @@
+{
+  "id": "meiji-donemi",
+  "type": "E5_Event",
+  "title": "Meiji Dönemi",
+  "time_span": {
+    "begin": "1868",
+    "end": "1912"
+  },
+  "actors": [],
+  "place": "Dünya",
+  "discipline": "sosyoloji",
+  "core_sentence": "Meiji dönemi ( Meiji-jidai) veya Meiji devri, Japonya tarihinde 23 Ekim 1868-30 Temmuz 1912 tarihleri arasında İmparator Meiji'nin saltanatını kapsayan dönemdir.",
+  "detail_sentences": [
+    "Meiji dönemi ( Meiji-jidai) veya Meiji devri, Japonya tarihinde 23 Ekim 1868-30 Temmuz 1912 tarihleri arasında İmparator Meiji'nin saltanatını kapsayan dönemdir.",
+    "1912'de İmparator Meiji'nin ölümünden sonra İmparator Taishō tahta oturdu ve Taishō dönemi başladı.",
+    "3 Şubat 1867'de 15 yaşındaki Mutsuhito babası İmparator Kōmei'nin yerini aldı ve \"aydınlanmış yönetim\" anlamına gelen Meiji'nin yeni dönemi ilan edildi.",
+    "1868'de Meiji Restorasyonu, Tokugawa Şogunluğu'nun 265 yıllık feodal rejimine son verdi.",
+    "Meiji dönemindeki temel değişimler, sosyal yapı, iç politika, ekonomi, askeri ve dış ilişkileri etkilemiş olup Japonya'yı çağdaş bir evreye taşımış ve dünyada güçlü bir statüye yükselmiştir.",
+    "Bu devrin adı (年号, nengō) \"Aydınlanmış Yönetimin Dönemi\"dir.",
+    "Japonya 1894-1895 Birinci Çin-Japon Savaşı'nda Çin'i ve 1905 Rus-Japon Savaşı'nda Rusya'yı yenilgiye uğratarak uluslararası alanda büyük bir güce dönüştü.",
+    "İlk reform 1868'de ilan edilen Beş Maddeli Yemin idi.",
+    "Japonya 1910 yılında Kore'yi ilhak etti.",
+    "Bu dönem Japon toplumunun kapalı bir feodal toplumdan modern bir topluma ve devlet yapısına dönüştüğü Japon İmparatorluğu'nun ilk yarısını temsil etmektedir.",
+    "İmparatorluk yönetiminin temellerini güçlendirmek için uluslararası bir bilgi araştırması yapılması",
+    "Yemin Fermanı'ndaki ima, şogunun seçkin politik yönetiminin sonlandığı ve yönetime daha demokratik bir katılımın amaçlandığı imasıydı.",
+    "Yemin Fermanı'nı yerine getirmek için 11 fıkralı/maddeli bir anayasa hazırlandı.",
+    "Yeni Devlet Şûrası, yasama yetkisi olan organlar ve asiller ile memurların mevki sistemlerinin oluşturulmasının yanı sıra çalışma imtiyazını dört yılla sınırladı, gizli halk oylamasına izin verdi, yeni bir vergi sistemi hazırladı ve yeni yerel yönetim kanunları düzenledi.",
+    "Ulusal Diyet Kütüphanesi, \"Japon Takvimi\" -- kütüphane koleksiyonunda tarihsel genel bakış ve örnek resimler",
+    "Devlet işlerinin yürütülmesinde tüm sınıfların katılımı",
+    "Gider yasalarının ve istihdamdaki sınıf kısıtlamalarının iptali",
+    "Doğa yasalarının kötü örf ve âdetlerin yerini alması"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Meiji_D%C3%B6nemi?oldid=38269003",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Meiji Dönemi](https://tr.wikipedia.org/wiki/Meiji_D%C3%B6nemi?oldid=38269003) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Meiji Dönemi",
+    "oldid": 38269003,
+    "revision_timestamp": "2026-10-15T18:32:29Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Meiji_D%C3%B6nemi?oldid=38269003",
+    "redirected_from": "Meiji Dönemi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Meiji Dönemi",
+        "oldid": 38269003,
+        "permalink": "https://tr.wikipedia.org/wiki/Meiji_D%C3%B6nemi?oldid=38269003"
+      }
+    ]
+  }
+}

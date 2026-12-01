@@ -1,0 +1,43 @@
+{
+  "record_id": "istanbul-ermeni-patrikhanesi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "ankara-haci-bayram-veli-universitesi",
+      "title": "Ankara Hacı Bayram Veli Üniversitesi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "eksioglu-ailesi",
+      "title": "Ekşioğlu ailesi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "panorama-1453-tarih-muzesi",
+      "title": "Panorama 1453 Tarih Müzesi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "pontus-cumhuriyeti",
+      "title": "Pontus Cumhuriyeti",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "suleymaniye-mahallesi-gumushane",
+      "title": "Süleymaniye Mahallesi (Gümüşhane)",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "tunel-istanbul",
+      "title": "Tünel (İstanbul)",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

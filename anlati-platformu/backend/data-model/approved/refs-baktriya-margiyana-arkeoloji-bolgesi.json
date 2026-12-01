@@ -1,0 +1,50 @@
+{
+  "record_id": "baktriya-margiyana-arkeoloji-bolgesi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "buhara",
+      "title": "Buhara",
+      "score": 0.99,
+      "reason": "Ortak kavram: orta"
+    },
+    {
+      "id": "tekkekoy-magaralari-arkeoloji-vadisi-muze-evi",
+      "title": "Tekkeköy Mağaraları Arkeoloji Vadisi Müze Evi",
+      "score": 0.99,
+      "reason": "Ortak kavram: orta"
+    },
+    {
+      "id": "islam-fetih-636",
+      "title": "Yermük Savaşı",
+      "score": 0.99,
+      "reason": "Ortak kavram: orta"
+    },
+    {
+      "id": "avrasya-ekonomi-toplulugu",
+      "title": "Avrasya Ekonomi Topluluğu",
+      "score": 0.99,
+      "reason": "Ortak kavram: özbekistan"
+    },
+    {
+      "id": "ulusal-arkeoloji-muzesi-tiran",
+      "title": "Ulusal Arkeoloji Müzesi (Tiran)",
+      "score": 0.99,
+      "reason": "Ortak kavram: modern"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "turkiye-tarihi",
+      "title": "Türkiye tarihi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "semerkant",
+      "title": "Semerkant",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

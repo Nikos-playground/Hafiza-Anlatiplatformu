@@ -1,0 +1,51 @@
+{
+  "id": "lev-tolstoy-2",
+  "type": "E5_Event",
+  "title": "Lev Tolstoy",
+  "time_span": {
+    "begin": "1828",
+    "end": "1912"
+  },
+  "actors": [],
+  "place": "Çin",
+  "discipline": "edebiyat",
+  "core_sentence": "Savaş sırasında cesareti takdir gördü ve teğmenliğe terfi etti.",
+  "detail_sentences": [
+    "Savaş sırasında cesareti takdir gördü ve teğmenliğe terfi etti.",
+    "Aynı yolu izleyenler, Aleksandr Herzen, Mihail Bakunin ve Pyotr Kropotkin'di.",
+    "Bir kısım eserlerini, oldukça sakin geçirdiği o yıllarda yazdı.",
+    "Yine de içinde, aradığını bulamayan bir ruh çalkalanıyordu.",
+    "Bu okullar, öğrenim ve eğitim bakımından yepyeni bir kurumdu.",
+    "Bu evlilik, onun düzenli bir hayat özlemini giderecekti.",
+    "Bu çocuklardan 3'ü bebek iken, biri 5, diğeri de henüz 7 yaşlarında iken öldü.",
+    "Hatta Savaş ve Barış'ın düzeltmelerini 12 kez yapıp yazmıştır.",
+    "Bütün servetini köylülere dağıttı, her haliyle onlar gibi yaşamaya başladı.",
+    "Kaba saba giyiniyor, giydiği her elbiseyi kendisi dikiyordu.",
+    "Hristiyan anarşizmi, pasifizm ve mülkiyetsiz yaşam gibi kavramları savunmuştur.",
+    "Sonya, destansı eserlerini defalarca kopyalayıp el yazısı ile yazıyordu."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Lev_Tolstoy?oldid=38635243",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Lev Tolstoy](https://tr.wikipedia.org/wiki/Lev_Tolstoy?oldid=38635243) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Lev Tolstoy",
+    "oldid": 38635243,
+    "revision_timestamp": "2026-11-20T05:27:24Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Lev_Tolstoy?oldid=38635243",
+    "redirected_from": "Tolstoy",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Lev Tolstoy",
+        "oldid": 38635243,
+        "permalink": "https://tr.wikipedia.org/wiki/Lev_Tolstoy?oldid=38635243"
+      }
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "record_id": "eduard-bernstein",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "kant-1781",
+      "title": "Kant'ın Eleştiri'si",
+      "score": 0.99,
+      "reason": "Ortak kavram: modern"
+    },
+    {
+      "id": "vladimir-lenin",
+      "title": "Vladimir Lenin",
+      "score": 0.99,
+      "reason": "Ortak kavram: adlı"
+    },
+    {
+      "id": "dunya-savasi",
+      "title": "Dünya savaşı",
+      "score": 0.99,
+      "reason": "Ortak kavram: adlı"
+    },
+    {
+      "id": "saf-aklin-elestirisi",
+      "title": "Saf Aklın Eleştirisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: tanımlanır"
+    },
+    {
+      "id": "ampirik-sosyoloji",
+      "title": "Ampirik sosyoloji",
+      "score": 0.99,
+      "reason": "Ortak kavram: adlı"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "kulturel-antropoloji",
+      "title": "Kültürel antropoloji",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "alfred-radcliffe-brown",
+      "title": "Alfred Radcliffe-Brown",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

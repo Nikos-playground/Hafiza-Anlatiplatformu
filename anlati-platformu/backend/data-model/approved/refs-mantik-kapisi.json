@@ -1,0 +1,50 @@
+{
+  "record_id": "mantik-kapisi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "aritmetik-mantik-birimi",
+      "title": "Aritmetik mantık birimi",
+      "score": 0.99,
+      "reason": "Ortak kavram: mantık"
+    },
+    {
+      "id": "niceleme-mantik",
+      "title": "Niceleme (mantık)",
+      "score": 0.99,
+      "reason": "Ortak kavram: temel"
+    },
+    {
+      "id": "radyo-galaksisi",
+      "title": "Radyo galaksisi",
+      "score": 0.82,
+      "reason": "Ortak kavram: veren"
+    },
+    {
+      "id": "cumle-mantik",
+      "title": "Cümle (mantık)",
+      "score": 0.74,
+      "reason": "Ortak kavram: mantık"
+    },
+    {
+      "id": "tumleme-mantik",
+      "title": "Tümleme (mantık)",
+      "score": 0.74,
+      "reason": "Ortak kavram: mantık"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "stanford-felsefe-ansiklopedisi",
+      "title": "Stanford Felsefe Ansiklopedisi",
+      "score": 0.74,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ince-film-transistor",
+      "title": "İnce film transistör",
+      "score": 0.66,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

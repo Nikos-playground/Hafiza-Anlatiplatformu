@@ -1,0 +1,50 @@
+{
+  "record_id": "mama-ocllo",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "hammurabi-mo1750",
+      "title": "Hammurabi Kanunları: ilk yazılı hukuk",
+      "score": 0.87,
+      "reason": "Ortak kavram: güneş"
+    },
+    {
+      "id": "islam-da-kurban",
+      "title": "İslam'da kurban",
+      "score": 0.85,
+      "reason": "Ortak kavram: farklı"
+    },
+    {
+      "id": "farabi",
+      "title": "Fârâbî",
+      "score": 0.85,
+      "reason": "Ortak kavram: ana"
+    },
+    {
+      "id": "lil-mama",
+      "title": "Lil Mama",
+      "score": 0.81,
+      "reason": "Ortak kavram: ayrıca"
+    },
+    {
+      "id": "felix-hausdorff",
+      "title": "Felix Hausdorff",
+      "score": 0.74,
+      "reason": "Ortak kavram: kardeşi"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "arda-tarihi",
+      "title": "Arda tarihi",
+      "score": 0.72,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "faidon-kitap",
+      "title": "Faidon (kitap)",
+      "score": 0.72,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "bulmaca",
+  "type": "E5_Event",
+  "title": "Bulmaca",
+  "time_span": {
+    "begin": "1913",
+    "end": "1913"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "mantik",
+  "core_sentence": "Bulmaca; oyuncuların zeka, mantık, dikkat ve hafıza gibi zihinsel yeteneklerini kullanarak çözdükleri; yazılı, sözlü veya mekanik formatlardaki problemlerden oluşan genellikle tek kişilik oyun.",
+  "detail_sentences": [
+    "Bulmaca; oyuncuların zeka, mantık, dikkat ve hafıza gibi zihinsel yeteneklerini kullanarak çözdükleri; yazılı, sözlü veya mekanik formatlardaki problemlerden oluşan genellikle tek kişilik oyun.",
+    "Türkçede zeka oyunu kavramı da sıklıkla zeka ve mantığa dayalı bulmacaları tanımlamak için kullanılır.",
+    "İnsanoğlu tarih boyunca bulmacalara ilgi duymuştur.",
+    "18. yüzyıl İngilteresinde çocuklara has icat edilen bazı bulmacalar, zeka geliştirdiğine inanılarak popüler hale gelmiş; bu dönemde pek çok bulmaca kitabı yayınlanmıştır.",
+    "ABD'de ilk defa yayımlanan ileri zorluk derecesindeki bulmaca Sun pazar eki gazetesindeydi.",
+    "1913 yılında bu yayımla birlikte toplumun beğenisini kazanan bulmacalar yaygınlaşarak çok farklı alanlarda da boy gösterdi ve Batı dünyasında yeni bir sektör oluştu.",
+    "Bulmaca türleri listesi Durum bulmacası Mantık bulmacası Diseksiyon bulmacası Endüksiyon bulmacaları Kendinden referans bulmacası Mekanik bulmaca Kombine bulmaca İnşaat bulmacası Çözme bulmacası Çubuk bulmaca Döşeme yapbozu Rubik Küpü Yapboz Sürgülü bulmaca Kelime oyunu Matematiksel bulmaca Kare bulmaca Sudoku Meta bulmaca Çeşitli bulmacalar.",
+    "Dosya:Blocs anim.gif|Tahta bloklardan oluşmuş bir kilit bulmaca ve çözümü.",
+    "Birbirine kenetli blokları açabilmek için uygun sırada hareket ettirilmeleri gerekir.",
+    "Dosya:Kare bulmaca örneği.png|Bir kare bulmaca.",
+    "İngilizce kare bulmacalarda -örnektekinin aksine- soru numaraları genellikle kutu içlerinde (ilk harflerin yanında) yazılıdır.",
+    "Çengel bulmaca genellikle kare bulmacanın bir alt kategorisi olarak değerlendirilir.",
+    "Dosya:PuzzleVexieres.jpg|Birbirine geçmiş metallerin ayrılması esasına dayalı olarak oynanan çivi bulmacalar.",
+    "Çocuklar arasında oldukça popüler olan bu bulmacada amaç genellikle labirentin merkezinden dışarıya ulaşmaktır.",
+    "Dosya:Solitaire 01.jpg|Solo Test'te amaç, taşları birbirinin üzerinden atlatarak yemek ve en az sayıda taş bırakmaktır.",
+    "Dosya:Paint by numbers Animation.gif|Kare karalamaca, satır ve sütunların başındaki rakam adedi kadar birleşik kutunun boyandığı, mantığa dayalı bir resim oluşturma oyunudur.",
+    "Dosya:15-puzzle.svg|15 bulmacası, 16 boşluğa yerleştirilmiş 15 kare taştan meydana gelir.",
+    "Taşlar kaydırılarak rakamlar sıralanmaya çalışılır.",
+    "Dosya:Sudoku-by-L2G-20050714.svg|Sudoku'da 1'den 9'a kadar rakamlar; her bir satırda, sütunda ve 3x3'lük karede bir kez kullanılacak şekilde tabloya yerleştirilir.",
+    "Dosya:Sözcük merdiveni.png|Sözcük merdiveni bulmacasında ilk ve son sözcükler verilir.",
+    "Oyuncu ilk sözcükten başlayarak ve her basamakta bir harf değiştirerek son sözcüğe ulaşmaya çalışır.",
+    "Dosya:3d-jigsaw-puzzle.jpg|Dünya şeklinde bir yapboz bulmaca.",
+    "Yapboz bulmacalarda birbirine sadece bir şekilde uyan küçük parçacıklar birleştirilerek büyük bir resim oluşturulur.",
+    "Labirent video oyunları listesi Zekâ oyunu Beyin fırtınası Etkileşimlilik Bilmece Oyuncak"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Bulmaca?oldid=36212213",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:18:47Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Bulmaca](https://tr.wikipedia.org/wiki/Bulmaca?oldid=36212213) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Bulmaca",
+    "oldid": 36212213,
+    "revision_timestamp": "2025-10-17T19:35:31Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Bulmaca?oldid=36212213",
+    "redirected_from": "Bulmaca",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Bulmaca",
+        "oldid": 36212213,
+        "permalink": "https://tr.wikipedia.org/wiki/Bulmaca?oldid=36212213"
+      }
+    ],
+    "record_id": "bulmaca"
+  }
+}

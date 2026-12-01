@@ -1,0 +1,50 @@
+{
+  "record_id": "turkiye-cumhuriyeti-anayasasi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "turkiye-siyasi-tarihi",
+      "title": "Türkiye siyasi tarihi",
+      "score": 0.99,
+      "reason": "Ortak kavram: cumhuriyeti"
+    },
+    {
+      "id": "cumhuriyet-1923",
+      "title": "Türkiye Cumhuriyeti'nin ilanı",
+      "score": 0.99,
+      "reason": "Ortak kavram: cumhuriyeti"
+    },
+    {
+      "id": "turkiye-cumhurbaskani",
+      "title": "Türkiye cumhurbaşkanı",
+      "score": 0.99,
+      "reason": "Ortak kavram: cumhuriyeti"
+    },
+    {
+      "id": "tarih-vakfi",
+      "title": "Tarih Vakfı",
+      "score": 0.99,
+      "reason": "Ortak kavram: sonrasında"
+    },
+    {
+      "id": "adana-alparslan-turkes-bilim-ve-teknoloji-universitesi",
+      "title": "Adana Alparslan Türkeş Bilim ve Teknoloji Üniversitesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: yana"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "turkiye-buyuk-millet-meclisi",
+      "title": "Türkiye Büyük Millet Meclisi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "cok-partili-sistem",
+      "title": "Çok partili sistem",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

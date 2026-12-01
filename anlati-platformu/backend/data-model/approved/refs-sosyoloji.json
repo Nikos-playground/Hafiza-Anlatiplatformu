@@ -1,0 +1,50 @@
+{
+  "record_id": "sosyoloji",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "askeri-sosyoloji",
+      "title": "Askerî sosyoloji",
+      "score": 0.99,
+      "reason": "Ortak kavram: sosyal"
+    },
+    {
+      "id": "sosyolojinin-onculeri",
+      "title": "Sosyolojinin öncüleri",
+      "score": 0.99,
+      "reason": "Ortak kavram: sosyal"
+    },
+    {
+      "id": "egitim-sosyolojisi",
+      "title": "Eğitim sosyolojisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: bilimi"
+    },
+    {
+      "id": "tarihsel-sosyoloji",
+      "title": "Tarihsel sosyoloji",
+      "score": 0.99,
+      "reason": "Ortak kavram: sosyal"
+    },
+    {
+      "id": "evrimsel-antropoloji",
+      "title": "Evrimsel antropoloji",
+      "score": 0.99,
+      "reason": "Ortak kavram: sosyal"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "siyaset-bilimi",
+      "title": "Siyaset bilimi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "sosyal-bilimler",
+      "title": "Sosyal bilimler",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

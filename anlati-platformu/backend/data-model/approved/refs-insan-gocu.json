@@ -1,0 +1,49 @@
+{
+  "record_id": "insan-gocu",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "bireycilik",
+      "title": "Bireycilik",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "boykot",
+      "title": "Boykot",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "grup-dinamigi",
+      "title": "Grup dinamiği",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ic-savas",
+      "title": "İç savaş",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ideal-tip",
+      "title": "İdeal tip",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ivmecilik",
+      "title": "İvmecilik",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kantitatif-psikoloji",
+      "title": "Kantitatif psikoloji",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

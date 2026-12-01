@@ -1,0 +1,60 @@
+{
+  "id": "endeks-istatistik",
+  "type": "E5_Event",
+  "title": "Endeks (istatistik)",
+  "time_span": {
+    "begin": "2008",
+    "end": "2009"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "sosyoloji",
+  "core_sentence": "İstatistik alanında ve araştırma tasarımında, bir endeks bileşik istatistiktir bireysel veri noktalarından oluşan temsili bir gruptaki değişikliklerin bir ölçüsüdür başka bir deyişle birden fazla göstergeyi toplayan bileşik ölçüdür.",
+  "detail_sentences": [
+    "İstatistik alanında ve araştırma tasarımında, bir endeks bileşik istatistiktir bireysel veri noktalarından oluşan temsili bir gruptaki değişikliklerin bir ölçüsüdür başka bir deyişle birden fazla göstergeyi toplayan bileşik ölçüdür.",
+    "Bileşik göstergeler olarak da adlandırılan bu dizinler, belirli gözlemleri özetler ve de sıralar.",
+    "Sosyal bilimler ve sürdürülebilirlik alanında bulunan birçok veri, Cinsiyet Uçurumu Endeksi, İnsani Gelişme Endeksi veya Dow Jones Endüstriyel Ortalama gibi çeşitli endekslerle temsil edilmektedir.",
+    "Joseph Stiglitz, Amartya Sen ve Jean-Paul Fitoussi'nin 2009'da kaleme aldığı 'Ekonomik Performansın ve Sosyal İlerlemenin Ölçülmesine ilişkin Komisyon Raporu', bu önlemlerin son yıllarda üç nedenden dolayı dramatik bir büyüme yaşadığını gösteriyor.",
+    "Bu üç nedeni şu şekilde belirtebiliriz: okuryazarlık seviyesindeki gelişmeler (istatistik dahil) modern toplumların ve ekonomilerin artan karmaşıklığı ve bilgi teknolojisinin yaygın kullanılabilirliği.",
+    "Earl Babbie'ye göre, indekslerdeki maddeler, buna karşı bazı nedenler olmadıkça, genellikle eşit olarak ağırlıklandırılır (örneğin, iki öğe, bir değişkenin temelde aynı yönünü yansıtıyorsa, her birinin ağırlığı 0,5 olabilir).",
+    "Aynı yazara göre, maddelerin oluşturulması dört adımdan oluşmaktadır.",
+    "İlk olarak, maddeler içerik geçerliliğine, tek boyutluluğuna, bir boyutun ölçüleceği özgüllük derecesine ve varyans miktarlarına göre seçilmelidir.",
+    "Öğeler ampirik olarak birbirleriyle ilişkili olmalıdır, bu da onların çok değişkenli ilişkilerinin incelenmesinin ikinci adımına götürür.",
+    "Üçüncüsü, maddeler için puan aralıklarının ve ağırlıklarının belirlenmesini içeren dizin puanları tasarlanır.",
+    "Son olarak, yapılarında kullanılmayan ölçülen değişkenle ilgili göstergeleri tahmin edip edemeyeceklerinin test edilmesini içeren indeksler doğrulanmalıdır.",
+    "2008'de OECD - Avrupa Komisyonu'nun Ortak Araştırma Merkezi- tarafından ortaklaşa bileşik göstergelerin (CI'ler) oluşturulmasına yönelik bir kitap yayınlandı.",
+    "OECD üst düzey istatistik komitesi tarafından resmi olarak onaylanan el kitabı, bir dizin geliştirmek için tekrarlanan on adımı açıklıyor: 1.",
+    "Adım: Eksik verilerin değerlendirilmesi 4.",
+    "Adım: Çok değişkenli analiz Adım 5: Normalleştirme Adım 6: Ağırlıklandırma 7.",
+    "Adım: Diğer önlemlerle bağlantı kurun Adım 10: Görselleştirme Listede önerildiği gibi, bileşik bir gösterge oluşturmak için birçok modelleme seçeneğine ihtiyaç duyulur ve bu da kullanımlarını tartışmalı hale getirir.",
+    "Ağırlıkların atanması ve doğrulanması gibi hassas bir konu, örneğin içinde tartışılmaktadır.",
+    "Bileşik göstergelerin doğasına dair sosyolojik bir okuma, bu önlemleri üç hareketin kesişim noktasında gören Paul-Marie Boulanger tarafından sunulmaktadır: uzmanlığın demokratikleştirilmesi, toplumsal ve çevresel sorunların üstesinden gelmek için daha fazla bilginin tek uzmanlar tarafından sağlanabileceği kavramı - bu düşünce çizgisi, normal sonrası bilim tarafından geliştirilen genişletilmiş akran topluluğu kavramıyla bağlantılıdır.",
+    "John Dewey gibi pragmatistlerin çalışmalarına yeniden bağlanabilecek bir sosyal keşif süreci aracılığıyla yeni bir kamu yaratma dürtüsü Charles Sanders Peirce'in göstergebilimi ; Bu nedenle, bir CI sadece bir işaret veya sayı değildir, aynı zamanda bir eylem veya davranış önerir.",
+    "Boulanger'ın sonraki çalışmasında, farklı ilerleme ölçümlerinin nasıl alınacağını veya alınmayacağını araştırmak adına Niklas Luhmann'ın sosyal sistem teorileri ışığında bileşik göstergeleri analiz etmektedir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Endeks_%28istatistik%29?oldid=35830843",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:59:20Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Endeks (istatistik)](https://tr.wikipedia.org/wiki/Endeks_%28istatistik%29?oldid=35830843) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Endeks (istatistik)",
+    "oldid": 35830843,
+    "revision_timestamp": "2025-08-15T16:49:09Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Endeks_%28istatistik%29?oldid=35830843",
+    "redirected_from": "Endeks (istatistik)",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Endeks (istatistik)",
+        "oldid": 35830843,
+        "permalink": "https://tr.wikipedia.org/wiki/Endeks_%28istatistik%29?oldid=35830843"
+      }
+    ],
+    "record_id": "endeks-istatistik"
+  }
+}

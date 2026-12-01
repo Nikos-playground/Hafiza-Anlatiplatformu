@@ -1,0 +1,50 @@
+{
+  "record_id": "mama-hatun",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "abbasiler",
+      "title": "Abbâsîler",
+      "score": 0.99,
+      "reason": "Ortak kavram: karşı"
+    },
+    {
+      "id": "song-hanedani",
+      "title": "Song Hanedanı",
+      "score": 0.88,
+      "reason": "Ortak kavram: yıl"
+    },
+    {
+      "id": "yeni-ekonomi",
+      "title": "Yeni ekonomi",
+      "score": 0.84,
+      "reason": "Ortak kavram: olmuştur"
+    },
+    {
+      "id": "ii-mehmed-2",
+      "title": "II. Mehmed",
+      "score": 0.83,
+      "reason": "Ortak kavram: üzerinde"
+    },
+    {
+      "id": "emeviler",
+      "title": "Emevîler",
+      "score": 0.81,
+      "reason": "Ortak kavram: arap"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "ms-79-vezuv-yanardagi-patlamasi",
+      "title": "MS 79 Vezüv Yanardağı patlaması",
+      "score": 0.76,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "japonya",
+      "title": "Japonya",
+      "score": 0.74,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

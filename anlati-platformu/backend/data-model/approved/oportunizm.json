@@ -1,0 +1,56 @@
+{
+  "id": "oportunizm",
+  "type": "E5_Event",
+  "title": "Oportünizm",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "felsefe",
+  "core_sentence": "Oportünizm, fırsatçılık ya da çıkarcılık, olaylardan bencil avantajlar edinen bilinçli politika ve uygulamadır.",
+  "detail_sentences": [
+    "Oportünizm, fırsatçılık ya da çıkarcılık, olaylardan bencil avantajlar edinen bilinçli politika ve uygulamadır.",
+    "Prensiplere ve diğer bireylerin karşılaşacağı sonuçlara asgari önem verir.",
+    "Fırsatçı eylemler öz ilgi alanınca güdülenir.",
+    "Terim: insan bireyleri, yaşayan organizmalar, gruplar, topluluklar, stiller, davranışlar ve gündemlere uygulanabilir.",
+    "Oportünizm ya da oportünist davranış biyoloji, ekonomi, oyun teorisi, etik, psikoloji, sosyoloji ve politika da önemli bir kavramdır.",
+    "Fırsatçılık, koşullardan yararlanma veya fırsat varken kişisel çıkarları diğer çıkarların önüne koymaya yönelik bilinçli bir politika veya uygulamadır.",
+    "Fırsatçılık olumsuz olarak görülebileceği gibi, daha iyi bir genel sonuç elde etmek için bazı ilkelerden bilerek ödün verilebileceği, sorun çözmeye yönelik pratik bir yaklaşım olarak da görülebilir.",
+    "Fırsatçılık, insanların kendileri için en az maliyetle en fazla kazancı elde edebilecekleri, davranışları üzerinde ilgili kontrollerin bulunmadığı veya seçim yapmaları ve hareket etmeleri için baskı altında oldukları durumlarda ortaya çıkabilir.",
+    "Ancak fırsatçılık, fırsat aramak veya fırsatları değerlendirmek ile karıştırılmamalıdır.",
+    "Fırsatçılık, fırsatlara karşı kendi çıkarını gözeten ve bazen de etik olmayan bir tepki vermeyi içerir..",
+    "Ahlaki oportünizm, bireyin etik ilke ve değerleri sabit ve bağlayıcı kurallar olarak benimsemek yerine, içinde bulunduğu koşullara göre esnetmesi veya geçici olarak askıya almasıyla karakterize edilen bir davranış biçimidir.",
+    "Bu yaklaşımda birey, doğru ile yanlış arasındaki ayrımı evrensel ahlaki normlara dayanarak değil, kendi çıkarına en uygun sonuçları sağlayacak şekilde yeniden yorumlama eğilimi gösterir.",
+    "Ahlaki oportünizm, bazı durumlarda pratik ve esnek bir sorun çözme yöntemi olarak değerlendirilebilse de, genel olarak güven ilişkilerini zedeleyen, davranışsal tutarsızlıklara yol açan ve bireyin ahlaki bütünlüğünü aşındıran bir eğilim olarak ele alınır.",
+    "Özellikle belirsizlik, yoğun rekabet veya dışsal baskı koşullarında daha sık ortaya çıktığı gözlemlenir.",
+    "Kısa vadede bireye avantaj sağlayabilen bu tür davranışlar, uzun vadede sosyal ilişkilerde güven kaybına ve bireysel itibarın zedelenmesine neden olabilmektedir.",
+    "Bu yönüyle ahlaki oportünizm, etik kuramlar çerçevesinde sıklıkla eleştirilen ve sınırları tartışılan bir kavramdır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Oport%C3%BCnizm?oldid=37224169",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:25:30Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Oportünizm](https://tr.wikipedia.org/wiki/Oport%C3%BCnizm?oldid=37224169) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Oportünizm",
+    "oldid": 37224169,
+    "revision_timestamp": "2026-05-27T11:53:46Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Oport%C3%BCnizm?oldid=37224169",
+    "redirected_from": "Oportünizm",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Oportünizm",
+        "oldid": 37224169,
+        "permalink": "https://tr.wikipedia.org/wiki/Oport%C3%BCnizm?oldid=37224169"
+      }
+    ],
+    "record_id": "oportunizm"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "record_id": "euler-mascheroni-sabiti",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "aksiyoloji",
+      "title": "Aksiyoloji",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "augustin-louis-cauchy",
+      "title": "Augustin Louis Cauchy",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bayes-teoremi",
+      "title": "Bayes teoremi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "d-alembert-paradoksu",
+      "title": "D'Alembert paradoksu",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "dort-boyutlu-uzay",
+      "title": "Dört boyutlu uzay",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "eugene-charles-catalan",
+      "title": "Eugène Charles Catalan",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "hooper-paradoksu",
+      "title": "Hooper paradoksu",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

@@ -1,0 +1,53 @@
+{
+  "id": "bilim-parki",
+  "type": "E5_Event",
+  "title": "Bilim parkı",
+  "time_span": {
+    "begin": "1951",
+    "end": "1951"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "bilim",
+  "core_sentence": "Bilim parkı veya teknopark, üniversiteler tarafından oluşturulan alanlarda araştırma-geliştirme yapacak firmalara kiralanarak firmaların büyümesini teşvik edici düzenlemelerle desteklendiği; ticari amaçlı bilimsel veya endüstriyel araştırma yapılan binalardan oluşan bir bölgedir.",
+  "detail_sentences": [
+    "Bilim parkı veya teknopark, üniversiteler tarafından oluşturulan alanlarda araştırma-geliştirme yapacak firmalara kiralanarak firmaların büyümesini teşvik edici düzenlemelerle desteklendiği; ticari amaçlı bilimsel veya endüstriyel araştırma yapılan binalardan oluşan bir bölgedir.",
+    "Araştırma parkı, teknoloji parkı, teknopolis, teknokent ve biyomedikal park gibi terimler de kullanılır.",
+    "Hangi terimin kullanıldığı yapılan araştırma ve geliştirme türüne bağlıdır.",
+    "Bilim parkları ulusal ekonominin gelişmesine, yeni teknoloji firmaların desteklenmesine, yabancı yatırım çekmek ve ihracatı artırmaktadır.",
+    "Dünyada ilk üniversite bilim parkı Stanford Üniversitesi tarafından 1951 yılında Stanford Üniversitesi Araştırma Parkı olarak kurulmuştur.",
+    "Teknopark ve benzerleri genelde merkezî bir yönetim yapısına sahiptirler.",
+    "Tipik olarak parktaki kurum ve şirketler ürün geliştirme ve yenilik yapmaya odaklıdırlar.",
+    "Buna karşın sanayi siteleri imalata yoğunlaşmıştır, \"iş parkları\" ise idarecilik işlevlerine ağırlık verir.",
+    "Teknoparklar küresel çapta \"Bilgi Ekonomisi\"'nin altyapısını oluşturan; İnovasyonunu, teknolojinin ticarileştirilmesinde devletler, üniversiteler, özel girişimlerin birlikte hareket etmesini sağlamaktadır.",
+    "Bu parklar, binalar için bir arazi sağlamanın yanı sıra, bazı ortak kaynaklar sunar: kesintisiz elektrik, telekomünikasyon santralleri, resepsiyon ve güvenlik hizmetleri, idare ofisleri, lokantalar, banka şubeleri, toplantı merkezi, otopark, toplu ulaşım araçları, eğlence ve spor tesisleri gibi.",
+    "Bu bakımdan parklar, kiralık mekânlardan daha avantajlıdır, çünkü bu hizmetlerin masraflarının paylaşılmasını sağlarlar.",
+    "Bilim ve teknoloji parkları devlet veya yerel idareler tarafından teşvik edilirler, çünkü bu parklar yeni şirketleri cezbeder, istihdam yaratır ve vergi gelirlerinin artmasına yol açar.",
+    "Yeni şirketleri bilim ve teknoloji şirketlerine çekmek için genelde ilk birkaç yıl için emlak vergisi ve diğer bazı vergilerden muafiyet verilir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Bilim_park%C4%B1?oldid=36387573",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:13:08Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Bilim parkı](https://tr.wikipedia.org/wiki/Bilim_park%C4%B1?oldid=36387573) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Bilim parkı",
+    "oldid": 36387573,
+    "revision_timestamp": "2025-11-13T11:13:29Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Bilim_park%C4%B1?oldid=36387573",
+    "redirected_from": "Bilim parkı",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Bilim parkı",
+        "oldid": 36387573,
+        "permalink": "https://tr.wikipedia.org/wiki/Bilim_park%C4%B1?oldid=36387573"
+      }
+    ],
+    "record_id": "bilim-parki"
+  }
+}

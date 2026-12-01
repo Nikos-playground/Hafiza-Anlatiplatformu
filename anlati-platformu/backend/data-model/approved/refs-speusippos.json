@@ -1,0 +1,50 @@
+{
+  "record_id": "speusippos",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "faidon-kitap",
+      "title": "Faidon (kitap)",
+      "score": 0.99,
+      "reason": "Ortak kavram: antik"
+    },
+    {
+      "id": "sirianos",
+      "title": "Sirianos",
+      "score": 0.99,
+      "reason": "Ortak kavram: antik"
+    },
+    {
+      "id": "platon-mo387",
+      "title": "Platon'un Akademia'sı",
+      "score": 0.99,
+      "reason": "Ortak kavram: antik"
+    },
+    {
+      "id": "platon-akademisi",
+      "title": "Platon Akademisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: antik"
+    },
+    {
+      "id": "hippo-filozof",
+      "title": "Hippo (filozof)",
+      "score": 0.99,
+      "reason": "Ortak kavram: antik"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "istanbul-tarihi",
+      "title": "İstanbul tarihi",
+      "score": 0.92,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "pisagor-mo530",
+      "title": "Pisagor ve sayıların felsefesi",
+      "score": 0.89,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

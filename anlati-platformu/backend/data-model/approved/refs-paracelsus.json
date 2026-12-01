@@ -1,0 +1,31 @@
+{
+  "record_id": "paracelsus",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "intel-international-science-and-engineering-fair",
+      "title": "Intel International Science and Engineering Fair",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kaynak-elestirisi",
+      "title": "Kaynak eleştirisi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "pediatri",
+      "title": "Pediatri",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "toksikoloji",
+      "title": "Toksikoloji",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

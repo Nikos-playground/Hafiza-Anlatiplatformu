@@ -1,0 +1,50 @@
+{
+  "record_id": "onatas-filozof",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "hippo-filozof",
+      "title": "Hippo (filozof)",
+      "score": 0.99,
+      "reason": "Ortak kavram: olduğunu"
+    },
+    {
+      "id": "dilci-felsefe",
+      "title": "Dilci felsefe",
+      "score": 0.99,
+      "reason": "Ortak kavram: olduğunu"
+    },
+    {
+      "id": "apollonios-yeni-pisagorcu-filozof",
+      "title": "Apollonios (Yeni Pisagorcu filozof)",
+      "score": 0.99,
+      "reason": "Ortak kavram: adlı"
+    },
+    {
+      "id": "arhelaos-filozof",
+      "title": "Arhelaos (filozof)",
+      "score": 0.99,
+      "reason": "Ortak kavram: yunan"
+    },
+    {
+      "id": "islam-ms610",
+      "title": "İslam'ın ortaya çıkışı",
+      "score": 0.99,
+      "reason": "Ortak kavram: birçok"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "felsefi-sorusturmalar",
+      "title": "Felsefi Soruşturmalar",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bin-dokuz-yuz-seksen-dort",
+      "title": "Bin Dokuz Yüz Seksen Dört",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

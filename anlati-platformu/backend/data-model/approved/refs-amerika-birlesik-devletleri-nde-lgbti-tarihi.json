@@ -1,0 +1,49 @@
+{
+  "record_id": "amerika-birlesik-devletleri-nde-lgbti-tarihi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "aden-protektorasi",
+      "title": "Aden Protektorası",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "besiktas-in-avrupa-kupalari-tarihi",
+      "title": "Beşiktaş'ın Avrupa kupaları tarihi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "burgaz-bolgesel-tarihi-muzesi",
+      "title": "Burgaz Bölgesel Tarihi Müzesi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "cekya-tarihi",
+      "title": "Çekya tarihi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "cevresel-determinizm",
+      "title": "Çevresel determinizm",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "dilin-kokeni",
+      "title": "Dilin kökeni",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ekonomi-tarihi",
+      "title": "Ekonomi tarihi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

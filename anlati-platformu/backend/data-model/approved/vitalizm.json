@@ -1,0 +1,52 @@
+{
+  "id": "vitalizm",
+  "type": "E5_Event",
+  "title": "Vitalizm",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "bilim",
+  "core_sentence": "Vitalizm veya dirimselcilik, ilke olarak hem ruhtan hem de organizmadan ayrı bir hayatı kabul eden fizyolojik öğreti.",
+  "detail_sentences": [
+    "Vitalizm veya dirimselcilik, ilke olarak hem ruhtan hem de organizmadan ayrı bir hayatı kabul eden fizyolojik öğreti.",
+    "Bu görüş, bütün uzvi aksiyonları kapsar.",
+    "Dirimselcilik bir yandan animizme ve özellikle ruh ile beden arasında aracı bir güç kabul ettiği için Van Helmont'un animizmine, öte yandan da, tekçiliğe veya biyolojik monizme bağlanır.",
+    "Zira hayati kuvvet, ne mutlaka akla uygun ne de mutlaka ölümsüzdür; böylece tabiatın diğer güçleri ile aynı değerde sayılabilir, ilk dirimselciler Pythagoras ve Aristoteles olmuştur.",
+    "Ama bu görüş, en mükemmel ifadesini, Montpellier okulunda ve özellikle, Barthez'de buldu.",
+    "Barthez'e göre, hayati olaylar, canlıların dışında, benzerine rastlanmayan bir gücün sonuçlarıdır.",
+    "Bu fikirler, Bichat, Cuvier, Johannes Müller gibi birçok fizyolojist tarafından kabul edilmiştir.",
+    "Hattâ bugün bile, bu fikirleri tutanlar vardır.",
+    "Legallois tarafından soğancığın rolünün keşfi, ayrıca eski hekimlerin pek sevdikleri hayati sacayağı, yani hayatın üç kaynağı kavramı hayat merkezleri konusunda bir kesinliğe varılmasına yol açtı, böylece hayata nesnel bir varlık verilmiş olduğu sanıldı.",
+    "Fakat, çok geçmeden, özellikle Bichat'nın etkisiyle, hayatın tek bir merkezde bulunduğu varsayımı önemini kaybetti, öyle ki, dirimselcilik, Rostan'ın örgencilik nazariyesiyle aynı şey oldu.",
+    "Bu görüş de, daha sonraki buluşların etkisiyle yeni dirimselcilik görüşüne yol açtı.",
+    "Yeni dirimselcilikten bugün yalnız yön fikri kalmıştır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Vitalizm?oldid=35090253",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:23:21Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Vitalizm](https://tr.wikipedia.org/wiki/Vitalizm?oldid=35090253) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Vitalizm",
+    "oldid": 35090253,
+    "revision_timestamp": "2025-03-08T23:01:43Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Vitalizm?oldid=35090253",
+    "redirected_from": "Vitalizm",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Vitalizm",
+        "oldid": 35090253,
+        "permalink": "https://tr.wikipedia.org/wiki/Vitalizm?oldid=35090253"
+      }
+    ],
+    "record_id": "vitalizm"
+  }
+}

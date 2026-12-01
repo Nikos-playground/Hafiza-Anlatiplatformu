@@ -1,0 +1,76 @@
+{
+  "id": "internet-1991",
+  "type": "E5_Event",
+  "title": "World Wide Web'in doğuşu",
+  "time_span": {
+    "begin": "1991",
+    "end": "1991"
+  },
+  "actors": [
+    "Tim Berners-Lee"
+  ],
+  "place": "CERN (İsviçre)",
+  "discipline": "mantik",
+  "core_sentence": "WWW, bilgiyi küresel ve açık hale getirir.",
+  "detail_sentences": [
+    "World Wide Web (Dünya Çapında Ağ; kısaca WWW veya Web), internet üzerinde yayınlanan birbirleriyle bağlantılı hiper-metin dokümanlarından oluşan bir bilgi sistemidir.",
+    "Bu dokümanların her birine web sayfası adı verilir ve web sayfalarına İnternet kullanıcısının bilgisayarında çalışan web tarayıcısı adı verilen bilgisayar programları aracılığıyla erişilir.",
+    "Web sayfalarında metin, resim, ses, video ve diğer çoklu ortam ögeleri bulunabilir ve bağlantı (link) adı verilen hiper-bağlantılar ile başka web sayfalarına geçiş yapılabilir.",
+    "Zira web sadece İnternet üzerinde çalışan bir servistir.",
+    "Web kavramı, CERN'de bir bilgisayar programcısı olan Tim Berners-Lee'nin HTML adlı metin işaretleme dilini geliştirmesiyle oluşmuştur.",
+    "Bugün de kendisinin başkanı olduğu W3C (World Wide Web Consortium) tarafından standartları belirlenmektedir.",
+    "Web İnternet üzerinde kurulmuştur ve İnternet'in sunduğu mekanizmalardan çoğunun kullanılmasını sağlar.",
+    "İnternet'in fiziksel görünüşleri –bilgisayarlar, ağlar ve servisler– dünya üzerindeki diğer binlerce bilgisayara bağlanmamıza izin verir.",
+    "Web, İnternet'in en tepesindeki soyutlanmış genel servisler kümesidir.",
+    "World Wide Web (W3), insanların fikir ve projelerinin paylaşılmasını sağlayan bir bilgi ve kültür havuzudur.",
+    "İstemci-sunucu uygulamaları ile yapılan birçok organizasyon üzerinde web tarayıcıları istemci olarak çalışabilirler.",
+    "Web yürütümü standart istemci-sunucu modelini izler. Web tarayıcısı adı verilen programı çalıştıran bir istemci bilgisayar ile web sunucu yazılımı çalıştıran bir sunucu bilgisayar arasındaki etkileşime \"istemci-sunucu\" etkileşimi adı verilir.",
+    "İstemci bilgisayar, sunucudan HTTP'yi (Hypertext Transfer Protocol) ve İnternet mesaj standardı TCP/IP'yi kullanarak bir belge ister ve sunucu, istemcinin göstereceği belgeyi verir.",
+    "World Wide Web ifadesi HTTP ile anlaşan sunucuların kolektif ağını ifade etmek için kullanılır.",
+    "HTTP, var olan bilgilerin kullandıkları protokolün küresel yapısıdır.",
+    "Web tarayıcıların ve sunucuların kendi aralarında iletişim için kullandıkları protokole HTTP (Hypertext Transfer Protocol) adı verilir.",
+    "Tarayıcı, istemcinin isteğini sunucuya isim sunucularının, alan adı (domain) isimlerinin, adres isimlerinin ve fiziksel konumların tutulduğu diğer araçlarla iletir.",
+    "Bilgiler web sunucuya gelince, sunucu onları başka bir işleme gönderir (arama işlemi veya bir uygulama) ve bir süre bekler.",
+    "2001'deki bir çalışmaya göre, çoğunlukla görünmez web ya da derin web'de 550 milyardan fazla belge vardı.",
+    "2.024 milyon web sayfası arasında, İngilizce sayfalar %56,4'le birinci sırada, ardından %7,7 ile Almanca, %5,6 ile Fransızca ve %4,9 Japonca gelir.",
+    "Örnek olarak, 75 farklı dilde web arması olarak kullanılan yeni bir çalışmada, Ocak 2005 sonu itibarıyla kamuya endekslenebilir 11,5 milyar web sayfası bulunduğu belirlenmiştir. Mart 2009 itibarıyla endekslenebilir web 25 milyardan fazla sayfa içerir.",
+    "Üstelik 2009'da yapılan araştırmalar gösteriyor ki bu kullanıcıların yalnızca %20'si özel hayatın gizliliği ayarlarını kullanıyor.",
+    "Bu nedenden dolayı, World Wide Web ' (Dünya Çapında Ağ) terimi yerine alaycı bir yaklaşımla World Wide Wait (Dünya Çapında Bekleme) denmektedir.",
+    "8 Haziran 1955, Londra), İngiliz mühendis ve bilgisayar bilimi profesörü.",
+    "Daha çok World Wide Web'in mucidi olarak tanınmaktadır.",
+    "1989'da CERN laboratuvarlarında HTML işaretleme dilini geliştirerek Dünya Çapında Ağ (WWW) olarak da tanımlanan bilgi paylaşım sistemini kurmuştur.",
+    "Aynı zamanda 1990 yılında ilk web tarayıcısı yazılımını geliştirmiştir.",
+    "1994 yılında ağ ile ilgili standartları dünya çapında belirleyecek açık bir kurum olan W3C'yi kurmuştur ve başkanlığını yapmıştır.",
+    "İnsanlık kültürüne katkılarından ötürü 2004 yılında kendisine kraliçe II.",
+    "Berners-Lee, şu anda Dünya Çapında Ağ Konsorsiyumu'nun (W3C) başkanı, MIT ve Oxford Üniversitesi'nde bilgisayar bilimi profesörüdür."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/World_Wide_Web?oldid=38316000",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-23T14:43:46Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - World Wide Web](https://tr.wikipedia.org/wiki/World_Wide_Web?oldid=38316000) ve [Vikipedi - Tim Berners-Lee](https://tr.wikipedia.org/wiki/Tim_Berners-Lee?oldid=38661697) sayfalarından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "World Wide Web",
+    "oldid": 38316000,
+    "revision_timestamp": "2026-11-23T14:43:46Z",
+    "permalink": "https://tr.wikipedia.org/wiki/World_Wide_Web?oldid=38316000",
+    "redirected_from": "World Wide Web",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "World Wide Web",
+        "oldid": 38316000,
+        "permalink": "https://tr.wikipedia.org/wiki/World_Wide_Web?oldid=38316000"
+      },
+      {
+        "article": "Tim Berners-Lee",
+        "oldid": 38661697,
+        "permalink": "https://tr.wikipedia.org/wiki/Tim_Berners-Lee?oldid=38661697"
+      }
+    ]
+  }
+}

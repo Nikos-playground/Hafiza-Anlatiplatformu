@@ -1,0 +1,50 @@
+{
+  "record_id": "gorelilik-teorisi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "dunya",
+      "title": "Dünya",
+      "score": 0.99,
+      "reason": "Ortak kavram: üçüncü"
+    },
+    {
+      "id": "annus-mirabilis-makaleleri",
+      "title": "Annus Mirabilis makaleleri",
+      "score": 0.99,
+      "reason": "Ortak kavram: özel"
+    },
+    {
+      "id": "ozel-gorelilik",
+      "title": "Özel görelilik",
+      "score": 0.99,
+      "reason": "Ortak kavram: özel"
+    },
+    {
+      "id": "sicim-teorisi",
+      "title": "Sicim teorisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: genel"
+    },
+    {
+      "id": "bilim-gorelilik-1905",
+      "title": "Görelilik: Einstein'ın mucize yılı",
+      "score": 0.99,
+      "reason": "Ortak kavram: özel"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "kuantum-kutlecekimi",
+      "title": "Kuantum kütleçekimi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "einstein-1905",
+      "title": "Einstein'ın mucize yılı",
+      "score": 0.77,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

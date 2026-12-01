@@ -1,0 +1,54 @@
+{
+  "id": "sanherib",
+  "type": "E5_Event",
+  "title": "Sanherib",
+  "time_span": {
+    "begin": "MÖ 704",
+    "end": "MÖ 681"
+  },
+  "actors": [],
+  "place": "Babil",
+  "discipline": "tarih",
+  "core_sentence": "Sanherib Asur kralı (hükümdarlığı MÖ 704 - MÖ 681), Asurlu II.",
+  "detail_sentences": [
+    "Sanherib Asur kralı (hükümdarlığı MÖ 704 - MÖ 681), Asurlu II.",
+    "Sanherib, kral olur olmaz pek çok sorunla karşılaştı.",
+    "İstilacı Kimmerlere karşı sınırlarını korumaya çalıştı.",
+    "Mezopotamya'nın diğer büyük gücü Babil'le ölüm-kalım savaşına girdi ve zaferle çıkmayı becerdi.",
+    "Babil'in istilasıyla beraber Asur, doğal sınırlarına ulaşmış oluyordu.",
+    "Suriye'nin güneyindeki Yahudi krallıklarına saldıran Sanherib, buraları işgal ederek yağmaladı.",
+    "Bu hareketi Yahudiler ve onların ardılı Hristiyanlar tarafından hatırlanacak ve dini öykülerdeki zalim Mezopotamya kralı imajına katkıda bulunacaktı.",
+    "Mısır'ı da istila etmeye kalkışan Sanherib, askerlerin isteksizliği sonucu bu amacına ulaşamadı.",
+    "Sanherib zamanında Asur, hayatta kalma mücadelesi vermekten kurtularak alabildiğine yayılmaya başlamıştır.",
+    "Savaşçılığın yanı sıra Sanherib sanata da önem vermişti.",
+    "Savaş esirlerini çalıştırarak başkent Ninova'yı tapınaklar ve ihtişamlı eserlerle doldurmuştu.",
+    "Rivayete göre eski çağlarda suyun yüksek yerlere taşınmasında kullanılan ve Babil'in Asma Bahçeleri'ni olanaklı kılan Arşimet burgusunu da Sanherib icat etmiştir.",
+    "Kral Sanherib, Nisrok'un tapınağında ibadet ettiği sırada oğulları Adrammelek ve Şaretser tarafından öldürülmüştür.",
+    "Sahherib'den sonra Asur tahtına oğlu Esarhaddon geçti."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Sanherib?oldid=34127110",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:49:18Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Sanherib](https://tr.wikipedia.org/wiki/Sanherib?oldid=34127110) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Sanherib",
+    "oldid": 34127110,
+    "revision_timestamp": "2024-10-24T10:38:24Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Sanherib?oldid=34127110",
+    "redirected_from": "Sanherib",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Sanherib",
+        "oldid": 34127110,
+        "permalink": "https://tr.wikipedia.org/wiki/Sanherib?oldid=34127110"
+      }
+    ],
+    "record_id": "sanherib"
+  }
+}

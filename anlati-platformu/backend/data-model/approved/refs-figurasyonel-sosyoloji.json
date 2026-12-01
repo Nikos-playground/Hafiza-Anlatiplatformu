@@ -1,0 +1,50 @@
+{
+  "record_id": "figurasyonel-sosyoloji",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "uygulamali-sosyoloji",
+      "title": "Uygulamalı sosyoloji",
+      "score": 0.99,
+      "reason": "Ortak kavram: sosyal"
+    },
+    {
+      "id": "ampirik-sosyoloji",
+      "title": "Ampirik sosyoloji",
+      "score": 0.99,
+      "reason": "Ortak kavram: sosyal"
+    },
+    {
+      "id": "kulturel-antropoloji",
+      "title": "Kültürel antropoloji",
+      "score": 0.99,
+      "reason": "Ortak kavram: genellikle"
+    },
+    {
+      "id": "aile-benzerligi",
+      "title": "Aile benzerliği",
+      "score": 0.99,
+      "reason": "Ortak kavram: dil"
+    },
+    {
+      "id": "makro-sosyoloji",
+      "title": "Makro sosyoloji",
+      "score": 0.99,
+      "reason": "Ortak kavram: genellikle"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "sosyal-bilimler",
+      "title": "Sosyal bilimler",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "dilci-felsefe",
+      "title": "Dilci felsefe",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

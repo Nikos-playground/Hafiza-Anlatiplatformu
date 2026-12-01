@@ -1,0 +1,50 @@
+{
+  "record_id": "delhi-sultanligi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "eyyubiler",
+      "title": "Eyyûbîler",
+      "score": 0.99,
+      "reason": "Ortak kavram: ilan"
+    },
+    {
+      "id": "baburluler",
+      "title": "Babürlüler",
+      "score": 0.99,
+      "reason": "Ortak kavram: mparatorluğu"
+    },
+    {
+      "id": "timur-imparatorlugu",
+      "title": "Timur İmparatorluğu",
+      "score": 0.99,
+      "reason": "Ortak kavram: yılları"
+    },
+    {
+      "id": "augustus-mo30",
+      "title": "Augustus ve Pax Romana",
+      "score": 0.99,
+      "reason": "Ortak kavram: yılları"
+    },
+    {
+      "id": "buyuk-selcuklu-imparatorlugu-2",
+      "title": "Büyük Selçuklu İmparatorluğu",
+      "score": 0.99,
+      "reason": "Ortak kavram: mparatorluğu"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "iskender-mo333",
+      "title": "İskender'in İssos zaferi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "tang-hanedani",
+      "title": "Tang Hanedanı",
+      "score": 0.96,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "record_id": "turkiye-de-kadinlara-secme-ve-secilme-hakkinin-taninmasi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "kadin-1934",
+      "title": "Kadınlara seçme hakkı (Türkiye)",
+      "score": 0.99,
+      "reason": "Ortak kavram: ancak"
+    },
+    {
+      "id": "turkiye-de-tek-partili-donem",
+      "title": "Türkiye'de tek partili dönem",
+      "score": 0.99,
+      "reason": "Ortak kavram: kanunu"
+    },
+    {
+      "id": "kadin-haklari",
+      "title": "Kadın hakları",
+      "score": 0.99,
+      "reason": "Ortak kavram: genel"
+    },
+    {
+      "id": "1965-turkiye-genel-secimleri",
+      "title": "1965 Türkiye genel seçimleri",
+      "score": 0.99,
+      "reason": "Ortak kavram: yapılan"
+    },
+    {
+      "id": "halim-bayram",
+      "title": "Halim Bayram",
+      "score": 0.99,
+      "reason": "Ortak kavram: aday"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "cumhuriyet-1923",
+      "title": "Türkiye Cumhuriyeti'nin ilanı",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bilim-evrim-1859",
+      "title": "Evrim Kuramı: Darwin ve doğal seçilim",
+      "score": 0.96,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

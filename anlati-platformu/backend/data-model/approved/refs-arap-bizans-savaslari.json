@@ -1,0 +1,50 @@
+{
+  "record_id": "arap-bizans-savaslari",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "selahaddin-eyyubi",
+      "title": "Selahaddin Eyyûbî",
+      "score": 0.99,
+      "reason": "Ortak kavram: arapların"
+    },
+    {
+      "id": "issos",
+      "title": "İssos",
+      "score": 0.99,
+      "reason": "Ortak kavram: muharebesi"
+    },
+    {
+      "id": "anadolu-selcuklu-devleti",
+      "title": "Anadolu Selçuklu Devleti",
+      "score": 0.99,
+      "reason": "Ortak kavram: arap"
+    },
+    {
+      "id": "islam-fetih-636",
+      "title": "Yermük Savaşı",
+      "score": 0.99,
+      "reason": "Ortak kavram: devam"
+    },
+    {
+      "id": "ingiltere",
+      "title": "İngiltere",
+      "score": 0.99,
+      "reason": "Ortak kavram: krallığı"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "1675-1676-malta-veba-salgini",
+      "title": "1675-1676 Malta veba salgını",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "omer",
+      "title": "Ömer",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

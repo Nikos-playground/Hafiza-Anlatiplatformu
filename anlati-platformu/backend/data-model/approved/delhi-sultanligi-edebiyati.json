@@ -1,0 +1,54 @@
+{
+  "id": "delhi-sultanligi-edebiyati",
+  "type": "E5_Event",
+  "title": "Delhi Sultanlığı edebiyatı",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "İran",
+  "discipline": "edebiyat",
+  "core_sentence": "Delhi Sultanlığı edebiyatı, Farsça konuşan Türklerin Delhi Sultanlığı tahtına yükselmesiyle başladı ve doğal olarak Hindistan'da Fars dilinin yayılmasına neden oldu.",
+  "detail_sentences": [
+    "Delhi Sultanlığı edebiyatı, Farsça konuşan Türklerin Delhi Sultanlığı tahtına yükselmesiyle başladı ve doğal olarak Hindistan'da Fars dilinin yayılmasına neden oldu.",
+    "Resmi dil buydu ve kısa süre sonra dilde edebi eserler ortaya çıkmaya başladı.",
+    "Başlangıçta Fars edebiyatı, İran'dan gelenlere aşina olan konulardan bahsetti.",
+    "Yavaş yavaş ancak daha fazla Hint dili öğrendikçe, edebi eserler daha Hint temasına sahip olmaya başladı.",
+    "Amir Khusrav, Hindistan ile ilgili olaylar hakkında Fars edebiyatı yazan ilk yazarlardan biri olan dönemin tanınmış bir yazarıydı.",
+    "İlhamını etrafta gördüğü olaylardan aldı, çalışmaları kısa sürede takdir topladı ve saray şairi oldu.",
+    "Sanskrit, zamanın önemli bir dili olmaya devam etti ve Farsçanın artan etkisine rağmen, yerini tutmayı başardı.",
+    "Birçoğu, yeni dillerde çalışanlardan daha yerleşik ve deneyimli oldukları için Sanskrit şairlerini tercih etti.",
+    "Mithila'da (kuzey Bihar) Sanskritçe öğrenim merkezi açıldı.",
+    "Klasik Sanskrit edebiyatı geleneğini korudu ve yaşattı.",
+    "Bununla birlikte Sanskritçe, entelektüel bir dil olarak popülerliğini yitirmeye başlıyordu.",
+    "Bölgesel dillerde de önemli miktarda çalışma yapıldı.",
+    "Hem Sanskritçe hem de Farsça, ortalama bir insanın anlamadığı dillerdi.",
+    "Çeşitli bölgesel diller gelişti ve kısa süre sonra bu dillerde edebiyat çalışmaları yer almaya başladı."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Delhi_Sultanl%C4%B1%C4%9F%C4%B1_edebiyat%C4%B1?oldid=37390657",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:48:24Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Delhi Sultanlığı edebiyatı](https://tr.wikipedia.org/wiki/Delhi_Sultanl%C4%B1%C4%9F%C4%B1_edebiyat%C4%B1?oldid=37390657) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Delhi Sultanlığı edebiyatı",
+    "oldid": 37390657,
+    "revision_timestamp": "2026-06-25T18:24:46Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Delhi_Sultanl%C4%B1%C4%9F%C4%B1_edebiyat%C4%B1?oldid=37390657",
+    "redirected_from": "Delhi Sultanlığı edebiyatı",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Delhi Sultanlığı edebiyatı",
+        "oldid": 37390657,
+        "permalink": "https://tr.wikipedia.org/wiki/Delhi_Sultanl%C4%B1%C4%9F%C4%B1_edebiyat%C4%B1?oldid=37390657"
+      }
+    ],
+    "record_id": "delhi-sultanligi-edebiyati"
+  }
+}

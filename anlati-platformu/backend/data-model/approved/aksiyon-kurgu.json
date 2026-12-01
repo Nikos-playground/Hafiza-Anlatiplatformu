@@ -1,0 +1,53 @@
+{
+  "id": "aksiyon-kurgu",
+  "type": "E5_Event",
+  "title": "Aksiyon kurgu",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "edebiyat",
+  "core_sentence": "Aksiyon kurgu, yüksek riskli, yüksek enerjili ve hızlı tempolu olayları içeren hikâyelere odaklanan bir edebiyat türüdür.",
+  "detail_sentences": [
+    "Aksiyon kurgu, yüksek riskli, yüksek enerjili ve hızlı tempolu olayları içeren hikâyelere odaklanan bir edebiyat türüdür.",
+    "Bu tür, casus romanları, macera hikâyeleri, korku öyküleri, entrika (\"pelerin ve hançer\") ve gizem romanları gibi çok çeşitli alt türleri içerir.",
+    "Bu tür hikâyeler, okuyucunun kahraman ile düşman arasındaki çatışmanın nasıl çözüleceğini veya bir gerilim romanındaki bir gizemin çözümünü öğrenme arzusuyla oluşan heyecanı, yani gerilimi kullanır.",
+    "Aksiyon kurgusunda, insan ilişkilerinin karmaşıklığı veya felsefe ve psikolojinin incelikleri nadiren araştırılır.",
+    "Bu tür, genellikle okuyucuya heyecan verici bir deneyim sunmayı amaçlayan hızlı tempolu gizem romanlarıdır.",
+    "Aksiyon kurgusu aynı zamanda çizgi roman ve film gibi edebi olmayan eserlerin de bir olay örgüsü öğesi olarak kullanılabilir.",
+    "Aksiyon türü, konusu heyecan verici aksiyon sahnelerinin ön planda olduğu bir kurgu türüdür.",
+    "Ancak bu durum yine de karakter gelişimini veya hikâye anlatımını göz arı ettikleri anlamına gelmez.",
+    "Aksiyon türü aynı zamanda çizgi romanlar, grafik romanlar (manga gibi), anime, aksiyon filmi, aksiyon televizyon dizileri ve aksiyon oyunları gibi edebi olmayan medyayla da ilişkilidir.",
+    "İçerisinde dövüş sanatları aksiyonu, ekstrem spor aksiyonu, araba kovalamacaları ve araçlar, el ele dövüş, gerilim aksiyonu ve aksiyon komedisi yer alır ve her biri kendi aksiyon türüne ve tarzına daha ayrıntılı olarak odaklanır.",
+    "Genellikle, bir aksiyon sekansının yaratıcı tarzını, hatta tüm eserin vurgusunu tanımlamak mümkündür.",
+    "Örneğin, bir dövüş sahnesinin stili, tüm eserin aksiyon-macera türünde sınıflandırılıp sınıflandırılamayacağını gösterecektir.",
+    "Aksiyon, esas olarak herhangi bir tür heyecan verici hareket üzerine odaklanmak olarak tanımlanır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Aksiyon_kurgu?oldid=36708621",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:27:23Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Aksiyon kurgu](https://tr.wikipedia.org/wiki/Aksiyon_kurgu?oldid=36708621) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Aksiyon kurgu",
+    "oldid": 36708621,
+    "revision_timestamp": "2026-01-25T17:36:55Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Aksiyon_kurgu?oldid=36708621",
+    "redirected_from": "Aksiyon kurgu",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Aksiyon kurgu",
+        "oldid": 36708621,
+        "permalink": "https://tr.wikipedia.org/wiki/Aksiyon_kurgu?oldid=36708621"
+      }
+    ],
+    "record_id": "aksiyon-kurgu"
+  }
+}

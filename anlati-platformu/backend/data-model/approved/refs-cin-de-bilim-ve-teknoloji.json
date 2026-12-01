@@ -1,0 +1,49 @@
+{
+  "record_id": "cin-de-bilim-ve-teknoloji",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "alan-etkili-transistor",
+      "title": "Alan etkili transistör",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bilissel-bilim",
+      "title": "Bilişsel bilim",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ci",
+      "title": "Çi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "elektromanyetizma",
+      "title": "Elektromanyetizma",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "falun-gong",
+      "title": "Falun Gong",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "felsefi-sorusturmalar",
+      "title": "Felsefi Soruşturmalar",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "galileo-uzay-araci",
+      "title": "Galileo (uzay aracı)",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

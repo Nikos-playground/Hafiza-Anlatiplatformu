@@ -1,0 +1,60 @@
+{
+  "id": "cizge-teorisi",
+  "type": "E5_Event",
+  "title": "Çizge teorisi",
+  "time_span": {
+    "begin": "1736",
+    "end": "1736"
+  },
+  "actors": [],
+  "place": "Dünya",
+  "discipline": "mantik",
+  "core_sentence": "Graf teorisi, çizge teorisi veya çizit teorisi , grafları inceleyen matematik dalıdır.",
+  "detail_sentences": [
+    "Graf teorisi, çizge teorisi veya çizit teorisi , grafları inceleyen matematik dalıdır.",
+    "Bir graf, çizge veya çizit, düğümlerden (köşeler) ve bu düğümleri birbirine bağlayan kenarlardan (yaylardan, bağıntılardan) oluşur.",
+    "Graf teorisi üzerine yapılan çalışmalar, Petri ağları gibi birçok yeni kavramın geliştirilmesine imkân sağlamıştır.",
+    "Leonhard Euler tarafından, 1736 yılında, Königsberg'in yedi köprüsü adında günümüzde hâlâ popülerliğini koruyan bir problem ile ilgili olarak yazılan bir makale, graf teorisinin kesin başlangıç tarihidir.",
+    "Graf, düğümler ve bu düğümleri birbirine bağlayan kenarlardan oluşan bir tür ağ yapısıdır.",
+    "Bu ifadede D düğümler kümesi, K ise (düğümler ile ilişkili) kenarlar kümesi olarak ifade edilir.",
+    "Eğer düğümleri birbirine bağlayan kenarlar için giriş ve çıkış yönleri belirli ise bu kenarlara yönlü kenarlar denir.",
+    "Eğer bir düğümden çıkan ve yine aynı düğüme giren bir kenar varsa (mesela A'dan çıkıp A'ya yeniden giren bir kenar), bu bir döngü olarak ifade edilir.",
+    "Eğer bir düğümden bir başka düğüme giden aynı yöne sahip veya yönsüz iki adet kenar varsa bu kenarlara paralel kenarlar denir.",
+    "Yol haritasıyla haritada belirtilen yollarla bir beldeden diğer bir beldeye nasıl gidileceğine karar verilir.",
+    "Sonuç olarak bu durumda nesnelerin iki farklı kümesi ile ilgilenilmektedir: Beldeler ve yollar.",
+    "Daha önce gördüğümüz gibi böyle nesnelerin kümeleri bir bağıntı tanımlamak için kullanılabilir.",
+    "Eğer V kümesi ile beldeler kümesini ve E kümesi ile de yollar kümesini gösterirsek, V kümesi üzerinde yalnız E'deki yolları kullanarak a beldesinden (noktasından) b noktasına seyahat edilebiliyorsa aβb yazarak, bir β bağıntısı tanımlanabilir.",
+    "Eğer inceleme altındaki bütün yollar gidiş-gelişli yollar ise bu bağıntı simetriktir.",
+    "Bir bağıntıyı tanımlamanın bir yolu, onun elemanlarını sıralı çiftler olarak listeleyerek vermektir.",
+    "Bir G grafı iki küme ile ifade edilir: G = (D, K).",
+    "Sağdaki yönsüz, örnek graf için küme gösterimi aşağıdaki şekilde yapılır.",
+    "K = {(A, D), (D, A), (A, B), (A, C), (C, B), (C, D)}",
+    "Bu örnekte A ve D düğümleri iki adet paralel kenar içerir.",
+    "Eğer E'deki yollar gidiş-geliş yolları ise bβa da gerçeklenir.",
+    "Bunun, aşağıdaki şekilde gösterildiği gibi çizgiler kullanarak yapılması daha uygundur."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/%C3%87izge_teorisi?oldid=37543157",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Çizge teorisi](https://tr.wikipedia.org/wiki/%C3%87izge_teorisi?oldid=37543157) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Çizge teorisi",
+    "oldid": 37543157,
+    "revision_timestamp": "2026-07-24T04:12:02Z",
+    "permalink": "https://tr.wikipedia.org/wiki/%C3%87izge_teorisi?oldid=37543157",
+    "redirected_from": "Çizge teorisi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Çizge teorisi",
+        "oldid": 37543157,
+        "permalink": "https://tr.wikipedia.org/wiki/%C3%87izge_teorisi?oldid=37543157"
+      }
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "record_id": "robert-redfield",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "ahnenerbe",
+      "title": "Ahnenerbe",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "baskinlik-etoloji",
+      "title": "Baskınlık (etoloji)",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "devletin-kokeni",
+      "title": "Devletin kökeni",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "duygular-tarihi",
+      "title": "Duygular tarihi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "etnografya",
+      "title": "Etnografya",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "etnolojik-film",
+      "title": "Etnolojik film",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "etnomuzikoloji",
+      "title": "Etnomüzikoloji",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

@@ -1,0 +1,102 @@
+{
+  "id": "irak-2003",
+  "type": "E5_Event",
+  "title": "Irak Savaşı",
+  "time_span": {
+    "begin": "2003",
+    "end": "2011"
+  },
+  "actors": [
+    "ABD",
+    "İngiltere",
+    "Irak"
+  ],
+  "place": "Irak",
+  "discipline": "tarih",
+  "core_sentence": "Irak Savaşı, terörle mücadele ve rejim değişikliği bağlamında tartışmalı bir savaştır.",
+  "detail_sentences": [
+    "Irak Savaşı, 20 Mart 2003'te Amerika Birleşik Devletleri ve Birleşik Krallık önderliğinde oluşturulmuş Çok Uluslu Koalisyon Kuvvetleri'nin bir askerî harekâtla Irak'a girmesiyle başlayan ve devam eden savaş.",
+    "Ayrıca İkinci Körfez Savaşı, Irak'ın İşgali ve koalisyon ülkelerince Irak'ı Özgürleştirme Operasyonu olarak da adlandırılır.",
+    "21 Ekim 2011 tarihinde ABD Başkanı Barack Obama yaptığı açıklamada, ülkedeki ABD askerlerinin 31 Aralık 2011'e kadar geri çekileceğini açıkladı.",
+    "15 Aralık 2011 tarihinde Bağdat'ta bulunan Amerikan Üssü'nden son Amerikan Bayrağı'nın indirilmesiyle savaş resmen sona ermiştir. ABD Dışişleri Bakanı John Kerry savaşın vahim bir hata olduğunu belirtmiştir.",
+    "2007 yılında yapılan araştırmalara göre Irak'ta tahmini 1.000.000 sivil yurttaş ölmüştür.",
+    "UNHCR Nisan 2008 tarihli verilerine göre 4.7 milyon Iraklı yer değiştirdi (Irak nüfusunun %16'sı), bunların iki milyonu komşu ülkelere sığındı. Kızıl Haç, Mart 2008'de Irak'taki insanî durumu \"dünyada diğerlerine göre en kritiği\" olarak tanılamıştır.",
+    "Haziran 2008'de ABD savunma resmî kaynakları güvenlik ve ekonomik göstergelerde düzelme işaretleri görüldüğünü açıkladı.",
+    "Ağustos 2008'de Irak ile ABD arasında SOFA antlaşması tasarlandı.",
+    "Bu anlaşmaya göre ABD askerleri 30 Haziran 2009 tarihinde Irak şehir merkezlerinden muharip güçlerini çekti ve 30 Haziran Irak'ta resmî tatil ilan edildi.",
+    "Amerika Birleşik Devletleri, Irak'a müdahaleyi 2003'te yapmıştır fakat bu işgale altyapı hazırlayan ve birbirini takip eden birçok olay gerçekleşmiştir.",
+    "22 Eylül 1980 tarihinde uzun süredir çekişme halinde olan Irak ile İran arasında savaş başladı.",
+    "Savaşın Basra Körfezi'nde gerçekleşmesi bütün dünyanın dikkatini iki ülkeye çevirmişken savaşın başında avantajlı olan Irak, savaş ilerledikçe kazanımlarını kaybetti.",
+    "Irak'ta yaşanan ekonomik kriz Birinci Körfez Savaşı'na, yapılan katliamlar Birinci Körfez Savaşı sonrası Kuzey Irak'ın uçuşa yasak bölge ilan edilmesine yol açacaktı.",
+    "Birinci Körfez Savaşı 2 Ağustos 1990'da Irak ordusunun Kuveyt'e girmesiyle başlamıştır ve uluslararası toplumun tam anlamıyla Irak hükûmetine karşı olmasını sağlamıştır.",
+    "Savaşı ağır şekilde kaybeden Irak, büyük kayıplar vererek Kuveyt'ten çıkarıldı.",
+    "İran savaşı sürerken Enfal Operasyonları ile birçok insanın katledilmesi, Kuveyt'in işgali gibi saldırgan eylemler Irak'ın uluslararası arenada elinin güçsüzleşmesini sağladı, Irak'a her yönden yaptırım uygulanmaya başlandı.",
+    "Ağustos 1998'de bu komisyonun müfettişlerinin ABD ajanı olduğunu iddia eden Irak, tüm araştırmayı durdurdu ve anlaşmaları askıya aldı.",
+    "Ekim 1998'de Irak Kurtuluş Yasası yürürlüğe girdi, bu yasayla birlikte Amerika Birleşik Devletleri dış politikası bu yasa etrafında şekillenmeye başladı.",
+    "21 Kasım'da Amerika Birleşik Devletleri Başkanı Bush ile Amerika Birleşik Devletleri Savunma Bakanı Rumsfeld arasında yapılan görüşmede Bush, Rumsfeld'ten Irak işgali üstüne planlan OPLAN 1003'ü incelemesini istedi.",
+    "2002 yılına gelindiğinde Başkan Bush, Irak işgali için zemin hazırlamaya başladı.",
+    "Saldırıdan bir yıl sonra, 12 Eylül 2002'de Birleşmiş Milletlerde yaptığı konuşmada Irak işgalini resmî olarak dillendirmeye başladı.",
+    "Şubat 2003'e gelindiğinde müfettişler Irak'ta nükleer programa dair yeterli delil bulamadı.",
+    "Bunun aksine 5 Şubat 2003'te dönemin ABD Dışişleri Bakanı Colin Powell Birleşmiş Milletlerde yaptığı konuşmada Irak'ın kitle imha silahlarını sakladığını iddia etti.",
+    "Amerika Birleşik Devletleri Başkanı Bush, 17 Mart 2003'te halka karşı yaptığı konuşmada Irak'a değindi.",
+    "1980'de gerçekleşen ve 8 yıl süren Irak-İran Savaşı, ardından gelen ve Irak'ın ağır şekilde hezimete uğradığı Birinci Körfez Savaşı Irak ordusunu sarsmıştı.",
+    "Benzer şekilde, Irak ve El Kaide arasındaki bağlantıların savaşın başlaması sırasında sorgulandığı ve 21 Ekim 2004 tarihli bir raporla gözden düştüğü belirtildi.",
+    "On yıl sonra, 2013'te yapılan ankete göre, ankete katılan Amerikalıların %53'ünün Irak Savaşı'nın bir hata olduğuna inandığı tespit edildi.",
+    "Büyük Britanya ile vergilendirme ve temsil edilme konusundaki anlaşmazlıklar, bağımsızlığı sağlayan Amerikan Bağımsızlık Savaşı'na (1775-1783) yol açtı.",
+    "Dünya Savaşı (1914-1918), ABD'nin dünya gücü olacağının sinyallerini verdi ve II.",
+    "1535'ten sonra Galler'i de kapsayan İngiltere Krallığı, 1707 Birlik Yasaları'nın yürürlüğe girmesiyle 1 Mayıs 1707'de ayrı bir egemen devlet olmaktan çıktı.",
+    "Irak'a askerî müdahalenin muhalifleri, Irak'ın insan kaybı da dahil olmak üzere bir dizi nedenle Irak'ı işgal etme kararına eleştirdiler, savaşı haklı çıkarmak için kullanılan kanıtları sorgulayarak, diplomatik savaşın devam etmesini savundular ve savaşın yasallığına meydan okudular. ABD'nin daha acil güvenlik öncelikleri vardı (Afganistan ve Kuzey Kore gibi) ve savaşın Ortadoğu bölgesini istikrarsızlaştıracağını öngörüyorlardı.",
+    "Bush, ABD halkına ve dünyaya seslendiği konuşmasında Irak Savaşı'nda birtakım hataların yapıldığını kabul ederek, \"Hataların yapıldığı yerlerde sorumluluk bana aittir.\" dedi.",
+    "Körfez savaşı sırasında başta içme suyu sistemleri, kanalizasyon yapıları ve barajlar olmak üzere Irak'ın tüm altyapısı bombalanmıştır.",
+    "Amerikan istihbaratı (CIA) 10 Temmuz 2002'de Irak'a özel eylem bölüğünden oluşan bir ekip soktu.",
+    "Bush birçok konuşmasında Irak işgaline temel atarken bu siyasi konuşmaların askeri etkileri de yine 2002'de görülmeye başlandı.",
+    "2003 yılına gelindiğinde Irak'a müdahale edecek askeri koalisyon oluşturuluyordu.",
+    "Birinci Körfez Savaşı sonrası Irak'a gelen ambargolar orduyu da etkiledi.",
+    "2002 yılında Irak'a giren CIA timinin Irak ordusunun subayları ile iletişime geçmesiyse başka sorunlar yaratıyordu.",
+    "Bağdat saati ile 20 Mart 2003 saat 5.34'te (9.34, 19 Mart EST) Irak'a askeri işgal başladı.",
+    "Um Kasr Muharebesi, Irak Savaşı'nda sırasında yaşanan muharebelerin ilkidir.",
+    "Irak hükûmet yetkilileri ya kayboldu ya da yenilgiyi kabul ettiler ve 9 Nisan 2003'te Bağdat resmen Koalisyon kuvvetleri tarafından işgal edildi.",
+    "Mayıs 2003'te General Franks emekli oldu ve yaptığı röportajda ABD önderliğindeki Koalisyon 'un Irak askeri liderlerine rüşvet ödediğini doğruladı.",
+    "Irak'ın silah programlarıyla ilgili olarak, önde gelen eleştirmenler arasında, 2002'de yapılan teftişlerin nükleer ve kimyasal silah programlarını ortadan kaldırdığını ve onların yeniden yapılandırılmalarının \"istihbarat servisleri tarafından kolaylıkla tespit edilebilir\" olduğunu savunan eski bir ABD silah müfettişi Scott Ritter idi.",
+    "Saddam Hüseyin'in IAEA silah müfettişlerini Irak'tan ayrılmaya zorladığına inanılıyor olsa da, aslında 1998 Amerikan bombalama Desert Fox Operasyonu öncesinde ABD'nin talebi üzerine geri çekildiler.",
+    "2003 yılı için Genel Kurul'a sunduğu yıllık raporunda şu ifadeden başka bir şey yoktu: \"Irak'ın işgaliyle sonuçlanan büyük düşmanlıkların sona ermesinin ardından...\" : \"Nisan 2003'te Irak'taki düşmanlıkların sona ermesinin ardından...\" Birleşmiş Milletler Güvenlik Konseyi, Irak'ın 1990'da Kuveyt'i işgalinden bu yana Irak ve Kuveyt hakkında 60'a yakın karar aldı.",
+    "İşgalden bir gün sonra, Mart 2003'te yapılan ankette Amerikalıların % 76'sı Irak'a karşı askerî harekâtı destekledi.",
+    "Mart 2003'te YouGov'un yaptığı ankette Britonların %54'ü Irak'a karşı askerî harekâtı desteklemiştir.",
+    "Chilcot raporu, Irak Savaşı'nın ardından hazırlanmış en kapsamlı rapordur.",
+    "Polonya Silahlı Kuvvetleri ve Amerika Birleşik Devletleri Ordusu Irak'ta kimyasal kitle imha silahı buldu.",
+    "İşgalin diğer sebepleri ise Irak'ın Filistinli intihar bombacılarına parasal destek sağladığı, Irak hükûmetinin insan haklarını suistimal ettiği ve demokrasinin ülkede ve bölgede yaygınlaştırılmasıydı."
+  ],
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Irak_Sava%C5%9F%C4%B1?oldid=38673527",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-23T14:43:46Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Irak Savaşı](https://tr.wikipedia.org/wiki/Irak_Sava%C5%9F%C4%B1?oldid=38673527), [Vikipedi - Amerika Birleşik Devletleri](https://tr.wikipedia.org/wiki/Amerika_Birle%C5%9Fik_Devletleri?oldid=38660327) ve [Vikipedi - İngiltere](https://tr.wikipedia.org/wiki/%C4%B0ngiltere?oldid=38678816) sayfalarından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Irak Savaşı",
+    "oldid": 38673527,
+    "revision_timestamp": "2026-11-23T14:43:46Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Irak_Sava%C5%9F%C4%B1?oldid=38673527",
+    "redirected_from": "Irak Savaşı",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Irak Savaşı",
+        "oldid": 38673527,
+        "permalink": "https://tr.wikipedia.org/wiki/Irak_Sava%C5%9F%C4%B1?oldid=38673527"
+      },
+      {
+        "article": "Amerika Birleşik Devletleri",
+        "oldid": 38660327,
+        "permalink": "https://tr.wikipedia.org/wiki/Amerika_Birle%C5%9Fik_Devletleri?oldid=38660327"
+      },
+      {
+        "article": "İngiltere",
+        "oldid": 38678816,
+        "permalink": "https://tr.wikipedia.org/wiki/%C4%B0ngiltere?oldid=38678816"
+      }
+    ]
+  }
+}

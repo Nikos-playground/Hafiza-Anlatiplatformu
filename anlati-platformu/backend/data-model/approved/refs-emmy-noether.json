@@ -1,0 +1,49 @@
+{
+  "record_id": "emmy-noether",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "alan-turing",
+      "title": "Alan Turing",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "alfred-jules-ayer",
+      "title": "Alfred Jules Ayer",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "alonzo-church",
+      "title": "Alonzo Church",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "andrey-kolmogorov",
+      "title": "Andrey Kolmogorov",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "avusturya-okulu",
+      "title": "Avusturya Okulu",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "basiklik",
+      "title": "Basıklık",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bonaria-manca",
+      "title": "Bonaria Manca",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

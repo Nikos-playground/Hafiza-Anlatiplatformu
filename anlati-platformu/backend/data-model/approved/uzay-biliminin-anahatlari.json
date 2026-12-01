@@ -1,0 +1,57 @@
+{
+  "id": "uzay-biliminin-anahatlari",
+  "type": "E5_Event",
+  "title": "Uzay biliminin anahatları",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "bilim",
+  "core_sentence": "Aşağıdaki taslak, uzay bilimi için hem konusal bir kılavuz hem de genel bir bakış olarak verilmiştir: Uzay bilimi – (dış) uzayda bulunan her şeyin araştırılması.",
+  "detail_sentences": [
+    "Aşağıdaki taslak, uzay bilimi için hem konusal bir kılavuz hem de genel bir bakış olarak verilmiştir: Uzay bilimi – (dış) uzayda bulunan her şeyin araştırılması.",
+    "Bu konu bazen astronomi olarak da adlandırılmıştır, ancak son zamanlarda astronomi daha geniş olan uzay biliminin bir dalı olarak kabul görmeye başlamıştır.",
+    "Uzay bilimi alakalı başka alanları içerecek şekilde büyümüştür.",
+    "Bunlar arasında, Uzay yolculuğu, (Uzay tıbbı da dahil olmak üzere) Uzayın keşfi, Uzay arkeolojisi ve uzayda gerçekleştirilen bilim (bkz. uzay araştırmaları, İng:) ile ilgili sorunların araştırılması bulunmaktadır.",
+    "Astronomi Astronominin yaklaşıma göre ayrılmış alanları Gözlemsel astronomi – Hem yerdeki gözlemevleri hem de uzaydaki gözlemevleri (İng:) göksel cisimlere ve olgulara dair ölçümler/gözlemler yaparlar.",
+    "Gök ölçümü – göksel cisimlerin konumlarını ve hareketlerini araştırır.",
+    "Amatör astronomi Teorik astronomi (İng:) – göksel cisimlerin ve olguların matematiksel modellenmeleri Astronominin kapsama/faaliyet alanına göre ayrılmış alanları Astrofizik – Evrenin, dünya dışı nesnelerin ve yıldızlararası uzayın fiziğini araştırır Uzay plazma fiziği (İng:) Yörünge mekaniği (İng:) uzay aracı ile ilgili konularda uygulamalar mevcuttur.",
+    "Yıldız astronomisi (İng:) – yıldızları araştırır Güneş astronomisi – Güneş'imizi araştırır.",
+    "Gezegen bilimi – gezegenleri, özellikle de Dünya'dan başka gezegenleri araştırır.",
+    "Astrojeoloji Galaktik astronomi – Samanyolu galaksimizi araştırır.",
+    "Ekstragalaktik astronomi – Samanyolu'nun ötesindeki daha büyük evreni araştırır fiziksel kozmoloji – Evreni bir bütün olarak araştırır Uzay mühendisliği Astronotik (İng:) Uzay ile ilgili disiplinler-arası alanlar.",
+    "Astrobiyoji Astrokimya veya kozmokimya (İng:) Gezegen bilimi – Yer bilimleri ile çakışır Mikro-g ortamı araştırmaları Bulgusal astronomi (İng:) Uzay arkeolojisi (İng:)– uzaydaki insan yapımı eserlerin/nesnelerin/yapıların araştırılması Arkeoastronomi – İnsanın evreni anlayışının tarihçesi Astronomi.",
+    "Bkz. Astronominin anahatları (İng: ) Bilim insanlarının araştırdığı belirli türdeki nesneler için astronomik cisimler makalesini inceleyiniz.",
+    "Yön/konum belirleme amacıyla ise Dünya'nın evrendeki yeri makalesini inceleyiniz.",
+    "Bkz. Uzayın keşfinin anahatları (İng: ) Astronotik.",
+    "Astronotik (İng:) – Uzay yolculuğunun (İng: ) ve Uzay uçuşunun (İng: bilimini ve mühendisliğini konu alan, Uzay mühendisliği alt dalıdır.",
+    "Uzay Teknolojisi Enstitüsü, Pakistan Uzay Bilimleri @ NASA Uzay Bilimleri @ ESA Hindistan Uzay Bilim ve Teknoloji Enstitüsü Uzay Bilimleri Enstitüsü Uzay Bilim & Teknoloji , (Farsça) Uzay Bilim & Teknoloji hakkında makaleler yazan İranlı hükûmet dışı bir grup"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Uzay_biliminin_anahatlar%C4%B1?oldid=38340206",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:19:52Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Uzay biliminin anahatları](https://tr.wikipedia.org/wiki/Uzay_biliminin_anahatlar%C4%B1?oldid=38340206) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Uzay biliminin anahatları",
+    "oldid": 38340206,
+    "revision_timestamp": "2026-10-27T12:19:56Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Uzay_biliminin_anahatlar%C4%B1?oldid=38340206",
+    "redirected_from": "Uzay biliminin anahatları",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Uzay biliminin anahatları",
+        "oldid": 38340206,
+        "permalink": "https://tr.wikipedia.org/wiki/Uzay_biliminin_anahatlar%C4%B1?oldid=38340206"
+      }
+    ],
+    "record_id": "uzay-biliminin-anahatlari"
+  }
+}

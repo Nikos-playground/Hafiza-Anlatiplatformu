@@ -1,0 +1,61 @@
+{
+  "id": "yalniz-kisi",
+  "type": "E5_Event",
+  "title": "Yalnız kişi",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "sosyoloji",
+  "core_sentence": "Yalnız kişi; kişilerarası ilişkiler kurmaya çalışmayan, bunlardan devamlı olarak kaçınan ya da bu ilişkileri sürdürmeyi başaramamış olarak tanımlanan kişidir.",
+  "detail_sentences": [
+    "Yalnız kişi; kişilerarası ilişkiler kurmaya çalışmayan, bunlardan devamlı olarak kaçınan ya da bu ilişkileri sürdürmeyi başaramamış olarak tanımlanan kişidir.",
+    "Bu yalnızlığın birçok olası nedeni vardır.",
+    "Kasıtlı nedenler arasında içe dönüklük, mistisizm, maneviyat, din veya kişisel düşünceler sayılabilir.",
+    "Kasıtsız nedenler ise yüksek duyarlılık veya çekingenliği içerir.",
+    "Bilinen birçok yalnız insan tipi mevcuttur ve yalnız olarak nitelendirilebilecek kriterleri karşılayan bireyler, genellikle diğer bireylerle sosyal etkileşimlerde bulunurken zaman zaman yalnız kalma isteğine yol açan farklı derecelerde içe dönüklük sergilerler.",
+    "Bazı sosyologlara ve derneklere göre, “yalnız kişi” terimi, insanların sosyal varlıklar olduğu ve bu topluma katılmayanların sapkın olduğu inancı bağlamında kullanılabilir.",
+    "Bununla birlikte, bu terim kültürel bağlamda bazen olumlu bir anlamla, bir dereceye kadar bağımsızlık ve sorumluluk göstergesi olarak tasvir edilir.",
+    "Kendini toplumdan uzak tutan veya romantik açıdan yalnız olan bir kişiye “tekil kişi” ve “evlenmeyen” terimleriyle atıfta bulunulabilir.",
+    "Elizabeth Follmer’e göre, bu terim genellikle diğer insanlara karşı algılanan bir nefret duygusunu tanımlamak için kullanılır ve bu da yalnız kişilerin dışlanmış veya uyumsuz olarak görülmesine yol açar.",
+    "Yalnız kişilerin farklı türleri vardır; bunlar arasında yalnızlığı ve sınırlı sosyal etkileşimi tercih eden bireyler de yer alır.",
+    "İlk tip, toplum tarafından reddedildikleri ya da reddedildiklerini hissettikleri için izolasyona zorlanan ve yalnızlık hissedebilen bireyleri içerir.",
+    "Yalnızlık yaşayanlar olarak tanımlanan ikinci tip ise, düzenli olarak sosyal etkileşimde bulunurken aynı zamanda uzun süreler boyunca yalnız kalabilen ve bu sırada yalnızlık hissetmeyen bireyleri kapsar.",
+    "Üçüncü tip ise, uzun süreli yalnızlık dönemlerinde yalnızlık hissetmeyen ya da sosyal etkileşimde bulunan ancak zorla izole edilmiş bireylerin yaşadığı yalnızlık hissinden farklı bir şekilde yalnızlık hisseden kişiler olarak tanımlanır.",
+    "Bununla birlikte bireyler genellikle bu üç tipi birbirinin yerine kullanarak yaşarlar.",
+    "Bu terim, yalnız olarak algılanan kişilerin doğuştan gelen kişilik özellikleri ve yaşam deneyimleri nedeniyle sıklıkla içe dönüklükle ilişkilendirilir.",
+    "Psikiyatride, bireylerin yalnız olması bazen çeşitli ruhsal bozukluklarla ilişkilendirilir.",
+    "Yalnız olarak tanımlanan bazı bireylerde duyguları tanımlayamama ve ifade edememe ile tanımlanan aleksitimi görülür.",
+    "Bu terimle ilişkilendirilen diğer bozukluklar ve hastalıklar arasında sosyal anksiyete bozukluğu, borderline kişilik bozukluğu, çekingen kişilik bozukluğu, depresyon, otizm ve şizoid kişilik bozukluğu yer alır.",
+    "Bu terimle ilişkilendirilen özellikler, genellikle davranışları kendi iradesiyle yalnızlık içinde yaşamakla tanımlanan leoparlar gibi insan dışı hayvanlara da benzetilir.",
+    "Yalnız kalma arzusunu ifade ederken, “yalnız” olarak tanımlanan bireyler insanlarla olan teması tamamen reddetmeyebilir.",
+    "İş veya okul sorumlulukları için gerekli olanın ötesinde meslektaşlarıyla sosyal etkileşimden kaçınan bir kişi özellikle de kişisel olmayan yaşamın karmaşıklığından kaçınmak gibi pratik nedenlerle iş veya okul dışındaki kişilerle yapılan sosyal toplantılarda genellikle oldukça karizmatik bulunur ya da tam tersi de olabilir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Yaln%C4%B1z_ki%C5%9Fi?oldid=38466074",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:13:19Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Yalnız kişi](https://tr.wikipedia.org/wiki/Yaln%C4%B1z_ki%C5%9Fi?oldid=38466074) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Yalnız kişi",
+    "oldid": 38466074,
+    "revision_timestamp": "2026-11-04T20:08:46Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Yaln%C4%B1z_ki%C5%9Fi?oldid=38466074",
+    "redirected_from": "Yalnız kişi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Yalnız kişi",
+        "oldid": 38466074,
+        "permalink": "https://tr.wikipedia.org/wiki/Yaln%C4%B1z_ki%C5%9Fi?oldid=38466074"
+      }
+    ],
+    "record_id": "yalniz-kisi"
+  }
+}

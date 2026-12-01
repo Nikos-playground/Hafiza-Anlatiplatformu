@@ -1,0 +1,55 @@
+{
+  "id": "makine-elemani",
+  "type": "E5_Event",
+  "title": "Makine elemanı",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "Türkiye",
+  "discipline": "bilim",
+  "core_sentence": "Makine elemanı mühendislik fakültelerinde ders olarak işlenen bir bilim dalıdır.",
+  "detail_sentences": [
+    "Makine elemanı mühendislik fakültelerinde ders olarak işlenen bir bilim dalıdır.",
+    "Dışarıdan bakıldığında çok karışık görünen bir makine bile aslında temel bazı elemanların bir araya getirilerek birbirine monte edilmesi ile oluşur.",
+    "İşte birbirine montajlanarak makineyi oluşturan bu parçaların mukavemetini, konstrüksiyon özelliklerini göz önüne alarak tasarımı gerçekleştiren bilim dalına makine elemanları denir.",
+    "Çok farklı alt dalları olmakla birlikte hareket iletim elemanları (dişli çarklar, kavramalar vb.), bağlantı elemanları (civatalar, somunlar vb.) belli başlı konularıdır.",
+    "Türkiye'de makine elemanları dersi genelde Alman veya Amerikan ekolüne göre işlenmektedir, bunun sebebi dersi veren öğretim üyesinin kendi aldığı eğitimin tarzıdır.",
+    "Ders okuldan okula da farklılıklar içerebilir.",
+    "Genel olarak şu konuları içermektedir: Temel bilgiler.",
+    "Konstrüksiyon Teknikleri Standartlar Ölçüler, Toleranslar, Geçmeler Mukavemet hesabı.",
+    "Genel Hesap Yöntemleri Müşterek Zorlama Hesapları, Kırılma Hipotezleri Dinamik Yük Mukavemet Hesapları Çözülebilen bağlar.",
+    "Cıvatalar Hareket civataları Mil - göbek bağları Pimler, pernolar Yaylar Çözülemeyen bağlar.",
+    "Kaynak Lehim Yapıştırma bağları Perçin Pres geçmeler Dönme hareketli elemanlar.",
+    "Akslar, miller Yataklar Sızdırmazlık elemanları Sürtünme, triboloji ve yağlama Kavramalar - kaplinler Dişliler.",
+    "Düz ve Helisel Dişliler Pompa Dişliler Özel Makina Dişlileri Konik Dişliler Sonsuz Dişliler Kremayer Dişli Bombeli(Küreli) Dişliler Triger Dişliler Zincir Dişliler Planet Dişliler Kayış kasnak bağlantıları.",
+    "Zincirler Düz ve V-Kayışlar Timer Kayışlar Sıvı ve gazlar için aktarma elemanları.",
+    "Borular Armatürler Makina Elemanları Kaynakları"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Makine_eleman%C4%B1?oldid=38407403",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:52:46Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Makine elemanı](https://tr.wikipedia.org/wiki/Makine_eleman%C4%B1?oldid=38407403) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Makine elemanı",
+    "oldid": 38407403,
+    "revision_timestamp": "2026-11-01T18:20:10Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Makine_eleman%C4%B1?oldid=38407403",
+    "redirected_from": "Makine elemanı",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Makine elemanı",
+        "oldid": 38407403,
+        "permalink": "https://tr.wikipedia.org/wiki/Makine_eleman%C4%B1?oldid=38407403"
+      }
+    ],
+    "record_id": "makine-elemani"
+  }
+}

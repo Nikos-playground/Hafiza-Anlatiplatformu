@@ -1,0 +1,49 @@
+{
+  "record_id": "cin-de-kuresellesme",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "ampirik-sosyoloji",
+      "title": "Ampirik sosyoloji",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "carlos-veiga",
+      "title": "Carlos Veiga",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "figurasyonel-sosyoloji",
+      "title": "Figürasyonel sosyoloji",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "keynesyen-ekonomi",
+      "title": "Keynesyen ekonomi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "marksist-ekonomi",
+      "title": "Marksist ekonomi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "meditasyon",
+      "title": "Meditasyon",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "nobel-ekonomi-odulu",
+      "title": "Nobel Ekonomi Ödülü",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

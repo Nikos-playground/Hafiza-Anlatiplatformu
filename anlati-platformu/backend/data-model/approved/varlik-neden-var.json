@@ -1,0 +1,65 @@
+{
+  "id": "varlik-neden-var",
+  "type": "E5_Event",
+  "title": "Varlık neden var?",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "bilim",
+  "core_sentence": "Bu filozoflar bu soruya metafiziğin temel sorusu adını verdiler.",
+  "detail_sentences": [
+    "Bu filozoflar bu soruya metafiziğin temel sorusu adını verdiler.",
+    "Soru çok kapsamlı olarak sorulmuştur; spesifik olarak çokluevren, fiziksel yasalar, zaman, bilinç veya tanrının varlığını değil de tüm varlıkları kapsar.",
+    "Açık bir metafizik sorusu olarak görülebilir.",
+    "Antik Yunan filozofu Aristoteles, her şeyin bir nedeni olması gerektiğini ve bu nedenlerin nihai bir nedensiz nedenle sonuçlandığını savundu. (bkz. Dört neden) David Hume, nedenlerin gerekliliğine ilişkin deneyimimiz nedeniyle her şeyin bir nedeni olmasını beklerken, deneyimlerimizin dışında olan evrenin oluşumu durumunda bir nedenin gerekli olmayabileceğini savundu.",
+    "Bertrand Russell, \"Evrenin tam orada olduğunu söylemeliyim, hepsi bu\" diyerek \"kaba gerçek\" pozisyonu aldı.",
+    "Filozof Brian Leftow, soruya nedenlerle ve rastlantılarla cevaplanamayacağını (çünkü her neden bir nedenden gelmekte, her rastlantı da önceden var olmalıdır.) ve eğer bir cevap varsa kesin olarak var olan bir şey olması gerektiğini söyledi (yani sadece var olan, varlığını bir şeyin sonucuyla almamış olan bir şey).",
+    "Gottfried Wilhelm Leibniz şunları yazdı: Fizik filozofu Dean Rickles, sayıların ve matematiğin (veya bunların altında yatan yasaların) zorunlu olarak var olabileceğini savundu.",
+    "Fizikçi Max Tegmark, tüm matematiksel yapıların fiziksel olarak var olduğunu ve fiziksel evrenin bu yapılardan biri olduğunu belirten Matematiksel evren hipotezi hakkında yazdı.",
+    "Hipoteze göre, çoğu evrenin yaşama sahip olmadığı antropik ilkeden dolayı evren zeki yaşam için ince ayarlanmış gibi gözükmektedir.",
+    "Filozof Stephen Law, uzay-zamansal bir ortamın dışında kalan bir soruyu uzamsal-zamansal bir ortamdan yanıtlamaya çalıştığından sorunun yanıtlanması gerekmeyebileceğini söyledi.",
+    "Soruyu, \"Kuzey Kutbu'nun kuzeyi nedir?\" sorusuyla karşılaştırır.",
+    "Sidney Morgenbesser ise soruyu espritüel bir sözle eleştirdi: \"Eğer hiçlik olsaydı yine şikayet ediyor olurdunuz!\".",
+    "Stephen Hawking ve Lawrence Krauss gibi fizikçiler, kuantum mekaniğine dayanan açıklamalar sunarak, kuantum boşluk durumunda parçacıkların kendiliğinden var olacağını söylediler.",
+    "Nobel Ödülü sahibi Frank Wilczek, \"hiçbir şeyin kararsız olmadığı\" aforizmasıyla tanınır.",
+    "Ancak bu cevap fizikçi Sean Carroll'u tatmin etmedi.",
+    "Ona göre Wilczek'in aforizması sadece maddenin varlığıyla ilgilidir, kuantum durumların, uzay-zamanın veya bütün olarak evrenin varlığına değinmez.",
+    "Filozof Roy Sorensen, Stanford Felsefe Ansiklopedisi 'nde, birçok filozof için sorunun yanıtlanmasının, bir daireyi kare yapmak gibi özünde imkansız olduğunu ve Tanrı'nın bile buna yeterince yanıt vermediğini yazıyor: \"Hiçliğin\" imkansız olduğu argümanı.",
+    "Sokratik öncesi filozof Parmenides, hiçliğin olasılığını sorgulayan ilk Batılı düşünürlerden biriydi.",
+    "Bede Rundle gibi diğer birçok düşünür hiçliğin ontolojik bir olasılık olup olmadığını sorguladı.",
+    "Hiçlik, insanların uydurduğu bir kavram olup aslında hiçlik diye bir şey olmayabilir.",
+    "Çağdaş filozof Roy Sorenson bu mantık yürütmeyi reddetti.",
+    "Dedi ki, merak, \"önerme kesin gerçek olsa bile mümkündür.\" Örneğin, \"1 − 1/3 + 1/5 − 1/7 + … işleminin π/4'e yakınlaştığının bir reductio ad absurdum ispatı, π/4'e yakınlaşmamasının imkansız olduğunu gösterir.",
+    "Ancak neden yakınlaşamayacağı üzerine bir şey söylemez.",
+    "Benzer olarak, eğer \"hiçlik\" imkansızsa, neden imkansız olduğu sorusu da geçerli bir sorudur.",
+    "Why Anything at All? , Closer to Truth"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Varl%C4%B1k_neden_var%3F?oldid=38502731",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:23:21Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Varlık neden var?](https://tr.wikipedia.org/wiki/Varl%C4%B1k_neden_var%3F?oldid=38502731) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Varlık neden var?",
+    "oldid": 38502731,
+    "revision_timestamp": "2026-11-07T02:32:09Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Varl%C4%B1k_neden_var%3F?oldid=38502731",
+    "redirected_from": "Varlık neden var?",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Varlık neden var?",
+        "oldid": 38502731,
+        "permalink": "https://tr.wikipedia.org/wiki/Varl%C4%B1k_neden_var%3F?oldid=38502731"
+      }
+    ],
+    "record_id": "varlik-neden-var"
+  }
+}

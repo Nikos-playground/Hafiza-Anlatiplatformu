@@ -1,0 +1,50 @@
+{
+  "record_id": "farabi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "avicenna-1025",
+      "title": "İbn Sina: Kanun (Tıp)",
+      "score": 0.99,
+      "reason": "Ortak kavram: dünyaya"
+    },
+    {
+      "id": "ibn-rusd",
+      "title": "İbn Rüşd",
+      "score": 0.99,
+      "reason": "Ortak kavram: yazmıştır"
+    },
+    {
+      "id": "ebu-l-hasan-el-miri",
+      "title": "Ebü'l-Hasan el-Âmirî",
+      "score": 0.99,
+      "reason": "Ortak kavram: olduğunu"
+    },
+    {
+      "id": "eyyubiler",
+      "title": "Eyyûbîler",
+      "score": 0.99,
+      "reason": "Ortak kavram: bugün"
+    },
+    {
+      "id": "ali",
+      "title": "Ali",
+      "score": 0.99,
+      "reason": "Ortak kavram: ana"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "organon-mo4",
+      "title": "Organon: Aristoteles'in altı kitaplık mantık dizisi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "apollonios-yeni-pisagorcu-filozof",
+      "title": "Apollonios (Yeni Pisagorcu filozof)",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

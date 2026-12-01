@@ -1,0 +1,50 @@
+{
+  "record_id": "thoralf-skolem",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "kumeler-teorisi",
+      "title": "Kümeler teorisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: matematikçi"
+    },
+    {
+      "id": "varsova-matematik-okulu",
+      "title": "Varşova Matematik Okulu",
+      "score": 0.99,
+      "reason": "Ortak kavram: mantık"
+    },
+    {
+      "id": "ernst-zermelo",
+      "title": "Ernst Zermelo",
+      "score": 0.99,
+      "reason": "Ortak kavram: mayıs"
+    },
+    {
+      "id": "richard-dedekind",
+      "title": "Richard Dedekind",
+      "score": 0.98,
+      "reason": "Ortak kavram: der"
+    },
+    {
+      "id": "naif-kume-teorisi",
+      "title": "Naif küme teorisi",
+      "score": 0.97,
+      "reason": "Ortak kavram: teorisi"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "annus-mirabilis-makaleleri",
+      "title": "Annus Mirabilis makaleleri",
+      "score": 0.84,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bilim-gorelilik-1905",
+      "title": "Görelilik: Einstein'ın mucize yılı",
+      "score": 0.6,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

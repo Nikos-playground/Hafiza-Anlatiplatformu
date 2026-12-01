@@ -1,0 +1,50 @@
+{
+  "record_id": "bilim",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "james-dewey-watson",
+      "title": "James Dewey Watson",
+      "score": 0.99,
+      "reason": "Ortak kavram: dna"
+    },
+    {
+      "id": "einstein-1905",
+      "title": "Einstein'ın mucize yılı",
+      "score": 0.99,
+      "reason": "Ortak kavram: ödülü"
+    },
+    {
+      "id": "bilim-gorelilik-1905",
+      "title": "Görelilik: Einstein'ın mucize yılı",
+      "score": 0.99,
+      "reason": "Ortak kavram: ödülü"
+    },
+    {
+      "id": "bilim-tarihi-yaziciligi",
+      "title": "Bilim tarihi yazıcılığı",
+      "score": 0.99,
+      "reason": "Ortak kavram: adlı"
+    },
+    {
+      "id": "bilim-dna-1953",
+      "title": "DNA Yapısı: Watson ve Crick",
+      "score": 0.99,
+      "reason": "Ortak kavram: yapısını"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "analiz-matematik",
+      "title": "Analiz (matematik)",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "newton-1687",
+      "title": "Newton'un Principia'sı",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

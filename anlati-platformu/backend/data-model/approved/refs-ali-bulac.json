@@ -1,0 +1,49 @@
+{
+  "record_id": "ali-bulac",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "ayhan-aktar",
+      "title": "Ayhan Aktar",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "cemil-meric",
+      "title": "Cemil Meriç",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "emre-kongar",
+      "title": "Emre Kongar",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "galatasaray-universitesi",
+      "title": "Galatasaray Üniversitesi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kucuk-iskender",
+      "title": "Küçük İskender",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "mehmet-karakas",
+      "title": "Mehmet Karakaş",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "mehmet-usta",
+      "title": "Mehmet Usta",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

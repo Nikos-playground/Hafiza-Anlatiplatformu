@@ -1,0 +1,63 @@
+{
+  "id": "kimlik-felsefe",
+  "type": "E5_Event",
+  "title": "Kimlik (felsefe)",
+  "time_span": {
+    "begin": "1984",
+    "end": "2007"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "felsefe",
+  "core_sentence": "Felsefede, kimlik, Latince identitas (\"benzerlik\") kelimesinden gelir ve her şeyin yalnızca kendisiyle olan ilişkisi demektir.",
+  "detail_sentences": [
+    "Felsefede, kimlik, Latince identitas (\"benzerlik\") kelimesinden gelir ve her şeyin yalnızca kendisiyle olan ilişkisi demektir.",
+    "Özdeşlik kavramı, ayırt edilemeyen özdeşlik (eğer x ve y aynı özelliklere sahipse, bunlar tekil ve aynı şey midir?) ve zamanla değişen kişisel kimlik (x kişisi belirli bir zamandayken, y kişisinin ise daha sonraki başka bir zamanda olduğu durumda yine tekil ve aynı kişi midir?) de dahil olmak üzere birçok felsefi sorgulamanın oluşmasına yol açar.",
+    "Niteliksel özdeşlik ve sayısal özdeşlik arasındaki ayrımı yapabilmek önemlidir.",
+    "Örneğin, annesi seyrederken birbiriyle aynı bisikletleri kullanan iki çocuğun yarıştığı varsayılırsa, bir yanda iki çocuğun aynı bisikleti kullanması (niteliksel özdeşlik), diğer yanda aynı anneye sahip olması (sayısal özdeşlik) arasındaki farktır.",
+    "Burada işlenecek konu daha katı şekilde olan sayısal özdeşliktir.",
+    "Felsefi kimlik kavramı, psikoloji ve sosyal bilimlerde kullanılan ve daha aşina olunan kimlik kavramından farklıdır.",
+    "Felsefi kavram daha çok x ve y'nin sadece ve sadece tek ve aynı şey veya birbirleri ile birebir eş olanlar arasındaki ilişkiye odaklıdır (ör.",
+    "Sosyolojik kimlik kavramı ise bu durumun aksine, kişinin benlik algısı, sosyal sunumu ve daha genel anlamda kişinin kendisini diğerlerinden ayıran benzersiz veya niteliksel özelliklerine odaklıdır (ör.",
+    "Metafizikçiler ve filozoflar farklı sorular sorarlar: Bir nesnenin kendisiyle aynı olması, o nesne için ne anlam ifade eder?",
+    "Eğer x ve y eş benzerse (aynı şeyse), her zaman eş benzer mi olmalılar?",
+    "Bir nesnenin zamanla değişmesine rağmen aynı olması o nesne için ne ifade eder? (elma t ile elma t+1 aynı şeyler midir?) Eğer nesnenin parçaları zamanla değiştirilirse, Theseus'un gemisi örneği gibi, ne açıdan aynı kalır?",
+    "Kimlik yasası Klasik Antik Çağ'a dayanır.",
+    "Gottfried Leibniz'in x ve y ancak ve ancak x için doğru olan her şeyin y içinde doğru olması şartıyla x ve y'nin birbirine eşit olduğunu kabul etmesi, modern özdeşliğin formülasyonudur.",
+    "Stanford Encyclopedia of Philosophy: Identity , First published Wed 15 Dec 2004; substantive revision Sun 1 Oct 2006.",
+    "Stanford Encyclopedia of Philosophy: Identity over time .",
+    "Stanford Encyclopedia of Philosophy: Personal identity .",
+    "First published Tue 20 Aug 2002; substantive revision Tue 20 Feb 2007.",
+    "Stanford Encyclopedia of Philosophy: Relative identity .",
+    "Özel Genel 1998: Occasions of identity.",
+    "Google books 1984: Reasons and persons.",
+    "Google books 1985: Can amoebae divide without multiplying?",
+    "Australasian journal of philosophy, 63(3): 299–319.",
+    "British journal for the philosophy science, 52(2): 401–405."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında. Artık cümleler denetimde kaldırıldı.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Kimlik_%28felsefe%29?oldid=30292810",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:15:34Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Kimlik (felsefe)](https://tr.wikipedia.org/wiki/Kimlik_%28felsefe%29?oldid=30292810) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Kimlik (felsefe)",
+    "oldid": 30292810,
+    "revision_timestamp": "2023-09-24T17:33:12Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Kimlik_%28felsefe%29?oldid=30292810",
+    "redirected_from": "Kimlik (felsefe)",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Kimlik (felsefe)",
+        "oldid": 30292810,
+        "permalink": "https://tr.wikipedia.org/wiki/Kimlik_%28felsefe%29?oldid=30292810"
+      }
+    ],
+    "record_id": "kimlik-felsefe"
+  }
+}

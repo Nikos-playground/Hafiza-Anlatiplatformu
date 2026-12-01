@@ -1,0 +1,50 @@
+{
+  "record_id": "canakkale-arkeoloji-muzesi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "troya-muzesi",
+      "title": "Troya Müzesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: ayında"
+    },
+    {
+      "id": "gaziantep-arkeoloji-muzesi",
+      "title": "Gaziantep Arkeoloji Müzesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: mehmet"
+    },
+    {
+      "id": "kocaeli-arkeoloji-muzesi",
+      "title": "Kocaeli Arkeoloji Müzesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: arkeolojik"
+    },
+    {
+      "id": "troya-tarihi-milli-parki",
+      "title": "Troya Tarihî Millî Parkı",
+      "score": 0.99,
+      "reason": "Ortak kavram: arkeolojik"
+    },
+    {
+      "id": "kastamonu-arkeoloji-muzesi",
+      "title": "Kastamonu Arkeoloji Müzesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: arkeolojik"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "canakkale-1915",
+      "title": "Çanakkale Savaşı",
+      "score": 0.98,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "mta-sehit-cuma-dag-tabiat-tarihi-muzesi",
+      "title": "MTA Şehit Cuma Dağ Tabiat Tarihi Müzesi",
+      "score": 0.94,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

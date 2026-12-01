@@ -1,0 +1,50 @@
+{
+  "record_id": "annus-mirabilis-makaleleri",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "bilim-gorelilik-1905",
+      "title": "Görelilik: Einstein'ın mucize yılı",
+      "score": 0.99,
+      "reason": "Ortak kavram: yaptığı"
+    },
+    {
+      "id": "einstein-1905",
+      "title": "Einstein'ın mucize yılı",
+      "score": 0.99,
+      "reason": "Ortak kavram: yaptığı"
+    },
+    {
+      "id": "termodinamik-tarihi",
+      "title": "Termodinamik tarihi",
+      "score": 0.99,
+      "reason": "Ortak kavram: özellikle"
+    },
+    {
+      "id": "ozel-gorelilik",
+      "title": "Özel görelilik",
+      "score": 0.99,
+      "reason": "Ortak kavram: ancak"
+    },
+    {
+      "id": "bilim",
+      "title": "Bilim",
+      "score": 0.99,
+      "reason": "Ortak kavram: ödülü"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "matematik",
+      "title": "Matematik",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "diyalektik-materyalizm",
+      "title": "Diyalektik materyalizm",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

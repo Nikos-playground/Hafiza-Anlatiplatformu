@@ -1,0 +1,63 @@
+{
+  "id": "tayvan-tarihi",
+  "type": "E5_Event",
+  "title": "Tayvan tarihi",
+  "time_span": {
+    "begin": "MÖ 3000",
+    "end": "2012"
+  },
+  "actors": [],
+  "place": "Çin",
+  "discipline": "tarih",
+  "core_sentence": "Tayvan tarihi, Tayvan adasının ve halkının tarihidir.",
+  "detail_sentences": [
+    "Tayvan tarihi, Tayvan adasının ve halkının tarihidir.",
+    "Tayvan'da insan yerleşimine ait kanıtlar on binlerce yıl geriye uzanır.",
+    "MÖ 3000 civarında bir tarım kültürünün aniden ortaya çıkmasının, günümüz Tayvan aborjinlerinin atalarının gelişini yansıttığına inanılır.",
+    "Ada, 17. yüzyılda Hollandalılar tarafından sömürgeleştirildi.",
+    "Bunu Çin anakarasının Fujian ve Guangdong bölgelerinden Tayvan Boğazı üzerinden gelen Hakka göçmenleri de dahil olmak üzere Han Çinlilerinin akını izledi.",
+    "İspanyollar da kısa süreliğine kuzeyde bir yerleşim inşa ettiler, ancak 1642 yılında Hollandalılar tarafından sürüldüler.",
+    "Adanın Çince adı, \"臺灣\" (\"Tayvan\"), bir aborjin terimden türemiştir.",
+    "Geçmişte (16. yüzyıldan itibaren) adaya batıda \"Formosa\" (Portekizce Ilha Formosa, \"Güzel Ada\") adı verilmiştir.",
+    "1644 yılında Çin anakarasında hakimiyetini kaybeden Ming Hanedanı'na sadık olan Koxinga (Zheng Cheng-gong), 1662 yılında Hollandalıları mağlup etti ve adada operasyonel bir üs kurdu.",
+    "Zheng'in güçleri daha sonra 1683 yılında Qing Hanedanı tarafından yenilgiye uğratıldı.",
+    "O zamanda itibaren, Tayvan'ın bazı kısımları Qing Hanedanı'na daha da entegre oldu.",
+    "Ada, Birinci Çin-Japon Savaşı ardından 1895 yılında Penghu ile birlikte Japon İmparatorluğu'na dahil edildi.",
+    "Tayvan, Japon İmparatorluğu'na ihraç edilecek pirinç ve şeker üretti.",
+    "Dünya Savaşı sırasında Japonya'nın Güneydoğu Asya ve Pasifik'te sömürgeci genişlemesi için bir üs olarak kullanıldı.",
+    "Bu dönemde Tayvan'da Japon imparatorluk eğitimi uygulandı ve birçok Tayvanlı savaş sırasında Japonya için savaştı.",
+    "1945 yılında, İkinci Dünya Savaşı'nın sona ermesinin ardından, Kuomintang liderliğindeki Çin Cumhuriyeti, Tayvan'da yönetimi ele geçirdi.",
+    "1949 yılında, iç savaşın ardından Çin'de kontrolü kaybeden Çin Cumhuriyeti hükûmeti Tayvan'a çekildi ve Çan Kay Şek adada sıkıyönetim ilan etti.",
+    "Japonya, San Francisco Barış Antlaşması ile 1952 yılında Tayvan üzerindeki tüm bölgesel haklarından resmen feragat etti.",
+    "Kuomintang, 1980'lerde Chiang Ching-kuo tarafından demokratik reformlar ilan edilinceye kadar, 40 yıl boyunca tek partili bir devlet olarak Tayvan'ı (Kinmen, Wuchiu ve Tayvan Boğazı'nın karşı tarafındaki Matsu Adaları ile birlikte) yönetti.",
+    "Reformlara Chiang'ın halefi Lee Teng-hui ile devam edildi ve 1996 yılında ilk kez doğrudan başkanlık seçimleri düzenlendi.",
+    "2000 yılında, Chen Shui-bian Tayvan'da Kuomintang üyesi olmayan ilk devlet başkanı seçildi.",
+    "2004 yılında seçimleri yine kazandı.",
+    "2008 yılında, Kuomintang üyesi Ma Ying-jeou devlet başkanı seçildi ve daha sonra 2012 yılında tekrar seçildi."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Tayvan_tarihi?oldid=33142484",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:34:47Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Tayvan tarihi](https://tr.wikipedia.org/wiki/Tayvan_tarihi?oldid=33142484) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Tayvan tarihi",
+    "oldid": 33142484,
+    "revision_timestamp": "2024-06-14T15:50:10Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Tayvan_tarihi?oldid=33142484",
+    "redirected_from": "Tayvan tarihi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Tayvan tarihi",
+        "oldid": 33142484,
+        "permalink": "https://tr.wikipedia.org/wiki/Tayvan_tarihi?oldid=33142484"
+      }
+    ],
+    "record_id": "tayvan-tarihi"
+  }
+}

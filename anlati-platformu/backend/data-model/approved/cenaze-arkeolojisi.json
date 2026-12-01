@@ -1,0 +1,53 @@
+{
+  "id": "cenaze-arkeolojisi",
+  "type": "E5_Event",
+  "title": "Cenaze arkeolojisi",
+  "time_span": {
+    "begin": "1990",
+    "end": "2001"
+  },
+  "actors": [],
+  "place": "Amerika Birleşik Devletleri",
+  "discipline": "antropoloji",
+  "core_sentence": "Cenaze arkeolojisi (veya mezar arkeolojisi), arkeolojinin ölülerin muamelesi ve anılmasını inceleyen bir dalıdır.",
+  "detail_sentences": [
+    "Cenaze arkeolojisi (veya mezar arkeolojisi), arkeolojinin ölülerin muamelesi ve anılmasını inceleyen bir dalıdır.",
+    "İnsan kalıntılarının, mezar kontekstlerinin ve tekil mezar eşyalarından anıtsal manzaralara kadar olan unsurların incelenmesini kapsar.",
+    "Cenaze arkeolojisi, din ve inanç araştırmalarının bir alt dalı olarak değerlendirilebilir.",
+    "Epigrafi, maddi kültür çalışmaları, tanatoloji, insan osteolojisi, zooarkeoloji ve durağan izotop analizi gibi geniş bir yelpazedeki uzmanlık alanları cenaze arkeolojisine katkıda bulunur.",
+    "Amerika Birleşik Devletleri'nde cenaze arkeolojisi, 1990 yılında çıkarılan Yerli Amerikan Mezarlarını Koruma ve İade Yasası'nın ) (NAGPRA) yürürlüğe girmesiyle hukuk sistemiyle de ilişkilendirilmiştir.",
+    "Yasa, federal fon alan herhangi bir tesis, müze veya deponun, eğer kendi bünyesindeki eserler ile bir kabile arasında kültürel bağlantı kurulabiliyorsa, bu insan kalıntılarını veya cenaze eserlerini federalce tanınan ilgili kabileye bildirmesi ve iade etmesi gerektiğini şart koşmaktadır.",
+    "Bir kabile veya soyun kültürel bağlantısını belirlemek için dokuz alan incelenir: coğrafi, akrabalık, biyolojik, arkeolojik, antropolojik, dilbilimsel, folklor, sözlü gelenek ve tarihsel.",
+    "Eğer bağlantı tespit edilebilir ve kabile federal olarak tanınıyorsa, kalıntılar veya cenaze eserleri iade edilebilir.",
+    "İade sürecine Yerli toplulukları dahil etmek ve kendi kültürel miraslarını anlamadaki bilgi ve uzmanlıklarını tanımak çok önemlidir.",
+    "Arkeologlar ve Yerli halklar, saygılı ve işbirlikçi bir şekilde birlikte çalışarak kalıntılar hakkında daha kapsamlı bir bilgi edinebilir ve kültürel anlayış ile takdiri geliştirebilir.",
+    "Cal-NAGPRA (Meclis Yasa Tasarısı (978): Kaliforniya eyaleti tarafından oluşturulan ve 2001 yılında imzalanarak kanunlaştırılan bir kanundur.) bunu başarabilecek bir politikadır.",
+    "Örneğin, Hopi kabilesi doğal kaynakların kullanımı ve belirli alanların önemi hakkında önemli bağlamsal bilgiler sağlamış, bu da arkeologların verileri daha doğru yorumlamasına yardımcı olmuştur.",
+    "The Oxford Handbook of Death and Burial."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Cenaze_arkeolojisi?oldid=37883765",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T21:12:18Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Cenaze arkeolojisi](https://tr.wikipedia.org/wiki/Cenaze_arkeolojisi?oldid=37883765) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Cenaze arkeolojisi",
+    "oldid": 37883765,
+    "revision_timestamp": "2026-09-05T07:29:02Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Cenaze_arkeolojisi?oldid=37883765",
+    "redirected_from": "Cenaze arkeolojisi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Cenaze arkeolojisi",
+        "oldid": 37883765,
+        "permalink": "https://tr.wikipedia.org/wiki/Cenaze_arkeolojisi?oldid=37883765"
+      }
+    ],
+    "record_id": "cenaze-arkeolojisi"
+  }
+}

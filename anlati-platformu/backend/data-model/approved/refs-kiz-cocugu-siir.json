@@ -1,0 +1,50 @@
+{
+  "record_id": "kiz-cocugu-siir",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "ismaililik",
+      "title": "İsmailîlik",
+      "score": 0.99,
+      "reason": "Ortak kavram: bin"
+    },
+    {
+      "id": "arkadas-z-ozger-siir-odulu",
+      "title": "Arkadaş Z. Özger Şiir Ödülü",
+      "score": 0.99,
+      "reason": "Ortak kavram: yıl"
+    },
+    {
+      "id": "einstein-1905",
+      "title": "Einstein'ın mucize yılı",
+      "score": 0.99,
+      "reason": "Ortak kavram: yedi"
+    },
+    {
+      "id": "yenibutuncu-siir",
+      "title": "Yenibütüncü Şiir",
+      "score": 0.98,
+      "reason": "Ortak kavram: hikmet"
+    },
+    {
+      "id": "atom-1945",
+      "title": "Hiroşima ve Nagasaki",
+      "score": 0.96,
+      "reason": "Ortak kavram: savaş"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "vestfalya-antlasmasi",
+      "title": "Vestfalya Antlaşması",
+      "score": 0.91,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "james-dewey-watson",
+      "title": "James Dewey Watson",
+      "score": 0.88,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

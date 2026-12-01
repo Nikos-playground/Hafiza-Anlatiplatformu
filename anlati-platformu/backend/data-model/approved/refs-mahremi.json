@@ -1,0 +1,19 @@
+{
+  "record_id": "mahremi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "baki",
+      "title": "Bâkî",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "hayali-bey",
+      "title": "Hayâlî Bey",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

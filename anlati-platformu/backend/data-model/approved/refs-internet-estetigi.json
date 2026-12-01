@@ -1,0 +1,49 @@
+{
+  "record_id": "internet-estetigi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "ayrimcilik",
+      "title": "Ayrımcılık",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "beklenen-yasam-suresi",
+      "title": "Beklenen yaşam süresi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "furry-fandom",
+      "title": "Furry fandom",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "goblincore",
+      "title": "Goblincore",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "haysiyet",
+      "title": "Haysiyet",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "irina-bekeskina",
+      "title": "İrina Bekeşkina",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kuresel-goc",
+      "title": "Küresel göç",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

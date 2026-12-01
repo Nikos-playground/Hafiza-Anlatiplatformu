@@ -1,0 +1,50 @@
+{
+  "record_id": "insan-genom-projesi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "bilim-insangenomu-2003",
+      "title": "İnsan Genomu Projesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: yaklaşık"
+    },
+    {
+      "id": "kromozom-22-insan",
+      "title": "Kromozom 22 (insan)",
+      "score": 0.99,
+      "reason": "Ortak kavram: yaklaşık"
+    },
+    {
+      "id": "genom-projesi",
+      "title": "Genom projesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: tüm"
+    },
+    {
+      "id": "bilim-crispr-2012",
+      "title": "CRISPR-Cas9: Gen Düzenleme",
+      "score": 0.99,
+      "reason": "Ortak kavram: insan"
+    },
+    {
+      "id": "izmir-ekonomi-universitesi",
+      "title": "İzmir Ekonomi Üniversitesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: kısaca"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "saf-sosyoloji",
+      "title": "Saf sosyoloji",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "biyolojik-antropoloji",
+      "title": "Biyolojik antropoloji",
+      "score": 0.95,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

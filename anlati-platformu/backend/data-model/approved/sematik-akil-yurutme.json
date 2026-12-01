@@ -1,0 +1,63 @@
+{
+  "id": "sematik-akil-yurutme",
+  "type": "E5_Event",
+  "title": "Şematik akıl yürütme",
+  "time_span": {
+    "begin": "1543",
+    "end": "2006"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "mantik",
+  "core_sentence": "Şematik akıl yürütme yahut Diyagramatik akıl yürütme, görsel temsiller aracılığıyla yapılan akıl yürütmedir.",
+  "detail_sentences": [
+    "Şematik akıl yürütme yahut Diyagramatik akıl yürütme, görsel temsiller aracılığıyla yapılan akıl yürütmedir.",
+    "Şematik akıl yürütme, dilsel veya cebirsel araçlar yerine diyagramlar ve görüntüler kullanılarak görselleştirilen kavram ve fikirlerin anlatılmaya çalışmasını esas alır.",
+    "Diyagram, bilginin bazı görselleştirme tekniklerine göre 2 boyutlu geometrik ve simgesel temsilidir.",
+    "Diyagram teriminin mantıkta iki anlamı olabilir.",
+    "Bilimde terim her iki şekilde de kullanılır.",
+    "Örneğin, Anderson (1997) daha genel bir tanım yaparak şunu ifade etmiştir: \"diyagramlar resimseldir ancak soyuttur; bilgi temsilleri ve haritalar, çizgi grafikler, çubuk grafikler, mühendislik planları ve mimarların çizimlerinin hepsi diyagram örnekleridir, oysa fotoğraf ve video diyagram örnekleri değildir.\" \".",
+    "Öte yandan Lowe (1993) diyagramları özellikle \"temsil ettikleri konunun soyut grafik betimleri\" olarak tanımlamıştır.",
+    "Daha gelişmiş bir tanım yapılacak olursa diyagramlar ve çizelgeler, \"bilginin gerçek temsillerinden ziyade soyut temsillerini\" göstererek bilgisayar grafikleri, teknik resimler, infografikler, haritalar ve teknik çizimlerle kontrast oluşturur.",
+    "Veya Bert S. Hall'un yazdığı gibi, \"diyagramlar basitleştirilmiş şekillerdir, bir bakıma temel anlamı aktarmayı amaçlayan karikatürlerdir\".",
+    "Gerard Allwein and Jon Barwise (ed.) (1996).",
+    "Michael Anderson, Peter Cheng, Volker Haarslev (Eds.) (2000).",
+    "Theory and Application of Diagrams: First International Conference, Diagrams 2000.",
+    "Edinburgh, Scotland, UK, September 1–3, 2000.",
+    "Diagram Processing: Computing with Diagrams.",
+    "In: Artificial Intelligence, Volume 145, Issue 1–2, April, 2003.",
+    "Philosophy of Mathematics: An Introduction to the World of Proofs and Pictures.",
+    "Diagrammatic reasoning and modelling in the imagination: the secret weapons of the Scientific Revolution, in 1543 and All That: Image and Word, Change and Continuity in the Proto-Scientific Revolution, ed.",
+    "Diagrammatic Reasoning: Cognitive and Computational Perspectives.",
+    "Gem Stapleton A Survey of Reasoning Systems Based on Euler Diagrams.",
+    "Electronic Notes in Theoretical Computer Science.",
+    "Diagrammatic Reasoning Site from the University of Hartford, Connecticut, USA Lecture about Universal Algebra and Diagrammatic Reasoning by John Baez, 3 Feb 2006.",
+    "Visual Modelling Group at the University of Brighton, UK.",
+    "Marlo diagrams online to solve syllogisms."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/%C5%9Eematik_ak%C4%B1l_y%C3%BCr%C3%BCtme?oldid=38456704",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:15:10Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Şematik akıl yürütme](https://tr.wikipedia.org/wiki/%C5%9Eematik_ak%C4%B1l_y%C3%BCr%C3%BCtme?oldid=38456704) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Şematik akıl yürütme",
+    "oldid": 38456704,
+    "revision_timestamp": "2026-11-04T05:34:06Z",
+    "permalink": "https://tr.wikipedia.org/wiki/%C5%9Eematik_ak%C4%B1l_y%C3%BCr%C3%BCtme?oldid=38456704",
+    "redirected_from": "Şematik akıl yürütme",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Şematik akıl yürütme",
+        "oldid": 38456704,
+        "permalink": "https://tr.wikipedia.org/wiki/%C5%9Eematik_ak%C4%B1l_y%C3%BCr%C3%BCtme?oldid=38456704"
+      }
+    ],
+    "record_id": "sematik-akil-yurutme"
+  }
+}

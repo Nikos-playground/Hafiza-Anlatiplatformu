@@ -1,0 +1,25 @@
+{
+  "record_id": "sigiliografya",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "genel-kriz",
+      "title": "Genel Kriz",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "jamestown-virginia",
+      "title": "Jamestown, Virginia",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "vasa-gemi",
+      "title": "Vasa (gemi)",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

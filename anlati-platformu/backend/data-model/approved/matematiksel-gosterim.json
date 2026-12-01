@@ -1,0 +1,63 @@
+{
+  "id": "matematiksel-gosterim",
+  "type": "E5_Event",
+  "title": "Matematiksel gösterim",
+  "time_span": {
+    "begin": "1929",
+    "end": "1929"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "mantik",
+  "core_sentence": "Bir matematiksel gösterim, matematiksel nesne ve fikirlerin sembolik temsillerinin bir sistemdir.",
+  "detail_sentences": [
+    "Bir matematiksel gösterim, matematiksel nesne ve fikirlerin sembolik temsillerinin bir sistemdir.",
+    "Matematiksel gösterimler, fiziksel bilimler, mühendislik ve ekonomi bilimi ve matematikte kullanılır.",
+    "Matematiksel gösterimler ilgili basit sembolik temsilleri içerir, örneğin; sayılar 1 ve 2, fonksiyonel semboller; sin ve +; kavramsal semboller, örneğin; lim, dy/dx, denklemler ve değişkenler; ve kompleks diyagramatik gösterimler örneğin; Penrose grafiksel gösterimi ve Coxeter-Dynkin diyagramları.",
+    "Bir matematiksel gösterim, matematikte kavramları kaydetmek için bir Yazı sistemidir (hatta, bir Biçimsel dil).",
+    "Gösterimde, kesin bir semantik anlama sahip amaçlandığından semboller ya da sembolik ifadeler kullanılıyor.",
+    "Matematiğin tarihinde bu semboller, sayılar ve şekillerle ifade edilir.",
+    "Gösteri ayrıca matematikçiler arasındaki geçen konuşmalarda kullandıkları özel sembolleri de içerir.",
+    "Matematiksel ifade, değerlendirilebilen semboller dizisidir.",
+    "Örneğin eğer semboller, sayıları belirtirse, ifadeler hesaplamayı sağlayan geleneksel işlem sırasına göre değerlendirilir.",
+    "Eğer parantez içindeki ifadeler üslü veya köklüyse, önce bu işlemler yapılır.",
+    "Ardından çarpma ve bölme ve son olarak da toplama ve çıkartma işlemlerinin hepsi soldan sağa doğru yapılır.",
+    "İfade değerlendirmesi hakkında daha fazlası için bilgisayar biliminin ilgili konularına bakınız.",
+    "Modern Arapça matematiksel gösterim çoğunlukla Arap alfabesine dayanmaktadır ve Arap dünyasında yaygın olarak kullanılır, özellikle üniversite-öncesi eğitim düzeyleri.",
+    "Bazı matematiksel gösterimler çoğunlukla diyagramsaldır ve bu nedenle neredeyse tamamen alfabe bağımsızdır.",
+    "Penrose grafiksel gösterimi ve Coxeter-Dynkin diyagramları örnektirler.",
+    "Nemeth Braille ve GS8 Braille dahil Braille-temelli matematiksel gösterimler görmeyen insanlar tarafından kullanılır.",
+    "Matematik kısaltmaları listesi Abuse of notation Begriffsschrift Matematiksel gösterimin tarihçesi ISO 31-11 Olasılıkta Gösterim Rendering mathematical formulas in Wikipedia Bilimsel gösterim Matematiksel sembollerin listesi Matematiksel formüllerde tipografik kurallar Modern Arapça matematiksel gösterim Notlar.",
+    "Florian Cajori, A History of Mathematical Notations (1929), 2 volumes.",
+    "Translated from the French by David Bellos, E.F.",
+    "Ifrah supports his thesis by quoting idiomatic phrases from languages across the entire world.",
+    "Earliest Uses of Various Mathematical Symbols Mathematical ASCII Notation how to type math notation in any text editor.",
+    "Mathematics as a Language at Cut-the-Knot Stephen Wolfram: Mathematical Notation: Past and Future.",
+    "Transcript of a keynote address presented at MathML and Math on the Web: MathML International Conference."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Matematiksel_g%C3%B6sterim?oldid=36409535",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:52:48Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Matematiksel gösterim](https://tr.wikipedia.org/wiki/Matematiksel_g%C3%B6sterim?oldid=36409535) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Matematiksel gösterim",
+    "oldid": 36409535,
+    "revision_timestamp": "2025-11-17T21:21:17Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Matematiksel_g%C3%B6sterim?oldid=36409535",
+    "redirected_from": "Matematiksel gösterim",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Matematiksel gösterim",
+        "oldid": 36409535,
+        "permalink": "https://tr.wikipedia.org/wiki/Matematiksel_g%C3%B6sterim?oldid=36409535"
+      }
+    ],
+    "record_id": "matematiksel-gosterim"
+  }
+}

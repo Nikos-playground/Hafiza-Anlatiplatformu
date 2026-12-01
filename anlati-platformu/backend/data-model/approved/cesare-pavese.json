@@ -1,0 +1,65 @@
+{
+  "id": "cesare-pavese",
+  "type": "E5_Event",
+  "title": "Cesare Pavese",
+  "time_span": {
+    "begin": "1935",
+    "end": "1950"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "edebiyat",
+  "core_sentence": "27 Ağustos 1950) İtalyan şair, romancı, çevirmen ve eleştirmen.",
+  "detail_sentences": [
+    "27 Ağustos 1950) İtalyan şair, romancı, çevirmen ve eleştirmen.",
+    "Cesare Pavese, ailesinin yazları geçirdiği Torino'nun Santa Stefano Belbo köyünde bir memur çocuğu olarak doğdu.",
+    "İngiliz ve Amerikan edebiyatlarına ilgi duydu, bitirme tezini Walt Whitman şiirleri üzerine yazdı.",
+    "Üniversitedeki akıl hocaları arasında Rus edebiyatı uzmanı ve edebiyat eleştirmeni, yazar Natalia Ginzburg'un kocası ve geleceğin tarihçisi Carlo Ginzburg'un babası Leone Ginzburg da vardı.",
+    "Öğrenimini bitirdikten sonra orta öğrenimini tamamladığı eski okulu Liceo d'Azeglio'da edebiyat ve dil dersleri verdi.",
+    "Bu dönemde İngiliz ve Amerikan yazarları ile ilgili yazıları La Cultura dergisinde yayınlandı.",
+    "Daha sonra bir arkadaşının kurduğu Einaudi Yayınevi'nde çalışmaya başladı.",
+    "1935'te antifaşist çalışmaları nedeniyle tutuklandı, 1935'te siyasi bir mahkûmdan mektuplar aldığı için tutuklandı ve mahkûm edildi.",
+    "O dönem yaygın olarak kullanılan ceza olan Güney İtalya'daki \"confino\"ya, Carlo Levi ile beraber iç sürgüne gönderildi.",
+    "Brancaleone Hapishanesi'nde geçirdiği bir yıldan esinlenerek Carcere (Hapis) adlı romanını yazdı.",
+    "Kalabriya'nın Brancaleone köyünde geçirdiği bir yılın ardından Pavese, sol görüşlü yayıncı Giulio Einaudi için editör ve tercüman olarak çalıştığı Torino'ya döndü.",
+    "Dünya Savaşı sırasında Pavese orduya çağrıldı ancak astımı nedeniyle erken terhis aldı.",
+    "Torino'ya döndüğünde, Alman birlikleri sokakları işgal etmişti ve arkadaşlarının çoğu partizan olarak savaşmak için ayrılmıştı.",
+    "Pavese, Casale Monferrato yakınlarındaki Serralunga di Crea çevresindeki tepelere kaçtı.",
+    "O bölgede gerçekleşen silahlı mücadeleye katılmadı.",
+    "Savaştan sonra Pavese İtalyan Komünist Partisi'ne katıldı ve Antonio Gramsci'nin kurduğu gazete l'Unità'da çalıştı.",
+    "Eserlerinin büyük kısmını ise bu dönemde yayımladı.",
+    "1950'de Yalnız Kadınlar Arasında romanı ile İtalya'nın önemli edebiyat ödüllerinden Strega Ödülü'nü aldı.",
+    "Edebi kariyerinin doruğunda olmasına rağmen özel hayatı Amerikalı aktris Constance Dowling ile çalkantılıydı.",
+    "Sonu olmayan ilişkiler onu bunaltmıştı.",
+    "Bir eserine verilen ödülü aldıktan sonra Torino'daki otel odasında bütün özel kâğıtlarını yok edip, 21 adet uyku hapı alarak intihar etti.",
+    "İntiharından önceki gün, “Artık sabahı da kaplıyor acı.” diye kısa bir not düştükten sonra 27 Mayıs'ta günlüğüne şunları yazmıştır: \" 48-'49'daki mutluluğumun hesabı görüldü.",
+    "Bu soylu mutluluğun gerisinde şu vardı: Güçsüzlüğüm ve hiçbir şeye bağlanmayışım.",
+    "Şimdi, kendime göre, girdabın içine girdim; güçsüzlüğümü seyrediyor, onu iliklerimde hissediyorum, beni ezen siyasal sorumluluğu yüklenemiyorum.",
+    "Kendi eserine geri dönen ve bir çağın edebiyatında bir sembol işlevi gören bir anlam\" demiştir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Cesare_Pavese?oldid=38431848",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:39:31Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Cesare Pavese](https://tr.wikipedia.org/wiki/Cesare_Pavese?oldid=38431848) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Cesare Pavese",
+    "oldid": 38431848,
+    "revision_timestamp": "2026-11-02T20:51:08Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Cesare_Pavese?oldid=38431848",
+    "redirected_from": "Cesare Pavese",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Cesare Pavese",
+        "oldid": 38431848,
+        "permalink": "https://tr.wikipedia.org/wiki/Cesare_Pavese?oldid=38431848"
+      }
+    ],
+    "record_id": "cesare-pavese"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "record_id": "arnavutluk-demokratik-hukumeti",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "balikesir-hutbesi",
+      "title": "Balıkesir Hutbesi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "colonia-dignidad",
+      "title": "Colonia Dignidad",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "darulkurra",
+      "title": "Darülkurra",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "dogu-pakistan",
+      "title": "Doğu Pakistan",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "iki-savas-arasi-donem",
+      "title": "İki savaş arası dönem",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "labranda",
+      "title": "Labranda",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "molekuler-biyoloji-tarihcesi",
+      "title": "Moleküler biyoloji tarihçesi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

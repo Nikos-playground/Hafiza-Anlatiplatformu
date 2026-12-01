@@ -1,0 +1,50 @@
+{
+  "record_id": "adana-alparslan-turkes-bilim-ve-teknoloji-universitesi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "tobb-ekonomi-ve-teknoloji-universitesi",
+      "title": "TOBB Ekonomi ve Teknoloji Üniversitesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: kurulmuştur"
+    },
+    {
+      "id": "cumhuriyet-1923",
+      "title": "Türkiye Cumhuriyeti'nin ilanı",
+      "score": 0.99,
+      "reason": "Ortak kavram: kanun"
+    },
+    {
+      "id": "gebze-teknik-universitesi",
+      "title": "Gebze Teknik Üniversitesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: kurulmuştur"
+    },
+    {
+      "id": "izmir-ekonomi-universitesi",
+      "title": "İzmir Ekonomi Üniversitesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: kanun"
+    },
+    {
+      "id": "turkiye-cumhuriyeti-anayasasi",
+      "title": "Türkiye Cumhuriyeti Anayasası",
+      "score": 0.99,
+      "reason": "Ortak kavram: yana"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "istanbul-universitesi-felsefe-bolumu",
+      "title": "İstanbul Üniversitesi Felsefe Bölümü",
+      "score": 0.95,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "medeni-1926",
+      "title": "Medeni Kanun (1926)",
+      "score": 0.87,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

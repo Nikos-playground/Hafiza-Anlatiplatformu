@@ -1,0 +1,70 @@
+{
+  "id": "vinland-haritasi",
+  "type": "E5_Event",
+  "title": "Vinland Haritası",
+  "time_span": {
+    "begin": "1423",
+    "end": "1964"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "antropoloji",
+  "core_sentence": "Vinland Haritası, 15. yüzyıla ait olduğu iddia edilen ve özellikle Kuzey Amerika'daki Viking keşiflerinin gösterildiği Dünya haritası.",
+  "detail_sentences": [
+    "Vinland Haritası, 15. yüzyıla ait olduğu iddia edilen ve özellikle Kuzey Amerika'daki Viking keşiflerinin gösterildiği Dünya haritası.",
+    "Haritanın 20. yüzyılda hazırlanan sahte bir harita olduğuna dair şüpheler bulunmaktadır.",
+    "Harita Afrika, Asya ve Avrupa kıtalarının yanı sıra Grönland'ı ve Grönland'ın güneybatısında ve Atlantik Okyanusunda Vinland olarak isimlendirilen bir toprak parçasını da gösterir.",
+    "Haritada bu bölgenin Avrupalılarca 11. yüzyılda ziyaret edildiği iddia edilmektedir.",
+    "Harita, dünya kamuoyuna Yale Üniversitesi ve İngiliz Müzesi yetkilileri tarafından kaleme alınan bilimsel bir çalışmayla ilan edilse de Orta Çağ uzmanlarının haritanın fotoğraflarına ulaşma fırsatı olduktan sonra haritanın sahte olabileceğini dair şüpheler oluşmuş, haritanın mürekkebinde yapılan kimyasal analizlerde 20. yüzyıla ait bir yapay pigment bulunmuştur.",
+    "Ancak buna rağmen haritanın orijinal olduğu da iddia edilmektedir.",
+    "Vinland Haritası ilk olarak 1957 yılında gün ışığına çıktı.",
+    "Bu tarihte Londra'daki bir sahaf tarafından İngiltere Müzesine satılmaya çalışan Orta Çağ'dan kalma Hystoria Tartororum adlı kitabın arasında bulunuyordu.",
+    "Sahaf kitabı satamaz ve kitabı alan başka bir Amerikalı, eseri Yale Üniversitesi önerir.",
+    "Üniversite ise bir mezun öğrencisinden bu eseri almasını ister.",
+    "Öğrenci ise kitabı alacağını ve eğer sahte değilse üniversiteye bağışlayacağını söyleyerek alır.",
+    "Ancak içindeki haritanın önemini fark eden mezun öğrenci harita hakkında akademik bir eser yazılmadan haritanın kamuoyuna açıklanmamasını şart koşar.",
+    "Eserin yazılması için üç uzman seçilir.",
+    "Ancak çalışmanın bilimsel çevrelerden gizli yapılması eserin nesnelliğini etkileyecektir.",
+    "Kitap 1964 yılında tamamlandıktan sonra eser yayımlanır ve kitabın mülkiyeti üniversiteye geçer.",
+    "Akademik çevrelerde haritanın gerçekliğine dair ciddi kuşkular bulunduğu için Vinland Haritası Konferansı düzenlenecektir.",
+    "Akademik çevrelerde haritanın sahte olduğuna yönelik iddiaların bazı dayanakları aşağıda sıralanmıştır: En önemli konu Grönland'ın resmedilmesidir.",
+    "Haritada Grönland tamamıyla ada şeklinde ve gerçeğe çok yakın bir şekilde resmedilirken, adanın sömürge olarak bağlı bulunduğu Norveç oldukça hatalı şekilde resmedilmiştir.",
+    "Ayrıca Arktik Denizi Grönland'ın çevresinin çepeçevre dolaşılmasına o dönemde izin vermiş olabileceğine dair bir kanıt bulunmamaktadır.",
+    "O dönemde doğu kaynaklı haritalarda bile gösterilmeyen Honshu, Hokkaido ve Sakhalin Adaları haritada gösterilmiştir.",
+    "Haritadaki Latince yazı 17. yüzyıl kaynaklarına benzemektedir.",
+    "Özellikle kullanılan æ harfi dönemsel yazıda kullanılmamaktaydı.",
+    "El yazısı uzmanları haritanın üzerindeki yer isimleriyle açıklama yazılarının farklı el yazıları olduğunu göstermişlerdir.",
+    "Haritanın çizildiği parşömene yapılan karbon testinde 1423 ila 1445 yılları arasında imal edildiği belirlenmiştir.",
+    "Ancak haritada kullanılan mürekkepte yapılan çok sayıda incelemede mürekkepte 20. yüzyıla ait renk pigmentleri bulunmuştur.",
+    "Üzerindeki sahtecilik iddialarına rağmen harita 25 milyon dolara sigorta edilmiştir.",
+    "Haritaya dair farklı iddiaların ortada bulunmasına rağmen Yale Ünivesitesi yetkilileri iddialar hakkında görüş belirtmekten kaçınarak böylesi ilgi çekici bir belgeye sahip olmaktan dolayı gurur duyduklarını ve akademik çalışmaları ilgiyle izlediklerini belirtmişlerdir.",
+    "Haritanın gerçek olup olmamasından bağımsız olarak Grönland'ın Vikingler tarafından MS 970'li yıllardan itibaren 15. yüzyıl sonralarına kadar yerleşim yeri olarak kullanıldığı biliniyor.",
+    "Kuzey Amerika'da ise günümüz Kanada Newfoundland bölgesindeki L'Anse aux Meadows'da yapılan arkeolojik kazı çalışmalarında burada Vikinglerin yaşadığına dair kanıtlar bulunmuştur.",
+    "Bu yerleşim yeri bölgeye 1497 yılında gelen ilk Avrupalı olan John Cabot'dan yaklaşık 500 yıl öncedir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Vinland_Haritas%C4%B1?oldid=35624731",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:57:57Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Vinland Haritası](https://tr.wikipedia.org/wiki/Vinland_Haritas%C4%B1?oldid=35624731) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Vinland Haritası",
+    "oldid": 35624731,
+    "revision_timestamp": "2025-07-08T18:03:21Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Vinland_Haritas%C4%B1?oldid=35624731",
+    "redirected_from": "Vinland Haritası",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Vinland Haritası",
+        "oldid": 35624731,
+        "permalink": "https://tr.wikipedia.org/wiki/Vinland_Haritas%C4%B1?oldid=35624731"
+      }
+    ],
+    "record_id": "vinland-haritasi"
+  }
+}

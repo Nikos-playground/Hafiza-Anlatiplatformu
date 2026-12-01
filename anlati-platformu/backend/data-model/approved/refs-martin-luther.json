@@ -1,0 +1,50 @@
+{
+  "record_id": "martin-luther",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "reform-1517",
+      "title": "Protestan Reformu: Luther'in 95 tezi",
+      "score": 0.99,
+      "reason": "Ortak kavram: etkili"
+    },
+    {
+      "id": "kant-1781",
+      "title": "Kant'ın Eleştiri'si",
+      "score": 0.99,
+      "reason": "Ortak kavram: biri"
+    },
+    {
+      "id": "newton-1687",
+      "title": "Newton'un Principia'sı",
+      "score": 0.99,
+      "reason": "Ortak kavram: biri"
+    },
+    {
+      "id": "bilim-evrim-1859",
+      "title": "Evrim Kuramı: Darwin ve doğal seçilim",
+      "score": 0.99,
+      "reason": "Ortak kavram: yazar"
+    },
+    {
+      "id": "darwin-1859",
+      "title": "Darwin'in Türlerin Kökeni",
+      "score": 0.99,
+      "reason": "Ortak kavram: yazar"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "napolyon-1804",
+      "title": "Napolyon'un imparatorluğu",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "homeros-mo800",
+      "title": "Homeros ve epik şiir",
+      "score": 0.95,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

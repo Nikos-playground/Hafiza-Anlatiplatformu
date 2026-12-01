@@ -1,0 +1,54 @@
+{
+  "id": "cocuk-siirleri",
+  "type": "E5_Event",
+  "title": "Çocuk Şiirleri",
+  "time_span": {
+    "begin": "1909",
+    "end": "1911"
+  },
+  "actors": [],
+  "place": "Çin",
+  "discipline": "edebiyat",
+  "core_sentence": "Çocuk Şiirleri, İbrahim Alaettin Gövsa'in çocuklar için yazdığı şiirlerden oluşan 1911 yılında İstanbul’da yayımlanmış olan kitabı.",
+  "detail_sentences": [
+    "Çocuk Şiirleri, İbrahim Alaettin Gövsa'in çocuklar için yazdığı şiirlerden oluşan 1911 yılında İstanbul’da yayımlanmış olan kitabı.",
+    "Gövsa, İstanbul Kız Öğretmen Okulu Müdürü Mustafa Satı Bey’in, 1909’daki bir yazısında “çocuk şiirlerine ve şarkılarına muhtacız” diye yazması üzerine bu kitaptaki şiirleri kaleme alınmıştır.",
+    "Çocuk Şiirleri kitabındaki şiirlerde genellikle tam ve yarım kafiyenin kullanmış ve hece veznini tercih emiştir.",
+    "Eser, Türk çocuk edebiyatının ilk şiir kitabı kabul edilir. MEB 100 temel eser listesi (ilköğretim) listesinde yer almaktadır.",
+    "Gövsa, çocuk şiirlerinin vezinli ve kafiyeli olması ve onlara serbest yazılmış şiirlerin okutulmaması gerektiğine inanır.",
+    "Kitap, yayımlandığı zaman büyük ilgi görmüş, ilk baskısı kısa sürede tükenmiş ve ikinci baskısı yapılmıştır.",
+    "Eser, şair hayattayken biri Latin alfabesi ile olmak üzere 6 baskı yapmış ve ölümünden sonra da farklı yayınevleri tarafından basılmaya devam etmiştir.",
+    "Şiirler önce Allah sevgisi ve din duygusu, ardından vatan, tarih duygusu, anne sevgisi, iyilik-doğruluk-ahlak, tabiat ve hayvan sevgisi şeklinde bir tematik düzende yer alırlar.",
+    "Şair, şiirlerde çocuğa doğrudan öğüt vermektense, metnin içindeki mesajı algılamayı çocuğun zekâsına bırakmıştır",
+    "Ancak “Kelebek” şiirinde olduğu gibi, ahengi sağlamak adına aruz vezninin kullanıldığı şiirler de vardır. “Anne Sevgisi” gibi bazı şiirlerde ise anlatımı etkileyici kılabilmek için serbest şiirin imkânlarından yararlanmış ve diyalog tekniğini kullanmıştır.",
+    "Bazıları Fransızcadan çeviri olan şiirlerin tamamında sade bir dil kullanılmıştır.",
+    "Kitabın ilk sayfasında Tanzimat Edebiyatı’nın tanınmış şairi Abdülhak Hamid’in “Azizim Alâaddin Bey” diye başlayan yedi satırlık kısa bir mektubu yer alır.",
+    "Kitabın önsözünde anne-baba ve öğretmenlere şair, “Ağaç yaşken eğilir” atasözünü hatırlatır, çocukların taze dimağlarını işlemek, onlara millî-dinî-ahlâkî mesajlar vermek gerektiğini ve Batı'da bunun şiir ve şarkılar vasıtasıyla yapıldığını belirtir.",
+    "Kitap, 24 şiir ve 62 sayfadan oluşur.",
+    "Hamid, bu satırlarda İbrahim Alâaddin’i takdir ettiğini ifade eder."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/%C3%87ocuk_%C5%9Eiirleri?oldid=36476161",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Çocuk Şiirleri](https://tr.wikipedia.org/wiki/%C3%87ocuk_%C5%9Eiirleri?oldid=36476161) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Çocuk Şiirleri",
+    "oldid": 36476161,
+    "revision_timestamp": "2025-12-04T10:38:24Z",
+    "permalink": "https://tr.wikipedia.org/wiki/%C3%87ocuk_%C5%9Eiirleri?oldid=36476161",
+    "redirected_from": "Çocuk Şiirleri",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Çocuk Şiirleri",
+        "oldid": 36476161,
+        "permalink": "https://tr.wikipedia.org/wiki/%C3%87ocuk_%C5%9Eiirleri?oldid=36476161"
+      }
+    ]
+  }
+}

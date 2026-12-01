@@ -1,0 +1,64 @@
+{
+  "id": "baskiya-karsi-direnme-hakki",
+  "type": "E5_Event",
+  "title": "Baskıya karşı direnme hakkı",
+  "time_span": {
+    "begin": "1960",
+    "end": "1961"
+  },
+  "actors": [],
+  "place": "Türkiye",
+  "discipline": "sosyoloji",
+  "core_sentence": "Baskıya karşı direnme hakkı, anayasa ve yasalara aykırı davranışlarıyla hukuku dışlayarak ve hukuksuzluk yapmaya devam ederek baskıcı bir rejimle devleti yönetmeye çalışan iktidara karşı başkaldırma hakkıdır.",
+  "detail_sentences": [
+    "Baskıya karşı direnme hakkı, anayasa ve yasalara aykırı davranışlarıyla hukuku dışlayarak ve hukuksuzluk yapmaya devam ederek baskıcı bir rejimle devleti yönetmeye çalışan iktidara karşı başkaldırma hakkıdır.",
+    "Türkiye'de 1961 Anayasasında, “Anayasa ve hukuk dışı tutum ve davranışlarıyla meşruluğunu kaybetmiş bir iktidara karşı direnme hakkını kullanarak 27 Mayıs 1960 Devrimi’ni yapan Türk Milleti” ifadeleriyle direnme hakkı tanımlanmıştır.",
+    "Baskıya karşı direnme hakkının varlığı için aranan ilk unsur, hukukun var olmadığı bir siyasal yapının varlığıdır.",
+    "Bunun iki farklı şekilde olabileceği ileri sürülür.",
+    "İlk durumda, iktidar yönetimi meşru olmayan yollardan ele geçirmiş ve yönetimini sürdürmektedir.",
+    "İkinci durumda ise iktidar meşru yollardan yönetimi ele geçirmiş fakat sonradan hukukun dışına çıkmıştır.",
+    "Bu durumda oluşan baskı ve zulüm boyutuna ulaşan haksızlığa karşı direnme hakkını doğuracağı kabul edilmektedir.",
+    "Bu hakkın varlığı için aranan bir diğer unsur ise siyasal iktidarın yasalara uygunluğunu (meşruiyetini) yitirmesidir.",
+    "İktidar, o devletin toprakları içerisinde yaşayan kişilerce seçilmiş ve kanunlardan aldığı yetkilerle görev yapan bir organdır.",
+    "Bu organın meşruiyetini ne zaman yitireceği ise doktrinde tartışılan bir konudur.",
+    "Bu konuda görüş bildiren normativist pozitivistlere göre, meşru olan bir üst yasaya uygun olandır.",
+    "Sosyolojik doktrine göre ise meşru olan, yürürlükteki hukuk kurallarının sosyal düzenin kendi yasalarına uygun olmasıdır.",
+    "Nitekim hukuk kuralları bu yasalardan doğmaktadır.",
+    "Kuralların amacı, bireyin ve toplumun mutluluğudur.",
+    "Bu nedenle hukuk düzeninin meşruluğu özgürlüktür.",
+    "Özgürlüğü sağlayamayan hukuk düzenleri meşruiyetini yitirir.",
+    "Meşru bir haktan bahsedebilmek için gereken bir diğer unsur da hukuksuzluğun zulüm ve baskıya dönüşmesidir.",
+    "Her hukuksuzluk bu hakkın doğması için sebep sayılmaz.",
+    "Hukuksuzlukların ağırlığı ve sürekliliği bu hakkı belirler.",
+    "Buna göre, söz konusu hukuksuzluklara karşı etkili bir hukuki yol yok ise veyahut var olmakla birlikte etkili değil ise bu hakkın kullanılabilmesi gerekir.",
+    "Direnme hakkının kullanılma sebebinin hukukun üstünlüğü olması gerekir.",
+    "Buna göre bu hak meşru bir amaç için kullanılabilmelidir, o amaç da hukukun üstünlüğüdür.",
+    "İktidarın, devletin ve bireylerin uyduğu bir hukuk düzeninin varlığı gereklidir.",
+    "Yine bu hakkın başka bir çarenin olmadığı durumlarda, yani son çare olarak kullanılması da aranan bir diğer şarttır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Bask%C4%B1ya_kar%C5%9F%C4%B1_direnme_hakk%C4%B1?oldid=37078060",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:19:50Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Baskıya karşı direnme hakkı](https://tr.wikipedia.org/wiki/Bask%C4%B1ya_kar%C5%9F%C4%B1_direnme_hakk%C4%B1?oldid=37078060) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Baskıya karşı direnme hakkı",
+    "oldid": 37078060,
+    "revision_timestamp": "2026-04-29T01:36:29Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Bask%C4%B1ya_kar%C5%9F%C4%B1_direnme_hakk%C4%B1?oldid=37078060",
+    "redirected_from": "Baskıya karşı direnme hakkı",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Baskıya karşı direnme hakkı",
+        "oldid": 37078060,
+        "permalink": "https://tr.wikipedia.org/wiki/Bask%C4%B1ya_kar%C5%9F%C4%B1_direnme_hakk%C4%B1?oldid=37078060"
+      }
+    ],
+    "record_id": "baskiya-karsi-direnme-hakki"
+  }
+}

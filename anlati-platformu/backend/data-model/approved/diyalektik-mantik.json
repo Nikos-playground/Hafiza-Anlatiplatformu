@@ -1,0 +1,47 @@
+{
+  "id": "diyalektik-mantik",
+  "type": "E5_Event",
+  "title": "Diyalektik mantık",
+  "time_span": {
+    "begin": "2000",
+    "end": "2000"
+  },
+  "actors": [],
+  "place": "Çin",
+  "discipline": "mantik",
+  "core_sentence": "Birçok farklı anlamlarda değerlendirilen diyalektik kavramında türetilen mantık biçimi.",
+  "detail_sentences": [
+    "Birçok farklı anlamlarda değerlendirilen diyalektik kavramında türetilen mantık biçimi.",
+    "Bütün bu öğretilerde diyalektik mantık genel anlamda çelişki ve bağıntılılık kavramlarıyla işleyen bir mantık biçimi olarak meydana gelir. Formel mantığın temel kavram ve kategorileri bir tarafa atılmaz, aksine aynı kavram ve kategoriler çelişki ve bağıntılılık ilkeleri açısından yeniden mantıksal olarak içeriklendirilirler.",
+    "Diyalektik mantık, kavramsal ve mantıksal yöntem.",
+    "Daha sonra özellikle Hegel'de doruğuna ulaşacaktır bu diyalektik mantık.",
+    "İlk olarak Herakleitos diyalektik mantığı kullanmıştır.",
+    "Buna göre ilk olarak, bir kavramdan diğerine aradaki çelişkileri yok ederek ilerleme yöntemine verilen isim.",
+    "karşıtlıklar içinde ilerleyerek ve bu karşıtlıkları geçersizleştirerek sonuca varmaya çalışan mantıksal düşünme yolu.",
+    "Ardından da Marx'ın elinde materyalist bir içeriğe sahip kılınacaktır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Diyalektik_mant%C4%B1k?oldid=34475689",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Diyalektik mantık](https://tr.wikipedia.org/wiki/Diyalektik_mant%C4%B1k?oldid=34475689) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Diyalektik mantık",
+    "oldid": 34475689,
+    "revision_timestamp": "2024-12-12T14:17:35Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Diyalektik_mant%C4%B1k?oldid=34475689",
+    "redirected_from": "Diyalektik mantık",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Diyalektik mantık",
+        "oldid": 34475689,
+        "permalink": "https://tr.wikipedia.org/wiki/Diyalektik_mant%C4%B1k?oldid=34475689"
+      }
+    ]
+  }
+}

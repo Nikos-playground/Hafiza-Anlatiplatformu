@@ -1,0 +1,68 @@
+{
+  "id": "kategori-teorisi",
+  "type": "E5_Event",
+  "title": "Kategori teorisi",
+  "time_span": {
+    "begin": "2000",
+    "end": "2000"
+  },
+  "actors": [],
+  "place": "Dünya",
+  "discipline": "mantik",
+  "core_sentence": "Kategori teorisi ya da Ulam kuramı, matematiksel yapılar ve bunlar arasındaki ilişkilerle soyut olarak ilgilenen bir matematik kuramıdır.",
+  "detail_sentences": [
+    "Kategori teorisi ya da Ulam kuramı, matematiksel yapılar ve bunlar arasındaki ilişkilerle soyut olarak ilgilenen bir matematik kuramıdır.",
+    "Alexandre Stefanov'un serbest çevrimiçi matematik kaynakları listesinin Kategori Teorisi bölümü.",
+    "Kategori kuramı, öğelere (nesnelere) yoğunlaşan küme kuramının aksine, nesneler arası ilişkilere (morfizmlere) odaklanır.",
+    "Bir kategori birbirileriyle ilişkili matematiksel nesneler sınıfının (örneğin grupların) özünü yakalamaya çalışır.",
+    "Kategoriler, funktorlar ve doğal transformasyonlar Samuel Eilenberg ve Saunders MacLane tarafından 1945 yılında ortaya atılmıştır.",
+    "Başkalarının yanı sıra Ulam tarafından (ya da kendisine atfen), benzer düşüncelerin 1930'ların sonunda Polonya okulunda ortaya çıktığı iddia edilmiştir.",
+    "William Lawvere and Steve Schanuel: Conceptual Mathematics: A First Introduction to Categories, Cambridge University Press, Cambridge, 1997.",
+    "Geleneksel olarak yapıldığı gibi tekil nesneler (gruplar) üzerine yoğunlaşmak yerine, bu nesneler arasındaki yapı muhafaza edici gönderimler (yani morfizmler) üzerine yoğunlaşır.",
+    "Bu şekilde farklı kategorileri funktorlar aracılığıyla ilişkilendirmek mümkündür.",
+    "Funktorlar, bir kategorinin her nesnesini diğer kategorinin bir nesnesiyle ve bir kategorideki morfizmi diğerindeki bir morfizme ilişkilendiren fonksiyonların bir genelleştirmesidir.",
+    "Sıkça topolojik uzayın temel grubu gibi \"doğal yapılar\" funktorlar şeklinde ifade edilebilir.",
+    "Bunun ötesinde, bu tip yapılar \"doğal bir bağıntıya\" sahiptir ve bir funktoru diğerine ilişkilendirme yolu olan doğal transformasyon konseptine olanak tanır.",
+    "Başlangıçta bu nosyonlar, topolojide, özellikle cebirsel topolojide, geometrik ve sezgisel bir kavram olan homolojiden aksiyomatik bir yaklaşım olan homoloji teorisine geçişte önemli bir bölümdür.",
+    "Eilenberg/MacLane, kendi ifadelerine göre, bu kuramı geliştirirken doğal transformasyonları anlama çabasındaydılar.",
+    "Bunu yapabilmek için funktorlar tanımlamak, funktorları tanımlamak için ise kategoriler tanımlamak gerekiyordu.",
+    "Her biçim f bir kaynak nesne a ve hedef nesne b var. ifadesi, sözlü olarak ifadesi \"f a' dan b' ye bir biçimdir\". ifadesi - alternatif ifade olarak , veya - a dan bye tüm biçimlerin hom-sınıf ifadesidir.",
+    "Bir ikili işlem ∘, biçimlerin kompozisyonu denir, böylece a, b ve c herhangi üç nesne için, elimizde var.",
+    "Bazı yazarlar sadece kendi özdeş morfizmalarını tanımlayarak verilen tanımından sapabilir.",
+    "morfizmler boyunca ilişkiler ( gibi) değişmeli diyagramlar ile \"noktalar\" (köşeler) gösterimsel nesneler ve \"oklar\" gösterimsel biçimler sık sık kullanılarak gösterilmiştir.",
+    "Bir sınıf hom(C), böyle ögelere biçimler veya göndermeler veya oklar denir.",
+    "x için özdeş morfizm denir, böylece her morfizm için, elimizde var.",
+    "aksiyomlardan,buna burada her nesne için tam bir özdeş morfizm sağlanabilir.",
+    "monomorfizm (veya monik) eğer vurgusu tüm morfizmler için.",
+    "epimorfizm (veya epik) eğer vurgusu tüm morfizmler için.",
+    "otomorfizm eğer f hem bir endomorfizm ve hem de bir izomorfizmdir.",
+    "çekilme eğer fnin bir sağ tersi var, yani eğer burada bir morfizm ile varsa.",
+    "kesit eğer f in bir sol tersi var, yani eğer burada bir morfizm ile varsa.",
+    "Her çekilme bir epimorfizmdir ve her kesit bir monomorfizmdir.",
+    "Saunders Mac Lane: Categories for the Working Mathematician, 2nd edition."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Kategori_teorisi?oldid=34795602",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Kategori teorisi](https://tr.wikipedia.org/wiki/Kategori_teorisi?oldid=34795602) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Kategori teorisi",
+    "oldid": 34795602,
+    "revision_timestamp": "2025-02-13T21:28:53Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Kategori_teorisi?oldid=34795602",
+    "redirected_from": "Kategori teorisi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Kategori teorisi",
+        "oldid": 34795602,
+        "permalink": "https://tr.wikipedia.org/wiki/Kategori_teorisi?oldid=34795602"
+      }
+    ]
+  }
+}

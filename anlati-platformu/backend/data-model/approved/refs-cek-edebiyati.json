@@ -1,0 +1,25 @@
+{
+  "record_id": "cek-edebiyati",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "canzoniere",
+      "title": "Canzoniere",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "in-medias-res",
+      "title": "In medias res",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "secki",
+      "title": "Seçki",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

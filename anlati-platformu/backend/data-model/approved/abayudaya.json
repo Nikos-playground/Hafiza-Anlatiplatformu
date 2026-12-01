@@ -1,0 +1,55 @@
+{
+  "id": "abayudaya",
+  "type": "E5_Event",
+  "title": "Abayudaya",
+  "time_span": {
+    "begin": "1919",
+    "end": "1919"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "antropoloji",
+  "core_sentence": "Abayudaya (Luganda dilinde \" Yahuda Halkı\" anlamına gelir ) Uganda ve Kenya çevresinde yaşayan bir Yahudi topluluk.",
+  "detail_sentences": [
+    "Abayudaya (Luganda dilinde \" Yahuda Halkı\" anlamına gelir ) Uganda ve Kenya çevresinde yaşayan bir Yahudi topluluk.",
+    "Topluluğun kökeni, 1919 yılında, Baganda kabile lideri Semei Kakungulu'nun Yahudiliği benimsemesiyle başlamıştır.",
+    "Kakungulu, Hristiyanlığı benimsemişti, ancak daha sonra Eski Ahit'e olan ilgisi nedeniyle Yahudiliğe geçiş yapmıştır.",
+    "Kakungulu ve takipçileri, Yahudi geleneklerini öğrenmiş ve uygulamaya başlamış, bu da Abayudaya topluluğunun doğuşunu sağlamıştır.",
+    "Abayudaya topluluğunun kökeni, 1919 yılında, Semei Kakungulu adında bir Baganda kabile liderinin Yahudiliği benimsemesiyle başlar.",
+    "Kakungulu, önce Hristiyan olmuş, ancak daha sonra İncil'in Eski Ahit kısmına daha fazla ilgi duyarak Yahudiliği seçmiştir.",
+    "Kakungulu ve onunla birlikte Yahudiliğe geçen diğerleri, geleneksel Yahudi ibadet ve ritüellerini öğrenip uygulamaya başlamışlardır.",
+    "Topluluk, zamanla kendi sinagoglarını kurmuş ve Yahudi geleneklerini benimsemiştir.",
+    "Abayudaya halkı, geleneksel Yahudi ibadetlerini, dini bayramları ve ritüelleri takip eder.",
+    "Şabat (Cumartesi) günü ibadetleri, kashrut (Yahudi diyet yasaları) ve diğer dini uygulamalar Abayudaya topluluğunda sıkı bir şekilde yerine getirilir.",
+    "Topluluk, Eski Ahit'e büyük bir saygı gösterir ve ona göre yaşar.",
+    "Abayudaya topluluğu, zamanla hem yerel hem de uluslararası Yahudi topluluklarıyla temas kurmuştur.",
+    "İsrail ve Amerika Birleşik Devletleri gibi ülkelerdeki Yahudi topluluklarıyla ilişkileri güçlenmiştir.",
+    "Bu topluluk, Ugandalı hükûmet tarafından tanınmış ve bazı üyeleri İsrail'e göç etmiştir.",
+    "Günümüzde Abayudaya halkı yaklaşık 2.000 kişiden oluşur ve çoğunluğu hala Uganda'nın doğusunda yaşamaktadır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Abayudaya?oldid=38635731",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:45:39Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Abayudaya](https://tr.wikipedia.org/wiki/Abayudaya?oldid=38635731) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Abayudaya",
+    "oldid": 38635731,
+    "revision_timestamp": "2026-11-20T07:43:45Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Abayudaya?oldid=38635731",
+    "redirected_from": "Abayudaya",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Abayudaya",
+        "oldid": 38635731,
+        "permalink": "https://tr.wikipedia.org/wiki/Abayudaya?oldid=38635731"
+      }
+    ],
+    "record_id": "abayudaya"
+  }
+}

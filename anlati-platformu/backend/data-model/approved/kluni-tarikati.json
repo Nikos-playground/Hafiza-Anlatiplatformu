@@ -1,0 +1,60 @@
+{
+  "id": "kluni-tarikati",
+  "type": "E5_Event",
+  "title": "Kluni Tarikatı",
+  "time_span": {
+    "begin": "1157",
+    "end": "1157"
+  },
+  "actors": [],
+  "place": "Fransa",
+  "discipline": "din",
+  "core_sentence": "Kluni Tarikatı (Fransızca: Cluny), Fransa'nın Burgonya eyaletinin Kluni manastırında 910 yılında Auvergne Kontu Sofu Guillaume tarafından kurulan Hristiyan tarikatı.",
+  "detail_sentences": [
+    "Kluni Tarikatı (Fransızca: Cluny), Fransa'nın Burgonya eyaletinin Kluni manastırında 910 yılında Auvergne Kontu Sofu Guillaume tarafından kurulan Hristiyan tarikatı.",
+    "9. yüzyılın başında Avrupa'da ortaya çıkmaya başlayan feodalite, kilisenin etkisini görece olarak kırdı ve din görevlileri yerel yöneticilere muhtaç kaldı.",
+    "Kilise bunun karşılığında Kluni Tarikatı'nı kurarak örgütlendi.",
+    "910 ile 1157 arasında İspanya'dan Polonya'ya kadar 314 manastırdan oluşan bir ağ kurdular.",
+    "Tarikat, 10. yüzyılda İspanya türbelerine ziyaretler düzenlemeye başladı.",
+    "Bu güçlenme, tarikat bünyesinden papa çıkarmaya kadar gelişti.",
+    "Urbanus bir Kluni Tarikatı üyesiydi.",
+    "Hristiyanlığın kutsal topraklarını işgal ettiği gerekçesiyle Selçuklu Türkleri'ne lanet okudu.",
+    "II.Urbanus tüm Hristiyan alemini, kutsal toprakları (Kudüs, Antakya ve Urfa) geri kazanmak amacıyla birçok din adamının katılımıyla gerçekleşen Clermont Konseyi sonrası düzenlenecek olan bir haçlı seferi için bir araya gelmeye davet etti.",
+    "Haçlı seferlerine katılmanın tüm kefaretlerin ödenmesini sağlayacağını ve haçlıların bütün günahların affettireceğini bildirdi.",
+    "Birinci Haçlı Ordusu Kudüs'ü geri almayı başardıktan sonra, Kudüs yolunda fakir hacılar için hanlar inşa etti.",
+    "Asıl hizmetlerini ise Filistin'e gidemeyen fakir hacıları küçük gruplar halinde Filistin'e gitmelerine yardım etmeleriyle gerçekleştirdiler.",
+    "Tarikattaki rahipler krallar üzerinde nüfuz kurdular.",
+    "Kiliseye de etki ederek ortaya atmış oldukları reform fikrini din adamlarına kabul ettirdiler.",
+    "Tarikatın iknaları aracılığıyla 990 yılında Stavelot başrahibi; 997 yılında Verdun kontu Filistin'i ziyaret etti.",
+    "Normandiya dükleri ile Anjou kontları Kluni tarikatının sadık hamileri olmuşlardı.",
+    "İlk kilise devlet ayrımı Kluni reformuyla oluşmuştur.",
+    "Haçlı Seferleri döneminde Hristiyanların Müslümanlara karşı savaşılması yönünde çalışmalar yapmışlardır.",
+    "Kluni Manastırı, kilise içindeki ölümcül kıskançlıkların, kilise ile laik otoriteler arasındaki çatışmaların kurbanıydı.",
+    "Tarikata bağlı olanlar için hayatını vermek."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Kluni_Tarikat%C4%B1?oldid=37456402",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T21:04:33Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Kluni Tarikatı](https://tr.wikipedia.org/wiki/Kluni_Tarikat%C4%B1?oldid=37456402) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Kluni Tarikatı",
+    "oldid": 37456402,
+    "revision_timestamp": "2026-07-12T07:56:17Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Kluni_Tarikat%C4%B1?oldid=37456402",
+    "redirected_from": "Kluni Tarikatı",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Kluni Tarikatı",
+        "oldid": 37456402,
+        "permalink": "https://tr.wikipedia.org/wiki/Kluni_Tarikat%C4%B1?oldid=37456402"
+      }
+    ],
+    "record_id": "kluni-tarikati"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "record_id": "kurtuba-emirligi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "biruni",
+      "title": "Bîrûnî",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "deneler",
+      "title": "Deneler",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "homo",
+      "title": "Homo",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "iskoclar",
+      "title": "İskoçlar",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kan-kardes",
+      "title": "Kan kardeş",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kilisedag-kilisesi",
+      "title": "Kilisedağ Kilisesi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kolomb-oncesi-okyanus-otesi-temas",
+      "title": "Kolomb öncesi okyanus ötesi temas",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

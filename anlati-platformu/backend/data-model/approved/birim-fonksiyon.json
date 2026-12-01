@@ -1,0 +1,55 @@
+{
+  "id": "birim-fonksiyon",
+  "type": "E5_Event",
+  "title": "Birim fonksiyon",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "mantik",
+  "core_sentence": "Matematikte, birim fonksiyon (ayrıca birim bağıntı, birim gönderim veya birim transformasyon olarak da adlandırılır), argüman olarak kullanılan değeri değiştirmeden döndüren bir fonksiyondur.",
+  "detail_sentences": [
+    "Matematikte, birim fonksiyon (ayrıca birim bağıntı, birim gönderim veya birim transformasyon olarak da adlandırılır), argüman olarak kullanılan değeri değiştirmeden döndüren bir fonksiyondur.",
+    "Yani, f birim fonksiyon olduğunda, f 'nin uygulanabileceği tüm x değerleri için f(x)=x eşitliği sağlanır.",
+    "Formal olarak, eğer X bir küme ise, X üzerindeki birim fonksiyon f , tanım kümesi ve değer kümesi X olan ve aşağıdakini sağlayan bir fonksiyon olarak tanımlanır: Başka bir deyişle, değer kümesi X 'teki fonksiyon değeri f(x) , her zaman tanım kümesi X 'teki girdi elemanı x ile aynıdır.",
+    "X üzerindeki birim fonksiyon açıkça bir birebir fonksiyon ve aynı zamanda bir örten fonksiyondur (değer kümesi aynı zamanda görüntü kümesidir), dolayısıyla birebir örtendir.",
+    "X üzerindeki birim fonksiyon genellikle \\mathrm{id}_X ile gösterilir.",
+    "Fonksiyonların özel bir tür ikili bağıntı olarak tanımlandığı küme teorisinde, birim fonksiyon birim bağıntı veya X 'in köşegeni (diagonal) ile verilir.",
+    "Eğer f:X\\rightarrow Y herhangi bir fonksiyonsa, f\\circ\\mathrm{id}_X=f=\\mathrm{id}_Y\\circ f 'tir; burada \" \\circ \" fonksiyon bileşkesini gösterir.",
+    "Özellikle, \\mathrm{id}_X , X 'ten X 'e giden tüm fonksiyonların monoidinin (fonksiyon bileşkesi altında) etkisiz elemanıdır.",
+    "Bir monoidin etkisiz elemanı biricik olduğundan, M üzerindeki birim fonksiyon alternatif olarak bu etkisiz eleman şeklinde de tanımlanabilir.",
+    "Bu tanım, M 'nin endomorfizmalarının fonksiyon olmak zorunda olmadığı kategori teorisindeki birim morfizma kavramına genelleştirilir.",
+    "Birim fonksiyon, vektör uzaylarına uygulandığında bir doğrusal operatördür.",
+    "Pozitif tamsayılar üzerindeki birim fonksiyon, sayılar teorisinde ele alındığı üzere tamamen çarpımsal bir fonksiyondur (esasen 1 ile çarpma).",
+    "Bir metrik uzayda birim fonksiyon, trivial (tüm değişkenlerin sıfıra eşit olduğu çözüm) bir şekilde bir izometridir.",
+    "Herhangi bir simetrisi olmayan bir nesnenin simetri grubu, yalnızca bu izometriyi (simetri tipi \\mathrm{C}_1 ) içeren trivial gruptur.",
+    "Bir topolojik uzayda, birim fonksiyon her zaman süreklidir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Birim_fonksiyon?oldid=37005287",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T21:12:52Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Birim fonksiyon](https://tr.wikipedia.org/wiki/Birim_fonksiyon?oldid=37005287) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Birim fonksiyon",
+    "oldid": 37005287,
+    "revision_timestamp": "2026-04-05T04:19:22Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Birim_fonksiyon?oldid=37005287",
+    "redirected_from": "Birim fonksiyon",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Birim fonksiyon",
+        "oldid": 37005287,
+        "permalink": "https://tr.wikipedia.org/wiki/Birim_fonksiyon?oldid=37005287"
+      }
+    ],
+    "record_id": "birim-fonksiyon"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "id": "ernst-mayr",
+  "type": "E5_Event",
+  "title": "Ernst Mayr",
+  "time_span": {
+    "begin": "1904",
+    "end": "2005"
+  },
+  "actors": [],
+  "place": "Almanya",
+  "discipline": "bilim",
+  "core_sentence": "Ernst Walter Mayr (5 Temmuz 1904; Kempten, Almanya - 3 Şubat 2005; Bedford, Massachusetts, ABD), 20. yüzyılın önemli evrimsel biyologlarından biridir.",
+  "detail_sentences": [
+    "Ernst Walter Mayr (5 Temmuz 1904; Kempten, Almanya - 3 Şubat 2005; Bedford, Massachusetts, ABD), 20. yüzyılın önemli evrimsel biyologlarından biridir.",
+    "Ayrıca taksonomist, kâşif, ornitolojist, bilim tarihçisi, natüralist olarak da ünlüydü.",
+    "Çalışmaları Mendel genetiği ve Darwinci evrimden modern evrimsel senteze geçişi amaçlıyordu.",
+    "Mayr, 5 Temmuz 1904 tarihinde Kempten'de doğdu.",
+    "Helene Pusinelli Mayr ve avukat ve yargıç Otto Mayr'ın üç oğlundan ikincisidir.",
+    "Daha gençliğinde biyolojiye ilgi duyuyordu.",
+    "1923'te, Freiland'da Moritzburg çevresinde gözlediği kuşlar ile ilgili ilk bilimsel makalesini kaleme aldı.",
+    "Aynı yıl Ernst-Moritz-Arndt Greifswald Üniversitesi'nde tıp okumaya başladı ancak daha sonra dalını değiştirerek zooloji bölümüne geçti ve Berlin Zooloji Müzesi'nde çalıştı.",
+    "1926'da 21 yaşında zoolojide ornitolojik bir tezle doktorasını verdi.",
+    "Ernst Mayr, Gretel Simon ile Freiburg im Breisgau'da Mayıs 1935'te evlendi.",
+    "Bilimsel çalışmalarındaki destekleyicisi Erwin Stresemann, Mayr'ı 1928 ve 1930 yıllarında bir bilimsel araştırma gezisi için Yeni Gine ve Solomon Adaları'na gönderdi.",
+    "Burada kazandığı biyocoğrafya bilgileri onun daha sonraki teorik evrim görüşlerinin temelini oluşturdu.",
+    "1931'de, dünyanın en büyük bilim müzesi olan New York'taki Amerikan Doğa Tarih Müzesi'nde kuş uzmanı olarak çalışmak için Amerika Birleşik Devletleri'ne gitti.",
+    "Yaklaşık 20 yıl New York'ta kaldı ve 1950'de Amerikan vatandaşlığına geçti.",
+    "1953'te Harvard Üniversitesi'ne geçti, evrim teorisinin anlaşılması, saygınlık kazanması ve yayılması için çalıştı.1975'te emekli olduktan sonra, Harvard Üniversitesi, Karşılaştırmalı Zooloji Müzesi'nde ölümüne kadar çalışmalarına devam etti.",
+    "Ernst Mayr, Bedford, Massachusetts'te kısa süren bir hastalıktan sonra, 3 Şubat 2005'te öldü."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Ernst_Mayr?oldid=38209198",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:19:12Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Ernst Mayr](https://tr.wikipedia.org/wiki/Ernst_Mayr?oldid=38209198) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Ernst Mayr",
+    "oldid": 38209198,
+    "revision_timestamp": "2026-10-08T13:51:36Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Ernst_Mayr?oldid=38209198",
+    "redirected_from": "Ernst Mayr",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Ernst Mayr",
+        "oldid": 38209198,
+        "permalink": "https://tr.wikipedia.org/wiki/Ernst_Mayr?oldid=38209198"
+      }
+    ],
+    "record_id": "ernst-mayr"
+  }
+}

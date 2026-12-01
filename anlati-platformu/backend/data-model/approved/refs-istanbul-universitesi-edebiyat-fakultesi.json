@@ -1,0 +1,50 @@
+{
+  "record_id": "istanbul-universitesi-edebiyat-fakultesi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "nephan-saran",
+      "title": "Nephan Saran",
+      "score": 0.99,
+      "reason": "Ortak kavram: stanbul"
+    },
+    {
+      "id": "istanbul-universitesi-ridvan-celikel-arkeoloji-muzesi",
+      "title": "İstanbul Üniversitesi Rıdvan Çelikel Arkeoloji Müzesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: stanbul"
+    },
+    {
+      "id": "servicen-efendi",
+      "title": "Serviçen Efendi",
+      "score": 0.99,
+      "reason": "Ortak kavram: üniversitesi"
+    },
+    {
+      "id": "istanbul-saglik-ve-teknoloji-universitesi",
+      "title": "İstanbul Sağlık ve Teknoloji Üniversitesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: stanbul"
+    },
+    {
+      "id": "istanbul-universitesi-felsefe-bolumu",
+      "title": "İstanbul Üniversitesi Felsefe Bölümü",
+      "score": 0.99,
+      "reason": "Ortak kavram: stanbul"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "birlesmis-milletler",
+      "title": "Birleşmiş Milletler",
+      "score": 0.98,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "izmir-ekonomi-universitesi",
+      "title": "İzmir Ekonomi Üniversitesi",
+      "score": 0.89,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

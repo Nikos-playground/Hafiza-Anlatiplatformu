@@ -1,0 +1,60 @@
+{
+  "id": "john-bardeen",
+  "type": "E5_Event",
+  "title": "John Bardeen",
+  "time_span": {
+    "begin": "1908",
+    "end": "1991"
+  },
+  "actors": [],
+  "place": "Çin",
+  "discipline": "bilim",
+  "core_sentence": "30 Ocak 1991) Amerikalı bir fizikçi. Nobel Fizik Ödülü'nü iki kez alan tek kişidir: ilk olarak 1956'da transistörün icadı için William Shockley ve Walter Brattain ile; ve yine 1972'de Leon Lenon N.Cooper ve John Robert Schrieffer ile BCS teorisi olarak bilinen geleneksel süperiletkenliğin temel teorisi için çalışmalar yürütmüştür.",
+  "detail_sentences": [
+    "30 Ocak 1991) Amerikalı bir fizikçi. Nobel Fizik Ödülü'nü iki kez alan tek kişidir: ilk olarak 1956'da transistörün icadı için William Shockley ve Walter Brattain ile; ve yine 1972'de Leon Lenon N.Cooper ve John Robert Schrieffer ile BCS teorisi olarak bilinen geleneksel süperiletkenliğin temel teorisi için çalışmalar yürütmüştür.",
+    "1972 yılında Leon Neil Cooper ve John Robert Schrieffer ile birlikte BCS kuramını geliştirdi ve Nobel Fizik ödülünü 2.",
+    "1956 yılında transistörü William Shockley ve Walter Houser Brattain ile birlikte icat edip yarı iletken üzerindeki çalışmaları sayesinde Nobel Fizik ödülü kazanmıştır.",
+    "Madison Central yüksek okulundan 1923'te mezun oldu.",
+    "1938 yılında Minnesota Üniversitesinde ders vermeye başladı.",
+    "1943 yılında Manhattan Projesine katılması istendi, ancak kabul etmedi.",
+    "1991 yılında ABD'nin Boston şehrinde kalp krizinden öldü.",
+    "Wisconsin Üniversitesinde elektrik mühendisliği okudu. Matematik ve fizikle ilgili konular üzerine çalıştı.",
+    "Elektrik mühendisliği bölümününü bitirince Chicago'daki Western Electric Company'de çalışmaya başladı.",
+    "Nobel Fizik Ödülünü almasını sağlayan bu kuram süperiletkenliğin önemli bir parçasıdır. Süperiletkendeki elektron çiftlerinden sistemin kuantum mekaniksel dalga fonksiyonuna kadar her şey bu kuramdaydı.",
+    "Akım taşıyıcıları elektronların bağımsız değil çiftler halinde hareket etmesiydi.",
+    "Fizikteki ender olaylardan birini başarmalarıyla sistemin kuantum mekaniksel dalga fonksiyonu yazıldı.",
+    "İzotopetkisinin süperiletkende malzemelerin izotopları için farklı olması, kristal titreşimlerin payı olduğunu ispatlamak için önemli bir kanıttı ama izotoplar sadece kütleleri farklı atomlardı.",
+    "ABD'nin Wisconsin eyaletinin Madison şehrinde doğdu.",
+    "kez alarak bunu başaran ilk kişi oldu.",
+    "Bunun nedeni kristal titreşimi kuantumları alışverişi yani fonon alışverişiydi.",
+    "Bu çiftlere Cooper çifti adı verildi.",
+    "Kütle titreşim frekansını belirleyen bir değişkendi.",
+    "Elektronlar arası bir çekim gücü olabileceği gözlendi.",
+    "Diğer fikir simetrisinin kendiliğinden bozulabileceğiydi.",
+    "Simetrinin bozulma miktarı ise düzen parametresi ile gösteriliyordu."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/John_Bardeen?oldid=38593495",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - John Bardeen](https://tr.wikipedia.org/wiki/John_Bardeen?oldid=38593495) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "John Bardeen",
+    "oldid": 38593495,
+    "revision_timestamp": "2026-11-14T05:19:10Z",
+    "permalink": "https://tr.wikipedia.org/wiki/John_Bardeen?oldid=38593495",
+    "redirected_from": "John Bardeen",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "John Bardeen",
+        "oldid": 38593495,
+        "permalink": "https://tr.wikipedia.org/wiki/John_Bardeen?oldid=38593495"
+      }
+    ]
+  }
+}

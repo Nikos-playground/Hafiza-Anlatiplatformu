@@ -1,0 +1,52 @@
+{
+  "id": "ezra",
+  "type": "E5_Event",
+  "title": "Ezra",
+  "time_span": {
+    "begin": "MÖ 480",
+    "end": "1000"
+  },
+  "actors": [],
+  "place": "Babil",
+  "discipline": "din",
+  "core_sentence": "Ezra (; ; MÖ 480 – 440), Ezra Kitabı'nın yazıcısı olan Yahudi rahipti.",
+  "detail_sentences": [
+    "Ezra (; ; MÖ 480 – 440), Ezra Kitabı'nın yazıcısı olan Yahudi rahipti.",
+    "Greko-Latincede Ezra'ya Esdras () denir.",
+    "Tevrat'la ilgili bir tarafta, Tanrı bütün harf ve kelimeleriyle Musa'ya yazdırdığını söyleyen Ortodoks Yahudilik anlayışı, diğer tarafta Babil esareti dönüşü Ezra tarafından yeniden oluşturulan ve üzerinde bir takım düzeltmeler yapıldığını kabul eden rabbanî görüş yer almaktadır.",
+    "Kur'anda Kendisinden Üzeyr diye bahsedilen Ezra'nın Büyük Kiros'un desteğini alarak Babil dönüşü 2. tapınağı inşa ettirdiği ve Yahudiliğin yeniden yapılandırdığı kabul ediliyor.",
+    "Ancak bu desteğin boyutları ve Ezra'nın Yahudiliğe kattıkları tam olarak bilinmiyor.",
+    "Katkının boyutları konusunda farklı Yahudi mezhepleri farklı görüşler barındırıyor.",
+    "Buna göre Ezra Kendisine kadar yaklaşık 1000 yıl boyunca sözel olarak aktarılan Tevrat'ı yazıya geçiriyor, yeniden ve farklı alfabe veya dil kullanarak yazıyor, ilaveler yapıyor veya değiştiriyor.",
+    "Ezra Kitabı ve Tarihsellik / Fars belgeleri ile karşılaştırma.",
+    "Ezra kitabında, krallardan yetkililere veya yetkililerden krallara yazılmış olarak gösterilen yedi adet mektup ve fetvadan alıntılar yapılır.",
+    "Kimi uzmanlar bu belgelerin hepsinin doğru olduğunu, kimisi bunların hiçbirisinin otantik olmadığını ve bazıları da bu belgelerin sadece bir kısmının doğru olduğunu savunur.",
+    "Grabbe'e göre, belgeler altı adet teste tabi tutularak bu sorunun cevabı alınabilir: Farsça materyallerle kıyaslama, dilsel detaylar, içerik, Yahudi teolojisinin varlığı, yerel dinlere Perslerin tutumu ve Farsça yazı formülleri.",
+    "Testler sonucunda belgelerin Pers sonrası döneme ait olduğu ve muhtemelen taklit oldukları sonucuna varmıştır; fakat bazı belgelerde ki özellikler hakiki belgeleri andırmaktadır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Ezra?oldid=36999978",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:26:08Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Ezra](https://tr.wikipedia.org/wiki/Ezra?oldid=36999978) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Ezra",
+    "oldid": 36999978,
+    "revision_timestamp": "2026-04-03T18:15:31Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Ezra?oldid=36999978",
+    "redirected_from": "Ezra",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Ezra",
+        "oldid": 36999978,
+        "permalink": "https://tr.wikipedia.org/wiki/Ezra?oldid=36999978"
+      }
+    ],
+    "record_id": "ezra"
+  }
+}

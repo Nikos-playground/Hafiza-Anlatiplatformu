@@ -1,0 +1,60 @@
+{
+  "id": "brahmanizm",
+  "type": "E5_Event",
+  "title": "Brahmanizm",
+  "time_span": {
+    "begin": "MÖ 2000",
+    "end": "MÖ 600"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "din",
+  "core_sentence": "Brahmanizm, MÖ 2000 öncesi Brahmanların kurduğu bir din.",
+  "detail_sentences": [
+    "Brahmanizm, MÖ 2000 öncesi Brahmanların kurduğu bir din.",
+    "Brahmanizm'in kutsal metinleri Brahmanalar ve Upanişadlardır.",
+    "Upanişadlar, MÖ 600 ile 500 yılları arasında meydana getirilmişlerdir.",
+    "Atman ile Brahman'ın özdeş olduğunu, insandaki ve güneşteki ruhun bir ve aynı şey olduğunu ve Tanrı'nın görünen her şeyin ta kendisi olduğunu anlatır.",
+    "Brahmanizm'in ana tezleri bu terimlerden oluşur.",
+    "Kainatın temel özü olan Brahman ile insanların derin benlikleri olan Atman'ın özdeşliği; daha önceki davranışların semeresi olan Karman ve buna bağlı olarak ruh göçü ya da tekrar tekrar doğuş zinciri anlamına gelen Samsara gibi terimleri anlatır.",
+    "Animizm'den ölülerin sonradan yaşadıkları fikrini alıp muhafaza etmekle beraber, aynı varlık tarafından birbirini sonsuz şekilde takip eden hayatlar yaşanabileceğini kabul etmemektedir.",
+    "Günümüzdeki Brahmanizm anlayışına göre, bu durumun tersi, yaratıkların sayısındaki düzenin önceki yaşamlardaki insan ve hayvan hayatlarının muhteva ve düzenine bağlı olduğu anlatılmaktadır.",
+    "Her bir yaşamın, daha önceki bir yaşama göre olduğu zorunluluğu getirilmiştir ve buna \"Karman\" adı verilir.",
+    "Buna benzer görüşler Hinduizm'de de yer almaktadır.",
+    "Ruhun defalarca bedenlenişine olan inancın Hindistan'da ne derecede yaygın olduğunu, XI.",
+    "Aynı şekilde ruh göçü de Hint dininin nişanıdır.",
+    "Buna inanmayan o topluluktan değildir.\" sözleriyle aktarır.",
+    "Az veya çok iyi bir hayat sürmüş olunduğuna göre, ölümden sonra da az veya çok yüksek bir hayata kavuşulur.",
+    "Yani, yeni bir bedene giriş, daha önceki hâl ve gidişimize bağlı olan bir durumdur.",
+    "Böylece din düşüncesi, ahlakın da özü hâline gelmektedir; insanın yaptıklarının iyi veya kötü oluşunun mükâfatı veya cezası, sonradan daha iyi ya da daha kötü bir bedene giriş şeklinde ortaya çıkmaktadır.",
+    "Fakat yeniden doğmak \"dünyanın ıstırabına\" yeniden ortak olmak demektir.",
+    "Hayatın böyle ebediyen yeniden başlayışı, ıstırapların da ebediyen yeniden başlayışı demektir.",
+    "İnsan, Atman'la Brahman'ın tıpkılığına inandığı anda, arzu da sönecektir.",
+    "İşte bu, bilgi yoluyla erişilen kurtuluştur."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Brahmanizm?oldid=37367642",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:00:09Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Brahmanizm](https://tr.wikipedia.org/wiki/Brahmanizm?oldid=37367642) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Brahmanizm",
+    "oldid": 37367642,
+    "revision_timestamp": "2026-06-21T13:06:39Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Brahmanizm?oldid=37367642",
+    "redirected_from": "Brahmanizm",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Brahmanizm",
+        "oldid": 37367642,
+        "permalink": "https://tr.wikipedia.org/wiki/Brahmanizm?oldid=37367642"
+      }
+    ],
+    "record_id": "brahmanizm"
+  }
+}

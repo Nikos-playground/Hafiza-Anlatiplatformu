@@ -1,0 +1,50 @@
+{
+  "record_id": "issos-muharebesi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "iskender-mo333",
+      "title": "İskender'in İssos zaferi",
+      "score": 0.99,
+      "reason": "Ortak kavram: dan"
+    },
+    {
+      "id": "balkan-1912",
+      "title": "Balkan Savaşları",
+      "score": 0.99,
+      "reason": "Ortak kavram: dan"
+    },
+    {
+      "id": "issos",
+      "title": "İssos",
+      "score": 0.99,
+      "reason": "Ortak kavram: muharebesi"
+    },
+    {
+      "id": "reconquista",
+      "title": "Reconquista",
+      "score": 0.99,
+      "reason": "Ortak kavram: nda"
+    },
+    {
+      "id": "malazgirt-1071",
+      "title": "Malazgirt Savaşı",
+      "score": 0.99,
+      "reason": "Ortak kavram: muharebesi"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "aristoteles",
+      "title": "Aristoteles",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bedir-muharebesi",
+      "title": "Bedir Muharebesi",
+      "score": 0.95,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

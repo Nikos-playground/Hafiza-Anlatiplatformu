@@ -1,0 +1,52 @@
+{
+  "id": "ic-savas",
+  "type": "E5_Event",
+  "title": "İç savaş",
+  "time_span": {
+    "begin": "1861",
+    "end": "2024"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "sosyoloji",
+  "core_sentence": "İç savaş veya sivil savaş, bir ülkenin insanlarının çeşitli etnik veya dini gruplar altında organize olarak birbirleriyle yaptıkları silahlı çatışmalara verilen genel isimdir.",
+  "detail_sentences": [
+    "İç savaş veya sivil savaş, bir ülkenin insanlarının çeşitli etnik veya dini gruplar altında organize olarak birbirleriyle yaptıkları silahlı çatışmalara verilen genel isimdir.",
+    "Bu çatışmalar genelde ortak yönleri olmasına rağmen her ülkenin kendine has kültürel ve siyasi yapısı nedeniyle çoğunlukla öznel bir yapıya sahiptir.",
+    "İç savaş her ne kadar bir ülkenin içindeki grupların silahlı çatışması olarak tanımlansa da ülke içindeki her silahlı çatışma iç savaş değildir.",
+    "Örneğin devletin ayrılıkçı bir grupla ya da rejim karşıtı hareketlerle yapacağı çatışmalar iç savaş sayılmaz.",
+    "Ancak bazı ayrılıkçı hareketlerin ufak çaplı bir isyan olarak başlayıp ülkenin geneline yayılması ile çatışmanın bir iç savaşa dönüştüğü de olmuştur.",
+    "Bir çatışmanın \"iç savaş\" olarak kabul edilebilmesi için bu çatışmanın ülkenin genelinde etkili olması, ülkedeki mevcut devletin ya politik gruplar arasında parçalanması ya da ülkenin bir kısmında hakimiyetini yitirmesi gerekmektedir.",
+    "Örneğin İspanya İç Savaşı'nda İspanya Devleti, Cumhuriyetçiler ve Milliyetçiler arasında ikiye bölünmüşken Suriye İç Savaşı'nda Suriye Devleti bünyesinden bazı unsurların ayrılmasına rağmen ayakta kalmış ancak ülkenin bir kısmında da hakimiyetini kaybetmiştir.",
+    "İç savaşlar hemen her zaman iç savaşa giren ülkeye diğer ülkelerle yapılan savaşlardan daha fazla zarar vermiştir.",
+    "Bunun en önemli nedeni, ülkenin kendi yapısının kendi içinde giriştiği bir mücadelenin diğer ülkelerle giriştiği mücadelelere nazaran tedavisinin çok daha zor olmasıdır.",
+    "Tarihte iç savaşlar çoğu zaman ya rejim değişikliğiyle ya da bölünmeyle sonuçlanmıştır.",
+    "Dünya tarihinde çok sayıda ülkeler iç savaşlara sahne olmuşlardır.",
+    "Bunlardan bazıları: Amerikan İç Savaşı (1861-1865) Lübnan İç Savaşı (1975-1991) İspanya İç Savaşı (1936-1939) Suriye İç Savaşı (2011-2024)"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/%C4%B0%C3%A7_sava%C5%9F?oldid=37386380",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:24:33Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - İç savaş](https://tr.wikipedia.org/wiki/%C4%B0%C3%A7_sava%C5%9F?oldid=37386380) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "İç savaş",
+    "oldid": 37386380,
+    "revision_timestamp": "2026-06-24T20:49:25Z",
+    "permalink": "https://tr.wikipedia.org/wiki/%C4%B0%C3%A7_sava%C5%9F?oldid=37386380",
+    "redirected_from": "İç savaş",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "İç savaş",
+        "oldid": 37386380,
+        "permalink": "https://tr.wikipedia.org/wiki/%C4%B0%C3%A7_sava%C5%9F?oldid=37386380"
+      }
+    ],
+    "record_id": "ic-savas"
+  }
+}

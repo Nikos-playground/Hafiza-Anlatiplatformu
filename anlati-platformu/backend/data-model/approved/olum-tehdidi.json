@@ -1,0 +1,55 @@
+{
+  "id": "olum-tehdidi",
+  "type": "E5_Event",
+  "title": "Ölüm tehdidi",
+  "time_span": {
+    "begin": "1848",
+    "end": "1848"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "antropoloji",
+  "core_sentence": "Ölüm tehdidi, bir kişi veya bir grup insan tarafından başka bir kişiyi veya bir grup insanı öldürmek için genellikle isimsiz olarak yapılan bir tehdittir .",
+  "detail_sentences": [
+    "Ölüm tehdidi, bir kişi veya bir grup insan tarafından başka bir kişiyi veya bir grup insanı öldürmek için genellikle isimsiz olarak yapılan bir tehdittir .",
+    "Bu tehditler genellikle kurbanları davranışlarını manipüle etmek amacıyla sindirmek için tasarlanır; bu durumda ölüm tehdidi bir zorlama biçimi olabilir.",
+    "Örneğin, tanınmış bir kişiyi bir suç soruşturması veya savunuculuk kampanyası yürütmekten caydırmak için bir ölüm tehdidi kullanılabilir.",
+    "Çoğu yargı alanında, ölüm tehditleri ciddi bir suç türüdür.",
+    "Ölüm tehditleri genellikle zorlama yasalarının kapsamındadır.",
+    "Örneğin, Alaska'daki zorlama yasası şöyle diyor: Yöntemler.",
+    "Bir ölüm tehdidi, mektuplar, gazete yayınları, telefon görüşmeleri, internet blogları ve e-posta gibi çok çeşitli medya aracılığıyla iletilebilir.",
+    "Tehdit siyasi bir şahsa karşı yapılırsa vatana ihanet olarak da değerlendirilebilir.",
+    "Bir tehdit, insanların sıklıkla kullandığı bir konumu (örneğin bir bina) hedefliyorsa, bu bir terör tehdidi olabilir.",
+    "Bazen ölüm tehditleri, bir kişiyi veya bir grup insanı hedef alan daha geniş bir taciz kampanyasının parçasıdır (bkz. terörizm, toplu katliam ).",
+    "Monarşiler ve cumhuriyetler de dahil olmak üzere birçok hükûmette, siyasi özgürlüğün her düzeyinde, devlet başkanını veya hükümet başkanını (hükümdar, cumhurbaşkanı veya başbakan gibi) ölümle tehdit etmek suç olarak kabul edilir.",
+    "Bu tür tehditler için verilen cezalar değişiklik gösterir.",
+    "Amerika Birleşik Devletleri kanunları, herhangi bir devlet görevlisini tehdit edene beş yıla kadar hapis cezası öngörüyor.",
+    "Birleşik Krallık'ta, 1848 Vatana İhanet Suçu Yasası uyarınca, hükümdarı tahtından öldürmeye veya mahrum etmeye teşebbüs etmek yasa dışıdır; Bu suçun cezası ilk başta nakliye ile cezalandırılırken, daha sonra idam cezasına çevrildi ve şu anda cezası müebbet hapis .",
+    "Adli Suçlamalar Adli Dilbilim Enstitüsü"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/%C3%96l%C3%BCm_tehdidi?oldid=36655804",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:03:41Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Ölüm tehdidi](https://tr.wikipedia.org/wiki/%C3%96l%C3%BCm_tehdidi?oldid=36655804) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Ölüm tehdidi",
+    "oldid": 36655804,
+    "revision_timestamp": "2026-01-16T16:51:14Z",
+    "permalink": "https://tr.wikipedia.org/wiki/%C3%96l%C3%BCm_tehdidi?oldid=36655804",
+    "redirected_from": "Ölüm tehdidi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Ölüm tehdidi",
+        "oldid": 36655804,
+        "permalink": "https://tr.wikipedia.org/wiki/%C3%96l%C3%BCm_tehdidi?oldid=36655804"
+      }
+    ],
+    "record_id": "olum-tehdidi"
+  }
+}

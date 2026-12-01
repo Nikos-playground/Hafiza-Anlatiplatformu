@@ -1,0 +1,50 @@
+{
+  "record_id": "dunya",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "kutsal-roma-imparatorlugu",
+      "title": "Kutsal Roma İmparatorluğu",
+      "score": 0.99,
+      "reason": "Ortak kavram: bilinen"
+    },
+    {
+      "id": "astronomi",
+      "title": "Astronomi",
+      "score": 0.99,
+      "reason": "Ortak kavram: üzerinde"
+    },
+    {
+      "id": "gorelilik-teorisi",
+      "title": "Görelilik teorisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: üçüncü"
+    },
+    {
+      "id": "copernicus-1543",
+      "title": "Kopernik: heliosentrik model",
+      "score": 0.99,
+      "reason": "Ortak kavram: üzerinde"
+    },
+    {
+      "id": "herakleia-pontiki",
+      "title": "Herakleia Pontiki",
+      "score": 0.99,
+      "reason": "Ortak kavram: bilinen"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "holokost-1941",
+      "title": "Holokost",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "marx-in-yabancilasma-teorisi",
+      "title": "Marx'ın yabancılaşma teorisi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

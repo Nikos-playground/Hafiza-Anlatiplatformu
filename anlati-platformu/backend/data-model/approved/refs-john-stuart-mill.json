@@ -1,0 +1,50 @@
+{
+  "record_id": "john-stuart-mill",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "makroekonomi",
+      "title": "Makroekonomi",
+      "score": 0.99,
+      "reason": "Ortak kavram: ilgili"
+    },
+    {
+      "id": "john-locke",
+      "title": "John Locke",
+      "score": 0.99,
+      "reason": "Ortak kavram: den"
+    },
+    {
+      "id": "formal-bilim",
+      "title": "Formal bilim",
+      "score": 0.99,
+      "reason": "Ortak kavram: sosyal"
+    },
+    {
+      "id": "londra-ekonomi-okulu",
+      "title": "Londra Ekonomi Okulu",
+      "score": 0.99,
+      "reason": "Ortak kavram: alanında"
+    },
+    {
+      "id": "yapay-zeka",
+      "title": "Yapay zekâ",
+      "score": 0.99,
+      "reason": "Ortak kavram: alanına"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "kulturel-antropoloji",
+      "title": "Kültürel antropoloji",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ampirik-sosyoloji",
+      "title": "Ampirik sosyoloji",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

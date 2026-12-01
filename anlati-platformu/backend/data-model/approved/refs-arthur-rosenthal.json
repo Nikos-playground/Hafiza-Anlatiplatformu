@@ -1,0 +1,25 @@
+{
+  "record_id": "arthur-rosenthal",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "braess-paradoksu",
+      "title": "Braess paradoksu",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "georg-cantor",
+      "title": "Georg Cantor",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "salomon-bochner",
+      "title": "Salomon Bochner",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

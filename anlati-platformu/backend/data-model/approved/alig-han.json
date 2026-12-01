@@ -1,0 +1,71 @@
+{
+  "id": "alig-han",
+  "type": "E5_Event",
+  "title": "Alığ Han",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "edebiyat",
+  "core_sentence": "Alığ Han - Türk ve Altay mitolojisinde Körler Tanrısıdır.",
+  "detail_sentences": [
+    "Alığ Han - Türk ve Altay mitolojisinde Körler Tanrısıdır.",
+    "Alı Han (Alı Xan) veya Alu Han (Alu Xan) olarak da bilinir.",
+    "Köroğlu destanındaki Kör Ata motifinin arkaik varyasyonudur.",
+    "Kanatlı atlar yüzünden kör olmuştur.",
+    "Köroğlu'nun babası da bir at nedeniyle bulunduğu yörenin beyi tarafından kör edilmektedir.",
+    "Beye hediye edilen bu at kötü görünümü nedeniyle babanın gözlerine mal olur.",
+    "Fakat daha sonra bir ahırda güneş görmeden kırk gün bekleyince, sıra dışılığı ortaya çıkar.",
+    "Baba rüyasında oğlunun kordan (ateşten) doğacağını görür.",
+    "Köroğlu'na ozanlık yeteneğini, savaşçılığını ve atını veren de odur.",
+    "Bu pınar'ın suları kutsal ve gençlik (veya ölümsüzlük) vericidir.",
+    "Bu ölümsüzlük en azından mecazen geçerli olmuş ve Köroğlu adı hep yaşamıştır.",
+    "Bir görüşe göre, İslam sonrası Türk toplumunda Ali’nin önemli bir yer edinmesi bu ad benzerliğinin bir sonucudur.",
+    "İslam öncesi Türklerde zaten yaygın olarak kullanılan Alı/Alu şeklindeki bir isim mevcuttur.",
+    "Örneğin Alu Beşe (Ali Paşa) adlı ozan her iki isimle de tanınmaktadır.",
+    "Ali’nin yiğitliği, savaşçılığı, iki dilli kılıcı Türk kültüründe büyük ilgi çekmiştir.",
+    "Sokor/Sokur/Sohar/Hokar sözleri kör demektir ve masallarda bu adla başlayan varlıklara rastlanır.",
+    "Sümerlerde ise Alu adlı ölümcül bir varlık bulunur.",
+    "Yaşar Kemal’in İnce Memed adlı yapıtında yer alan ve dört kitabın sonunda da benzer cümlelerle yamacındaki çakırdikenliğin üç gün üç gece yanışı, yanan dikenlerden çığlığa benzer seslerin gelişi anlatılan dağın adı Ali Dağı’dır.",
+    "Bu olay şu cümleyle ifade edilmektedir kitapta: \"Bu ateşle birlikte de Alidağın doruğunda bir top ışık patlar.",
+    "Dağın başı üç gece ağarır, gündüz gibi olur.\" Anadolunun değişik bölgelerinde Ekiz (İkiz) Oluk veya çeşmenin çift olduğunu belirten pınarlar vardır.",
+    "Örneğin bir rivayette birbirine sarılarak donup ölen iki kardeşin (veya anne ile çocuğun) gözyaşlarından meydana geldiğine dair bir söylencesi vardır.",
+    "Bu, eski Türk inancına oldukça yakınlaşan Alevi inançlarında açık bir şekilde görülür.",
+    "Pelio'nun görüşüne göre, Türklerde İslamiyet'ten önce \"Alı\" adı vardır, daha sonra bu adı \"Ali\"ye çevirmişlerdir.",
+    "Azerbaycan aşk hikâyelerinin kahramanlanna Buta (Bade) veren, onları hak âşığına çeviren de çoğu zaman \"Ali\"dir.",
+    "Alev ve alınmış (gözleri alınmış) anlamları içerir.",
+    "Çünkü eskiden gözler ateşle dağlanarak kör edilirdi.",
+    "Gözün alazlanması da aynı anlama gelir.",
+    "Gerçekten de Köroğlu’nun babasının gözleri böyle kör edilmiştir.",
+    "Moğolcada Alı/Ali “kim?” demektir ve bilinmeyen tehlikeli varlıkları çağrıştırır.",
+    "Alı/Ala kökü Eski Moğol ve Altay dilleriyle Tunguz dillerinde bilmek, bilgili olmak anlamı taşır.Moğolcada Alı fiili bilmeyi anlatır.",
+    "İkiz Oluk Söylencesi Türk Mitoloji Sözlüğü, Pınar Karaca (Alı Kişi) Alu Beşe"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Al%C4%B1%C4%9F_Han?oldid=35612085",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:52:04Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Alığ Han](https://tr.wikipedia.org/wiki/Al%C4%B1%C4%9F_Han?oldid=35612085) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Alığ Han",
+    "oldid": 35612085,
+    "revision_timestamp": "2025-07-08T02:29:47Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Al%C4%B1%C4%9F_Han?oldid=35612085",
+    "redirected_from": "Alığ Han",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Alığ Han",
+        "oldid": 35612085,
+        "permalink": "https://tr.wikipedia.org/wiki/Al%C4%B1%C4%9F_Han?oldid=35612085"
+      }
+    ],
+    "record_id": "alig-han"
+  }
+}

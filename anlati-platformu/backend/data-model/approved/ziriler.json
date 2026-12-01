@@ -1,0 +1,59 @@
+{
+  "id": "ziriler",
+  "type": "E5_Event",
+  "title": "Zîrîler",
+  "time_span": {
+    "begin": "1015",
+    "end": "1090"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "tarih",
+  "core_sentence": "Ziriler, Endülüs Emevi Devleti'nden sonra İspanya'da hüküm sürmüş Berberi devleti.",
+  "detail_sentences": [
+    "Ziriler, Endülüs Emevi Devleti'nden sonra İspanya'da hüküm sürmüş Berberi devleti.",
+    "Ziriler Kuzey Afrika'da İslam devleti kuran hanedanlardan.",
+    "Ziriler, Mağrib'in iç kısmında oturan Senhace Berberi kabilelerindendir.",
+    "Haricilerden Ebu Yezid'e karşı 945'te Fatımiler'e askeri kuvvet yardımı yaptılar.",
+    "Bu yardım üzerine, Fatımi halifesi Muizz (953-975) zamanında, Zirilerden Yusuf Bulukkin bin Ziri'ye İfrikiye Valiliği verildi.",
+    "Bulukkin, Zendler ile mücadele etti.",
+    "Sebte'ye kadar bütün Magrib'i zaptetti.",
+    "Zirilerin hakimiyeti çok genişleyince, bu toprakları bir kişinin idare etmesi zorlaştı.",
+    "Yusuf Bulukkin'in torunu Nasıreddevle Badis (996-1016) zamanında, topraklarda idari taksimat yapıldı.",
+    "Batıdaki bölgeler ailenin Hammadi koluna geçti Anakol Zirilerin merkezi Kayravan olup, İfrikiye'ye hakimdiler.",
+    "Ziriler, 1041'de Bağdat'taki Abbasi halifeliğine sadakatını bildirdiler.",
+    "Hammadiler, Mısır Fatımilerine bağlı kaldılar.",
+    "Ziriler, Fatımilerden ayrılınca, saldırıya uğradı.",
+    "Fatımiler, Ziri topraklarına karşı saldırıya geçip, kuvvet gönderdi.",
+    "Ziriler Kayravan'ı boşaltarak sahildeki el-Mehdiye şehrine göç ettiler.",
+    "Hammadiler de, Bicaye Limanına çekildiler.",
+    "Zirilerin hakim oldukları topraklar 12. yüzyılda, önce Normanlar daha sonra da Muvahhidlerin eline geçti.",
+    "1015-1090 arasında Granada'da hüküm süren Zirî melikleri 1057'de Málaga'yı da ele geçirdiler.",
+    "1090 yılında Murabıtlar tarafından ortadan kaldırıldılar."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Z%C3%AEr%C3%AEler?oldid=37243793",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:34:58Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Zîrîler](https://tr.wikipedia.org/wiki/Z%C3%AEr%C3%AEler?oldid=37243793) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Zîrîler",
+    "oldid": 37243793,
+    "revision_timestamp": "2026-05-31T10:04:10Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Z%C3%AEr%C3%AEler?oldid=37243793",
+    "redirected_from": "Zîrîler",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Zîrîler",
+        "oldid": 37243793,
+        "permalink": "https://tr.wikipedia.org/wiki/Z%C3%AEr%C3%AEler?oldid=37243793"
+      }
+    ],
+    "record_id": "ziriler"
+  }
+}

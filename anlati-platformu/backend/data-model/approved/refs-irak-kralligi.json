@@ -1,0 +1,43 @@
+{
+  "record_id": "irak-kralligi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "berlin-antlasmasi-1878",
+      "title": "Berlin Antlaşması (1878)",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "dogu-rumeli-nin-posta-tarihi-ve-posta-pullari",
+      "title": "Doğu Rumeli'nin posta tarihi ve posta pulları",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "iskodra-kusatmasi",
+      "title": "İşkodra Kuşatması",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ismail-hakki-uzuncarsili",
+      "title": "İsmail Hakkı Uzunçarşılı",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "necdet-sakaoglu",
+      "title": "Necdet Sakaoğlu",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "sakir-kesebir",
+      "title": "Şakir Kesebir",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

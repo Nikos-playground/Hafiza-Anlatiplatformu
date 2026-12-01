@@ -1,0 +1,19 @@
+{
+  "record_id": "ystein-ore",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "manda-diplomasi",
+      "title": "Manda (diplomasi)",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "turing-makinesi",
+      "title": "Turing makinesi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

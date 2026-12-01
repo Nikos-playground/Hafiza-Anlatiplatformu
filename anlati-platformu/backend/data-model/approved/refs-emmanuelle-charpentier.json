@@ -1,0 +1,50 @@
+{
+  "record_id": "emmanuelle-charpentier",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "jennifer-doudna",
+      "title": "Jennifer Doudna",
+      "score": 0.99,
+      "reason": "Ortak kavram: üniversitesi"
+    },
+    {
+      "id": "henri-becquerel",
+      "title": "Henri Becquerel",
+      "score": 0.99,
+      "reason": "Ortak kavram: fransa"
+    },
+    {
+      "id": "marie-curie",
+      "title": "Marie Curie",
+      "score": 0.99,
+      "reason": "Ortak kavram: üniversitesi"
+    },
+    {
+      "id": "kaiser-wilhelm-antropoloji-enstitusu",
+      "title": "Kaiser Wilhelm Antropoloji Enstitüsü",
+      "score": 0.99,
+      "reason": "Ortak kavram: okudu"
+    },
+    {
+      "id": "erwin-schrodinger",
+      "title": "Erwin Schrödinger",
+      "score": 0.99,
+      "reason": "Ortak kavram: üniversitesi"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "hammurabi",
+      "title": "Hammurabi",
+      "score": 0.91,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "gazi-universitesi-fen-edebiyat-fakultesi",
+      "title": "Gazi Üniversitesi Fen Edebiyat Fakültesi",
+      "score": 0.86,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

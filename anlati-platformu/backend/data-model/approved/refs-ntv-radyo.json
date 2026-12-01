@@ -1,0 +1,50 @@
+{
+  "record_id": "ntv-radyo",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "apacik-radyo",
+      "title": "Apaçık Radyo",
+      "score": 0.99,
+      "reason": "Ortak kavram: kasım"
+    },
+    {
+      "id": "lastheneia",
+      "title": "Lastheneia",
+      "score": 0.87,
+      "reason": "Ortak kavram: veriyor"
+    },
+    {
+      "id": "giyilebilir-teknoloji",
+      "title": "Giyilebilir teknoloji",
+      "score": 0.7,
+      "reason": "Ortak kavram: internet"
+    },
+    {
+      "id": "ankara-universitesi-dil-ve-tarih-cografya-fakultesi",
+      "title": "Ankara Üniversitesi Dil ve Tarih-Coğrafya Fakültesi",
+      "score": 0.65,
+      "reason": "Ortak kavram: başlayan"
+    },
+    {
+      "id": "sputnik-krizi",
+      "title": "Sputnik Krizi",
+      "score": 0.63,
+      "reason": "Ortak kavram: kasım"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "herkese-bilim-teknoloji-dergi",
+      "title": "Herkese Bilim Teknoloji (dergi)",
+      "score": 0.57,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "internetin-tarihi",
+      "title": "İnternetin tarihi",
+      "score": 0.57,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

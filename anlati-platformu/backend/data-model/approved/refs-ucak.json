@@ -1,0 +1,50 @@
+{
+  "record_id": "ucak",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "wright-kardesler",
+      "title": "Wright Kardeşler",
+      "score": 0.99,
+      "reason": "Ortak kavram: uçağı"
+    },
+    {
+      "id": "bilim-ucak-1903",
+      "title": "Uçak: Wright Kardeşler",
+      "score": 0.99,
+      "reason": "Ortak kavram: uçağı"
+    },
+    {
+      "id": "dokuzeylul-2001",
+      "title": "11 Eylül saldırıları",
+      "score": 0.99,
+      "reason": "Ortak kavram: savaş"
+    },
+    {
+      "id": "tubitak-bilim-odulu",
+      "title": "TÜBİTAK Bilim Ödülü",
+      "score": 0.99,
+      "reason": "Ortak kavram: temel"
+    },
+    {
+      "id": "bilim-ucak-jet-1939",
+      "title": "Jet Motoru: Whittle",
+      "score": 0.99,
+      "reason": "Ortak kavram: hava"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "troya-mo1200",
+      "title": "Troya Savaşı: efsane ve arkeoloji",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "pulse-jet-motoru",
+      "title": "Pulse jet motoru",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

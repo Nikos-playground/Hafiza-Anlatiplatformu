@@ -1,0 +1,57 @@
+{
+  "id": "gertrude-stein",
+  "type": "E5_Event",
+  "title": "Gertrude Stein",
+  "time_span": {
+    "begin": "1874",
+    "end": "1946"
+  },
+  "actors": [],
+  "place": "Paris",
+  "discipline": "edebiyat",
+  "core_sentence": "Gertrude Stein (3 Şubat 1874 - 27 Temmuz 1946) modern edebiyatın öncülerinden olan Amerikalı yazardır.",
+  "detail_sentences": [
+    "Gertrude Stein (3 Şubat 1874 - 27 Temmuz 1946) modern edebiyatın öncülerinden olan Amerikalı yazardır.",
+    "Çocukluğunu Viyana ve Paris'te geçirdi.",
+    "Radcliffe Koleji'nde, felsefeci William James'den psikoloji eğitimi aldı.",
+    "1897'de mezun olduktan sonra, tıp eğitimi almak için, Maryland, Baltimore'daki Johns Hopkins Üniversitesi'ne devam etti.",
+    "Fakat kısa sürede, asıl ilgi alanının edebiyat olduğuna karar verdi.",
+    "Hayatının büyük kısmını Fransa'da geçirdi.",
+    "İki kişiyle evini paylaştı, bunlardan biri erkek kardeşi Leo Stein'la 1874-1914 arasında süren, diğeri ise 1907'den Stein'ın 1946'daki ölümüne kadar devam eden Alice B.",
+    "Stein, Paris'te rue de Fleurs 27 numaradaki evini önce Leo daha sonra Alice ile paylaştı.",
+    "Gertrude ve Alice'in lezbiyenlik ile karışık bir dostluğu olmuştur.",
+    "Hayatı süresince edebiyat ve sanat dünyasından avangard sanatçılarla ilişkileri oldu.",
+    "Picasso, Hemingway, Ezra Pound, Carl Van Vechten, Henri Matisse, Sherwood Anderson ve Francis Picabia gibi alanlarında kült olmuş isimler, eserlerini tamamladıktan sonra ilk Gertrude Stein'a danışırdı.",
+    "İlerici politikanın liberal reformlarından hoşlanmazdı.",
+    "Stein için Sanayi Devrimi, istikrarı bozan, değerleri düşüren ve kültürel gerilemeyi tetikleyen olumsuz bir toplumsal güç olarak hareketiydi.",
+    "İspanya İç Savaşı sırasında General Francisco Franco'yu desteklediğini duyurdu.",
+    "Nazi işgali altındaki Fransa'da yaşayan bir Yahudi olmasına karşın Stein, Vichy hükümeti başkanı Philippe Pétain ile işbirliği yaptı ve 75.000'den fazla Yahudiyi Nazi toplama kamplarına sürülmesine ön ayak oldu.",
+    "Bunların sadece yüzde 3'ü Holokost 'tan sağ kurtulabildi.",
+    "Three Lives (The Grafton Press, 1909) Tender buttons: objects, food, rooms (1914) The Making of Americans Four Saints in Three Acts The Autobiography of Alice B."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Gertrude_Stein?oldid=38634923",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:23:25Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Gertrude Stein](https://tr.wikipedia.org/wiki/Gertrude_Stein?oldid=38634923) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Gertrude Stein",
+    "oldid": 38634923,
+    "revision_timestamp": "2026-11-20T04:30:50Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Gertrude_Stein?oldid=38634923",
+    "redirected_from": "Gertrude Stein",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Gertrude Stein",
+        "oldid": 38634923,
+        "permalink": "https://tr.wikipedia.org/wiki/Gertrude_Stein?oldid=38634923"
+      }
+    ],
+    "record_id": "gertrude-stein"
+  }
+}

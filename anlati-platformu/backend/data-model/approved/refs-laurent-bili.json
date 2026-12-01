@@ -1,0 +1,49 @@
+{
+  "record_id": "laurent-bili",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "bilim-cocuk",
+      "title": "Bilim Çocuk",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bilim-kurgudaki-bilim-imkansizin-ardindaki-fizik",
+      "title": "Bilim Kurgudaki Bilim: İmkânsızın Ardındaki Fizik",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bilim-ve-teknik",
+      "title": "Bilim ve Teknik",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bilim-ve-utopya",
+      "title": "Bilim ve Ütopya",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "feza-gursey-bilim-merkezi",
+      "title": "Feza Gürsey Bilim Merkezi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "gebze-teknik-universitesi",
+      "title": "Gebze Teknik Üniversitesi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "izmir-yuksek-teknoloji-enstitusu",
+      "title": "İzmir Yüksek Teknoloji Enstitüsü",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

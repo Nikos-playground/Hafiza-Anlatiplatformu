@@ -1,0 +1,31 @@
+{
+  "record_id": "ataturk-1919",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "kurtulus-1919",
+      "title": "Kurtuluş Savaşı",
+      "score": 1.0
+    },
+    {
+      "id": "cumhuriyet-1923",
+      "title": "Türkiye Cumhuriyeti'nin ilanı",
+      "score": 0.7
+    },
+    {
+      "id": "mesrutiyet-1876",
+      "type": "E5_Event",
+      "title": "I. Meşrutiyet",
+      "score": 0.6,
+      "reason": "Anayasa ve cumhuriyet"
+    },
+    {
+      "id": "canakkale-1915",
+      "type": "E5_Event",
+      "title": "Çanakkale Savaşı",
+      "score": 0.6,
+      "reason": "Kurtuluş ve Çanakkale"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

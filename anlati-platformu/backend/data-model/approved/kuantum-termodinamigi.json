@@ -1,0 +1,53 @@
+{
+  "id": "kuantum-termodinamigi",
+  "type": "E5_Event",
+  "title": "Kuantum termodinamiği",
+  "time_span": {
+    "begin": "1905",
+    "end": "1905"
+  },
+  "actors": [],
+  "place": "Çin",
+  "discipline": "edebiyat",
+  "core_sentence": "Kuantum termodinamiği, iki bağımsız fiziksel teori olan termodinamik ve kuantum mekaniği arasındaki ilişkilerin incelenmesidir.",
+  "detail_sentences": [
+    "Kuantum termodinamiği, iki bağımsız fiziksel teori olan termodinamik ve kuantum mekaniği arasındaki ilişkilerin incelenmesidir.",
+    "Kuantum termodinamiği, kuantum mekaniğinden termodinamik yasaların ortaya çıkışını ele almaktadır.",
+    "Buna ek olarak, kuantum termodinamiği teorisinin tek başına bir kuantum sistemine uygulanabilir olması için bir arayış vardır.",
+    "Einstein'ın bu durumu ortaya koyduğu makale, kuantum teorisinin şafağıdır. Kuantum teorisi, Einstein'ın makalesinin yayımlanmasını takip eden birkaç on yıl içerisinde bağımsız bir dizi kuralla kabul gören bir teori hâline geldi.",
+    "Termodinamik dengede bulunmayan dinamik süreçleri ele alışında, istatistiksel kuantum mekaniğinden farklılık gösterir.",
+    "1905'te Albert Einstein, E= h \\nu formülünü elde ederek, termodinamik ve elektromanyetizma arasındaki tutarlılık gereksinimi dolayısıyla ışığın kuantumlanıyor olması gerektiği sonucuna vardı.",
+    "\"Quantum Thermodynamics: An introduction to the thermodynamics of quantum information\", (Morgan & Claypool Publishers, 2019).",
+    "Einstein'ın 1905 tarihli makalesinin İngilizce çevirisini okumak için \" Işığın Emisyonu ve Dönüşümüne Yönelik Sezgisel Bir Bakış Açısına Dair \" bölümüne gidin.",
+    "Bu iki bağımsız teori, ışık ve maddenin fiziksel olaylarını ele alır.",
+    "Deffner, Sebastian and Campbell, Steve.",
+    "Adesso (eds.) \"Thermodynamics in the Quantum Regime.",
+    "Emergence of thermodynamic behavior within composite quantum systems.",
+    "Petruccione, Francesco, and Heinz-Peter Breuer.",
+    "The theory of open quantum systems."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Kuantum_termodinami%C4%9Fi?oldid=28561450",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Kuantum termodinamiği](https://tr.wikipedia.org/wiki/Kuantum_termodinami%C4%9Fi?oldid=28561450) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Kuantum termodinamiği",
+    "oldid": 28561450,
+    "revision_timestamp": "2022-09-17T21:52:22Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Kuantum_termodinami%C4%9Fi?oldid=28561450",
+    "redirected_from": "Kuantum termodinamiği",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Kuantum termodinamiği",
+        "oldid": 28561450,
+        "permalink": "https://tr.wikipedia.org/wiki/Kuantum_termodinami%C4%9Fi?oldid=28561450"
+      }
+    ]
+  }
+}

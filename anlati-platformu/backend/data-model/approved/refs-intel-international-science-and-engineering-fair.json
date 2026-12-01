@@ -1,0 +1,19 @@
+{
+  "record_id": "intel-international-science-and-engineering-fair",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "kaynak-elestirisi",
+      "title": "Kaynak eleştirisi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "toksikoloji",
+      "title": "Toksikoloji",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

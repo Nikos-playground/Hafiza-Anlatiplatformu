@@ -1,0 +1,50 @@
+{
+  "record_id": "dogruluk-felsefe",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "perennial-felsefe",
+      "title": "Perennial felsefe",
+      "score": 0.99,
+      "reason": "Ortak kavram: felsefe"
+    },
+    {
+      "id": "felsefe-tarihi",
+      "title": "Felsefe tarihi",
+      "score": 0.99,
+      "reason": "Ortak kavram: felsefe"
+    },
+    {
+      "id": "tibbi-antropoloji",
+      "title": "Tıbbi antropoloji",
+      "score": 0.99,
+      "reason": "Ortak kavram: ele"
+    },
+    {
+      "id": "korkuluk-mantik-hatasi",
+      "title": "Korkuluk mantık hatası",
+      "score": 0.99,
+      "reason": "Ortak kavram: kullanılan"
+    },
+    {
+      "id": "modern-felsefe",
+      "title": "Modern felsefe",
+      "score": 0.99,
+      "reason": "Ortak kavram: felsefe"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "sosyal-bilimler",
+      "title": "Sosyal bilimler",
+      "score": 0.86,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "islam-hakimiyeti-altindaki-yahudilerin-tarihi",
+      "title": "İslam hâkimiyeti altındaki Yahudilerin tarihi",
+      "score": 0.83,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

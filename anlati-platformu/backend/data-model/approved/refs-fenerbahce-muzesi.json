@@ -1,0 +1,37 @@
+{
+  "record_id": "fenerbahce-muzesi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "ionya-devleti",
+      "title": "İonya Devleti",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "izmir-in-kurtulusu",
+      "title": "İzmir'in Kurtuluşu",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "mavri-mira",
+      "title": "Mavri Mira",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "mesrutiyet-1876",
+      "title": "I. Meşrutiyet",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "tophane-elciler-konferansi",
+      "title": "Tophane Elçiler Konferansı",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

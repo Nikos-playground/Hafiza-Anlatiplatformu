@@ -1,0 +1,50 @@
+{
+  "record_id": "aleksey-nikolayevic-tolstoy",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "vladimir-lenin",
+      "title": "Vladimir Lenin",
+      "score": 0.99,
+      "reason": "Ortak kavram: gerçek"
+    },
+    {
+      "id": "dostoyevski-1866",
+      "title": "Dostoyevski: Suç ve Ceza",
+      "score": 0.99,
+      "reason": "Ortak kavram: rus"
+    },
+    {
+      "id": "tolstoy-1869",
+      "title": "Tolstoy: Savaş ve Barış",
+      "score": 0.99,
+      "reason": "Ortak kavram: rus"
+    },
+    {
+      "id": "vladimir-solovyov-filozof",
+      "title": "Vladimir Solovyov (filozof)",
+      "score": 0.99,
+      "reason": "Ortak kavram: ocak"
+    },
+    {
+      "id": "aleksey-konstantinovic-tolstoy",
+      "title": "Aleksey Konstantinoviç Tolstoy",
+      "score": 0.98,
+      "reason": "Ortak kavram: tolstoy"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "kazan-tataristan",
+      "title": "Kazan, Tataristan",
+      "score": 0.86,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bilim-akademisi",
+      "title": "Bilim Akademisi",
+      "score": 0.71,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

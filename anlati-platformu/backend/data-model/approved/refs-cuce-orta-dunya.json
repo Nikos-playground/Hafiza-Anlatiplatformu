@@ -1,0 +1,50 @@
+{
+  "record_id": "cuce-orta-dunya",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "arda-tarihi",
+      "title": "Arda tarihi",
+      "score": 0.99,
+      "reason": "Ortak kavram: orta"
+    },
+    {
+      "id": "orta-dunya",
+      "title": "Orta Dünya",
+      "score": 0.99,
+      "reason": "Ortak kavram: orta"
+    },
+    {
+      "id": "mustafa-kemal-ataturk-3",
+      "title": "Mustafa Kemal Atatürk",
+      "score": 0.98,
+      "reason": "Ortak kavram: kelimesinin"
+    },
+    {
+      "id": "faidon-kitap",
+      "title": "Faidon (kitap)",
+      "score": 0.86,
+      "reason": "Ortak kavram: aldığı"
+    },
+    {
+      "id": "akiskanlar-mekanigi-tarihi",
+      "title": "Akışkanlar mekaniği tarihi",
+      "score": 0.84,
+      "reason": "Ortak kavram: tarihinin"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "harry-potter-ve-felsefe-tasi",
+      "title": "Harry Potter ve Felsefe Taşı",
+      "score": 0.79,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ramazan",
+      "title": "Ramazan",
+      "score": 0.68,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

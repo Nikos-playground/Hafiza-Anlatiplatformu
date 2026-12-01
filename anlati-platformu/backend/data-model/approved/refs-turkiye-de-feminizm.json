@@ -1,0 +1,49 @@
+{
+  "record_id": "turkiye-de-feminizm",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "abidin-dino",
+      "title": "Abidin Dino",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "mubeccel-kiray",
+      "title": "Mübeccel Kıray",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "osman-nebioglu",
+      "title": "Osman Nebioğlu",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "sovyetler-birligi",
+      "title": "Sovyetler Birliği",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "sovyetler-birligi-2",
+      "title": "Sovyetler Birliği",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "tessa-hofmann",
+      "title": "Tessa Hofmann",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "tip-sosyolojisi",
+      "title": "Tıp sosyolojisi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

@@ -1,0 +1,50 @@
+{
+  "record_id": "italya-da-1968-hareketi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "1968-kusagi-protestolari",
+      "title": "1968 kuşağı protestoları",
+      "score": 0.99,
+      "reason": "Ortak kavram: karşı"
+    },
+    {
+      "id": "islam-tarihi",
+      "title": "İslam tarihi",
+      "score": 0.99,
+      "reason": "Ortak kavram: konusunda"
+    },
+    {
+      "id": "1965-turkiye-genel-secimleri",
+      "title": "1965 Türkiye genel seçimleri",
+      "score": 0.99,
+      "reason": "Ortak kavram: sağ"
+    },
+    {
+      "id": "margaret-mead",
+      "title": "Margaret Mead",
+      "score": 0.97,
+      "reason": "Ortak kavram: karşı"
+    },
+    {
+      "id": "reform-1517",
+      "title": "Protestan Reformu: Luther'in 95 tezi",
+      "score": 0.94,
+      "reason": "Ortak kavram: karşı"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "islam-da-cocuk",
+      "title": "İslam'da çocuk",
+      "score": 0.93,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "modern-felsefe",
+      "title": "Modern felsefe",
+      "score": 0.88,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

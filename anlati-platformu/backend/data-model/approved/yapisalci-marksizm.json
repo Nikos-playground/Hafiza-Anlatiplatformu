@@ -1,0 +1,59 @@
+{
+  "id": "yapisalci-marksizm",
+  "type": "E5_Event",
+  "title": "Yapısalcı Marksizm",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "antropoloji",
+  "core_sentence": "Yapısalcı Marksizm, Marksizmin yapısalcılık felsefesi ışığında yeniden yorumlanması.",
+  "detail_sentences": [
+    "Yapısalcı Marksizm, Marksizmin yapısalcılık felsefesi ışığında yeniden yorumlanması.",
+    "Kuruluşu ve kuramsal şeklini almasında Louis Althusser öncü isimdir.",
+    "Nicos Poulantzas ve Ernst Bloch Yapısalcı Marksizmin diğer önemli isimleridir.",
+    "Althusser, kendi deyişiyle \"Marks'ı yeniden okuma\"ya girişir.",
+    "Yapısalcı Marksizm asıl olarak bu yeniden okumanın ürünüdür.",
+    "Althusser, yapısalcılık konusunda Fransa'daki genel felsefi eğilimden etkilenmiş bir düşünürdür ve Marksizmi bu eğilimle değerlendirilmeye yönelmiştir.",
+    "Ortodoks Marksizmin temel argümanlarını reddeder Yapısalcı Marksizm.",
+    "Althusser'in Marks okuması, bilginin niteliğinden ideolojinin tanımına, altyapı-üstyapı kategorilerinin niteliklerinden öznenin kökenlerine kadar temel Marksist kategorilerin anlaşılmasında farklılaşmakta kalmaz, Marksist öğretinin bütünsel olarak anlaşılmasında diğer Marksizmlerden ayrılır.",
+    "Poulontzas, yapısalcı sınıf analizlerini ve Bloch antropoloji eksenli Yapısalcı Marksizm anlayışlarını geliştirir.",
+    "Başka bir Marksist Bütünsellik anlayışı Georg Lukács'da görülür.",
+    "Bu anlayış, Yapısalcı Marksizmin tamamen karşıt konumunda sayılır.",
+    "Althusser'in başlıca hedefi, Ortodoks Marksizm ve özellikle de buna temellik eden Hegelcilik anlayışıdır.",
+    "Aynı şekilde Hümanizm de Yapısalcı Marksizm anlayışına uygun değildir ve yadsınır.",
+    "Althusser, Marksizmi, \"kuramsal bir anti-hümanizm\" olarak tanımlamaktadır.",
+    "Tarihin ve bilginin öznesiz ve ereksiz bir süreç olarak açıklanması, Yapısalcı Marksizmin temel kuramsal ilkesidir.",
+    "Bunlarla bağlantılı olarak Yapısalcı Marksizmin, özne kavramını ve bilinen özne teorilerini reddetmektedir denilebilir.",
+    "Hem bilgi sürecinde hem de tarihsel süreçte özne kavramı dışta bırakılır ve bu noktadaki tüm tartışmalar idealizme ait görülür.",
+    "Yapısalcılığa uygun olarak, Yapısalcı Marksizm, süreçleri ve olguları, onları var eden mevcut yapıdan hareketle açıklamaya yönelir.",
+    "Bilginin, tarihin, toplumun, kültürün açıklamasında yapısalcı dilbilimin kuramsal programını kendine özgü olarak izler."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Yap%C4%B1salc%C4%B1_Marksizm?oldid=30715056",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:15:06Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Yapısalcı Marksizm](https://tr.wikipedia.org/wiki/Yap%C4%B1salc%C4%B1_Marksizm?oldid=30715056) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Yapısalcı Marksizm",
+    "oldid": 30715056,
+    "revision_timestamp": "2023-12-11T16:02:08Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Yap%C4%B1salc%C4%B1_Marksizm?oldid=30715056",
+    "redirected_from": "Yapısalcı Marksizm",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Yapısalcı Marksizm",
+        "oldid": 30715056,
+        "permalink": "https://tr.wikipedia.org/wiki/Yap%C4%B1salc%C4%B1_Marksizm?oldid=30715056"
+      }
+    ],
+    "record_id": "yapisalci-marksizm"
+  }
+}

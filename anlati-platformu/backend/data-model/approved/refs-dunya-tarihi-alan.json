@@ -1,0 +1,50 @@
+{
+  "record_id": "dunya-tarihi-alan",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "biyolojik-antropoloji",
+      "title": "Biyolojik antropoloji",
+      "score": 0.99,
+      "reason": "Ortak kavram: insan"
+    },
+    {
+      "id": "erdal-oz-edebiyat-odulu",
+      "title": "Erdal Öz Edebiyat Ödülü",
+      "score": 0.99,
+      "reason": "Ortak kavram: tüm"
+    },
+    {
+      "id": "insan-biyolojisi",
+      "title": "İnsan biyolojisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: şekilde"
+    },
+    {
+      "id": "tarih",
+      "title": "Tarih",
+      "score": 0.99,
+      "reason": "Ortak kavram: şekilde"
+    },
+    {
+      "id": "perennial-felsefe",
+      "title": "Perennial felsefe",
+      "score": 0.99,
+      "reason": "Ortak kavram: tarihi"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "siyaset-bilimi",
+      "title": "Siyaset bilimi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "seriat",
+      "title": "Şeriat",
+      "score": 0.98,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

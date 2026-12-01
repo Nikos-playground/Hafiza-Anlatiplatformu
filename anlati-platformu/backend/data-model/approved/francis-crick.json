@@ -1,0 +1,55 @@
+{
+  "id": "francis-crick",
+  "type": "E5_Event",
+  "title": "Francis Crick",
+  "time_span": {
+    "begin": "1916",
+    "end": "2004"
+  },
+  "actors": [],
+  "place": "Dünya",
+  "discipline": "bilim",
+  "core_sentence": "Harry Crick ve Annie Elizebeth Crick'in oğlu Francis Crick, Northampton yakınlarında o zamanlar küçük bir İngiliz kasabası olan Weston Favell'de doğmuş ve büyümüştür.",
+  "detail_sentences": [
+    "Harry Crick ve Annie Elizebeth Crick'in oğlu Francis Crick, Northampton yakınlarında o zamanlar küçük bir İngiliz kasabası olan Weston Favell'de doğmuş ve büyümüştür.",
+    "Crick daha sonra Caius College'da doktorasını tamamlayarak, Cavendish Laboratuvarı'nda ve Cambridge'deki Tıbbi Araştırma Konseyi Moleküler Biyoloji Laboratuvarında çalışmaya başladı. Caius College, Churchill College ve University College London'dan onursal unvanlar aldı.",
+    "Crick doktora tezi için fizikçi Edward Neville da Costa Andrade'nin laboratuvarında, yüksek sıcaklıklarda suyun viskozite'ni ölçmeye çalıştı.",
+    "Crick, döneminde fizik dalında yapılan büyük ilerlemelerin, biyoloji dalında da mümkün olduğunu düşünüyordu.",
+    "Crick erken yaşta bilime ilgi göstermeye başlamıştı.",
+    "O sırada Cavendish Laboratuvarı 1915'te, henüz 25 yaşındayken Nobel Ödülü'ne layık görülen Sir Lawrence Bragg tarafından yönetiliyordu.",
+    "28 Temmuz 2004), İngiliz moleküler biyolog, fizikçi ve nörobilimci.",
+    "Kieckhefer Araştırma Profesörü olarak görev yaparak insan bilinci üzerine çalışmalar yapmıştır.",
+    "Çocukken ailesi tarafından kiliseye götürülmesine rağmen, 12 yaşında annesine artık kiliseye gitmek istemediğini ve dini inançlar yerine bilimsel araştırmaları tercih ettiğini söylemişti.",
+    "Northampton Gramer Okulu'nun ardından 14 yaşında burslu olarak Londra'daki Mill Hill Okulu'nu kazandı ve en yakın arkadaşı John Shilston ile beraber matematik, fizik ve kimya dersleri almaya başladı.",
+    "21 yaşında University College London'dan Fizik dalında Bachelor of Science unvanını alarak mezun oldu.",
+    "Bu geçiş sırasında yaşadığı güçlükler hakkında \"neredeyse yeniden doğmam gerekti\" demişti.",
+    "Honor Bridget Fell yönetiminde, Cambridge'in Strangeways Laboratuvarında neredeyse iki sene boyunca sitoplazma'nın fiziksel özellikleri üzerine çalıştı.",
+    "Kariyerinin geri kalan kısmında Salk Biyolojik Araştırmalar Enstitüsü'nde J.W.",
+    "Babası ve amcası burada bir bot ve ayakkabı fabrikası işletmekteydi.",
+    "Daha sonra Cavendish Laboratuvarında Max Perutz ve John Kendrew'e katıldı."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Francis_Crick?oldid=38387413",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Francis Crick](https://tr.wikipedia.org/wiki/Francis_Crick?oldid=38387413) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Francis Crick",
+    "oldid": 38387413,
+    "revision_timestamp": "2026-10-31T23:29:48Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Francis_Crick?oldid=38387413",
+    "redirected_from": "Francis Crick",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Francis Crick",
+        "oldid": 38387413,
+        "permalink": "https://tr.wikipedia.org/wiki/Francis_Crick?oldid=38387413"
+      }
+    ]
+  }
+}

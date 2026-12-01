@@ -1,0 +1,68 @@
+{
+  "id": "isvec-tarihi",
+  "type": "E5_Event",
+  "title": "İsveç tarihi",
+  "time_span": {
+    "begin": "MÖ 800",
+    "end": "1905"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "tarih",
+  "core_sentence": "İsveç tarihi, günümüzde İsveç Krallığı'nın sınırları içinde kalan bölgelerin tarih öncesi zamanlardan günümüze kadar süregelen tarihidir.",
+  "detail_sentences": [
+    "İsveç tarihi, günümüzde İsveç Krallığı'nın sınırları içinde kalan bölgelerin tarih öncesi zamanlardan günümüze kadar süregelen tarihidir.",
+    "İsveç'e ilk insan yerleşmeleri, eldeki belgelere göre MÖ 800 yıllarında İsveç'in güney ucunda görülmüştür.",
+    "İlk İsveçliler zamanla kuzeye doğru yayılmaya başlamışlardır.",
+    "Sonraları ticaret yapmak için Akdeniz'e açılmışlar, Romalılarla ticarî ilişkiler kurmuşlardır.",
+    "İsveç'in adı Svear kabilelerinden gelir.",
+    "Ülkenin başlangıç târihinde ülkenin güneyinde yerleşmiş olan Gotarlarla Svearlar arasında uzun süreli çatışmalar olmuştur.",
+    "Svearların Gotarları Brevalla'da yenmesiyle İsveç Krallığı kurulmuştur.",
+    "İsveç'e MS 4. yüzyıldan başlayarak bazı Cermen kabileleri göç etmişlerdir.",
+    "9. yüzyılda İsveç kralları Normanların Batı Avrupa'ya yaptıkları akınlara katıldılar.",
+    "Ama asıl gayeleri doğuda bir takım topraklar elde etmekti.",
+    "Doğuya yönelen İsveçliler Novgorod ve Kiev'i ele geçirerek, buralarda birer prenslik kurdular.",
+    "10. ve 11. yüzyıllarda Norveç ve Danimarka ile aralıklı çatışmalara girdiler.",
+    "11. yüzyılda Hristiyanlık İsveç'te resmi din olarak kabul edildi.",
+    "12. yüzyılda kral olan Kral ?, Finlandiya'yı topraklarına kattı.",
+    "13. yüzyılda ise, 4 İskandinav ülkesi (İsveç, Norveç, Danimarka ve Finlandiya) Kalmar Birliği adı ile bir tek otorite altında toplandılar (1397).",
+    "Kalmar Birliği yaklaşık 125 yıl sürdü.",
+    "Danimarka ile İsveç arasındaki zıtlaşmalar yoğunlaşınca, İsveç kralı Gustaf Vasa, Danimarkalıları İsveç'ten kovarak birliğe son verdi.",
+    "1523'te İsveç Kralı Gustaf Vasa, İsveç'in bağımsızlığını ilan etti.",
+    "1520'lerde başlayan Lutherci Reform hareketleri başarıya ulaşınca, 1529'da Roma ile ilişkileri kesildi.",
+    "Bunu takip eden 200 yıl içinde İsveç; Danimarka, Polonya ve Rusya'yla Baltık egemenliği için birçok savaşlar yapmıştır.",
+    "Gustaf Danimarka'yla barış imzalamış, Polonya Prusya'sını ele geçirmiş, Otuz Yıl Savaşları'na önemli katkıda bulunmuştur.",
+    "Vestfalya Antlaşması ile (1648) İsveç büyük bir devlet olmuştur. (bkz:İsveç İmparatorluğu) Baltık Denizindeki hâkimiyeti, Ruslara Poltava'da İsveç orduları yenilince son bulmuştur (1709).",
+    "Napolyon'un generallerinden Jean Buptiste Bernadotte 1818 yılında XIV.",
+    "Bugün İsveç'te hüküm süren kral ailesi bu soydandır.",
+    "Karl döneminde İsveç ile Norveç birleşmiş bu birleşme 1905 yılında barışcı bir biçimde son bulmuştur.",
+    "Dünya Savaşlarında tarafsız olarak kalmıştır.",
+    "İsveç, bugün Anayasal Monarşi ile idâre edilmektedir.",
+    "İsveç, 7 Mart 2024'te NATO'ya katılmıştır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/%C4%B0sve%C3%A7_tarihi?oldid=34773716",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:16:08Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - İsveç tarihi](https://tr.wikipedia.org/wiki/%C4%B0sve%C3%A7_tarihi?oldid=34773716) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "İsveç tarihi",
+    "oldid": 34773716,
+    "revision_timestamp": "2025-02-09T15:14:15Z",
+    "permalink": "https://tr.wikipedia.org/wiki/%C4%B0sve%C3%A7_tarihi?oldid=34773716",
+    "redirected_from": "İsveç tarihi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "İsveç tarihi",
+        "oldid": 34773716,
+        "permalink": "https://tr.wikipedia.org/wiki/%C4%B0sve%C3%A7_tarihi?oldid=34773716"
+      }
+    ],
+    "record_id": "isvec-tarihi"
+  }
+}

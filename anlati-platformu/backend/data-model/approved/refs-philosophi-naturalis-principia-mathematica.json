@@ -1,0 +1,50 @@
+{
+  "record_id": "philosophi-naturalis-principia-mathematica",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "newton-1687",
+      "title": "Newton'un Principia'sı",
+      "score": 0.99,
+      "reason": "Ortak kavram: evrensel"
+    },
+    {
+      "id": "dunya-descartes",
+      "title": "Dünya (Descartes)",
+      "score": 0.99,
+      "reason": "Ortak kavram: kitabı"
+    },
+    {
+      "id": "descartes-1637",
+      "title": "Descartes: 'Düşünüyorum, öyleyse varım'",
+      "score": 0.99,
+      "reason": "Ortak kavram: fransız"
+    },
+    {
+      "id": "fizik-tarihi",
+      "title": "Fizik tarihi",
+      "score": 0.99,
+      "reason": "Ortak kavram: her"
+    },
+    {
+      "id": "edmond-halley",
+      "title": "Edmond Halley",
+      "score": 0.99,
+      "reason": "Ortak kavram: tek"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "halley-1705",
+      "title": "Halley'in kuyruklu yıldız öngörüsü (1705)",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "civi-yazisi-hukuku",
+      "title": "Çivi yazısı hukuku",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

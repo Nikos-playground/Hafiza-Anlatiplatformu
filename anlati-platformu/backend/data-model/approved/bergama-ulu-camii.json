@@ -1,0 +1,58 @@
+{
+  "id": "bergama-ulu-camii",
+  "type": "E5_Event",
+  "title": "Bergama Ulu Camii",
+  "time_span": {
+    "begin": "1398",
+    "end": "1966"
+  },
+  "actors": [],
+  "place": "İzmir",
+  "discipline": "tarih",
+  "core_sentence": "Bergama Ulu Cami veya Yıldırım Camii, Sultan Yıldırım Bayezid tarafından 1399 tarihinde yaptırılmış, İzmir'in Bergama ilçesinde bulunan tarihî cami.",
+  "detail_sentences": [
+    "Bergama Ulu Cami veya Yıldırım Camii, Sultan Yıldırım Bayezid tarafından 1399 tarihinde yaptırılmış, İzmir'in Bergama ilçesinde bulunan tarihî cami.",
+    "Bayezid tarafından 1399 tarihinde yaptırıldığı kitabesinden anlaşılan cami, 801 (Hicri) / 1398-1399 (Miladi) senesinde tamamlanmıştır.",
+    "Üç satırlık kitabesinde: \"Bu şerefli mescidi yüce sultanlar sultanı, Acem ve Arap ümerası (hükümdarlarının) emiri, mücahitler ve gaziler yardımcısı, Murad Han oğlu Bayezid Han — Allah mülkünü daim kılsın — 801 senesinde yaptırmıştır.\" yazmaktadır.",
+    "İzmir'de ayakta kalan tek selatin camisi yani sultanların banisi olarak yaptırdıkları cami olma özelliği taşır.",
+    "Konum olarak Pergamon'un bulunduğu tepenin güney yamacında Selinos Çayı'nın kıyısında ve Tekke boğazına giden yolun başlangıcındadır.",
+    "Yapımı sırasında, Roma dönemindeki yapı kalıntılarından getirilmiş antik taşlar kullanıldığı, kuzeydoğu köşesine konmuş dört metre uzunluğundaki büyük taş üstünde bulunan bir yılanın vazoya uzanmış Kantharos kabartmasından anlaşılmaktadır.",
+    "Osmanlı mimarisindeki çok birimli bazilika yapı tipin son örneklerinden birisidir.",
+    "Tek minareli olan bu selatin cami, haç kesitli bağımsız dört fil ayak ile eşit büyüklükteki dokuz birime ayrılmıştır.",
+    "Harim mihrap duvarına dik uzanan üç sahından oluşmaktadır.",
+    "Mihrap Selçuklu döneminden yoğun izler taşıyan mermer bezemeye sahiptir; plan bakımından Selçuklu dönemi eserlerinden olan Amasya'daki Burmalı Minare Camii ile benzerlikler taşır.",
+    "Orta sahın üç kubbe, yan sahınlar beşik tonoz ile örtülmüştür.",
+    "Ortadakinin 17 metre, diğer ikisinin 15,5 metre yüksekliği vardır.",
+    "Caminin minaresi ise batı cephesinde yer alır.",
+    "Sonraki yıllarda harap halde bulunan bu ibadethanenin halini Fransız gezgin Charles Texier 1832'de aktarmıştır.",
+    "1905 yılında, Bergama kaymakamı Kemal Bey'in çabalarıyla onarılmıştır ve kitabesi ile mihrabı temizlenmiştir ancak tekrar inşa edilen minaresi Kasım 1949'daki bir fırtınada saçak hizasından devrilmiştir.",
+    "Bu yıkımın üzerinde yapılan 1949/1950 tamiratında medrese odaları, müderris ve müftü dairesi inşa edilmiştir; avluya da bir taş şadırvan yaptırılmıştır ve bunun üzerindeki hat yazısı Bergamalı Şair Aşki Efendi'ye aittir.",
+    "Ayverdi, Osmanlı Mimarisinin İlk Devri, İstanbul, 1966.",
+    "Osman Bayatlı, \"Bergama Tarihinde Türk İslam Eserleri\", Bergama Belediyesi Kültür Yayınları Bozkurt Ersoy, \"Bergama Ulu Cami\", Arkeoloji Sanat Tarihi Dergisi, C.4, s.57-66."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Bergama_Ulu_Camii?oldid=36879864",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:22:55Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Bergama Ulu Camii](https://tr.wikipedia.org/wiki/Bergama_Ulu_Camii?oldid=36879864) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Bergama Ulu Camii",
+    "oldid": 36879864,
+    "revision_timestamp": "2026-03-08T00:18:35Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Bergama_Ulu_Camii?oldid=36879864",
+    "redirected_from": "Bergama Ulu Camii",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Bergama Ulu Camii",
+        "oldid": 36879864,
+        "permalink": "https://tr.wikipedia.org/wiki/Bergama_Ulu_Camii?oldid=36879864"
+      }
+    ],
+    "record_id": "bergama-ulu-camii"
+  }
+}

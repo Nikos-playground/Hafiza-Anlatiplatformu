@@ -1,0 +1,60 @@
+{
+  "id": "geomatik",
+  "type": "E5_Event",
+  "title": "Geomatik",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "bilim",
+  "core_sentence": "ISO/TC 211 standart serisinde geomatik; \"coğrafi verilerin ya da bilgilerin toplanması, dağıtımı, depolanması, analizi, işlenmesi ve sunumuyla ilgilenen disiplin\" olarak tanımlanmaktadır.",
+  "detail_sentences": [
+    "ISO/TC 211 standart serisinde geomatik; \"coğrafi verilerin ya da bilgilerin toplanması, dağıtımı, depolanması, analizi, işlenmesi ve sunumuyla ilgilenen disiplin\" olarak tanımlanmaktadır.",
+    "Mekânsal bilgilere odaklanan, hızla gelişen bir mühendislik disiplinidir.",
+    "Konum, mekânsal analiz ve görselleştirme için çok çeşitli verilerin entegrasyonunda kullanılan birincil faktördür.",
+    "Geomatik mühendisleri; kara, okyanuslar, doğal kaynaklar ve beşeri yapılar hakkında mekânsal bilgileri toplamak ve analiz etmek için sistemler tasarlar, geliştirir ve işletir.",
+    "Geomatik mühendisleri veya geomatik uzmanları, mühendislik prensiplerini mekansal bilgilere uygular ve ölçüm bilimlerini içeren ilişkisel veri yapılarını hayata geçirir; böylece geomatikten yararlanır ve mekansal bilgi mühendisleri olarak görev yaparlar.",
+    "Disiplin, coğrafya ve bilgisayar biliminin kesişme noktasında yer alırlar.",
+    "Geomatikçi, \"geo\" (yer) kavramını bilgi ve otomasyonla birleştirerek geomatik alanında faaliyet gösteren kişileri ifade eder.",
+    "Başka bir ifadeyle, hem harita veya coğrafi bilgi sistemi biçiminde mekansal modellerin oluşturulması, hem de bilgisayar ortamında oluşturulan çeşitli projelerin (örn. inşaat, imar ya da diğer mühendislik projeleri) (iç/dış) mekana ya da araziye yüksek metrik doğrulukla uygulanmasıdır.",
+    "Jeo: yer, dezi: ölçme anlamına gelen iki kelimenin birleşmesiyle oluşur.",
+    "Basit tanım olarak yer ölçmesi anlamına gelir.",
+    "Genel bir ifadeyle, zamana bağlı olarak yerin şeklini, büyüklüğünü ve yeryuvarının gravite (ağırlık) alanını belirlemekle uğraşan bilim dalıdır.",
+    "Yerin geometrik şeklinin belirlenmesi ve haritaya aktarılması matematiksel jeodezinin, gravite alanının belirlenmesi fiziksel jeodezinin konusudur.",
+    "Fotogrametri eski yunancadaki Photos+Grama+Metron (Işık+çizim+ölçme) kelimelerinden oluşan ve ışık ile çizerek ölçme anlamına gelen bir kelimedir.",
+    "Fotogrametri anabilim dalında hava fotogrametrisi ve yersel fotogrametri uygulamaları yapılmakta ve eğitimleri verilmektedir.",
+    "Fotogrametri anabilim dalı'nın araştırma ve eğitim konularından bazıları şunlardır: Fotogrametri Uzaktan algılama Görüntü işleme Lazer tarayıcılar (yersel ve havadan) Hava kameraları (klasik ve dijital) Sensör tabanlı mekansal veri üretimi Görüntü bazlı mekansal veri analizi Radar verilerinin işlenmesi ve analizi Mekansal nesne çıkartımı Ölçme tekniği.",
+    "Uygarlık ilerledikçe ve insanlar arasındaki ilişkiler arttıkça, mülkiyet kavramının önemi anlaşılmış ve insanlar sahip oldukları arazileri ölçme gereksinimi duymuşlardır.",
+    "Türkiye'de önceleri kadastro haritaların oluşturulmasında önemli bir rol oynayan ölçme tekniği, günümüzde tüm meslek disiplinlerinin gereksinimi olan bir dal haline gelmiştir.",
+    "Teknolojideki değişime paralel olarak sürekli gelişen uydu bazlı konum belirleme sistemleri (GPS) ve uygulamaları, yatay ve düşey jeodezik kontrol ağları tesisi, mühendislik yapılarının deformasyon ve deplasman ölçmeleri, yerkabuğu hareketlerinin izlenmesi, hidrografik ölçmeler, kara yolu, demiryolu, köprü, baraj, tünel projeleri ve uygulamaları, vb. Ölçme Tekniği Anabilim Dalının çalışma alanlarıdır.",
+    "Kartografya anabilim dalı, coğrafi/mekansal verilerin/bilgilerin modellenmesi, işlenmesi, analizi, sunumu, görselleştirilmesi, yönetimi ve harita tasarımı, üretimi ve kullanımı üzerine araştırma ve eğitim-öğretim faaliyetlerinde bulunmaktadır.",
+    "Kamu ölçmeleri anabilim dalı; ülke toprak politikası temelinde iyelik hakları, çevresel değerler ve toprak kullanım verilerine göre arazi yönetimi, kadastro, kentsel ve kırsal toprak düzenlemesi, taşınmaz değerlemesi ve finansmanı, kamulaştırma; kısacası mülkiyet haklarının düzenlenmesi ve biçimlendirilmesi konuları ile ilgilenmektedir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Geomatik?oldid=37187580",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:17:19Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Geomatik](https://tr.wikipedia.org/wiki/Geomatik?oldid=37187580) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Geomatik",
+    "oldid": 37187580,
+    "revision_timestamp": "2026-05-18T20:28:34Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Geomatik?oldid=37187580",
+    "redirected_from": "Geomatik",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Geomatik",
+        "oldid": 37187580,
+        "permalink": "https://tr.wikipedia.org/wiki/Geomatik?oldid=37187580"
+      }
+    ],
+    "record_id": "geomatik"
+  }
+}

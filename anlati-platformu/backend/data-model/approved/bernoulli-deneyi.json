@@ -1,0 +1,61 @@
+{
+  "id": "bernoulli-deneyi",
+  "type": "E5_Event",
+  "title": "Bernoulli deneyi",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "mantik",
+  "core_sentence": "Bernoulli deneyi, olasılık teorisi ve istatistik alanında önemli bir konsepttir.",
+  "detail_sentences": [
+    "Bernoulli deneyi, olasılık teorisi ve istatistik alanında önemli bir konsepttir.",
+    "Bu deney, iki sonuçlu bir olayın tekrarlanan denemelerini ifade eder.",
+    "Her denemede iki sonuçtan sadece biri gerçekleşir ve sonuçlar birbirinden bağımsızdır.",
+    "Bernoulli deneyi, İsviçreli matematikçi ve fizikçi olan Jacob Bernoulli tarafından 18. yüzyılda ortaya atılmıştır.",
+    "Bernoulli, bu deneyi sırasıyla başarı ve başarısızlık olarak adlandırdığı iki sonuçlu olayların tekrarlanması olarak tanımlamıştır.",
+    "Bernoulli ailesi, olasılık teorisi ve istatistik alanında önemli çalışmalara imza atmıştır ve bu deney onların temel katkılarından biridir.",
+    "Bernoulli deneyi, aşağıdaki özellikleri taşır: Her denemede sadece iki sonuç vardır: başarı ve başarısızlık.",
+    "Her deneme birbirinden bağımsızdır, yani bir denemenin sonucu diğer denemeleri etkilemez.",
+    "Başarı ve başarısızlık olasılıkları sabittir.",
+    "Başarı olasılığı p, başarısızlık olasılığı ise 1-p 'dir Olasılık Dağılımı.",
+    "Bernoulli deneyi için olasılık dağılımı Bernoulli dağılımı olarak adlandırılır.",
+    "Bu dağılım, başarı ve başarısızlık olasılıklarını kullanarak denemenin sonucunun olasılığını hesaplamamıza olanak tanır.",
+    "Bernoulli dağılımı aşağıdaki formülle ifade edilir: P(X=k) = p^k * (1-p)^(1-k) Burada X, denemenin sonucunu temsil eden rastgele değişken, k ise başarının gerçekleşme durumunu ifade eder.",
+    "Bernoulli deneyi, istatistik ve olasılık teorisinin birçok alanında kullanılır.",
+    "Bazı uygulama alanları şunlardır: Reklam kampanyalarının etkililiğinin değerlendirilmesi.",
+    "İlaç testlerindeki başarı oranlarının analizi.",
+    "Finansal piyasalarda yatırım kararlarının değerlendirilmesi.",
+    "Bu uygulama alanları, Bernoulli deneyinin temel prensiplerini kullanarak sonuçları analiz etmeyi ve kararlar vermeyi mümkün kılar.",
+    "Bernoulli deneyi, olasılık teorisi ve istatistik alanında önemli bir kavramdır.",
+    "İki sonuçlu denemelerin bağımsız olarak tekrarlanması üzerine kurulu olan bu deney, birçok uygulama alanında kullanılır.",
+    "Bernoulli deneyi ve Bernoulli dağılımı, olasılıkların hesaplanması ve sonuçların analiz edilmesi için temel bir araçtır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Bernoulli_deneyi?oldid=31268285",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T21:10:21Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Bernoulli deneyi](https://tr.wikipedia.org/wiki/Bernoulli_deneyi?oldid=31268285) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Bernoulli deneyi",
+    "oldid": 31268285,
+    "revision_timestamp": "2024-01-19T10:26:32Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Bernoulli_deneyi?oldid=31268285",
+    "redirected_from": "Bernoulli deneyi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Bernoulli deneyi",
+        "oldid": 31268285,
+        "permalink": "https://tr.wikipedia.org/wiki/Bernoulli_deneyi?oldid=31268285"
+      }
+    ],
+    "record_id": "bernoulli-deneyi"
+  }
+}

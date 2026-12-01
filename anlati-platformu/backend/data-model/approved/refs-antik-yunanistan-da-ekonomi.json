@@ -1,0 +1,50 @@
+{
+  "record_id": "antik-yunanistan-da-ekonomi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "islam-ve-yahudilik",
+      "title": "İslam ve Yahudilik",
+      "score": 0.95,
+      "reason": "Ortak kavram: antik"
+    },
+    {
+      "id": "yesil-ekonomi",
+      "title": "Yeşil ekonomi",
+      "score": 0.93,
+      "reason": "Ortak kavram: ancak"
+    },
+    {
+      "id": "keynesyen-ekonomi",
+      "title": "Keynesyen ekonomi",
+      "score": 0.89,
+      "reason": "Ortak kavram: adlı"
+    },
+    {
+      "id": "antik-cag-felsefesi",
+      "title": "Antik Çağ felsefesi",
+      "score": 0.86,
+      "reason": "Ortak kavram: antik"
+    },
+    {
+      "id": "sokratik-yontem",
+      "title": "Sokratik yöntem",
+      "score": 0.86,
+      "reason": "Ortak kavram: antik"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "perikles",
+      "title": "Perikles",
+      "score": 0.85,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "teknoloji-felsefesi",
+      "title": "Teknoloji felsefesi",
+      "score": 0.84,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

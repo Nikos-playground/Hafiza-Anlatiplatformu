@@ -1,0 +1,52 @@
+{
+  "id": "marston-morse",
+  "type": "E5_Event",
+  "title": "Marston Morse",
+  "time_span": {
+    "begin": "1892",
+    "end": "1977"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "mantik",
+  "core_sentence": "24 Mart 1892, Waterville, Maine - ö.",
+  "detail_sentences": [
+    "24 Mart 1892, Waterville, Maine - ö.",
+    "22 Haziran 1977, Princeton, New Jersey), en çok varyasyonlar hesabı üzerine yaptığı geniş çapta çalışmayla tanınan Amerikalı bir matematikçi; bu konu şu anda Morse teorisi olarak bilinen diferansiyel topoloji tekniğini tanıttı.",
+    "Mors teorisinin temel sonuçlarından biri olan Morse-Palais lemması, birçok uygulama içeren sonsuz bir ikili dizi olan Thue-Morse dizisi gibi onun adını almıştır.",
+    "1933'te matematiksel analiz alanındaki çalışmaları için Bôcher Anma Ödülü'ne layık görüldü.",
+    "Waterville, Maine'de Ella Phoebe Marston ve Howard Calvin Morse'un oğlu olarak 1892'de doğdu.",
+    "Lisans derecesini 1914'te yine Waterville'de olan Colby College'dan aldı.",
+    "1915'te hem yüksek lisansını hem de 1917'de doktora derecesini Harvard Üniversitesi'nden aldı.",
+    "1935'te Princeton'daki Institute for Advanced Study'de bir pozisyon kabul etmeden önce Harvard, Brown ve Cornell Üniversitelerinde ders verdi ve 1962'de emekli olana kadar burada kaldı.",
+    "Kariyerinin çoğunu, diferansiyel topolojinin bir dalı olan Mors teorisi olarak bilinen tek bir konu üzerinde geçirdi.",
+    "Mors teorisi, sicim teorisi gibi modern matematiksel fizikte çok önemli bir konudur.",
+    "Marston Morse, Morse-Sard teoremi ile ünlü olan Anthony Morse ile karıştırılmamalıdır.",
+    "Walter Leighton ile birlikte: Gustav A."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Marston_Morse?oldid=38320097",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T21:13:08Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Marston Morse](https://tr.wikipedia.org/wiki/Marston_Morse?oldid=38320097) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Marston Morse",
+    "oldid": 38320097,
+    "revision_timestamp": "2026-10-24T11:27:10Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Marston_Morse?oldid=38320097",
+    "redirected_from": "Marston Morse",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Marston Morse",
+        "oldid": 38320097,
+        "permalink": "https://tr.wikipedia.org/wiki/Marston_Morse?oldid=38320097"
+      }
+    ],
+    "record_id": "marston-morse"
+  }
+}

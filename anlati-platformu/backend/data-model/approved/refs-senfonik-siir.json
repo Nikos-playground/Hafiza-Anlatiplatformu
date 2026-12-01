@@ -1,0 +1,50 @@
+{
+  "record_id": "senfonik-siir",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "italyan-edebiyati",
+      "title": "İtalyan edebiyatı",
+      "score": 0.99,
+      "reason": "Ortak kavram: adlı"
+    },
+    {
+      "id": "siir",
+      "title": "Şiir",
+      "score": 0.99,
+      "reason": "Ortak kavram: temel"
+    },
+    {
+      "id": "turk-edebiyatinda-siir",
+      "title": "Türk edebiyatında şiir",
+      "score": 0.99,
+      "reason": "Ortak kavram: edilen"
+    },
+    {
+      "id": "bin-dokuz-yuz-seksen-dort",
+      "title": "Bin Dokuz Yüz Seksen Dört",
+      "score": 0.99,
+      "reason": "Ortak kavram: temel"
+    },
+    {
+      "id": "mevlana-celaleddin-i-rumi",
+      "title": "Mevlânâ Celâleddîn-i Rûmî",
+      "score": 0.99,
+      "reason": "Ortak kavram: adlı"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "kudus",
+      "title": "Kudüs",
+      "score": 0.95,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "islam-kulturu",
+      "title": "İslam kültürü",
+      "score": 0.94,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

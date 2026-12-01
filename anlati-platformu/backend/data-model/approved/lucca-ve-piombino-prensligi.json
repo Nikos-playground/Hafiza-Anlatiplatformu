@@ -1,0 +1,57 @@
+{
+  "id": "lucca-ve-piombino-prensligi",
+  "type": "E5_Event",
+  "title": "Lucca ve Piombino Prensliği",
+  "time_span": {
+    "begin": "1805",
+    "end": "1814"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "tarih",
+  "core_sentence": "Lucca ve Piombino Prensliği, Napolyon tarafından Temmuz 1805 yılında kurulan ve başına kız kardeşi Elisa Bonaparte'ı geçirdiği devlettir.",
+  "detail_sentences": [
+    "Lucca ve Piombino Prensliği, Napolyon tarafından Temmuz 1805 yılında kurulan ve başına kız kardeşi Elisa Bonaparte'ı geçirdiği devlettir.",
+    "Devlet İtalyan Yarımadasında (bugünkü İtalya) kurulmuştur.",
+    "Devletin kuruluş amacı Lucca Cumhuriyeti ile Piombino Prensliğini birleştirerek İtalya'da olmayan siyasal bütünlüğünü az da olsa sağlamaktır.",
+    "Beyliği'nin Anayasası 22 Haziran 1805 tarihinde Napolyon tarafından yazılmıştır.",
+    "Bu anayasa ile devleti yönlendirecek Danıştay kuruldu.",
+    "Bununla birlikte yasama organı Senatoya devredildi.",
+    "Her ne kadar para birimi resmiyete Fransız Frangıysa da yerel paralar basılıp onlar kullanılmıştır.",
+    "1814 yılında Avusturya İmparatorluk Ordusu İtalya yarımadasına girerek bu devlete son verdi.",
+    "Napolyon, 22 Haziran 1805'te devletin anayasasını bizzat kaleme aldı.",
+    "Bu anayasa ile devleti yönlendirecek bir Danıştay (Conseil d'État) kuruldu ve yasama yetkisi Senato'ya devredildi.",
+    "Prenslikte resmi para birimi Fransız Frangı olarak kabul edilmiş olsa da, yerel paraların basımı ve kullanımı da devam etti.",
+    "Elisa Bonaparte, yönetimi sırasında Paris'teki saray yaşamını taklit eden gösterişli bir saray hayatı kurdu; Lucca'da Fransız tarzı bir meydan olan Piazza Napoléone'yi inşa ettirdi ve beş farklı sarayda yaşadı.",
+    "1809 yılında Napolyon, Elisa'yı Toskana Büyük Düşesi ilan etti ve Lucca ile Piombino bölgesi de Toskana Büyük Dükalığı'na dahil edildi.",
+    "Bu tarihten sonra bölge, Fransız İmparatorluğu'na bağlı özel statülü bir toprak haline geldi.",
+    "Ancak Elisa, bu dönemde de bağımsız bir hükümdar gibi davranmaya çalıştı; Napolyon'un atadığı Fransız yetkililerle sık sık sorunlar yaşadı.",
+    "1814 yılında Avusturya İmparatorluk Ordusu'nun İtalya Yarımadası'na girmesiyle birlikte, Lucca ve Piombino Prensliği sona erdi ve bölge Fransız kontrolünden çıktı.",
+    "Viyana Kongresi sonrasında Lucca, ayrı bir devlet olarak yeniden kuruldu ve Piombino ise Toskana Büyük Dükalığı'na bağlandı."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Lucca_ve_Piombino_Prensli%C4%9Fi?oldid=36486987",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:26:34Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Lucca ve Piombino Prensliği](https://tr.wikipedia.org/wiki/Lucca_ve_Piombino_Prensli%C4%9Fi?oldid=36486987) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Lucca ve Piombino Prensliği",
+    "oldid": 36486987,
+    "revision_timestamp": "2025-12-06T18:08:10Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Lucca_ve_Piombino_Prensli%C4%9Fi?oldid=36486987",
+    "redirected_from": "Lucca ve Piombino Prensliği",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Lucca ve Piombino Prensliği",
+        "oldid": 36486987,
+        "permalink": "https://tr.wikipedia.org/wiki/Lucca_ve_Piombino_Prensli%C4%9Fi?oldid=36486987"
+      }
+    ],
+    "record_id": "lucca-ve-piombino-prensligi"
+  }
+}

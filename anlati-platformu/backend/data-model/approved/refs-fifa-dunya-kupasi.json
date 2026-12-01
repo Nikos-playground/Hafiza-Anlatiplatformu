@@ -1,0 +1,50 @@
+{
+  "record_id": "fifa-dunya-kupasi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "fifa-dunya-kupasi-tarihi",
+      "title": "FIFA Dünya Kupası tarihi",
+      "score": 0.99,
+      "reason": "Ortak kavram: kez"
+    },
+    {
+      "id": "2006-fifa-dunya-kupasi",
+      "title": "2006 FIFA Dünya Kupası",
+      "score": 0.99,
+      "reason": "Ortak kavram: spanya"
+    },
+    {
+      "id": "mogollar-in-harezmsahlar-i-istilasi",
+      "title": "Moğollar'ın Harezmşahlar'ı istilası",
+      "score": 0.99,
+      "reason": "Ortak kavram: etti"
+    },
+    {
+      "id": "cok-partili-sistem",
+      "title": "Çok partili sistem",
+      "score": 0.99,
+      "reason": "Ortak kavram: spanya"
+    },
+    {
+      "id": "kadin-haklari",
+      "title": "Kadın hakları",
+      "score": 0.99,
+      "reason": "Ortak kavram: nda"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "westphalia-1648",
+      "title": "Westphalia Barışı: modern devletler",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "sovyetler-birligi-ulusal-ekonomi-yuksek-sovyeti",
+      "title": "Sovyetler Birliği Ulusal Ekonomi Yüksek Sovyeti",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "tubitak-bilim-odulu",
+  "type": "E5_Event",
+  "title": "TÜBİTAK Bilim Ödülü",
+  "time_span": {
+    "begin": "1966",
+    "end": "2020"
+  },
+  "actors": [],
+  "place": "Türkiye",
+  "discipline": "bilim",
+  "core_sentence": "TÜBİTAK Bilim Ödülü, 1966'dan beri her yıl, Türkiye Bilimsel ve Teknolojik Araştırma Kurumu (TÜBİTAK) tarafından temel bilimler, mühendislik bilimleri, sağlık bilimleri ve sosyal bilimler dallarında uluslararası düzeyde üstün nitelikli çalışmalar gösteren Türk ya da çalışmalarını Türkiye'de yapan yabancı bilim insanlarına verilen ödüldür. Türkiye'de bilim dalında verilen en üst düzey…",
+  "detail_sentences": [
+    "TÜBİTAK Bilim Ödülü, 1966'dan beri her yıl, Türkiye Bilimsel ve Teknolojik Araştırma Kurumu (TÜBİTAK) tarafından temel bilimler, mühendislik bilimleri, sağlık bilimleri ve sosyal bilimler dallarında uluslararası düzeyde üstün nitelikli çalışmalar gösteren Türk ya da çalışmalarını Türkiye'de yapan yabancı bilim insanlarına verilen ödüldür. Türkiye'de bilim dalında verilen en üst düzey ödül olarak kabul edilir.",
+    "2019 yılında bir defaya mahsus olarak verilen ve TÜBİTAK Bilim Ödülü'nün eşdeğeri olan Prof. Dr. Fuat Sezgin Bilim Tarihi Ödülü de dahil olmak üzere 2020 itibarıyla toplam 180 kişiye verilmiştir.",
+    "Aday başvurularının değerlendirilmesi, tarafından seçilmiş tercihen TÜBİTAK Bilim Ödülü almış an az yedi kişilik bir komisyon tarafından yapılır.",
+    "Para ödülü ve araştırma desteğinin yanında verilen altın plaketin tasarımı 2012 yılında değiştirilerek üzerinde altın TÜBİTAK logosunun, altında ise ödül alan kişinin isminin ve ödül türünün geçtiği kanatlı tasarıma geçilmiştir.",
+    "TÜBİTAK Bilim Ödülü'nü Geçmiş Yıllarda Kazanan Kişilerin Tam Listesi",
+    "50 yılı aşkın tarihinde ilk ödül 1966 yılında kimya alanındaki çalışmaları nedeniyle Talat Erben ve Oktay Sinanoğlu'na verilirken 1975 yılında biyoloji alanındaki ödülü paylaşan Gönül Bara ve Semahat Geldiay ise ödülü alan ilk kadın bilim insanları olmuştur.",
+    "Ödül kazananları, geçmişte TÜBİTAK Ödüllerinden herhangi birini almış olanlar, Türkiye Bilimler Akademisi Konseyi, üniversitelerin senatoları, bilimsel ve teknolojik alanlarda faaliyet gösteren kurum ve kuruluşların en üst düzey karar alma organları, TÜBİTAK Ar-Ge ve Ar-Ge Kolaylık Birimleri Yönetim Kurulları ile TÜBİTAK Araştırma Grupları Yürütme Kurulları'nın kendi alanlarında göstereceği adaylar arasından seçilir.",
+    "Bu komisyon, yapılan başvuruları değerlendirdikten sonra sonuçları TÜBİTAK Yönetim Kurulu 'na bildirir.",
+    "TÜBİTAK Yönetim Kurulu 'nun yaptığı değerlendirmenin ardından ödüllerin kazananları belirlenir.",
+    "Kazananlara ilişkin duyurular TÜBİTAK'ın kuruluş yıldönümü olan 24 Temmuz tarihinde yapılır.",
+    "1967 yılında Cavid Erginsoy, Turan Onat, Bekir Dizioğlu'nun aldığı 10.000 TL'lik para ödülü; 2002 yılında 3.000.000.000 TL'ye, 2007 yılında 25.000 YTL'ye, 2012 yılında 50.000 TL'ye, 2018 yılında ise 75.000 TL'ye çıkarılmıştır.",
+    "2020 yılı itibarıyla para ödülü 75.000 TL, araştırma desteği ise 50.000 TL olarak belirlenmiştir.",
+    "Her bir ödül kazananı; ödül beratı, altın plaket, yıllara göre değişkenlik gösteren para ödülü ve araştırma desteğinin de sahibi olmaktadır.",
+    "Bir yıl içerisinde en fazla sekiz bilim insanına verilebilir.",
+    "2007 yılında ödül kapsamına alınıp 2008 yılında verilmeye başlanan sosyal bilimler alanındaki ödüllerden ise toplamda 7 adet verilmiştir.",
+    "2014 yılında ise plaketin altına kaide eklenmiştir.",
+    "Mühendislik bilimlerini 43 ödül ile sağlık bilimleri, 27 ödül ile fizik ve 23 ödül ile kimya takip etmektedir.",
+    "\"Türk Nobelleri\" olarak da adlandırılır.",
+    "Ödüller her yıl düzenlenen törenle sahiplerine verilir.",
+    "En fazla verildiği alan 49 ödül ile mühendislik bilimleri olmuştur."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/T%C3%9CB%C4%B0TAK_Bilim_%C3%96d%C3%BCl%C3%BC?oldid=38507700",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - TÜBİTAK Bilim Ödülü](https://tr.wikipedia.org/wiki/T%C3%9CB%C4%B0TAK_Bilim_%C3%96d%C3%BCl%C3%BC?oldid=38507700) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "TÜBİTAK Bilim Ödülü",
+    "oldid": 38507700,
+    "revision_timestamp": "2026-11-07T09:50:41Z",
+    "permalink": "https://tr.wikipedia.org/wiki/T%C3%9CB%C4%B0TAK_Bilim_%C3%96d%C3%BCl%C3%BC?oldid=38507700",
+    "redirected_from": "TÜBİTAK Bilim Ödülü",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "TÜBİTAK Bilim Ödülü",
+        "oldid": 38507700,
+        "permalink": "https://tr.wikipedia.org/wiki/T%C3%9CB%C4%B0TAK_Bilim_%C3%96d%C3%BCl%C3%BC?oldid=38507700"
+      }
+    ]
+  }
+}

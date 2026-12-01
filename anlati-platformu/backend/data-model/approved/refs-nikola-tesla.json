@@ -1,0 +1,50 @@
+{
+  "record_id": "nikola-tesla",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "bilim-radyo-1895",
+      "title": "Radyo: Marconi",
+      "score": 0.99,
+      "reason": "Ortak kavram: temmuz"
+    },
+    {
+      "id": "thomas-edison",
+      "title": "Thomas Edison",
+      "score": 0.99,
+      "reason": "Ortak kavram: yılları"
+    },
+    {
+      "id": "kafka-1915",
+      "title": "Kafka: Dönüşüm",
+      "score": 0.99,
+      "reason": "Ortak kavram: dünyaya"
+    },
+    {
+      "id": "bilim-genetik-1900",
+      "title": "Genetik: Mendel'in Kanunları",
+      "score": 0.99,
+      "reason": "Ortak kavram: yedi"
+    },
+    {
+      "id": "theodore-maiman",
+      "title": "Theodore Maiman",
+      "score": 0.99,
+      "reason": "Ortak kavram: etti"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "freud-1899",
+      "title": "Freud: Rüyaların Yorumu",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "meiji-imparator",
+      "title": "Meiji (imparator)",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

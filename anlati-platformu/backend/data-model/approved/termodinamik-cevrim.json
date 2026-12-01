@@ -1,0 +1,65 @@
+{
+  "id": "termodinamik-cevrim",
+  "type": "E5_Event",
+  "title": "Termodinamik çevrim",
+  "time_span": {
+    "begin": "2000",
+    "end": "2000"
+  },
+  "actors": [],
+  "place": "Çin",
+  "discipline": "edebiyat",
+  "core_sentence": "Termodinamik çevrim, bir veya daha çok hal değişimi (termodinamik süreç) gerçekleştiren, iş veya enerji üreterek veya enerjiyi transfer ederek ilk haline dönen bir çalışma akışkanı içeren çevrimlerdir.",
+  "detail_sentences": [
+    "Termodinamik çevrim, bir veya daha çok hal değişimi (termodinamik süreç) gerçekleştiren, iş veya enerji üreterek veya enerjiyi transfer ederek ilk haline dönen bir çalışma akışkanı içeren çevrimlerdir.",
+    "Kapalı bir çevrim esnasında, sistem başlangıçtaki termodinamik sıcaklık ve basınç durumuna döner.",
+    "Termodinamik sistemlerde ısı ve iş gibi tüm çevrim basamakları birbirlerinden bağımsızdır.",
+    "Yukarıda çevrim sonunda sistemin enerjisinde bir değişimi olmadığı ifade edilmiştir.",
+    "Basınç-Hacim (PV) ve Sıcaklık-Entropi diyagramlarında saat yönündeki çevrim güç çevrimine, saat yönünün tersine olan çevrim ise ısı pompası çevrimine işaret eder.",
+    "Örnek, 4 termodinamik süreç (proses) içeren ısı motoru çevriminden (net iş çıkışı) basınç-hacim mekanik iş çıkışı",
+    "Başlıca termodinamik çevrimler, güç çevrimleri ve ısı pompası çevrimleridir.",
+    "Günlük kullanılan ısı pompaları ve buzdolaplarında termodinamik ısı pompası çevrimleri kullanılır.",
+    "E in (E giriş ), sistemdeki ısı ve iş girişini, E out (E çıkış ), sistemdeki ısı ve iş çıkışını ifade etmektedir. Termodinamiğin birinci kanunu aynı zamanda, bir çevrimdeki net ısı girişinin, net iş çıkışına eşit olduğunu söyler.",
+    "Isı pompası çevrimlerinde ise mekanik iş girişi ile düşük sıcaklıktan yüksek sıcaklığa ısı transferi yapılır.",
+    "1→2: İzantropik Genişleme: Sabit entropi (s), basınç (P) düşüşü, hacim (v) artışı, sıcaklık (T) artışı",
+    "2→3: İzokorik Soğuma: Sabit Hacim(v), basınç (P) düşüşü, entropi düşüşü(S), Sıcaklık (T) düşüşü",
+    "3→4: İzantropik Sıkıştırma: Sabit entropi(s), basınç (P) düşüşü, hacim (v) düşüşü, sıcaklık (T) artışı",
+    "4→1: İzokorik Isınma: Sabit hacim (v), basınç (P) artışı, entropi (S) artışı, sıcaklık (T) artışı",
+    "Adyabatik: çalışma akışkanında ısı ve kütle kaybının veya kazancının olmadığı haldeki süreçtir.",
+    "Isı motorları dünyadaki elektrik gücünün önemli bir kısmını sağlarken, motorlu taşıtların çok büyük çoğunluğu da ısı motorlarıyla çalışır.",
+    "Güç çevrimler iki kategoride incelenebilir: gerçek çevrimler ve ideal çevrimler.",
+    "Güç çevrimleri kullandıkları ısı motoru tiplerine göre birbirlerinden ayrılırlar. İçten yanmalı motorlarda en sık rastlanan çevrimler: otto çevrimi; benzinli motor'da kullanır, Dizel çevrimi; dizel motor'da kullanılır. Dıştan yanmalı motorlarda ise Brayton çevrimi; türbin motoru kullanır, Rankine çevrimi; buhar türbini kullanır, Stirling çevrimi ve Ericsson çevrimleri; sıcak hava motoru kullanırlar.",
+    "(Isı için Q giriş pozitif, Q çıkış ise negatif kabul edilir.)",
+    "Güç çevrimlerinde ısı girişi ve mekanik iş çıkışı vardır.",
+    "\\text{(3)} \\qquad W_{net} = W_{1\\to 2} + W_{2\\to 3} + W_{3\\to 4} + W_{4\\to 1}",
+    "W_{1\\to 2} = \\int_{V_1}^{V_2} P \\, dV, \\, \\, \\text{negatif, sistem üzerinde yapılan iş}",
+    "W_{3\\to 4} = \\int_{V_3}^{V_4} P \\, dV, \\, \\, \\text{pozitif, sistem tarafından yapılan iş}",
+    "W_{2\\to 3} = \\int_{V_2}^{V_3} P \\, dV, \\, \\, \\text{ V2 = V3 is iş sıfırdır}",
+    "W_{4\\to 1} = \\int_{V_4}^{V_1} P \\, dV, \\, \\, \\text{ V4 = V1 ise iş sıfırdır}",
+    "\\text{(4)} \\qquad W_{net} = W_{1\\to 2} + W_{3\\to 4}"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Termodinamik_%C3%A7evrim?oldid=35799999",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Termodinamik çevrim](https://tr.wikipedia.org/wiki/Termodinamik_%C3%A7evrim?oldid=35799999) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Termodinamik çevrim",
+    "oldid": 35799999,
+    "revision_timestamp": "2025-08-09T09:49:00Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Termodinamik_%C3%A7evrim?oldid=35799999",
+    "redirected_from": "Termodinamik çevrim",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Termodinamik çevrim",
+        "oldid": 35799999,
+        "permalink": "https://tr.wikipedia.org/wiki/Termodinamik_%C3%A7evrim?oldid=35799999"
+      }
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "record_id": "yeniceri",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "islam-devleti-2",
+      "title": "İslam devleti",
+      "score": 0.99,
+      "reason": "Ortak kavram: edilir"
+    },
+    {
+      "id": "ikinci-veba-salgini",
+      "title": "İkinci veba salgını",
+      "score": 0.99,
+      "reason": "Ortak kavram: yılları"
+    },
+    {
+      "id": "buhara",
+      "title": "Buhara",
+      "score": 0.96,
+      "reason": "Ortak kavram: oğlu"
+    },
+    {
+      "id": "philosophi-naturalis-principia-mathematica",
+      "title": "Philosophiæ Naturalis Principia Mathematica",
+      "score": 0.93,
+      "reason": "Ortak kavram: ancak"
+    },
+    {
+      "id": "iii-ahmed",
+      "title": "III. Ahmed",
+      "score": 0.91,
+      "reason": "Ortak kavram: stanbul"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "mustafa-resid-pasa",
+      "title": "Mustafa Reşid Paşa",
+      "score": 0.9,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "husun-ve-siir",
+      "title": "Hüsün ve Şiir",
+      "score": 0.88,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

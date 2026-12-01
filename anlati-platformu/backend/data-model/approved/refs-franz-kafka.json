@@ -1,0 +1,50 @@
+{
+  "record_id": "franz-kafka",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "dava-kafka-romani",
+      "title": "Dava (Kafka romanı)",
+      "score": 0.99,
+      "reason": "Ortak kavram: ölümünden"
+    },
+    {
+      "id": "dostoyevski-1866",
+      "title": "Dostoyevski: Suç ve Ceza",
+      "score": 0.99,
+      "reason": "Ortak kavram: ölümünden"
+    },
+    {
+      "id": "kafka-1915",
+      "title": "Kafka: Dönüşüm",
+      "score": 0.99,
+      "reason": "Ortak kavram: fakat"
+    },
+    {
+      "id": "helenistik-felsefe",
+      "title": "Helenistik felsefe",
+      "score": 0.92,
+      "reason": "Ortak kavram: üzerinde"
+    },
+    {
+      "id": "franz-kafka-toplulugu",
+      "title": "Franz Kafka Topluluğu",
+      "score": 0.84,
+      "reason": "Ortak kavram: kafka"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "canakkale-1915",
+      "title": "Çanakkale Savaşı",
+      "score": 0.84,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "sam-bahari",
+      "title": "Şam Baharı",
+      "score": 0.78,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

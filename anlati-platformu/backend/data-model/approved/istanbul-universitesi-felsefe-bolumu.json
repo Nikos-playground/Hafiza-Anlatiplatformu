@@ -1,0 +1,66 @@
+{
+  "id": "istanbul-universitesi-felsefe-bolumu",
+  "type": "E5_Event",
+  "title": "İstanbul Üniversitesi Felsefe Bölümü",
+  "time_span": {
+    "begin": "1865",
+    "end": "2000"
+  },
+  "actors": [],
+  "place": "Osmanlı İmparatorluğu",
+  "discipline": "felsefe",
+  "core_sentence": "İstanbul Üniversitesi Felsefe Bölümü, İstanbul Üniversitesi Edebiyat Fakültesi bünyesinde, felsefe eğitimi veren bölümdür. Osmanlı Devleti'nde Batılı anlamda felsefe disiplininin kurulduğu, Türkiye'de ise bu isimle kurulan ilk bölümdür.",
+  "detail_sentences": [
+    "İstanbul Üniversitesi Felsefe Bölümü, İstanbul Üniversitesi Edebiyat Fakültesi bünyesinde, felsefe eğitimi veren bölümdür. Osmanlı Devleti'nde Batılı anlamda felsefe disiplininin kurulduğu, Türkiye'de ise bu isimle kurulan ilk bölümdür.",
+    "Cumhuriyetin kurulması ve 1933 Üniversite Reformu ile Türkiye'nin ilk felsefe bölümü olmuştur.",
+    "1900'de üniversitenin Edebiyat Şubesi'nde felsefe dersleri, psikoloji ve sosyoloji ile birlikte “Hikmet-Nazariye” adıyla okutulmaya başlanmıştır.",
+    "1930'lardan sonra Almanya'dan gelen öğretim üyelerinin de katkısıyla, Türkiye'de felsefe çevrelerini şekillendirmiştir.",
+    "1971'e kadar Felsefe Tarihi ile Sistematik Felsefe ve Mantık kürsülerinden oluşan bölüme, bu tarihte Türk-İslam Düşüncesi Tarihi kürsüsü de eklenmiştir 2000'li yılların başında Mantık Anabilim Dalı Sistematik felsefeden ayrılmıştır.",
+    "Darülfünun derslerinden tarih felsefesi, Osmanlı'da akademik düzeyde felsefe çalışmalarının öncüsüdür.",
+    "Tarihi 1865'te kurulan Darülfünun'a dayanır.",
+    "Prof. Dr. Ernst von Aster (1880 - 1948)",
+    "Prof. Dr. Mustafa Şekip Tunç (1883-1958)",
+    "Prof. Dr. Walter Kranz (1884 - 1960)",
+    "Prof. Dr. Hans Reichenbach (1891 - 1953)",
+    "Prof. Dr. Heinz Rudolph Heimsoeth (1886 - 1975)",
+    "Prof. Dr. Hilmi Ziya Ülken (1901 - 1974)",
+    "Prof. Dr. Suut Kemal Yetkin (1903 - 1980)",
+    "Prof. Dr. Halil Vehbi Eralp (1907 - 1994)",
+    "Prof. Dr. Macit Gökberk (1908 - 1993)",
+    "Prof. Dr. Mazhar Şevket İpşiroğlu (1908 - 1985)",
+    "Prof. Dr. Takiyettin Mengüşoğlu (1908 - 1994)",
+    "Doç. Dr. Hüseyin Batuhan (1921-2003)",
+    "Kant'tan İtibaren Alman Felsefe Tarihi (1 saat)",
+    "Prof. Dr. İsmail Tunalı (1923-2015)",
+    "Prof. Dr. Nermi Uygur (1925 - 2005)",
+    "1939-1940 eğitim yılındaki eğitim programı",
+    "Bölümde görev yapmış öğretim üyeleri",
+    "Doçent ve Asistanlarla Kolokyum (2 saat)",
+    "Türk Tefekküründe İlim ve Mantık (1 saat)",
+    "Auguste Comte ve Pozitivizm (2 saat)"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/%C4%B0stanbul_%C3%9Cniversitesi_Felsefe_B%C3%B6l%C3%BCm%C3%BC?oldid=33818673",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - İstanbul Üniversitesi Felsefe Bölümü](https://tr.wikipedia.org/wiki/%C4%B0stanbul_%C3%9Cniversitesi_Felsefe_B%C3%B6l%C3%BCm%C3%BC?oldid=33818673) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "İstanbul Üniversitesi Felsefe Bölümü",
+    "oldid": 33818673,
+    "revision_timestamp": "2024-09-18T14:53:48Z",
+    "permalink": "https://tr.wikipedia.org/wiki/%C4%B0stanbul_%C3%9Cniversitesi_Felsefe_B%C3%B6l%C3%BCm%C3%BC?oldid=33818673",
+    "redirected_from": "İstanbul Üniversitesi Felsefe Bölümü",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "İstanbul Üniversitesi Felsefe Bölümü",
+        "oldid": 33818673,
+        "permalink": "https://tr.wikipedia.org/wiki/%C4%B0stanbul_%C3%9Cniversitesi_Felsefe_B%C3%B6l%C3%BCm%C3%BC?oldid=33818673"
+      }
+    ]
+  }
+}

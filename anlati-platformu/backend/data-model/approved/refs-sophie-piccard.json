@@ -1,0 +1,50 @@
+{
+  "record_id": "sophie-piccard",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "dostoyevski-1866",
+      "title": "Dostoyevski: Suç ve Ceza",
+      "score": 0.99,
+      "reason": "Ortak kavram: rus"
+    },
+    {
+      "id": "ernst-zermelo",
+      "title": "Ernst Zermelo",
+      "score": 0.99,
+      "reason": "Ortak kavram: üniversitesi"
+    },
+    {
+      "id": "freud-1899",
+      "title": "Freud: Rüyaların Yorumu",
+      "score": 0.99,
+      "reason": "Ortak kavram: dünyaya"
+    },
+    {
+      "id": "einstein-1905",
+      "title": "Einstein'ın mucize yılı",
+      "score": 0.99,
+      "reason": "Ortak kavram: aldı"
+    },
+    {
+      "id": "nermin-erdentug",
+      "title": "Nermin Erdentuğ",
+      "score": 0.99,
+      "reason": "Ortak kavram: nden"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "rus-1917",
+      "title": "Rus Devrimi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "meiji-imparator",
+      "title": "Meiji (imparator)",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

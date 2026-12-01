@@ -1,0 +1,60 @@
+{
+  "id": "wrocaw",
+  "type": "E5_Event",
+  "title": "Wrocław",
+  "time_span": {
+    "begin": "1000",
+    "end": "2025"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "tarih",
+  "core_sentence": "Wrocław (' , Almanca: Breslau; Çekçe: Vratislav; Latince: Vratislavia veya Wratislavia; Yidiş: ברעסלוי Brasloi), Polonya'nın güneybatısında yer alan ve Aşağı Silezya Voyvodalığı'nın başkenti olan bir şehirdir.",
+  "detail_sentences": [
+    "Wrocław (' , Almanca: Breslau; Çekçe: Vratislav; Latince: Vratislavia veya Wratislavia; Yidiş: ברעסלוי Brasloi), Polonya'nın güneybatısında yer alan ve Aşağı Silezya Voyvodalığı'nın başkenti olan bir şehirdir.",
+    "Silezya bölgesinin en büyük şehri ve tarihi başkentidir.",
+    "Silezya Ovaları'nda, Oder (Odra) Nehri kıyısında yer almaktadır.",
+    "2025 yılında Wrocław'ın resmi nüfusu 672.545 olup, Polonya'nın üçüncü büyük şehridir.",
+    "Wrocław metropol alanının nüfusu yaklaşık 1,25 milyondur.",
+    "Wrocław, Silezya ve Aşağı Silezya'nın tarihi başkentidir.",
+    "Şehrin tarihi 1000 yıldan fazla öncesine dayanmaktadır; tarih boyunca kronolojik olarak: Polonya Dükalığı, Polonya Krallığı, Silezya Dükalığı, Bohemya Krallığı, Avusturya Habsburg monarşisi, Prusya Krallığı ve Almanya'nın bir parçası olmuştur, ta ki II.",
+    "Dünya Savaşı'ndan hemen sonra 1945'te tekrar Polonya'nın bir parçası olana kadar.",
+    "Wrocław, 130.000'den fazla öğrenci nüfusuyla ülkenin en genç odaklı şehirlerinden biri olan bir üniversite şehridir.",
+    "Wrocław, Ana Pazar Meydanı, Katedral Adası, Aşk Köprüsü, Wrocław Operası, Ulusal Müze ve UNESCO Dünya Mirası Listesi'nde yer alan Yüzüncü Yıl Salonu da dahil olmak üzere çok sayıda tarihi simge yapıya sahiptir.",
+    "Wrocław cüceleri önemli bir turistik cazibe merkezidir ve Wrocław'ın sembolü haline gelmiştir.",
+    "Şehir, Polonya'nın en eski hayvanat bahçesi olan Wrocław Hayvanat Bahçesi'ne ev sahipliği yapmaktadır.",
+    "Wrocław, GaWC tarafından Yeterlilik küresel şehri olarak sınıflandırılmıştır.",
+    "Şehir, Śląsk Wrocław futbol kulübüne ev sahipliği yapmaktadır ve 2012 Avrupa Futbol Şampiyonası'na ev sahipliği yapmıştır.",
+    "2016 yılında şehir, Avrupa Kültür Başkenti ve Dünya Kitap Başkentiydi ayrıca Tiyatro Olimpiyatları ile Avrupa Film Ödülleri'ne ev sahipliği yaptı.",
+    "2017'de şehir, Dünya Oyunları'na ev sahipliği yaptı.",
+    "2019'da UNESCO Edebiyat Şehri ilan edildi.",
+    "Görülecek yerler. 'nun Silezya Eyaleti'nin merkezi Breslau şehri (günümüzde Polonya'nın Wrocław şehri)ndeki Großer Ring pazar yeri (Fotokrom, c. Hala Ludowa (\"Halk Salonu\") by Max Berg Ostrów Tumski (\"Katedral Adası\"), Racławice Panorama Plac Grunwaldzki (\"Grunwaldzki Meydanı\") St. Elisabeth's Church Wrocław Palace Wieża Ciśnien (Su Kulesi) Rynek - Ratusz Sıcaklık ve yağış durumu.",
+    "Wrocław, Polonya'nın en ılıman şehirlerinden biri olarak kabul edilir.",
+    "Wroclaw iklim durumu Kardeş şehirler."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Wroc%C5%82aw?oldid=37969851",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:10:33Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Wrocław](https://tr.wikipedia.org/wiki/Wroc%C5%82aw?oldid=37969851) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Wrocław",
+    "oldid": 37969851,
+    "revision_timestamp": "2026-09-15T22:05:46Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Wroc%C5%82aw?oldid=37969851",
+    "redirected_from": "Wrocław",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Wrocław",
+        "oldid": 37969851,
+        "permalink": "https://tr.wikipedia.org/wiki/Wroc%C5%82aw?oldid=37969851"
+      }
+    ],
+    "record_id": "wrocaw"
+  }
+}

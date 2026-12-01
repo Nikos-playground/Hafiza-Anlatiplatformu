@@ -1,0 +1,67 @@
+{
+  "id": "orta-avrupa-mutfagi",
+  "type": "E5_Event",
+  "title": "Orta Avrupa mutfağı",
+  "time_span": {
+    "begin": "1500",
+    "end": "1850"
+  },
+  "actors": [],
+  "place": "Osmanlı",
+  "discipline": "tarih",
+  "core_sentence": "Orta Avrupa'nın mutfağı, Avrupa'nın orta bölgelerindeki yemekleri içeren bir kültürün varlığı anlamına gelir.",
+  "detail_sentences": [
+    "Orta Avrupa'nın mutfağı, Avrupa'nın orta bölgelerindeki yemekleri içeren bir kültürün varlığı anlamına gelir.",
+    "Orta Avrupa'nın yemekleri ve mutfağı, Avrupa'nın diğer bölgelerinden daha az unsur içerir.",
+    "Orta Avrupa'nın yemek kültürü, genel olarak gelişme Batı Avrupa'nın gerisinde kalmasına rağmen, Avrupa'nın geri kalanına karşılık gelen tarihi dönemlere ayrılır.",
+    "Orta Çağ dönemi yaklaşık 1500'e kadar sürdü, ardından 1500'den 1680'e kadar bir siyasi kargaşa ve konsolidasyon dönemi izledi.",
+    "Osmanlı harekâtları siyasi sahnede yer edindi, çeşitli savaşlar baş gösterdi ve kırsal kesimde kayıplar yaşandı.",
+    "1680'den 1850'ye kadar olan dönem, Habsburg monarşisi altında yeniden yapılanma ve siyasi yeniden yapılanma dönemi olarak görülebilir.",
+    "Siyasi birleşme, kültürel baskıyı ve bölgenin ortak dili olarak Almancanın kurumsallaşmasını da beraberinde getirdi.",
+    "1780'lerde Avusturya İmparatorluğu içinde yaşayan Yahudilerin isimleri Almanlaştırmaya zorlandı.",
+    "Almanca öylesine baskın bir dil haline geldi ki, Bohemya gibi bazı bölgelerde neredeyse yerel dilin yerini aldı.",
+    "Orta Çağ Orta Avrupa'sının yiyecekleri ve yemek yolları, kısmen hayatta kalan kayıtların eksikliğinden dolayı, büyük ölçüde bilim tarafından keşfedilmemiş bir araştırma alanını temsil ediyor.",
+    "Maria Dembińska'nın Orta Çağ Polonya'sı üzerine yaptığı öncü çalışması, Bohemya ve Macaristan hakkında benzer çalışmaların yolunu açmıştır, ancak yayınlanmış araştırmalar sınırlıdır.",
+    "Buna rağmen bazı genellemeler yapılabilir.",
+    "Bohemya ve Macaristan krallıkları, Orta Çağ'ın başlarında güçlüydü ve özellikle Bohemya, bölgedeki birçok mutfak etkisinin merkez üssü haline geldi.",
+    "Aynı şekilde Tuna Nehri, Bizans'tan gelen yeni yiyecekler ve yemekler için bir kanal görevi gördü.",
+    "Turta, salatalık ve kırmızı pancar bu yoldan Orta Avrupa'ya taşındı.",
+    "Yazılı kayıtların eksikliği, özellikle 2.Dünya Savaşı'ndan bu yana, Orta Çağ arkeolojisi aracılığıyla ele alınmıştır.",
+    "Orta Avrupa'nın Orta Çağ yemek sistemleri, yirmi birinci yüzyılda bile bölgenin yemek sistemlerini anlamanın yoludur.",
+    "Orta Avrupa'nın iki öğünlü Orta Çağ sisteminin izleri (sabah 9:00 civarında hafif bir öğün ve öğleden sonra 17:00 civarında bir akşam yemeği) Orta Avrupa'nın bazı kısımlarında hala varlığını sürdürüyor ve bu yeme düzeni, tüketilen yiyeceklerin türünü tanımlıyor.",
+    "Yılın yaz mevsiminde (baharda çiftçilikten sonbaharda çiftçilik yapmaya kadar), tarla çalışanları günde üç kez yemek yerler, ancak kış aylarında Orta Çağ'daki iki öğünlü sisteme geri dönerler.",
+    "Tahıl yetiştirilen bölgelerde günün erken saatlerinde yenen ilk öğün, nakliyesi kolay olduğu için genellikle domuz yağı veya süzme peynirli ekmektir.",
+    "Mola sırasında tarlalara öğle yemeği olarak sıcak pişmiş yiyecekler getirildi.",
+    "Karpat Havzasını çevreleyen yarım ay şeklindeki dağlık bölgede ve Ukrayna ve Transilvanya'nın (Romanya) Karpat bölgelerinde sabah yemeği, Romanya'da \"mamaliga\" dedikleri mısır unu lapası gibi sıcak pişmiş yemekten oluşur.",
+    "Öğle yemeği, sabahtan kalan kalıntılardan oluşurken, evde pişmiş bir akşam yemeği yenirdi.",
+    "Aynı zamanda ortak bir kaptan yemek yemek de genel bir gelenekti.",
+    "On dokuzuncu yüzyılın sonlarına kadar, çocuklar normalde yemek masasında ayakta dururlardı ve erkekler, kadınlardan ayrı yerlerdi.",
+    "Çocuklara ergenlik çağına geldiklerinde, ailedeki durumlarına göre çiftlik evi masasına oturmaları için bir yer verildi.",
+    "Örneğin, daha düşük rütbeli genç çocuklar, babalarından sonra ilk yemeği tercih eden ağabeylerine göre masanın başka yerine otururdu."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Orta_Avrupa_mutfa%C4%9F%C4%B1?oldid=32455508",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:49:13Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Orta Avrupa mutfağı](https://tr.wikipedia.org/wiki/Orta_Avrupa_mutfa%C4%9F%C4%B1?oldid=32455508) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Orta Avrupa mutfağı",
+    "oldid": 32455508,
+    "revision_timestamp": "2024-04-09T20:26:36Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Orta_Avrupa_mutfa%C4%9F%C4%B1?oldid=32455508",
+    "redirected_from": "Orta Avrupa mutfağı",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Orta Avrupa mutfağı",
+        "oldid": 32455508,
+        "permalink": "https://tr.wikipedia.org/wiki/Orta_Avrupa_mutfa%C4%9F%C4%B1?oldid=32455508"
+      }
+    ],
+    "record_id": "orta-avrupa-mutfagi"
+  }
+}

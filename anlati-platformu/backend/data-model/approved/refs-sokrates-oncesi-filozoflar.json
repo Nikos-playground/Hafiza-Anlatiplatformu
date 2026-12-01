@@ -1,0 +1,50 @@
+{
+  "record_id": "sokrates-oncesi-filozoflar",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "hippo-filozof",
+      "title": "Hippo (filozof)",
+      "score": 0.99,
+      "reason": "Ortak kavram: öncesi"
+    },
+    {
+      "id": "antik-cag-felsefesi",
+      "title": "Antik Çağ felsefesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: batı"
+    },
+    {
+      "id": "sokrates-mo399",
+      "title": "Sokrates'in yargılanması",
+      "score": 0.99,
+      "reason": "Ortak kavram: batı"
+    },
+    {
+      "id": "sovyetler-birligi-nde-felsefe",
+      "title": "Sovyetler Birliği'nde felsefe",
+      "score": 0.99,
+      "reason": "Ortak kavram: batı"
+    },
+    {
+      "id": "bati-felsefesi",
+      "title": "Batı felsefesi",
+      "score": 0.98,
+      "reason": "Ortak kavram: batı"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "gercek-utopik-sosyoloji",
+      "title": "Gerçek ütopik sosyoloji",
+      "score": 0.94,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "mantik-felsefesi",
+      "title": "Mantık felsefesi",
+      "score": 0.93,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

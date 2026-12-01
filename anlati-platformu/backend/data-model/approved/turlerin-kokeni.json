@@ -1,0 +1,73 @@
+{
+  "id": "turlerin-kokeni",
+  "type": "E5_Event",
+  "title": "Türlerin Kökeni",
+  "time_span": {
+    "begin": "1831",
+    "end": "1872"
+  },
+  "actors": [],
+  "place": "Dünya",
+  "discipline": "bilim",
+  "core_sentence": "Türlerin Kökeni, İngiliz doğa tarihçisi Charles Darwin'in 24 Kasım 1859'da yayımlanan kitabıdır.",
+  "detail_sentences": [
+    "Türlerin Kökeni, İngiliz doğa tarihçisi Charles Darwin'in 24 Kasım 1859'da yayımlanan kitabıdır.",
+    "Orijinal adı Doğal Seçilim Yoluyla Türlerin Kökeni ya da Yaşam Mücadelesinde Avantajlı Irkların Korunumu Üzerine idi, ancak 1872'de çıkan 6.",
+    "baskısında Türlerin Kökeni olarak kısaltıldı. Bilim tarihinin en önemli çalışmalarından biridir ve evrimsel biyolojinin temelini oluşturduğu kabul edilir.",
+    "Janet Browne, \"Türlerin Kökeni - Charles Darwin\", Versus Kitap, Ağustos 2008.",
+    "Darwin, incelemelerinden türlerin sabit olmadığını, uzun süreli de olsa çevre koşullarına göre değiştiğini öğrenmişti.",
+    "Türlerin akrabalığı: Tüm canlı yapılar sürekli bir farklılaşma sürecinde ortaya çıkmıştır ve ortak ataları vardır.",
+    "Çalışma, Darwin'in HMS Beagle gemisi ile 1831-1836 yılları arasında yaptığı araştırma gezisi sonrasında, özellikle Galápagos Adalarındaki gözlemlerine dayandırarak oluşturduğu biyolojik evrim kuramı üzerinedir.",
+    "Buna göre, belli bir çevrede farklı özellikler taşıyan bireyler arasında yaşam savaşımı var olduğundan, doğal koşullara uyum bakımından, özellikleri üstünlük sağlayan bireylerin (veya türlerin) egemenlik kurması ve diğerlerinin elenmesi kaçınılmazdır.",
+    "Çok daha ciddi bir şekilde ortaya çıkan ilişkili bir problem daha vardır ki, bu da hayvanlar aleminin temel sınıflarına ait türlerin bilinen en aşağı tabakalardaki fosil kayalarında aniden ortaya çıkmasıdır...",
+    "Ancak bu süreci tetikleyenin ne olduğu konusunu henüz açıklayamamıştı. Birleşik Krallık'a döndükten sonra üzerinde çalıştığı ve görüşlerine değer verdiği doğa bilimcilerle tartıştığı konu esasta buydu.",
+    "Darwin evrim teorisini kurarken, ona ışık tutan ve onu etkileyen Malthus’un \"Nüfus İlkesi Üzerine Bir Deneme\" adlı kitabındaki: \"Bütün canlılar bir var olma ya da yok olma savaşı içindedir, savaşların nedeni nüfus artışıdır, çünkü beslenme kaynakları sınırlıdır ve bunlara sahip olmak için insanlar zorunlu olarak savaş yürütmek zorunda kalmaktadırlar ve bu savaşta güçlüler zayıfları ezer geçer\" şeklindeki tezleri oldu.",
+    "Malthus’un tezindeki varolma savaşıyla kendi gözlemleri arasında bağ kuran Darwin, evrim teorisinin itici gücünün ne olduğuna yanıt veriyor ve bunu doğal seçilim ve çevreye uyum olarak tanımlıyordu.",
+    "Bir doğa bilimcisi olarak gözlemlerinden sonuçlar çıkarmaya başladığından beri dinden kopmuş olan Charles Darwin, bu son adımı atmaktan ve teorisini dünyaya açmaktan düpedüz çekiniyordu.",
+    "Bu paket ve eklediği yeni notları neredeyse yirmi yıl Charles Darwin'in evinin merdiven altındaki süpürgeliğinde, sandıkta durmuştur.",
+    "Doğal seçilim: Çevre koşullarına en iyi uyum sağlayan canlılar en fazla ürerler ve bunun sonucu daha az uyum sağlayanlar yaşam alanlarından itilirler.",
+    "Uyum sağlama açısından ne avantajlı ne de dezavantajlı olan değişiklikler bu süreçte etkilenmezler.",
+    "Üreme biçimleri ne olursa olsun, canlılar geometrik diziyle çoğalma eğilimindedir",
+    "Bir türün iki örneği hiçbir zaman bütünüyle aynı değildir, bu şekilde her tür içinde büyük bir değişkenlik potansiyeli mevcuttur.",
+    "Notlarını, üzerine \"ölümümden sonra açılacak\" diye yazarak paketlemişti.",
+    "Değişkenlik: Dünya değişmez değildir, sürekli bir değişim sürecindedir.",
+    "Evrim bir süreçtir: Evrim sürekli bir süreçtir ve anlık sıçramalarla oluşmaz.",
+    "Bu eğilime karşın türlerde nüfus aşağı yukarı sabit kalmaktadır.",
+    "Doğal kaynaklar sınırlıdır, nüfus artışına paralel olarak değişmemektedir.",
+    "Darwin kitabında açıklamakta güçlük çektiği kısımları iki ana hatta ele almıştır: \"İçgüdüler\" ve \"Ara-Geçiş Formları\".",
+    "Darwin, Evrim düşüncesini ortaya attığında henüz herhangi bir ara-geçiş formu bulunamamıştı.",
+    "Ama Darwin'e göre ara-geçiş formlarının olması teorinin ayakta kalmasını sağlayan yegane unsurlardandır.",
+    "Eğer teorim doğruysa, türleri birbirine bağlayan sayısız ara-geçiş çeşitleri mutlaka yaşamış olmalıdır...",
+    "Bunların yaşamış olduklarının kanıtları da sadece fosil kalıntıları arasında bulunabilir",
+    "İkinci konu olan içgüdülerden ise kitapta Teorinin Güçlükleri kısmında fazlaca söz edilmiştir.",
+    "İçgüdülerin birçoğu öylesine şaşırtıcıdır ki, onların gelişimi okura belki teorimi tümüyle yıkmaya yeter güçte görünecektir. diyen Darwin içgüdülerin kalıtsal olamayacağını ifade etmiştir;",
+    "Bir tek kuşakta alışkanlıkla birçok içgüdü edinildiğini ve sonra bunu izleyen kuşaklara soyaçekimle iletildiğini varsaymak ağır bir yanılgı olur.",
+    "Bildiğimiz en şaşırtıcı içgüdüler, örneğin balarısının ve karıncaların birçoğunun içgüdüleri, alışkanlıkla kazanılmış olamaz.",
+    "Bütün bu olgulardan Darwin, \"yaşam savaşı\" dediği ilkeye ulaşır.",
+    "Böylece evrimin itici düzeneği doğal seçilim olduğu bulunmuştur."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/T%C3%BCrlerin_K%C3%B6keni?oldid=35133935",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Türlerin Kökeni](https://tr.wikipedia.org/wiki/T%C3%BCrlerin_K%C3%B6keni?oldid=35133935) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Türlerin Kökeni",
+    "oldid": 35133935,
+    "revision_timestamp": "2025-03-21T17:41:13Z",
+    "permalink": "https://tr.wikipedia.org/wiki/T%C3%BCrlerin_K%C3%B6keni?oldid=35133935",
+    "redirected_from": "Türlerin Kökeni",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Türlerin Kökeni",
+        "oldid": 35133935,
+        "permalink": "https://tr.wikipedia.org/wiki/T%C3%BCrlerin_K%C3%B6keni?oldid=35133935"
+      }
+    ]
+  }
+}

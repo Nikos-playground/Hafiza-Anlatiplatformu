@@ -1,0 +1,50 @@
+{
+  "record_id": "arkeoloji",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "bilim-ve-teknoloji-tarihi",
+      "title": "Bilim ve teknoloji tarihi",
+      "score": 0.99,
+      "reason": "Ortak kavram: antik"
+    },
+    {
+      "id": "maya-dilleri",
+      "title": "Maya dilleri",
+      "score": 0.99,
+      "reason": "Ortak kavram: kişi"
+    },
+    {
+      "id": "ulusal-arkeoloji-muzesi-tiran",
+      "title": "Ulusal Arkeoloji Müzesi (Tiran)",
+      "score": 0.99,
+      "reason": "Ortak kavram: modern"
+    },
+    {
+      "id": "civi-yazisi-hukuku",
+      "title": "Çivi yazısı hukuku",
+      "score": 0.99,
+      "reason": "Ortak kavram: modern"
+    },
+    {
+      "id": "bafra-arkeoloji-ve-etnografya-muzesi",
+      "title": "Bafra Arkeoloji ve Etnografya Müzesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: den"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "teknoloji-tarihi",
+      "title": "Teknoloji tarihi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "platon-mo387",
+      "title": "Platon'un Akademia'sı",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

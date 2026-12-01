@@ -1,0 +1,50 @@
+{
+  "record_id": "xi-konstantinos",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "selahaddin-eyyubi",
+      "title": "Selahaddin Eyyûbî",
+      "score": 0.96,
+      "reason": "Ortak kavram: hristiyan"
+    },
+    {
+      "id": "onatas-filozof",
+      "title": "Onatas (filozof)",
+      "score": 0.89,
+      "reason": "Ortak kavram: ona"
+    },
+    {
+      "id": "islam-tarihi",
+      "title": "İslam tarihi",
+      "score": 0.87,
+      "reason": "Ortak kavram: asker"
+    },
+    {
+      "id": "vladimir-solovyov-filozof",
+      "title": "Vladimir Solovyov (filozof)",
+      "score": 0.86,
+      "reason": "Ortak kavram: arkadaşı"
+    },
+    {
+      "id": "lev-tolstoy-2",
+      "title": "Lev Tolstoy",
+      "score": 0.79,
+      "reason": "Ortak kavram: sırasında"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "emeviler",
+      "title": "Emevîler",
+      "score": 0.78,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "cengiz-han",
+      "title": "Cengiz Han",
+      "score": 0.71,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

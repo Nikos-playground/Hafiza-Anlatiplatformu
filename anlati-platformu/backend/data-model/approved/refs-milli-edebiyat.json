@@ -1,0 +1,50 @@
+{
+  "record_id": "milli-edebiyat",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "tasavvuf-edebiyati",
+      "title": "Tasavvuf edebiyatı",
+      "score": 0.99,
+      "reason": "Ortak kavram: edebiyat"
+    },
+    {
+      "id": "milli-edebiyat-zevk-ve-anlayisini-surduren-siir",
+      "title": "Millî Edebiyat zevk ve anlayışını sürdüren şiir",
+      "score": 0.99,
+      "reason": "Ortak kavram: edebiyat"
+    },
+    {
+      "id": "tanzimat-edebiyati",
+      "title": "Tanzimat edebiyatı",
+      "score": 0.98,
+      "reason": "Ortak kavram: edebiyat"
+    },
+    {
+      "id": "internetin-tarihi",
+      "title": "İnternetin tarihi",
+      "score": 0.77,
+      "reason": "Ortak kavram: dönemi"
+    },
+    {
+      "id": "japonya",
+      "title": "Japonya",
+      "score": 0.77,
+      "reason": "Ortak kavram: dönemi"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "turk-kurtulus-savasi",
+      "title": "Türk Kurtuluş Savaşı",
+      "score": 0.76,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "john-stuart-mill",
+      "title": "John Stuart Mill",
+      "score": 0.74,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

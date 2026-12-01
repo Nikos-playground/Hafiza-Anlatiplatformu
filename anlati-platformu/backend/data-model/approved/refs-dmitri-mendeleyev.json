@@ -1,0 +1,50 @@
+{
+  "record_id": "dmitri-mendeleyev",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "aleksey-konstantinovic-tolstoy",
+      "title": "Aleksey Konstantinoviç Tolstoy",
+      "score": 0.99,
+      "reason": "Ortak kavram: daki"
+    },
+    {
+      "id": "bilim-periodik-1869",
+      "title": "Periyodik Tablo: Mendeleev",
+      "score": 0.99,
+      "reason": "Ortak kavram: atom"
+    },
+    {
+      "id": "francis-crick",
+      "title": "Francis Crick",
+      "score": 0.99,
+      "reason": "Ortak kavram: suyun"
+    },
+    {
+      "id": "henri-becquerel",
+      "title": "Henri Becquerel",
+      "score": 0.99,
+      "reason": "Ortak kavram: fransa"
+    },
+    {
+      "id": "karl-marx",
+      "title": "Karl Marx",
+      "score": 0.99,
+      "reason": "Ortak kavram: fransa"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "gazzali",
+      "title": "Gazzâlî",
+      "score": 0.86,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "tarih-vakfi",
+      "title": "Tarih Vakfı",
+      "score": 0.85,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

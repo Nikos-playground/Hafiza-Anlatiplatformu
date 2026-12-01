@@ -1,0 +1,49 @@
+{
+  "record_id": "zakaria-cicinadze",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "aleksis-kivi",
+      "title": "Aleksis Kivi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "aydin-adnan-menderes-universitesi",
+      "title": "Aydın Adnan Menderes Üniversitesi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "beowulf",
+      "title": "Beowulf",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "edgar-allan-poe",
+      "title": "Edgar Allan Poe",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "emile-zola",
+      "title": "Émile Zola",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ilia-cavcavadze",
+      "title": "İlia Çavçavadze",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "isvec-edebiyati",
+      "title": "İsveç edebiyatı",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

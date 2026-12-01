@@ -1,0 +1,50 @@
+{
+  "record_id": "turk-askeri-tarihi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "turkiye-de-arkeoloji",
+      "title": "Türkiye'de arkeoloji",
+      "score": 0.99,
+      "reason": "Ortak kavram: stanbul"
+    },
+    {
+      "id": "turk-tarihi-kronolojisi",
+      "title": "Türk tarihi kronolojisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: stanbul"
+    },
+    {
+      "id": "dunya-siyasi-tarihi",
+      "title": "Dünya siyasi tarihi",
+      "score": 0.99,
+      "reason": "Ortak kavram: yıl"
+    },
+    {
+      "id": "istanbul-tarihi",
+      "title": "İstanbul tarihi",
+      "score": 0.99,
+      "reason": "Ortak kavram: yaklaşık"
+    },
+    {
+      "id": "sik-halk-edebiyati",
+      "title": "Âşık halk edebiyatı",
+      "score": 0.99,
+      "reason": "Ortak kavram: tarih"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "islam-tarihi",
+      "title": "İslam tarihi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "cocuk-siirleri",
+      "title": "Çocuk Şiirleri",
+      "score": 0.95,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

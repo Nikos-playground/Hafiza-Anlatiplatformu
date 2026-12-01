@@ -1,0 +1,50 @@
+{
+  "record_id": "ozel-gorelilik",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "philosophi-naturalis-principia-mathematica",
+      "title": "Philosophiæ Naturalis Principia Mathematica",
+      "score": 0.99,
+      "reason": "Ortak kavram: ancak"
+    },
+    {
+      "id": "annus-mirabilis-makaleleri",
+      "title": "Annus Mirabilis makaleleri",
+      "score": 0.99,
+      "reason": "Ortak kavram: ancak"
+    },
+    {
+      "id": "gorelilik-teorisi",
+      "title": "Görelilik teorisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: özel"
+    },
+    {
+      "id": "insan-genom-projesi",
+      "title": "İnsan Genom Projesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: yaklaşık"
+    },
+    {
+      "id": "sicim-teorisi",
+      "title": "Sicim teorisi",
+      "score": 0.96,
+      "reason": "Ortak kavram: tüm"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "dunya-tarihi-alan",
+      "title": "Dünya tarihi (alan)",
+      "score": 0.92,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kant-1781",
+      "title": "Kant'ın Eleştiri'si",
+      "score": 0.91,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

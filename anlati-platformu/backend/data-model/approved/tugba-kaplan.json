@@ -1,0 +1,53 @@
+{
+  "id": "tugba-kaplan",
+  "type": "E5_Event",
+  "title": "Tuğba Kaplan",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "İstanbul",
+  "discipline": "sosyoloji",
+  "core_sentence": "Türk medyasında Siyaset, uluslararası ilişkiler, kültür ve medya'dan ünlü isimlerle gündemle ilgili röportajlar yapmıştır.",
+  "detail_sentences": [
+    "Türk medyasında Siyaset, uluslararası ilişkiler, kültür ve medya'dan ünlü isimlerle gündemle ilgili röportajlar yapmıştır.",
+    "Ayrıca gündeme dair konuları farklı yönleriyle ele alan dosyalar hazırlamıştır.",
+    "See Media Observatory için araştırmacı gazeteci olarak çalışmış, Friedrich-Ebert-Stiftung'de araştırmalar yapmış, Article 19-Guardian Foundation tarafından ödüllendirilmiştir.",
+    "Lisans eğitimini İstanbul Üniversitesi Amerikan Kültürü ve Edebiyatı bölümünde tamamlamıştır.",
+    "Yüksek lisans eğitimini İstanbul Üniversitesi Sosyoloji bölümünde yapmıştır.",
+    "Mesleğe Türkiye'nin en büyük gazetelerinden birinde haber merkezinde başlamıştır.",
+    "Daha sonra çalışmalarına dış haberler servisinde devam etmiştir.",
+    "Yeni Bahar Dergisi'nde de kültür, sosyoloji ve medya yazıları yazmıştır.",
+    "Tuğba Kaplan, her pazar Türkiye'nin ünlü simalarıyla röportajlar yapmıştır.",
+    "Bir röportajında Seher Dilovan'ın BDP'lilere yönelik eleştirileri gündem olmuş ve gelen tehditler üzerine Dilovan sözlerini yalanlamıştır.",
+    "Ancak gazete daha sonra röportajın ses kaydını yayınlamıştır.",
+    "Huzur Sokağı romanının yazarı Şule Yüksel Şenler'le röportajında, ATV'nin popüler dizisi Huzur Sokağı (dizi)'nın çekimine romanın yazarından habersiz başlandığı ortaya çıkmıştır.",
+    "Yazar ayrıca kitap eleştiri ve tanıtım yazıları yazmıştır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Tu%C4%9Fba_Kaplan?oldid=36162572",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:52:37Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Tuğba Kaplan](https://tr.wikipedia.org/wiki/Tu%C4%9Fba_Kaplan?oldid=36162572) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Tuğba Kaplan",
+    "oldid": 36162572,
+    "revision_timestamp": "2025-10-11T13:04:06Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Tu%C4%9Fba_Kaplan?oldid=36162572",
+    "redirected_from": "Tuğba Kaplan",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Tuğba Kaplan",
+        "oldid": 36162572,
+        "permalink": "https://tr.wikipedia.org/wiki/Tu%C4%9Fba_Kaplan?oldid=36162572"
+      }
+    ],
+    "record_id": "tugba-kaplan"
+  }
+}

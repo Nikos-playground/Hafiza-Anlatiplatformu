@@ -1,0 +1,50 @@
+{
+  "record_id": "sosyal-grup",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "evrimsel-antropoloji",
+      "title": "Evrimsel antropoloji",
+      "score": 0.99,
+      "reason": "Ortak kavram: sosyal"
+    },
+    {
+      "id": "islevselcilik-sosyoloji",
+      "title": "İşlevselcilik (sosyoloji)",
+      "score": 0.99,
+      "reason": "Ortak kavram: sosyal"
+    },
+    {
+      "id": "sanat-sosyolojisi",
+      "title": "Sanat sosyolojisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: sosyal"
+    },
+    {
+      "id": "makro-sosyoloji",
+      "title": "Makro sosyoloji",
+      "score": 0.99,
+      "reason": "Ortak kavram: şekilde"
+    },
+    {
+      "id": "tarihsel-sosyoloji",
+      "title": "Tarihsel sosyoloji",
+      "score": 0.99,
+      "reason": "Ortak kavram: çalışma"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "realizm-edebiyat",
+      "title": "Realizm (edebiyat)",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "saf-kume",
+      "title": "Saf küme",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

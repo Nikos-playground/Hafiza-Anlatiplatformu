@@ -1,0 +1,50 @@
+{
+  "record_id": "sevket-aziz-kansu",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "muzaffer-senyurek",
+      "title": "Muzaffer Şenyürek",
+      "score": 0.99,
+      "reason": "Ortak kavram: tıp"
+    },
+    {
+      "id": "viyana-ekonomi-universitesi",
+      "title": "Viyana Ekonomi Üniversitesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: adlı"
+    },
+    {
+      "id": "evrim",
+      "title": "Evrim",
+      "score": 0.93,
+      "reason": "Ortak kavram: insanından"
+    },
+    {
+      "id": "turkiye-de-arkeoloji",
+      "title": "Türkiye'de arkeoloji",
+      "score": 0.87,
+      "reason": "Ortak kavram: türk"
+    },
+    {
+      "id": "tobb-ekonomi-ve-teknoloji-universitesi",
+      "title": "TOBB Ekonomi ve Teknoloji Üniversitesi",
+      "score": 0.86,
+      "reason": "Ortak kavram: tıp"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "freud-1899",
+      "title": "Freud: Rüyaların Yorumu",
+      "score": 0.81,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "feza-gursey-bilim-merkezi",
+      "title": "Feza Gürsey Bilim Merkezi",
+      "score": 0.77,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "ebu-l-vefa-el-buzcani",
+  "type": "E5_Event",
+  "title": "Ebu'l-Vefâ el-Bûzcânî",
+  "time_span": {
+    "begin": "1138",
+    "end": "1138"
+  },
+  "actors": [],
+  "place": "İran",
+  "discipline": "bilim",
+  "core_sentence": "1 Temmuz 998), İranlı matematikçi ve astronom.",
+  "detail_sentences": [
+    "1 Temmuz 998), İranlı matematikçi ve astronom.",
+    "Tam adı 'Ebu el-Vefa Muhammed bin Muhammed bin Yahya bin İsmail bin el-Abbas el-Büzcani' olan alim 940 yılında İran'da bulunan Buzgan kasabasında doğmuştur.",
+    "Bu yüzden 'Ebul Vefa Buzcani' diye meşhur olmuştur.",
+    "İlim tahsiline amcası Ebu Amr Mugazili ve Ebu Yahya bin Kimib'in yanında başlayan Ebul Vefa, 959 yılında Bağdat'a gitti.",
+    "Ölümüne kadar da orada bilimle meşgul oldu.",
+    "Bilim sahasında, matematik bilimini tahsil etti ve özellikle trigonometri üzerinde çalışmalar yaptı.",
+    "Bu alanlarda çok fazla bir süre muhafaza edilemeyen kitaplar yazdı.",
+    "Batlamyus'un ve Diophantos'un eserlerini inceleyip açıklamış, astronomi sahasında ise Ay'ın hareketleri üzerine çalışmalar yapmıştır.",
+    "Matematik ve astronomideki hizmetleriyle bilim tarihinde önemli bir yer tutmuştur.",
+    "Ebu'l Vefa, yıldızların eğimlerininin kesin ve doğru bir şekilde ölçülebilmesi için bir duvar oktantı geliştirdi.",
+    "Bundan başka trigonometri çizelgelerinde hesaplamalar yapmak için gelişmiş metotlar üretti ve küresel trigonometrideki bazı problemlerin çözümü için yeni yöntemler keşfetti.",
+    "Astronomik gözlemler için sinüs (ceyb) ve tanjant (zıl) değerlerini gösteren çizelgeleri on beşer dakikalık açı aralıklarıyla hesapladı.",
+    "Ünlü matematikçi El-Mervezi'nin de buna benzer çizelgeleri olduğu bilinse de onun çizelgeleri tanjant ve kotanjantı yayın fonksiyonu olarak vermediği gibi, Ebu'l Vefa'nın çizelgeleri kadar sağlıklı değildir.",
+    "Ebu'l Vefa, matematik sahasında özellikle trigonometri üzerinde çalışmalar yapmıştır.",
+    "Trigonometrinin altı esas oranı arasındaki trigonometrik ilişkileri ilk defa ortaya koymuştur.",
+    "Bu oranlar günümüzde aynen kullanılmaktadır.",
+    "Ebu'l Vefa'nın matematik tarihinde ortaya koyduğu ilk trigonometrik özdeşliklerden bazıları şunlardır: \\sin(a + b) = \\sin(a) \\cos(b) + \\cos(a) \\sin(b) \\cos(2 a) = 1 - 2\\sin^2(a) \\sin(2 a) = 2\\sin(a) \\cos(a) Ayrıca küresel trigonometride sinüs teoremini açıklamıştır: \\frac{\\sin(A)}{\\sin(a)} = \\frac{\\sin(B)}{\\sin(b)} = \\frac{\\sin(C)}{\\sin(c)} Ebu'l Vefa, Habeş el Hasib ve El Mervezi gibi önemli matematikçileri izleyerek tanjant ve sekant fonksiyonlarını tanımladı.",
+    "Sekant kaşifi olarak genellikle Kopernik bilinirse de ünlü bilim tarihçilerinden Monte Candon ve Carra de Vaux'un araştırmaları sonucu bu buluşun Ebu'l Vefa'ya ait olduğu tespit edilmiştir.",
+    "Trigonometrinin yanında cebir ilmi üzerinde derinlemesine çalışmalarda bulunan Ebu'l Vefa o zamana dek bilinmeyen dördüncü dereceden denklemlerin çözümünü gerçekleştirdi.",
+    "Örneğin: X^4 + pX^3=r denklemini çözerken y^3 + axy + b = 0 ve X^2 - Y = 0 koniklerinin kesişmesinden istifade etti.",
+    "Eski Yunanların ve Hintlerin çözemediği birçok problemi geometrik yollarla çözmeyi başardı.",
+    "Kitab'ul Kamil: Trigonometri ve astronomiden bahseden meşhur eseridir.",
+    "Birinci bölümde yıldızların hareketinden önce bilinmesi gereken meseleler, ikinci bölümde yıldızların hareketlerinin incelenmesi, üçüncü bölümde yıldızların hareketlerine arız olan şeyler anlatılmaktadır.",
+    "Eserin yazma bir nüshası Paris National Kütüphanesi'nde 1138 numarada kayıtlıdır.",
+    "Eser Sedilot tarafından tercüme edilerek basılmıştır.",
+    "Kitab'un fi Amel-il Mistarati ve'l Pergarvel Gunye Kitabab ma Yahtacu-İleyh-İl-Küttab vel Ummal min İlm-il-Hisab Kitabün Fahirün bil Hisab Kitab'ün fi'l İlmi Hisab'il Musellat Kitab'ün fi'l Felek Kitab'un Zic-iş Şamil Kitab'un fi'l Hendese Kitab'ul Medhal ila Aritmetik Tefsir-ii Harezmi fi Cebri ve'l Mukabele Saygınlığı.",
+    "Ay üzerindeki bir kratere O'na ithafen Abul Wafa adı verilmiştir.",
+    "Ünlü bilim tarihçisi Plorian Cajori 'History of Mathematics' adlı eserinde onun hakkında şöyle demiştir: Ebul Vefa şüphesiz ki Harezmi'nin matematik ve geometrideki buluşlarını önemli ölçüde geliştirdi.",
+    "Özellikle de geometri ile cebir arasındaki münasebetler üzerinde durdu.",
+    "Böylece, bazı cebirsel denklemleri geometri yoluyla çözmeyi başardı ve diferansiyel hesap ve analitik geometri'nin temelini kurdu.",
+    "Bilindiği gibi, diferansiyel hesap insan zekasının bulduğu mühim ve pek faydalı bir mevzu olup, ilim ve teknolojik muasır gelişmelerin temel kaynağını teşkil etmektedir.",
+    "Ayrıca Battani'nin trigonometriyle ilgili eserlerini inceleyerek girift ve anlaşılmayan yönlerini açıklığa kavuşturdu."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Ebu%27l-Vef%C3%A2_el-B%C3%BBzc%C3%A2n%C3%AE?oldid=35475887",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:35:35Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Ebu'l-Vefâ el-Bûzcânî](https://tr.wikipedia.org/wiki/Ebu%27l-Vef%C3%A2_el-B%C3%BBzc%C3%A2n%C3%AE?oldid=35475887) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Ebu'l-Vefâ el-Bûzcânî",
+    "oldid": 35475887,
+    "revision_timestamp": "2025-06-15T15:39:30Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Ebu%27l-Vef%C3%A2_el-B%C3%BBzc%C3%A2n%C3%AE?oldid=35475887",
+    "redirected_from": "Ebu'l-Vefâ el-Bûzcânî",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Ebu'l-Vefâ el-Bûzcânî",
+        "oldid": 35475887,
+        "permalink": "https://tr.wikipedia.org/wiki/Ebu%27l-Vef%C3%A2_el-B%C3%BBzc%C3%A2n%C3%AE?oldid=35475887"
+      }
+    ],
+    "record_id": "ebu-l-vefa-el-buzcani"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "olasilik-cikaran-fonksiyon",
+  "type": "E5_Event",
+  "title": "Olasılık çıkaran fonksiyon",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "mantik",
+  "core_sentence": "Matematiğin bir alt dalı olan olasılık kuramında kesikli bir rasgele değişken için olasılık çıkaran fonksiyon ya da bu rasgele değişkenin olasılık üreteç fonksiyonu bu rassal değişkenin olasılık kütle fonksiyonunun kuvvet serisi temsilidir.",
+  "detail_sentences": [
+    "Matematiğin bir alt dalı olan olasılık kuramında kesikli bir rasgele değişken için olasılık çıkaran fonksiyon ya da bu rasgele değişkenin olasılık üreteç fonksiyonu bu rassal değişkenin olasılık kütle fonksiyonunun kuvvet serisi temsilidir.",
+    "X kesikli bir rasgele değişken olsun ve 0, 1, 2,\\cdots değerlerini p_0, p_1, p_2, \\cdots olasılıklarıyla alsın.",
+    "O zaman, X rasgele değişkeninin (ya da \\{p_n:n\\ge 0\\} olasılık dağılımının) olasılık üreteç fonksiyonu ya da bu rasgele değişken için olasılık çıkaran fonksiyon F_X(x)=\\sum_{n=0}^{\\infty}p_n x^n olarak tanımlanır.",
+    "Daha genel olarak, X kesikli rasgele değişkense ve k\\cdots tam sayı değerlerini p_k=P(X=k) olasılıklarıyla alıyorsa, o zaman X için olasılık çıkaran fonksiyon F_X(x)=\\sum_{n\\in \\mathbb{Z}}p_n x^n olarak tanımlanır.",
+    "Bernoulli dağılımına sahip bir X rasgele değişkenin olasılık kütle fonksiyonu 0\\le p\\le 1 ve q=1-p olmak üzere P(X=x)= p_X(x)= \\begin{cases} p^x q^{1-x}&, x=0,1\\\\ 0&, \\text{diğer durumlarda} \\end{cases} biçimindedir.",
+    "Bu rastgele değişken için olasılık çıkaran fonksiyon F(x)=\\sum_{n=0}^{\\infty}P(X=n) x^n=\\sum_{n=0}^{1}p^n q^{1-n} x^n = q+px olur.",
+    "Binom dağılımına sahip bir X rasgele değişkeni, n -tane birbirinden bağımsız Bernoulli dağılımına sahip X_i rasgele değişkenlerinin toplamı biçimindedir.",
+    "Binom dağılımına sahip rasgele değişkenin olasılık kütle fonksiyonu, 0\\le p\\le 1 ve q=1-p olmak üzere, P(X=x)= p_X(x)= \\begin{cases} {n \\choose x} p^x q^{1-x}&, x=0,1, \\cdots, n\\\\ 0&, \\text{diğer durumlarda} \\end{cases} biçimindedir.",
+    "Bu rastgele değişken için olasılık çıkaran fonksiyon F(x)=\\sum_{k=0}^{\\infty}P(X=k) x^k=\\sum_{k=0}^{n}{n \\choose k}p^k q^{1-k} x^k = (q+px)^n olur.",
+    "Parametresi, diğer deyişle, meydana gelen olaylarınn ortalama ortaya çıkma sayısı, \\lambda ile gösterilen bir Poisson dağılımına sahip bir X rasgele değişkeninin olasılık kütle fonksiyonu, P(X=x)= p_X(x)= \\begin{cases} \\frac{e^{-\\lambda}\\lambda^x}{x!} p^x q^{1-x}&, x=0,1, \\cdots \\\\ 0&, \\text{diğer durumlarda} \\end{cases} biçimindedir.",
+    "Bu rastgele değişken için olasılık çıkaran fonksiyon F(x)=\\sum_{k=0}^{\\infty}P(X=k) x^k=\\sum_{k=0}^{\\infty}\\frac{e^{-\\lambda}\\lambda^k}{k!} x^k = e^{-\\lambda}\\sum_{k=0}^{\\infty}\\frac{(x\\lambda)^k}{k!}=e^{-\\lambda}e^{-\\lambda x}=e^{\\lambda(x-1)} olur.",
+    "Geometrik dağılıma sahip bir X rasgele değişkeninin olasılık kütle fonksiyonu, başarılı sonucun gerçekleşme olasılığı 1>p>0 ile gösterilirse ve q=1-p olursa, P(X=x)= p_X(x)= \\begin{cases} p q^{x-1}&, x=1,2, \\cdots \\\\ 0&, \\text{diğer durumlarda} \\end{cases} biçimindedir.",
+    "Bu rastgele değişken için olasılık çıkaran fonksiyon F(x)=\\sum_{k=0}^{\\infty}P(X=k) x^k=\\sum_{k=1}^{\\infty}p q^{k-1}x^k = \\frac{p}{q}\\sum_{k=1}^{\\infty}(xq)^k=\\frac{p}{q}\\left(\\frac{1}{1-sq}-1\\right)=\\frac{p}{q}\\left(\\frac{sq}{1-sq}\\right)=\\frac{sp}{1-sq} olur."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Olas%C4%B1l%C4%B1k_%C3%A7%C4%B1karan_fonksiyon?oldid=35959509",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T21:20:05Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Olasılık çıkaran fonksiyon](https://tr.wikipedia.org/wiki/Olas%C4%B1l%C4%B1k_%C3%A7%C4%B1karan_fonksiyon?oldid=35959509) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Olasılık çıkaran fonksiyon",
+    "oldid": 35959509,
+    "revision_timestamp": "2025-09-01T10:48:25Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Olas%C4%B1l%C4%B1k_%C3%A7%C4%B1karan_fonksiyon?oldid=35959509",
+    "redirected_from": "Olasılık çıkaran fonksiyon",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Olasılık çıkaran fonksiyon",
+        "oldid": 35959509,
+        "permalink": "https://tr.wikipedia.org/wiki/Olas%C4%B1l%C4%B1k_%C3%A7%C4%B1karan_fonksiyon?oldid=35959509"
+      }
+    ],
+    "record_id": "olasilik-cikaran-fonksiyon"
+  }
+}

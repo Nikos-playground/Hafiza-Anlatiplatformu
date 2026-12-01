@@ -1,0 +1,50 @@
+{
+  "record_id": "bolsevikler",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "rus-1917",
+      "title": "Rus Devrimi",
+      "score": 0.99,
+      "reason": "Ortak kavram: arasındaki"
+    },
+    {
+      "id": "sovyetler-birligi-ulusal-ekonomi-yuksek-sovyeti",
+      "title": "Sovyetler Birliği Ulusal Ekonomi Yüksek Sovyeti",
+      "score": 0.99,
+      "reason": "Ortak kavram: cumhuriyeti"
+    },
+    {
+      "id": "buhara",
+      "title": "Buhara",
+      "score": 0.99,
+      "reason": "Ortak kavram: cumhuriyeti"
+    },
+    {
+      "id": "rus-edebiyati",
+      "title": "Rus edebiyatı",
+      "score": 0.99,
+      "reason": "Ortak kavram: sovyet"
+    },
+    {
+      "id": "cernobil-1986",
+      "title": "Çernobil felaketi",
+      "score": 0.99,
+      "reason": "Ortak kavram: gelmiş"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "kanun-i-esasi",
+      "title": "Kânûn-ı Esâsî",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "anadolu-selcuklu-devleti",
+      "title": "Anadolu Selçuklu Devleti",
+      "score": 0.94,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

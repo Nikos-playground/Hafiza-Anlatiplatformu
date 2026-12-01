@@ -1,0 +1,50 @@
+{
+  "record_id": "marinos-filozof",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "apollonios-yeni-pisagorcu-filozof",
+      "title": "Apollonios (Yeni Pisagorcu filozof)",
+      "score": 0.99,
+      "reason": "Ortak kavram: hayatı"
+    },
+    {
+      "id": "marcus-161",
+      "title": "Marcus Aurelius ve Stoacılık",
+      "score": 0.98,
+      "reason": "Ortak kavram: marcus"
+    },
+    {
+      "id": "wittgenstein-1921",
+      "title": "Wittgenstein: Tractatus",
+      "score": 0.88,
+      "reason": "Ortak kavram: onun"
+    },
+    {
+      "id": "melissa-filozof",
+      "title": "Melissa (filozof)",
+      "score": 0.85,
+      "reason": "Ortak kavram: gelmektedir"
+    },
+    {
+      "id": "arhelaos-filozof",
+      "title": "Arhelaos (filozof)",
+      "score": 0.81,
+      "reason": "Ortak kavram: ancak"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "farabi",
+      "title": "Fârâbî",
+      "score": 0.71,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ali",
+      "title": "Ali",
+      "score": 0.68,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

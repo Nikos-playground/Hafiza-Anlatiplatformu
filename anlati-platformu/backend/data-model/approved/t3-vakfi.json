@@ -1,0 +1,59 @@
+{
+  "id": "t3-vakfi",
+  "type": "E5_Event",
+  "title": "T3 Vakfı",
+  "time_span": {
+    "begin": "2016",
+    "end": "2016"
+  },
+  "actors": [],
+  "place": "Türkiye",
+  "discipline": "bilim",
+  "core_sentence": "Türkiye Teknoloji Takımı Vakfı, T3 ya da T Küp; Türkiye'deki bireylerin teknoloji ürünlerinin geliştirilme süreçlerine katılmalarını sağlamak, ülke içinde yapılacak araştırma-geliştirme ve girişim faaliyetlerini desteklemek amacıyla 2016 yılında kurulan vakıf.",
+  "detail_sentences": [
+    "Türkiye Teknoloji Takımı Vakfı, T3 ya da T Küp; Türkiye'deki bireylerin teknoloji ürünlerinin geliştirilme süreçlerine katılmalarını sağlamak, ülke içinde yapılacak araştırma-geliştirme ve girişim faaliyetlerini desteklemek amacıyla 2016 yılında kurulan vakıf.",
+    "Teknofest Havacılık, Uzay ve Teknoloji Festivali, Türkiye Teknoloji Takımı Vakfı, Sanayi ve Teknoloji Bakanlığı ve birçok paydaş kurumun desteğiyle düzenlenen Türkiye'nin ilk ve tek havacılık, uzay ve teknoloji festivalidir.",
+    "T3 Vakfı'nın lisans, yüksek lisans ve doktora öğrencilerine sağladığı burs programıdır.",
+    "2017 yılında başlatılan Deneyap Teknoloji Atölyeleri 2020 yılında 363 öğrenci ile ilk mezunlarını vermiştir.",
+    "Mütevelli Heyeti Başkanı Selçuk Bayraktar ve Yönetim Kurulu Başkanı Haluk Bayraktar öncülüğünde kurulmuştur.",
+    "Vakıf, \"Teknoloji Üreten Bir Türkiye Hedefi\" ile araştırma-geliştirme projelerinin desteklenmesinden, yetenekli gençlerin tespit edilmesine ve eğitilmesine; teknoloji alanında girişimcilik kültürünün geliştirilmesine kadar çeşitli alanlarda proje geliştirme ve katkı sağlama misyonu açıklamıştır.",
+    "Teknoloji geliştirme alanında öğrencilerden ve gençlerden oluşan teknoloji takımları kurmak, var olan takımları eğitmek, takımlara yönelik yarışmalar ve turnuvalar düzenlemek ve ulusal ve uluslararası yarışmalara katılımlarını desteklemek.",
+    "Türkiye'de veya başka ülkelerde eğitim kurumlarında öğrenim gören, araştırma geliştirme yapan çocuklara ve gençlere Türkiye içinde veya dışında destek bursları sağlamak.",
+    "Her derece ve türde eğitim kurumları kurmak, inşa etmek, yönetmek, işletmek, eğitim materyalleri geliştirmek veya tedarik etmek, eğitim kurumlarına eğitmen ve öğretmen sağlamak veya bu alanlarda destek olmak.",
+    "Teknoloji ve bilim alanında her türlü faaliyette bulunmak, panel, seminer, fuar, konferans ve söyleşiler, yarışmalar düzenlemek, yayın yapmak.",
+    "Teknoloji geliştirme alanında çalışan gençlerin, bilim insanlarının ve girişimcilerin araştırma geliştirme süreçlerine destek olmak, Türkiye içinde ve dışında toplantı, seminer, sempozyum, konferans ve yarışmalara katılabilmeleri için onlara maddi destek sağlamak.",
+    "Ulusal/uluslararası girişim ya da girişimcileri desteklemek, girişimcileri bu alanlarda çalışma ve yatırım yapmaya teşvik etmek.",
+    "Teknolojik girişim ve projelerin desteklenmesi amacıyla kuluçka merkezleri ve hızlandırıcı benzeri yapılar kurmak ve yönetmek, bu girişim ve projelere yatırımcıların ortak olmasını teşvik edici çalışmalar yapmak.",
+    "Ortaokul ve lise öğrencilerine 10 temel teknoloji alanında 36 ay boyunca ücretsiz eğitimlerin verildiği teknoloji atölyeleridir.",
+    "Atölyelerde verilen eğitimler arasında tasarım ve üretim, robotik ve kodlama, elektronik programlama, nesnelerin interneti yer almaktadır.",
+    "Burs programı kapsamında Eğitmen-Mentor ve Gönüllü olarak iki tür bursiyer seçilir.",
+    "İleri aşama yüksek teknoloji girişimlerini, ofis alanı, teknik uzman desteği, pilot uygulama imkanı, eğitim, prototipleme atölyesi gibi konularda destekleyen bir programdır.",
+    "Otonom teknolojiler, yapay zeka ve makine öğrenmesi, nesnelerin interneti, akıllı ağlar, eğitim teknolojileri öncelik tanınan alanlardır.",
+    "Robotik, havacılık ve uzay, enerji, otonom sistemleri gibi teknoloji alanlarında uluslararası düzeyde kabul görmüş yarışmalara takım halinde hazırlanan gençlerin projelerine malzeme, ulaşım, teknik danışmanlık, çalışma ortamı desteği gibi destekler sağlamak üzere geliştirilmiş bir programdır.",
+    "Kişilerden ve/veya kurum ve kuruluşları ile proje iş birliklerinde bulunmak."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/T3_Vakf%C4%B1?oldid=37540890",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - T3 Vakfı](https://tr.wikipedia.org/wiki/T3_Vakf%C4%B1?oldid=37540890) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "T3 Vakfı",
+    "oldid": 37540890,
+    "revision_timestamp": "2026-07-23T08:08:18Z",
+    "permalink": "https://tr.wikipedia.org/wiki/T3_Vakf%C4%B1?oldid=37540890",
+    "redirected_from": "T3 Vakfı",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "T3 Vakfı",
+        "oldid": 37540890,
+        "permalink": "https://tr.wikipedia.org/wiki/T3_Vakf%C4%B1?oldid=37540890"
+      }
+    ]
+  }
+}

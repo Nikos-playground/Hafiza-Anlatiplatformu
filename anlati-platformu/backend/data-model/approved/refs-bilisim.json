@@ -1,0 +1,50 @@
+{
+  "record_id": "bilisim",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "astronomi",
+      "title": "Astronomi",
+      "score": 0.99,
+      "reason": "Ortak kavram: biçimde"
+    },
+    {
+      "id": "matematiksel-mantik",
+      "title": "Matematiksel mantık",
+      "score": 0.99,
+      "reason": "Ortak kavram: bilimi"
+    },
+    {
+      "id": "harf-1928",
+      "title": "Harf Devrimi",
+      "score": 0.99,
+      "reason": "Ortak kavram: bunun"
+    },
+    {
+      "id": "sosyoloji",
+      "title": "Sosyoloji",
+      "score": 0.99,
+      "reason": "Ortak kavram: bilimi"
+    },
+    {
+      "id": "oyun-teorisi",
+      "title": "Oyun teorisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: biçimde"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "tibbi-antropoloji",
+      "title": "Tıbbi antropoloji",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "seksoloji",
+      "title": "Seksoloji",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

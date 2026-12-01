@@ -1,0 +1,57 @@
+{
+  "id": "kriminoloji",
+  "type": "E5_Event",
+  "title": "Kriminoloji",
+  "time_span": {
+    "begin": "1851",
+    "end": "1913"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "antropoloji",
+  "core_sentence": "Kriminoloji ya da suç bilimi; suçun açıklamasını yapan, suçlu davranışın nedenlerini inceleyen, suçun önlenmesi ve suçlulukla mücadele ile ilgilenen bir bilimsel öğretidir.",
+  "detail_sentences": [
+    "Kriminoloji ya da suç bilimi; suçun açıklamasını yapan, suçlu davranışın nedenlerini inceleyen, suçun önlenmesi ve suçlulukla mücadele ile ilgilenen bir bilimsel öğretidir.",
+    "İngiliz yazar Thomas More, sınırsız suçun daha az ahlaki ve hukuki ama \"sosyolojik\" açıklamasının arayışının yerindeliğinin farkına vararak kriminolojinin doğuşunu sağlamıştır.",
+    "Ancak o devirlerde anlaşılamayan bu görüş geçerliliği görmesi için 18. hatta 19. yüzyılı bekleme zorunda kalacaktır.",
+    "Kriminoloji sözcüğünün mucidinin kim olduğu kesin olarak bilinmemekle birlikte isim babalığı çoğunlukla bir Fransız doktoru olan 1851-1911 yılları arasında yaşayan P.",
+    "Topinard'ın bulduğu yönünde yakıştırmalar yapılmaktadır.",
+    "Ancak İtalyan yargıç Garofalo 1855 yılında La Criminologie (Kriminoloji) adlı kitabını yayınlayarak büyük oranda bu bilimin tanınmasını sağlamıştır.",
+    "1855 tarihinden 1913'e kadar suç ve onun bastırılması amacıyla uluslararası düzeyde birçok kongre \"Kriminal Antropoloji\" adı altında düzenlenmiştir.",
+    "Auguste Comte'nin etkisinde kalan Les Horizons Du Droit Penal (Ceza Yasasının Yeni Ufukları) adlı eserini yayınlayan Dr. Cesare Lombroso'nun, 1876 yılında iki cilt halinde yayınlanan Homo Criminalis (Suçlu İnsan'ıyla) belli yakınlıkları olmakta ve kendisini suç karşısında savunmanın toplumun ödevi olduğu yönünde fikirlerini beyan etti.",
+    "Öylece öncülüğü toplumun korunmasına veren ama artık bunun gerçekleştirmek için yollar öngörene toplumsal savunma kavramının ortaya çıkmasına neden oldu.",
+    "Kriminoloji çoğunlukla bir gözlem bilimi olarak kabul edilmesine rağmen uyumlu bir strateji belirlenmesi ile toplumun suç karşısındaki tepkisinin derinlemesine değişmesine öncelik ederek toplumu daha huzurlu bir zemine oturtmasında ana damar olma vasfını gösterebilir.",
+    "Kriminoloji yalnızca ceza hukukunun yetersizliklerinden doğmakla kalmamış, onun yenilenmesinin koşullarını da belirlemede aktif rol almıştır.",
+    "Suç nedenleri bilimi olarak da tanımlanan Kriminoloji, o kadar geniş bir bilim alanıdır ki, sosyoloji, psikoloji, tıp, psikiyatri gibi daha birçok sosyal bilim dalları ile insan üzerinde etkili olan fen bilimlerinden de faydalanmaktadır.",
+    "Bu bilimlerdeki gelişmelere paralel olarak kriminoloji kendisini geliştirecek ve toplumun sağlığa kavuşmasında bir toplum doktorluğu görevini üstlenecektir.",
+    "Suça karşı açılmış savaşın yetersizliklerinden doğmuş olan kriminoloji günümüzde hala daha tam olarak yerine oturamamıştır.",
+    "Bunda bilim dalının yeterince bilinemeyişi ve siyasetçiler tarafından gevşek politikaların uygulanmasına dayanmaktadır.",
+    "Suçla mücadele edebilmek için suçu tanımanın önemli olduğundan yola çıkılacak olursa özgürlükçü anlayışa dayalı bir bilim ile huzurlu topluma ulaşmak mümkün olabilir.",
+    "Kriminoloji biriminde araştırmalar yapan Roger Hood ve Richard Sparks'ın gözlemleri sonucunda kriminolojinin bir sosyal hizmet türünden ziyade toplumdaki suç olgusuna akılcı bir yaklaşım olarak değerlendirilmektedir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Kriminoloji?oldid=37053453",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:59:37Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Kriminoloji](https://tr.wikipedia.org/wiki/Kriminoloji?oldid=37053453) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Kriminoloji",
+    "oldid": 37053453,
+    "revision_timestamp": "2026-04-20T14:14:17Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Kriminoloji?oldid=37053453",
+    "redirected_from": "Kriminoloji",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Kriminoloji",
+        "oldid": 37053453,
+        "permalink": "https://tr.wikipedia.org/wiki/Kriminoloji?oldid=37053453"
+      }
+    ],
+    "record_id": "kriminoloji"
+  }
+}

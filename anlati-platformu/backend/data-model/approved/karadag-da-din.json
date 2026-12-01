@@ -1,0 +1,62 @@
+{
+  "id": "karadag-da-din",
+  "type": "E5_Event",
+  "title": "Karadağ'da din",
+  "time_span": {
+    "begin": "2012",
+    "end": "2023"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "din",
+  "core_sentence": "Doğu Ortodoks Hristiyanlığı, Karadağ'daki nüfusun %71'ini oluşturmakta ve etnik Karadağlılar ile Sırpların büyük çoğunluğunun tercih ettiği din olmaktadır.",
+  "detail_sentences": [
+    "Doğu Ortodoks Hristiyanlığı, Karadağ'daki nüfusun %71'ini oluşturmakta ve etnik Karadağlılar ile Sırpların büyük çoğunluğunun tercih ettiği din olmaktadır.",
+    "Doğu Ortodoks Hristiyanlığının yanı sıra, etnik Boşnaklar ve Arnavutlardan oluşan önemli bir Sunni İslam topluluğu da mevcuttur ve nüfusun %20'sini oluşturmaktadır.",
+    "Ülkedeki Doğu Ortodoks Hristiyanların çoğunluğu, kanon olarak tanınan Sırp Ortodoks Kilisesi'ne aittir; ancak küçük bir azınlık, Doğu Ortodoks Kilisesi tarafından kanon olarak tanınmayan Karadağ Ortodoks Kilisesi'ne bağlıdır.",
+    "CEDEM tarafından 2020 yılında yapılan bir ankete göre, Karadağ'daki Doğu Ortodoks Hristiyanların yaklaşık %10'u Karadağ Ortodoks Kilisesi'ni tercih ederken, yaklaşık %90'ı Sırp Ortodoks Kilisesi'ni tercih etmiş veya ona bağlı kalmıştır.",
+    "Doğu Ortodoks Hristiyanlığı, Karadağ'da 443,394 inanan ile hakim dindir ve nüfusun %71,1'ini oluşturmaktadır.",
+    "Karadağ'daki Doğu Ortodoksları, ağırlıklı olarak etnik Karadağlılar ve Sırplardan oluşmaktadır.",
+    "Etnik Karadağlıların ve Sırpların çoğu, Karadağ'daki Sırp Ortodoks Kilisesi'ne bağlıdır.",
+    "Bu kilisenin piskoposlukları arasında Karadağ ve Kıyı Metropoliti, Budimlja ve Nikšić Eparşisi, Mileševa Eparşisi'nin bazı kısımları ile Zahumlje ve Hersek Eparşisi'nin bazı kısımları bulunmaktadır.",
+    "Etnik Karadağlılar, Sırp Ortodoks Kilisesi ile Doğu Ortodoks Kilisesi tarafından kanon olarak tanınmayan Karadağ Ortodoks Kilisesi arasında bölünmüştür; bu kilise Sırp Ortodoks Kilisesi ve diğer özerk Ortodoks Kiliseleri tarafından kanon dışı, şizmatik, sapkın ve siyasi bir icat olarak kabul edilmektedir.",
+    "Çoğu Katolik, etnik Arnavutlar ve Hırvatlar ile bazı Karadağlılardır.",
+    "Müslümanlar, ülkedeki en büyük azınlık dinini oluştururlar.",
+    "2023'te Karadağ'daki 124,668 Müslüman, toplam nüfusun %19,99'unu oluşturmuştur.",
+    "Karadağ'daki Müslümanlar iki ana gruba ve daha fazla alt gruba ayrılmaktadır: - Boşnakça konuşan etnik Boşnak Müslümanlar - Diğer Slav Müslümanları (etnik Müslümanlar), Goraniler dahil olmak üzere, etnik kimlik yerine din ile tanımlanan diğer Slav Müslümanları - Arnavut Müslümanlar - Arnavutça konuşan etnik Arnavut Müslümanlar - Romanlar İslam, Sandžak coğrafi bölgesinin bir parçası olan kuzeydoğu belediyelerinde ve Arnavutların çoğunlukta olduğu belediyelerde hakim dindir.",
+    "İslam, Gusinje, Petnjica, Plav, Rožaje, Tuzi ve Ulcinj belediyelerinde çoğunluk dinidir.",
+    "2022 yılında Dünya Yahudi Kongresi'ne göre, ülkede yaklaşık 400 ila 500 Yahudi bulunmaktadır.",
+    "Yahudi halkına ve seküler medeniyete katkılarına yüksek bir saygı vardır.",
+    "Şubat 2012'de Karadağ Başbakanı Igor Lukšić, Karadağ Yahudi toplumu ile Yahudilerin Karadağ'da bir azınlık olarak resmi tanınmasını sağlayan bir anlaşma imzalamıştır.",
+    "Bu anlaşma, Yahudiliği, Doğu Ortodoks Kilisesi, Katolik Kilisesi ve İslam ile birlikte ülkenin dördüncü resmi dini olarak da kabul etmiştir.",
+    "Karadağ yasaları, dini özgürlüğü garanti eder ve çeşitli dini ayrımcılık biçimlerini yasaklar; ayrıca ülkede resmi bir din bulunmadığını belirtir.",
+    "Hükûmet, dini gruplara bazı mali yardımlar sağlamaktadır.",
+    "2017 yılında Avrupa Konseyi tarafından Karadağ Ombudsmanı Ofisi ile işbirliği içinde yapılan bir ankete göre, katılımcıların %45'i dini ayrımcılığa maruz kaldıklarını bildirmiştir.",
+    "2023'te, ülke dini özgürlük konusunda 4 üzerinden 3 puan almıştır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Karada%C4%9F%27da_din?oldid=34600113",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:14:12Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Karadağ'da din](https://tr.wikipedia.org/wiki/Karada%C4%9F%27da_din?oldid=34600113) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Karadağ'da din",
+    "oldid": 34600113,
+    "revision_timestamp": "2025-01-08T13:48:19Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Karada%C4%9F%27da_din?oldid=34600113",
+    "redirected_from": "Karadağ'da din",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Karadağ'da din",
+        "oldid": 34600113,
+        "permalink": "https://tr.wikipedia.org/wiki/Karada%C4%9F%27da_din?oldid=34600113"
+      }
+    ],
+    "record_id": "karadag-da-din"
+  }
+}

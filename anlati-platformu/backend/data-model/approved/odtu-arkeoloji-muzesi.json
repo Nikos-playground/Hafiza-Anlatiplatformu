@@ -1,0 +1,46 @@
+{
+  "id": "odtu-arkeoloji-muzesi",
+  "type": "E5_Event",
+  "title": "ODTÜ Arkeoloji Müzesi",
+  "time_span": {
+    "begin": "1969",
+    "end": "1969"
+  },
+  "actors": [],
+  "place": "Türkiye",
+  "discipline": "antropoloji",
+  "core_sentence": "ODTÜ Arkeoloji Müzesi; Ankara'nın Çankaya ilçesinde, ODTÜ yerleşkesi içinde bulunan bir arkeoloji müzesidir.",
+  "detail_sentences": [
+    "ODTÜ Arkeoloji Müzesi; Ankara'nın Çankaya ilçesinde, ODTÜ yerleşkesi içinde bulunan bir arkeoloji müzesidir.",
+    "Koçumbeli yerleşmesinden çanak-çömlek buluntuları, taş ve kemik aletler, idoller, hayvan figürinleri, ağırşaklar ve damga mühürleri (ODTÜ Arkeoloji Müzesi, asma kat)",
+    "Yalıncak'tan çanak-çömlek buluntuları ve sikkeler (ODTÜ Arkeoloji Müzesi, asma kat)",
+    "Frig Nekropolü'nden bulunan tümülüslerden elde edilen Frig kültürü eserleri (ODTÜ Arkeoloji Müzesi, birinci kat)",
+    "1969 yılında, Kemal Kurdaş tarafından kurulan müze; Orta Doğu Teknik Üniversitesi'ne bağlı olup, ODTÜ - Tarihsel Çevre Değerlerini Araştırma Merkezi (TAÇDAM) bünyesinde hizmet vermekte ve Anadolu Medeniyetleri Müzesi Müdürlüğünce denetlenmektedir.",
+    "Müzenin amacı kampüs arazisi içindeki Yalıncak ve Koçumbeli gibi ören yerleri ile Ankara'daki Frig Nekropolü'nde bulunan eserlerin korunması ve sergilenmesidir.",
+    "Ayrıca müze; Türkiye'deki ilk üniversite müzesidir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/ODT%C3%9C_Arkeoloji_M%C3%BCzesi?oldid=37323115",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - ODTÜ Arkeoloji Müzesi](https://tr.wikipedia.org/wiki/ODT%C3%9C_Arkeoloji_M%C3%BCzesi?oldid=37323115) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "ODTÜ Arkeoloji Müzesi",
+    "oldid": 37323115,
+    "revision_timestamp": "2026-06-15T08:16:04Z",
+    "permalink": "https://tr.wikipedia.org/wiki/ODT%C3%9C_Arkeoloji_M%C3%BCzesi?oldid=37323115",
+    "redirected_from": "ODTÜ Arkeoloji Müzesi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "ODTÜ Arkeoloji Müzesi",
+        "oldid": 37323115,
+        "permalink": "https://tr.wikipedia.org/wiki/ODT%C3%9C_Arkeoloji_M%C3%BCzesi?oldid=37323115"
+      }
+    ]
+  }
+}

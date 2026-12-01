@@ -1,0 +1,60 @@
+{
+  "id": "david-baltimore",
+  "type": "E5_Event",
+  "title": "David Baltimore",
+  "time_span": {
+    "begin": "1938",
+    "end": "2025"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "bilim",
+  "core_sentence": "David Baltimore (7 Mart 1938 - 6 Eylül 2025), Fizyoloji veya Tıp ödülü kategorisinde Nobel sahibi Amerikalı biyolog ve üniversite idarecisi.",
+  "detail_sentences": [
+    "David Baltimore (7 Mart 1938 - 6 Eylül 2025), Fizyoloji veya Tıp ödülü kategorisinde Nobel sahibi Amerikalı biyolog ve üniversite idarecisi.",
+    "David Baltimore, 1990-1991 yılları arasında Rockfeller Üniversitesi'nde, 1997 yılından 2006 yılına dek Kaliforniya Teknoloji Enstitüsü'nde, 2007 yılında ise Amerikan İlim Geliştirme Derneği'nde başkanlık yaptı.",
+    "Baltimore, 1938 yılında New York'ta dünyaya geldi.",
+    "Annesi Gertrude Lipschitz ve babası Richard Baltimore'du.",
+    "Liseye Great Neck North'ta devam etti ve 1956 yılında mezun oldu.",
+    "Biyolojiye olan ilgisinin lise yıllarında Bar Harbor Maine'de bulunan Jackson Laboratuvarı geçirdiği bir yaz dolayısıyla başladığını söylemiştir.",
+    "1960 yılında, Pensilvanya'da bulunan Swarthmore Üniversitesi'nden kimya alanında lisans derecesi aldı.",
+    "Doktorasına MIT'de biyofizik alanında başlamasına karşın, virüslerle ilgili çalışmak amacıyla bıraktı.",
+    "Doktora derecesini 1964 yılında New York'ta bulunan Rockfeller Üniversitesi'nden aldı.",
+    "MIT ve Albert Einstein Tıp Okulu'ndaki doktora sonrası çalışmalarından ve Salk Enstitüsü'ndeki araştırmalarından sonra, 1968 yılında Massachusetts Teknoloji Enstitüsü kadrosuna katıldı.",
+    "Baltimore ayrıca, 1974 yılında Amerikan Bilim ve Sanat Akademisi'ne üye olarak da seçilmiştir.",
+    "1975 yılında Howard Temin ve Renato Dulbecco ile birlikte Fizyoloji veya Tıp ödülü kategorisinde Nobel kazandı.",
+    "Ödül kendisine \"hücrenin genetik materyali ve tümör virüsleri arasındaki etkileşimi keşiflerinden dolayı\" verilmiştir.",
+    "Baltimore'un virolojiye olan bu katkısı ters transkriptaz'ın keşfidir.",
+    "RNA'yı DNA'ya çeviren bu enzim HIV ve benzeri retrovirüslerin yeniden üretiminde temeldir.",
+    "Aynı zaman diliminde, bağımsız olarak Howard Temin ve Renato Dulbecco'nun yaptığı kanser araştırmasında da keşfedilmiştir.",
+    "Aynı yıl düzenlenen Asilomar rekombinant DNA teknolojisi konferansının organizatörlüğünü yaptı.",
+    "1982'de MIT'nin Whitehead Biyomedikal Araştırmalar Enstitüsü kurucu yöneticisi olarak atandı ve 1990 yılına dek bu görevde kaldı.",
+    "1968 yılında Dr. Alice S. Huang ile evlenmiştir ve bir kız çocuğu vardır.",
+    "Baltimore, 6 Eylül 2025'te Massachusetts'teki Woods Hole'daki evinde kanserden öldü, 87 yaşındaydı."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/David_Baltimore?oldid=38100539",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:07:07Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - David Baltimore](https://tr.wikipedia.org/wiki/David_Baltimore?oldid=38100539) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "David Baltimore",
+    "oldid": 38100539,
+    "revision_timestamp": "2026-10-01T12:48:54Z",
+    "permalink": "https://tr.wikipedia.org/wiki/David_Baltimore?oldid=38100539",
+    "redirected_from": "David Baltimore",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "David Baltimore",
+        "oldid": 38100539,
+        "permalink": "https://tr.wikipedia.org/wiki/David_Baltimore?oldid=38100539"
+      }
+    ],
+    "record_id": "david-baltimore"
+  }
+}

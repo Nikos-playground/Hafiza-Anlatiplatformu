@@ -1,0 +1,52 @@
+{
+  "id": "baskahraman",
+  "type": "E5_Event",
+  "title": "Başkahraman",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "edebiyat",
+  "core_sentence": "Başkahraman (Protagonist adı; Yunanca πρωταγωνιστής, protagonistés, Ana- veya ilk - hareket eden, πρώτος, prótos ilk ve άγω, ágo \"harekete geçiyorum, hareket ediyorum, yönetiyorum\" kelimelerinden türemiştir), birinci şahıs ya da eksen karakter olarak da bilinir.",
+  "detail_sentences": [
+    "Başkahraman (Protagonist adı; Yunanca πρωταγωνιστής, protagonistés, Ana- veya ilk - hareket eden, πρώτος, prótos ilk ve άγω, ágo \"harekete geçiyorum, hareket ediyorum, yönetiyorum\" kelimelerinden türemiştir), birinci şahıs ya da eksen karakter olarak da bilinir.",
+    "Hikâyeye yön verecek önemli kararları alır, en çok engelle karşılan karakterdir ve hikâyeyi ileriye doğru hareket ettirir.",
+    "Bir hikâyenin içinde altplan varsa ya da anlatı birden fazla her hikâyeden oluşuyorsa her hikâyenin kendi protagonisti olabilir.",
+    "Protagonist, izleyicinin ya da okuyucunun hikâyesini en yakından takip ettiği karakterdir ve karşısında antagonist karakter olur.",
+    "Antagonist, engeller yaratır, protagonisti test etmek için çatışmalar üretir, olayları karmaşıklaştırır.",
+    "Protagonistin karakterinin güçlü ve zayıf yanlarının ortaya çıkmasını sağlar.",
+    "Yunan tragedyasinda ilk, ana rolü canlandıran kişiye verilen isimdir.",
+    "İkinci ve üçüncü rol anlamında kullanılan terimler ise Deuteragonist ve Tritagonisttir.",
+    "Günümüzde \"Başkahraman\" denilince, edebiyat ve filmlerdeki başrol oyuncusu; bir romanın, anlatının veya diğer bir edebî ya da filmsel yapıtın kahramanı anlaşılır.",
+    "Yani çok genel anlamıyla protagonist, bir olay ya da olaylar dizisinin ana icracısı olarak tanımlanabilir.",
+    "Protagonistin, yapıtın başlığındaki figürle birebir aynı olması gerekli olmasa da pratikte bu, sık karşılaşılan bir durumdur.",
+    "Bir protagonistin karşı oyuncusu da Antagonist (Yunancı: ανταγωνιστής, antagonistís kelime anlamıyla \"-e karşı hareket eden\") olarak adlandırılır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Ba%C5%9Fkahraman?oldid=38522481",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:17:57Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Başkahraman](https://tr.wikipedia.org/wiki/Ba%C5%9Fkahraman?oldid=38522481) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Başkahraman",
+    "oldid": 38522481,
+    "revision_timestamp": "2026-11-08T15:04:48Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Ba%C5%9Fkahraman?oldid=38522481",
+    "redirected_from": "Başkahraman",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Başkahraman",
+        "oldid": 38522481,
+        "permalink": "https://tr.wikipedia.org/wiki/Ba%C5%9Fkahraman?oldid=38522481"
+      }
+    ],
+    "record_id": "baskahraman"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "etnografik-grup",
+  "type": "E5_Event",
+  "title": "Etnografik grup",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "antropoloji",
+  "core_sentence": "Etnografik grup veya etnokültürel grup, içinde yer aldığı daha geniş etnik gruptan kendisini ayırt eden kültürel özelliklere sahip topluluktur.",
+  "detail_sentences": [
+    "Etnografik grup veya etnokültürel grup, içinde yer aldığı daha geniş etnik gruptan kendisini ayırt eden kültürel özelliklere sahip topluluktur.",
+    "Başka bir deyişle, etnografik grubun üyeleri kendilerini aynı zamanda daha geniş etnik grubun üyeleri olarak görür; bu grupla ortak bir kolektif bilinç paylaşırken kendilerine özgü ayrı bir kolektif bilince de sahip olabilirler.",
+    "Etnografik grupların, parçası oldukları daha geniş etnik grupla önemli ölçüde asimile oldukları; ancak konuşma dili, din, giyim veya diğer kültürel unsurlar gibi kültürel değerlerle bağlantılı ayırt edici özelliklerini korudukları kabul edilir.",
+    "Etnografik grup kavramına Batı literatüründe nadiren rastlanır ve bu kavram, 20. yüzyılın sonlarında eski Sovyetler Birliği ve Doğu Bloku ülkelerinde yapılan etnografik araştırmalarla ilişkilendirilmiştir.",
+    "Terim, örneğin Bulgar , Gürcü , Macar ve Polonyalı etnografların çalışmalarında kullanılmıştır.",
+    "Ukrayna araştırmaları alanında uzmanlaşmış Amerikalı tarihçi Paul R.",
+    "Magocsi, etnografik grup kavramını etnik grup kavramıyla yakından ilişkili olarak tanımlamıştır.",
+    "Bazı araştırmacılar ise etnografik grup terimini etnik grup ile eş anlamlı kullanmaktadır.",
+    "Bununla birlikte bazı araştırmacılar, etnografik grubun etnik gruptan ayrı bir kavram olduğu görüşünü reddetmiştir; ayrıca yakın tarihli çalışmaların çoğunun etnografik grup ile etnik grup arasında ayrım yapmadığı ileri sürülmüştür.",
+    "Etnografik grup ayrımına bir örnek, Karpat Rutenyası'ndaki Rusinler etnik grubunun Lemkolar, Boykolar ve Hutsullar şeklinde etnografik gruplara ayrılmasıdır.",
+    "Bazı araştırmacılar tarafından etnografik grup olarak tanımlanan diğer topluluklar arasında Bulgaristan'daki Pomaklar, Polonya'daki Lipka Tatarları, Gürcistan'daki Acaralılar ve Hevsuriler, Almanya'daki Bavyeralılar ile Irak ve İran'daki Feyli Kürtleri bulunmaktadır.",
+    "Türkiye'de ise, Manavlar, Çepniler, Avşarlar, Türkmenler, Yörükler ve benzeri topluluklar etnografik grup olarak tanımmıştır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Etnografik_grup?oldid=38221315",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:27:40Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Etnografik grup](https://tr.wikipedia.org/wiki/Etnografik_grup?oldid=38221315) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Etnografik grup",
+    "oldid": 38221315,
+    "revision_timestamp": "2026-10-11T03:12:15Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Etnografik_grup?oldid=38221315",
+    "redirected_from": "Etnografik grup",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Etnografik grup",
+        "oldid": 38221315,
+        "permalink": "https://tr.wikipedia.org/wiki/Etnografik_grup?oldid=38221315"
+      }
+    ],
+    "record_id": "etnografik-grup"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "record_id": "husun-ve-siir",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "cumhuriyet-bilim-ve-teknoloji",
+      "title": "Cumhuriyet Bilim ve Teknoloji",
+      "score": 0.99,
+      "reason": "Ortak kavram: birinci"
+    },
+    {
+      "id": "yenibutuncu-siir",
+      "title": "Yenibütüncü Şiir",
+      "score": 0.99,
+      "reason": "Ortak kavram: açısından"
+    },
+    {
+      "id": "turkiye-de-medya",
+      "title": "Türkiye'de medya",
+      "score": 0.99,
+      "reason": "Ortak kavram: birinci"
+    },
+    {
+      "id": "stuttgart-bilimsel-illustratorler-veritabani-1450-1950",
+      "title": "Stuttgart Bilimsel İllüstratörler Veritabanı 1450-1950",
+      "score": 0.99,
+      "reason": "Ortak kavram: den"
+    },
+    {
+      "id": "istanbul-tarihi",
+      "title": "İstanbul tarihi",
+      "score": 0.99,
+      "reason": "Ortak kavram: olmak"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "nobel-ekonomi-odulu-sahipleri-listesi",
+      "title": "Nobel Ekonomi Ödülü sahipleri listesi",
+      "score": 0.98,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "tubitak-bilim-odulu",
+      "title": "TÜBİTAK Bilim Ödülü",
+      "score": 0.98,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

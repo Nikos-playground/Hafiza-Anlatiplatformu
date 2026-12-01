@@ -1,0 +1,31 @@
+{
+  "record_id": "uluslararasi-astronomi-birligi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "avrupa-uzay-ajansi",
+      "title": "Avrupa Uzay Ajansı",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bilim-radyoaktivite-1896",
+      "title": "Radyoaktivite: Curie ve Becquerel",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "louis-neel",
+      "title": "Louis Néel",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "paris-universitesi",
+      "title": "Paris Üniversitesi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

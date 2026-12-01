@@ -1,0 +1,54 @@
+{
+  "id": "dolu-topu",
+  "type": "E5_Event",
+  "title": "Dolu topu",
+  "time_span": {
+    "begin": "2006",
+    "end": "2008"
+  },
+  "actors": [],
+  "place": "Fransa",
+  "discipline": "bilim",
+  "core_sentence": "Dolu topu,atmosferde dolu tanelerinin oluşumunu bozduğu iddia edilen bir şok dalgası üreticisidir.",
+  "detail_sentences": [
+    "Dolu topu,atmosferde dolu tanelerinin oluşumunu bozduğu iddia edilen bir şok dalgası üreticisidir.",
+    "Bu cihazlar, kullanıldıklarında sıklıkla çiftçiler ve komşular arasında anlaşmazlığa neden olur.",
+    "Çünkü bir fırtına yaklaşırken ve bölgeden geçene kadar her 1 ila 10 saniyede bir tekrar tekrar ateşlenirler, ancak etkinliklerine dair bilimsel bir kanıt yoktur.",
+    "Fransa'nın bağcılık bölgelerinde, kilise çanları geleneksel olarak yaklaşmakta olan fırtınalara karşı çalınırdı ve daha sonra bunların yerini roketler veya toplar aldı.",
+    "Makinenin alt bölmesinde bir asetilen ve oksijen karışımı ateşlenir.",
+    "Ortaya çıkan patlama boyundan geçerek koninin içine girerken bir şok dalgasına dönüşür.",
+    "Bu şok dalgası daha sonra, üreticilerin dolu tanelerinin büyüme aşamasını bozduğunu iddia ettiği bir müdahale olarak, yukarıdaki bulut oluşumlarının içinden geçer.",
+    "Üreticiler, normalde dolu olarak düşecek olan şeyin daha sonra sulu kar veya yağmur olarak düştüğünü iddia etmektedirler.",
+    "Gelişen dolu tanelerini etkilemek için fırtına yaklaşırken makinenin çalışmasının kritik olduğu söyleniyor, ancak tüm üreticiler cihazlarının etkili alan yarıçapının doğrudan yukarıda 500 m'den az olduğu konusunda hemfikir.",
+    "Bu cihazların etkinliği lehine hiçbir kanıt yoktur.",
+    "Meteorologische Zeitschrift dergisinde Jon Wieringa ve Iwan Holleman tarafından 2006 yılında yapılan bir inceleme, çeşitli olumsuz ve sonuçsuz bilimsel ölçümleri özetleyerek \"topların veya patlayıcı roketlerin kullanılması, para ve çaba kaybıdır\" sonucuna vardı.",
+    "Dolu toplarının etkinliğinden teorik bir bakış açısıyla şüphe etmek için de sebep vardır.",
+    "Örneğin, gök gürültüsü çok daha güçlü bir sonik dalgadır ve genellikle dolu oluşturan aynı fırtınalarda bulunur, ancak yine de dolu tanelerinin büyümesini engellemiyor gibi görünmektedir.",
+    "Boulder, Colorado'daki Ulusal Atmosfer Araştırmaları Merkezi'nde bulut fizikçisi olan Charles Knight, 10 Temmuz 2008'de bir gazete makalesinde şöyle dedi: \"Bilim camiasında dolu toplarını doğrulayacak kimseyi bulamıyorum, ancak inananlar var."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Dolu_topu?oldid=36864396",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:51:40Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Dolu topu](https://tr.wikipedia.org/wiki/Dolu_topu?oldid=36864396) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Dolu topu",
+    "oldid": 36864396,
+    "revision_timestamp": "2026-03-04T06:56:57Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Dolu_topu?oldid=36864396",
+    "redirected_from": "Dolu topu",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Dolu topu",
+        "oldid": 36864396,
+        "permalink": "https://tr.wikipedia.org/wiki/Dolu_topu?oldid=36864396"
+      }
+    ],
+    "record_id": "dolu-topu"
+  }
+}

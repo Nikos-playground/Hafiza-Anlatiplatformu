@@ -1,0 +1,50 @@
+{
+  "record_id": "robert-hooke",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "bilim-evrim-1859",
+      "title": "Evrim Kuramı: Darwin ve doğal seçilim",
+      "score": 0.99,
+      "reason": "Ortak kavram: robert"
+    },
+    {
+      "id": "einstein-1905",
+      "title": "Einstein'ın mucize yılı",
+      "score": 0.99,
+      "reason": "Ortak kavram: özellikle"
+    },
+    {
+      "id": "darwin-1859",
+      "title": "Darwin'in Türlerin Kökeni",
+      "score": 0.99,
+      "reason": "Ortak kavram: robert"
+    },
+    {
+      "id": "bilim-gorelilik-1905",
+      "title": "Görelilik: Einstein'ın mucize yılı",
+      "score": 0.94,
+      "reason": "Ortak kavram: özellikle"
+    },
+    {
+      "id": "derek-parfit",
+      "title": "Derek Parfit",
+      "score": 0.86,
+      "reason": "Ortak kavram: yaşında"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "fransiz-1789",
+      "title": "Fransız Devrimi",
+      "score": 0.8,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "e-e-evans-pritchard",
+      "title": "E. E. Evans-Pritchard",
+      "score": 0.76,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

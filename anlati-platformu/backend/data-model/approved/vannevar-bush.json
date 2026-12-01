@@ -1,0 +1,67 @@
+{
+  "id": "vannevar-bush",
+  "type": "E5_Event",
+  "title": "Vannevar Bush",
+  "time_span": {
+    "begin": "1919",
+    "end": "1980"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "bilim",
+  "core_sentence": "Dünya Savaşı sırasında Amerikalı mühendis, mucit ve bilim yöneticisiydi.",
+  "detail_sentences": [
+    "Dünya Savaşı sırasında Amerikalı mühendis, mucit ve bilim yöneticisiydi.",
+    "Radardaki önemli gelişmeler ve Manhattan Projesi'nin başlatılması ve erken yönetimi dahil olmak üzere, savaş zamanı askeri Ar-Ge'nin neredeyse tamamının yürütüldüğü ABD Bilimsel Araştırma ve Geliştirme Ofisi'ne (OSRD) başkanlık etti.",
+    "Ulusal güvenlik ve ekonomik refah için bilimsel araştırmanın önemini vurguladı ve Ulusal Bilim Vakfı'nın kurulmasına yol açan hareketin başlıca sorumlusuydu.",
+    "Bush, 1919'da Massachusetts Teknoloji Enstitüsü'de (MIT) Elektrik Mühendisliği Bölümü'ne girdi ve 1922'de Raytheon Company'ye dönüşen şirketi kurdu.",
+    "Bush, 1932'de MIT'in başkan yardımcısı ve MIT Mühendislik Okulu'nun dekanı ve 1938'de Washington'daki Carnegie Enstitüsü'nün başkanı oldu.",
+    "Bush, kariyeri boyunca kendi icatlarının bir dizi patentini aldı.",
+    "Özellikle analog bilgisayarlar üzerindeki mühendislik çalışmaları ve memex ile tanınır.",
+    "1927'den başlayarak Bush, diferansiyel denklemleri 18 bağımsız değişkenle kadar çözebilen bazı dijital bileşenlere sahip bir analog bilgisayar olan bir diferansiyel analizör yaptı.",
+    "Bush ve diğerlerinin MIT'deki çalışmalarının bir kolu, dijital devre tasarım teorisinin başlangıcıydı.",
+    "1930'larda geliştirmeye başladığı memex (Emanuel Goldberg'in 1928'deki \"İstatistiksel Makine\"sinden büyük ölçüde etkilenmiştir), hiper metninkine benzer bir yapıya sahip varsayımsal, ayarlanabilir bir mikrofilm görüntüleyiciydi.",
+    "Memex ve Bush'un 1945 tarihli makalesi \" As We May Think \", onun gelecek vizyonundan ilham alan nesiller boyu bilgisayar bilimcilerini etkiledi.",
+    "Bush, 1938'de Ulusal Havacılık Danışma Komitesi'ne (NACA) atandı ve kısa süre sonra başkanı oldu.",
+    "Ulusal Savunma Araştırma Komitesi'nin (NDRC) başkanı ve daha sonra OSRD'nin direktörü olarak Bush, önde gelen altı bin kadar Amerikalı bilim adamının bilimin savaşa uygulanmasındaki faaliyetlerini koordine etti.",
+    "Dünya Savaşı sırasında tanınmış bir politika yapıcı ve kamu entelektüeliydi.",
+    "NDRC ve OSRD'nin başkanı olarak Manhattan Projesi'ni başlattı ve hükümetin en üst düzeylerinden en yüksek önceliği almasını sağladı.",
+    "1945'te Amerika Birleşik Devletleri Başkanı'na sunduğu raporda Bush, bilime verilen hükümet desteğinin genişletilmesi çağrısında bulundu ve Ulusal Bilim Vakfı'nın kurulması için baskı yaptı.",
+    "Bush, 1943'te AIEE'nin Edison Madalyasını aldı, \"özellikle matematiğin mühendislik problemlerine yeni uygulamalarının geliştirilmesi yoluyla elektrik mühendisliğinin ilerlemesine yaptığı katkı ve savaş araştırma programına rehberlik etmede ulusa yaptığı üstün hizmet için.",
+    "1949'da, araştırma ve geliştirme lideri olarak katkılarından dolayı Endüstriyel Araştırma Enstitüsü'nden IRI Madalyası aldı.",
+    "Başkan Truman, 1948'de Bush'a bronz meşe yaprağı kümesiyle Liyakat Madalyası verdi.",
+    "Başkan Lyndon Johnson, 1963'te kendisine Ulusal Bilim Madalyası verdi.",
+    "Groves'a Şubat 1970'te Atom Enerjisi Komisyonu'ndan eşsiz Atom Öncüleri Ödülü'nü takdim etti.",
+    "Bush, 1948'de İngiliz İmparatorluğu Nişanı Şövalye Komutanı ve 1955'te Fransız Légion d'honneur oldu.",
+    "1980'de Ulusal Bilim Vakfı, kamu hizmetine yaptığı katkıları onurlandırmak için Vannevar Bush Ödülü'nü yarattı.",
+    "Vannevar Bush belgeleri birkaç yerde bulunuyor ve koleksiyonun çoğu Kongre Kütüphanesi'nde tutuluyor.",
+    "Ek belgeler MIT Enstitüsü Arşivleri ve Özel Koleksiyonları, Carnegie Enstitüsü ve Ulusal Arşivler ve Kayıtlar İdaresi tarafından tutulmaktadır.",
+    "Yayınları. (yayınlanan makalelerin tam listesi:).",
+    "Massachusetts Institute of Technology, Department of Distinctive Collections, Cambridge, Massachusetts."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Vannevar_Bush?oldid=38098832",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:31:08Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Vannevar Bush](https://tr.wikipedia.org/wiki/Vannevar_Bush?oldid=38098832) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Vannevar Bush",
+    "oldid": 38098832,
+    "revision_timestamp": "2026-10-01T07:39:15Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Vannevar_Bush?oldid=38098832",
+    "redirected_from": "Vannevar Bush",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Vannevar Bush",
+        "oldid": 38098832,
+        "permalink": "https://tr.wikipedia.org/wiki/Vannevar_Bush?oldid=38098832"
+      }
+    ],
+    "record_id": "vannevar-bush"
+  }
+}

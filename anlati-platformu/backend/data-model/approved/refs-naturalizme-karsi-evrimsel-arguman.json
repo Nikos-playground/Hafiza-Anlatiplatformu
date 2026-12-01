@@ -1,0 +1,49 @@
+{
+  "record_id": "naturalizme-karsi-evrimsel-arguman",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "acicilik",
+      "title": "Acıcılık",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "agorizm",
+      "title": "Agorizm",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "algisal-yuk-teorisi",
+      "title": "Algısal yük teorisi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bakim-etigi",
+      "title": "Bakım etiği",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bilissel-devrim",
+      "title": "Bilişsel devrim",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bilissel-dilbilim",
+      "title": "Bilişsel dilbilim",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bilisselcilik-psikoloji",
+      "title": "Bilişselcilik (psikoloji)",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

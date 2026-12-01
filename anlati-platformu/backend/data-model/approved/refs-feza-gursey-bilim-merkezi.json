@@ -1,0 +1,50 @@
+{
+  "record_id": "feza-gursey-bilim-merkezi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "turkiye-siyasi-tarihi",
+      "title": "Türkiye siyasi tarihi",
+      "score": 0.99,
+      "reason": "Ortak kavram: kurulmuş"
+    },
+    {
+      "id": "istanbul-saglik-ve-teknoloji-universitesi",
+      "title": "İstanbul Sağlık ve Teknoloji Üniversitesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: kurulmuş"
+    },
+    {
+      "id": "erimtan-arkeoloji-ve-sanat-muzesi",
+      "title": "Erimtan Arkeoloji ve Sanat Müzesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: ankara"
+    },
+    {
+      "id": "bilim-agaci",
+      "title": "Bilim Ağacı",
+      "score": 0.99,
+      "reason": "Ortak kavram: adının"
+    },
+    {
+      "id": "openai",
+      "title": "OpenAI",
+      "score": 0.84,
+      "reason": "Ortak kavram: nisan"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "sevket-aziz-kansu",
+      "title": "Şevket Aziz Kansu",
+      "score": 0.77,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ankara-universitesi-dil-ve-tarih-cografya-fakultesi",
+      "title": "Ankara Üniversitesi Dil ve Tarih-Coğrafya Fakültesi",
+      "score": 0.74,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

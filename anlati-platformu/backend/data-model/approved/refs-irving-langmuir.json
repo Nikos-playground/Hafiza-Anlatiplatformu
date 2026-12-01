@@ -1,0 +1,25 @@
+{
+  "record_id": "irving-langmuir",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "almanya-da-bilim-ve-teknoloji",
+      "title": "Almanya'da bilim ve teknoloji",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "erich-fromm",
+      "title": "Erich Fromm",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "otto-hahn",
+      "title": "Otto Hahn",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

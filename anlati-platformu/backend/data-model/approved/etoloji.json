@@ -1,0 +1,58 @@
+{
+  "id": "etoloji",
+  "type": "E5_Event",
+  "title": "Etoloji",
+  "time_span": {
+    "begin": "1823",
+    "end": "1977"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "bilim",
+  "core_sentence": "Etoloji, hayvan davranışlarını inceleyen zooloji alt dalıdır.",
+  "detail_sentences": [
+    "Etoloji, hayvan davranışlarını inceleyen zooloji alt dalıdır.",
+    "Etoloji, özellikle evrim, nöroanatomi ve ekoloji gibi bazı bilim dallarıyla sıkı bir iş birliği içinde yürütülen, laboratuvar ve alan çalışmalarını kapsar.",
+    "Etolojinin amacı belirli bir hayvan grubunu değil, onların davranışlarını incelemektir ve çoğu kez tek bir davranış kalıbının, örneğin saldırganlığın değişik hayvanlarda nasıl ortaya çıktığını araştırır.",
+    "Nöroetoloji olarak ayrılmış bir dalı daha bulunur.",
+    "Özellikle etoloji üzerine çalışan zoologlara etolog denir.",
+    "Etoloji, Biyolojinin bir alt dalı olduğundan ve Evrim Teorisi ve Doğal seçilim ile bağdaştırıldığından ilk etolog Charles Darwin olarak görülmektedir.",
+    "Darwin'in yazdığı İnsan ve Hayvanlarda Duyguların İfadesi kitabı birçok etoloğu etkilemiştir.",
+    "Henri Fabre (1823-1915), yaban arılarında yaptığı gözlemlerle böcek davranışlarının karmaşıklığına vurgu yapmıştır.",
+    "Arı kolonilerinde arılar yaşlarına bağlı olarak görev dağılımı yaparlar işçi arılar önce kovan içindeki görevlerde çalışırken daha sonra \"tarlacı\" dediğimiz ünvanı alırlar ve kovana su, nektar, polen gibi kaynakları getirirler.",
+    "İyi bir kaynak keşfetmiş olan arılar, kovana geri döndüklerinde diğer arılara kaynak hakkında haber verirler.",
+    "Bunun için de arı danslarını kullanırlar.",
+    "Eğer bir arı, kovana çok yakınlarda (50m-100m) Saat yönüne ve tersine çemberler çizerek diğer arılara yakınlarda bir kaynak olduğunu haber verirler.",
+    "Kovandan uzakta bulunan kaynakların varlığını haber vermek için arılar sallanı dansını kullanır.",
+    "Bir kaynak keşfetmiş olan arı, sallanarak düz bir çizgi üzerinde ilerler.",
+    "Ardından sağa ya da sola bir dönüş yapıp vücudunu sallamayı bırakarak yarım dairesel bir hareketle dansına başladığı noktaya döner.",
+    "Bir batı ova gorili olan Goril Koko işaret dili konuşabilmektedir.",
+    "1972 ile 1977 arasında Koko'ya, birkaç bebek IQ testi uygulandı.",
+    "Yavaş ama zihinsel engelli olmayan bir insan bebeği ile karşılaştırılabilen 70-90 aralığında puanlar aldı."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Etoloji?oldid=34166764",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:00:11Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Etoloji](https://tr.wikipedia.org/wiki/Etoloji?oldid=34166764) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Etoloji",
+    "oldid": 34166764,
+    "revision_timestamp": "2024-11-03T11:26:35Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Etoloji?oldid=34166764",
+    "redirected_from": "Etoloji",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Etoloji",
+        "oldid": 34166764,
+        "permalink": "https://tr.wikipedia.org/wiki/Etoloji?oldid=34166764"
+      }
+    ],
+    "record_id": "etoloji"
+  }
+}

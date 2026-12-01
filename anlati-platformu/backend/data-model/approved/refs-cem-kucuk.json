@@ -1,0 +1,49 @@
+{
+  "record_id": "cem-kucuk",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "ahmet-cemal",
+      "title": "Ahmet Cemal",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ayse-sevim",
+      "title": "Ayşe Sevim",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "aysel-gurel",
+      "title": "Aysel Gürel",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "dogan-hizlan",
+      "title": "Doğan Hızlan",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "gunes-taner",
+      "title": "Güneş Taner",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "gungor-tekce",
+      "title": "Güngör Tekçe",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "isa-kocakaplan",
+      "title": "İsa Kocakaplan",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

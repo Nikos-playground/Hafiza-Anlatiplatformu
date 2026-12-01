@@ -1,0 +1,70 @@
+{
+  "report_id": "wikipedia-extra-2026-11-23T00-35-00Z",
+  "collector": "wikipedia",
+  "collected_at": "2026-11-23T00:35:00Z",
+  "api_endpoint": "https://tr.wikipedia.org/w/api.php",
+  "method": "PowerShell Invoke-RestMethod (Windows sertifika deposu; TLS doğrulama atlanmadı)",
+  "approval": "Kullanıcı onayı: Vikipedi'den 5 çekim (2026-11-23)",
+  "license_basis": "Beş revizyon da 2023-06-07 sonrasında yapıldığı için metin lisansı CC-BY-SA-4.0; ayrı lisans doğrulaması yapılmadı.",
+  "translation": "Yok — kaynaklar Türkçe, kayıtlar Türkçe (language: tr).",
+  "anonymization": "Bu kayıtlarda anonim kaynak yok (anonymized: false).",
+  "attribution_rule": "Vikipedi kalıcı bağlantı (oldid) + CC-BY-SA-4.0 + 'Bu içerik değiştirilerek kullanılmıştır' ibaresi; metin ve görsel lisansları ayrı yönetildi.",
+  "records": [
+    {
+      "id": "gobeklitepe-mo9600",
+      "requested_title": "Göbeklitepe",
+      "resolved_title": "Göbeklitepe",
+      "oldid": 38640050,
+      "revision_timestamp": "2026-11-20T17:36:54Z",
+      "source_url": "https://tr.wikipedia.org/wiki/G%C3%B6beklitepe?oldid=38640050",
+      "license": "CC-BY-SA-4.0",
+      "text_characters": 33665
+    },
+    {
+      "id": "organon-mo4",
+      "requested_title": "Organon",
+      "resolved_title": "Organon",
+      "oldid": 35656940,
+      "revision_timestamp": "2025-07-10T18:06:18Z",
+      "source_url": "https://tr.wikipedia.org/wiki/Organon?oldid=35656940",
+      "license": "CC-BY-SA-4.0",
+      "text_characters": 3516
+    },
+    {
+      "id": "ilahi-komedya-1321",
+      "requested_title": "İlahi Komedya",
+      "resolved_title": "İlahi Komedya",
+      "oldid": 38085200,
+      "revision_timestamp": "2026-09-28T23:31:31Z",
+      "source_url": "https://tr.wikipedia.org/wiki/%C4%B0lahi_Komedya?oldid=38085200",
+      "license": "CC-BY-SA-4.0",
+      "text_characters": 17638
+    },
+    {
+      "id": "tanzimat-1839",
+      "requested_title": "Tanzimat Fermanı",
+      "resolved_title": "Tanzimat Fermanı",
+      "oldid": 37699567,
+      "revision_timestamp": "2026-08-06T11:12:18Z",
+      "source_url": "https://tr.wikipedia.org/wiki/Tanzimat_Ferman%C4%B1?oldid=37699567",
+      "license": "CC-BY-SA-4.0",
+      "text_characters": 3254
+    },
+    {
+      "id": "halley-1705",
+      "requested_title": "Halley Kuyruklu Yıldızı",
+      "resolved_title": "Halley kuyruklu yıldızı",
+      "oldid": 38043755,
+      "revision_timestamp": "2026-09-22T14:01:07Z",
+      "source_url": "https://tr.wikipedia.org/wiki/Halley_kuyruklu_y%C4%B1ld%C4%B1z%C4%B1?oldid=38043755",
+      "license": "CC-BY-SA-4.0",
+      "text_characters": 4318
+    }
+  ],
+  "verification": {
+    "schema_and_publication_gate": "11 onaylı kaydın tamamı hatasız",
+    "python_unittest": "32 test / OK",
+    "playwright": "7 test / geçti (375px mobil dahil)",
+    "lighthouse": "Ana sayfa ve olay sayfası 1.00 / 1.00 / 1.00, bulgu yok"
+  }
+}

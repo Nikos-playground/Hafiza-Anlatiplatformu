@@ -1,0 +1,50 @@
+{
+  "record_id": "italyan-edebiyati",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "ilahi-komedya-1321",
+      "title": "İlahi Komedya: yüz kantoluk yolculuk (1321)",
+      "score": 0.99,
+      "reason": "Ortak kavram: boyunca"
+    },
+    {
+      "id": "senfonik-siir",
+      "title": "Senfonik şiir",
+      "score": 0.99,
+      "reason": "Ortak kavram: adlı"
+    },
+    {
+      "id": "perennial-felsefe",
+      "title": "Perennial felsefe",
+      "score": 0.99,
+      "reason": "Ortak kavram: boyunca"
+    },
+    {
+      "id": "sik-halk-edebiyati",
+      "title": "Âşık halk edebiyatı",
+      "score": 0.99,
+      "reason": "Ortak kavram: boyunca"
+    },
+    {
+      "id": "fransiz-edebiyati",
+      "title": "Fransız edebiyatı",
+      "score": 0.99,
+      "reason": "Ortak kavram: avrupa"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "avrupa-tarihi",
+      "title": "Avrupa tarihi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "turkiye-de-lgbti-tarihi",
+      "title": "Türkiye'de LGBTİ+ tarihi",
+      "score": 0.98,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

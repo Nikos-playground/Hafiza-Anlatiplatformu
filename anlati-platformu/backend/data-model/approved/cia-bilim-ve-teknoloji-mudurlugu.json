@@ -1,0 +1,57 @@
+{
+  "id": "cia-bilim-ve-teknoloji-mudurlugu",
+  "type": "E5_Event",
+  "title": "CIA Bilim ve Teknoloji Müdürlüğü",
+  "time_span": {
+    "begin": "1948",
+    "end": "2004"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "bilim",
+  "core_sentence": "CIA Bilim ve Teknoloji Müdürlüğü (İngilizce: The Directorate of Science and Technology DS&T ), CIA'nın Teknoloji adına hizmet veren ofislerinden biridir.",
+  "detail_sentences": [
+    "CIA Bilim ve Teknoloji Müdürlüğü (İngilizce: The Directorate of Science and Technology DS&T ), CIA'nın Teknoloji adına hizmet veren ofislerinden biridir.",
+    "Bilim ve Teknoloji Müdürlüğü, CIA için Gizli veri toplama, Video ve Ses verilerini toplama ve analiz etme, CIA belgeleri için Dijital'de güvenliği sağlama, Teknik konularda irtibat hizmetleri eğitimi uzman sağlamakla görevlidir.",
+    "DS&T öncülü olarak 31 Aralık 1948'de CIA, Raporlar ve Tahminler Dairesi'ndeki Bilimsel Şube'yi Özel Harekât Dairesi'nin Nükleer Enerji Grubu ile birleştirerek Bilimsel İstihbarat Dairesi'ni (OSI) kurdu.",
+    "1965'te Müdürlüğün adı Bilim ve Teknoloji Müdürlüğü (DS&T) olarak değiştirildi.",
+    "Resmi olarak Bluebird olarak adlandırılan proje, CIA'nın Bilim ve Teknoloji Müdürlüğü tarafından İnsan sorgulama yöntemlerini inceleme adına başlattığı bir projeydi.",
+    "Proje Ayrıca Kişinin iradesi dışında Suikast yapıp yapamayacağını öğrenmek adınada araştırma ve deneylerde bulundu.",
+    "Proje 1953'te MKUltra projesinin yerini aldı.",
+    "Proje Sorgulama sırasında şahısların beyinlerini zayıf düşürmek ve bilgi almak adına yürütülmekteydi.",
+    "Ayrıca beyin yıkama ve işgence uygulamalarını içeren proje insan haklarını bariz ihlal etmekteydi.",
+    "Proje ayrıca Elektroşok, Hipnoz, Duygusal mahrumiyet, Tecrit, Sözlü taciz veya Cinsel taciz'de dahil olmak üzere işgenceler denedi.",
+    "Proje 1967 yılında yürürlükten kaldırıldı.",
+    "CIA ve Hava Kuvvetleri'nin ortak girişimi olan Corona Projesi casus uydu oluşturmak amacı ile başlatıldı.",
+    "SSCB'nin nükleer gelişimi hakkında istihbarat elde etmek için yürütülen proje daha sonralarında Çin ve diğer ülkelerin uydusal fotoraflarını yürütmek adınada kullanıldı.",
+    "ELINT istihbarat toplamak için bir radarın gücünü ölçme projesiydi.",
+    "Bir C-119 uçağına elektronik ölçüm ekipmanı yerleştirilip Almanya'nın hava koridorlarında ikmal seferleri rolünde uçuş görevlerinden bulundu. &nbsp;Bu, \"hayalet uçak\" Sovyet yer tabanlı izleme radarlarının gücünü ve hassasiyetini ölçmeye çalışan MELODY ve PALLADIUM programlarının ortaya çıkmasını sağladı.",
+    "CIA'nın In-Q-Tel şirketi tarafından 3 boyutlu olarak bölgeleri keşfetme projesi olan EartViewer görüntüleme olanakları sayesinde, ABD Hükûmetine Irak birlikleri ve genel hareketleri hakkında teknolojik bilgiler sağladı.",
+    "CIA tarafından kullanıldığı dönemde çok önemli olan bu proje 2004 yılında Google tarafından satın alındı ve Google Earth olarak yeniden tanıtıldı."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/CIA_Bilim_ve_Teknoloji_M%C3%BCd%C3%BCrl%C3%BC%C4%9F%C3%BC?oldid=34734921",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:07:07Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - CIA Bilim ve Teknoloji Müdürlüğü](https://tr.wikipedia.org/wiki/CIA_Bilim_ve_Teknoloji_M%C3%BCd%C3%BCrl%C3%BC%C4%9F%C3%BC?oldid=34734921) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "CIA Bilim ve Teknoloji Müdürlüğü",
+    "oldid": 34734921,
+    "revision_timestamp": "2025-02-03T11:07:51Z",
+    "permalink": "https://tr.wikipedia.org/wiki/CIA_Bilim_ve_Teknoloji_M%C3%BCd%C3%BCrl%C3%BC%C4%9F%C3%BC?oldid=34734921",
+    "redirected_from": "CIA Bilim ve Teknoloji Müdürlüğü",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "CIA Bilim ve Teknoloji Müdürlüğü",
+        "oldid": 34734921,
+        "permalink": "https://tr.wikipedia.org/wiki/CIA_Bilim_ve_Teknoloji_M%C3%BCd%C3%BCrl%C3%BC%C4%9F%C3%BC?oldid=34734921"
+      }
+    ],
+    "record_id": "cia-bilim-ve-teknoloji-mudurlugu"
+  }
+}

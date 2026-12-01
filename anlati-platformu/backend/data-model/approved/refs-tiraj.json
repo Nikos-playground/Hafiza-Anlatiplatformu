@@ -1,0 +1,50 @@
+{
+  "record_id": "tiraj",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "wall-street",
+      "title": "Wall Street",
+      "score": 0.99,
+      "reason": "Ortak kavram: the"
+    },
+    {
+      "id": "kral-john",
+      "title": "Kral John",
+      "score": 0.99,
+      "reason": "Ortak kavram: birçok"
+    },
+    {
+      "id": "jikji-1377",
+      "title": "Jikji: hareketli harflerle basılan ilk kitap (1377)",
+      "score": 0.99,
+      "reason": "Ortak kavram: kitap"
+    },
+    {
+      "id": "printed-newspaper-700",
+      "title": "İlk basılı gazete (700)",
+      "score": 0.99,
+      "reason": "Ortak kavram: kitap"
+    },
+    {
+      "id": "bin-dokuz-yuz-seksen-dort",
+      "title": "Bin Dokuz Yüz Seksen Dört",
+      "score": 0.99,
+      "reason": "Ortak kavram: kitap"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "populer-bilim",
+      "title": "Popüler bilim",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "herkese-bilim-teknoloji-dergi",
+      "title": "Herkese Bilim Teknoloji (dergi)",
+      "score": 0.91,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

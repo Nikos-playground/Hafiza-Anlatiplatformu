@@ -1,0 +1,61 @@
+{
+  "id": "etnografya",
+  "type": "E5_Event",
+  "title": "Etnografya",
+  "time_span": {
+    "begin": "1910",
+    "end": "1930"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "antropoloji",
+  "core_sentence": "Etnografya (budun betimi, kavmiyat), kavimleri karşılaştırarak inceleyen, kültür oluşumlarını araştıran, kültür bilimidir.",
+  "detail_sentences": [
+    "Etnografya (budun betimi, kavmiyat), kavimleri karşılaştırarak inceleyen, kültür oluşumlarını araştıran, kültür bilimidir.",
+    "İnsanın toplumsal varlığını niteliksel ve niceliksel olarak inceler.",
+    "Bu incelemeleri alan çalışmasına göre gerçekleştirir.",
+    "Bu yönteme göre insan-toplum ilişkisi birbirinden ayrı ögeler olarak anlaşılamaz.",
+    "Geleneği gezi yazıları ve sömürgecilik dönemi raporlarına da dayanmaktadır.",
+    "Küçük yapıda sosyal grupların yaşamının her yönünü akrabalık açısından olduğu kadar, ekonomi, siyaset, dil ya ekoloji açısından da eksiksiz bir biçimde ve yerinde inceleyen bilgi dalı.",
+    "Sömürgeciliğin sona erişi ve “ilkel” denen halk topluluklarının giderek uygarlaşması, etnografların bundan böyle kendi toplumlarındaki kırsal ve kentsel topluluklarla ilgilenmelerine yol açtı.",
+    "İlgilenilen, incelenen topluluğun dilini bir ölçüde olsun bilmeyi gerektiren etnografya anket (soruşturma) yöntemini kullanır, toplanan bilgilerin ve konuların yazımını ve düzenlemesini yapar Etnografya kelimesinin anlamı; Yunancada cins ve topluluk manasına gelen ethnos ile yazma, çizme anlamına gelen grapho kelimelerinin birleşmesinden meydana gelmiştir.",
+    "Etnografya, terim olarak insan topluluklarının çeşitli zaman ve yerlerde tabiata hakim olmak, sosyal ihtiyaçlarını karşılamak için sarf ettikleri gayretlerin sonucunda ortaya çıkan maddi ve manevi kültürlerin tasviri analizlerini yapan bilim dalının adıdır.",
+    "Milletlerin yaşayış şekillerinin tasvir edilmesi ve onları tanıma ilmi.",
+    "Kavim, kabile, aşiret gibi insan topluluklarını tasvir eder.",
+    "Terim olarak 19. asır başında ortaya çıktı.",
+    "Önce insan topluluklarının dillerinin bilgisi yerine kullanıldı.",
+    "1910'dan sonra maddi kült ürün bütün sahalarına yayıldı.",
+    "Türkçede etnografyanın, karşılığı olarak ilm-i akvam, kavmiyet, akvamiyyet, tasvir-i akvam tabirleri kullanıldı etnografya, insan topluluklarının meydana getirdiği maddi kültürlerini tasvir eder.",
+    "Türkler'de etnografik araştırmalar Meşrutiyet devrinden sonra başlamıştır.1912'de Satı Bey, Mekteb-i Mülkiye'de müstakil ders olarak okutmuş, ders notlarını da Etnografya İlm-i Akvam ismiyle kitap halinde yayımlamıştır.",
+    "Daha sonra gelişerek araştırmalar artıp, kitap ve dergilerde bu konular işlenmeye başlamıştır.",
+    "Dr. Hamit Zübeyir Koşay ve Rıza Yalman'ın araştırma ve yayımları ile gerçek etnografya çalışmaları yapılmıştır.",
+    "Türk Ocağı tarafından yayımlanan Türk Yurdu dergisinde Türkler'in Orta Asya'daki ve Anadolu'daki etnografya malzemeleri hakkında çeşitli makaleler, bazı il dergilerinde de bu saha ile ilgili çalışmalar yayımlanmıştır.",
+    "Daha sonraki yıllarda devlet kuruluşları ve özel kuruluşlarca çeşitli eserler yayımlanmıştır.",
+    "1930 senesinde Ankara'da açılan ilk etnografya müzesinde birçok eser toplanarak sergilenmiştir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında. Artık cümleler denetimde kaldırıldı.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Etnografya?oldid=34603191",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:25:10Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Etnografya](https://tr.wikipedia.org/wiki/Etnografya?oldid=34603191) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Etnografya",
+    "oldid": 34603191,
+    "revision_timestamp": "2025-01-09T08:11:41Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Etnografya?oldid=34603191",
+    "redirected_from": "Etnografya",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Etnografya",
+        "oldid": 34603191,
+        "permalink": "https://tr.wikipedia.org/wiki/Etnografya?oldid=34603191"
+      }
+    ],
+    "record_id": "etnografya"
+  }
+}

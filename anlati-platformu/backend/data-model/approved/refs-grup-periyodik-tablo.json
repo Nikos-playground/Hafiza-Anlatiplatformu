@@ -1,0 +1,50 @@
+{
+  "record_id": "grup-periyodik-tablo",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "uc-filozof",
+      "title": "Üç Filozof",
+      "score": 0.99,
+      "reason": "Ortak kavram: tablo"
+    },
+    {
+      "id": "periyodik-tablo-tarihi",
+      "title": "Periyodik tablo tarihi",
+      "score": 0.99,
+      "reason": "Ortak kavram: periyodik"
+    },
+    {
+      "id": "bilim-periodik-1869",
+      "title": "Periyodik Tablo: Mendeleev",
+      "score": 0.99,
+      "reason": "Ortak kavram: denir"
+    },
+    {
+      "id": "penisilin-baglayici-proteinler",
+      "title": "Penisilin bağlayıcı proteinler",
+      "score": 0.92,
+      "reason": "Ortak kavram: vardır"
+    },
+    {
+      "id": "periyodik-tablo",
+      "title": "Periyodik tablo",
+      "score": 0.79,
+      "reason": "Ortak kavram: periyodik"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "endustri-ekonomi",
+      "title": "Endüstri (ekonomi)",
+      "score": 0.6,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "sosyal-grup",
+      "title": "Sosyal grup",
+      "score": 0.6,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "ziya-somar",
+  "type": "E5_Event",
+  "title": "Ziya Somar",
+  "time_span": {
+    "begin": "1906",
+    "end": "1978"
+  },
+  "actors": [],
+  "place": "İstanbul",
+  "discipline": "felsefe",
+  "core_sentence": "Ziya Somar (1906 - 26 Kasım 1978), Türk felsefe doktoru.",
+  "detail_sentences": [
+    "Ziya Somar (1906 - 26 Kasım 1978), Türk felsefe doktoru.",
+    "Asker bir babanın oğlu olarak Yanya'da doğdu.",
+    "Balkan Savaşları sonrasında ailesi İstanbul'a göç etmek zorunda kaldı.",
+    "Somar küçük yaşta babasını kaybetti.",
+    "Bursa İdadisi'ndeki eğitimi sonrasında İstanbul Üniversitesi Edebiyat Fakültesi Felsefe Bölümüne kaydoldu (1926).",
+    "Burada İsmail Hakkı Baltacıoğlu, Mustafa Şekip Tunç, Mehmet Emin Erişirgil ve Mehmet Fuat Köprülü'den dersler aldı.",
+    "Hocalarından Mehmet İzzet onu oldukça etkiledi.",
+    "Bundan dolayı erken yaşta ölen hocası üzerine doktorasını tamamladı.",
+    "Konya, Erzurum ve Edirne liselerinde öğretmenlik yaptı.",
+    "Hans Reichenbach'e ait İlmi Felsefe adlı eser ile Emile Bréhier'in Alman Felsefesi Tarihini Türkçeye çevirdi.",
+    "1941'de İzmir İnönü Lisesi'nde çalışmaya başladı.",
+    "Onun İzmir'e gelişi çalışmalarına yön veren bir etki yarattı.",
+    "Bu şehirde on yıl kadar kaldı ve kent tarihi üzerine çeşitli araştırmlar yaptı.",
+    "Akeademya ve Anayol adlı dergileri çıkardı.",
+    "Kabataş Erkek Lisesi ve Atatürk Üniversitesi'de görev yaptı.",
+    "Basılmamış durumdaki eserlerinin çoğunu Süleymaniye Kütüphanesi'ne bağışladı."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Ziya_Somar?oldid=35505805",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:40:20Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Ziya Somar](https://tr.wikipedia.org/wiki/Ziya_Somar?oldid=35505805) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Ziya Somar",
+    "oldid": 35505805,
+    "revision_timestamp": "2025-06-18T15:55:22Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Ziya_Somar?oldid=35505805",
+    "redirected_from": "Ziya Somar",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Ziya Somar",
+        "oldid": 35505805,
+        "permalink": "https://tr.wikipedia.org/wiki/Ziya_Somar?oldid=35505805"
+      }
+    ],
+    "record_id": "ziya-somar"
+  }
+}

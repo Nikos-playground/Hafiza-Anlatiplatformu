@@ -1,0 +1,50 @@
+{
+  "record_id": "fihi-ma-fih",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "mevlana-celaleddin-i-rumi",
+      "title": "Mevlânâ Celâleddîn-i Rûmî",
+      "score": 0.99,
+      "reason": "Ortak kavram: farsça"
+    },
+    {
+      "id": "fars-edebiyati",
+      "title": "Fars edebiyatı",
+      "score": 0.99,
+      "reason": "Ortak kavram: farsça"
+    },
+    {
+      "id": "kur-an",
+      "title": "Kur'an",
+      "score": 0.99,
+      "reason": "Ortak kavram: onda"
+    },
+    {
+      "id": "sik-halk-edebiyati",
+      "title": "Âşık halk edebiyatı",
+      "score": 0.99,
+      "reason": "Ortak kavram: çeşitli"
+    },
+    {
+      "id": "islam-da-kurban",
+      "title": "İslam'da kurban",
+      "score": 0.99,
+      "reason": "Ortak kavram: arapça"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "buhara",
+      "title": "Buhara",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "perennial-felsefe",
+      "title": "Perennial felsefe",
+      "score": 0.93,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

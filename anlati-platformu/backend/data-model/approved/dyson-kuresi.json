@@ -1,0 +1,52 @@
+{
+  "id": "dyson-kuresi",
+  "type": "E5_Event",
+  "title": "Dyson küresi",
+  "time_span": {
+    "begin": "1937",
+    "end": "1985"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "bilim",
+  "core_sentence": "Dyson küresi, yıldızı tamamen çevreleyen ve onun enerji üretiminin neredeyse tamamını yakalayan varsayımsal bir mega yapıdır.",
+  "detail_sentences": [
+    "Dyson küresi, yıldızı tamamen çevreleyen ve onun enerji üretiminin neredeyse tamamını yakalayan varsayımsal bir mega yapıdır.",
+    "Konsept, uzayda yolculuk yapan bir uygarlığın enerji ihtiyacı, yalnızca ana gezegenin kaynaklarından üretilebilecek olan enerji miktarını aştığında gereksinimlerini nasıl karşılayabileceklerini açıklamaya çalışan düşünce deneyidir.",
+    "Herhangi bir gezegenin yüzeyine, yörüngesinde döndüğü yıldızın enerji emisyonlarının yalnızca küçük bir kısmı ulaştığından, yıldızı çevreleyen yapılar inşa etmek uygarlıkların çok daha fazla enerji toplamasını sağlayacaktır.",
+    "Yapının ilk çağdaş tanımı, bilimkurgu romanı Star Maker'da (1937) Olaf Stapledon tarafından yapıldı.",
+    "Konsept daha sonra Freeman Dyson'ın 1960 yılında yayımlanan \"Search for Artificial Stellar Sources of Infrared Radiation\" (Kızılötesi Radyasyonun Yapay Yıldız Kaynaklarını Ara) adlı makalesi ile popüler hale gelmiştir.",
+    "Dyson, bu gibi yapıların teknolojik uygarlıkların artan enerji ihtiyaçlarının mantıksal sonucu olacağını ve uzun vadede hayatta kalmaları için zorunluluk olacağını düşünüyordu.",
+    "Uzayda bu tür yapıları aramanın gelişmiş dünya dışı yaşamların keşfine yol açabileceğini öne sürmüş, şu ana kadar tespit edilememesini Fermi paradoksu ile ilişkilendirmiştir.",
+    "Kardaşev ölçeğindeki teknolojik ilerleme seviyelerine karşılık gelen farklı Dyson küresi türleri olup, en yaygın kavramsallaştırılan model Dyson'ın kendi geliştirdiği modeldir.",
+    "Ayrıca bu model, birçok varsayımsal mega yapıyı da etkilemiştir.",
+    "Olası Dyson küresi modelleri için çeşitli araştırma programları 1985'ten beri yürütülmektedir.",
+    "Bilimkurgu dalında edebiyata, filmlere, televizyon dizilerine, belgesellere ve video oyunlarına konu olmuştur.",
+    "Dyson küresi SSS Toroidal Dyson, Java uygulamalarını kullanarak simülasyonları bir araya getiriyor FermiLab: Dyson küre mühendisliğinde dikkate değer bir ek ile Dyson kürelerinde IRAS tabanlı tüm gökyüzü üst sınırı"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Dyson_k%C3%BCresi?oldid=36169921",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:26:49Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Dyson küresi](https://tr.wikipedia.org/wiki/Dyson_k%C3%BCresi?oldid=36169921) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Dyson küresi",
+    "oldid": 36169921,
+    "revision_timestamp": "2025-10-12T17:15:45Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Dyson_k%C3%BCresi?oldid=36169921",
+    "redirected_from": "Dyson küresi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Dyson küresi",
+        "oldid": 36169921,
+        "permalink": "https://tr.wikipedia.org/wiki/Dyson_k%C3%BCresi?oldid=36169921"
+      }
+    ],
+    "record_id": "dyson-kuresi"
+  }
+}

@@ -1,0 +1,11 @@
+discipline: mantik
+tone: "terimsel olarak açık, adım adım"
+lead: "{title}: akıl yürütme yapısı"
+core_pattern: "{core_sentence}"
+detail_intro: "Terimler ve çıkarım"
+detail_pattern: "{sentence}"
+closing: "Biçimsel örnekler yalnızca kaynakla desteklendiğinde verilir."
+citation_required: true
+forbidden:
+  - "Biçimsel olmayan ifadeyi mantıksal kanıt gibi sunma"
+  - "Tanımsız sembol/terim kullanma"

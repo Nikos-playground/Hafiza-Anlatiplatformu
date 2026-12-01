@@ -1,0 +1,50 @@
+{
+  "record_id": "elek-teorisi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "sayilar-teorisi",
+      "title": "Sayılar teorisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: özellikle"
+    },
+    {
+      "id": "2015-modern-kolelik-yasasi",
+      "title": "2015 Modern Kölelik Yasası",
+      "score": 0.99,
+      "reason": "Ortak kavram: modern"
+    },
+    {
+      "id": "komunist-1848",
+      "title": "Komünist Manifesto",
+      "score": 0.99,
+      "reason": "Ortak kavram: modern"
+    },
+    {
+      "id": "zermelo-fraenkel-kume-teorisi",
+      "title": "Zermelo-Fraenkel küme teorisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: bulunmaktadır"
+    },
+    {
+      "id": "naif-kume-teorisi",
+      "title": "Naif küme teorisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: orijinal"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "akilcilik",
+      "title": "Akılcılık",
+      "score": 0.96,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "stoacilik",
+      "title": "Stoacılık",
+      "score": 0.92,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

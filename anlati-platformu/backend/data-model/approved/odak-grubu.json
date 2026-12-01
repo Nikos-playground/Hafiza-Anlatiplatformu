@@ -1,0 +1,54 @@
+{
+  "id": "odak-grubu",
+  "type": "E5_Event",
+  "title": "Odak grubu",
+  "time_span": {
+    "begin": "1944",
+    "end": "1944"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "sosyoloji",
+  "core_sentence": "Odak grubu, sosyolojide, bir konu hakkında araştırma yapmak için bir grup toplayarak, araştırmayı organize etmekten oluşan nitel bir yöntemdir.",
+  "detail_sentences": [
+    "Odak grubu, sosyolojide, bir konu hakkında araştırma yapmak için bir grup toplayarak, araştırmayı organize etmekten oluşan nitel bir yöntemdir.",
+    "Odak grup yöntemi, ilk olarak 1944 yılında Robert K.",
+    "Kendall tarafından kullanılmış olan bir yöntemdir.",
+    "Kendall, bugüne kadar geçerliliğini korumuş olan \"Odaklı Görüşme\" kitabını da beraber yayınlamışlardır.",
+    "Araştırma, hedef kitle temsilcileriyle derinlemesine görüşmelerden oluşur.",
+    "İzleyicilerle yapılan görüşmeler sırasında, araştırmacılar ürün, hizmet ve diğer araştırma nesneleri hakkında öznel görüşler alırlar.",
+    "Geniş anlamda, \"odak grubu\" terimi, araştırma yönteminin kendisi demektir.",
+    "Dar anlamda ise yanıtlayanlar denilebilmektedir.",
+    "Odak grup katılımcılarının sayısı, 8-12 katılımcı arasında değişmektedir.",
+    "Bu sayı, katılımcıların fikirlerinin, tam anlaşılabilmesi için ideal olanıdır.",
+    "Ürüne, hizmete ve benzeri durumlara karşı, mevcut tavrın nedenleri araştırılmaktadır.",
+    "Bu yöntemi kullanarak araştırma katılımcısı olmak için aşağıdaki seçim kriterlerini karşılamak gerekmektedir: Katılımcıların daha önce odak grubuna katılmamış olması gereklidir.",
+    "Cevaplayıcıların, birbirlerini tanımıyor olması arzu edilir.",
+    "Katılımcının, yürütülen araştırma konusunda yeterli bilgiye sahip olması, araştırma hakkında gerçek fikirlerini ifade etmesini sağlayacaktır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Odak_grubu?oldid=37287599",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:18:05Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Odak grubu](https://tr.wikipedia.org/wiki/Odak_grubu?oldid=37287599) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Odak grubu",
+    "oldid": 37287599,
+    "revision_timestamp": "2026-06-10T06:23:33Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Odak_grubu?oldid=37287599",
+    "redirected_from": "Odak grubu",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Odak grubu",
+        "oldid": 37287599,
+        "permalink": "https://tr.wikipedia.org/wiki/Odak_grubu?oldid=37287599"
+      }
+    ],
+    "record_id": "odak-grubu"
+  }
+}

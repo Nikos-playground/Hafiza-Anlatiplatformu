@@ -1,0 +1,25 @@
+{
+  "record_id": "danezalar",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "denesulineler",
+      "title": "Denesulineler",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "didero-etkisi",
+      "title": "Didero Etkisi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "insan-dogasi-uzerine-bir-inceleme",
+      "title": "İnsan Doğası Üzerine Bir İnceleme",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

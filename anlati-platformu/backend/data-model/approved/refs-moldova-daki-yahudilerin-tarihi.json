@@ -1,0 +1,49 @@
+{
+  "record_id": "moldova-daki-yahudilerin-tarihi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "annales-okulu",
+      "title": "Annales Okulu",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "balikesir-hutbesi",
+      "title": "Balıkesir Hutbesi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "buzkiran-kitap",
+      "title": "Buzkıran (kitap)",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "cekya-tarihi",
+      "title": "Çekya tarihi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "cevresel-determinizm",
+      "title": "Çevresel determinizm",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "darulkurra",
+      "title": "Darülkurra",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "dilin-kokeni",
+      "title": "Dilin kökeni",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

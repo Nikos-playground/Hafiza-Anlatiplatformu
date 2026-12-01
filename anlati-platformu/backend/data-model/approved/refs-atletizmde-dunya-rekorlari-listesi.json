@@ -1,0 +1,50 @@
+{
+  "record_id": "atletizmde-dunya-rekorlari-listesi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "insanlik-tarihi",
+      "title": "İnsanlık tarihi",
+      "score": 0.86,
+      "reason": "Ortak kavram: dan"
+    },
+    {
+      "id": "klasik-arkeoloji",
+      "title": "Klasik arkeoloji",
+      "score": 0.83,
+      "reason": "Ortak kavram: saha"
+    },
+    {
+      "id": "turkiye-tarihi",
+      "title": "Türkiye tarihi",
+      "score": 0.79,
+      "reason": "Ortak kavram: dan"
+    },
+    {
+      "id": "islam-kulturu",
+      "title": "İslam kültürü",
+      "score": 0.79,
+      "reason": "Ortak kavram: iyi"
+    },
+    {
+      "id": "islam-devleti",
+      "title": "İslam devleti",
+      "score": 0.77,
+      "reason": "Ortak kavram: dan"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "internetin-tarihi",
+      "title": "İnternetin tarihi",
+      "score": 0.68,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "philosophi-naturalis-principia-mathematica",
+      "title": "Philosophiæ Naturalis Principia Mathematica",
+      "score": 0.66,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

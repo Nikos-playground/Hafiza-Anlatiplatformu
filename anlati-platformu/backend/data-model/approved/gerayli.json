@@ -1,0 +1,52 @@
+{
+  "id": "gerayli",
+  "type": "E5_Event",
+  "title": "Geraylı",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "Anadolu",
+  "discipline": "edebiyat",
+  "core_sentence": "Geraylı âşık şiirinde kullanılan türlerden biridir.",
+  "detail_sentences": [
+    "Geraylı âşık şiirinde kullanılan türlerden biridir.",
+    "Yapısı Anadolu'daki semaileri hatırlatan bir şekildir.",
+    "Türkçenin konuşulduğu bazı yerlerde \"sekizli\" diye de adlandırılır.",
+    "Hece sayısı sekize uymayan bazı geraylıların ise bir derleme hatası olduğu açıktır.",
+    "Tarihte Türk boylarından birinin adı olan Geray kabilesinden geldiği anlaşılan geraylı, Azerbaycan âşık edebiyatında bir şiir şeklinin de adı olmuştur.",
+    "Türkiye sahasında görülmeyen geraylı, sadece âşık edebiyatında ya da halk edebiyatında değil, yazılı ve çağdaş Azerbaycan edebiyatında da kullanılmıştır.",
+    "Azerbaycan âşıkları arasında ‘geraylı çağırmak’, ‘geraylamak’, ‘geraylı okumak’ vb. şekillerde deyim olarak da kullanılır.",
+    "Ayrıca, Azerbaycan âşıkları tarafından adından âşık havası / âşık makamı da icat edilmiştir.",
+    "Birinci dörtlüğünde birinci, ikinci ve dördüncü mısraları kafiyeli olup üçüncü mısraı serbesttir (aaxa).",
+    "Bazen çift sayılı mısraların kafiyeli, diğerlerinin serbest olduğu da görülür (xaxa).",
+    "Diğer dörtlüklerde ise ilk üç mısra kafiyeli olup sonuncu mısralar yukarıya bağlıdır (bbba, ccca).",
+    "Dörtlük sayısı 3-5 arasında değişir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Gerayl%C4%B1?oldid=37181613",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:23:30Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Geraylı](https://tr.wikipedia.org/wiki/Gerayl%C4%B1?oldid=37181613) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Geraylı",
+    "oldid": 37181613,
+    "revision_timestamp": "2026-05-17T09:18:52Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Gerayl%C4%B1?oldid=37181613",
+    "redirected_from": "Geraylı",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Geraylı",
+        "oldid": 37181613,
+        "permalink": "https://tr.wikipedia.org/wiki/Gerayl%C4%B1?oldid=37181613"
+      }
+    ],
+    "record_id": "gerayli"
+  }
+}

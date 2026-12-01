@@ -1,0 +1,61 @@
+{
+  "id": "james-franck",
+  "type": "E5_Event",
+  "title": "James Franck",
+  "time_span": {
+    "begin": "1906",
+    "end": "1964"
+  },
+  "actors": [],
+  "place": "Berlin",
+  "discipline": "bilim",
+  "core_sentence": "21 Mayıs 1964), Hamburg doğumlu, Alman fizikçi ve Nobel Fizik Ödülü kazanmış bilim insanı.",
+  "detail_sentences": [
+    "21 Mayıs 1964), Hamburg doğumlu, Alman fizikçi ve Nobel Fizik Ödülü kazanmış bilim insanı.",
+    "Frank lisans eğitimini 1906 yılında tamamladı ve yüksek lisans tezini 1911 yılında fizik üzerine Berlin Humboldt Üniversitesi'nde verdi.",
+    "Daha sonra bu üniversitede 1918 yılında kadar çalışmalarda bulundu ve burada profesörlüğe yükseldi.",
+    "Dünya Savaşı'ndan sonra Demir Haç ödülü ile ödüllendirildi ve Kaiser Wilhelm Enstitüsü'nde fizik bölüm başkanlığına getirildi.",
+    "1920 yılında deneysel fizikte ordinaryüs profesör oldu.",
+    "Ayrıca Göttingen Üniversitesi'nde İkinci Deneysel Fizik Enstitüsü'nde başkan oldu.",
+    "Üniversitede bulunduğu sırada, nicem fiziği üzerine Max Born ile birlikte çalışmalarda bulundu.",
+    "1925 yılında Frank; Nobel Fizik Ödülü'ne, 1912-1914 yılları arasında yaptığı Franck-Hertz Deneyi ve Bohr modeli hakkında atomlarla ilgili yaptığı çalışmalardan dolayı layık görüldü.",
+    "1933'te Nazizm'in gelmesinden sonra, Almanya'yı terk etti, ABD'ye yerleşti ve bilimsel çalışmalarına burada devam etti.",
+    "İlk önce Baltimore'de Johns Hopkins Üniversitesi'nde çalışmalarına başladı.",
+    "Yaklaşık bir yıl sonra Chicago, Illinois'te çalışmalarına devam etti.",
+    "Burası, Manhattan Projesi'nin başlatıldığı yer olarak bilinir ve bu projede, Kimya Bölümü Metaruluji Laboratuvarı bölümü başkanlığına getirildi.",
+    "Ayrıca burada atom bombası ile ilgili olan Politik ve Sosyal Problemler Komitesi'nin başdanışmanlığını yürüttü.",
+    "Bu komitenin diğer üyeleri: Donald J.",
+    "Nickson, Eugene Rabinowitch, Glenn T.",
+    "C. Stearns ve Leo Szilard'ten oluşuyordu.",
+    "Komite, 11 Haziran 1945'te atom bombasının askeri sonuçları üzerine yazdığı Franck Raporu ile ismi duyulur oldu.",
+    "Dünya Savaşı'nda Danimarka'ya girince, Macar kimyager George de Hevesy; Max von Laue ve James Franck'e verilen nobel ödülünü Naziler tarafından çalınmasını önlemek amacı ile asitli çözelti içinde sakladı.",
+    "Savaştan sonra altını asitli çözelti içerisinden çıkardı.",
+    "Nobel cemiyeti, ödül madalyonlarını eritilen özgün altınları kullanarak tekrar hazırladı.",
+    "Nobel resmi sayfası, biyografisi James Franck biyografisi, Nükleer Öneriler için Alsos Digital Kütüphanesi James Franck Biography – Amerikan Felsefe Birliği"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/James_Franck?oldid=38209913",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:48:14Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - James Franck](https://tr.wikipedia.org/wiki/James_Franck?oldid=38209913) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "James Franck",
+    "oldid": 38209913,
+    "revision_timestamp": "2026-10-08T16:02:30Z",
+    "permalink": "https://tr.wikipedia.org/wiki/James_Franck?oldid=38209913",
+    "redirected_from": "James Franck",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "James Franck",
+        "oldid": 38209913,
+        "permalink": "https://tr.wikipedia.org/wiki/James_Franck?oldid=38209913"
+      }
+    ],
+    "record_id": "james-franck"
+  }
+}

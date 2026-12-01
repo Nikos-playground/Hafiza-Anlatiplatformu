@@ -1,0 +1,50 @@
+{
+  "record_id": "turkiye-de-mimarlik",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "turkiye-de-lgbti-tarihi",
+      "title": "Türkiye'de LGBTİ+ tarihi",
+      "score": 0.99,
+      "reason": "Ortak kavram: mparatorluğu"
+    },
+    {
+      "id": "istanbul-tarihi",
+      "title": "İstanbul tarihi",
+      "score": 0.99,
+      "reason": "Ortak kavram: mparatorluğu"
+    },
+    {
+      "id": "turkiye-tarihi",
+      "title": "Türkiye tarihi",
+      "score": 0.99,
+      "reason": "Ortak kavram: modern"
+    },
+    {
+      "id": "turkiye-de-anayasal-surec",
+      "title": "Türkiye'de anayasal süreç",
+      "score": 0.99,
+      "reason": "Ortak kavram: osmanlı"
+    },
+    {
+      "id": "cumhuriyet-1923",
+      "title": "Türkiye Cumhuriyeti'nin ilanı",
+      "score": 0.99,
+      "reason": "Ortak kavram: türk"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "turk-edebiyatinda-siir",
+      "title": "Türk edebiyatında şiir",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "sanat-sosyolojisi",
+      "title": "Sanat sosyolojisi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

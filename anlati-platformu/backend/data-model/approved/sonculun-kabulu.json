@@ -1,0 +1,67 @@
+{
+  "id": "sonculun-kabulu",
+  "type": "E5_Event",
+  "title": "Sonculun kabulü",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "mantik",
+  "core_sentence": "Sonculun kabulü ya da gerek ve yeterliğin birbirine karıştırılması, doğru bir koşullu ifadeyi alıp, doğru olmayacağı olarak karşıtını çıkarsama yanılgısıdır.",
+  "detail_sentences": [
+    "Sonculun kabulü ya da gerek ve yeterliğin birbirine karıştırılması, doğru bir koşullu ifadeyi alıp, doğru olmayacağı olarak karşıtını çıkarsama yanılgısıdır.",
+    "Sonculun kabulü günlük düşünme ve iletişimde yaygındır ve diğer nedenlerin yanı sıra iletişim sorunları, mantıkla ilgili kavram yanılgıları ve diğer nedenleri göz ardı etmekten kaynaklanabilir.",
+    "Tersi, sonculun reddi, geçerli bir argüman şeklidir.",
+    "Sonculun kabulü, gerçek bir ifade alma eylemidir P \\to Q ve sohbeti geçersiz bir şekilde sonuçlandırıyor Q \\to P .",
+    "Sonucu onaylayan ad, sondaki Q kelimesinin P \\to Q , önceki P sonucuna varmak için.",
+    "Bu mantıksızlık biçimsel olarak (P \\to Q, Q)\\to P veya \\frac{P \\to Q, Q}{\\therefore P} özetlenebilir.",
+    "P Q için olası bir durumdur, çünkü bu tür bir mantık hatası nedeniyle kök neden bazen fark etmek başarısızlık P Q, yani tek şartı olmayabilir Q başka bir durumdan da kaynaklanabilir.",
+    "Sonucu onaylamak, birçok ifadenin gerçek konuşmalara sahip olma deneyiminin aşırı genelleştirilmesinden de kaynaklanabilir.",
+    "P ve Q \"eşdeğer\" ifadeler ise, yani P \\leftrightarrow Q Durum, Q da P anlaması için mümkündür.",
+    "Örneğin, \"Bugün 13 Ağustos, bu yüzden benim doğum günüm\" ifadeleri P \\to Q ve \"Bugün benim doğum günüm, yani 13 Ağustos\" Q \\to P eşdeğerdir ve \"13 Ağustos doğum günümdür\" ifadesinin her iki gerçek sonucudur (kısaltılmış şekli P \\leftrightarrow Q ).",
+    "Bir ifadeyi diğerini sonuçlandırmak için kullanmak, sonucu onaylamanın bir örneği değildir, ancak bazı insanlar yaklaşımı yanlış uygulayabilir.",
+    "Örneğin: Bill Gates Fort Knox'a sahipse, Bill Gates zengindir.",
+    "Bu nedenle, Bill Gates, Fort Knox'un sahibi.",
+    "Fort Knox'a sahip olmak zengin olmanın tek yolu değil.",
+    "Bununla birlikte, \"birisi zengin değilse\" (Q değilse), o zaman \"bu kişinin Fort Knox'a (P olmayan) sahip olmadığı\" kesin olarak doğrulanabilir.",
+    "Bu, ilk önermenin tam tersidir ve ancak ve ancak orijinal ifade doğruysa doğru olmalıdır.",
+    "Örnek 2 İşte başka bir yararlı, açıkça yanıltıcı, ancak Bill Gates'in kim olduğu ve Fort Knox'un ne olduğu hakkında bilgi sahibi olmayı gerektirmeyen bir örnek: Bir hayvan köpek ise dört bacağı vardır.",
+    "Burada, herhangi bir sayıdaki diğer öncüllerin (\"Eğer bir hayvan bir geyikse...",
+    "Bu bir öğretme örneği olarak yararlıdır çünkü çoğu insan ulaşılan sonucun yanlış olması gerektiğini (sezgisel olarak, bir kedi köpek olamaz) ve bu nedenle ulaşılan yöntemin yanıltıcı olması gerektiğini hemen anlayabilir.",
+    "Örnek 3 Aynı biçimdeki argümanlar, aşağıdaki örnekte olduğu gibi bazen yüzeysel olarak ikna edici görünebilir: Brian, Eyfel Kulesi'nin tepesinden atılmış olsaydı, ölmüş olacaktı.",
+    "Bu nedenle Brian, Eyfel Kulesi'nin tepesinden atıldı.",
+    "Eyfel Kulesi'nin tepesinden atılmak tek ölüm nedeni değil, çünkü çok sayıda farklı ölüm nedeni var.",
+    "Sonucun onaylanması genellikle rasyonalizasyonda kullanılır ve bu nedenle bazı insanlarda başa çıkma mekanizması olarak görünür.",
+    "Catch-22'de papaz, askerlerin mektuplarının büyük bir bölümünü eve kapatan \"Washington Irving\" / \"Irving Washington\" olduğu iddiasıyla sorgulanıyor.",
+    "Albay böyle bir mektup buldu, ancak Papaz'ın adı imzalanmış.",
+    "QED \" Bu durumda P, 'Papaz kendi adını imzalar' ve Q 'Papazın adı yazılıdır'.",
+    "Papazın adı yazılı olabilir, ancak albayın yanlış bir sonuca varması gibi, mutlaka yazmadı."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Sonculun_kabul%C3%BC?oldid=36696845",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:55:40Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Sonculun kabulü](https://tr.wikipedia.org/wiki/Sonculun_kabul%C3%BC?oldid=36696845) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Sonculun kabulü",
+    "oldid": 36696845,
+    "revision_timestamp": "2026-01-23T15:00:18Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Sonculun_kabul%C3%BC?oldid=36696845",
+    "redirected_from": "Sonculun kabulü",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Sonculun kabulü",
+        "oldid": 36696845,
+        "permalink": "https://tr.wikipedia.org/wiki/Sonculun_kabul%C3%BC?oldid=36696845"
+      }
+    ],
+    "record_id": "sonculun-kabulu"
+  }
+}

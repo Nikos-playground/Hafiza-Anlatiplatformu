@@ -1,0 +1,50 @@
+{
+  "record_id": "selefilik",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "islam-devleti-2",
+      "title": "İslam devleti",
+      "score": 0.99,
+      "reason": "Ortak kavram: slam"
+    },
+    {
+      "id": "maturidilik",
+      "title": "Mâtürîdîlik",
+      "score": 0.99,
+      "reason": "Ortak kavram: slam"
+    },
+    {
+      "id": "platon-mo387",
+      "title": "Platon'un Akademia'sı",
+      "score": 0.99,
+      "reason": "Ortak kavram: slam"
+    },
+    {
+      "id": "siilik",
+      "title": "Şiilik",
+      "score": 0.99,
+      "reason": "Ortak kavram: slam"
+    },
+    {
+      "id": "islam-kulturu",
+      "title": "İslam kültürü",
+      "score": 0.99,
+      "reason": "Ortak kavram: slam"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "din-sosyolojisi",
+      "title": "Din sosyolojisi",
+      "score": 0.93,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "mantik-tarihi",
+      "title": "Mantık tarihi",
+      "score": 0.9,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

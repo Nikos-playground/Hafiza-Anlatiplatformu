@@ -1,0 +1,50 @@
+{
+  "record_id": "hacettepe-universitesi-sosyoloji-bolumu",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "t3-vakfi",
+      "title": "T3 Vakfı",
+      "score": 0.99,
+      "reason": "Ortak kavram: yüksek"
+    },
+    {
+      "id": "istanbul-universitesi-felsefe-bolumu",
+      "title": "İstanbul Üniversitesi Felsefe Bölümü",
+      "score": 0.99,
+      "reason": "Ortak kavram: felsefe"
+    },
+    {
+      "id": "alain-filozof",
+      "title": "Alain (filozof)",
+      "score": 0.99,
+      "reason": "Ortak kavram: felsefe"
+    },
+    {
+      "id": "tobb-ekonomi-ve-teknoloji-universitesi",
+      "title": "TOBB Ekonomi ve Teknoloji Üniversitesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: kurulmuştur"
+    },
+    {
+      "id": "ogrenci",
+      "title": "Öğrenci",
+      "score": 0.99,
+      "reason": "Ortak kavram: yüksek"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "jennifer-doudna",
+      "title": "Jennifer Doudna",
+      "score": 0.97,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kaliforniya-universitesi-los-angeles",
+      "title": "Kaliforniya Üniversitesi (Los Angeles)",
+      "score": 0.95,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

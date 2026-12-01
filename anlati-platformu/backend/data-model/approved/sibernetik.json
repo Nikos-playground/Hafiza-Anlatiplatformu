@@ -1,0 +1,58 @@
+{
+  "id": "sibernetik",
+  "type": "E5_Event",
+  "title": "Sibernetik",
+  "time_span": {
+    "begin": "1834",
+    "end": "1948"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "bilim",
+  "core_sentence": "Sibernetik (Yunanca kybernétes: \"dümenci\") veya güdüm bilimi; canlı ve cansız tüm karmaşık sistemlerin denetlenmesi ve yönetilmesini inceleyen bilim dalıdır.",
+  "detail_sentences": [
+    "Sibernetik (Yunanca kybernétes: \"dümenci\") veya güdüm bilimi; canlı ve cansız tüm karmaşık sistemlerin denetlenmesi ve yönetilmesini inceleyen bilim dalıdır.",
+    "Sibernetik, düzenli sistemlerin, bu sistemlerin yapılarının, limitlerinin ve sistemin imkânlarının araştırılmasına ilişkin disiplinlerarası bir yaklaşımı içerir.",
+    "Sibernetiğin konu aldığı sistemler mekanik, fiziksel, biyolojik, düşünsel ve sosyal olabilir.",
+    "Sibernetik yaklaşım eylemin çevresinde yol açtığı değişimlerin sistem içinde geribildirim yolu ile yansıtıldığı, kapalı sinyal döngüsü içeren sistemlere uygulanır.",
+    "Sibernetik sistemlerin geribildirimler sayesinde değişime uğraması, “dairesel nedensellik” ilişkisi olarak tanımlanır.",
+    "Sibernetiğin ele aldığı kavramlar arasında öğrenme, bilişsellik, sosyal kontrol, belirme, iletişim, verimlilik ve tesir yer almaktadır.",
+    "Çeşitli bilim alanlarından farklı olarak, sibernetik bu kavramları özgün organizma ya da cihaz bağlamında soyutlayarak ele alır.",
+    "Sibernetiğin etkilediği ya da sibernetikten etkilenen çalışma alanları arasında oyun teorisi, sistem teorisi (sibernetiğin matematiksel karşılığı), algısal kontrol teorisi, sosyoloji, psikoloji (özellikle nöropsikoloji, davranışsal psikoloji, bilişsel psikoloji alanlarında), felsefe ve mimarlık yer almaktadır.",
+    "Sibernetik terimi ilk olarak Fransız matematikçi ve fizikçi André-Marie Ampère tarafından kullanılmıştır.",
+    "Terim, Amperè'nin 1834 yılında yönetim bilimlerini konu alan ' isimli eserinde yer almıştır.",
+    "Terim güncel anlamını Norbert Wiener’in 1948 tarihli Sibernetik ya da hayvan ve makinelerde kontrol ve iletişim isimli kitabı ile edinmiştir.",
+    "Modern sibernetiğin kurucuları arasında gösterilen Amerikalı matematikçi ve felsefeci Norbert Wiener, sibernetiği insan ve hayvanlarda kontrol ve iletişimi konu alan çalışma alanı olarak tanımlamıştır.",
+    "12. yüzyılda Cizre'li fizikçi, robot ve matris ustası bilim insanı El-Cezeri, sibernetik alanın ilk isimlerindendir.",
+    "Dünya bilim tarihi açısından bugünkü sibernetik ve robot biliminde çalışmalar yapan ilk bilim insanı olan El Cezerî, \"Mekanik Hareketlerden Mühendislikte Faydalanmayı İçeren Kitap\" (El Câmi-u'l Beyn'el İlmî ve El-Amelî'en Nâfi fî Sınâ'ati'l Hiyel, Arapça: بَيْنْ اَلْعِلْمِ وَالْعَمَلِ اَلنَّافِعْ فِي صِناعَةُ الْحِيَلْ) adlı eserinde ortaya koydu.",
+    "50'den fazla cihazın kullanım esaslarını, yararlanma olanaklarını çizimlerle gösterdiği bu olağanüstü kitapta Cizirî, “Tatbikata çevrilmeyen her teknik ilmin, doğru ile yanlış arasında kalacağını” söyler.",
+    "Bu kitabın orijinali günümüze kadar ulaşamadıysa da, bilinen 15 kopyasından 10'u Avrupa'nın farklı müzelerinde, 5 tanesi Topkapı ve Süleymaniye kütüphanelerinde yer almaktadır.",
+    "İnsanî ve mekanik sistemlerin çalışma tarzı ve fonksiyonlarını daha iyi anlatabilmek amacıyla, bilgi işlem sistemleri ve canlı varlıkların kontrol ve iş haberleşme yöntemlerinin karşılaştırmalı araştırılmasına dayanır.",
+    "Sibernetik, birden fazla disiplin oluşturmakla ilgili olup bilim dallarının her biriyle tam bir uygunluk içinde olan bir dizi kavram yardımıyla bu dallar arasında tam bir ilişki kurulmasını sağlar."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Sibernetik?oldid=34767741",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:07:40Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Sibernetik](https://tr.wikipedia.org/wiki/Sibernetik?oldid=34767741) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Sibernetik",
+    "oldid": 34767741,
+    "revision_timestamp": "2025-02-09T11:16:00Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Sibernetik?oldid=34767741",
+    "redirected_from": "Sibernetik",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Sibernetik",
+        "oldid": 34767741,
+        "permalink": "https://tr.wikipedia.org/wiki/Sibernetik?oldid=34767741"
+      }
+    ],
+    "record_id": "sibernetik"
+  }
+}

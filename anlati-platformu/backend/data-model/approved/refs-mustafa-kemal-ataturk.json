@@ -1,0 +1,50 @@
+{
+  "record_id": "mustafa-kemal-ataturk",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "mustafa-kemal-ataturk-3",
+      "title": "Mustafa Kemal Atatürk",
+      "score": 0.99,
+      "reason": "Ortak kavram: adlı"
+    },
+    {
+      "id": "turk-tarih-kurumu",
+      "title": "Türk Tarih Kurumu",
+      "score": 0.99,
+      "reason": "Ortak kavram: kanun"
+    },
+    {
+      "id": "cumhuriyet-1923",
+      "title": "Türkiye Cumhuriyeti'nin ilanı",
+      "score": 0.99,
+      "reason": "Ortak kavram: kanunu"
+    },
+    {
+      "id": "turkiye-de-anayasal-surec",
+      "title": "Türkiye'de anayasal süreç",
+      "score": 0.99,
+      "reason": "Ortak kavram: kanunu"
+    },
+    {
+      "id": "mustafa-kemal-ataturk-2",
+      "title": "Mustafa Kemal Atatürk",
+      "score": 0.99,
+      "reason": "Ortak kavram: tarih"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "gebze-teknik-universitesi",
+      "title": "Gebze Teknik Üniversitesi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "izmir-arkeoloji-muzesi",
+      "title": "İzmir Arkeoloji Müzesi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

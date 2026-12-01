@@ -1,0 +1,66 @@
+{
+  "id": "ikona",
+  "type": "E5_Event",
+  "title": "İkona",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "din",
+  "core_sentence": "İkona (); Doğu Ortodoks Kilisesi, Oryantal Ortodoksluk, Katolik ve Doğu Katolik Kiliselerinin kültürlerinde en yaygın şekli illüstrasyon olan dinî bir sanat eseridir.",
+  "detail_sentences": [
+    "İkona (); Doğu Ortodoks Kilisesi, Oryantal Ortodoksluk, Katolik ve Doğu Katolik Kiliselerinin kültürlerinde en yaygın şekli illüstrasyon olan dinî bir sanat eseridir.",
+    "Türkçeye Fransızca icône sözcüğünden geçmiş olan kavramın kökeni Yunanca eikon \"benzerlik, resim, portre\" sözcüğüdür.",
+    "Bu sözcük ise yine Yunanca eikenai (gibi olmak) kökünden gelir.",
+    "En yaygın konular Mesih, Meryem, azizler ve meleklerdir.",
+    "Özellikle bir veya iki ana figür üzerinde yoğunlaşan portre tarzı görüntülerle ilişkili olsa da, terim aynı zamanda Doğu Hristiyanlığı tarafından üretilen ve anlatım sahneleri de dahil olmak üzere çeşitli sanatsal basındaki dini imgelerin çoğunu kapsar.",
+    "İkonalar ayrıca metal, döküm taş, kumaş üzerine işlemeli, ahşap üzerine boyanmış, mozaik veya fresk işlerinde yapılmış, kağıt veya metal üzerine basılmış vb. şekilde olabilir.",
+    "Doğu Ortodoks geleneği, Hristiyan ikonalarının üretiminin Hristiyanlığın ilk günlerinden bu yana devam ettiğini ve o zamandan beri süregelen bir gelenek olduğunu iddia ediyor.",
+    "Modern akademik sanat tarihi, ikonalar daha önce var olmuş olsa da, geleneğin sadece 3. yüzyıla kadar izlenebileceğini ve Erken Hristiyan sanatından sağ kalan ikonaların daha sonra olanlarından büyük ölçüde farklı olduğunu düşünmektedir.",
+    "Daha sonraki yüzyılların ikonaları, çoğu zaman hayatta kalsa da, genellikle 5. yüzyıldan sonraki ikonalarla yakından bağlantılı olabilir.",
+    "İkonaların yaygın imhası, 726-842 arası Bizans İkonoklazması sırasında meydana geldi, ancak bu, ikonaların uygunluğu sorununu kalıcı olarak çözdü.",
+    "O zamandan beri ikonalar Batı kilisesinin resimlerinden çok daha büyük bir tarz ve konu sürekliliğine sahip oldu.",
+    "Aynı zamanda değişim ve gelişme oldu.",
+    "İkonoklastlar tarafından ikonaları öpenler ve önlerine kapananlar putperestlik ile suçlanmıştır; ancak bu suçlamalar doğru değildir.",
+    "İkonodüllere göre taşa, ağaca veya boyaya tapınılmaz veya tazim gösterilmez; ikonada tasvir edilen şahsa tazim gösterilir ve ikonalar din için gereklidir.",
+    "İkonalar ilk kez Greko-Romen Antikçağı'nda mezartaşı portrelerinde kullanıldı.",
+    "Ağaç üzerine tutkal boya ya da mum cila ile resmedildi.",
+    "Bu görüntüler daha sonra Hristiyanlığın başlangıcında çok tutundu.",
+    "Büyük Konstantin'un başkentin ilk üç piskoposunun portrelerini Forum'da kızıl somaki bir sütuna bağlattığı bilinir.",
+    "İsa'nın ve Meryem'in ya da bir azizin herhangi bir ikonası, Hristiyanlarca Tanrı katında bir aracı olarak kabul ediliyordu.",
+    "8. yüzyılın başında Bizans İmparatoru III.",
+    "Leon, ikonakırıcılık hareketini başlattı ve görüntüye tapılmasını yasakladı.",
+    "Kullanımın yeniden başlaması ile ikona, ayin düzeninin bir parçasını oluşturdu ve ikonostasın üzerinde yer aldı.",
+    "İkonakırıcılık döneminde yapılan tahribata karşın bu olaydan önce yapılmış birkaç ikona, özellikle Sina'da bir manastırın eşsiz koleksiyonu bugünlere kadar gelebildi.",
+    "Bu koleksiyonun en ünlü parçalarından biri, yapılış tarzıyla Antik tarih'in gerçek portrelerini andıran Petrus'un ikonasıdır.",
+    "Bizans'ta bezeme sanatı olarak ortaya çıkmıştı ve ikonalarda genellikle İncil'den betimlemeler işlenirdi.",
+    "İsa ikonagrafide azizlik anlamındaki halesindeki baba-oğul-kutsal ruh harflerinin baş harflerinin yazılı olduğu haç işaretiyle diğer ikonalardan ayrılır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/%C4%B0kona?oldid=37937978",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:19:12Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - İkona](https://tr.wikipedia.org/wiki/%C4%B0kona?oldid=37937978) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "İkona",
+    "oldid": 37937978,
+    "revision_timestamp": "2026-09-11T23:35:12Z",
+    "permalink": "https://tr.wikipedia.org/wiki/%C4%B0kona?oldid=37937978",
+    "redirected_from": "İkona",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "İkona",
+        "oldid": 37937978,
+        "permalink": "https://tr.wikipedia.org/wiki/%C4%B0kona?oldid=37937978"
+      }
+    ],
+    "record_id": "ikona"
+  }
+}

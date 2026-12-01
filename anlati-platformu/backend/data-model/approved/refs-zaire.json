@@ -1,0 +1,49 @@
+{
+  "record_id": "zaire",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "21-yuzyil",
+      "title": "21. yüzyıl",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "annales-okulu",
+      "title": "Annales Okulu",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "arap-sosyalist-baas-partisi-suriye-bolgesinin-tarihi",
+      "title": "Arap Sosyalist Baas Partisi - Suriye Bölgesinin tarihi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "arnavutluk-demokratik-hukumeti",
+      "title": "Arnavutluk Demokratik Hükûmeti",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "asagi-dunya-obrugu",
+      "title": "Aşağı Dünya Obruğu",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "baas-partisinin-tarihi",
+      "title": "Baas Partisinin tarihi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "balikesir-hutbesi",
+      "title": "Balıkesir Hutbesi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

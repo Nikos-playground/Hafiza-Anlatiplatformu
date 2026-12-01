@@ -1,0 +1,66 @@
+{
+  "id": "asi-karsitligi",
+  "type": "E5_Event",
+  "title": "Aşı karşıtlığı",
+  "time_span": {
+    "begin": "2019",
+    "end": "2019"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "bilim",
+  "core_sentence": "Aşı karşıtlığı, aşı hizmeti kendisine sunulmasına karşın kişinin kendisi ve çocuğu adına aşılamaya yanaşmaması veya tamamen karşı çıkma durumudur.",
+  "detail_sentences": [
+    "Aşı karşıtlığı, aşı hizmeti kendisine sunulmasına karşın kişinin kendisi ve çocuğu adına aşılamaya yanaşmaması veya tamamen karşı çıkma durumudur.",
+    "Dünya Sağlık Örgütü, aşı karşıtlığını 2019'un en büyük on sağlık tehdidinden biri saymıştır.",
+    "Terim, genel olarak aşılar hakkında olumsuz görüşler yaymayı, aşıları ertelemeyi ve kimi aşıları daha makbul görmeyi içerir.",
+    "Aşılamaya karşı çıkan argümanlar, aşıların güvenliği konusunda sağlanmış bilimsel konsensüs ile de çelişmektedir.",
+    "Dünya Sağlık Örgütü, aşılara karşı sergilenen olumsuz tutumu vurgulamak için daha çok Aşı Kararsızlığı ve Aşı Reddi gibi kavramları tercih etmektedir.",
+    "Tıp tarihinde aşı karşıtlığı da aşının kendisi kadar eskidir; ancak aşı karşıtı hareketin en önemli başlangıç olayı olarak gösterilmektedir.",
+    "Bu yasa ile Birleşik Krallıkta Çiçek aşısı zorunlu hâle getirildiği gibi aşılanmaya mukavemet gösterenler için idari para cezası öngörülmüştür.",
+    "Aşı karşıtlığı, aşılar hakkındaki tıbbi, ahlaki ve hukuki tartışmalardan kaynaklanmaktadır.",
+    "Aşıya karşı kuşkuyla yaklaşmak, kişinin kendine veya aşıyı sağlayan kuruma güven duymaması ve aşıya erişimin kolaylığı gibi nedenlerden kaynaklanır.",
+    "Aşı icat edildiğinden beri aşı karşıtlığı da olmuştur.",
+    "Aşı karşıtlarının argümanlarının sürekli değiştiği saptanmıştır.",
+    "Aşıya olan karşıtlığın toplum nezdinde hızlı bir şekilde yayılması salgınlara ve aşıyla önlenebilir hastalıklardan dolayı ölüme neden olabilir.",
+    "Aralarında Türkiye'nin de bulunduğu çeşitli ülkelerde zorunlu kılınan birtakım aşılar vardır.",
+    "Bu aşıların bazıları ücretsiz yapılırken bazıları ücrete tabidir.",
+    "Zorunlu aşıların ücretli olması aşı karşıtlığına bir gerekçe olarak öne sürülebilmektedir.",
+    "Özellikle Amerika Birleşik Devletleri gibi Batı ülkelerinde aşı karşıtlığı vücut dokunulmazlığı veya sivil özgürlükler ile ilişkilendirilmektedir.",
+    "Leonard Horowitz gibi bazı komplo teorisyeni sağlıkçılar da aşı karşıtlığı göstermektedir.",
+    "Aşılarla ilgili birkaç şehir efsanesi, ebeveynlerin kaygılanmasına ve aşı hakkında tereddüt duymasına sebep olur.",
+    "Bunlar arasında doğal enfeksiyonun aşıya göre üstünlüğünün iddia edilmesi, aşıların önlediği hastalıkların tehlikeli olup olmadığının sorgulanması, aşıların ahlaki veya dini ikilemler oluşturup oluşturmadığı, aşıların etkili olmadığı, aşılara alternatif olarak kanıtlanmamış veya etkisiz yaklaşımlar önerilmesi ve hükûmete ve tıbbi kurumlara duyulan güvensizliğe odaklanan komplo teorileri bulunur.",
+    "Aşılar ve otizm arasındaki bağlantı fikri kapsamlı bir şekilde araştırılmış ve kesin olarak yanlış olduğu gösterilmiştir.",
+    "Bilimsel konsensüs aşılar ve otizm insidansı arasında nedensel veya başka bir ilişki olmadığı yönündedir.",
+    "Ayrıca aşı bileşenleri otizme neden olmaz.",
+    "Bununla birlikte aşı karşıtı hareket, aşıların otizme sebep olduğu mitlerini, komplo teorilerini ve ikisini birbirine bağlayan yanlış bilgileri desteklemeye devam etmektedir.",
+    "HPV aşısının artan cinsel davranışlara sebep olduğu iddiası bilimsel kanıtlarla desteklenmemektedir.",
+    "Yaklaşık 1.400 ergen kız üzerinde yapılan bir inceleme, HPV aşısı alıp almadıklarına bakılmaksızın, genç gebelik ve cinsel yolla bulaşan enfeksiyon insidansı açısından hiçbir fark bulamadı.",
+    "Her yıl binlerce Amerikalı aşı ile önlenebilir kanserlerden ölmektedir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/A%C5%9F%C4%B1_kar%C5%9F%C4%B1tl%C4%B1%C4%9F%C4%B1?oldid=38581317",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:49:28Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Aşı karşıtlığı](https://tr.wikipedia.org/wiki/A%C5%9F%C4%B1_kar%C5%9F%C4%B1tl%C4%B1%C4%9F%C4%B1?oldid=38581317) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Aşı karşıtlığı",
+    "oldid": 38581317,
+    "revision_timestamp": "2026-11-13T04:33:15Z",
+    "permalink": "https://tr.wikipedia.org/wiki/A%C5%9F%C4%B1_kar%C5%9F%C4%B1tl%C4%B1%C4%9F%C4%B1?oldid=38581317",
+    "redirected_from": "Aşı karşıtlığı",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Aşı karşıtlığı",
+        "oldid": 38581317,
+        "permalink": "https://tr.wikipedia.org/wiki/A%C5%9F%C4%B1_kar%C5%9F%C4%B1tl%C4%B1%C4%9F%C4%B1?oldid=38581317"
+      }
+    ],
+    "record_id": "asi-karsitligi"
+  }
+}

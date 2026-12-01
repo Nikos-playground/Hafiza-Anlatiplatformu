@@ -1,0 +1,65 @@
+{
+  "id": "google-science-fair",
+  "type": "E5_Event",
+  "title": "Google Science Fair",
+  "time_span": {
+    "begin": "2011",
+    "end": "2019"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "bilim",
+  "core_sentence": "Google Bilim Fuarı (İngilizce: Google Science Fair), Google, Lego, CERN, National Geographic ve Scientific American sponsorluğunda gerçekleşen; yıllık, çevrimiçi, dünya çapında bilim yarışmasıdır.",
+  "detail_sentences": [
+    "Google Bilim Fuarı (İngilizce: Google Science Fair), Google, Lego, CERN, National Geographic ve Scientific American sponsorluğunda gerçekleşen; yıllık, çevrimiçi, dünya çapında bilim yarışmasıdır.",
+    "İlk Google Bilim Fuar ilk olarak, 2011 yılında gerçekleşmiştir.",
+    "Yarışma, bir hipotez oluşturan, deney yapan ve sonuçlarını sunan öğrenciler için dünyanın her yerinden 13-18 yaş arası gençlere açıktır.",
+    "Katılacak öğrenciler, bir şey için bir açıklama ve deney yaparak sonuçlarını yazar.",
+    "Tüm öğrencilerin katılabilmek için internet bağlantısı ve ücretsiz bir Google Hesabı olmalı.",
+    "Projeler Türkçe, İngilizce, Almanca, İtalyanca, İspanyolca veya Fransızca dillerinden biriyle yazılmış olmalıdır.",
+    "Proje sunumunda bir özet, hakkımda sayfası, projenin adımları ve yapılan işlerin anlatıldığı bir çalışma sayfası olmak üzere on bölüm olmalıdır.",
+    "Başvurular, öğrencinin sunumu, soru, hipotez, araştırma, deney, veri, gözlem ve sonuç içeren sekiz temel kriter ile değerlendirilir.",
+    "Birinciye büyük ödül, ikinci ve üçüncüye sponsorların ödülleri veriliyor.",
+    "Ayrıca eyalet ve ülke çapında da ödüller dikkat çekiyor.",
+    "Kazanan kişilere verilen ödüller her sene değişiklik gösterebiliyor.",
+    "Büyük ödül, Galapagos Adalarına National Geographic gezisi ve 50.000 ABD Doları tutarında burs içerir; finalistler, sponsor kuruluşlardan 15.000 ABD Doları tutarında burs ve çeşitli paketler kazanıyor.",
+    "Türkiye'den her sene birçok başvuru gönderiliyor.",
+    "Google çalışanı Tom Oliveri Google Bilim Fuarı (Google Science Fair) ilk duyurulduğunda: \"Bilim fuarları öğrencilerin vizyonlarını ve meraklarını bilim yoluyla keşfetmelerine yardımcı oluyor.",
+    "Şirketimiz bir deney üzerine kuruldu.",
+    "Bilimin dünyayı değiştirebileceğine inanıyoruz.\" dedi.",
+    "28 Ekim 2019 itibarıyla, bir sonraki Google Bilim Fuarı ile ilgili hiçbir ayrıntı açıklanmadı.",
+    "Google Bilim Fuarı aşağıdaki ülkelerden ve Amerika'nın yaptırım uyguladığı diğer ülkelerden yarışmacı ve proje kabul etmiyor.",
+    "Aşağıdaki ülkeler hariç diğer ülkelerden başvuru yapmak mümkün.",
+    "Küba İran Kuzey Kore Sudan Myanmar / Burma Suriye Zimbabve Nasıl Başvuru Yapılıyor?.",
+    "Google Bilim Fuarı'na (İngilizce: Google Science Fair) başvuru yapmak için resmi web sitesi ziyaret edilmeli.",
+    "Başvuruda bululacak kişilerin Google Hesabı olmalı.",
+    "Kişi resmi web sitesi üzerindeki başvuru butonuna tıklatıp projesinin kaydını yapabiliyor.",
+    "İlk başvurunun ardından proje ekleme formu aktif hale geliyor.",
+    "Google Science Fair'a tek kişi veya grup halinde başvurmak mümkün."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Google_Science_Fair?oldid=38636537",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:13:05Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Google Science Fair](https://tr.wikipedia.org/wiki/Google_Science_Fair?oldid=38636537) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Google Science Fair",
+    "oldid": 38636537,
+    "revision_timestamp": "2026-11-20T10:30:49Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Google_Science_Fair?oldid=38636537",
+    "redirected_from": "Google Science Fair",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Google Science Fair",
+        "oldid": 38636537,
+        "permalink": "https://tr.wikipedia.org/wiki/Google_Science_Fair?oldid=38636537"
+      }
+    ],
+    "record_id": "google-science-fair"
+  }
+}

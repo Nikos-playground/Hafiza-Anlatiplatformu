@@ -1,0 +1,64 @@
+{
+  "id": "emdrive",
+  "type": "E5_Event",
+  "title": "EmDrive",
+  "time_span": {
+    "begin": "2002",
+    "end": "2021"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "bilim",
+  "core_sentence": "EmDrive, günümüzdeki mevcut bilimsel bilgilerle (örneğin Newton Kanunlarıyla) çeliştiği halde işlerliğe sahip olduğu iddia edilmiş, magnetron ve rezonatörden oluşan bir motor yapısıdır.",
+  "detail_sentences": [
+    "EmDrive, günümüzdeki mevcut bilimsel bilgilerle (örneğin Newton Kanunlarıyla) çeliştiği halde işlerliğe sahip olduğu iddia edilmiş, magnetron ve rezonatörden oluşan bir motor yapısıdır.",
+    "En son deneysel veriler, daha önceki çalıştığına dair ve birbiriyle tutarsız çeşitli ölçümlerin deneysel hatalarla açıklanabileceğini göstermiştir.",
+    "İlk defa mühendis Roger Shawyer tarafından ortaya konmuştur.",
+    "Onda kullanılan Magnetron mikrodalgalar üretmektedir.",
+    "Salınım enerjisi yüksek kalite faktörünün rezonatöründe biriktirilmektedir.",
+    "Yazarın açıklamasına göre, özel bir formdaki kapalı rezonatörde sabit elektromanyetik salınım dalgalarının varlığı, çekimin kaynağıdır.",
+    "2002 yılının Aralık ayında İngiliz Araştırma Şirketi \"Satellite Propulsion Research\" tarafından 0,02 H kuvvetindeki ilk çalışan prototip tanıtılmıştır.",
+    "Şirket, Uzay Mühendisi Roger Shawyer tarafından kuruldu.",
+    "2006 yılının Ekim ayında aynı şirket tarafından 0,1 H kuvvetindeki prototip sergilendi.",
+    "2008-2010 yılları arasında Çindeki Kuzeybatı Politeknik Üniversitesinde, Profesör Yang Juan'ın gözetiminde &nbsp;0,72 H kuvvetindeki prototip oluşturuldu.",
+    "2006-2011 yılları arasında&nbsp;Guido Fetta yönetimindeki&nbsp;Amerikan Şirketi \"Cannae LLC\" (Q-Drive ismiyle de bilinir) tarafından benzer tipte bir motor oluşturuldu.",
+    "2013-2014 yıllarında motor, Johnson Uzay Merkezindeki&nbsp;NASA «Eagleworks» laboratuvarında denendi.",
+    "White denetiminde sürdü, bu süreçte sıra dışı bir sonuç alındı-İtme değeri 0,0001 H civarında.",
+    "White'a göre, bir rezonatör, manyetik hidrodinamik yardımıyla(Kuantum dalgalanmaları varlığında) itmeyi uygulayan sanal plazma toroidinin oluşması yöntemiyle çalışabilir.",
+    "Deney, onlarca Mikro-Newton kuvveti algılayabilen dönen bir sarkaçta yapıldı. (Kapalı bir vakum odasında, oda sıcaklığında ve normal atmosfer basıncında gerçekleştirildi.) Rezonatör deneyleri çok düşük güçlerde gerçekleştirilmiştir (2002 yılındaki Scheuer deneyindekinden 50 kat, 2010 yılında Çin'de gerçekleştirilen deneyden 150 kat daha düşük), ama 5 deneme sonrası net itme, güç 17 Volt iken 91, 2 Mikro-Newton değerinde ölçüldü.",
+    "2015 yılının Temmuz ayında Martin Tajmar önderliğinde Dresden Teknik Üniversitesinde de bu konu ile ilgili deneyler gerçekleştirildi.",
+    "Bu deneyler, EmDrive'in işlerliğini ne çürütebildi ne de doğrulayabildi.",
+    "EmDrive'in işlerliği ile ilgili fizik kavramlarının tersine farklı teorik açıklamalar ortaya atıldı.",
+    "17 Ağustos 2016 &nbsp;tarihinde&nbsp;Guido Fett, yörüngede deneysel bir örnek başlatma (Cannae Drive) ve test etme niyetinin olduğunu açıkladı.",
+    "2016 yılının Kasım ayında&nbsp;NASA Eagleworks laboratuvarında çalışan mühendislerin yürüttüğü EmDrive'ın işlerliği hakkındaki deneylerin sonuca ulaştığı bilgisi yayınlandı.",
+    "Bu makalede, motorun havasız ortamda&nbsp;1, 2±0,1 мН/кВт itme oluşturabileceği kabul edilmiştir. (40, 60 ve 80 Volt da doğrulandı.) 2021.",
+    "Dresden Teknik Üniversitesinde Martin Tajmar önderliğinde çalışan ekip bilinen fizik kanunlarıyla uyumsuz herhangi bir sonuç çıkmadığına dair sonuçlarını üç makalede sundu.",
+    "Daha önceden alınmış ve karşılıksız itki gibi görünen sonuçların, cihazın sıcaklıkla birlikte genleşmesi sırasında ağırlık merkezindeki kaymalardan kaynaklanmış olacağına dair bulgular sunuldu.",
+    "Casimir etkisi Unruh etkisi İyon motoru Warp motoru Sanal parçacık Notlar."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/EmDrive?oldid=38641500",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:51:42Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - EmDrive](https://tr.wikipedia.org/wiki/EmDrive?oldid=38641500) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "EmDrive",
+    "oldid": 38641500,
+    "revision_timestamp": "2026-11-20T20:04:15Z",
+    "permalink": "https://tr.wikipedia.org/wiki/EmDrive?oldid=38641500",
+    "redirected_from": "EmDrive",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "EmDrive",
+        "oldid": 38641500,
+        "permalink": "https://tr.wikipedia.org/wiki/EmDrive?oldid=38641500"
+      }
+    ],
+    "record_id": "emdrive"
+  }
+}

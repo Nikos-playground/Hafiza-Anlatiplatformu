@@ -1,0 +1,50 @@
+{
+  "record_id": "orta-cag-islam-dunyasinda-bilim",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "islam-in-altin-cagi",
+      "title": "İslam'ın Altın Çağı",
+      "score": 0.99,
+      "reason": "Ortak kavram: fars"
+    },
+    {
+      "id": "islam-ve-bilim",
+      "title": "İslam ve bilim",
+      "score": 0.99,
+      "reason": "Ortak kavram: boyunca"
+    },
+    {
+      "id": "islam-kulturu",
+      "title": "İslam kültürü",
+      "score": 0.99,
+      "reason": "Ortak kavram: fars"
+    },
+    {
+      "id": "avicenna-1025",
+      "title": "İbn Sina: Kanun (Tıp)",
+      "score": 0.99,
+      "reason": "Ortak kavram: fars"
+    },
+    {
+      "id": "arda-tarihi",
+      "title": "Arda tarihi",
+      "score": 0.99,
+      "reason": "Ortak kavram: boyunca"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "arapca",
+      "title": "Arapça",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ww2-1939",
+      "title": "İkinci Dünya Savaşı",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

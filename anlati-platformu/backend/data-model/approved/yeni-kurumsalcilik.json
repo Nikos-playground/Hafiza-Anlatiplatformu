@@ -1,0 +1,57 @@
+{
+  "id": "yeni-kurumsalcilik",
+  "type": "E5_Event",
+  "title": "Yeni kurumsalcılık",
+  "time_span": {
+    "begin": "1950",
+    "end": "1977"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "sosyoloji",
+  "core_sentence": "Yeni kurumsalcılık veya neo-kurumsalcılık, resmi ve gayri resmi kuralların bireylerin ve grupların davranışları üzerindeki kısıtlayıcı ve teşvik edici etkilerine odaklanan kurumların incelenmesine yönelik bir yaklaşımdır.",
+  "detail_sentences": [
+    "Yeni kurumsalcılık veya neo-kurumsalcılık, resmi ve gayri resmi kuralların bireylerin ve grupların davranışları üzerindeki kısıtlayıcı ve teşvik edici etkilerine odaklanan kurumların incelenmesine yönelik bir yaklaşımdır.",
+    "Kurumların ve bunların etkileşimlerinin incelenmesi, uzun yıllardır akademik araştırmaların odak noktası olmuştur.",
+    "19. yüzyılın sonlarında ve 20. yüzyılın başlarında, sosyal teorisyenler bu alanda çalışmalara yoğunlaşmıştır.",
+    "Bunun en belirgin örneklerinden biri Alman iktisatçı ve sosyal teorisyen Max Weber'in çalışmalarıdır.",
+    "Weber, toplum içindeki örgütsel yapıya (bürokrasi) ve örgütsel bürokrasileri ifade eden demir kafes aracılığıyla oluşan kurumsallaşmayı ele almıştır.",
+    "Britanya ve Amerika Birleşik Devletleri'nde, siyasal kurumların incelenmesi, 1950'lere kadar siyaset biliminin konusu olmuştur.",
+    "Bazen 'eski' kurumsalcılık olarak adlandırılan bu yaklaşım, hükûmet ve devletin resmi kurumlarını karşılaştırmalı bir perspektifte analiz etmeye odaklanır.",
+    "Bunu, siyaseti analiz etmek için pozitivizm, rasyonel seçim teorisi gibi davranışa odaklanan ve kurumlardan ziyade bireyleri analiz etmeye kayan bir yaklaşım takip etti.",
+    "Yeni Kurumsalcılık, 1960 ve 1970'lerde etkili olan bu davranışsal yaklaşıma bir \"karşı tepki\" olarak ortaya çıkmıştır.",
+    "Kurumsalcılık, 1977'de Stanford Üniversitesi'nden John W.",
+    "Meyer ve doktora öğrencisi Brian Rowan tarafından yayınlanan bir makaleyle önemli bir canlanma yaşadı ve bu makaleden sonra kurumsalcılığa ilişkin yaklaşımlar yeni kurumsalcılık kavramı altında incelenmeye başlandı.",
+    "Sosyolojik kurumsalcılık, \"kurumların bireyler için anlam yaratması\" ile ilgilenen yeni bir kurumsalcılık biçimidir.",
+    "Bazı sosyolojik kurumsalcılar, kurumların, farklı şekillerde evrimleşmiş olsalar bile, kuruluşlar arasında benzer hale gelecek şekilde (bir izomorfizm göstererek) geliştiğini iddia ederler.",
+    "Bu nedenle kurumlar, kültürel normların pekiştirilmesinde ve yaygınlaştırılmasında önemli görülmektedir.",
+    "Rasyonel kurumsalcılık, bireylerin kurumları kendi faydalarını maksimize etmek için kullandıklarını savunan teorik bir yaklaşımdır.",
+    "Başka bir deyişle, kurumlar, bireylerin kendi çıkarlarını maksimize etmeye çalıştıkları davranışa yönelik kurallar ve teşvikler sistemleridir.",
+    "Feminist kurumsalcılık, \"toplumsal cinsiyet normlarının kurumlar içinde nasıl işlediğine ve kurumsal süreçlerin toplumsal cinsiyet dinamiklerini nasıl inşa ettiğine ve sürdürdüğüne\" odaklanan yeni kurumsalcı bir yaklaşımdır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Yeni_kurumsalc%C4%B1l%C4%B1k?oldid=36484020",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:09:34Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Yeni kurumsalcılık](https://tr.wikipedia.org/wiki/Yeni_kurumsalc%C4%B1l%C4%B1k?oldid=36484020) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Yeni kurumsalcılık",
+    "oldid": 36484020,
+    "revision_timestamp": "2025-12-06T11:51:51Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Yeni_kurumsalc%C4%B1l%C4%B1k?oldid=36484020",
+    "redirected_from": "Yeni kurumsalcılık",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Yeni kurumsalcılık",
+        "oldid": 36484020,
+        "permalink": "https://tr.wikipedia.org/wiki/Yeni_kurumsalc%C4%B1l%C4%B1k?oldid=36484020"
+      }
+    ],
+    "record_id": "yeni-kurumsalcilik"
+  }
+}

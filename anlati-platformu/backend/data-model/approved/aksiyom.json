@@ -1,0 +1,72 @@
+{
+  "id": "aksiyom",
+  "type": "E5_Event",
+  "title": "Aksiyom",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "mantik",
+  "core_sentence": "Aksiyom veya belit, diğer önermelerin temeli ve ön dayanağı niteliğindeki önermelerdir.",
+  "detail_sentences": [
+    "Aksiyom veya belit, diğer önermelerin temeli ve ön dayanağı niteliğindeki önermelerdir.",
+    "Belitlerin başka bir önermeye götürülmeye ve kanıtlanmaya gereksinimi yoktur.",
+    "Bu yüzden de kendiliğinden apaçıktırlar.",
+    "Ne türlü bir belitten yola çıkılırsa o türlü bir sonuca varılır.",
+    "Belitlere dayanan bir felsefe, belitlerin yanlışlığı meydana çıkınca çöker.",
+    "Mantıkta belit terimi, bir şeyi kanıtlamak için kullanılan kanıtlanmayı gerektirmeyecek kadar açık ilke anlamını verir.",
+    "Kanıtlanmayı gerektirmediği gibi kanıtlanamaz da.",
+    "Çünkü kanıtlama, daha da açıklamak demektir, buysa daha çok açıklanamaz.",
+    "Her belit bir ilkedir, ama her ilke bir belit değildir.",
+    "Örneğin, \"her bütün kendini meydana getiren parçalarından büyüktür\" ilkesi bir belittir, buna karşın Einstein'in görelilik ilkesi bir belit değildir.",
+    "Metafizik dünya görüşünün ürünü olan bütün mantıklar, \"bir şey kendisinin aynıdır\" önermesiyle dile getirilen özdeşlik ilkesini belit saymışlardır.",
+    "Hegel'in diyalektik mantığı bunun doğru olmadığını meydana koymuştur.",
+    "Bir şey kendisiyle bile aynı değildir, çünkü sürekli olarak değişmektedir.",
+    "Nicelikler arasındaki orantıları dile getiren zorunlu önermeler, matematikte belit adıyla tanımlanırlar.",
+    "Örneğin, \"bir üçüncü niceliğe ayrı ayrı eşit olan nicelikler birbirine eşittir\", \"eşit niceliklere eşit nicelikler eklenirse toplamları da eşit olur\".",
+    "Matematiksel belit, mantıksal belitin niceliklere uygulanmasıdır.",
+    "Aralarında başkaca bir anlam ayrılığı yoktur.",
+    "Örneğin doğal sayılar birkaç tane aksiyom üzerine kurulmuştur.",
+    "İlk aksiyom \"1 bir doğal sayıdır\" şeklinde verilir.",
+    "1'in bir doğal sayı olup olmaması üzerinde bir mantık yürütmeden kabul ederiz.",
+    "Belit belli/açık olan, usa uygun, Akla, mantığa uygun düşen, mantıken açık olan, koyut gibi anlamlara gelir.",
+    "Muhtemelen, bel- sözcüğü bil- sözcüğünün bir çeşitlemesi durumundadır.",
+    "Aksiyom Latincedeki axioma sözcüğü axiom olarak İngilizceye geçmiş ve oradan Türkçeye yerleşmiştir.",
+    "Sözcüğün kaynağı Yunancada yetke, değerli veya uygun olduğu düşünülen anlamlarına gelir.",
+    "Kökü olan ag- sözcüğü; çekmek (ağırlık çekmek gibi), sürmek, devinmek gibi anlamlara gelir.",
+    "Descartes ve başta Spinoza olmak üzere izdaşları felsefelerini belitlere dayarlar.",
+    "Örneğin Descartes, felsefesini \"düşünüyorum, öyleyse varım\" belitinden çıkarak kurmuştur.",
+    "Spinoza da ünlü Etika'sında örneğin, \"başka bir şeyle tasarlanmayan şeyin kendisiyle tasarlanması gerekir\" gibi belitlerden yola çıkar.",
+    "Ne var ki, ne türlü bir belitten yola çıkılırsa o türlü bir sonuca varılır.",
+    "Bundan başka, bu belitler, \"parçalarının toplamı bütüne eşittir\" gibi belitler gücünde değildirler.",
+    "Daha açık bir deyişle, Dekartçıların belitleri öznel, kendilerince belit sayılmış belitlerdir.",
+    "Nitekim Cogito'nun yüzlerce yıl önceki biçimini çürütmek için, \"bin altın düşünüyorum, öyleyse bin altınım var\" önermesi ileri sürülmüştür."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında. Artık cümleler denetimde kaldırıldı.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Aksiyom?oldid=38587217",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:36:50Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Aksiyom](https://tr.wikipedia.org/wiki/Aksiyom?oldid=38587217) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Aksiyom",
+    "oldid": 38587217,
+    "revision_timestamp": "2026-11-13T14:49:59Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Aksiyom?oldid=38587217",
+    "redirected_from": "Aksiyom",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Aksiyom",
+        "oldid": 38587217,
+        "permalink": "https://tr.wikipedia.org/wiki/Aksiyom?oldid=38587217"
+      }
+    ],
+    "record_id": "aksiyom"
+  }
+}

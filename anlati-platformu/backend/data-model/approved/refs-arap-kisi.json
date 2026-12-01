@@ -1,0 +1,50 @@
+{
+  "record_id": "arap-kisi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "arap-2010",
+      "title": "Arap Baharı",
+      "score": 0.99,
+      "reason": "Ortak kavram: arap"
+    },
+    {
+      "id": "sanayi-1760",
+      "title": "Sanayi Devrimi: makine çağı",
+      "score": 0.99,
+      "reason": "Ortak kavram: yaklaşık"
+    },
+    {
+      "id": "sam-bahari",
+      "title": "Şam Baharı",
+      "score": 0.99,
+      "reason": "Ortak kavram: eden"
+    },
+    {
+      "id": "tarih-oncesi",
+      "title": "Tarih öncesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: yaklaşık"
+    },
+    {
+      "id": "dunya-savasi",
+      "title": "Dünya savaşı",
+      "score": 0.99,
+      "reason": "Ortak kavram: avrupa"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "siilik",
+      "title": "Şiilik",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "escinsel-edebiyati",
+      "title": "Eşcinsel edebiyatı",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

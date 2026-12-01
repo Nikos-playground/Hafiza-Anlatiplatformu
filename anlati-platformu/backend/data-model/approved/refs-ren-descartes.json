@@ -1,0 +1,50 @@
+{
+  "record_id": "ren-descartes",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "descartes-1637",
+      "title": "Descartes: 'Düşünüyorum, öyleyse varım'",
+      "score": 0.99,
+      "reason": "Ortak kavram: mart"
+    },
+    {
+      "id": "seksen-yil-savasi",
+      "title": "Seksen Yıl Savaşı",
+      "score": 0.99,
+      "reason": "Ortak kavram: olmaya"
+    },
+    {
+      "id": "mustafa-kemal-ataturk-2",
+      "title": "Mustafa Kemal Atatürk",
+      "score": 0.99,
+      "reason": "Ortak kavram: asker"
+    },
+    {
+      "id": "amerika-birlesik-devletleri",
+      "title": "Amerika Birleşik Devletleri",
+      "score": 0.99,
+      "reason": "Ortak kavram: daki"
+    },
+    {
+      "id": "katharine-elizabeth-dopp",
+      "title": "Katharine Elizabeth Dopp",
+      "score": 0.97,
+      "reason": "Ortak kavram: mart"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "alain-filozof",
+      "title": "Alain (filozof)",
+      "score": 0.96,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bilim-muzesi",
+      "title": "Bilim müzesi",
+      "score": 0.96,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

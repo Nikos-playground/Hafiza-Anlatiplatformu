@@ -1,0 +1,19 @@
+{
+  "record_id": "canzoniere",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "in-medias-res",
+      "title": "In medias res",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "secki",
+      "title": "Seçki",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

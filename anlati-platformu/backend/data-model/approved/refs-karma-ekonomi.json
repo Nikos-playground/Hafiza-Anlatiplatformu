@@ -1,0 +1,50 @@
+{
+  "record_id": "karma-ekonomi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "planli-ekonomi",
+      "title": "Planlı ekonomi",
+      "score": 0.99,
+      "reason": "Ortak kavram: ekonomik"
+    },
+    {
+      "id": "ekonomi-bilim-dali",
+      "title": "Ekonomi (bilim dalı)",
+      "score": 0.99,
+      "reason": "Ortak kavram: ekonomik"
+    },
+    {
+      "id": "klasik-ekonomi",
+      "title": "Klasik ekonomi",
+      "score": 0.99,
+      "reason": "Ortak kavram: devletin"
+    },
+    {
+      "id": "ekonomi-egitimi",
+      "title": "Ekonomi eğitimi",
+      "score": 0.99,
+      "reason": "Ortak kavram: ekonomik"
+    },
+    {
+      "id": "dunya-ekonomisi",
+      "title": "Dünya ekonomisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: ekonomik"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "giyilebilir-teknoloji",
+      "title": "Giyilebilir teknoloji",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "siyaset-bilimi",
+      "title": "Siyaset bilimi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "record_id": "kuresellesme",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "kral-in-ulagi",
+      "title": "Kral'ın Ulağı",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "protestan-is-ahlaki",
+      "title": "Protestan iş ahlakı",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

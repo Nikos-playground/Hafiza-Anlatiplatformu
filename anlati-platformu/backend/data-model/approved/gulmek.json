@@ -1,0 +1,68 @@
+{
+  "id": "gulmek",
+  "type": "E5_Event",
+  "title": "Gülmek",
+  "time_span": {
+    "begin": "1962",
+    "end": "1962"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "sosyoloji",
+  "core_sentence": "Gülmek insanlarda bir olaya karşı oluşan fiziksel bir reaksiyon olup, karşılaştığı komik, eğlenceli ve mutlu olduğu durumlarda verdiği bir davranış biçimidir.",
+  "detail_sentences": [
+    "Gülmek insanlarda bir olaya karşı oluşan fiziksel bir reaksiyon olup, karşılaştığı komik, eğlenceli ve mutlu olduğu durumlarda verdiği bir davranış biçimidir.",
+    "Fransız filozof Henri Bergson ise gülmeyi bireysel bir duygudan ziyade, toplumsal yaşama uyum sağlayamayan mekanik davranışları ve katılığı düzeltmeye yarayan kolektif bir tepki olarak değerlendirir.",
+    "Her insan kendisinin hoşuna giden durumlarda gülme refleksi gösterir.",
+    "Ama bazı kişilerin yaradılış mizacından, karakterinden ya da olaylara karşı hissettiği negatif duygu ve bakış açısından dolayı diğer kişilere göre daha az gülmektedirler.",
+    "1962 yılında Tanzanya'da gülme krizi yaşanmış, en az 14 okul kapanmış ve olaydan 30.000 kişi etkilenmiştir.",
+    "Henri Bergson'un gülmeyi açıklarken kullandığı kavramlar.",
+    "Bergson tarafından yazılmış olan \"Gülme: Komiğin Anlamı Üstüne Deneme\" adlı eserde gülme olgusu şu temel kavramlar üzerinden açıklanır: Abartı (Mübalâğa): Bergson, abartının güldürücü olabilmesi için geçici ve tesadüfi değil, sürekli ve doğal bir eğilim gibi görünmesi gerektiğini savunur.",
+    "Bir özelliğin (örneğin bir tikin, bir önyargının veya fiziksel bir kusurun) insanın tüm kişiliğini ele geçirmesi ve onu tek yönlü bir makineye dönüştürmesi gülmeyi tetikler.",
+    "Orantısızlık ve biçimsizlik: Fiziksel veya zihinsel orantısızlıklar, bedenin ya da zihnin olağan esnekliğini kaybettiğini hissettirdiği ölçüde komiktir.",
+    "Bergson, karikatür sanatını analiz ederken çizerin yüzdeki doğal orantısızlığı yakalayıp bunu \"maddenin ruha direnişi\" olarak abarttığını belirtir.",
+    "Sıradışılık (Tuhaflık): Toplumun alışılmış, esnek akışına uyum sağlayamayan \"sıradışı\" tipler (örneğin Don Kişot gibi gerçeklikten kopuk hayalperestler veya katı kurallara saplanmış bürokratlar), çevrelerine uyum sağlayamayan birer otomat gibi davrandıkları için komik bulunurlar.",
+    "Duygusuzluk (Kayıtsızlık): Gülmenin en temel ön koşuludur.",
+    "Birine gülebilmek için ona karşı duyulan merhamet, sevgi veya öfke gibi duyguların geçici olarak askıya alınması gerekir; gülme kalbe değil doğrudan zekâya hitap eder.",
+    "Yineleme: Yaşam asla kendini birebir tekrar etmez.",
+    "Bir sözün, jestin veya olayın mekanik bir biçimde sürekli tekrarlanması, arka planda cansız bir mekanizmanın işlediği izlenimini vererek gülmeyi tetikler.",
+    "Tersine çevirme: Roller ve durumların tam tersine dönmesidir (örneğin yargıcın yargılanması veya hırsızın soyulması).",
+    "Bu durum, olayların doğal akışının bozulup mekanik bir kurguya dönüştüğünü gösterir.",
+    "Dizilerin kesişmesi: Birbirinden tamamen bağımsız iki olay zincirinin (veya iki farklı anlamın) aynı anda çakışmasıdır.",
+    "Yanlış anlamalar ve kelime oyunları genellikle bu mekanizmaya dayanır.",
+    "Dalgınlık: Kişinin çevresindeki gerçekliğe ve anlık değişimlere uyum sağlayamayıp kendi zihinsel kalıbına takılı kalmasıdır.",
+    "Bergson'a göre dalgınlık, komiğin en saf ve en doğal kaynaklarından biridir.",
+    "Toplumsal ceza (Sosyal düzeltme): Gülme bireysel bir hazdan ziyade toplumsal bir işlev görür.",
+    "Toplum, kendi esnek akışına ayak uyduramayan ve katılaşan bireyi gülme yoluyla uyarır, hizaya sokar.",
+    "Kılık değiştirme ve maske: Doğal olana sonradan eklenen yapay unsurlardır (örneğin moda takıntısı, törenler veya aşırı makyaj).",
+    "Canlı bedenin üzerine geçirilmiş cansız bir kılıf izlenimi yarattığı için komiktir.",
+    "Gülme: Gülüncün Anlamı Üzerine Deneme (Çev.",
+    "İstanbul: Türkiye İş Bankası Kültür Yayınları.",
+    "Karamanoğlu Mehmetbey Üniversitesi Edebiyat Fakültesi Dergisi, Cilt: 5, Sayı: 2, ss."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/G%C3%BClmek?oldid=38718013",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:02:20Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Gülmek](https://tr.wikipedia.org/wiki/G%C3%BClmek?oldid=38718013) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Gülmek",
+    "oldid": 38718013,
+    "revision_timestamp": "2026-11-28T09:31:22Z",
+    "permalink": "https://tr.wikipedia.org/wiki/G%C3%BClmek?oldid=38718013",
+    "redirected_from": "Gülmek",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Gülmek",
+        "oldid": 38718013,
+        "permalink": "https://tr.wikipedia.org/wiki/G%C3%BClmek?oldid=38718013"
+      }
+    ],
+    "record_id": "gulmek"
+  }
+}

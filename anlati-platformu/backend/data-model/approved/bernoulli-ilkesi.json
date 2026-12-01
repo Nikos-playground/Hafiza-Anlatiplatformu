@@ -1,0 +1,69 @@
+{
+  "id": "bernoulli-ilkesi",
+  "type": "E5_Event",
+  "title": "Bernoulli ilkesi",
+  "time_span": {
+    "begin": "1738",
+    "end": "1738"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "bilim",
+  "core_sentence": "Akışkanlar dinamiğinde Bernoulli prensibi, sürtünmesiz bir akış boyunca, hızda gerçekleşen bir artışın aynı anda ya basınçta ya da akışkanın potansiyel enerjisinde azalmaya neden olduğunu ifade eder.",
+  "detail_sentences": [
+    "Akışkanlar dinamiğinde Bernoulli prensibi, sürtünmesiz bir akış boyunca, hızda gerçekleşen bir artışın aynı anda ya basınçta ya da akışkanın potansiyel enerjisinde azalmaya neden olduğunu ifade eder.",
+    "Bernoulli prensibi, adını Hollanda-İsviçre kökenli matematikçi Daniel Bernoulli'den almıştır.",
+    "Bernoulli bu prensibini 1738 yılında Hydrodynamica adlı kitabında yayınlamıştır.",
+    "Bazen Bernoulli denklemi olarak da geçen bu prensip farklı türlerde akışkan debileri üzerinde uygulanabilir.",
+    "Aslında farklı türlerde akışkanlar için farklı Bernoulli denklemleri vardır.",
+    "Bernoulli prensibinin en basit hâli sıkıştırılamaz akışkanlar (örn. çoğu sıvı akışkanlar) ve düşük Mach sayısında hareket eden sıkıştırılabilir akışkanlar (örn. gazlar) için geçerlidir.",
+    "Bernoulli prensibi, enerjinin korunumu yasasından çıkarılabilir.",
+    "Buna göre sabit bir akımda, bir yolda hareket eden akışkanın sahip olduğu tüm mekanik enerjilerin toplamı yine bu yol üzerindeki her noktada eşittir.",
+    "Bu ifade kinetik ve potansiyel enerji toplamlarının sabit olduğunu ifade eder.",
+    "Bu yüzden akışkanın hızındaki herhangi bir artış, akışkanın dinamik basıncını ve kinetik enerjisini orantılı olarak arttırırken statik basıncını ve potansiyel enerjisini düşürür.",
+    "Bernoulli prensibi, direkt olarak Newton'un 2. yasasından da elde edilebilir.",
+    "Eğer küçük hacimli bir akışkan yatay olarak yüksek basınçlı bölgeden düşük basınçlı bölgeye doğru ilerliyorsa, arkada; önde olduğundan daha fazla basınç var demektir.",
+    "Bu, akışkan üzerinde net bir kuvvet uygulayarak akım çizgisi boyunca hızlanmasını sağlar.",
+    "Bernoulli sıvılar üzerinde deneyler yapmıştır ve denklemi de yalnızca sıkıştırılamaz akışlar için geçerlidir.",
+    "Korunumlu kuvvet alanları (yerçekimi alanı ile sınırlı değildir) için Bernoulli denklemi şu şekilde genelleştirilebilir: \\frac{v^2}{2} + \\Psi + \\frac{p}{\\rho} = \\text{sabit} Burada , akım çizgisi üzerinde alınan noktadaki kuvvet potansiyelidir.",
+    "Örneğin, Dünya'nın yerçekimi için .",
+    "İlk denklem, akışkanın yoğunluğuyla \\rho çarpılarak aşağıdaki ifadeler elde edilebilir. \\tfrac12\\, \\rho\\, v^2\\, +\\, \\rho\\, g\\, z\\, +\\, p\\, =\\, \\text{sabit}\\, ya da: q\\, +\\, \\rho\\, g\\, h\\, =\\, p_0\\, +\\, \\rho\\, g\\, z\\, =\\, \\text{sabit}\\, Bu denklemde: q\\, =\\, \\tfrac12\\, \\rho\\, v^2 dinamik basınç, h\\, =\\, z\\, +\\, \\frac{p}{\\rho g} hidrolik yükseklik (z yüksekliği ve basınç yüksekliği toplamı) p_0\\, =\\, p\\, +\\, q\\, toplam basınç (statik basınç p ve dinamik basınç q toplamı).",
+    "Denklem, içindeki sabit normalize edilerek yük formunda yazılabilir, böylece H toplam yük olmak üzere: H = z + \\frac{p}{\\rho g} + \\frac{v^2}{2g} = h + \\frac{v^2}{2g} denklemi elde edilebilir.",
+    "Bernoulli denkleminin birçok uygulamasında, akım çizgisi boyunca terimindeki değişiklik, diğer terimlere kıyasla göz ardı edilebilecek kadar küçüktür.",
+    "Örneğin, seyir hâlindeki bir uçağın akım çizgileri boyunca yüksekliğindeki değişiklik oldukça küçüktür ve terimi ihmal edilebilir.",
+    "Böylece yukarıdaki denklem aşağıdaki basitleştirilmiş biçimde de kullanılabilir: p\\, +\\, q\\, =\\, p_0\\, =\\text{sabit} Yani Bernoulli denklemi basitleştirilmiş şekliyle şöyle ifade edilebilir: statik basınç + dinamik basınç = toplam basınç Daimi bir akıştaki her noktanın, o noktadaki akışkan hızından bağımsız olarak, kendi statik basıncı ve dinamik basıncı vardır.",
+    "Bunların toplamı da toplam basınç olarak tanımlanır.",
+    "Bernoulli prensibinin böylece \"bir akım çizgisi boyunca toplam basınç sabittir\" şeklinde özetlenebilir.",
+    "Eğer akış dönümsüz ise her akım çizgisi üzerindeki toplam basınç aynı olur ve Bernoulli prensibi \"toplam basınç, akışın her yerinde sabittir\" şeklinde özetlenebilir.",
+    "Büyük bir akışkan kütlesinin katı bir cisimden geçtiği herhangi bir durumda irrotasyonel akış varsayılabilir.",
+    "Örnek olarak seyir hâlindeki uçaklar ve açık su kütlelerinde hareket eden gemiler verilebilir.",
+    "Öte yandan Bernoulli prensibinin sınır tabakasına veya uzun borulardaki akışlara uygulanamadığını hatırlamak önemlidir.",
+    "Bir akım çizgisi üzerinde bir noktada akış durdurulursa, bu noktaya durma noktası denir ve bu noktadaki toplam basınç, durma basıncına eşittir.",
+    "Interactive animation demonstrating Bernoulli's principle Bernoulli İlkesi ve Fırtınalar Denver University – Bernoulli's equation and pressure measurement Millersville University – Applications of Euler's equation Nasa – Beginner's guide to aerodynamics Misinterpretations of Bernoulli's equation – Weltner and Ingelman-Sundberg Video demonstration of levitating ping pong ball using Bernoulli principle"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Bernoulli_ilkesi?oldid=37206911",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:23:36Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Bernoulli ilkesi](https://tr.wikipedia.org/wiki/Bernoulli_ilkesi?oldid=37206911) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Bernoulli ilkesi",
+    "oldid": 37206911,
+    "revision_timestamp": "2026-05-23T14:43:52Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Bernoulli_ilkesi?oldid=37206911",
+    "redirected_from": "Bernoulli ilkesi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Bernoulli ilkesi",
+        "oldid": 37206911,
+        "permalink": "https://tr.wikipedia.org/wiki/Bernoulli_ilkesi?oldid=37206911"
+      }
+    ],
+    "record_id": "bernoulli-ilkesi"
+  }
+}

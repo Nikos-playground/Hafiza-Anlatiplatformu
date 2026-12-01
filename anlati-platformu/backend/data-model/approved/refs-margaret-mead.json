@@ -1,0 +1,50 @@
+{
+  "record_id": "margaret-mead",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "felsefe",
+      "title": "Felsefe",
+      "score": 0.99,
+      "reason": "Ortak kavram: genel"
+    },
+    {
+      "id": "platon-mo387",
+      "title": "Platon'un Akademia'sı",
+      "score": 0.99,
+      "reason": "Ortak kavram: karşı"
+    },
+    {
+      "id": "kadin-haklari",
+      "title": "Kadın hakları",
+      "score": 0.99,
+      "reason": "Ortak kavram: genel"
+    },
+    {
+      "id": "turkiye-de-lgbti-tarihi",
+      "title": "Türkiye'de LGBTİ+ tarihi",
+      "score": 0.99,
+      "reason": "Ortak kavram: karşı"
+    },
+    {
+      "id": "tibbi-antropoloji",
+      "title": "Tıbbi antropoloji",
+      "score": 0.99,
+      "reason": "Ortak kavram: kültürel"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "cin-turkiye-iliskileri",
+      "title": "Çin-Türkiye ilişkileri",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "italya-da-1968-hareketi",
+      "title": "İtalya'da 1968 hareketi",
+      "score": 0.97,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

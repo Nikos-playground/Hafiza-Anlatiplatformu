@@ -1,0 +1,50 @@
+{
+  "record_id": "sars-cov-2",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "covid-2019",
+      "title": "COVID-19 pandemisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: örgütü"
+    },
+    {
+      "id": "guney-afrika-cumhuriyeti-nde-covid-19-pandemisi",
+      "title": "Güney Afrika Cumhuriyeti'nde COVID-19 pandemisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: bilinen"
+    },
+    {
+      "id": "elektromanyetizma",
+      "title": "Elektromanyetizma",
+      "score": 0.93,
+      "reason": "Ortak kavram: tek"
+    },
+    {
+      "id": "openai",
+      "title": "OpenAI",
+      "score": 0.92,
+      "reason": "Ortak kavram: aralık"
+    },
+    {
+      "id": "sanayi-ve-teknoloji-bakanligi",
+      "title": "Sanayi ve Teknoloji Bakanlığı",
+      "score": 0.87,
+      "reason": "Ortak kavram: aralık"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "stoacilik",
+      "title": "Stoacılık",
+      "score": 0.87,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "izmir-ekonomi-universitesi",
+      "title": "İzmir Ekonomi Üniversitesi",
+      "score": 0.85,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

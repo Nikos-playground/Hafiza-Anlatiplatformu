@@ -1,0 +1,50 @@
+{
+  "record_id": "aydin-arkeoloji-muzesi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "pamukkale-arkeoloji-muzesi",
+      "title": "Pamukkale Arkeoloji Müzesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: arkeolojik"
+    },
+    {
+      "id": "usak-arkeoloji-muzesi",
+      "title": "Uşak Arkeoloji Müzesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: yıl"
+    },
+    {
+      "id": "ulusal-arkeoloji-muzesi-tiran",
+      "title": "Ulusal Arkeoloji Müzesi (Tiran)",
+      "score": 0.99,
+      "reason": "Ortak kavram: arkeolojik"
+    },
+    {
+      "id": "kocaeli-arkeoloji-muzesi",
+      "title": "Kocaeli Arkeoloji Müzesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: arkeolojik"
+    },
+    {
+      "id": "izmir-arkeoloji-muzesi",
+      "title": "İzmir Arkeoloji Müzesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: arkeolojik"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "azerbaycan-edebiyati-muzesi",
+      "title": "Azerbaycan Edebiyatı Müzesi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "mta-sehit-cuma-dag-tabiat-tarihi-muzesi",
+      "title": "MTA Şehit Cuma Dağ Tabiat Tarihi Müzesi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

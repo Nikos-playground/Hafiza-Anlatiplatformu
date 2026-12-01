@@ -1,0 +1,43 @@
+{
+  "record_id": "sems-i-tebrizi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "cagatay-hanligi",
+      "title": "Çağatay Hanlığı",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "feriduddin-attar",
+      "title": "Ferîdüddin Attâr",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "iii-hasan-hashasi",
+      "title": "III. Hasan (Haşhaşi)",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "iii-muhammed-hashasi",
+      "title": "III. Muhammed (Haşhaşi)",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kiyam-i-kiyamet",
+      "title": "Kıyâm-ı Kıyâmet",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "rukneddin-hursah",
+      "title": "Rükneddin Hürşah",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

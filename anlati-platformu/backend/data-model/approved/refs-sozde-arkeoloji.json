@@ -1,0 +1,50 @@
+{
+  "record_id": "sozde-arkeoloji",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "arkeoloji-felsefesi",
+      "title": "Arkeoloji felsefesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: yaklaşımı"
+    },
+    {
+      "id": "antropoloji",
+      "title": "Antropoloji",
+      "score": 0.99,
+      "reason": "Ortak kavram: bilimi"
+    },
+    {
+      "id": "oyun-teorisi",
+      "title": "Oyun teorisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: dışı"
+    },
+    {
+      "id": "renesans-1400",
+      "title": "Rönesans: insan merkezli dönüşüm",
+      "score": 0.99,
+      "reason": "Ortak kavram: ancak"
+    },
+    {
+      "id": "izmir-arkeoloji-muzesi",
+      "title": "İzmir Arkeoloji Müzesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: edilen"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "bilim-insani",
+      "title": "Bilim insanı",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "olasilik-teorisi",
+      "title": "Olasılık teorisi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

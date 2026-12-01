@@ -1,0 +1,49 @@
+{
+  "record_id": "deneysel-fizik",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "alyuvar",
+      "title": "Alyuvar",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "boyle-yasasi",
+      "title": "Boyle yasası",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "dovsing",
+      "title": "Dovsing",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "en-az-eylem-ilkesi",
+      "title": "En az eylem ilkesi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "entomoloji",
+      "title": "Entomoloji",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "fark-makinesi",
+      "title": "Fark makinesi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "gostergebilim",
+      "title": "Göstergebilim",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

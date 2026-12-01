@@ -1,0 +1,56 @@
+{
+  "id": "mimarlik-felsefesi",
+  "type": "E5_Event",
+  "title": "Mimarlık felsefesi",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "felsefe",
+  "core_sentence": "Mimarlık felsefesi, mimarlığın estetik değeri, semantiği ve kültürün gelişimiyle ilişkilerini üzerine çalışmalar yapan bir sanat felsefesi dalıdır.",
+  "detail_sentences": [
+    "Mimarlık felsefesi, mimarlığın estetik değeri, semantiği ve kültürün gelişimiyle ilişkilerini üzerine çalışmalar yapan bir sanat felsefesi dalıdır.",
+    "Platon, ilhamını Pythagoras gibi erken filozoflardan almakla birlikte, klasik bir geometrik kozmoloji modelinin öncüsüdür.",
+    "Erken bir tarihte filozoflar, mimari (tekhnikon) ve inşayı (demiourgos) birbirinden ayırmıştı.",
+    "İlki bilişsel olan, ikincisi ise ilahi veya doğal olan olarak yorumlanmıştı.",
+    "Demiourgos (mimar veya zanaatkar) ancak Sokratik ironi ile Tanrı'nın bir adı olarak kullanılabilirdi.",
+    "Eleştirinin doğası gereği, mimarlık felsefesi 20. yüzyılda sanat felsefesinin en çok gelişen dalı oldu.",
+    "Bundan önce mimarlık, estetikle değil teknoloji ve mühendislikle yakından ilişkili görülüyordu.",
+    "Bu görüşün bayraktarları Immanuel Kant ve Alexander Baumgarten'di ve \"saf sanat\" ideali için uğraşıyorlardı.",
+    "Postmodern filozof Michel Foucault'nun aktardığına göre mimari toplum yaşamında belirleyici unsur olabilir ve bundan ötürü kişinin değerini ve kültürünü anlaması için önemlidir.",
+    "Hapishanenin Doğuşu adlı eserinde Foucault, Panoptikon vesilesiyle çağdaş kültür üzerine yorumlarda bulunmuştur.",
+    "Jeremy Bentham tarafından hazırlanan bu projenin amacı mahkûmların sürekli gözetim altında olacağı şeffaf bir ortam hazırlamaktı.",
+    "Proje hayata geçmese de Bentham'ın düşünceleri hapishanelerin yapısını hayli etkilemiş ve cezalandırmadaki toplumsal uygulamaları değiştirmiştir.",
+    "Bununla birlikte, mimarlık felsefesinin tam olarak değişim sağlaması avangart ile ilişkiye geçmeden mümkün olamazdı.",
+    "Önce Konstrüktivizm ve Fonksiyonalizm akımlarının hakim olduğu alana daha sonra sanat felsefesinin bir dalı olmasının doğal bir sonucu olarak Kübizm ve Fütürizm egemen konuma gelmiştir.",
+    "Haus Wittgenstein (Türkçe: Wittgenstein evi), felsefe ile mimari arasındaki etkileşimin en iyi örneklerinden biri olarak kabul edilir.",
+    "Bizzat Ludwig Wittgenstein'ın yaptığı ev, üslup özellikleri, Wittgenstein'in kişiliği ve felsefesiyle ilişkilendirilerek birçok araştırmaya konu olmuştur."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Mimarl%C4%B1k_felsefesi?oldid=32623642",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:28:28Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Mimarlık felsefesi](https://tr.wikipedia.org/wiki/Mimarl%C4%B1k_felsefesi?oldid=32623642) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Mimarlık felsefesi",
+    "oldid": 32623642,
+    "revision_timestamp": "2024-04-28T17:04:01Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Mimarl%C4%B1k_felsefesi?oldid=32623642",
+    "redirected_from": "Mimarlık felsefesi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Mimarlık felsefesi",
+        "oldid": 32623642,
+        "permalink": "https://tr.wikipedia.org/wiki/Mimarl%C4%B1k_felsefesi?oldid=32623642"
+      }
+    ],
+    "record_id": "mimarlik-felsefesi"
+  }
+}

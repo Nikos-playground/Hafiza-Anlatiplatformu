@@ -1,0 +1,57 @@
+{
+  "id": "anendofazi",
+  "type": "E5_Event",
+  "title": "Anendofazi",
+  "time_span": {
+    "begin": "2024",
+    "end": "2024"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "felsefe",
+  "core_sentence": "Anendofazi, bireyin iç ses (içsel monolog) deneyiminin olmaması durumunu ifade eden bilişsel bir fenomendir.",
+  "detail_sentences": [
+    "Anendofazi, bireyin iç ses (içsel monolog) deneyiminin olmaması durumunu ifade eden bilişsel bir fenomendir.",
+    "Bu durumdaki kişiler, düşüncelerini kelimelerle formüle etmez; bunun yerine görsel imgeler, soyut kavramlar veya diğer duyusal temsillerle işlem yaparlar.",
+    "Bu olgunun sistematik olarak incelenmesi görece yenidir.",
+    "2024 yılında Science Advances'ta yayımlanan deneysel bir çalışmada, içsel konuşmanın bazı kişilerde hiç gözlemlenmediği, bu durumun dil işleme ve problem çözme gibi bilişsel görevlerde belirgin farklar yarattığı ortaya konmuştur.",
+    "Çeşitli bilişsel testlerde, anendofaziye sahip bireylerin, dil-temelli görevlerde içsel sesi olan bireylere kıyasla farklı performans sergilediği gözlemlenmiştir.",
+    "Ancak bu farklar genellikle dezavantaj değil, alternatif düşünme biçimleri olarak değerlendirilmiştir.",
+    "Felsefi olarak, içsel monoloğun öznel deneyimdeki rolü yüzyıllardır tartışılmaktadır.",
+    "Bazı filozoflar, bilinçli düşünmenin sözcüklere dayalı olması gerektiğini savunurken diğerleri düşüncenin sessizce ya da kelimesiz de var olabileceğini öne sürmektedir.",
+    "Anendofazi, bu tartışmalar açısından dikkat çekici bir örnek sunar.",
+    "Bu bireyler, kendilerini bilinçli düşünen varlıklar olarak tanımlarlar; fakat bu düşünceler kelimelerle değil, bazen görsellerle, bazen de daha soyut bir sezgiyle ifade bulur.",
+    "Anendofazi, afantazi (zihinsel görselleştirme yetersizliği) ve hiperfantazi (aşırı güçlü zihinsel imgeler) gibi bilişsel fenomenlerle birlikte ele alınabilir.",
+    "Her birey bu yelpazede farklı bir noktada yer alabilir.",
+    "Kimi birey hem iç sesi hem zihinsel görüntülemeyi yoğun şekilde yaşarken, kimisinde her ikisi de eksik olabilir.",
+    "Araştırma Durumu ve Gelecek Perspektifler.",
+    "Anendofazi üzerine yapılan araştırmalar henüz başlangıç aşamasındadır.",
+    "Gelişen beyin görüntüleme teknolojileri ve bilişsel testlerle bu olgunun nörolojik ve psikolojik temelleri daha detaylı olarak incelenmektedir.",
+    "Özellikle eğitim, psikoloji ve yapay zeka gibi alanlarda içsel monoloğun rolü üzerine yeni sorular gündeme gelmektedir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Anendofazi?oldid=37359124",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:57:59Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Anendofazi](https://tr.wikipedia.org/wiki/Anendofazi?oldid=37359124) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Anendofazi",
+    "oldid": 37359124,
+    "revision_timestamp": "2026-06-19T12:23:28Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Anendofazi?oldid=37359124",
+    "redirected_from": "Anendofazi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Anendofazi",
+        "oldid": 37359124,
+        "permalink": "https://tr.wikipedia.org/wiki/Anendofazi?oldid=37359124"
+      }
+    ],
+    "record_id": "anendofazi"
+  }
+}

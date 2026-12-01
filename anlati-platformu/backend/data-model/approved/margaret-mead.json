@@ -1,0 +1,47 @@
+{
+  "id": "margaret-mead",
+  "type": "E5_Event",
+  "title": "Margaret Mead",
+  "time_span": {
+    "begin": "1901",
+    "end": "1978"
+  },
+  "actors": [],
+  "place": "Dünya",
+  "discipline": "antropoloji",
+  "core_sentence": "Margaret Mead (1901-1978), Amerikalı insanbilimcidir.",
+  "detail_sentences": [
+    "Margaret Mead (1901-1978), Amerikalı insanbilimcidir.",
+    "Mead'in feminizm ile antropoloji arasındaki köprünün inşasına ve genel olarak feminist düşünceye iki düzeyde yaptığı katkı önemlidir.",
+    "Güney Pasifik ve Güneydoğu Asya geleneksel kültürlerinde cinsiyete karşı tutumları detaylandıran raporları 1960'ların cinsel devrimini etkiledi.",
+    "Okyanusya halklarıyla ilgili kültürel çalışmalarıyla adını duyurmuştur. Kadın hakları, çocuk yetiştirme, ahlak, nükleer silahlanma, ırklararası ilişkiler, uyuşturucu kullanımı, nüfus planlaması, dünyada açlık gibi birçok sorunu incelemiş ve kültürel farklılıklar konusunda yeni fikirler geliştirmiştir.",
+    "Birincisi antropolojide hep doğal (biyolojik) kabul edilegelen kadınlık ve erkeklik rollerinin kültürel/toplumsal olduğunu ortaya koyarak toplumsal cinsiyetin kültürel inşası mefhumunu geliştirmiştir.",
+    "Cinsiyete göre rol farklılığının kültürden kaynaklandığını savunur.",
+    "Üç ilkel toplulukta bu rol farklılığını incelemiştir.",
+    "İkincisi ise, feminist projeye bir kültürel alternatif göstermiştir"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Margaret_Mead?oldid=38696560",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Margaret Mead](https://tr.wikipedia.org/wiki/Margaret_Mead?oldid=38696560) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Margaret Mead",
+    "oldid": 38696560,
+    "revision_timestamp": "2026-11-25T07:05:52Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Margaret_Mead?oldid=38696560",
+    "redirected_from": "Margaret Mead",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Margaret Mead",
+        "oldid": 38696560,
+        "permalink": "https://tr.wikipedia.org/wiki/Margaret_Mead?oldid=38696560"
+      }
+    ]
+  }
+}

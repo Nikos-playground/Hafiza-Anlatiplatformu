@@ -1,0 +1,50 @@
+{
+  "record_id": "bilim-agaci",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "kur-an",
+      "title": "Kur'an",
+      "score": 0.99,
+      "reason": "Ortak kavram: orta"
+    },
+    {
+      "id": "feza-gursey-bilim-merkezi",
+      "title": "Feza Gürsey Bilim Merkezi",
+      "score": 0.99,
+      "reason": "Ortak kavram: adının"
+    },
+    {
+      "id": "adana-alparslan-turkes-bilim-ve-teknoloji-universitesi",
+      "title": "Adana Alparslan Türkeş Bilim ve Teknoloji Üniversitesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: yana"
+    },
+    {
+      "id": "ulusal-arkeoloji-muzesi-madrid",
+      "title": "Ulusal Arkeoloji Müzesi (Madrid)",
+      "score": 0.98,
+      "reason": "Ortak kavram: bulunan"
+    },
+    {
+      "id": "cumhuriyet-bilim-ve-teknoloji",
+      "title": "Cumhuriyet Bilim ve Teknoloji",
+      "score": 0.96,
+      "reason": "Ortak kavram: almıştır"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "kadin-haklari",
+      "title": "Kadın hakları",
+      "score": 0.89,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "makedonya-ulusal-arkeoloji-muzesi",
+      "title": "Makedonya Ulusal Arkeoloji Müzesi",
+      "score": 0.87,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

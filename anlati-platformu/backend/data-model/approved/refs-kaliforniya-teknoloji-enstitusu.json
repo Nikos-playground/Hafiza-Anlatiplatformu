@@ -1,0 +1,50 @@
+{
+  "record_id": "kaliforniya-teknoloji-enstitusu",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "georgia-teknoloji-enstitusu",
+      "title": "Georgia Teknoloji Enstitüsü",
+      "score": 0.99,
+      "reason": "Ortak kavram: bulunan"
+    },
+    {
+      "id": "gebze-teknik-universitesi",
+      "title": "Gebze Teknik Üniversitesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: üniversitesi"
+    },
+    {
+      "id": "galileo-uzay-araci",
+      "title": "Galileo (uzay aracı)",
+      "score": 0.99,
+      "reason": "Ortak kavram: adını"
+    },
+    {
+      "id": "izmir-yuksek-teknoloji-enstitusu",
+      "title": "İzmir Yüksek Teknoloji Enstitüsü",
+      "score": 0.99,
+      "reason": "Ortak kavram: bulunan"
+    },
+    {
+      "id": "bilim-internet-1969",
+      "title": "İnternet: ARPANET",
+      "score": 0.99,
+      "reason": "Ortak kavram: ngilizce"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "kaliforniya-universitesi-los-angeles",
+      "title": "Kaliforniya Üniversitesi (Los Angeles)",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "turkmen-devlet-ekonomi-ve-yonetim-enstitusu",
+      "title": "Türkmen Devlet Ekonomi ve Yönetim Enstitüsü",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

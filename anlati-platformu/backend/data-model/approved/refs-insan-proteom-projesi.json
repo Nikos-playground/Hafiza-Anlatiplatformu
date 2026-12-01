@@ -1,0 +1,50 @@
+{
+  "record_id": "insan-proteom-projesi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "bilim-insangenomu-2003",
+      "title": "İnsan Genomu Projesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: edilen"
+    },
+    {
+      "id": "maturidilik",
+      "title": "Mâtürîdîlik",
+      "score": 0.99,
+      "reason": "Ortak kavram: sayı"
+    },
+    {
+      "id": "genom-projesi",
+      "title": "Genom projesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: eden"
+    },
+    {
+      "id": "personlicher-stab-reichsfuhrer-ss",
+      "title": "Persönlicher Stab Reichsführer-SS",
+      "score": 0.99,
+      "reason": "Ortak kavram: eden"
+    },
+    {
+      "id": "kromozom-22-insan",
+      "title": "Kromozom 22 (insan)",
+      "score": 0.99,
+      "reason": "Ortak kavram: yapılan"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "kromozom-1-insan",
+      "title": "Kromozom 1 (insan)",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ankara-universitesi-dil-ve-tarih-cografya-fakultesi",
+      "title": "Ankara Üniversitesi Dil ve Tarih-Coğrafya Fakültesi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

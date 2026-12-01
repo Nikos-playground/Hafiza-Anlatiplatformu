@@ -1,0 +1,69 @@
+{
+  "id": "alanda-programlanabilir-kapi-dizisi",
+  "type": "E5_Event",
+  "title": "Alanda programlanabilir kapı dizisi",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "mantik",
+  "core_sentence": "FPGA (Field Programmable Gate Array - Alanda Programlanabilir Kapı Dizileri), programlanabilir mantık blokları ve bu bloklar arasındaki ara bağlantılardan oluşan ve geniş uygulama alanlarına sahip olan sayısal tümleşik devrelerdir.",
+  "detail_sentences": [
+    "FPGA (Field Programmable Gate Array - Alanda Programlanabilir Kapı Dizileri), programlanabilir mantık blokları ve bu bloklar arasındaki ara bağlantılardan oluşan ve geniş uygulama alanlarına sahip olan sayısal tümleşik devrelerdir.",
+    "Tasarımcının ihtiyaç duyduğu mantık işlevlerini gerçekleştirme amacına yönelik olarak üretilmiştir.",
+    "Dolayısıyla her bir mantık blokunun işlevi kullanıcı tarafından düzenlenebilmektedir.",
+    "FPGA ile temel mantık kapılarının ve yapısı daha karmaşık olan devre elemanlarının işlevselliği artırılmaktadır.",
+    "Alanda programlanabilir ismi verilmesinin nedeni, mantık bloklarının ve ara bağlantıların imalat sürecinden sonra programlanabilmesidir.",
+    "FPGA, programlanabilir mantık blokları, bu blok dizisini çevreleyen giriş-çıkış blokları ve ara bağlantılar olmak üzere düzenlenebilir üç ana bölümden oluşur.",
+    "Programlanabilir mantık blokları, ara bağlantılar içerisine gömülü şekilde bulunur.",
+    "Programlanabilir mantık bloklarının yapılandırılması ve bu bloklar arasındaki iletişim ara bağlantılar sayesinde gerçekleşir.",
+    "Giriş çıkış blokları, ara bağlantılar ile bütünleşmiş devrenin paket bacakları arasındaki ilişkiyi sağlar.",
+    "Tipik FPGA mantık bloku, 4 girişli LUT (Look up table) (başvuru çizelgesi) yapısı ve flip-flop gibi diğer mantık elemanlarından oluşur.",
+    "4 girişli LUT yapısı, değişik mantıksal işlemleri yürütür.",
+    "Çıkış verileri isteğe bağlı olarak yazmaçta saklanır.",
+    "Düşük maliyetli olması ve tasarım sırasında kullanıcıya esneklik sağlaması sebebiyle kullanımı gittikçe yaygınlaşmıştır.",
+    "Savunma, sayısal işaret işleme, uzay, tıbbi görüntüleme ve otomotiv, FPGA' nın uygulama alanlarından bazılarıdır.",
+    "FPGA'ler özellikle paralel işlem gerektiren uygulamalarda yaygın olarak kullanılmaktadır.",
+    "FPGA'in içerisine gömülecek devrenin tasarımı 2 yolla yapılmaktadır.",
+    "Birincisi şematik tasarımla (Şematik) devre elemanlarının teker teker yerleştirilip aralarındaki bağlantıların şematik üzerinde yapılmasıdır.",
+    "İkincisi ise Donanım tanımlama dili olan Verilog veya VHDL'den birini kullanarak tasarlanacak devrenin davranışı tanımlamaktır.",
+    "FPGA üreten firmalardan bazıları şunlardır; Xilinx Altera Actel Lattice Semiconductor QuickLogic Tasarım şekilleri.",
+    "Şematik tabanlı tasarım HDL C/C++ DSP Gömülü sistemler Üretim teknikleri.",
+    "SRAM: SRAM temelli yapılandırma hücreleri kullanılır.",
+    "SRAM tekniğinin olumlu yanı, tasarım fikirlerinin hızlı bir şekilde geliştirilebilir ve sınanabilir olmasıdır.",
+    "Olumsuz yanı ise sistemin her açılışında aygıtın yapılandırılma zorunluluğudur.",
+    "Antifuse: Olumsuz yanı, bir kez programlanır olmasıdır.",
+    "Bu özelliğinden dolayı uygulama geliştirme için tercih edilmez.",
+    "EPROM: Silinebilme ve yeniden programlanabilme özelliğine sahiptir.",
+    "EPROM yongaları üzerine açılan pencere vasıtasıyla program belli bir zaman güneş ışığına ve morötesi ışınlara tutularak silinmektedir.",
+    "EEPROM: Elektrikle silinip programlanabilme özelliğine sahiptir.",
+    "Flash: Bazı çeşitleri devre içinde programlanabilirdir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Alanda_programlanabilir_kap%C4%B1_dizisi?oldid=38162652",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:13:47Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Alanda programlanabilir kapı dizisi](https://tr.wikipedia.org/wiki/Alanda_programlanabilir_kap%C4%B1_dizisi?oldid=38162652) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Alanda programlanabilir kapı dizisi",
+    "oldid": 38162652,
+    "revision_timestamp": "2026-10-05T19:17:13Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Alanda_programlanabilir_kap%C4%B1_dizisi?oldid=38162652",
+    "redirected_from": "Alanda programlanabilir kapı dizisi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Alanda programlanabilir kapı dizisi",
+        "oldid": 38162652,
+        "permalink": "https://tr.wikipedia.org/wiki/Alanda_programlanabilir_kap%C4%B1_dizisi?oldid=38162652"
+      }
+    ],
+    "record_id": "alanda-programlanabilir-kapi-dizisi"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "record_id": "erwin-schrodinger",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "werner-heisenberg",
+      "title": "Werner Heisenberg",
+      "score": 0.99,
+      "reason": "Ortak kavram: görüldü"
+    },
+    {
+      "id": "bilim-gorelilik-1905",
+      "title": "Görelilik: Einstein'ın mucize yılı",
+      "score": 0.99,
+      "reason": "Ortak kavram: yaptığı"
+    },
+    {
+      "id": "kuantum-mekanigi-tarihi",
+      "title": "Kuantum mekaniği tarihi",
+      "score": 0.99,
+      "reason": "Ortak kavram: kuantum"
+    },
+    {
+      "id": "kaiser-wilhelm-antropoloji-enstitusu",
+      "title": "Kaiser Wilhelm Antropoloji Enstitüsü",
+      "score": 0.99,
+      "reason": "Ortak kavram: berlin"
+    },
+    {
+      "id": "einstein-1905",
+      "title": "Einstein'ın mucize yılı",
+      "score": 0.99,
+      "reason": "Ortak kavram: yaptığı"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "svante-p-bo",
+      "title": "Svante Pääbo",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "nobel-ekonomi-odulu-sahipleri-listesi",
+      "title": "Nobel Ekonomi Ödülü sahipleri listesi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

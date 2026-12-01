@@ -1,0 +1,63 @@
+{
+  "id": "tuketim-teorileri",
+  "type": "E5_Event",
+  "title": "Tüketim teorileri",
+  "time_span": {
+    "begin": "1929",
+    "end": "1929"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "sosyoloji",
+  "core_sentence": "Tüketim teorileri, iktisat biliminin temel kavramlarından olup tüketicilerin gelir düzeylerindeki değişimlerine dayandırılan teorilerdir.",
+  "detail_sentences": [
+    "Tüketim teorileri, iktisat biliminin temel kavramlarından olup tüketicilerin gelir düzeylerindeki değişimlerine dayandırılan teorilerdir.",
+    "Birçok ünlü iktisatçının geliştirdiği farklı tüketim teorileri vardır.",
+    "John Maynard Keynes, Irving Fisher ve Franco Modigliani'nin teorileri literatüre girmiş ve bu teoriler iktisat (ekonomi) kitaplarında yerini almıştır.",
+    "John Maynard Keynes tarafından ortaya konmuştur.",
+    "1929 Ekonomik Buhranına çözüm için devletin üstlenmesi gereken sorumlulukları dile getirmiş ve tüketim teorisi de bu sorumluluklar çerçevesinde şekillenmiştir.",
+    "Keynes'e göre gelir arttıkça tüketim de artacaktır.",
+    "Fakat tüketimdeki artış, gelir ile aynı düzeyde olmayacak ve gelirin bir kısmı tasarrufa ayrılacaktır.",
+    "Keynes, tüketim harcamalarının toplam düzeyinin, harcanabilir gelirin toplam düzeyinin istikrarlı bir fonksiyonu olduğunu ileri sürer.",
+    "Keynes, tüketim teorisini aşağıdaki şekilde formüle etmiştir: Yd =Y-tY+TR Yd harcanabilir gelir, Y milli gelir, t vergi oranı ve tY toplam vergi ödemeleridir.",
+    "Gossen'in nadirlik ve fayda yasaları, bir ürünün imalatının sınırlı olduğunu belirtir.",
+    "John Maynard Keynes'in tüketim teorisinde ise tüketim, müşterilerin satın aldığı mal ve hizmetlerin birleşimi olarak ifade edilmektedir.",
+    "Nüfusun bu amaçlarla harcadığı finansman, tüketici harcamaları şeklinde tanımlanır.",
+    "Keynes'in tüketim teorisinde, marjinal tüketim eğilimi sıfırdan büyüktür.",
+    "Gelir arttıkça, tüketim harcamalarının gelir içerisindeki payı azalır.",
+    "Aynı teoriye göre tasarruf ve tüketimi tetikleyen faktörler vardır.",
+    "Göreceli gelir teorisi, tüketim teorisiyle bağlantılıdır.",
+    "Dusenberry, tüketici kararları üçüncü tarafın satın alımları tarafından önceliklendirildiğini öne sürer.",
+    "Göreceli gelir kavramı en sade haliyle bir kişinin tüketiminin doğrudan geliri ile ilgili olmasını ifade eder.",
+    "Yaşam döngüsü teorisi, cari tüketimde cari gelirin değil, toplam tüketim servetinin bir işlevi olduğunu savunur.",
+    "Zamanlar arası tüketim optimizasyonu teorisinde tüketimi belirleyen faizdir.",
+    "Tüketicinin kararları bugünkü gelirle gelecekte beklenen gelirin, bugünkü değerinin toplamına bağlı olarak alınır.",
+    "Tüketim bulmacası teorisi, marjinal tüketim eğilimi veriliyken ortalama tüketim eğiliminin kısa dönemde düştüğünü, ancak uzun dönemde değişmediğini savunur.",
+    "Tüketimi sürükleme etkisi teorisinde ise uzun dönemde ortalama tüketimi şehirleşme, yaşam standardı ve servet gibi unsurlar etkiler."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/T%C3%BCketim_teorileri?oldid=38624200",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:09:34Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Tüketim teorileri](https://tr.wikipedia.org/wiki/T%C3%BCketim_teorileri?oldid=38624200) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Tüketim teorileri",
+    "oldid": 38624200,
+    "revision_timestamp": "2026-11-18T17:42:10Z",
+    "permalink": "https://tr.wikipedia.org/wiki/T%C3%BCketim_teorileri?oldid=38624200",
+    "redirected_from": "Tüketim teorileri",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Tüketim teorileri",
+        "oldid": 38624200,
+        "permalink": "https://tr.wikipedia.org/wiki/T%C3%BCketim_teorileri?oldid=38624200"
+      }
+    ],
+    "record_id": "tuketim-teorileri"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "nukleer-kimya",
+  "type": "E5_Event",
+  "title": "Nükleer kimya",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "bilim",
+  "core_sentence": "Nükleer kimya ya da çekirdek kimyası, kimyanın radyoaktivite, nükleer reaksiyon ve çekirdek özellikleriyle ilgilenen bir alt dalıdır.",
+  "detail_sentences": [
+    "Nükleer kimya ya da çekirdek kimyası, kimyanın radyoaktivite, nükleer reaksiyon ve çekirdek özellikleriyle ilgilenen bir alt dalıdır.",
+    "Kuantum mekaniğinin atom çekirdeğine uygulanması ile ortaya çıkmıştır.",
+    "Örneğin çekirdekten alfa taneciklerinin yayılması kuantum mekaniği ilkeleri ile başarıyla açıklanmıştır.",
+    "Çekirdek modelleri de kuantum mekaniksel olarak ortaya atılmış, günümüzde de başarıyla uygulanan modellerdir.",
+    "Radyoaktivite, radyasyon kimyası ve nükleosentez de bu dalın alt dallarıdır.",
+    "Çekirdeklerin kararlılıkları artan nötron sayıları ile azalmakla birlikte, kararlılığın çekirdeğin ağır olması ile ilgisi yoktur.",
+    "Oldukça kararlı süper ağır elementlerin varlığı teorik olarak öngörülmüştür ve sentez çalışmaları başlamıştır.",
+    "Bu elementler de \"kararlılık kuşağı\" içindedir.",
+    "Nükleer kimyanın bazı önemli alt dalları şunlardır: Radyoaktivite: Radyoaktif elementlerin bozunması ve yaydıkları radyasyon türlerini inceleyen bilim dalıdır.",
+    "Nükleer reaksiyonlar: İki veya daha fazla atom çekirdeğinin bir araya gelerek yeni çekirdekler oluşturduğu reaksiyonları inceleyen bilim dalıdır.",
+    "Nükleokimya: Elementlerin ve izotoplarının kökenini ve oluşumunu inceleyen bilim dalıdır.",
+    "Radyoizotop kullanımı: Tıp, tarım ve sanayi gibi alanlarda radyoizotopların kullanımını inceleyen bilim dalıdır.",
+    "Nükleer kimyanın uygulama alanları oldukça geniştir.",
+    "Bu alanlardan bazıları şunlardır: Nükleer enerji: Nükleer fisyon ve füzyon reaksiyonları ile enerji üretmek için kullanılır.",
+    "Tıp: Tanı ve tedavi amaçlı radyoizotoplar kullanılır.",
+    "Tarım: Ürün verimini artırmak için radyoizotoplar ve nükleer teknikler kullanılır.",
+    "Sanayi: Malzemelerin analizinde ve nondestructive testlerde radyoizotoplar kullanılır.",
+    "Nükleer kimya, modern bilim ve teknolojinin önemli bir dalıdır.",
+    "Bu dalda yapılan araştırmalar, enerji üretimi, tıp, tarım ve sanayi gibi birçok alanda önemli gelişmelere yol açmaktadır.",
+    "Nükleer kimya hakkında daha fazla bilgi edinmek için aşağıdaki kaynaklara bakabilirsiniz:"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/N%C3%BCkleer_kimya?oldid=36580243",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:25:43Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Nükleer kimya](https://tr.wikipedia.org/wiki/N%C3%BCkleer_kimya?oldid=36580243) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Nükleer kimya",
+    "oldid": 36580243,
+    "revision_timestamp": "2025-12-29T06:17:34Z",
+    "permalink": "https://tr.wikipedia.org/wiki/N%C3%BCkleer_kimya?oldid=36580243",
+    "redirected_from": "Nükleer kimya",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Nükleer kimya",
+        "oldid": 36580243,
+        "permalink": "https://tr.wikipedia.org/wiki/N%C3%BCkleer_kimya?oldid=36580243"
+      }
+    ],
+    "record_id": "nukleer-kimya"
+  }
+}

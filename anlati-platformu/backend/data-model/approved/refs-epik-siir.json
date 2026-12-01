@@ -1,0 +1,50 @@
+{
+  "record_id": "epik-siir",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "turk-edebiyatinda-siir",
+      "title": "Türk edebiyatında şiir",
+      "score": 0.99,
+      "reason": "Ortak kavram: şiiri"
+    },
+    {
+      "id": "akinci-siir",
+      "title": "Akıncı (şiir)",
+      "score": 0.99,
+      "reason": "Ortak kavram: türk"
+    },
+    {
+      "id": "hur-insan-uzerine-bir-siir",
+      "title": "Hür İnsan Üzerine Bir Şiir",
+      "score": 0.99,
+      "reason": "Ortak kavram: şiiri"
+    },
+    {
+      "id": "tasavvuf-edebiyati",
+      "title": "Tasavvuf edebiyatı",
+      "score": 0.94,
+      "reason": "Ortak kavram: türk"
+    },
+    {
+      "id": "arkadas-z-ozger-siir-odulu",
+      "title": "Arkadaş Z. Özger Şiir Ödülü",
+      "score": 0.93,
+      "reason": "Ortak kavram: şiiri"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "kultur-felsefesi",
+      "title": "Kültür felsefesi",
+      "score": 0.74,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "akilcilik",
+      "title": "Akılcılık",
+      "score": 0.69,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

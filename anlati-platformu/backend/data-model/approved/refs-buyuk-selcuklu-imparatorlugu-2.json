@@ -1,0 +1,50 @@
+{
+  "record_id": "buyuk-selcuklu-imparatorlugu-2",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "hilafet",
+      "title": "Hilâfet",
+      "score": 0.99,
+      "reason": "Ortak kavram: devleti"
+    },
+    {
+      "id": "alp-arslan",
+      "title": "Alp Arslan",
+      "score": 0.99,
+      "reason": "Ortak kavram: anadolu"
+    },
+    {
+      "id": "buyuk-selcuklu-imparatorlugu",
+      "title": "Büyük Selçuklu İmparatorluğu",
+      "score": 0.99,
+      "reason": "Ortak kavram: devleti"
+    },
+    {
+      "id": "anadolu-selcuklu-devleti",
+      "title": "Anadolu Selçuklu Devleti",
+      "score": 0.99,
+      "reason": "Ortak kavram: devleti"
+    },
+    {
+      "id": "delhi-sultanligi",
+      "title": "Delhi Sultanlığı",
+      "score": 0.99,
+      "reason": "Ortak kavram: mparatorluğu"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "malazgirt-1071",
+      "title": "Malazgirt Savaşı",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "istanbul-fetih-1453",
+      "title": "İstanbul'un Fethi (1453)",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

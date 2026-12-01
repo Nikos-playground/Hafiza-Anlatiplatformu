@@ -1,0 +1,50 @@
+{
+  "record_id": "crotone",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "kutsal-roma-imparatorlugu",
+      "title": "Kutsal Roma İmparatorluğu",
+      "score": 0.99,
+      "reason": "Ortak kavram: orta"
+    },
+    {
+      "id": "pompeii-ms79",
+      "title": "Pompeii'nin yok oluşu",
+      "score": 0.99,
+      "reason": "Ortak kavram: antik"
+    },
+    {
+      "id": "faidon-kitap",
+      "title": "Faidon (kitap)",
+      "score": 0.99,
+      "reason": "Ortak kavram: antik"
+    },
+    {
+      "id": "baktriya-margiyana-arkeoloji-bolgesi",
+      "title": "Baktriya-Margiyana Arkeoloji Bölgesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: orta"
+    },
+    {
+      "id": "manken",
+      "title": "Manken",
+      "score": 0.99,
+      "reason": "Ortak kavram: kişidir"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "buhara",
+      "title": "Buhara",
+      "score": 0.77,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "maya-uygarligi",
+      "title": "Maya uygarlığı",
+      "score": 0.77,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

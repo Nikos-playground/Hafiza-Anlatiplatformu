@@ -1,0 +1,58 @@
+{
+  "id": "civi-yazisi-hukuku",
+  "type": "E5_Event",
+  "title": "Çivi yazısı hukuku",
+  "time_span": {
+    "begin": "2000",
+    "end": "2000"
+  },
+  "actors": [],
+  "place": "Dünya",
+  "discipline": "sosyoloji",
+  "core_sentence": "Çivi yazısı hukuku, eski Orta Doğu'da Sümerler, Babilliler, Asurlular, Elamlılar, Hurriler, Kassitler ve Hititler arasında geliştirilen ve kullanılan çivi yazısıyla yazılmış yasal kodlardan herhangi birini ifade eder. Hammurabi Kanunları çivi yazısı kanunlarının en iyi bilineni olmakla birlikte, bir dizi öncül kanun vardı.",
+  "detail_sentences": [
+    "Çivi yazısı hukuku, eski Orta Doğu'da Sümerler, Babilliler, Asurlular, Elamlılar, Hurriler, Kassitler ve Hititler arasında geliştirilen ve kullanılan çivi yazısıyla yazılmış yasal kodlardan herhangi birini ifade eder. Hammurabi Kanunları çivi yazısı kanunlarının en iyi bilineni olmakla birlikte, bir dizi öncül kanun vardı.",
+    "Modern kanunların aksine, çivi yazısı hukuku genel hukuk alanları için evrensel bir formül sunmaz.",
+    "Çivi yazısı hukuku genellikle daha sonraki Orta Doğu hukukundan ayrı olarak sınıflandırılır, ancak İncil ve Yahudi hukukunun bir öncülü olarak görülmüştür.",
+    "Orta Doğu'da çivi yazısı hukukunu kullanan topluluklar genellikle birbirleriyle temas halindeydi ve benzer kültürler geliştirmişlerdi.",
+    "Bir çivi yazısı dili olan Akadca, Amarna Dönemi boyunca tüm bölgede ve hatta Mısır'a kadar diplomatik iletişim için kullanılmıştır.",
+    "Aralık 1901'de keşfedilen bu metin, önsöz ve sonsöz hariç 282 paragraftan fazla metin içermektedir.",
+    "Farklı şehirlerde ve krallıklarda yazılmış olmalarına rağmen, bu ilk kanunlar bir dizi ortak formüle sahiptir.",
+    "Çoğunda hem bir sonsöz hem de bir önsöz bulunur ve bunlar genellikle yasaların oluşturulma amacını açıklar, ilahi otoriteye başvurur ve okuyucuya bunlara uymasını emreder.",
+    "Her zaman bir prens ya da kral olsun, bir hükümdar adına empoze edilir ya da 'yürürlüğe konur' ve yasama organlarının bir sonucu olduğuna dair hiçbir işaret göstermezler.",
+    "ve 1. binyıllarda yönettikleri toplumlar tarafından kurallarla ilgili hangi konuların önemli görüldüğünü öğrenmemizi sağlayan oldukça net bir tablo çizerler.",
+    "Bunun yerine, kanunlar tipik olarak örnek veya emsal teşkil etmesi amaçlanan belirli \"eğer...",
+    "Suçlar için cezalar kanundan kanuna değişir, ancak hepsi intikam öngörmez. Ur-Nammu Kanunnamesi'nde olduğu gibi, bazı kanunnameler sadece belirli durumlarda para cezası öngörmektedir: \"Eğer bir adam başka bir adamın gözünü çıkarırsa, bir buçuk mina gümüş tartacaktır.\" Bu davalar bazen görünüşte rastgele bir sırayla düzenlenmiştir, ancak bu, yürürlükte oldukları dönemde olduğu gibi bugün de doğru bir şekilde yorumlanamamalarının bir sonucu olabilir.",
+    "Lagaşlı Urukagina'nın Reformları - günümüze ulaşmamıştır, ancak diğer kaynaklarda bahsedilmektedir.",
+    "İsinli Lipit-İştar Kanunu - Tipik bir sonsöz ve önsöze sahip olan bu kanun cezalar, sıradan insanların hakları, kralların hakları, evlilikler ve daha birçok konuyu ele almaktadır.",
+    "Hammurabi Kanunları - Antik kanunların en ünlüsü ve aynı zamanda en iyi korunmuş olanıdır.",
+    "Bu kanunların birçoğu sadece kısmen biliniyor olsa da, yine de MÖ 3., 2.",
+    "Urlu Ur-Nammu (ya da Şulgi?) Kanunları - Neo-Sümer (Ur-III).",
+    "Kanun büyücülükten ve kölelerin kaçışından bahseder.",
+    "Eşnunna Şehri Kanunları (bazen kral Bilalama'ya atfedilir)"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/%C3%87ivi_yaz%C4%B1s%C4%B1_hukuku?oldid=36233866",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Çivi yazısı hukuku](https://tr.wikipedia.org/wiki/%C3%87ivi_yaz%C4%B1s%C4%B1_hukuku?oldid=36233866) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Çivi yazısı hukuku",
+    "oldid": 36233866,
+    "revision_timestamp": "2025-10-21T18:20:46Z",
+    "permalink": "https://tr.wikipedia.org/wiki/%C3%87ivi_yaz%C4%B1s%C4%B1_hukuku?oldid=36233866",
+    "redirected_from": "Çivi yazısı hukuku",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Çivi yazısı hukuku",
+        "oldid": 36233866,
+        "permalink": "https://tr.wikipedia.org/wiki/%C3%87ivi_yaz%C4%B1s%C4%B1_hukuku?oldid=36233866"
+      }
+    ]
+  }
+}

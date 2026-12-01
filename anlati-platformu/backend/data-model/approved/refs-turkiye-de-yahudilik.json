@@ -1,0 +1,50 @@
+{
+  "record_id": "turkiye-de-yahudilik",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "libya-daki-yahudilerin-tarihi",
+      "title": "Libya'daki Yahudilerin tarihi",
+      "score": 0.99,
+      "reason": "Ortak kavram: kalan"
+    },
+    {
+      "id": "internetin-tarihi",
+      "title": "İnternetin tarihi",
+      "score": 0.99,
+      "reason": "Ortak kavram: tarihi"
+    },
+    {
+      "id": "holokost-1941",
+      "title": "Holokost",
+      "score": 0.99,
+      "reason": "Ortak kavram: avrupa"
+    },
+    {
+      "id": "ara-nesil-edebiyat",
+      "title": "Ara nesil (edebiyat)",
+      "score": 0.97,
+      "reason": "Ortak kavram: dan"
+    },
+    {
+      "id": "insanlik-tarihi",
+      "title": "İnsanlık tarihi",
+      "score": 0.96,
+      "reason": "Ortak kavram: avrupa"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "altin-orda-devleti",
+      "title": "Altın Orda Devleti",
+      "score": 0.91,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bati-felsefesi",
+      "title": "Batı felsefesi",
+      "score": 0.86,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

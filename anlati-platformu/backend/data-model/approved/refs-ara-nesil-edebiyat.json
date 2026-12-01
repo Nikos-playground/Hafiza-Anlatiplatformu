@@ -1,0 +1,50 @@
+{
+  "record_id": "ara-nesil-edebiyat",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "tevhit-edebiyat",
+      "title": "Tevhit (edebiyat)",
+      "score": 0.99,
+      "reason": "Ortak kavram: şiiri"
+    },
+    {
+      "id": "servet-i-funun-edebiyati",
+      "title": "Servet-i Fünûn edebiyatı",
+      "score": 0.99,
+      "reason": "Ortak kavram: batı"
+    },
+    {
+      "id": "turk-edebiyatinda-siir",
+      "title": "Türk edebiyatında şiir",
+      "score": 0.99,
+      "reason": "Ortak kavram: nda"
+    },
+    {
+      "id": "pastoral-siir",
+      "title": "Pastoral şiir",
+      "score": 0.99,
+      "reason": "Ortak kavram: türk"
+    },
+    {
+      "id": "tanzimat-edebiyati",
+      "title": "Tanzimat edebiyatı",
+      "score": 0.99,
+      "reason": "Ortak kavram: görülen"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "mustafa-kemal-ataturk-2",
+      "title": "Mustafa Kemal Atatürk",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "1968-kusagi-protestolari",
+      "title": "1968 kuşağı protestoları",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

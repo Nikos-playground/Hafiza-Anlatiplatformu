@@ -1,0 +1,102 @@
+{
+  "id": "bilim-radyoaktivite-1896",
+  "type": "E5_Event",
+  "title": "Radyoaktivite: Curie ve Becquerel",
+  "time_span": {
+    "begin": "1896",
+    "end": "1903"
+  },
+  "actors": [
+    "Henri Becquerel",
+    "Marie Curie",
+    "Pierre Curie"
+  ],
+  "place": "Fransa",
+  "discipline": "bilim",
+  "core_sentence": "Becquerel ve Curie, radyoaktiviteyi keşfetti ve inceledi.",
+  "detail_sentences": [
+    "Radyoaktivite, radyoaktiflik, ışınetkinlik veya nükleer bozunma; atom çekirdeğinin, daha küçük çekirdekler veya elektromanyetik ışımalar yayarak kendiliğinden parçalanmasıdır. Çekirdek tepkimesi sırasında veya çekirdeğin bozunması ile ortaya çıkar.",
+    "Bir maddenin radyoaktivitesi bekerel veya curie ile ölçülür.",
+    "Çevremizde her zaman için bir miktar radyasyon bulunur, fakat radyasyonun fazlası insan sağlığını tehdit ettiği gibi, daha ileri safhalarda ölüme yol açabilir.",
+    "26 Nisan 1986'da Ukrayna'nın Çernobil şehrinde meydana gelen ve kanserojen etkileri Sovyetler Birliği, Avrupa ülkeleri ve Türkiye'yi de içine alan geniş bir alanda bugün dahi hissedilen büyük felaket, bu korkunun başlıca temelidir.",
+    "Bu olayı ilk kez 1 Mart 1896 tarihinde Fransız fizikçi Henri Becquerel, uranyum üzerinde ortaya çıkarmıştır ve Becquerel ışınları adını vermiştir.",
+    "1898 yılında Marie Curie ve Pierre Curie radyoaktivite ismini vermiştir.",
+    "Bir saniyenin milyarda birinin binde biri (10-12) kadar süren periyotlar olduğu gibi 1017 yıla ulaşan periyotlar olduğu bilinmektedir.",
+    "Antoine Henri Becquerel (15 Aralık 1852 - 25 Ağustos 1908), Fransız fizikçi, radyoaktivitenin kâşiflerindendir.",
+    "SI ölçü sistemindeki radyoaktivite birimi Bekerel (Becquerel, Bq) onun ismine ithafen verilmiştir.",
+    "Babası Alexander Edmond Becquerel, Paris Doğa Tarihi Müzesi'nde uygulamalı fizik profesörüydü.",
+    "Henri, Ailesinin bilim geleneğini devam ettirerek 1872 yılında École Polytechnique okuluna başladı ve 1888 yılında fizik üzerine doktorasını verdi.",
+    "1878 ile 1892 yılları arası Paris Doğa Tarihi Müzesi'nde asistan, sonrasında da profesör olarak görev aldı.",
+    "1895 yılında École Polytechnique'te fizik profesörü olarak göreve başladı.",
+    "1896'da Becquerel yağmurlu havadan dolayı birkaç gün uranyum tuzlarını güneş ışığına maruz bırakamadı.",
+    "Becquerel, bunu X ışınlarına benzer görünmez bir ışın olarak tanımladı.",
+    "Becquerel bulduğu bu sonucu 2 Mart 1896'da kısa bir makale olarak Fransa Bilimler Akademisi'ne okudu.",
+    "Bu olay o tarihten itibaren 1898 yılına kadar Becquerel ışınları olarak adlandırıldı.",
+    "1898'de Marie Curie bu adı, daha genel bir ad olan radyoaktivite ile değiştirdi.",
+    "Becquerel radyoaktiviteyi bulmasının ardından üç ayrı keşfe daha imza attı.",
+    "1899 ve 1900 yılları arası beta parçacıklarının elektrik alan ve manyetik alan içerisinde saptığını gözlemleyerek beta parçacıklarının İngiliz fizikci J.",
+    "Thomson'un yeni keşfettiği elektronlar ile aynı parçacık olduğunu gösterdi.",
+    "Bu gözlem, 1890 yılında Ernest Rutherford ve Frederick Soddy tarafından radyoaktif bozunma olarak adlandırılacaktı.",
+    "Son olarak 1901 yılında cebinde taşıdığı radyumun vücudunda yanma yarattığını bildirerek, sağlık fiziğine ve radyum kanser tedavisine katkıda bulunmuş oldu.",
+    "Marie Skłodowska Curie (Lehçe telaffuz: [kʲiˈri]; Fransızca telaffuz: [kyʁi]; doğum Maria Salomea Skłodowska, 7 Kasım 1867 – 4 Temmuz 1934), radyoaktivite alanında öncü araştırmalar yapmış ve bu araştırmaları sonucunda Nobel Ödülü'ne layık görülmüş Polonyalı-Fransız fizikçi ve kimyagerdir.",
+    "1903 Nobel Fizik ödülü sahibi, 1911 Nobel Kimya ödülü sahibi ve radyoloji biliminin kurucusudur.",
+    "Çalışmalarıyla bir çığır açan Curie, Nobel Ödülü'nü alan ilk kadın, bu ödülü iki kere alan ilk bilim insanı olmuştur.",
+    "1891 yılında 24 yaşında olan Curie üniversitede yüksek derece kazandı.",
+    "Marie, kocası Pierre Curie ve fizikçi Henri Becquerel ile Fizik 1903 Nobel Ödülünü paylaştı.",
+    "Başarılarına radyoaktif izotopları izole etmek için kullanılan radyoaktivite teknikleri ve iki element, polonyum ve radyumun keşfi de dahildir.",
+    "Curie'nin yönetimi ile, radyoaktif izotoplar kullanılarak neoplazmaların tedavisi yapılmıştır.",
+    "Doğal radyasyon, uranyum gibi bazı kimyasal elementler ile uzay boşluğundaki yıldızlar ve bazı nesneler tarafından üretilir.",
+    "Bazı nesneler bir saniyeden çok daha az süreyle radyoaktif kalabilirler, bazıları ise binlerce yıl radyoaktif özelliğini koruyabilir.",
+    "Radyasyon özel makineler sayesinde de üretilebilir, bu makinelere siklotron (ivme makinesi), doğrusal hızlandırıcı veya parçacık hızlandırıcı adı verilir.",
+    "Bazı bilim insanları bu makineleri üzerinde çalışabilecekleri radyasyonu üretebilmek için kullanırlar. Röntgen cihazları az miktarda üretilen (X ışınları) sayesinde insan vücudunun iç kısımlarının görüntülenmesini sağlar.",
+    "Nükleer silahlar (atom bombaları), yapıları tahrip etmek ve insanları öldürmek amacıyla çok hızlı bir şekilde çok yüksek miktarda radyasyon ortaya çıkarırlar.",
+    "Dünya Savaşı'ndan seksenli yılların sonuna kadar Amerika Birleşik Devletleri ve Sovyetler Birliği başta olmak üzere, kapitalist ve sosyalist bloklar arasında meydana gelen Soğuk Savaş'ın temelini oluşturmuştur.",
+    "Uzun yıllar boyunca devam eden karşılıklı nükleer tehditler, insanlık için korkutucu bir deneyim meydana getirmiştir.",
+    "Bunlar da çok miktarda radyasyon meydana çıkarırlar, bu nedenle radyasyonun reaktörden dışarı sızmasını önleyecek şekilde dikkatlice inşa edilirler.",
+    "Fakat birçok insan, reaktörlerde bir sorun oluşması durumunda radyasyonun çevreye yayılabileceğinden ve insanlara ve diğer canlılara zarar verebileceğinden endişe duymaktadır.",
+    "Öte yandan, nükleer reaktörlerin parçaları ve atıkları büyük sorun oluşturmaktadır.",
+    "Kimi parçalar, yüzlerce, hatta binlerce yıl boyunca radyoaktif kalabilmekte ve çevreye zarar verebilmektedir.",
+    "Bu nedenle, bunların güvenli bir şekilde nasıl saklanması gerektiğine ilişkin tartışmalar, günümüzde bile canlılığından bir şey kaybetmiş değildir.",
+    "Radyum grubu: Bu grup uranyum 238 ile başlar ve art arda parçalanmalarla kararlı kurşun 206'ya dönüşür.",
+    "En yaygın ışımalar alfa (α), beta (β) ve gamma (γ) ışımalarıdır.",
+    "Aktinyum serisi: Bu seri uranyum 235 ile başlar ve kurşun 207'ye dönüşerek biter.",
+    "α (Alfa) ışıması: İki Nötron ve iki protondan meydana gelen, +2 yüklü bir Helyum çekirdeği yaymaktır.",
+    "Pozitron, elektronun antimaddesidir ve elektron yayımlamanın tam tersi olarak gerçekleşir.",
+    "γ (Gamma) ışıması: Bir çekirdeği uyarılmış bir halden, daha az uyarılmış veya kararlı hale getiren bir foton yayımıdır.",
+    "Foton olduğu için bir etkin kütlesi vardır ve bu kütle sayesinde kütleçekimine yakalanır.",
+    "Göz önüne alınan element çekirdeğin yarısının parçalanması için gerekli süreye yarılanma süresi denir."
+  ],
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Radyoaktivite?oldid=37876289",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-23T18:53:14Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Radyoaktivite](https://tr.wikipedia.org/wiki/Radyoaktivite?oldid=37876289), [Vikipedi - Henri Becquerel](https://tr.wikipedia.org/wiki/Henri_Becquerel?oldid=38104799) ve [Vikipedi - Marie Curie](https://tr.wikipedia.org/wiki/Marie_Curie?oldid=38336772) sayfalarından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Radyoaktivite",
+    "oldid": 37876289,
+    "revision_timestamp": "2026-11-23T18:53:14Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Radyoaktivite?oldid=37876289",
+    "redirected_from": "Radyoaktivite",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Radyoaktivite",
+        "oldid": 37876289,
+        "permalink": "https://tr.wikipedia.org/wiki/Radyoaktivite?oldid=37876289"
+      },
+      {
+        "article": "Henri Becquerel",
+        "oldid": 38104799,
+        "permalink": "https://tr.wikipedia.org/wiki/Henri_Becquerel?oldid=38104799"
+      },
+      {
+        "article": "Marie Curie",
+        "oldid": 38336772,
+        "permalink": "https://tr.wikipedia.org/wiki/Marie_Curie?oldid=38336772"
+      }
+    ]
+  }
+}

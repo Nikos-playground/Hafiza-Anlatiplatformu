@@ -1,0 +1,52 @@
+{
+  "id": "tumevarim",
+  "type": "E5_Event",
+  "title": "Tümevarım",
+  "time_span": {
+    "begin": "1620",
+    "end": "1620"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "mantik",
+  "core_sentence": "Tümevarımcılık, bilimsel teoriler geliştirmek için bilimsel yöntemin geleneksel ve hala yaygın felsefesidir.",
+  "detail_sentences": [
+    "Tümevarımcılık, bilimsel teoriler geliştirmek için bilimsel yöntemin geleneksel ve hala yaygın felsefesidir.",
+    "Tümevarımcılık, bir alanı tarafsız bir şekilde gözlemlemeyi, incelenen durumlardan yasalar çıkarmayı - dolayısıyla tümevarımsal akıl yürütmeyi - ve böylece nesnel olarak gözlemlenenin tek doğal doğru teorisini keşfetmeyi amaçlar.",
+    "Tümevarımcılığın temeli, özetle, \"teorilerin gerçeklerden türetilebileceği veya gerçekler temelinde kurulabileceği fikridir\".",
+    "Evreler halinde gelişen tümevarımcılığın kavramsal saltanatı, Francis Bacon'ın 1620'de Batı Avrupa'nın hakim modeli olan ve peşin hükümlü inançlardan tümdengelim yoluyla akıl yürüten skolastik modele karşı böyle bir öneride bulunmasından bu yana dört yüzyıla yayıldı.",
+    "Tümevarım [indüksiyon], felsefe ve mantıkta sahip olunan özel verilerden yola çıkarak genel sonuçlar çıkarma yöntemidir.Tümevarımın aksi tümdengelim metodudur.",
+    "19. ve 20. yüzyıllarda tümevarımcılık, bilimsel yöntemin gerçekçi idealleştirmesi olarak, varsayımsal tümdengelimciliğe yenik düştü.",
+    "P(n) bir açık önerme, a önermeyi doğrulayan en küçük sayma sayısı olmak üzere, P(n) nin doğruluğunu göstermek için; P(a) nın doğru olduğu gösterilir.",
+    "P(n) nin doğru olduğu kabul edilir.",
+    "P(n) önermesinin doğruluğunu ispatlamak için kullanılan bu yönteme, tümevarım yöntemi adı verilir.",
+    "Örnek; P(n) : 2+4+6...+ 2n=n(n+1) olduğunu tümevarım ispat yöntemi ile gösterelim.",
+    "2+4+6...+2k=k(k+1) eşitliğinin her iki tarafına 2(k+1) ekleyelim.",
+    "P(k+1) doğru olduğundan P(n) önermesi doğru olur."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/T%C3%BCmevar%C4%B1m?oldid=35111117",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:55:50Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Tümevarım](https://tr.wikipedia.org/wiki/T%C3%BCmevar%C4%B1m?oldid=35111117) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Tümevarım",
+    "oldid": 35111117,
+    "revision_timestamp": "2025-03-14T15:09:54Z",
+    "permalink": "https://tr.wikipedia.org/wiki/T%C3%BCmevar%C4%B1m?oldid=35111117",
+    "redirected_from": "Tümevarım",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Tümevarım",
+        "oldid": 35111117,
+        "permalink": "https://tr.wikipedia.org/wiki/T%C3%BCmevar%C4%B1m?oldid=35111117"
+      }
+    ],
+    "record_id": "tumevarim"
+  }
+}

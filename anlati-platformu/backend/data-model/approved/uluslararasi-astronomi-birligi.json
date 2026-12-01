@@ -1,0 +1,52 @@
+{
+  "id": "uluslararasi-astronomi-birligi",
+  "type": "E5_Event",
+  "title": "Uluslararası Astronomi Birliği",
+  "time_span": {
+    "begin": "1919",
+    "end": "2024"
+  },
+  "actors": [],
+  "place": "Fransa",
+  "discipline": "bilim",
+  "core_sentence": "Uluslararası Astronomi Birliği (, kısaca IAU;, kısaca UAI), küresel işbirliği yoluyla astronomi araştırmalarını, bilim iletişimini, eğitimi ve gelişimi teşvik etmek de dahil olmak üzere astronomiyi her yönüyle ilerletmeyi amaçlayan, uluslararası bir sivil toplum kuruluşudur.",
+  "detail_sentences": [
+    "Uluslararası Astronomi Birliği (, kısaca IAU;, kısaca UAI), küresel işbirliği yoluyla astronomi araştırmalarını, bilim iletişimini, eğitimi ve gelişimi teşvik etmek de dahil olmak üzere astronomiyi her yönüyle ilerletmeyi amaçlayan, uluslararası bir sivil toplum kuruluşudur.",
+    "28 Temmuz 1919'da Brüksel, Belçika'da kurulmuştur ve merkezi Fransa'nın Paris şehrindedir.",
+    "IAU, hem profesyonel astronomları hem de genç bilim insanlarını içeren bireysel üyeler ile meslek birlikleri, ulusal dernekler veya akademik kurumlar gibi ulusal üyelerden oluşur.",
+    "Bireysel üyeler; belirli alt disiplinlere, konulara veya girişimlere odaklanan bölümler, komiteler ve çalışma grupları halinde örgütlenirler.",
+    "Mayıs 2024 itibarıyla Birliğin, 90 ülke ve bölgeye yayılmış 85 ulusal üyesi ve 12.734 bireysel üyesi bulunmaktadır.",
+    "IAU'nun temel faaliyetleri arasında bilimsel konferanslar için bir forum işlevi görmek yer alır.",
+    "Birlik, her yıl dokuz sempozyuma sponsorluk yapar ve politikaların belirlendiği çeşitli bilimsel toplantıları içeren Genel Kurul'u üç yılda bir düzenler.",
+    "Birlik en çok, gök cisimlerine resmi adlar ve belirtmeler atanması yanında, astronomik ilkeler için standart tanımlar belirlenmesi konusunda yetkili merci olmasıyla tanınır.",
+    "Ayrıca misyonunu yerine getirmek için UNESCO gibi ulusal ve uluslararası ortaklarla koordinasyon içerisinde çalışır.",
+    "IAU, uluslararası akademik ve bilimsel kurumlar ile ulusal bilimler akademilerinden oluşan Uluslararası Bilim Konseyi'nin (International Science Council - ISC) bir üyesidir.",
+    "Dünya Savaşı nedeniyle 1938 ve 1948 yılları arasındaki dönem haricinde, 1922'den beri her üç yılda bir toplanmaktadır.",
+    "1967'de Polonya'nın talebi üzerine ve dönemin IAU Başkanının tartışmalı bir kararıyla, Nikolas Kopernik'in doğumunun 500. yıl dönümünü anmak amacıyla 1973'teki olağan genel kurulun Sidney'de yapılmasından kısa bir süre sonra, Eylül 1973'te Polonya'nın Varşova kentinde bir Olağanüstü IAU Genel Kurulu düzenlenmiştir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Uluslararas%C4%B1_Astronomi_Birli%C4%9Fi?oldid=36751041",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:00:11Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Uluslararası Astronomi Birliği](https://tr.wikipedia.org/wiki/Uluslararas%C4%B1_Astronomi_Birli%C4%9Fi?oldid=36751041) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Uluslararası Astronomi Birliği",
+    "oldid": 36751041,
+    "revision_timestamp": "2026-02-03T20:45:08Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Uluslararas%C4%B1_Astronomi_Birli%C4%9Fi?oldid=36751041",
+    "redirected_from": "Uluslararası Astronomi Birliği",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Uluslararası Astronomi Birliği",
+        "oldid": 36751041,
+        "permalink": "https://tr.wikipedia.org/wiki/Uluslararas%C4%B1_Astronomi_Birli%C4%9Fi?oldid=36751041"
+      }
+    ],
+    "record_id": "uluslararasi-astronomi-birligi"
+  }
+}

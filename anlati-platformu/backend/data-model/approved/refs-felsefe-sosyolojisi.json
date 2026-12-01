@@ -1,0 +1,50 @@
+{
+  "record_id": "felsefe-sosyolojisi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "uygulamali-sosyoloji",
+      "title": "Uygulamalı sosyoloji",
+      "score": 0.99,
+      "reason": "Ortak kavram: gelen"
+    },
+    {
+      "id": "din-sosyolojisi",
+      "title": "Din sosyolojisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: bunun"
+    },
+    {
+      "id": "egitim-sosyolojisi",
+      "title": "Eğitim sosyolojisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: toplum"
+    },
+    {
+      "id": "sosyoloji-tarihi",
+      "title": "Sosyoloji tarihi",
+      "score": 0.99,
+      "reason": "Ortak kavram: toplum"
+    },
+    {
+      "id": "postmodern-felsefe",
+      "title": "Postmodern felsefe",
+      "score": 0.99,
+      "reason": "Ortak kavram: felsefe"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "kamu-sosyolojisi",
+      "title": "Kamu sosyolojisi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "sosyolojinin-onculeri",
+      "title": "Sosyolojinin öncüleri",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

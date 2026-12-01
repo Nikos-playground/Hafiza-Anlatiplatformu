@@ -1,0 +1,21 @@
+{
+  "record_id": "copernicus-1543",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "reform-1517",
+      "type": "E5_Event",
+      "title": "Protestan Reformu: Luther'in 95 tezi",
+      "score": 0.6,
+      "reason": "Reform ve bilimsel devrim"
+    },
+    {
+      "id": "galileo-1609",
+      "type": "E5_Event",
+      "title": "Galileo'nun teleskopu",
+      "score": 0.6,
+      "reason": "Kozmoloji ve gözlem"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

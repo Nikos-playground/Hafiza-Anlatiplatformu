@@ -1,0 +1,49 @@
+{
+  "record_id": "samime-sanay",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "2011-12-turkiye-deki-kurt-protestolari",
+      "title": "2011-12 Türkiye'deki Kürt protestoları",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "altinci-filo-protestolari",
+      "title": "Altıncı Filo protestoları",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "arap-birligi",
+      "title": "Arap Birliği",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "baskiya-karsi-direnme-hakki",
+      "title": "Baskıya karşı direnme hakkı",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "harf-1928",
+      "title": "Harf Devrimi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kadin-1934",
+      "title": "Kadınlara seçme hakkı (Türkiye)",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "medeni-1926",
+      "title": "Medeni Kanun (1926)",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

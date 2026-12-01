@@ -1,0 +1,55 @@
+{
+  "id": "muftu",
+  "type": "E5_Event",
+  "title": "Müftü",
+  "time_span": {
+    "begin": "2017",
+    "end": "2017"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "din",
+  "core_sentence": "Müftü, il ve ilçelerde Müslümanların din işlerine bakan, fetva verebilen görevli.",
+  "detail_sentences": [
+    "Müftü, il ve ilçelerde Müslümanların din işlerine bakan, fetva verebilen görevli.",
+    "Sadece İlahiyat Fakültesi mezunları müftü olabilir.",
+    "Müftünün İslami ilimler yönünden kendini geliştirmiş olması gerekir.",
+    "Kasım 2017 tarihi itibarıyla müftülere resmî nikâh kıyabilme yetkisi verilmiştir.",
+    "Arapça kökenli müftü sözcüğünün sözlük anlamı fetva veren, şer'i mes'elelere dair sorulan soruları cevaplandıran kişidir.",
+    "İftâ, şer'i bir mes'ele hakkında cevap vermek demektir.",
+    "İstilâhta ise müftî, müctehid demektir.",
+    "Müctehid, Kur'an'dan ve Hadislerden dini hüküm çıkarabilme kudretine hâiz bulunan kimsedir.",
+    "Müftü, şeyhülislam tâbirinin yayılmasından önce ilmiye mesleğinde kullanılan üç tabirden biridir.",
+    "Halkın ve devlet dairelerinin dini meseleler hakkında sordukları soruları dini kitaplardan ve daha çok Hanefî mezhebine göre fetvâ veren müftüler, kadılar gibi resmî bir sıfata haiz değillerdi.",
+    "Sorulan dini meseleler için muteber fıkıh kitaplarından araştırıp gerekli cevabı vermekle mükellef idiler.",
+    "Müftüler tayin edildikleri zaman hanefi imamlarının içtihatları ile fetvâ vermeleri ve verdikleri fetvâları belirli ölçüde tespit edilen bir kâğıda yazıp altına, falanca yerin müftüsü, falan şeklinde imza etmeleri, tayinle alakalı tezkere ve ifadeler de yer alıyordu.",
+    "Her ne kadar müftüler Hanefi mezhebine göre fetvâ veriyorlar ise de Osmanlı Devleti sınırlar içinde bulunan diğer üç mezhep mensupları için de müftüler tayin ediliyorlardı.",
+    "Bunlar da Şafii, Malikî ve Hanbelî mezhebine göre fetvâ verirlerdi.",
+    "Günümüzde Türkiye'de, 633 sayılı Türkiye Cumhuriyeti Diyanet İşleri Başkanlığı kuruluş ve görevleri hakkında kanun ve bu yönerge ile verilen görevleri yürütmek ve Diyanet İşleri Başkanlığını temsil etmek amacıyla il ve ilçe müftülükleri kurulmuştur."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/M%C3%BCft%C3%BC?oldid=37486290",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:38:55Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Müftü](https://tr.wikipedia.org/wiki/M%C3%BCft%C3%BC?oldid=37486290) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Müftü",
+    "oldid": 37486290,
+    "revision_timestamp": "2026-07-19T20:38:57Z",
+    "permalink": "https://tr.wikipedia.org/wiki/M%C3%BCft%C3%BC?oldid=37486290",
+    "redirected_from": "Müftü",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Müftü",
+        "oldid": 37486290,
+        "permalink": "https://tr.wikipedia.org/wiki/M%C3%BCft%C3%BC?oldid=37486290"
+      }
+    ],
+    "record_id": "muftu"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "record_id": "nermin-erdentug",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "muzaffer-senyurek",
+      "title": "Muzaffer Şenyürek",
+      "score": 0.99,
+      "reason": "Ortak kavram: stanbul"
+    },
+    {
+      "id": "nephan-saran",
+      "title": "Nephan Saran",
+      "score": 0.99,
+      "reason": "Ortak kavram: stanbul"
+    },
+    {
+      "id": "e-e-evans-pritchard",
+      "title": "E. E. Evans-Pritchard",
+      "score": 0.99,
+      "reason": "Ortak kavram: yaptığı"
+    },
+    {
+      "id": "ankara-universitesi-dil-ve-tarih-cografya-fakultesi",
+      "title": "Ankara Üniversitesi Dil ve Tarih-Coğrafya Fakültesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: dil"
+    },
+    {
+      "id": "servicen-efendi",
+      "title": "Serviçen Efendi",
+      "score": 0.99,
+      "reason": "Ortak kavram: nden"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "sophie-piccard",
+      "title": "Sophie Piccard",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "wac-aw-sierpi-ski",
+      "title": "Wacław Sierpiński",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

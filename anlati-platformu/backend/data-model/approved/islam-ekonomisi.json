@@ -1,0 +1,57 @@
+{
+  "id": "islam-ekonomisi",
+  "type": "E5_Event",
+  "title": "İslam ekonomisi",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "bilim",
+  "core_sentence": "İslam ekonomisi ya da İslamî ekonomi, Müslüman bilim insanları tarafından \"İslam din ve gelenekleri ile uyumlu bir ekonomik düzeni teşvik olarak\" tanımlanır.",
+  "detail_sentences": [
+    "İslam ekonomisi ya da İslamî ekonomi, Müslüman bilim insanları tarafından \"İslam din ve gelenekleri ile uyumlu bir ekonomik düzeni teşvik olarak\" tanımlanır.",
+    "İslamda insan mutlak anlamda özgür değildir.",
+    "Dolayısıyla insan, diğer alanlarda olduğu gibi ekonomiyle ilgili faaliyetlerinde de Allah'ın koyduğu sınırlara uymak zorundadır.",
+    "İslam faizi (riba, paradan para kazanma) ve gararı (risk almadan para kazanmayı), kumarı ve ticarette aldatmayı yasaklar.",
+    "Belli miktarda (nisab) zenginlerden mallarının bir kısmını (40'ta 1) fakirlere zekât olarak vermeyi zorunlu kılar.",
+    "Faiz ve gararın yasaklanması ile parası olanın çalışmadan para kazanması engellenmiş ve kazanç emeğe dayalı hale getirilmiştir.",
+    "Duran paradan zekat alınması ile de paranın durağan durması engellenerek yatırım teşvik edilmiştir.",
+    "Ekonomik dünyada ise İslam ekonomisi kavramı ile daha çok İslam şeriatının faizi (Riba) kınamasından dolayı oluşan \"faizsiz (İslâmî) bankacılık sistemi\" kastedilir.",
+    "Müslüman bilim insanları, İslam ekonomisini ne kapitalist ne de sosyalist olarak tanımlar.",
+    "İslam ekonomisinin her iki sisteminde negatif özelliklerine sahip olmayan bir \"üçüncü yol\" olduğunu iddia ederler.",
+    "İslami ekonomide üretim ve tüketim araçlarında özel mülkiyet hakkı vardır.",
+    "Kişisel kazanç ve girişim özgürlüğünün teşvik edildiği serbest bir piyasa ekonomisi vardır.",
+    "Ticaret belli sınırlar içerisinde serbesttir.",
+    "Ücret, işe ya da beceriye göre serbest piyasa şartlarında karşılıklı rızayla oluşur.",
+    "Rekabet, \"mü'min mü'minin kardeşidir\" ilkesinin sonucu olarak sınırlandırılmıştır.",
+    "Bunun için ahîlik gibi esnaf örgütleri kurulmuştur.",
+    "İslam İktisadı Araştırma Merkezi (İKAM) tarafından geliştirilen İslam İktisadı Bibliyografyası (Yazarlar dizini)"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/%C4%B0slam_ekonomisi?oldid=38508165",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:34:57Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - İslam ekonomisi](https://tr.wikipedia.org/wiki/%C4%B0slam_ekonomisi?oldid=38508165) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "İslam ekonomisi",
+    "oldid": 38508165,
+    "revision_timestamp": "2026-11-07T10:31:55Z",
+    "permalink": "https://tr.wikipedia.org/wiki/%C4%B0slam_ekonomisi?oldid=38508165",
+    "redirected_from": "İslam ekonomisi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "İslam ekonomisi",
+        "oldid": 38508165,
+        "permalink": "https://tr.wikipedia.org/wiki/%C4%B0slam_ekonomisi?oldid=38508165"
+      }
+    ],
+    "record_id": "islam-ekonomisi"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "record_id": "yucelik",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "kant-1781",
+      "title": "Kant'ın Eleştiri'si",
+      "score": 0.99,
+      "reason": "Ortak kavram: felsefe"
+    },
+    {
+      "id": "oyun-teorisi",
+      "title": "Oyun teorisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: temel"
+    },
+    {
+      "id": "felsefe-tarihi",
+      "title": "Felsefe tarihi",
+      "score": 0.99,
+      "reason": "Ortak kavram: felsefe"
+    },
+    {
+      "id": "platonculuk",
+      "title": "Platonculuk",
+      "score": 0.99,
+      "reason": "Ortak kavram: felsefe"
+    },
+    {
+      "id": "norm-felsefe",
+      "title": "Norm (felsefe)",
+      "score": 0.99,
+      "reason": "Ortak kavram: felsefe"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "saf-aklin-elestirisi",
+      "title": "Saf Aklın Eleştirisi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "islam-dunyasi",
+      "title": "İslam dünyası",
+      "score": 0.9,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

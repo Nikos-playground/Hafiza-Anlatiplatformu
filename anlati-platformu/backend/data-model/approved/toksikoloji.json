@@ -1,0 +1,68 @@
+{
+  "id": "toksikoloji",
+  "type": "E5_Event",
+  "title": "Toksikoloji",
+  "time_span": {
+    "begin": "1493",
+    "end": "1541"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "bilim",
+  "core_sentence": "Toksikoloji ya da ağı bilimi (Zehir bilimi), kimyasallar ile biyolojik sistem arasındaki etkileşimleri, zararlı sonuçları yönünden inceleyen ya da kimyasalların zararsızlık limitlerini belirleyen bilim dalıdır.",
+  "detail_sentences": [
+    "Toksikoloji ya da ağı bilimi (Zehir bilimi), kimyasallar ile biyolojik sistem arasındaki etkileşimleri, zararlı sonuçları yönünden inceleyen ya da kimyasalların zararsızlık limitlerini belirleyen bilim dalıdır.",
+    "Hemen hemen herkes, uygun kullanılmadığında zararlı olacak kimyevi maddelerle temas halindedir.",
+    "Pek çok ölüm ve belki bunun yüz katı kadar fazla kaza kimyevi maddelerin dikkatsiz kullanılması sonucu meydana gelmektedir.",
+    "Toksikoloji (ağıbilim) üç ana alt dala sahiptir: Bunlardan sanayi toksikolojisi, hava ve sudaki kimyevi kirleticilerin zararlı etkilerini inceler.",
+    "Bunun yanında çalışma ve ev ortamında mevcut olanları da konu alır.",
+    "Ekonomik toksikoloji ise ilaçlarda, yiyeceklere ilave edilen maddelerde, kozmetik, gübre ve veteriner ilaçlarındaki kimyevi maddelerle meşgul olur.",
+    "Adli toksikoloji de özellikle ölüm veya ciddi yaralanmayla sonuçlanan vakaların tıbbi yönüyle meşgul olur.",
+    "Her kimyevi madde, toksik etkisine (toksiklik, toksisite ya da ağılılık) bağlı olarak altı sınıftan birinde mütalaa edilir.",
+    "Çok fazla toksik (ağılı), çok toksik, orta derecede toksik, az toksik, oldukça toksik olmayan ve oldukça zararsız.",
+    "Zehir, çok fazla veya çok toksik olan kimyevi maddelere verilen isimdir.",
+    "Bunların az miktarları ciddi zarara veya ölüme sebep olur.",
+    "Deney hayvanının her kilogramı için 50 miligram ağızdan verildiğinde, 48 saat içinde, bu hayvanların en az % 50'sinin ölümüne sebep olan maddeye kimyevi olarak zehir etiketi konulur.",
+    "İnsanlar için bu miktar yaklaşık olarak bir çay kaşığı dolusu kadardır.",
+    "Toksikoloji, hayvanlar üzerinde deney yaparak, kimyevi maddelerin toksisite derecesini belirlemeye çalışır.",
+    "Bu maksatla pek çok hayvan kullanılır.",
+    "Fareler bu iş için kullanılan küçük; maymun ve çiftlik hayvanları büyük hayvanlar arasındadır.",
+    "Hayvanlar üzerinde yapılan deneylerin tamamlanmasından ve sonucun insanlar üzerindeki etkisi tahmin edildikten sonra sınırlı sayıda deneyin insan üzerinde yapılmasıyla makul bir emniyet elde edilir.",
+    "Buna kimyevi maddelerin insan derisi üzerinde etkisinin araştırılması misal gösterilebilir.",
+    "Eğer kimyevi maddelerin hastalık veya ölüme sebebiyet verdiği zannedilirse, ölünün kanı, idrarı ve kas parçaları adli toksikolojiye analiz için verilir.",
+    "Yapılan deneylerle, zararlı kimyevi maddeler ve miktarları tespit edilebilir.",
+    "Toksikoloji denilince akla ilk olarak Paracelsus gelir.",
+    "16. yüzyılda Paracelsus'un (1493-1541) zehiri tanımlarken kullandığı \"Her madde zehirdir.",
+    "Zehir olmayan madde yoktur; zehir ile ilacı ayıran dozdur\" şeklindeki ifade, bugünkü modern toksikolojinin de çıkış noktasıdır.",
+    "Tanımlayıcı toksikoloji Klinik toksikoloji Çevre toksikolojisi Endüstri toksikolojisi Adli toksikoloji Analitik toksikoloji Ekotoksikoloji Mesleki Toksikoloji Davranış toksikolojisi Farmasötik toksikoloji Uğraş alanları.",
+    "Her kimyasalın doza bağımlı olarak toksik etki gösterebilmesi gerçeği, toksikolojinin uğraş konularını; ilaç kozmetik pestisit gıda katkısı ev temizlik malzemesi endüstriyel kimyasallar olarak çok geniş bir alana yaymaktadır.",
+    "Bütün bu kimyasallara, organizmaya yabancı anlamına gelen \"zenobiyotik\" yahut \"ksenobiyotik\" adı da verilmektedir.",
+    "Toksikolojinin Temel Kavramları, Bölüm 1.7, Prof.Dr. Ali Esat Karakaya Farmakoloji Ders Kitabı (editörler: T.Arda Bökesoy, İclâl Çakıcı, Mehmet Melli), Gazi Kitabevi, 2000.",
+    "Türk Toksikoloji Derneği 9 Eylül Üniversitesi - İlaç ve Zehir Danışma Merkezi"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Toksikoloji?oldid=34164110",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:13:10Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Toksikoloji](https://tr.wikipedia.org/wiki/Toksikoloji?oldid=34164110) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Toksikoloji",
+    "oldid": 34164110,
+    "revision_timestamp": "2024-11-02T16:58:53Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Toksikoloji?oldid=34164110",
+    "redirected_from": "Toksikoloji",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Toksikoloji",
+        "oldid": 34164110,
+        "permalink": "https://tr.wikipedia.org/wiki/Toksikoloji?oldid=34164110"
+      }
+    ],
+    "record_id": "toksikoloji"
+  }
+}

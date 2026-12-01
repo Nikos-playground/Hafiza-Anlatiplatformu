@@ -1,0 +1,50 @@
+{
+  "record_id": "abdulmecid",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "canakkale-1915",
+      "title": "Çanakkale Savaşı",
+      "score": 0.99,
+      "reason": "Ortak kavram: osmanlı"
+    },
+    {
+      "id": "altin-orda-devleti",
+      "title": "Altın Orda Devleti",
+      "score": 0.99,
+      "reason": "Ortak kavram: devleti"
+    },
+    {
+      "id": "tanzimat",
+      "title": "Tanzimat",
+      "score": 0.99,
+      "reason": "Ortak kavram: osmanlı"
+    },
+    {
+      "id": "balkan-1912",
+      "title": "Balkan Savaşları",
+      "score": 0.99,
+      "reason": "Ortak kavram: haziran"
+    },
+    {
+      "id": "tanzimat-1839",
+      "title": "Tanzimat Fermanı'nın okunması (1839)",
+      "score": 0.99,
+      "reason": "Ortak kavram: osmanlı"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "ii-mehmed-2",
+      "title": "II. Mehmed",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "1515-1577-osmanli-ispanya-savasi",
+      "title": "1515-1577 Osmanlı-İspanya Savaşı",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

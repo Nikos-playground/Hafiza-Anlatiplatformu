@@ -1,0 +1,21 @@
+{
+  "record_id": "homeros-mo800",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "troya-mo1200",
+      "type": "E5_Event",
+      "title": "Troya Savaşı: efsane ve arkeoloji",
+      "score": 0.6,
+      "reason": "Efsane ve epik şiir"
+    },
+    {
+      "id": "shakespeare-1590",
+      "type": "E5_Event",
+      "title": "Shakespeare ve İngiliz tiyatrosu",
+      "score": 0.6,
+      "reason": "Edebiyat"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

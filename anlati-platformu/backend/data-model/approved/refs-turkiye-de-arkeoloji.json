@@ -1,0 +1,50 @@
+{
+  "record_id": "turkiye-de-arkeoloji",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "istanbul-arkeoloji-muzeleri",
+      "title": "İstanbul Arkeoloji Müzeleri",
+      "score": 0.99,
+      "reason": "Ortak kavram: stanbul"
+    },
+    {
+      "id": "ankara-universitesi-dil-ve-tarih-cografya-fakultesi",
+      "title": "Ankara Üniversitesi Dil ve Tarih-Coğrafya Fakültesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: yapılan"
+    },
+    {
+      "id": "pamukkale-arkeoloji-muzesi",
+      "title": "Pamukkale Arkeoloji Müzesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: yapılan"
+    },
+    {
+      "id": "muzaffer-senyurek",
+      "title": "Muzaffer Şenyürek",
+      "score": 0.99,
+      "reason": "Ortak kavram: stanbul"
+    },
+    {
+      "id": "turk-tarih-kurumu",
+      "title": "Türk Tarih Kurumu",
+      "score": 0.99,
+      "reason": "Ortak kavram: dil"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "turk-askeri-tarihi",
+      "title": "Türk askerî tarihi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bilim-akademisi",
+      "title": "Bilim Akademisi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

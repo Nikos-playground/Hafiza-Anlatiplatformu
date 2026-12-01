@@ -1,0 +1,54 @@
+{
+  "id": "peripatetik-ekol",
+  "type": "E5_Event",
+  "title": "Peripatetik ekol",
+  "time_span": {
+    "begin": "2000",
+    "end": "2000"
+  },
+  "actors": [],
+  "place": "Avrupa",
+  "discipline": "felsefe",
+  "core_sentence": "Peripatetik Ekol ya da Peripatetik Okul (Yunanca: Περιπατητική Σχολή), Antik Yunanda kurulmuş felsefe ekolüdür. Yunanca, 'yürüyen, gezgin' anlamındaki peripatetikos (περιπατητικός) kelimesinden türetilmiştir.",
+  "detail_sentences": [
+    "Peripatetik Ekol ya da Peripatetik Okul (Yunanca: Περιπατητική Σχολή), Antik Yunanda kurulmuş felsefe ekolüdür. Yunanca, 'yürüyen, gezgin' anlamındaki peripatetikos (περιπατητικός) kelimesinden türetilmiştir.",
+    "Antik Yunan'da Aristoteles'in yorumcularına, İslam-Doğu Felsefesi içerisinde ağırlıklı olarak Aristoteles felsefesi üzerinde yoğunlaşanlara, Orta Çağ Avrupasında 13.",
+    "yüzyıl sonrası oluşan Aristoteles etkisiyle felsefe yapanlara da \"peripatetik\" denilir.",
+    "Aristo, Atina'da Lykeion (Λύκειον) adıyla kurduğu felsefe okulunda MÖ 335-323 yılları arasında bir yandan ders okuturken bir yandan da eserlerini kaleme almıştı.",
+    "Filozof, öğrencilerine zihin jimnastiğiyle beden jimnastiğini aynı anda yaptırmak amacıyla derslerini okulunun geniş revakları arasında yürüyerek veriyordu.",
+    "Bu sebeple onun felsefesine Yunanca, “gezinmek, yürümek” anlamındaki perĭpătéō (περῐπᾰτέω) kelimesinin mastarından peripatetizm denilmiştir.",
+    "Peripatetizm kelimesi başlangıçta Aristo'nun ders verme yöntemini gösterirken, sonradan -Helenistik dönemde, İslâm ve Hristiyan Orta Çağ'ında yetişen ve Aristo doktrinini temel alan filozoflarda- sistemi ifade eden bir terim olarak yaygınlık kazanmıştır.",
+    "Aristo'nun on iki yıl başkanlığını yaptığı Lykeion'daki dersleri genellikle mantık, fizik, metafizik, ahlâk, siyaset ve edebî sanatlara (belâgat ve şiir) dairdi.",
+    "Midillili Theophrastos, Aristo'nun öğrencisidir ve otuz dört yıl süreyle okulu yürütmüştür.",
+    "Lapsekili Straton, Theophrastos öğrencisidir ve on sekiz yıl süreyle okulu yürütmüştür.",
+    "Rodoslu Andronikos, Aristo'nun eserlerinin külliyatını yeni baştan düzene koyarak kataloğunu çıkardı.",
+    "Bu külliyatın büyük ölçüde onun düzenlediği şekliyle günümüze ulaştığı kabul edilmektedir.",
+    "Aristo'nun MÖ 322'de ölümünden sonra peripatetik okulun başkanlığına gelenler;",
+    "Truvalı Lykon, hatiptir ve kırk dört yıl başkanlık yaptı.",
+    "Erimneos, kendisinden sonra gelen iki başkanın adı bilinmemektedir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Peripatetik_ekol?oldid=37889216",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Peripatetik ekol](https://tr.wikipedia.org/wiki/Peripatetik_ekol?oldid=37889216) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Peripatetik ekol",
+    "oldid": 37889216,
+    "revision_timestamp": "2026-09-05T20:47:26Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Peripatetik_ekol?oldid=37889216",
+    "redirected_from": "Peripatetikler",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Peripatetik ekol",
+        "oldid": 37889216,
+        "permalink": "https://tr.wikipedia.org/wiki/Peripatetik_ekol?oldid=37889216"
+      }
+    ]
+  }
+}

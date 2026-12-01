@@ -1,0 +1,55 @@
+{
+  "id": "sinaps",
+  "type": "E5_Event",
+  "title": "Sinaps",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "bilim",
+  "core_sentence": "Sinaps , nöronların (sinir hücrelerinin) diğer nöronlara ya da kas veya salgı bezleri gibi nöron olmayan hücrelere mesaj iletmesine olanak tanıyan özelleşmiş bağlantı noktaları.",
+  "detail_sentences": [
+    "Sinaps , nöronların (sinir hücrelerinin) diğer nöronlara ya da kas veya salgı bezleri gibi nöron olmayan hücrelere mesaj iletmesine olanak tanıyan özelleşmiş bağlantı noktaları.",
+    "Bir motor nöron ile kas hücresi arasındaki kimyasal sinaps, aynı zamanda neuromuscular junction nöromusküler bağlantı olarak adlandırılır.",
+    "Kimyasal sinapslar sayesinde merkezi sinir sistemindeki nöronlar birbirleriyle nöral devreleri içeren bir sinir ağı oluşturabilirler.",
+    "Bundan dolayı, algılama ve düşünme gibi zihinsel işlevlere temel teşkil eden biyolojik kompütasyonda sinapslar temel bir rol üstlenmektedirler.",
+    "Ayrıca sinir sisteminin vücudun diğer organlarıyla iletişim kurması da sinapsların varlığına bağlıdır.",
+    "İnsan beyninde muazzam sayıda kimyasal sinaps bulunur.",
+    "Küçük çocuklar 10 16 (10.000 trilyon) sinapsa sahipken, bu rakam yaş artışıyla ters orantılı olarak azalır ve yetişkinlerde stabilize olur.",
+    "Bir yetişkinin sahip olduğu sinaps sayısı tahmini olarak 10 15 ile 5x10 15 (1.000 den 5.000 trilyona kadar) arasındadır.",
+    "Sinaps sayısının zamanla düşmesi bir kayıp olarak düşünülmemelidir.",
+    "Bu, elektronikteki ROM programlamaya benzetilebilir.",
+    "Bu cihazlar fabrikadan bütün cell'leri birbirine bağlı gelir ve cihazın secilen bazı hücreleri arasındaki bağlantıların bilinçli olarak koparılması yoluyla programlanır.",
+    "Bu anlamda insan gelişimi sırasında bazı sinir hücreleri arasındaki sinapslar koparılarak beyin gelişir, programlanır.",
+    "Sinaps terimi, Sir Charles Scott Sherrington ve meslektaşları tarafından Yunanca \"syn-\" (beraber, birlikte) ve \"haptein\" (kucaklaşma) kelimeleri birleştirilerek türetilmiştir.",
+    "Kimyasal sinapslar , var olan yegane biyolojik sinaps türü değildir, elektrik sinapslar ve immunolojik sinapslar da mevcuttur.",
+    "Yine de yaygın kullanımıyla sinaps denildiğinde, çoğunlukla kimyasal sinaps ima edilmektedir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Sinaps?oldid=36989402",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:09:56Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Sinaps](https://tr.wikipedia.org/wiki/Sinaps?oldid=36989402) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Sinaps",
+    "oldid": 36989402,
+    "revision_timestamp": "2026-03-31T15:45:47Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Sinaps?oldid=36989402",
+    "redirected_from": "Sinaps",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Sinaps",
+        "oldid": 36989402,
+        "permalink": "https://tr.wikipedia.org/wiki/Sinaps?oldid=36989402"
+      }
+    ],
+    "record_id": "sinaps"
+  }
+}

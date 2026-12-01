@@ -1,0 +1,37 @@
+{
+  "record_id": "mihaylo-hrusevski",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "istatistik",
+      "title": "İstatistik",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kitle-kaynak",
+      "title": "Kitle kaynak",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "samuel-von-pufendorf",
+      "title": "Samuel von Pufendorf",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "sosyokulturel-evrim",
+      "title": "Sosyokültürel evrim",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "toplumsal-sozlesme",
+      "title": "Toplumsal sözleşme",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

@@ -1,0 +1,49 @@
+{
+  "record_id": "teknik-analiz",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "gozun-evrimi",
+      "title": "Gözün evrimi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kutlecekimsel-dalgalarin-ilk-gozlemi",
+      "title": "Kütleçekimsel dalgaların ilk gözlemi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "paradigma",
+      "title": "Paradigma",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "savas",
+      "title": "Savaş",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "sosyal-darwinizm",
+      "title": "Sosyal Darwinizm",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "sozdebilim",
+      "title": "Sözdebilim",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "taksonomi",
+      "title": "Taksonomi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

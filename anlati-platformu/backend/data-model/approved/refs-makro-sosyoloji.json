@@ -1,0 +1,50 @@
+{
+  "record_id": "makro-sosyoloji",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "sanat-sosyolojisi",
+      "title": "Sanat sosyolojisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: ele"
+    },
+    {
+      "id": "askeri-sosyoloji",
+      "title": "Askerî sosyoloji",
+      "score": 0.99,
+      "reason": "Ortak kavram: sosyal"
+    },
+    {
+      "id": "sosyal-grup",
+      "title": "Sosyal grup",
+      "score": 0.99,
+      "reason": "Ortak kavram: şekilde"
+    },
+    {
+      "id": "bilim-mikroskop-1665",
+      "title": "Mikroskop: Hooke ve Leeuwenhoek",
+      "score": 0.99,
+      "reason": "Ortak kavram: üzere"
+    },
+    {
+      "id": "egitim-sosyolojisi",
+      "title": "Eğitim sosyolojisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: ilişkilerini"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "siyaset-bilimi",
+      "title": "Siyaset bilimi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "escinsel-edebiyati",
+      "title": "Eşcinsel edebiyatı",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

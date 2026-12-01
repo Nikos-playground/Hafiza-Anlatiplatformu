@@ -1,0 +1,50 @@
+{
+  "record_id": "openai",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "bilim-yapayzeka-2022",
+      "title": "Yapay Zekâ: ChatGPT ve LLM'ler",
+      "score": 0.99,
+      "reason": "Ortak kavram: yönelik"
+    },
+    {
+      "id": "web-sunucusu",
+      "title": "Web sunucusu",
+      "score": 0.99,
+      "reason": "Ortak kavram: kaynak"
+    },
+    {
+      "id": "apacik-radyo",
+      "title": "Apaçık Radyo",
+      "score": 0.99,
+      "reason": "Ortak kavram: amacı"
+    },
+    {
+      "id": "manga",
+      "title": "MaNga",
+      "score": 0.99,
+      "reason": "Ortak kavram: yayımladı"
+    },
+    {
+      "id": "bilim-yapayzekaderin-1956",
+      "title": "Yapay Zekâ: Dartmouth Konferansı",
+      "score": 0.99,
+      "reason": "Ortak kavram: yapay"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "yapay-genel-zeka",
+      "title": "Yapay genel zekâ",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "turkish-journal-of-mathematics",
+      "title": "Turkish Journal of Mathematics",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

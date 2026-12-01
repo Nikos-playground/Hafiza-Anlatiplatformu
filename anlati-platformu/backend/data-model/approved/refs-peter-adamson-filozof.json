@@ -1,0 +1,49 @@
+{
+  "record_id": "peter-adamson-filozof",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "aile-benzerligi",
+      "title": "Aile benzerliği",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "analitik-felsefe",
+      "title": "Analitik felsefe",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "antik-cag-felsefesi",
+      "title": "Antik Çağ felsefesi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "aristoteles",
+      "title": "Aristoteles",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "dilci-felsefe",
+      "title": "Dilci felsefe",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "diogenis-laertios",
+      "title": "Diogenis Laertios",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "dogruluk-felsefe",
+      "title": "Doğruluk (felsefe)",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

@@ -1,0 +1,57 @@
+{
+  "id": "mcondo",
+  "type": "E5_Event",
+  "title": "McOndo",
+  "time_span": {
+    "begin": "1960",
+    "end": "1996"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "edebiyat",
+  "core_sentence": "McOndo, Latin Amerika edebiyatı hareketidir.",
+  "detail_sentences": [
+    "McOndo, Latin Amerika edebiyatı hareketidir.",
+    "Harekete adını veren terim, McDonald's, Macintosh ve Gabriel García Márquez'in Yüzyıllık Yalnızlık (1967) adlı romanında geçen hayalî ülke Macondo'nun karışımından meydana gelmektedir.",
+    "Iowa Üniversitesi'nde düzenlenen uluslararası yazı atölyesine katılan Şilili yazar Alberto Fuguet, burada yazdığı bir öyküyü bir editöre gösterir ve \"gerçekliğin yeterli olmadığı, büyünün de yer almadığını\" yanıtıyla reddedilir.",
+    "Latin Amerika edebiyatı, Márquez'in büyülü gerçekliğinden ötürü Macondo edebiyatı olarak görülmeye başlandığından Fuguet ve Sergio Gómez, bu yargılara karşı saldırıya geçip Latin Amerika'nın imgesinin değiştirilmesi gerektiğini belirtirler ve Latin Amerika'yı McOndo olarak nitelerler ve \"McOndo Ülkesinin Sunuluşu\" başlığıyla bir manifesto yayımlarlar.",
+    "Mart 1996'da yayımlanan manifesto, kısa bir öykü antolojisi olarak Barselona'daki bir yayınevinden Fuguet'in önsözüyle piyasaya sürüldü.",
+    "Antolojide Latin Amerika ağırlıklı olmak üzere toplamda on ülkeden yirmi yedi yazar yer aldı.",
+    "Akım, estetikten sosyo-kültürel alana bir tepkisellik içermekte ve politik ve felsefi noktalara değinmektedir.",
+    "Yüksek sınıfa mensup ailelerin çocukları olan akımın yazarları, neoliberal dönemde yüksek sınıf kültürüyle yetişmişlerdir.",
+    "Arka plan 1960'lı yılların sonlarında Latin Amerika edebiyatında kurgusal yer adı olan Macondo ' dan Macondismo ve Macondo terimleri elde edildi ve bu terimler, büyülü gerçekçi edebiyat hareketini, bir anlatı modunu ve edebi bir türü simgelemektedir.",
+    "Zamanla, Macondo'daki kırsal kesimde yaşanan öykülerin popülaritesi, Latin Amerika şehrindeki şehir yaşamı hakkında yazmış olan Latin Amerikalı yazarları yaratıcı bir şekilde sınırlamaya başladı.",
+    "Uydurma terim 1990'ların sonlarında, Şili yazarları Alberto Fuguet ve Sergio Gómez kısa öykü antolojisi McOndo ' yu (1996) yayımladılar.",
+    "Kitabın adı, fast-food şirketi McDonald's ile Macondo ' nun birleşimiyle oluşmaktadır.",
+    "Fuguet'in uydurduğu terim McOndo, \"McDonald's [restoranları], Macintoshes ve condo'ların dünyası\"nı belirtmektedir.",
+    "Büyülü gerçekçi anlatım tekniği olmayan Latin Amerika deneyimi hakkında literatürü anlamada McOndo adlı kitap adı, McOndo edebiyat hareketinin adına dönüşmüştür.",
+    "Terimin etimolojik ve tipografik gelişimi şöyledir: \"McOndo\" dan McOndoya, oradan da McOndo'ya; kısa öyküden, kitap adına, oradan da edebiyat hareketine geçmiştir ve Macondonun kelime oyunu/cinası olarak McOndo'ya türemiştir.",
+    "Benzer şekilde telaffuz edilmesine rağmen, terimler ideolojik açıdan farklıdır çünkü McOndo edebiyatı, Macondismonun anlatı biçimine karşı koymaktadır.",
+    "Bundan dolayı \"McOndo\"nun \"McDonald's\" (küresel tüketici firması) ile fonik ve tipografik benzerlikleri, anlatım olarak ulusal ve toplumsal modernleşme seyrinde Latin Amerika halkları üzerine tüketimi özendirmenin toplumsal etkilerinin varoluşsal bağlamı olarak kentsel ve popüler kültürlerin toplamını ifade etmektedir ve belirtmektedir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/McOndo?oldid=36044489",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:07:50Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - McOndo](https://tr.wikipedia.org/wiki/McOndo?oldid=36044489) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "McOndo",
+    "oldid": 36044489,
+    "revision_timestamp": "2025-09-19T10:09:10Z",
+    "permalink": "https://tr.wikipedia.org/wiki/McOndo?oldid=36044489",
+    "redirected_from": "McOndo",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "McOndo",
+        "oldid": 36044489,
+        "permalink": "https://tr.wikipedia.org/wiki/McOndo?oldid=36044489"
+      }
+    ],
+    "record_id": "mcondo"
+  }
+}

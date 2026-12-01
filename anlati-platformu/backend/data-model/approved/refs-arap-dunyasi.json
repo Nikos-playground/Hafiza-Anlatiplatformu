@@ -1,0 +1,50 @@
+{
+  "record_id": "arap-dunyasi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "arap-2010",
+      "title": "Arap Baharı",
+      "score": 0.99,
+      "reason": "Ortak kavram: sonucunda"
+    },
+    {
+      "id": "antik-cag-felsefesi",
+      "title": "Antik Çağ felsefesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: batı"
+    },
+    {
+      "id": "arap-birligi",
+      "title": "Arap Birliği",
+      "score": 0.99,
+      "reason": "Ortak kavram: karşı"
+    },
+    {
+      "id": "turk-halk-edebiyati",
+      "title": "Türk halk edebiyatı",
+      "score": 0.99,
+      "reason": "Ortak kavram: arapça"
+    },
+    {
+      "id": "carlos-veiga",
+      "title": "Carlos Veiga",
+      "score": 0.99,
+      "reason": "Ortak kavram: bulunan"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "siilik",
+      "title": "Şiilik",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "tarih",
+      "title": "Tarih",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "yukari-mezopotamya-kralligi",
+  "type": "E5_Event",
+  "title": "Yukarı Mezopotamya Krallığı",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "Mezopotamya",
+  "discipline": "tarih",
+  "core_sentence": "Yukarı Mezopotamya Krallığı, MÖ 2. binyılın başlarında Mezopotamya'da, Amorilerin yükselişinin bir parçası olarak var olan eski bir Yakın Doğu krallığıydı.",
+  "detail_sentences": [
+    "Yukarı Mezopotamya Krallığı, MÖ 2. binyılın başlarında Mezopotamya'da, Amorilerin yükselişinin bir parçası olarak var olan eski bir Yakın Doğu krallığıydı.",
+    "Mari, Chagar Bazar, Tel Bia (Tuttul) ve Tel Şemşara'da bulunan metinlerden büyük ölçüde bilinmektedir.",
+    "Batıda Yamhad, doğuda ise Eşnunna devletleri ile çevriliydi.",
+    "En güçlü zamanında, Ur'un düşüşünden beri en geniş Mezopotamya topraklarını kontrol ediyordu.",
+    "Şamşi-Adad'ın ölümünden sonra yaşanan bir gerileme döneminden sonra, topraklarının büyük bir kısmı Mari, Yamhad ve Eşnunna tarafından ele geçirildi ve Ekallatum merkezli küçük bir devlet olarak kaldı.",
+    "Orta Asur'un daha sonraki hükümdarları, çok daha eski Yukarı Mezopotamya Krallığı'nı kendi hükümdarlıklarının tarihsel arka planının bir parçası haline getirmeye çalıştılar.",
+    "Aşurnasirpal döneminde yazıldığı düşünülen çok daha sonraki bir edebi eser olan Asur Kral Listesi, Yukarı Mezopotamya hükümdarlarından bahseder.",
+    "Yukarı Mezopotamya Krallığı, henüz yeri belirlenmemiş Ekallatum şehrinden doğdu.",
+    "Şehir büyük ölçüde ilk kral Amori I.",
+    "Şamşi-Adad tarafından inşa edildi ve krallığın ilk siyasi başkentiydi.",
+    "Daha sonra siyasi başkent Şubat-Enlil'e taşındı.",
+    "Geniş kapsamına rağmen, krallık, merkezi sulama, vergilendirme veya din gibi diğer birçok Mezopotamya krallığının birçok özelliğinden yoksundu.",
+    "Ayrıca, Amorlu, Hurri ve Akadca dillerinin hepsinin kullanıldığı bir devlet dili de yoktu.",
+    "Dagan, Assur, İstar ve Enlil dahil olmak üzere Mezopotamya tanrılarına tapıyorlardı.",
+    "Krallığın oluşumunun başlarında Asur kült merkezi fethedildi ve daha sonra Nurrugum, Mari ve diğerleriyle birlikte krallığın kült alanlarından biri haline geldi.",
+    "Şamşi-Adad, bir keresinde oğlu Yasmah-Adad'a yazdığı bir metinde Mari ve Asur'un \"tanrılarla dolu\" olduğundan şikayet etmişti."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Yukar%C4%B1_Mezopotamya_Krall%C4%B1%C4%9F%C4%B1?oldid=37958341",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:34:58Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Yukarı Mezopotamya Krallığı](https://tr.wikipedia.org/wiki/Yukar%C4%B1_Mezopotamya_Krall%C4%B1%C4%9F%C4%B1?oldid=37958341) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Yukarı Mezopotamya Krallığı",
+    "oldid": 37958341,
+    "revision_timestamp": "2026-09-14T14:38:03Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Yukar%C4%B1_Mezopotamya_Krall%C4%B1%C4%9F%C4%B1?oldid=37958341",
+    "redirected_from": "Yukarı Mezopotamya Krallığı",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Yukarı Mezopotamya Krallığı",
+        "oldid": 37958341,
+        "permalink": "https://tr.wikipedia.org/wiki/Yukar%C4%B1_Mezopotamya_Krall%C4%B1%C4%9F%C4%B1?oldid=37958341"
+      }
+    ],
+    "record_id": "yukari-mezopotamya-kralligi"
+  }
+}

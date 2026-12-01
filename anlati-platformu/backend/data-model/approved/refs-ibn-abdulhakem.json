@@ -1,0 +1,50 @@
+{
+  "record_id": "ibn-abdulhakem",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "endulus-711",
+      "title": "Endülüs'ün fethi",
+      "score": 0.99,
+      "reason": "Ortak kavram: genellikle"
+    },
+    {
+      "id": "ismaililik",
+      "title": "İsmailîlik",
+      "score": 0.99,
+      "reason": "Ortak kavram: the"
+    },
+    {
+      "id": "chicago-ekonomi-okulu",
+      "title": "Chicago ekonomi okulu",
+      "score": 0.99,
+      "reason": "Ortak kavram: bilinen"
+    },
+    {
+      "id": "sosyoloji-sosyolojisi",
+      "title": "Sosyoloji sosyolojisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: press"
+    },
+    {
+      "id": "eyyubiler",
+      "title": "Eyyûbîler",
+      "score": 0.99,
+      "reason": "Ortak kavram: müslüman"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "james-dewey-watson",
+      "title": "James Dewey Watson",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ibn-rusd",
+      "title": "İbn Rüşd",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

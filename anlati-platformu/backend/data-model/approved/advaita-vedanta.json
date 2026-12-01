@@ -1,0 +1,60 @@
+{
+  "id": "advaita-vedanta",
+  "type": "E5_Event",
+  "title": "Advaita Vedanta",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "felsefe",
+  "core_sentence": "Advaita Vedanta, Devanagari , Hint felsefesi dizgelerinden Vedanta'nın \"ikicisizlik\" öğretisinin Sanskritçe karşılığı.",
+  "detail_sentences": [
+    "Advaita Vedanta, Devanagari , Hint felsefesi dizgelerinden Vedanta'nın \"ikicisizlik\" öğretisinin Sanskritçe karşılığı.",
+    "Advaita öğretisine göre gerçek, \"Atman\" ile \"Brahman\"ın iki ayrı benliğinde bölünmüş değil, \"Atman\"ın \"Brahman\"la son safhada özdeşleşecek olan tek benliğindedir.",
+    "Vedanta Vedaların sonu anlamında Sanskritçe bir kelimedir ve Hindu dharshanalarından (felsefi okul) biridir.",
+    "Diğer vedanta okulları; Dvaita, Vishishtadvaita ve Bhedābhedadır.",
+    "Advaita kelimesi ise \"ikiliksiz\" demektir ve monist bir sistemdir.",
+    "Advaita kelimesi bu bağlamda Benlik (Atman) ile Evrensel İlke'nin (Brahman) özdeşliğini ifade eder.",
+    "Brahman üçlü tanrı sistemi Brahma, Vişni, Şiva'daki Brahma ile karıştırılmamalıdır.",
+    "Tüm Vedanta okullarının temel kutsal metinleri Upanişadlar, Bhagavad Gita ve Vedanta Sutraları diye de bilinen ve Upanişadlar ile Gita'daki öğretileri sistematik hale getiren Brahma Sutralarıdır.",
+    "Adi Şankara ve diğer Advatinlere göre Advaita Vedanta felsefesini izlemek isteyen kişi bir Guru'nun (ruhsal yolda öğretmen) rehberliği altına girmelidir.",
+    "Guru'nun taşıması gereken nitelikler ise Mundaka Upanişad 1.1.12'de geçmektedir: .Śrotriya — Vedik kutsal metinler ve sampradaya (dini gelenek) üzerine eğitim görmüş olmalı .Brahmaniṣṭha — Kendisi ve diğer her şeyde Brihman'ın birliğini idrak etmiş olmalı.",
+    "Talip Guru'suna hizmet etmeli ve ona tevazuyla yaklaşarak şüphelerini giderecek sorular yöneltmelidir.",
+    "Talip böylelikle doğum ve ölüm çarkından kurtuluşa (mokşa) erecektir.",
+    "Herhangi bir mumukṣu (mokshaya talip olan kişi) dört sampattiye (nitelikler), toplu olarak called (dörtlü nitelik) denilen özelliklere sahip olmalıdır: Nityānitya vastu viveka — Ebedi öz Brahman ile geçici varoluş (anitya) arasındaki farkı ayırt etme (viveka) kabiliyeti.",
+    "Ihāmutrārtha phala bhoga virāga — Bu dünyadaki haz veren nesnelere (artha phala bhoga) ve öte dünyada cennetteki haz veren şeylere (amutra) yönelik zühd (virāga). Śamādi ṣatka sampatti — altı katlı kontrol (śama) antahkaraṇa'nın kontrolü.",
+    "Mumukṣutva — Dünyanın doğasının ıstırap olduğuna kesin şekilde kanaat getirme ve kurtuluşa (mokşa) yönelik yoğun arzu.",
+    "Adi Shankara Tattva bodha (1.2)'de moksha veya kurtuluşun yalnızca yukarıdaki dört niteliği taşıyan kişilerce ulaşılabileceğini söylemektedir.",
+    "Advaita Vedanta'yı bir maneviyat üstadı ile çalışmak isteyen bir talip bu niteliklere sahip olmalıdır.",
+    "Mahavakya veya \"önemli cümleler\", Brahman ile Atman'ın birliğini ifade eder.",
+    "Vedalarda benzeri pek çok cümle bulunur fakat genellikle her vedadan bir cümle seçilmiştir.",
+    "Advaita Vedanta Kütüphanesi Adi Shankara'nın tüm eserleri Vedanta Sutraları Ramana Maharshi'nin kitapları Advaita - A Presentation for Beginners Shankara's arguments against Buddhism The Dangers of Pseudo-advaita"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Advaita_Vedanta?oldid=37959778",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T21:05:24Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Advaita Vedanta](https://tr.wikipedia.org/wiki/Advaita_Vedanta?oldid=37959778) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Advaita Vedanta",
+    "oldid": 37959778,
+    "revision_timestamp": "2026-09-14T19:26:06Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Advaita_Vedanta?oldid=37959778",
+    "redirected_from": "Advaita Vedanta",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Advaita Vedanta",
+        "oldid": 37959778,
+        "permalink": "https://tr.wikipedia.org/wiki/Advaita_Vedanta?oldid=37959778"
+      }
+    ],
+    "record_id": "advaita-vedanta"
+  }
+}

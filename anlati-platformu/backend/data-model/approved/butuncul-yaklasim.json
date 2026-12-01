@@ -1,0 +1,43 @@
+{
+  "id": "butuncul-yaklasim",
+  "type": "E5_Event",
+  "title": "Bütüncül yaklaşım",
+  "time_span": {
+    "begin": "2000",
+    "end": "2000"
+  },
+  "actors": [],
+  "place": "Dünya",
+  "discipline": "antropoloji",
+  "core_sentence": "Bütüncül yaklaşım , birbiri ile ilintili ve eklemlenmiş birimlerin bir arada değerlendirilmesi ile öznenin niteliğinin kavranabileceğini kabul eden yaklaşım biçimidir.",
+  "detail_sentences": [
+    "Bütüncül yaklaşım , birbiri ile ilintili ve eklemlenmiş birimlerin bir arada değerlendirilmesi ile öznenin niteliğinin kavranabileceğini kabul eden yaklaşım biçimidir.",
+    "Ekoloji ve sosyoloji disiplinleri ile oldukça iç içe olan bütüncü yaklaşım aynı zamanda sistem kuramı ile de tamamlanmaktadır.",
+    "Ekolojik anlayış bu noktada sentezci düşünme ve parçalar arası bütünlüğün sağlanması gibi hareket noktalarına kaynaklık etmektedir.",
+    "Bütüncü yaklaşımda görülen bir başka özellik ise disiplinler arası düşünme ve yatay bağlantılar kurabilmeye olanak tanımasıdır. Antropoloji, ekoloji, ekonomi, felsefe, sosyoloji, psikoloji (özellikle algısal boyut), din, dinsel antropoloji, nöroloji gibi disiplinlerde kullanılmaktadır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/B%C3%BCt%C3%BCnc%C3%BCl_yakla%C5%9F%C4%B1m?oldid=36768454",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Bütüncül yaklaşım](https://tr.wikipedia.org/wiki/B%C3%BCt%C3%BCnc%C3%BCl_yakla%C5%9F%C4%B1m?oldid=36768454) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Bütüncül yaklaşım",
+    "oldid": 36768454,
+    "revision_timestamp": "2026-02-05T18:49:19Z",
+    "permalink": "https://tr.wikipedia.org/wiki/B%C3%BCt%C3%BCnc%C3%BCl_yakla%C5%9F%C4%B1m?oldid=36768454",
+    "redirected_from": "Bütüncül yaklaşım",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Bütüncül yaklaşım",
+        "oldid": 36768454,
+        "permalink": "https://tr.wikipedia.org/wiki/B%C3%BCt%C3%BCnc%C3%BCl_yakla%C5%9F%C4%B1m?oldid=36768454"
+      }
+    ]
+  }
+}

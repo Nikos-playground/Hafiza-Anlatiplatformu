@@ -1,0 +1,53 @@
+{
+  "id": "kral-in-ulagi",
+  "type": "E5_Event",
+  "title": "Kral'ın Ulağı",
+  "time_span": {
+    "begin": "1485",
+    "end": "2013"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "sosyoloji",
+  "core_sentence": "Kral'ın Ulakları () Britanya Dışişleri ve Uluslar Topluluğu tarafından çalıştırılan ulaklar/habercilerdir.",
+  "detail_sentences": [
+    "Kral'ın Ulakları () Britanya Dışişleri ve Uluslar Topluluğu tarafından çalıştırılan ulaklar/habercilerdir.",
+    "Gizli ve önemli belgeleri Büyük Britanya elçiliklerine ve konsolosluklarına taşımakla görevlidirler.",
+    "Birçok Kral'ın Ulağı emekli askerdir.",
+    "Ulaklar genellikle ticari sınıfta, tarifeli havayollarıyla sivil giyimli, resmi bavulu kendilerinden ayırmayarak (hatta bileklerine zincirlenmiş şekilde) seyahat ederler.",
+    "Diplomatik bavulun güvenliği Viyana Konvansiyonu'yla garanti altına alınmıştır ve durumun gizliliğine istinaden diplomatik bavul sıradan havayolu denetimine tabi tutulmaz, açılamaz, x-ışınları ile taranamaz, tartılamaz, gümrük veya havayolu güvenlik görevlileri tarafından irdelenemez.",
+    "Kral'ın Ulakları ve kendi kişisel bavulları özel kurallara tabi değildir, pasaport ile korunan diplomatik bavul haricinde kişisel bavulları sıradan güvenlik denetimlerine tabidir.",
+    "Kaydedilen ilk Kral Ulağı John Norman'dır, 1485 yılında III.",
+    "Richard tarafından, kendi monarşisi adına gizli belgeleri elden ulaştırması için atanmıştır.",
+    "Ulakların sayısı tam olarak belirli değildir; 1995'teki bir meclis sorusunun cevabı sayılarının 27 olduğunu belirtmiştir.",
+    "Çağdaş iletişim Kral Ulaklarının önemini yitirmesine yol açmıştır, fakat hala özgün dosyaların güvenli bir el tarafından ülkeler arasında taşınması gerekmektedir, işlevleri hala değerlidir.",
+    "Dışişleri ve Uluslar Topluluğu internet sitesindeki tarihsiz bir sayfaya göre (2005 veya sonrası) sayıları 15'tir.",
+    "Dışişleri ve Uluslar Topluluğu'na yapılan Bilgi Edinme Özgürlüğü isteğine göre 7 Şubat 2013 itibarıyla sayıları 15'tir.",
+    "13'ü tam zamanlı, 2'si yarı zamanlı çalıştırılmaktadır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Kral%27%C4%B1n_Ula%C4%9F%C4%B1?oldid=33992525",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:59:10Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Kral'ın Ulağı](https://tr.wikipedia.org/wiki/Kral%27%C4%B1n_Ula%C4%9F%C4%B1?oldid=33992525) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Kral'ın Ulağı",
+    "oldid": 33992525,
+    "revision_timestamp": "2024-10-12T21:41:00Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Kral%27%C4%B1n_Ula%C4%9F%C4%B1?oldid=33992525",
+    "redirected_from": "Kral'ın Ulağı",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Kral'ın Ulağı",
+        "oldid": 33992525,
+        "permalink": "https://tr.wikipedia.org/wiki/Kral%27%C4%B1n_Ula%C4%9F%C4%B1?oldid=33992525"
+      }
+    ],
+    "record_id": "kral-in-ulagi"
+  }
+}

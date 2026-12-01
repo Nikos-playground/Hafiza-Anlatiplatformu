@@ -1,0 +1,52 @@
+{
+  "id": "deniz-seytani",
+  "type": "E5_Event",
+  "title": "Deniz şeytanı",
+  "time_span": {
+    "begin": "1350",
+    "end": "1350"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "mantik",
+  "core_sentence": "Deniz şeytanı veya manta vatozu (Manta birostris), kanatlarının (pektoral yüzgeç ya da göğüs yüzgeci) 6,7 metreye ve ağırlığının da 1350 kilograma kadar ulaşabilir.",
+  "detail_sentences": [
+    "Deniz şeytanı veya manta vatozu (Manta birostris), kanatlarının (pektoral yüzgeç ya da göğüs yüzgeci) 6,7 metreye ve ağırlığının da 1350 kilograma kadar ulaşabilir.",
+    "Yüzgeçlerini daha hızlı yüzmek için kanat şeklinde kullanır.",
+    "Deniz şeytanları tropikal sularda özellikle mercan resifleri çevresinde yaşar.",
+    "Deniz suyunu yayvan ağzı sayesinde süzerek içindeki küçük canlılara ulaşır.",
+    "Plankton küçük balıklar ve larvalarla beslenir.",
+    "Kesin olmamakla birlikte ortalama 25 yıl yaşadıkları tahmin edilmektedir.",
+    "Yaşadıkları süre boyunca en fazla 12 yavru bırakırlar.",
+    "Saldırgan değillerdir, beyinleri vücutlarına göre büyük olduğundan meraklı davranışlar sergilerler.",
+    "Ancak dokunulduğunda, derileri üzerindeki mukus zarar göreceğinden, derilerinde lezyonlar oluşabilir.",
+    "En büyük düşmanı köpek balıkları ve orkalardır.",
+    "Son derece sakin, suda sanki uçuyormuş gibi yüzen hayvanlardır.",
+    "Deniz kirliliğinden dolayı deniz şeytanının nesli tükenmektedir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Deniz_%C5%9Feytan%C4%B1?oldid=38277197",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:15:30Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Deniz şeytanı](https://tr.wikipedia.org/wiki/Deniz_%C5%9Feytan%C4%B1?oldid=38277197) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Deniz şeytanı",
+    "oldid": 38277197,
+    "revision_timestamp": "2026-10-16T11:11:27Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Deniz_%C5%9Feytan%C4%B1?oldid=38277197",
+    "redirected_from": "Deniz şeytanı",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Deniz şeytanı",
+        "oldid": 38277197,
+        "permalink": "https://tr.wikipedia.org/wiki/Deniz_%C5%9Feytan%C4%B1?oldid=38277197"
+      }
+    ],
+    "record_id": "deniz-seytani"
+  }
+}

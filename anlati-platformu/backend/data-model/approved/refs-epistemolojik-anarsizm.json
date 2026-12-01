@@ -1,0 +1,49 @@
+{
+  "record_id": "epistemolojik-anarsizm",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "aeronomi",
+      "title": "Aeronomi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "astronot",
+      "title": "Astronot",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bilim-felsefesi",
+      "title": "Bilim felsefesi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bilimsel-teori",
+      "title": "Bilimsel teori",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "dyson-kuresi",
+      "title": "Dyson küresi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "fizik-yasasi",
+      "title": "Fizik yasası",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ongoru-gucu",
+      "title": "Öngörü gücü",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

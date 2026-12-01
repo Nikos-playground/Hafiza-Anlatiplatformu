@@ -1,0 +1,49 @@
+{
+  "record_id": "jeofizik-tarihi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "danezalar",
+      "title": "Danezalar",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "denesulineler",
+      "title": "Denesulineler",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "didero-etkisi",
+      "title": "Didero Etkisi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "felix-bryk",
+      "title": "Felix Bryk",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "giambattista-vico",
+      "title": "Giambattista Vico",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "insan-dogasi-uzerine-bir-inceleme",
+      "title": "İnsan Doğası Üzerine Bir İnceleme",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "nihilizm",
+      "title": "Nihilizm",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

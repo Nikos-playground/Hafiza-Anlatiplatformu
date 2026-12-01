@@ -1,0 +1,62 @@
+{
+  "id": "beseri-cografya",
+  "type": "E5_Event",
+  "title": "Beşeri coğrafya",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "bilim",
+  "core_sentence": "Beşeri coğrafya (insan coğrafyası), coğrafi çevrenin insan yaşamına etkisi ve insanın mekânda yaptığı değişiklikleri inceleyen bir coğrafya anabilim dalıdır.",
+  "detail_sentences": [
+    "Beşeri coğrafya (insan coğrafyası), coğrafi çevrenin insan yaşamına etkisi ve insanın mekânda yaptığı değişiklikleri inceleyen bir coğrafya anabilim dalıdır.",
+    "Beşeri coğrafya, yeryüzünde insanın değiştirdiği ve hâlen değiştirmekte olduğu görünümünü analiz eder.",
+    "Beşeri coğrafya bireyle ilgilenmez, insan denildiğinde, insan topluluğu anlaşılır.",
+    "İnsan ve insan faaliyetlerini konuları incelenir.",
+    "Beşeri coğrafya; insanı, özelliklerini ve faaliyetlerini çevresiyle bağlantılı şekilde, gerçekleştirdiği mekânsal örgütlenmeleri inceler.",
+    "Bu bilim dalı sadece beşeri coğrafya olarak isimlendirilse de ekonomik coğrafyayı da kapsar.",
+    "Çünkü ekonomik etkinliklerde sonuçta insan faaliyetidir.",
+    "Bu nedenle uzun zamandır Beşeri ve Ekonomik coğrafya olarak adlandırılır.",
+    "Nüfus coğrafyası: Doğal çevre ile nüfus arasındaki ilgiyi araştırır.",
+    "Kıta ülke, bölge, bölüm ve yöre ölçeğinde nüfusun dağılışı ile dağılışı etkileyen doğal ve beşeri faktörleri araştırır.",
+    "Yerleşme coğrafyası: Yerleşme coğrafyası, yerleşmelerin oluşumu, gelişimi, kökenleri, geçirdiği değişimleri, fonksiyonlarını ve dağılışlarını inceler.",
+    "Yerleşim coğrafyası, mesken ve yerleşim birimlerinin doğal ve beşeri çevre ile ilgisini araştırır.",
+    "Sağlık coğrafyası: Sağlık coğrafyası, mekândan kaynaklanan tüm sağlık problemleri toplum, yer ve zaman yönleriyle inceleyen ve nedenlerini araştıran, hastalıkların önlenmesinde çözüm yöntemleri sunar.",
+    "Tarihî coğrafya: Modern coğrafya ilke ve yöntemlerini kullanarak bir sahayı geçmiş bir zaman diliminde araştıran coğrafya bilim koluna denir.",
+    "Siyasi coğrafya: Siyasi coğrafya, siyasi otorite ve organizasyonlar tarafından alınan kararlar üzerinde coğrafi etmenlerin etkisini, siyasi kararların uygulanmasının coğrafi çevreye etkisi ve bunun sonucunda oluşan coğrafi olayları inceleyen bilim dalıdır.",
+    "Tarım coğrafyası: Ekim-dikim, hayvancılık, ormancılık balıkçılık gibi üretim faaliyetlerini ve mekâna dağılışını inceler.",
+    "Turizm coğrafyası:Turizm coğrafyası, turizmin mekâna yayılışı, mekâna etkileri, oluşan turistik alanın tespiti ve sınıflandırılması, arazinin kapasitesinin tespiti ile ilgilenen bilim dalıdır.",
+    "Ulaşım coğrafyası: Ulaşımın gelişimi, türleri, etkilendiği doğal ve beşeri faktörler ile ulaşımın mekân ve insan faaliyetlerine etkilerini inceler.",
+    "Ticaret coğrafyası: Tarım, sanayi ve hizmet faaliyet kollarının ürettiği ürünlerin el değiştirmesinden doğan ticareti inceler.",
+    "Ticaretin ülke ve dünyada dağılışı, toplumlara ve mekâna etkisi inceleme konusudur.",
+    "Madencilik: Ekonomik değeri olan madenlerin dağılışı, işlenişi ve ticaretiyle ilgilenir.",
+    "Enerji kaynakları: Enerji kaynaklarının dağılışını, olası miktarlarını, enerji problemlerini, çevreyle ilgili sorunlarını inceler."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Be%C5%9Feri_co%C4%9Frafya?oldid=38206676",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:44:34Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Beşeri coğrafya](https://tr.wikipedia.org/wiki/Be%C5%9Feri_co%C4%9Frafya?oldid=38206676) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Beşeri coğrafya",
+    "oldid": 38206676,
+    "revision_timestamp": "2026-10-07T19:22:10Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Be%C5%9Feri_co%C4%9Frafya?oldid=38206676",
+    "redirected_from": "Beşeri coğrafya",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Beşeri coğrafya",
+        "oldid": 38206676,
+        "permalink": "https://tr.wikipedia.org/wiki/Be%C5%9Feri_co%C4%9Frafya?oldid=38206676"
+      }
+    ],
+    "record_id": "beseri-cografya"
+  }
+}

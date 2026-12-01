@@ -1,0 +1,50 @@
+{
+  "record_id": "timur-imparatorlugu",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "mogollar-in-harezmsahlar-i-istilasi",
+      "title": "Moğollar'ın Harezmşahlar'ı istilası",
+      "score": 0.99,
+      "reason": "Ortak kavram: yılları"
+    },
+    {
+      "id": "hacims-seferleri-1095",
+      "title": "Haçlı Seferleri'nin ilanı",
+      "score": 0.99,
+      "reason": "Ortak kavram: yılları"
+    },
+    {
+      "id": "delhi-sultanligi",
+      "title": "Delhi Sultanlığı",
+      "score": 0.99,
+      "reason": "Ortak kavram: yılları"
+    },
+    {
+      "id": "eyyubiler",
+      "title": "Eyyûbîler",
+      "score": 0.99,
+      "reason": "Ortak kavram: devleti"
+    },
+    {
+      "id": "semerkant",
+      "title": "Semerkant",
+      "score": 0.99,
+      "reason": "Ortak kavram: altın"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "mogol-1206",
+      "title": "Moğol İmparatorluğu'nun kuruluşu",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "iran-tarihi",
+      "title": "İran tarihi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

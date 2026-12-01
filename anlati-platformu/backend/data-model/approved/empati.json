@@ -1,0 +1,59 @@
+{
+  "id": "empati",
+  "type": "E5_Event",
+  "title": "Empati",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "antropoloji",
+  "core_sentence": "Empati, eşduyum ya da duygudaşlık, bir başkasının duygularını, içinde bulunduğu durum ya da davranışlarındaki motivasyonu anlamak ve içselleştirmek demektir.",
+  "detail_sentences": [
+    "Empati, eşduyum ya da duygudaşlık, bir başkasının duygularını, içinde bulunduğu durum ya da davranışlarındaki motivasyonu anlamak ve içselleştirmek demektir.",
+    "Kendi duygularını başka nesnelere yansıtmak anlamında da kullanılır.",
+    "Bebekler üzerinde yapılan incelemelere göre, doğuştan empati yeteneğimiz yüksek olmakla birlikte, uygun şartlarda hızla kaybedilebilen bir yetenektir.",
+    "Empati yeteneğini sonradan kazanabilmenin yolu: açık uçlu sorular sormak, yavaş hareket etmek ve yorumda bulunmak, hızlı yargılara varmaktan kaçınmak, kendi davranış ve düşüncelerimizi anlamaya çalışmak, geçmişten ders almak, olayları akışına bırakmak, kendimiz ve karşımızdakilerin davranışları için belirli sınırlar oluşturmaktır.",
+    "Olumlu amaçlar için kullanıldığında iş birliği, üretkenlik, refah ve mutluluğu arttıran bu yetenek, kötü amaçlar için kullanıldığında manipülasyonculuk şeklini alır.",
+    "Empati, bir insanın, kendisini karşısındaki insanın yerine koyarak, onun duygularını ve düşüncelerini doğru olarak anlamasıdır.",
+    "Empati sayesinde insan ilişkileri gelişir.",
+    "İnsanlar arasındaki kavgalar azalır ve zamanla yok olur.",
+    "Aile içi empati ise aile bireylerinin karşısındaki insanı kendi yerine koymasıdır.",
+    "Bu sayede bireyler karşısındakinin ne tepki vereceğini bilir ve ona göre davranır.",
+    "Empatinin tam olarak gerçekleşmesinin üç kuralı vardır; Bir insanın kendisini karşısındaki kişinin yerine koyarak, olaylara onun bakış açısıyla bakması, Karşısındakinin duygu ve düşüncelerini doğru olarak anlaması ve hissetmesi, O kişiyi anladığını ona ifade etmesi.",
+    "Empati, birbirlerine manevi bakımdan sıkıca bağlı iki canlı arasında, duygu ve ruhsal hallerin aktarılması fenomenine ve bu psişik irtibata parapsikolojide verilen addır.",
+    "Kimilerince telepatik bir irtibat biçimi sayılmaktaysa da telepatiden farkı, tanımından da anlaşılacağı gibi, empatide düşünce ve imaj aktarımının olmamasıdır.",
+    "Örneğin aralarında empati bulunan iki kişiden biri bir bedensel rahatsızlığından acı çektiğinde diğerinin de bedeninin aynı bölgesinde acı duyduğu görülmüştür.",
+    "Gözlem ve deneyler empati halinin anne ile çocuklar arasında ve ikizler arasında daha sık gerçekleştiğini göstermiştir.",
+    "Hayvanlar üzerinde yapılan deneyler, empati halinin özellikle ebeveyn ile yavrular arasında gerçekleştiğini göstermektedir.",
+    "Örneğin bir deneyde, yavrularından kilometrelerce uzağa götürülen bir anne tavşanın, yavruları öldürüldüğünde acı acı bağırdığı görülmüştür.",
+    "Terim, Latince'deki \"iç, içine, içinde\" anlamına gelen \"em\" ön eki ile Grekçe'deki \"duygu, acı, ıstırap, algılama\" anlamına gelen \"patheia\" sözcüğünden türetilmiştir.",
+    "TDK The Power of Empathy Emotional İntelligence A World Apart, definitions Encyclopedia of Mystical and Paranormal Experience, Rosemary Ellen Guiley (Parapsikolojide empati bölümü için)"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Empati?oldid=38594003",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:36:07Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Empati](https://tr.wikipedia.org/wiki/Empati?oldid=38594003) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Empati",
+    "oldid": 38594003,
+    "revision_timestamp": "2026-11-14T08:56:57Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Empati?oldid=38594003",
+    "redirected_from": "Empati",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Empati",
+        "oldid": 38594003,
+        "permalink": "https://tr.wikipedia.org/wiki/Empati?oldid=38594003"
+      }
+    ],
+    "record_id": "empati"
+  }
+}

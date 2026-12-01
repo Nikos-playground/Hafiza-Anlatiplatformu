@@ -1,0 +1,50 @@
+{
+  "record_id": "malzeme-bilimi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "bilgisayar-bilimi",
+      "title": "Bilgisayar bilimi",
+      "score": 0.99,
+      "reason": "Ortak kavram: bilimi"
+    },
+    {
+      "id": "mimari-teknoloji",
+      "title": "Mimari teknoloji",
+      "score": 0.99,
+      "reason": "Ortak kavram: farklı"
+    },
+    {
+      "id": "izmir-yuksek-teknoloji-enstitusu",
+      "title": "İzmir Yüksek Teknoloji Enstitüsü",
+      "score": 0.99,
+      "reason": "Ortak kavram: araştırma"
+    },
+    {
+      "id": "tubitak-bilim-odulu",
+      "title": "TÜBİTAK Bilim Ödülü",
+      "score": 0.99,
+      "reason": "Ortak kavram: altında"
+    },
+    {
+      "id": "oyun-teorisi",
+      "title": "Oyun teorisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: biçimde"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "arkeoloji",
+      "title": "Arkeoloji",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "siir",
+      "title": "Şiir",
+      "score": 0.96,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

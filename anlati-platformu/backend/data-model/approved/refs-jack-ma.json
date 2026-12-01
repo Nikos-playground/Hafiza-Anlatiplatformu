@@ -1,0 +1,49 @@
+{
+  "record_id": "jack-ma",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "aritmetik-mantik-birimi",
+      "title": "Aritmetik mantık birimi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "autodesk-maya",
+      "title": "Autodesk Maya",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bulanik-mantik",
+      "title": "Bulanık mantık",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "cumle-mantik",
+      "title": "Cümle (mantık)",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "diyalektik-mantik",
+      "title": "Diyalektik mantık",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "efektif-alan-teorisi",
+      "title": "Efektif alan teorisi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "elek-teorisi",
+      "title": "Elek teorisi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

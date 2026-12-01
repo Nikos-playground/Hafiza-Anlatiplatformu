@@ -1,0 +1,50 @@
+{
+  "record_id": "eksik-siir",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "arkadas-z-ozger-siir-odulu",
+      "title": "Arkadaş Z. Özger Şiir Ödülü",
+      "score": 0.99,
+      "reason": "Ortak kavram: kitap"
+    },
+    {
+      "id": "bin-dokuz-yuz-seksen-dort",
+      "title": "Bin Dokuz Yüz Seksen Dört",
+      "score": 0.97,
+      "reason": "Ortak kavram: kitap"
+    },
+    {
+      "id": "cumhuriyet-bilim-ve-teknoloji",
+      "title": "Cumhuriyet Bilim ve Teknoloji",
+      "score": 0.92,
+      "reason": "Ortak kavram: cumhuriyet"
+    },
+    {
+      "id": "han-duvarlari-siir",
+      "title": "Han Duvarları (şiir)",
+      "score": 0.83,
+      "reason": "Ortak kavram: ocak"
+    },
+    {
+      "id": "kuzgun-siir",
+      "title": "Kuzgun (şiir)",
+      "score": 0.83,
+      "reason": "Ortak kavram: ocak"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "herkese-bilim-teknoloji-dergi",
+      "title": "Herkese Bilim Teknoloji (dergi)",
+      "score": 0.8,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "tarih-vakfi",
+      "title": "Tarih Vakfı",
+      "score": 0.76,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

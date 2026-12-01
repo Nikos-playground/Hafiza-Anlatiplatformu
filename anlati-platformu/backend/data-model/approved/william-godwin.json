@@ -1,0 +1,65 @@
+{
+  "id": "william-godwin",
+  "type": "E5_Event",
+  "title": "William Godwin",
+  "time_span": {
+    "begin": "1756",
+    "end": "1979"
+  },
+  "actors": [],
+  "place": "Londra",
+  "discipline": "edebiyat",
+  "core_sentence": "William Godwin (3 Mart 1756 - 7 Nisan 1836) İngiliz gazeteci, politik filozof ve yazardır.",
+  "detail_sentences": [
+    "William Godwin (3 Mart 1756 - 7 Nisan 1836) İngiliz gazeteci, politik filozof ve yazardır.",
+    "Faydacılığın ilk taraftarlarından ve felsefi anarşizmin ilk modern destekçilerinden biri olarak kabul edilir.",
+    "Godwin en çok bir yıl arayla yazdığı iki kitabıyla ünlüdür: Politik kuramlara bir saldırı olan Politik Adalet Üzerine Bir İnceleme ve aristokratik ayrıcalıklara karşı çıkan Oldukları Gibi Şeyler ya da Caleb Williams'ın Maceraları.",
+    "Bu iki kitabının başarısı üzerine Godwin 1790'lerde Londra'daki radikal çevrelerde önemli biri hâline geldi.",
+    "Daha sonraki yıllarda Godwin İngiliz radikalizmine karşı ortaya çıkan muhafazakâr tepkilerin hedefi hâline geldi.",
+    "Bu tepkiler kısmen öncü feminist yazar Mary Wollstonecraft ile olan evliliğinden (1979) ve onun ölümünden sonra yazdığı dürüst biyografisinden kaynaklanıyordu.",
+    "Çocukları Mary Goldman (sonraları Mary Shelley) Frankenstein’ı yazdı ve şair Percy Bysshe Shelley ile evlendi.",
+    "Godwin hayatı boyunca çeşitli türde romanlar; tarih ve demografi üzerine kitaplar yazdı.",
+    "Mary Jane Clairmont ile yaptığı ikinci evliliğinden itibaren Shakespeare’den Hikâyeler ile birlikte yayımladığı çocuklar için İncil'e ve klasik tarihe giriş kitapları yazdı.",
+    "Godwin’in İngiliz edebiyatına ve edebiyat kültürüne de önemli etkileri oldu.",
+    "William Godwin Wisbech, Cambridgeshire, Büyük Britanya Krallığı'nda dünyaya geldi.",
+    "Sıkı Kalvinist olan babası ayrıca yerleşmiş kurallara baş kaldıran bir protestan rahibiydi.",
+    "Kalvinci yetiştirme tarzıyla büyüyen Oğul Godwin de vaiz olmaya hazırlanıyordu.",
+    "1778'den başlayarak Ware, Stowmarket ve Beaconsfield bölgelerinde 1782'ye kadar rahip olarak görev yaptı.",
+    "Bu sırada Jean-Jacques Rousseau, Gabriel Bonnet de Mably gibi Fransız filozofları ile tanıştı.1787'de tam anlamıyla ateist felsefeyi benimsedi ve hayatının son yirmi yılında siyasi gazetecilik yaptı.",
+    "Fransız Devriminden esinlenerek \"Siyasi Adalet Üzerine Bir İnceleme\" ( An Inquiry Concercing Political Justice-1793 ) adlı eserini yazdı.",
+    "Bu yapıtında geliştirdiği düşüncelere Anarşizm adını vermese de, Anarşizmin siyasal ve ekonomik kavramlarını ilk kez formüle eden Godwin olmuştur.",
+    "Godwin bu eserinde; \"yasaların atalarımıza ait bilgeliğin ürünleri olmadığını ancak; tutkularının, korkaklıklarının ve kıskançlıklarının ve hırslarının ürünleri olduğunu\" söyledi.",
+    "Diğer pek çok önerisinin yanı sıra Devletin de ortadan kaldırılmasını dile getirdi.",
+    "Mülkiyet hakkındaki görüşleriyle birlikte bütün bu fikirlerin vardığı nokta Komünizm'di.",
+    "Ancak Godwin'in bu düşüncelerini sürdürme cesareti yoktu.",
+    "1796'da Political Justice'nin ikinci baskısında mülkiyet hakkındaki bölümü tamamen yeniden yazmış ve komünist görüşlerini yumuşatmıştır.",
+    "1794'te \"Caleb Williams\" adlı romanı yazdı.",
+    "Her iki eser de ona büyük bir ün kazandırdı.",
+    "Ancak Fransız Devrimine karşı gösterilen reaksiyonların artması nedeniyle, birçok roman, tarihi yazılar, oyunlar, makaleler ve çocuk kitapları yazmasına rağmen eski şöhretine kavuşamadı ve 1836 yılında öldü."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/William_Godwin?oldid=38624845",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:35:13Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - William Godwin](https://tr.wikipedia.org/wiki/William_Godwin?oldid=38624845) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "William Godwin",
+    "oldid": 38624845,
+    "revision_timestamp": "2026-11-18T19:31:01Z",
+    "permalink": "https://tr.wikipedia.org/wiki/William_Godwin?oldid=38624845",
+    "redirected_from": "William Godwin",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "William Godwin",
+        "oldid": 38624845,
+        "permalink": "https://tr.wikipedia.org/wiki/William_Godwin?oldid=38624845"
+      }
+    ],
+    "record_id": "william-godwin"
+  }
+}

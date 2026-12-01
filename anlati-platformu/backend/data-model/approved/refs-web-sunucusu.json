@@ -1,0 +1,50 @@
+{
+  "record_id": "web-sunucusu",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "mikroislemci",
+      "title": "Mikroişlemci",
+      "score": 0.99,
+      "reason": "Ortak kavram: geliştirilen"
+    },
+    {
+      "id": "manga",
+      "title": "MaNga",
+      "score": 0.99,
+      "reason": "Ortak kavram: özel"
+    },
+    {
+      "id": "bin-dokuz-yuz-seksen-dort",
+      "title": "Bin Dokuz Yüz Seksen Dört",
+      "score": 0.99,
+      "reason": "Ortak kavram: temel"
+    },
+    {
+      "id": "openai",
+      "title": "OpenAI",
+      "score": 0.99,
+      "reason": "Ortak kavram: kaynak"
+    },
+    {
+      "id": "tim-berners-lee",
+      "title": "Tim Berners-Lee",
+      "score": 0.99,
+      "reason": "Ortak kavram: avrupa"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "kriz-2008",
+      "title": "2008 Küresel Finans Krizi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "yenibutuncu-siir",
+      "title": "Yenibütüncü Şiir",
+      "score": 0.92,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

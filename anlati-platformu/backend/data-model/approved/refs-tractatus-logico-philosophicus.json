@@ -1,0 +1,50 @@
+{
+  "record_id": "tractatus-logico-philosophicus",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "aile-benzerligi",
+      "title": "Aile benzerliği",
+      "score": 0.99,
+      "reason": "Ortak kavram: arasındaki"
+    },
+    {
+      "id": "felsefi-sorusturmalar",
+      "title": "Felsefi Soruşturmalar",
+      "score": 0.99,
+      "reason": "Ortak kavram: dil"
+    },
+    {
+      "id": "francis-crick",
+      "title": "Francis Crick",
+      "score": 0.99,
+      "reason": "Ortak kavram: cambridge"
+    },
+    {
+      "id": "wittgenstein-1921",
+      "title": "Wittgenstein: Tractatus",
+      "score": 0.99,
+      "reason": "Ortak kavram: wittgenstein"
+    },
+    {
+      "id": "muzaffer-senyurek",
+      "title": "Muzaffer Şenyürek",
+      "score": 0.99,
+      "reason": "Ortak kavram: dil"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "bicimsel-mantik",
+      "title": "Biçimsel mantık",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "formal-bilim",
+      "title": "Formal bilim",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "record_id": "jacques-charles",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "antoine-laurent-de-jussieu",
+      "title": "Antoine Laurent de Jussieu",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "claude-chappe",
+      "title": "Claude Chappe",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "henri-de-saint-simon",
+      "title": "Henri de Saint Simon",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

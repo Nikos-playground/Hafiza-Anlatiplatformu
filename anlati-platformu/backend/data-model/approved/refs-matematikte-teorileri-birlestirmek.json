@@ -1,0 +1,50 @@
+{
+  "record_id": "matematikte-teorileri-birlestirmek",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "nwchem",
+      "title": "NWChem",
+      "score": 0.99,
+      "reason": "Ortak kavram: içinde"
+    },
+    {
+      "id": "wac-aw-sierpi-ski",
+      "title": "Wacław Sierpiński",
+      "score": 0.99,
+      "reason": "Ortak kavram: hipotezi"
+    },
+    {
+      "id": "dilci-felsefe",
+      "title": "Dilci felsefe",
+      "score": 0.82,
+      "reason": "Ortak kavram: içinde"
+    },
+    {
+      "id": "kume",
+      "title": "Küme",
+      "score": 0.75,
+      "reason": "Ortak kavram: içinde"
+    },
+    {
+      "id": "teknoloji-tarihi",
+      "title": "Teknoloji tarihi",
+      "score": 0.74,
+      "reason": "Ortak kavram: anlamına"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "sapma-sosyoloji",
+      "title": "Sapma (sosyoloji)",
+      "score": 0.73,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "sosyolojinin-dallari",
+      "title": "Sosyolojinin dalları",
+      "score": 0.73,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "record_id": "insanin-evrimi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "ataerkillik",
+      "title": "Ataerkillik",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "toplumsal-sinif",
+      "title": "Toplumsal sınıf",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

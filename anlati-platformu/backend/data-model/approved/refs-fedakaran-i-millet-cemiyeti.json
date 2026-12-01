@@ -1,0 +1,50 @@
+{
+  "record_id": "fedakaran-i-millet-cemiyeti",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "ikinci-mesrutiyet",
+      "title": "İkinci Meşrutiyet",
+      "score": 0.99,
+      "reason": "Ortak kavram: mparatorluğu"
+    },
+    {
+      "id": "turkiye-siyasi-tarihi",
+      "title": "Türkiye siyasi tarihi",
+      "score": 0.99,
+      "reason": "Ortak kavram: siyasi"
+    },
+    {
+      "id": "turkiye-cumhurbaskani",
+      "title": "Türkiye cumhurbaşkanı",
+      "score": 0.99,
+      "reason": "Ortak kavram: manevi"
+    },
+    {
+      "id": "mesrutiyet-1876",
+      "title": "I. Meşrutiyet",
+      "score": 0.99,
+      "reason": "Ortak kavram: nda"
+    },
+    {
+      "id": "turkiye-de-medya",
+      "title": "Türkiye'de medya",
+      "score": 0.99,
+      "reason": "Ortak kavram: döneminde"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "turkiye-de-anayasal-surec",
+      "title": "Türkiye'de anayasal süreç",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "turkiye-buyuk-millet-meclisi",
+      "title": "Türkiye Büyük Millet Meclisi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

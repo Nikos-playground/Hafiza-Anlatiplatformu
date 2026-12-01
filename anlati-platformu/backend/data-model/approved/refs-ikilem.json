@@ -1,0 +1,43 @@
+{
+  "record_id": "ikilem",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "gettier-problemi",
+      "title": "Gettier Problemi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "godel-in-eksiklik-teoremi",
+      "title": "Gödel'in eksiklik teoremi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "saklayacak-bir-sey-yok",
+      "title": "Saklayacak bir şey yok",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "sistem-f",
+      "title": "Sistem F",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "whataboutism",
+      "title": "Whataboutism",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "yanlislanabilirlik",
+      "title": "Yanlışlanabilirlik",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

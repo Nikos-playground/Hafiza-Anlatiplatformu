@@ -1,0 +1,57 @@
+{
+  "id": "tarihsel-sosyoloji",
+  "type": "E5_Event",
+  "title": "Tarihsel sosyoloji",
+  "time_span": {
+    "begin": "2000",
+    "end": "2000"
+  },
+  "actors": [],
+  "place": "Dünya",
+  "discipline": "sosyoloji",
+  "core_sentence": "Tarih ile sosyoloji arasındaki ilişkiyi Mills, şöyle ifade eder: \"Her sosyal bilim ya da daha iyisi, ciddî denilebilecek her toplumsal çalışma dalının düşüncelerinde tarihsel bir bakışa dayanması ve tarihsel materyallerden tüm olarak yararlanması gerektiğidir.",
+  "detail_sentences": [
+    "Tarih ile sosyoloji arasındaki ilişkiyi Mills, şöyle ifade eder: \"Her sosyal bilim ya da daha iyisi, ciddî denilebilecek her toplumsal çalışma dalının düşüncelerinde tarihsel bir bakışa dayanması ve tarihsel materyallerden tüm olarak yararlanması gerektiğidir.",
+    "Bu da her sosyo-kültürel olayın bir tarihsel nitelik taşıması gerektiğini ve tarih ile sosyoloji arasında sıkı sıkı bir bağ olduğunu bize göstermektedir.",
+    "Sosyoloji, ilk sosyologlardan itibaren tek başına değil din, tarih, felsefe gibi birçok disiplinle birlikte çalışmıştır.",
+    "Örneğin, 1.Dünya savaşının siyasal ve tarihi olaylarını tarih bilimi konu edinirken savaş sırasında insanların toplumsal hayatını, savaş sırasında ne yaşadıklarını, savaşın toplum üzerindeki etkileri sosyoloji konu edinir.",
+    "Toplumbilim adını taşıyabilecek değer de olan bir toplum bilim 'tarihsel toplumbilim' niteliğini de taşımak durumundadır\".",
+    "Tarih ile sosyoloji birbiriyle ilişki içinde bulunmasına karşın farklı yönleri de vardır.",
+    "Sosyoloji ise işsizlik, göç, kentleşme gibi sorunları soyut ve genel biçimde ele alır.",
+    "Sosyoloji ve tarih arasında yer alan bir araştırma disiplinidir.",
+    "Bir tarihi olay örneği ile sosyoloji tarih ilişkisini anlayabiliriz.",
+    "Sosyoloji de bu sosyo-kültürel olayları, sosyal ilişkileri araştırır.",
+    "Böylece tarih ile sosyoloji birbirleriyle örtüşür.",
+    "Bu sebepten ötürü sosyoloji tarihe ya da tarihî bilgilere başvurmak zorundadır.",
+    "Tarih, 1789 Fransız Devrimi,1914 1.Dünya Savaşı gibi somut ve özel konularla ilgilenir.",
+    "En yüzeysel anlamıyla tarihi, geçmişteki olaylara ait bilgilerin keşfedilip, toplanması ve bir araya getirilip sunan bilim olarak tanımlarsak sosyolojiyi de tarih boyunca yaşayan insanların, toplumların çeşitli yönlerini inceleyen bilim olarak kabul etmeliyiz.",
+    "Tarihçiler ile sosyologlar arasındaki farkı Bottomore şu şekilde ifade eder:\" tarihçiler genellikle belirli dönemlerle ilgili sosyal olgular üzerinde çalışırken, toplumbilimciler çok sayıdaki benzer olaylar üzerinde çalışırlar şeklinde cevap verir\".",
+    "Bu iki kavram arasında sıkı bir ilişki bulunur.",
+    "Her tarihi olay bir sosyo-kültürel olaydır.",
+    "Sosyologlar her sosyal olayın temelinde tarihi olay vardır derler."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Tarihsel_sosyoloji?oldid=33141947",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Tarihsel sosyoloji](https://tr.wikipedia.org/wiki/Tarihsel_sosyoloji?oldid=33141947) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Tarihsel sosyoloji",
+    "oldid": 33141947,
+    "revision_timestamp": "2024-06-14T15:17:41Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Tarihsel_sosyoloji?oldid=33141947",
+    "redirected_from": "Tarihsel sosyoloji",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Tarihsel sosyoloji",
+        "oldid": 33141947,
+        "permalink": "https://tr.wikipedia.org/wiki/Tarihsel_sosyoloji?oldid=33141947"
+      }
+    ]
+  }
+}

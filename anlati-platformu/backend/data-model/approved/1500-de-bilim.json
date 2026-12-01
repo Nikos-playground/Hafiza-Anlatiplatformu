@@ -1,0 +1,65 @@
+{
+  "id": "1500-de-bilim",
+  "type": "E5_Event",
+  "title": "1500'de bilim",
+  "time_span": {
+    "begin": "1500",
+    "end": "1861"
+  },
+  "actors": [],
+  "place": "Roma",
+  "discipline": "bilim",
+  "core_sentence": "Bilim ve teknolojide MS 1500 yılı, bazıları burada listelenen birçok olayı içermektedir.",
+  "detail_sentences": [
+    "Bilim ve teknolojide MS 1500 yılı, bazıları burada listelenen birçok olayı içermektedir.",
+    "1-24 Haziran - Johannes Werner bir kuyruklu yıldızın hareketini takip etti.",
+    "Bunun C/1861 J1 olduğu öne sürülmüştür.",
+    "5-6 Kasım - Nicolaus Copernicus, Roma'dan bir ay tutulması gözlemledi.",
+    "Juan de la Cosa'nın haritası, Amerika kıtasını gösteren en eski harita.",
+    "El yazmasının kopyaları yüz yıldır dolaşmaktadır.",
+    "Kanal inşaat alanlarında birçok fosil bulan Leonardo da Vinci, deniz hayvanlarının fosil kabuklarının dağlarda bulunduğunu, çünkü Dünya'nın bir zamanlar su altında kalan alanların açığa çıkmasına neden olan dönüşümler geçirdiğini öne sürdü.",
+    "9 Mart – 22 Nisan - Pedro Álvares Cabral'ın on üç karavelli seferi Lizbon'dan Portekiz için hak iddia ettiği Brezilya'ya doğru yola çıktı.",
+    "10 Ağustos (St. Lawrence günü) – Diogo Dias, Madagaskar adasını (kendi adını São Lourenço olarak adlandırıyor) gören ilk Avrupalı oldu.",
+    "Alonso de Ojeda ve Amerigo Vespucci, Venezuela gezilerinden İspanya'ya döndü.",
+    "Hieronymus Brunschwygk'in \"Küçük Kitap\" olarak bilinen Liber de arte distilandi de simplicibus adlı kitabı, şifalı bitkileri ve bunları işlemek için damıtıcıların yapımını anlatır.",
+    "Aynı konuları işleyen \"Büyük Kitabı\"nı ise 1512'de yayımladı.",
+    "Leonardo da Vinci, bir yay mekanizmasının bir mandalın demir ve pirit veya çakmaktaşından kıvılcımlar çıkarmasına neden olduğu bu tür ateşlemenin bilinen ilk görünümü olan tekerlek kilitli bir tüfek çizdi.",
+    "Yaklaşık 15 yıl sonra kibrit ateşlemesinin yerini alarak kullanıma girdi.",
+    "Bu tarihe kadar (muhtemelen çalışamaz olmasına rağmen) ilk helikopteri de tasarladı.",
+    "Pisa Savunması, iz italienne tahkimat formunun etkinliğini göstermektedir.",
+    "Ottaviano Petrucci (Ottavio de'Petrucci), Venedik'te hareketli tipte müzik bastı.",
+    "Hernando de Alarcón, İspanyol denizci (ö.",
+    "1541) Ruy López de Villalobos, İspanyol kaşif (ö.",
+    "1546) yaklaşık tarih Pierre Desceliers, Fransız haritacı (ö.",
+    "1558) Ambrosius Ehinger, Bavyera Güney Amerika kaşifi (k.",
+    "1533) Bartolomeo Maranta, İtalyan doktor ve botanikçi (ö.",
+    "1571) Paarangot Jyeshtadevan Namboodiri, Keralan matematikçi ve astronom (ö.",
+    "1610) Niccolò Fontana Tartaglia, İtalyan matematikçi (ö.",
+    "28 Mayıs - Bartolomeu Dias, Portekizli kaşif (d."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/1500%27de_bilim?oldid=33605894",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:14:34Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - 1500'de bilim](https://tr.wikipedia.org/wiki/1500%27de_bilim?oldid=33605894) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "1500'de bilim",
+    "oldid": 33605894,
+    "revision_timestamp": "2024-08-03T10:18:51Z",
+    "permalink": "https://tr.wikipedia.org/wiki/1500%27de_bilim?oldid=33605894",
+    "redirected_from": "1500'de bilim",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "1500'de bilim",
+        "oldid": 33605894,
+        "permalink": "https://tr.wikipedia.org/wiki/1500%27de_bilim?oldid=33605894"
+      }
+    ],
+    "record_id": "1500-de-bilim"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "id": "dil-icgudusu",
+  "type": "E5_Event",
+  "title": "Dil İçgüdüsü",
+  "time_span": {
+    "begin": "1994",
+    "end": "1995"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "felsefe",
+  "core_sentence": "Dil İçgüdüsü: Zihin Dili Nasıl Meydana Getirir ('), Steven Pinker'ın insanların doğuştan gelen bir dil yeteneğine sahip olduklarını savunduğu 1994 tarihli kitabıdır.",
+  "detail_sentences": [
+    "Dil İçgüdüsü: Zihin Dili Nasıl Meydana Getirir ('), Steven Pinker'ın insanların doğuştan gelen bir dil yeteneğine sahip olduklarını savunduğu 1994 tarihli kitabıdır.",
+    "Pinker, Noam Chomsky'nin tüm insan dillerinin evrensel bir dilbilgisi kanıtı gösterdiği iddiasına sempatiyle yaklaşır, ancak Chomsky'nin evrim teorisinin insan dil içgüdüsünü açıklama ihtimaline şüpheci yaklaşımına katılmaz.",
+    "Pinker, dili, sosyal avcı-toplayıcılar arasındaki iletişim sorununu çözmek için evrim tarafından üretilen, insanlara özgü bir yetenek olarak görür.",
+    "Dili, örümceklerin ağ örmesi veya kunduzların baraj inşa etme davranışı gibi diğer türlerin özel adaptasyonlarıyla karşılaştırır ve üçünü de \"içgüdü\" olarak adlandırır.",
+    "Pinker, dile içgüdü derken, metal işçiliği ve hatta yazı gibi insan icadı olmadığını kastediyor.",
+    "Bu teknolojilere sadece bazı insan kültürleri sahipken, tüm kültürler dile sahiptir.",
+    "Dilin evrenselliğine dair daha fazla kanıt olarak Pinker, Derek Bickerton'ın çalışmalarına dayanarak, çocukların, tutarlı kuralları olmayan gayri resmi bir ticaret dili konuşan karma kültürlü bir topluluk arasında büyüseler bile, kendiliğinden tutarlı bir gramer dili (kreol) icat ettiklerini belirtiyor.",
+    "Sağır bebekler, diğerlerinin normalde sesleriyle yaptığı gibi elleriyle \"agu bugu\" yapar ve \"ben Tarzan, sen Jane\" gibi basit ve kaba bir işaret sisteminden ziyade gerçek gramere sahip işaret dillerini kendiliğinden icat ederler.",
+    "Dil, eğitim veya ebeveyn müdahelesi gibi aktif girişimlerinin yokluğunda da gelişir.",
+    "Bu işaretler, dilin insan icadı olmaktan ziyade doğuştan gelen bir insan yeteneği olduğunu göstermektedir.",
+    "Pinker ayrıca dili, insanların genel akıl yürütme yeteneğinden ayırarak, bunun sadece gelişmiş zekanın bir işareti değil, özel bir \"zihinsel modül\" olduğunu vurguluyor.",
+    "Dilbilimcilerin gramer anlayışını, örneğin sıfatların yerleştirilmesi gibi unsurları, Amerikan İngilizcesi imla kılavuzundaki gibi biçimsel kurallardan ayırır.",
+    "Pinker, çocuklarda dil edinimi üzerine yaptığı kendi çalışmalarına ve birçok alandaki diğer dilbilimcilerin ve psikologların çalışmalarına, ayrıca popüler kültürden sayısız örneğe atıfta bulunarak dil içgüdüsünün ana hatlarını çizmeye çalışır.",
+    "Örneğin, belirli beyin hasarı türlerinin Broca afazisi veya Wernicke afazisi gibi belirli dil bozukluklarına neden olduğunu, belirli gramer yapılarının anlaşılmasının özellikle zor olduğunu ve tıpkı kedilerde görme gelişimi için kritik bir dönem olduğu gibi, çocuklukta dil gelişimi için de kritik bir dönem olduğunu belirtir.",
+    "Kitabın büyük bir bölümü, tüm insan dillerinin uyduğu bir meta-gramer olan Chomsky'nin evrensel dilbilgisi kavramına atıfta bulunur.",
+    "Pinker, evrensel dilbilgisinin insan beynindeki diğer insanların konuşmasının genel kurallarını tanıyan ve saf mantıkla açıklanamayan özel bir öğrenme sürecini başlatan belirli yapıları temsil ettiğini iddia eder.",
+    "Bu öğrenme mekanizması yalnızca çocukluğun belirli ve kritik bir döneminde var olur ve daha sonra tasarruf amacıyla devredışı bırakılarak, enerjiye aç beyindeki kaynakların serbest bırakılması sağlanır.",
+    "Pinker'ın dilin doğuştan geldiğine dair varsayımları sorgulanmıştır.",
+    "İngiliz dilbilimci Geoffrey Sampson, dil içgüdüsü diye bir şeyin olmadığını savunmaktadır; ancak Pinker'ın dil edinimi konusunda yaygın olarak kabul gören bir görüşü temsil ettiğini de kabul etmektedir.",
+    "Richard Webster, \"Why Freud Was Wrong\" (1995) adlı eserinde, Pinker'ın insan dil yeteneğinin, beyindeki özelleşmiş sinir ağlarının doğal seçilim yoluyla evrimiyle ilişkili genetik donanımın bir parçası olduğu yönündeki argümanının ikna edici olduğunu ve standart sosyal bilim modeli ne yönelik eleştirisinin etkili olduğunu savunur.",
+    "Webster, Pinker'ın, ideolojik nedenlerle, yirminci yüzyıl sosyal bilimcilerinin insan doğasının genetikten ne kadar etkilendiğini küçümsediğini iddia eder.",
+    "Bununla birlikte, Webster, Pinker'ın insan beyninde evrimleşmiş olabilecek diğer özelleşmiş sinir ağları hakkındaki \"sezgisel mekanik\" ve \"sezgisel biyoloji\" spekülasyonlarını sorgulanabilir bulur ve bunların başkaları tarafından \"bilim olarak ele alınma tehlikesi\" olduğuna inanır.",
+    "Webster, bu tür spekülasyonların aşırı genetik determinizm destekçilerini güçlendirdiğine inanmaktadır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Dil_%C4%B0%C3%A7g%C3%BCd%C3%BCs%C3%BC?oldid=37884631",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:59:43Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Dil İçgüdüsü](https://tr.wikipedia.org/wiki/Dil_%C4%B0%C3%A7g%C3%BCd%C3%BCs%C3%BC?oldid=37884631) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Dil İçgüdüsü",
+    "oldid": 37884631,
+    "revision_timestamp": "2026-09-05T09:27:52Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Dil_%C4%B0%C3%A7g%C3%BCd%C3%BCs%C3%BC?oldid=37884631",
+    "redirected_from": "Dil İçgüdüsü",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Dil İçgüdüsü",
+        "oldid": 37884631,
+        "permalink": "https://tr.wikipedia.org/wiki/Dil_%C4%B0%C3%A7g%C3%BCd%C3%BCs%C3%BC?oldid=37884631"
+      }
+    ],
+    "record_id": "dil-icgudusu"
+  }
+}

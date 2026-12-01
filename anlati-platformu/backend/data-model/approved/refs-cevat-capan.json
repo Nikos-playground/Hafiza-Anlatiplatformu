@@ -1,0 +1,19 @@
+{
+  "record_id": "cevat-capan",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "methuen-sirket",
+      "title": "Methuen (şirket)",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "paddington-ayisi",
+      "title": "Paddington Ayısı",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

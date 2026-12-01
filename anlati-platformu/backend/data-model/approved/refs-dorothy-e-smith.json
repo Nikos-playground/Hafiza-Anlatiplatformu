@@ -1,0 +1,50 @@
+{
+  "record_id": "dorothy-e-smith",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "matematiksel-sosyoloji",
+      "title": "Matematiksel sosyoloji",
+      "score": 0.99,
+      "reason": "Ortak kavram: olmak"
+    },
+    {
+      "id": "ampirik-sosyoloji",
+      "title": "Ampirik sosyoloji",
+      "score": 0.99,
+      "reason": "Ortak kavram: daki"
+    },
+    {
+      "id": "sosyolojinin-onculeri",
+      "title": "Sosyolojinin öncüleri",
+      "score": 0.99,
+      "reason": "Ortak kavram: birçok"
+    },
+    {
+      "id": "kamu-sosyolojisi",
+      "title": "Kamu sosyolojisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: toplumsal"
+    },
+    {
+      "id": "thomas-edison",
+      "title": "Thomas Edison",
+      "score": 0.99,
+      "reason": "Ortak kavram: nedeniyle"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "islami-arastirmalar",
+      "title": "İslami araştırmalar",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "tubitak-bilim-odulu",
+      "title": "TÜBİTAK Bilim Ödülü",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

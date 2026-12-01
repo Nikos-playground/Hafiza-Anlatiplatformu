@@ -1,0 +1,57 @@
+{
+  "id": "hayvanperestlik",
+  "type": "E5_Event",
+  "title": "Hayvanperestlik",
+  "time_span": {
+    "begin": "1906",
+    "end": "2005"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "antropoloji",
+  "core_sentence": "Hayvanlara tapma (veya hayvanperestlik, zoolatri), hayvanları içeren dini veya ritüel uygulamaları belirten bir şemsiye terimdir.",
+  "detail_sentences": [
+    "Hayvanlara tapma (veya hayvanperestlik, zoolatri), hayvanları içeren dini veya ritüel uygulamaları belirten bir şemsiye terimdir.",
+    "Bu, hayvan tanrılara tapmayı veya hayvan kurban etmeyi içerir.",
+    "Klasik yazar Diodorus, hayvanlara tapmanın kökenini, devler tarafından tehdit edilen tanrıların hayvan kılığına girdiği bir efsaneye dayandırır.",
+    "İnsanlar daha sonra bu hayvanlara tapmaya başladılar ve tanrılar normal hallerine döndükten sonra bile devam ettiler (Lubbock, 2005, s.&nbsp;252).",
+    "1906'da Weissenborn, hayvanlara tapmanın, insanların doğal dünyaya olan hayranlığından kaynaklandığını öne sürdü.",
+    "İlkel insan, benzersiz bir özelliği olan bir hayvanı gözlemler ve açıklanamazlığı merak uyandırırdı (Weissenborn, 1906b, s.&nbsp;282).",
+    "Mucize, ilkel insanın bu ayırt edici özelliği gözlemlemesinden kaynaklandı.",
+    "Bu nedenle, ilkel insan taklit edilemez özelliklere sahip hayvanlara tapıyordu.",
+    "Lubbock, hayvanlara tapmanın aile isimlerinden kaynaklandığını öne sürdü.",
+    "Toplumlarda aileler kendilerine ve çocuklarına belirli hayvanların adını verir ve sonunda o hayvanı diğer hayvanlardan üstün tutarlardı.",
+    "Sonunda, bu görüşler derin bir saygıya dönüştü ve aile hayvanına tam anlamıyla tapmaya dönüştü.",
+    "Bir hayvanın kutsal olduğu inancı, sıklıkla beslenme yasalarının onların tüketimini yasaklamasına neden olur.",
+    "Dinler, bazı hayvanları kutsal saymanın yanı sıra, bazı hayvanların pis olduğu şeklindeki zıt tutumu da benimsemiştir.",
+    "İlahiyatın, enkarne bir tanrı gibi hayvanlarda somutlaştığı ve daha sonra yeryüzünde insanlar arasında yaşadığı fikri, İbrahimi dinler tarafından göz ardı edilir (Morris, 2000, s.&nbsp;26).",
+    "Valdocular gibi sapkın sayılan mezhepler, hayvanlara tapmakla suçlandı.",
+    "Independent Assemblies of God ve Pentekostal kiliselerde hayvanların çok az dini önemi vardır.",
+    "Hristiyanlık ve İslam dinleri yayıldıkça, hayvanlar, özellikle Afrika kültürleri arasında, kült ritüellerinde ve dinde giderek daha az önemli ve sembolik hale geldi."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Hayvanperestlik?oldid=35824723",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:07:47Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Hayvanperestlik](https://tr.wikipedia.org/wiki/Hayvanperestlik?oldid=35824723) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Hayvanperestlik",
+    "oldid": 35824723,
+    "revision_timestamp": "2025-08-14T00:00:16Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Hayvanperestlik?oldid=35824723",
+    "redirected_from": "Hayvanperestlik",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Hayvanperestlik",
+        "oldid": 35824723,
+        "permalink": "https://tr.wikipedia.org/wiki/Hayvanperestlik?oldid=35824723"
+      }
+    ],
+    "record_id": "hayvanperestlik"
+  }
+}

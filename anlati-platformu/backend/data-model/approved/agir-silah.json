@@ -1,0 +1,71 @@
+{
+  "id": "agir-silah",
+  "type": "E5_Event",
+  "title": "Ağır silah",
+  "time_span": {
+    "begin": "1944",
+    "end": "1944"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "bilim",
+  "core_sentence": "Ağır silahlar; hafif silahlardan ve piyade silahlarından daha büyük çaplı, mürettebat tarafından kullanılan büyük top, obüs ve roketatar gibi modern savaş silahlarına verilen ad.",
+  "detail_sentences": [
+    "Ağır silahlar; hafif silahlardan ve piyade silahlarından daha büyük çaplı, mürettebat tarafından kullanılan büyük top, obüs ve roketatar gibi modern savaş silahlarına verilen ad.",
+    "Namlu çapı 60 kalibreden (0,6 inç veya 15&nbsp;mm) büyük olan silahlar ağır silahlar, daha küçük namlulular ise hafif silahlar olarak adlandırılır.",
+    "Ancak bu kaidenin istisnaları vardır.",
+    "Bir veya iki kişi tarafından kullanılabilmeleri sebebiyle 60&nbsp;mm'lik bazukalar ve 89&nbsp;mm'lik süper bazokalar gibi daha büyük taşınabilir roketatarlar, 57&nbsp;mm'lik geri tepmesiz toplar bazen hafif silah olarak sınıflandırılmıştır.",
+    "20. yüzyılın başlarında dolaylı ateşin yaygın olarak benimsenmesi, sahra topçusu için, özellikle keşif ve meteorolojik veriler için uzman verilerine ihtiyaç duyulmasına neden oldu ve bazı ordularda bunların sağlanması, topçu ordusunun sorumluluğundadır.",
+    "Ağır silahlar, en azından erken Sanayi Devrimi'nden beri kullanılmaktadır.",
+    "Dünya Savaşı'ndaki çatışma ölümlerinin çoğuna ağır silahlar neden oldu.",
+    "1944'te Joseph Stalin bir konuşmasında ağır silahların \"savaş tanrısı\" olduğunu söyledi.",
+    "İkinci Dünya Savaşı sırasında ve savaşı takip eden yıllarda ağır silahlar çeşitli biçimlerde sınıflandırıldı.",
+    "Bir sınıflandırmaya göre ağır silahlar iki kısma ayrıldı: Bir yerden bir başka yere rahatça taşınabilen gezici veya sahra ağır silahları Bir sahil veya tahkimatlı bölge savunması için yerleştirildikten sonra, yeri pek nadir değiştirilen sabit veya mevzii ağır silahlar Ağır silahlar arazide kullanımlarına bağlı olarak dağ topları veya obüsleri, tank ve tanksavar topları ve uçaksavar silahları gibi birçok özel sınıflara da ayrıldılar.",
+    "Her sınıfın kendine has ihtiyaçları ve ateşleme usulleri vardır.",
+    "Ağır silahlar bazen de kullanıldıkları ordu birliklerinin adlarına göre, batarya, divizion, tabur, alay, tümen, kolordu ve ordu silahları biçiminde de sınıflandırıldı.",
+    "Ağır silahlar bugün de kullanılan bir sınıflandırmaya göre toplar, obüsler, havanlar ve roketatarlar olarak ayrılır.",
+    "Aynı çaptaki ağır silahlardan uzun namlulu, uzun menzilli ve mermi yolu daha yatay olanlara top; namlusu ve menzili daha kısa ve mermi yolu yumuşak yay çizenlere obüs; çok kısa namlulu kısa menzilli ve yüksek bir açıyla ateşlendiği için mermi yolu firkete biçiminde olanlara havan adı verilir.",
+    "Hem top hem de obüs özelliği taşıyan ara tipler ise obüs-top olarak adlandırılır.",
+    "Uçakların, uzun menzilli roketlerin ve güdümlü füzelerin geliştirilmesi daha karmaşık sınıflandırmaların ortaya çıkmasına yol açmıştır.",
+    "Günümüzde ağır silahlar yerden yere, yerden havaya, havadan yere ve havadan havaya şeklinde de sınıflandırılmıştır.",
+    "Mevcut bağlamda kullanılan \"artillery\" kelimesi, Orta Çağ'da ortaya çıkmıştır.",
+    "Bir öneri, Fransız \"atelier\" sözünden geldiği, yani el işlerinin yapıldığı yer anlamına geldiği yönündedir.",
+    "Diğer bir öneri ise, 13. yüzyıldan ve tüm malzeme ve savaş ekipmanlarının (mızraklar, kılıçlar, zırhlar, savaş makineleri) zanaatkarlarını ve üreticilerini belirleyen Eski Fransız \"artillier\" kelimesinden kaynaklandığıdır.",
+    "Sonraki 250 yıl boyunca, \"artillery\" kelimesi her türlü askeri silahı kapsadı.",
+    "Başka bir öneri de, topçu kullanımı üzerine ilk teorisyenlerden biri olan Niccolò Tartaglia tarafından icat edilen İtalyan arte de tirare'den (atış sanatı) geldiğidir.",
+    "Lojistiğin en önemli rollerinden biri, birincil bir topçu sarf malzemesi türü olarak cephane tedarikidir.",
+    "Daha sonra bunların depolanması (mühimmat deposu, cephanelik, topçu şarjörü), topçu birliklerinin atkı, şarapnel, mermi veya bomba toplayacağı noktada fünye, topçu fünyesi, savaş başlığı ve fitil'lerin sağlanması yapılır.",
+    "Bir topçu mühimmatı dört bileşenden oluşur: fitil, atkı, sevk maddesi ve astar.",
+    "Askerî harekât sırasında, ağır silahlar, savaşta diğer silahlara destek sağlama veya hedeflere derinlemesine saldırma rolüne sahiptir.",
+    "Genel olarak, bu etkiler düşmanı bastırmayı, etkisiz hale getirmeyi veya kayıplara, hasara ve yıkıma neden olmayı amaçlayan iki kategoriye ayrılır.",
+    "Bu, çoğunlukla, kovan parçaları ve diğer molozlardan ve patlamadan düşmanı bastırmak veya düşmana zayiat vermek için yüksek patlayıcı mühimmatlar göndererek elde edilir.",
+    "Ölümcül olmayan cephaneler, özellikle duman, aynı zamanda düşmanı görüşlerini engelleyerek bastırabilir veya etkisiz hale getirebilir.",
+    "Ateş, bir topçu gözlemcisi, mürettebatlı ve mürettebatsız uçaklar da dahil olmak üzere başka bir gözlemci tarafından yönlendirilebilir veya coğrafi koordinat sistemine yapılabilir.",
+    "Askerî doktrin, ateşlenen ateş hacmi ile mühimmat hareketliliği arasında bir denge sağlamaya çalışırken, tarih boyunca topçu mühimmatının temel mühendislik tasarım hususları üzerinde önemli bir etkiye sahip olmuştur."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/A%C4%9F%C4%B1r_silah?oldid=38580958",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:35:21Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Ağır silah](https://tr.wikipedia.org/wiki/A%C4%9F%C4%B1r_silah?oldid=38580958) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Ağır silah",
+    "oldid": 38580958,
+    "revision_timestamp": "2026-11-13T03:30:16Z",
+    "permalink": "https://tr.wikipedia.org/wiki/A%C4%9F%C4%B1r_silah?oldid=38580958",
+    "redirected_from": "Ağır silah",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Ağır silah",
+        "oldid": 38580958,
+        "permalink": "https://tr.wikipedia.org/wiki/A%C4%9F%C4%B1r_silah?oldid=38580958"
+      }
+    ],
+    "record_id": "agir-silah"
+  }
+}

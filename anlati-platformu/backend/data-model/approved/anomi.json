@@ -1,0 +1,54 @@
+{
+  "id": "anomi",
+  "type": "E5_Event",
+  "title": "Anomi",
+  "time_span": {
+    "begin": "1897",
+    "end": "1897"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "sosyoloji",
+  "core_sentence": "Anomi, suç ve suçluluk konularında araştırmalar üzerine kurulmuş bir teori olup toplumun bireylerinin az kültürel ve ahlaki rehberlik almasını tarif eder.",
+  "detail_sentences": [
+    "Anomi, suç ve suçluluk konularında araştırmalar üzerine kurulmuş bir teori olup toplumun bireylerinin az kültürel ve ahlaki rehberlik almasını tarif eder.",
+    "Toplumun bireyle olan sosyal bağının kopması tanımıdır.",
+    "Örnek olarak haksız yönetim sonucunda sosyal kimliğin bireysel düzeye inerek ufak parçalara indirgenmesi ve bireyin toplum değerlerine karşı gelmesi verilebilir.",
+    "Bu terim Fransız sosyolog Émile Durkheim tarafından İntihar (1897) kitabında popüler hale gelmiştir.",
+    "Durkheim'ın anomi teorisi, sapkın davranışların sebebini bireylerin iç dünyasında ve üzerlerindeki baskıda aramıştır. Émile Durkheim'a göre anomi, daha çok bireysel ve grup standartları arasındaki farktan, sosyal standartların aşırı genel olmasından ve sosyal etiğin eksikliğinden kaynaklanır.",
+    "Bu durum, toplumda moral çökmesi ve hukuk eksikliğine yol açar.",
+    "Anomi sosyal kural eksikliği değil, bireysel ve toplumsal normlar arasındaki uyușmazlık veya fark olarak kısaca tanımlanabilinir.",
+    "Örneğin, aşırı kuralcı toplumlarda, bireyselliğin kısıtlanması gibi.",
+    "Bu tür yönetim altında bulunan bireyler arasında intihar oranının yüksek olduğu gözlemlenmiştir.",
+    "Anomi teorisinde, uymama davranışı aynı uyma gibi toplum içindeki yaşamda büyük önem sahibidir.",
+    "Anomi teorisi, suç oranlarının belli toplumlarda neden daha fazla olduğu sorusuna cevap aramaktadır.",
+    "Anomi, uyumsuzluk durumları olarak belirir ve azınlık oranında kaldığı sürece toplumsal mekanizmalarla çözülebilir.",
+    "Fazla şiddetli anominin olduğu zamanlarda önemli sorunlar ortaya çıkmaktadır.",
+    "Kültürel yapının toplumdaki bireyler için belirlediği ulaşamamak, toplumdaki bireylerde sapma davranışlara neden olmaktadır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Anomi?oldid=35657690",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:10:14Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Anomi](https://tr.wikipedia.org/wiki/Anomi?oldid=35657690) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Anomi",
+    "oldid": 35657690,
+    "revision_timestamp": "2025-07-10T18:43:09Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Anomi?oldid=35657690",
+    "redirected_from": "Anomi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Anomi",
+        "oldid": 35657690,
+        "permalink": "https://tr.wikipedia.org/wiki/Anomi?oldid=35657690"
+      }
+    ],
+    "record_id": "anomi"
+  }
+}

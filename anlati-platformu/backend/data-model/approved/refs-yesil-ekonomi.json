@@ -1,0 +1,50 @@
+{
+  "record_id": "yesil-ekonomi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "ekonomi-bilim-dali",
+      "title": "Ekonomi (bilim dalı)",
+      "score": 0.99,
+      "reason": "Ortak kavram: ekonomik"
+    },
+    {
+      "id": "kalkinma-teorisi",
+      "title": "Kalkınma teorisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: sosyal"
+    },
+    {
+      "id": "izmir-ekonomi-universitesi",
+      "title": "İzmir Ekonomi Üniversitesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: uluslararası"
+    },
+    {
+      "id": "makroekonomi",
+      "title": "Makroekonomi",
+      "score": 0.99,
+      "reason": "Ortak kavram: ekonomik"
+    },
+    {
+      "id": "karma-ekonomi",
+      "title": "Karma ekonomi",
+      "score": 0.99,
+      "reason": "Ortak kavram: ekonomik"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "butuncul-yaklasim",
+      "title": "Bütüncül yaklaşım",
+      "score": 0.96,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bilgisayar-bilimi",
+      "title": "Bilgisayar bilimi",
+      "score": 0.95,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

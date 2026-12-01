@@ -1,0 +1,17 @@
+{
+  "collector": "wikipedia",
+  "collected_at": "2026-11-22T20:52:03Z",
+  "confirmed": true,
+  "counts": {
+    "accepted": 0,
+    "ambiguous_license": 0,
+    "foreign_language": 0,
+    "failures": 1
+  },
+  "accepted": [],
+  "ambiguous_license": [],
+  "foreign_language": [],
+  "failures": [
+    "fetch: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1147)>"
+  ]
+}

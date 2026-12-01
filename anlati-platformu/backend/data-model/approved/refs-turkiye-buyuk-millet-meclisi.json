@@ -1,0 +1,50 @@
+{
+  "record_id": "turkiye-buyuk-millet-meclisi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "1965-turkiye-genel-secimleri",
+      "title": "1965 Türkiye genel seçimleri",
+      "score": 0.99,
+      "reason": "Ortak kavram: kurulan"
+    },
+    {
+      "id": "turkiye-siyasi-tarihi",
+      "title": "Türkiye siyasi tarihi",
+      "score": 0.99,
+      "reason": "Ortak kavram: kez"
+    },
+    {
+      "id": "turkiye-de-anayasal-surec",
+      "title": "Türkiye'de anayasal süreç",
+      "score": 0.99,
+      "reason": "Ortak kavram: mart"
+    },
+    {
+      "id": "turkiye-de-lgbti-tarihi",
+      "title": "Türkiye'de LGBTİ+ tarihi",
+      "score": 0.99,
+      "reason": "Ortak kavram: ardından"
+    },
+    {
+      "id": "turkiye-cumhurbaskani",
+      "title": "Türkiye cumhurbaşkanı",
+      "score": 0.99,
+      "reason": "Ortak kavram: mustafa"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "cumhuriyet-1923",
+      "title": "Türkiye Cumhuriyeti'nin ilanı",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "turkiye-de-tek-partili-donem",
+      "title": "Türkiye'de tek partili dönem",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "johannes-peter-muller",
+  "type": "E5_Event",
+  "title": "Johannes Peter Müller",
+  "time_span": {
+    "begin": "1801",
+    "end": "2005"
+  },
+  "actors": [],
+  "place": "Berlin",
+  "discipline": "bilim",
+  "core_sentence": "Johannes Peter Müller (14 Temmuz 1801 – 28 Nisan 1858), Alman fizyolog, karşılaştırmalı anatomist ve ihtiyolog.",
+  "detail_sentences": [
+    "Johannes Peter Müller (14 Temmuz 1801 – 28 Nisan 1858), Alman fizyolog, karşılaştırmalı anatomist ve ihtiyolog.",
+    "1819 yılında Bonn Üniversitesi'ne giren Müller 1824'te privatdozent unvanını kazanmış, 1830'da ise profesör olmuştur.",
+    "1833'te Berlin Humboldt Üniversitesi'nde anatomi ve fizyoloji kürsüsü başkanlığını üstlenen bilim insanı bu görevi ölümüne dek sürdürmüştür.",
+    "Ses, konuşma ve işitme gibi fizyolojik konulara katkı sağlamış olan Müller'in lenf, kilüs ve kanın kimyasal ve fiziksel özellikleri üzerine çalışmaları da bulunmaktadır.",
+    "Müller'in 1840 yılında yayımlanan Handbuch der Physiologie des Menschen adlı yapıtı fizyoloji tarihinde yeni bir dönemin başlangıcı olarak kabul edilmektedir.",
+    "İnsan yapısı, karşılaştırmalı anatomi, kimya ve diğer birçok fiziksel bilim dalında ulaşılan sonuçlar bu kitapta ilk kez fizyolojik yöntemler yardımıyla açıklanmıştır.",
+    "Söz konusu çalışmada sinir sistemi ve duyular arasındaki ilişkiye de değinilmiştir.",
+    "Müller, bir duyu sinirinin uyarılmasıyla ortaya çıkan sonucun (hissin) uyartının biçiminden çok duyu organının doğasına bağlı olduğunu ortaya koymuştur.",
+    "Retina ve optik sinirlere yönelen ışık, basınç ve mekanik uyartıların görme hissi uyandırması bu yüzdendir.",
+    "Bu olgu, sinirlerin özel enerji yasası olarak adlandırılmaktadır.",
+    "Yaşamının geri kalan bölümünde karşılaştırmalı anatomiye odaklanan ve deniz canlıları üzerinde çalışan Müller, Hermann von Helmholtz, Emil du Bois-Reymond, Theodor Schwann, Friedrich Gustav Jakob Henle, Carl Ludwig ve Ernst Haeckel gibi biliminsanlarının danışmanlığını da üstlenmiştir.",
+    "Müller 1834 yılında İsveç Kraliyet Bilimler Akademisi üyesi seçilmiştir.",
+    "Müller'in Handbuch der Physiologie dışındaki yapıtları şunlardır: Zur vergleichenden Physiologie des Gesichtssinns (1826) Über die phantastischen Gesichtserscheinungen (1826) Bildungsgeschichte der Genitalien (1830) (Müller kanalının ortaya çıktığı yapıt) De glandularum secernentium structura penitiori (1830) Vergleichende Anatomie der Myxinoiden (1834–1843) Systematische Beschreibung der Plagiostomen (1841) (FGJ Henle'yle birlikte) System der Asteriden (1842) (F.",
+    "Troschel'le birlikte) Horae ichthyologicae (1845–1849) (F.",
+    "Max Planck Bilim Tarihi Enstitüsü Sanal Laboratuvarı'nda Johannes Peter Müller Berrios G E (2005) On the fantastic apparitions of vision by Johannes Müller History of Psychiatry.",
+    "16:229-46 Müller's Handbuch der Physiologie des Menschen für Vorlesungen"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Johannes_Peter_M%C3%BCller?oldid=37973018",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:31:05Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Johannes Peter Müller](https://tr.wikipedia.org/wiki/Johannes_Peter_M%C3%BCller?oldid=37973018) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Johannes Peter Müller",
+    "oldid": 37973018,
+    "revision_timestamp": "2026-09-16T11:03:17Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Johannes_Peter_M%C3%BCller?oldid=37973018",
+    "redirected_from": "Johannes Peter Müller",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Johannes Peter Müller",
+        "oldid": 37973018,
+        "permalink": "https://tr.wikipedia.org/wiki/Johannes_Peter_M%C3%BCller?oldid=37973018"
+      }
+    ],
+    "record_id": "johannes-peter-muller"
+  }
+}

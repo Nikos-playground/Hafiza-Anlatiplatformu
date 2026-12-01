@@ -1,0 +1,73 @@
+{
+  "id": "bilgisayar",
+  "type": "E5_Event",
+  "title": "Bilgisayar",
+  "time_span": {
+    "begin": "1940",
+    "end": "2000"
+  },
+  "actors": [],
+  "place": "Çin",
+  "discipline": "tarih",
+  "core_sentence": "1938'de Amerika Birleşik Devletleri Donanması, bir denizaltıda kullanılabilecek kadar küçük bir elektromekanik analog bilgisayar geliştirdi.",
+  "detail_sentences": [
+    "1938'de Amerika Birleşik Devletleri Donanması, bir denizaltıda kullanılabilecek kadar küçük bir elektromekanik analog bilgisayar geliştirdi.",
+    "Bilgisayar, aritmetik veya mantıksal işlem dizilerini (berim) otomatik olarak yürütmek üzere programlanabilen dijital bir elektronik makinedir.",
+    "Ayrıca bir bilgisayar sisteminin tam verimle çalışabilmesi için donanım, işletim sistemi ve çevresel cihazlara sahip olması gerekmektedir.",
+    "Bu terim aynı zamanda bir bilgisayar ağı veya bilgisayar kümesi gibi birbirine bağlı ve birlikte çalışan bir grup bilgisayar anlamına da gelebilir.",
+    "Örneğin mikrodalga fırınlar ve uzaktan kumandalar gibi basit özel amaçlı aygıtlar, endüstriyel robotlar ve bilgisayar destekli tasarım gibi fabrika aygıtlarının yanı sıra kişisel bilgisayarlar gibi genel amaçlı aygıtlar ve akıllı telefonlar gibi mobil cihazlar da dahildir.",
+    "Bilgisayarlar, milyarlarca başka bilgisayar ve kullanıcıyı birbirine bağlayan internete de (genel ağ) güç sağlar.",
+    "Geleneksel olarak, çağdaş bir bilgisayar en az bir işlem öğesinden, tipik olarak bir mikroişlemci biçiminde bir merkezî işlem biriminden (CPU), bir tür bilgisayar belleğinden ve tipik olarak yarı iletken bellek yongalarından oluşur.",
+    "Bu dönemin ikinci yarısında kadınlar, erkek meslektaşlarından daha az ücret alabilecekleri için genellikle bilgisayar olarak işe alındı.",
+    "Türkçe \"bilgisayar\" sözcüğünün kökeni ise, Türk bilgisayar mühendisi ve dilbilimci Aydın Köksal tarafından bilgi + say + -ar köklerinden türetilmiştir.",
+    "1940'ların sonundaki ilk yarı iletken transistörleri, 1950'lerin sonlarında silisyum temelli MOSFET (MOS transistör) ve monolitik bütünleşmiş devre (IC) gibi çip teknolojileri izledi ve 1970'lerde mikroişlemci ve mikrobilgisayar devrimine yol açtı.",
+    "İngiliz makine mühendisi ve bilgin Charles Babbage, programlanabilir bir bilgisayar kavramını ortaya çıkardı.",
+    "Ayrıca makine, bir aritmetik mantık birimi, koşullu dallanma ve döngüler biçimindeki kontrol akışı ve entegre belleği bir araya getirerek, onu modern terimlerle Turing-tamamlanmış olarak tanımlanabilecek genel amaçlı bir bilgisayar için ilk tasarım haline getirdi.",
+    "Mekanik bir takvim bilgisayarı ve dişli çarkları içeren bir usturlap, 1235'te İran'ın İsfahan kentinden Abi Bakr tarafından icat edildi.",
+    "1833'te seyir hesaplamalarına yardımcı olmak için tasarlanan devrim niteliğindeki fark motoru üzerinde çalıştıktan sonra, çok daha genel bir tasarımın, bir Analitik Makinenin mümkün olduğunu fark etti.",
+    "Çağdaş bilgisayarlar, programlar olarak bilinen genel işlem kümelerini gerçekleştirebilir.",
+    "Çok amaçlı endüstriyel ve tüketici elektroniği, bilgisayarları kontrol sistemi olarak kullanır.",
+    "Tarihteki ilk bilgisayarlar, sadece hesaplamalar için kullanılırdı. Abaküs gibi basit elle işletilen mekanik araçlar, eski zamanlardan beri insanların hesaplama yapmasına yardımcı olmuştur. Sanayi Devrimi'nin başlarında, dokuma tezgâhları için gerekli olan kılavuz desenler gibi uzun sıkıcı görevleri otomatikleştirmek için bazı mekanik aygıtlar geliştirildi.",
+    "Bilgisayarların hızı, gücü ve çok yönlülüğü, transistör sayılarının hızla artmasıyla (Moore yasasının öngördüğü gibi) o zamandan beri çarpıcı bir şekilde artmaktadır ve 20.",
+    "İşlem öğesi, aritmetik ve mantıksal işlemleri gerçekleştirir ve bir sıralama ve denetleme birimi, saklanan bilgilere yanıt olarak işlemlerin sırasını değiştirebilir.",
+    "Çevresel aygıtlar arasında giriş aygıtları (klavyeler, fareler, oyun çubuğu vb.), çıktı aygıtları (monitörler, yazıcılar vb.) ve her iki işlevi de yerine getiren giriş/çıkış aygıtları (ör.",
+    "Çevresel aygıt, bilgilerin dış bir kaynaktan alınmasına izin verir ve işlemlerin sonucunun kaydedilmesini ve alınmasını sağlar.",
+    "Cihazlar, çoğunlukla parmaklarla birebir örten fonksiyon kullanılarak binlerce yıldır hesaplamaya yardımcı olmak için kullanılmıştır.",
+    "Daha sonra, Bereketli Hilal boyunca kayıt tutma araçları, içi boş kil kaplarda mühürlenmiş, muhtemelen çiftlik hayvanları veya tahıllar gibi ögeleri temsil eden taşları (kil küreler, koniler, vb.) içeriyordu.",
+    "Abaküs ise başlangıçta aritmetik görevler için kullanılmıştır. Roma abaküsü, MÖ 2400 gibi erken bir tarihte Babil'de kullanılan cihazlardan geliştirildi.",
+    "En eski sayma cihazı ise muhtemelen bir tür çetele çubuğuydu.",
+    "Astronomik ve navigasyon kullanımı için hesaplama ve ölçüm için birçok mekanik yardımcı yapılmıştır. Planisfer, 11.",
+    "yüzyılın başlarında Bîrûnî tarafından icat edilen bir yıldız haritasıydı. Usturlap, Helenistik dönemde MÖ 1.",
+    "Planisfer ve dioptra'nın bir kombinasyonu olan usturlap, küresel astronomide birkaç farklı problem türünü çözebilen bir analog bilgisayardı.",
+    "Bîrûnî, ilk mekanik dişli ay-güneş takvimi usturlabını, bir dişli takımı ve dişli çarkları olan, erken dönem sabit kablolu bilgi işleme makinesini icat etti.",
+    "Programların ve verilerin girişi, o zamanlar Jakar gibi mekanik dokuma tezgahlarını yönlendirmek için kullanılan bir yöntem olan delikli kartlar aracılığıyla makineye sağlanacaktı.",
+    "Makine ayrıca daha sonra okunmak üzere kartların üzerine sayıları da basabilecektir.",
+    "O zamandan beri, birçok çeşitte hesap tahtaları veya tabloları icat edilmiştir.",
+    "yüzyılın başlarında ilk mekanik bilgisayarı kavramsallaştırdı ve icat etti.",
+    "Çıktı için makinede bir yazıcı, bir eğri çizici ve bir zil bulunur."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Bilgisayar?oldid=38204962",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Bilgisayar](https://tr.wikipedia.org/wiki/Bilgisayar?oldid=38204962) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Bilgisayar",
+    "oldid": 38204962,
+    "revision_timestamp": "2026-10-07T12:13:07Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Bilgisayar?oldid=38204962",
+    "redirected_from": "Bilgisayar",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Bilgisayar",
+        "oldid": 38204962,
+        "permalink": "https://tr.wikipedia.org/wiki/Bilgisayar?oldid=38204962"
+      }
+    ]
+  }
+}

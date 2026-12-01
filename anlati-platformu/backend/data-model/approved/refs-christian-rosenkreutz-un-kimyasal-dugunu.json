@@ -1,0 +1,50 @@
+{
+  "record_id": "christian-rosenkreutz-un-kimyasal-dugunu",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "copernicus-1543",
+      "title": "Kopernik: heliosentrik model",
+      "score": 0.93,
+      "reason": "Ortak kavram: kitap"
+    },
+    {
+      "id": "monizm",
+      "title": "Monizm",
+      "score": 0.85,
+      "reason": "Ortak kavram: olduğunu"
+    },
+    {
+      "id": "nicolaus-copernicus",
+      "title": "Nicolaus Copernicus",
+      "score": 0.85,
+      "reason": "Ortak kavram: kitap"
+    },
+    {
+      "id": "dilci-felsefe",
+      "title": "Dilci felsefe",
+      "score": 0.82,
+      "reason": "Ortak kavram: başka"
+    },
+    {
+      "id": "dava-kafka-romani",
+      "title": "Dava (Kafka romanı)",
+      "score": 0.81,
+      "reason": "Ortak kavram: yazarın"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "akilcilik",
+      "title": "Akılcılık",
+      "score": 0.74,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "dunya-descartes",
+      "title": "Dünya (Descartes)",
+      "score": 0.73,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

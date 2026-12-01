@@ -1,0 +1,55 @@
+{
+  "id": "homo-rudolfensis",
+  "type": "E5_Event",
+  "title": "Homo rudolfensis",
+  "time_span": {
+    "begin": "1470",
+    "end": "1986"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "antropoloji",
+  "core_sentence": "Homo rudolfensis (\"Rudolf insanı\"), Alt Pleyistosen'de Doğu Afrika'da yaşamış bir hominin türüdür.",
+  "detail_sentences": [
+    "Homo rudolfensis (\"Rudolf insanı\"), Alt Pleyistosen'de Doğu Afrika'da yaşamış bir hominin türüdür.",
+    "1986 yılında Valery Alekseyev tarafından KNM-ER 1470 katalog numaralı Homo habilis fosilinin analizi ile ayrı bir tür olarak tanımlanmıştır.",
+    "1972'de, Koobi Fora'da, paleoantropolog Richard Leakey tarafından neredeyse eksiksiz bir kafatası keşfedildi.",
+    "KNM-ER 1470 katalog numarası verilen bu fosil, Homo habilis özellikleri gösteriyordu.",
+    "Fosil australopitesinelere göre büyük beyinliydi ve düz ve dikey bir alına sahipti.",
+    "Homo habilisin ilk eksiksiz kranyumu (mandibulasız kafatası) olan KNM-ER 1470'in özellikleri, Homo habilisin cinsin atası olabileceğine işaret ediyordu.",
+    "Daha sonraki keşifler ise (örn. KNM-ER 1813) Homo habilisin çeşitli kafatası varyasyonlarına sahip olduğunu ve bazı örneklerin farklı bir türe atanabileceğini gösterdi.",
+    "Nihayet 1986'da Alekseyev tarafından bulunduğu bölge baz alınarak Homo rudolfensis tür adı önerildi.",
+    "1973'te Bay Leakey, düz bir yüze ve 800 cc (800 santimetre küp; 49 cu inç) beyin hacmine sahip KNM-ER 1470 kafatasını yeniden inşa etmişti.",
+    "1983'te Amerikalı antropolog Ralph Holloway, kafatasının tabanını revize etti ve 752-753 cc (45.9-46.0 cu inç) bir beyin hacmi hesapladı.",
+    "Bu, iklim değişikliği nedeniyle evrimleştikleri anlamına gelebilir.",
+    "Bununla birlikte, Doğu Afrika'da tropik ormanlar ve ormanlık alanlar kuraklık dönemlerine rağmen varlığını sürdürdü.",
+    "Homo rudolfensisin sınıflandırılmasında, bilim insanları arasında geniş bir fikir birliği yoktur.",
+    "Bazıları, türün gerçekte Australopithecus cinsine ait olup A.",
+    "Bazıları da, anatomik olarak benzer H."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Homo_rudolfensis?oldid=38688698",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:18:20Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Homo rudolfensis](https://tr.wikipedia.org/wiki/Homo_rudolfensis?oldid=38688698) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Homo rudolfensis",
+    "oldid": 38688698,
+    "revision_timestamp": "2026-11-24T12:21:35Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Homo_rudolfensis?oldid=38688698",
+    "redirected_from": "Homo rudolfensis",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Homo rudolfensis",
+        "oldid": 38688698,
+        "permalink": "https://tr.wikipedia.org/wiki/Homo_rudolfensis?oldid=38688698"
+      }
+    ],
+    "record_id": "homo-rudolfensis"
+  }
+}

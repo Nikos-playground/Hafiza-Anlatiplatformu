@@ -1,0 +1,50 @@
+{
+  "record_id": "akilcilik",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "dilci-felsefe",
+      "title": "Dilci felsefe",
+      "score": 0.99,
+      "reason": "Ortak kavram: olduğunu"
+    },
+    {
+      "id": "monizm",
+      "title": "Monizm",
+      "score": 0.99,
+      "reason": "Ortak kavram: görüş"
+    },
+    {
+      "id": "ebu-l-hasan-el-miri",
+      "title": "Ebü'l-Hasan el-Âmirî",
+      "score": 0.99,
+      "reason": "Ortak kavram: dan"
+    },
+    {
+      "id": "analitik-felsefe",
+      "title": "Analitik felsefe",
+      "score": 0.99,
+      "reason": "Ortak kavram: ancak"
+    },
+    {
+      "id": "budist-felsefe",
+      "title": "Budist felsefe",
+      "score": 0.99,
+      "reason": "Ortak kavram: çeşitli"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "tumleme-mantik",
+      "title": "Tümleme (mantık)",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "populer-bilim",
+      "title": "Popüler bilim",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

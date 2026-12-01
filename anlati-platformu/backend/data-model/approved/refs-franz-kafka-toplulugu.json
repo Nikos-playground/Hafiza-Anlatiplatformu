@@ -1,0 +1,50 @@
+{
+  "record_id": "franz-kafka-toplulugu",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "kafka-1915",
+      "title": "Kafka: Dönüşüm",
+      "score": 0.99,
+      "reason": "Ortak kavram: prag"
+    },
+    {
+      "id": "dava-kafka-romani",
+      "title": "Dava (Kafka romanı)",
+      "score": 0.99,
+      "reason": "Ortak kavram: yıl"
+    },
+    {
+      "id": "nobel-edebiyat-odulu-sahipleri-listesi",
+      "title": "Nobel Edebiyat Ödülü sahipleri listesi",
+      "score": 0.95,
+      "reason": "Ortak kavram: dan"
+    },
+    {
+      "id": "apacik-radyo",
+      "title": "Apaçık Radyo",
+      "score": 0.86,
+      "reason": "Ortak kavram: tüm"
+    },
+    {
+      "id": "sovyetler-birligi-nde-edebiyat",
+      "title": "Sovyetler Birliği'nde edebiyat",
+      "score": 0.86,
+      "reason": "Ortak kavram: ayrıca"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "jakobenler",
+      "title": "Jakobenler",
+      "score": 0.76,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bilim-televizyon-1927",
+      "title": "Televizyon: Baird ve Farnsworth",
+      "score": 0.76,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

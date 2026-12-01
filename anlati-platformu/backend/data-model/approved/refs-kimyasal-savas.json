@@ -1,0 +1,49 @@
+{
+  "record_id": "kimyasal-savas",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "aeronomi",
+      "title": "Aeronomi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "agir-silah",
+      "title": "Ağır silah",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "astronot",
+      "title": "Astronot",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bilim-felsefesi",
+      "title": "Bilim felsefesi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bilimsel-teori",
+      "title": "Bilimsel teori",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "dyson-kuresi",
+      "title": "Dyson küresi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "epistemolojik-anarsizm",
+      "title": "Epistemolojik anarşizm",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

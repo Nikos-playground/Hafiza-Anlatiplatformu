@@ -1,0 +1,64 @@
+{
+  "id": "hexactinellida",
+  "type": "E5_Event",
+  "title": "Hexactinellida",
+  "time_span": {
+    "begin": "1894",
+    "end": "1994"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "bilim",
+  "core_sentence": "Hexactinellid süngerler veya Cam süngerler, dört ya da altı uçlu silisli spiküllerden oluşmuş bir iskelete sahip sünger sınıfıdır.",
+  "detail_sentences": [
+    "Hexactinellid süngerler veya Cam süngerler, dört ya da altı uçlu silisli spiküllerden oluşmuş bir iskelete sahip sünger sınıfıdır.",
+    "Genellikle Porifera şubesindeki diğer süngerlerle birlikte sınıflandırılırlar, ancak bazı araştırmacılar onların kendi şubeleri Symplasma'yı hak edecek kadar farklı olduklarını düşünürler.",
+    "Bazı uzmanlar cam süngerlerin dünyadaki en uzun ömürlü hayvanlar olduğuna inanıyor; bu bilim adamları geçici olarak maksimum 15.000 yıla kadar bir yaş tahmin ediyorlar.",
+    "Cam süngerler nispeten nadirdir ve çoğunlukla deniz seviyesinden 450 ila 900 metre (1.480 ila 2.950&nbsp;ft) arasındaki derinliklerde bulunur.",
+    "Oopsacas minuta türü sığ suda bulunmuş olsa da, diğerleri çok daha derinlerde bulunmuştur.",
+    "Özellikle Antarktika ve Kuzey Pasifik sularında yaygın olmalarına rağmen, dünyanın tüm okyanuslarında bulunurlar.",
+    "Boyları 10 ila 30 cm arasında değişen, az çok kupa şeklindeki hayvanlardır.",
+    "İç iskeletleri, silika ile kaynaşmış spiküllererden oluşan sağlam olan kafese, nispeten simetrik bir gövdeye ve birçok türde iskeletle oluşturulmuş bir elek vasıtasıyla dışarıya açılan büyük bir merkezi boşluğa sahiptir.",
+    "Bazı cam sünger türleri, resifler veya biyohermler oluşturmak için bir araya gelebilirler.",
+    "Genellikle soluk renktedirler.Renkleri, beyazdan turuncuya değişir.",
+    "Tüm cam süngerlerin farklı boyutlara ulaşma potansiyeli vardır, ancak ortalama maksimum büyümenin yaklaşık 32 santimetre uzunluğunda olduğu tahmin edilmektedir.",
+    "Hatta bazıları bu uzunluğu aşar ve uzunluklarını 1 metreye kadar uzatmaya devam eder.",
+    "Ancak yaklaşık 1 metre büyüyen bir cam süngeri için tahmini yaşam süresi yaklaşık 200 yıldır.",
+    "Bu canlılar uzun ömürlüdür, ancak tam yaşını ölçmek zordur; modellemeye dayalı bir çalışma ile bir Scolymastra joubini örneğinin tahmini yaşı 23.000 yıl olarak hesaplanmıştır, ancak son buzul maksimumundan bu yana deniz seviyelerindeki değişiklikler nedeniyle, maksimum yaşının hiç olmadığı düşünülmektedir.",
+    "Genel olarak 15.000 yıldan fazla yaşadıkları kabul edilir.",
+    "Cam süngerler, sığ sularda nadir görünürler.",
+    "Antarktika'da iki tür buzun 33 metre altında sığ sularda bulunur.",
+    "Akdeniz'deki bir tür ise derin su birikintisi olan bir mağarada bulunmaktadır (Boury-Esnault & Bilezik (1994)).",
+    "Dosya:Staurocalyptus- noaa photo expl0951.jpg|Staurocalyptus sp.",
+    "Dosya:SpongeXenophorid.jpg|Bir üzerinde Hexactinellid sünger xenophorid Gastropod.",
+    "Dosya:Pattersonia ulrichi Rauff, 1894.JPG|Pattersonia ulrichi Rauff, 1894; Ohio, Cincinnati yakınlarında bir Ordovisyen hekzaktinellid sünger.",
+    "Bilinen en eski cam süngerler, Kambriyen veya geç Neoproterozoik'e tarihlenmiştir.",
+    "Fosil olarak demosponglara göre oldukça yaygındırlar, ancak bunun spiküllerinin sponginden daha sağlam olması ve daha iyi fosilleşmesi nedeniyle olduğu düşünülmektedir.",
+    "Hemen hemen tüm süngerler gibi, cam süngerler de kamçı ile bir dizi küçük gözenek içinden su çekerler."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Hexactinellida?oldid=37886968",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:55:55Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Hexactinellida](https://tr.wikipedia.org/wiki/Hexactinellida?oldid=37886968) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Hexactinellida",
+    "oldid": 37886968,
+    "revision_timestamp": "2026-09-05T14:45:57Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Hexactinellida?oldid=37886968",
+    "redirected_from": "Hexactinellida",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Hexactinellida",
+        "oldid": 37886968,
+        "permalink": "https://tr.wikipedia.org/wiki/Hexactinellida?oldid=37886968"
+      }
+    ],
+    "record_id": "hexactinellida"
+  }
+}

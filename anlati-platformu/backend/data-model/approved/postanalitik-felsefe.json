@@ -1,0 +1,50 @@
+{
+  "id": "postanalitik-felsefe",
+  "type": "E5_Event",
+  "title": "Postanalitik felsefe",
+  "time_span": {
+    "begin": "2000",
+    "end": "2000"
+  },
+  "actors": [],
+  "place": "Dünya",
+  "discipline": "felsefe",
+  "core_sentence": "Postanalitik felsefe, İngilizce konuşan ülkelerde baskın düşünce ekolü olan analitik felsefeden kopmayı ifade eder.",
+  "detail_sentences": [
+    "Postanalitik felsefe, İngilizce konuşan ülkelerde baskın düşünce ekolü olan analitik felsefeden kopmayı ifade eder.",
+    "\"Postanalitik felsefe\" kavramı sınırları kesin bir biçimde çizilmiş felsefi bir hareket değildir, oldukça muğlaktır.",
+    "Postanalitik filozoflar insan düşüncesinin, geleneğin, faydanın ve sosyal ilerlemenin keyfiliğini vurgular.",
+    "Pek çok postanalitik filozof analitik bir çizgide ve alışıldık biçimde analitik konular üzerine yazar.",
+    "Richard Rorty, postanalitik felsefenin amacının analitik felsefeye karşı çıkmak değil, felsefeyi diğer tüm bilgi iddialarının türetilmesi gereken sondan bir önceki bilgi formu yapma umuduna itiraz etmek olduğunu söylüyor.",
+    "Rorty, bu şekilde felsefe yapma tarzına, aydınlanma filozoflarının tasarladığı felsefe projesinin artık bekleneni verememesi üzerine bu işi başka kurumlar üstendiği için post-felsefe demeyi yeğliyordu.",
+    "John Rajchman & Cornel West, Post-Analytic Philosophy, Columbia University Press, 1985.",
+    "Terim, Descartes gibi modern filozoflar tarafından verilen 'nesnel gerçek' tanımını terk etmeyi savunan Amerikan pragmatizmiyle yakından ilişkilidir.",
+    "Richard Rorty \"Bana göre analitik felsefenin profesyonel yöntemlerini tutmalı, sadece soyut düşünce yanını bir kenara bırakmalıyız.",
+    "Yıllar yılı aşırı derecede profesyonelliğin çok faydalı olduğunu düşünüyorum.\" diyordu.",
+    "Analitik felsefeyi bir tarz olarak eleştirmek istemiyorum."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Postanalitik_felsefe?oldid=33624435",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Postanalitik felsefe](https://tr.wikipedia.org/wiki/Postanalitik_felsefe?oldid=33624435) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Postanalitik felsefe",
+    "oldid": 33624435,
+    "revision_timestamp": "2024-08-07T09:23:12Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Postanalitik_felsefe?oldid=33624435",
+    "redirected_from": "Postanalitik felsefe",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Postanalitik felsefe",
+        "oldid": 33624435,
+        "permalink": "https://tr.wikipedia.org/wiki/Postanalitik_felsefe?oldid=33624435"
+      }
+    ]
+  }
+}

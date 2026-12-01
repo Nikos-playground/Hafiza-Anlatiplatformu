@@ -1,0 +1,50 @@
+{
+  "record_id": "richard-dedekind",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "ernst-zermelo",
+      "title": "Ernst Zermelo",
+      "score": 0.99,
+      "reason": "Ortak kavram: alman"
+    },
+    {
+      "id": "naif-kume-teorisi",
+      "title": "Naif küme teorisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: teorisi"
+    },
+    {
+      "id": "carolyne-zu-sayn-wittgenstein",
+      "title": "Carolyne zu Sayn-Wittgenstein",
+      "score": 0.99,
+      "reason": "Ortak kavram: yıllık"
+    },
+    {
+      "id": "dunya-savasi",
+      "title": "Dünya savaşı",
+      "score": 0.99,
+      "reason": "Ortak kavram: alman"
+    },
+    {
+      "id": "thoralf-skolem",
+      "title": "Thoralf Skolem",
+      "score": 0.98,
+      "reason": "Ortak kavram: der"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "nephan-saran",
+      "title": "Nephan Saran",
+      "score": 0.94,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "annus-mirabilis-makaleleri",
+      "title": "Annus Mirabilis makaleleri",
+      "score": 0.93,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

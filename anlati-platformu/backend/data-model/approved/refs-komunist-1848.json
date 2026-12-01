@@ -1,0 +1,21 @@
+{
+  "record_id": "komunist-1848",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "fransiz-1789",
+      "type": "E5_Event",
+      "title": "Fransız Devrimi",
+      "score": 0.6,
+      "reason": "Devrim ve ideoloji"
+    },
+    {
+      "id": "rus-1917",
+      "type": "E5_Event",
+      "title": "Rus Devrimi",
+      "score": 0.6,
+      "reason": "Sosyalizm"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

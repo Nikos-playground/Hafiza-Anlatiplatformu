@@ -1,0 +1,50 @@
+{
+  "record_id": "muhammed",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "islam-devleti-2",
+      "title": "İslam devleti",
+      "score": 0.99,
+      "reason": "Ortak kavram: iyi"
+    },
+    {
+      "id": "mekke",
+      "title": "Mekke",
+      "score": 0.99,
+      "reason": "Ortak kavram: muhammed"
+    },
+    {
+      "id": "kur-an",
+      "title": "Kur'an",
+      "score": 0.99,
+      "reason": "Ortak kavram: muhammed"
+    },
+    {
+      "id": "cuma-namazi",
+      "title": "Cuma namazı",
+      "score": 0.99,
+      "reason": "Ortak kavram: arapça"
+    },
+    {
+      "id": "ali",
+      "title": "Ali",
+      "score": 0.99,
+      "reason": "Ortak kavram: muhammed"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "turkiye-de-mimarlik",
+      "title": "Türkiye'de mimarlık",
+      "score": 0.92,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "tevhit-edebiyat",
+      "title": "Tevhit (edebiyat)",
+      "score": 0.86,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

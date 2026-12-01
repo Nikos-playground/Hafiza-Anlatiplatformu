@@ -1,0 +1,50 @@
+{
+  "record_id": "askeri-teknoloji",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "formal-bilim",
+      "title": "Formal bilim",
+      "score": 0.99,
+      "reason": "Ortak kavram: olmayan"
+    },
+    {
+      "id": "askeri-sosyoloji",
+      "title": "Askerî sosyoloji",
+      "score": 0.99,
+      "reason": "Ortak kavram: asker"
+    },
+    {
+      "id": "bilim-ve-utopya",
+      "title": "Bilim ve Ütopya",
+      "score": 0.99,
+      "reason": "Ortak kavram: nedeniyle"
+    },
+    {
+      "id": "bilim-climate-2023",
+      "title": "İklim Krizi: Küresel Isınma",
+      "score": 0.89,
+      "reason": "Ortak kavram: nedeniyle"
+    },
+    {
+      "id": "bilim-tarihi",
+      "title": "Bilim tarihi",
+      "score": 0.85,
+      "reason": "Ortak kavram: özellikle"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "islami-demokrasi",
+      "title": "İslami demokrasi",
+      "score": 0.82,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ww2-1939",
+      "title": "İkinci Dünya Savaşı",
+      "score": 0.82,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

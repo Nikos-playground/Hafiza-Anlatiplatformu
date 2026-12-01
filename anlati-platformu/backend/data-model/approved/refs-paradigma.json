@@ -1,0 +1,43 @@
+{
+  "record_id": "paradigma",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "bilimsel-teori",
+      "title": "Bilimsel teori",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "dyson-kuresi",
+      "title": "Dyson küresi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "epistemolojik-anarsizm",
+      "title": "Epistemolojik anarşizm",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kutlecekimsel-dalgalarin-ilk-gozlemi",
+      "title": "Kütleçekimsel dalgaların ilk gözlemi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ongoru-gucu",
+      "title": "Öngörü gücü",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "viyana-cevresi",
+      "title": "Viyana Çevresi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

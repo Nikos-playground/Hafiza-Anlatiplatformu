@@ -1,0 +1,50 @@
+{
+  "record_id": "aktuel-arkeoloji",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "populer-bilim",
+      "title": "Popüler bilim",
+      "score": 0.97,
+      "reason": "Ortak kavram: dergi"
+    },
+    {
+      "id": "orta-cag-felsefesi",
+      "title": "Orta Çağ felsefesi",
+      "score": 0.93,
+      "reason": "Ortak kavram: klasik"
+    },
+    {
+      "id": "bilim-akademisi",
+      "title": "Bilim Akademisi",
+      "score": 0.87,
+      "reason": "Ortak kavram: amaçlayan"
+    },
+    {
+      "id": "bodrum-kalesi",
+      "title": "Bodrum Kalesi",
+      "score": 0.79,
+      "reason": "Ortak kavram: arkeoloji"
+    },
+    {
+      "id": "turk-edebiyatinda-siir",
+      "title": "Türk edebiyatında şiir",
+      "score": 0.75,
+      "reason": "Ortak kavram: ayrıca"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "cernobil-faciasi",
+      "title": "Çernobil Faciası",
+      "score": 0.68,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "avrupa-tarihi",
+      "title": "Avrupa tarihi",
+      "score": 0.66,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

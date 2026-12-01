@@ -1,0 +1,50 @@
+{
+  "record_id": "efektif-alan-teorisi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "kuantum-kutlecekimi",
+      "title": "Kuantum kütleçekimi",
+      "score": 0.99,
+      "reason": "Ortak kavram: kuramı"
+    },
+    {
+      "id": "nesnel-cokus-teorisi",
+      "title": "Nesnel çöküş teorisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: gerçek"
+    },
+    {
+      "id": "sicim-teorisi",
+      "title": "Sicim teorisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: mekanik"
+    },
+    {
+      "id": "emeviler-2",
+      "title": "Emevîler",
+      "score": 0.92,
+      "reason": "Ortak kavram: gerçek"
+    },
+    {
+      "id": "formal-bilim",
+      "title": "Formal bilim",
+      "score": 0.85,
+      "reason": "Ortak kavram: gerçek"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "gercek-utopik-sosyoloji",
+      "title": "Gerçek ütopik sosyoloji",
+      "score": 0.84,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "diyalektik-materyalizm",
+      "title": "Diyalektik materyalizm",
+      "score": 0.76,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

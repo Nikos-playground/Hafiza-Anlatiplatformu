@@ -1,0 +1,25 @@
+{
+  "record_id": "gelibolulu-mustafa-ali",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "ace-sultanligi",
+      "title": "Açe Sultanlığı",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bosna-hersek-teki-yahudilerin-tarihi",
+      "title": "Bosna-Hersek'teki Yahudilerin tarihi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "orta-avrupa-mutfagi",
+      "title": "Orta Avrupa mutfağı",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

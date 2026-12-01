@@ -1,0 +1,57 @@
+{
+  "id": "asosyal",
+  "type": "E5_Event",
+  "title": "Asosyal",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "Roma",
+  "discipline": "sosyoloji",
+  "core_sentence": "Asosyal, sosyal olmayan insan davranışları sergileyen bireye verilen ad.",
+  "detail_sentences": [
+    "Asosyal, sosyal olmayan insan davranışları sergileyen bireye verilen ad.",
+    "Asosyallik sosyal etkileşim ile meşgul olmak için motivasyon eksikliği veya yalnız faaliyetlere olan ilgiyi ifade eder.",
+    "Asosyallik avolisyon ile ilişkilendirilebilir, ancak sosyal ilişkiler için sınırlı fırsatların bir tezahürü de olabilir.",
+    "Asosyallik toplum tarafından tamamen olumsuz bir özellik olarak algılanmak zorunda değildir, çünkü asosyallik hakim fikirlere muhalif olduğunu ifade etmenin bir yolu olarak kullanılmıştır.",
+    "Başta Hinduizm, Jainizm, Roma Katolikliği, Doğu Ortodoksluğu, Budizm ve Sufizm olmak üzere birçok mistik ve monastik geleneğinde arzu edilen bir özellik olarak görülür.",
+    "Asosyal, kalabalık ortamlarda bulunmayı sevmeyen ve bu ortamlarda genelde saklanma isteği içinde olan kişidir.",
+    "Kimsenin olmadığı sakin yerler bu tip insanlar için her zaman ilgi çekicidir.",
+    "Bu davranışlar bireyin toplumdan zamanla uzaklaşmasına neden olur.",
+    "Asosyallik mesleki durumlardan da kaynaklanabilmektedir ve bir veya iki örnekle asosyalliği kısıtlamak yanlış olabilir.",
+    "Psikolojik kalıtımların yanı sıra gündelik hayatında ve faaliyetlerinde aşırı sosyal olan insanlar da özel hayatlarında asosyal davranışlar ve tutumlar sergileyebilmektedir.",
+    "Bunun yanında en önemli etkenlerden sayılabilecek bir diğer unsur da kişilerin insanlarla ilişkilerinde yanılgılarından kaynaklanan bir asosyalliktir.",
+    "Buna kısmen toplumdan kendini izole etmek denebilir.",
+    "Psikolojik olgular ve hayatımızdaki süreçlerin etkilediği sadece genetik olarak algılanamayacak bir durumdur.",
+    "Temel olarak yoğun iş ve şehir hayatı içerisinde karşımıza çıkan ilk problem strestir.",
+    "İlerleyen ve terapi görmeyen, tedbir alınmayan süreçte depresyona dönüşmesi kaçınılmazdır.",
+    "Ağır tedavi görmemiş depresyon vakalarında sıklıkla karşılaşılan durum ise kısmen asosyalliktir.",
+    "Sonuçta nedenleri olan bir durum ve birdenbire ya da kalıtımsal olarak ortaya çıkmış bir tutum değildir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Asosyal?oldid=35349110",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:02:20Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Asosyal](https://tr.wikipedia.org/wiki/Asosyal?oldid=35349110) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Asosyal",
+    "oldid": 35349110,
+    "revision_timestamp": "2025-05-13T16:59:41Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Asosyal?oldid=35349110",
+    "redirected_from": "Asosyal",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Asosyal",
+        "oldid": 35349110,
+        "permalink": "https://tr.wikipedia.org/wiki/Asosyal?oldid=35349110"
+      }
+    ],
+    "record_id": "asosyal"
+  }
+}

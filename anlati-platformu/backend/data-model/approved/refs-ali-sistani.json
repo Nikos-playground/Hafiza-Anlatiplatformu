@@ -1,0 +1,19 @@
+{
+  "record_id": "ali-sistani",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "carsaf-giyim",
+      "title": "Çarşaf (giyim)",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "velayet-i-fakih-ya-hukumet-i-islami",
+      "title": "Velâyet-i Fakih yâ Hükûmet-i İslamî",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

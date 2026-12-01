@@ -1,0 +1,50 @@
+{
+  "record_id": "eskisehir-arkeoloji-muzesi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "kocaeli-arkeoloji-muzesi",
+      "title": "Kocaeli Arkeoloji Müzesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: bulunan"
+    },
+    {
+      "id": "gaziantep-arkeoloji-muzesi",
+      "title": "Gaziantep Arkeoloji Müzesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: bulunan"
+    },
+    {
+      "id": "izmir-arkeoloji-muzesi",
+      "title": "İzmir Arkeoloji Müzesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: eserlerin"
+    },
+    {
+      "id": "sinop-arkeoloji-muzesi",
+      "title": "Sinop Arkeoloji Müzesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: bulunan"
+    },
+    {
+      "id": "canakkale-arkeoloji-muzesi",
+      "title": "Çanakkale Arkeoloji Müzesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: arkeoloji"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "ahmet-arif-edebiyat-muzesi",
+      "title": "Ahmet Arif Edebiyat Müzesi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "cami",
+      "title": "Cami",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

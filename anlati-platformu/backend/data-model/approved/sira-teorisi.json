@@ -1,0 +1,66 @@
+{
+  "id": "sira-teorisi",
+  "type": "E5_Event",
+  "title": "Sıra teorisi",
+  "time_span": {
+    "begin": "2000",
+    "end": "2000"
+  },
+  "actors": [],
+  "place": "Dünya",
+  "discipline": "mantik",
+  "core_sentence": "Sıra teorisi, ikili bağıntıları kullanma sırasının sezgisel kavramını inceleyen bir matematik dalıdır.",
+  "detail_sentences": [
+    "Sıra teorisi, ikili bağıntıları kullanma sırasının sezgisel kavramını inceleyen bir matematik dalıdır.",
+    "Bu ilke ve kümeler teorisi arasındaki ilişki hakkında bilgi için ayrıca İyi-sıralılık ilkesi Makalesi'ne bakabilirsiniz.",
+    "\"Bu, şundan daha küçüktür\" veya \"bu, şundan daha öncedir\" gibi durumları inceler.",
+    "Bir küme ve o küme üzerinde aşağıda tarif edilecek olan ikili bir bağıntıyı içeren aksiyomatik sistemlere denir.",
+    "Kümemize X, bağıntımıza R adını verecek olursak, aşağıdaki aksiyomların sağlandığını varsayarız.",
+    "X kümesinin herhangi iki a ve b elemanı için R(a, b) ve R(b, a) bağıntıları sağlanıyorsa, a=b olmalıdır.",
+    "(hem a\\leq b hem de b\\leq a sağlanıyorsa a=b dir diye düşünülebilir, antisimetrik olma özelliği olarak bilinir.)",
+    "X kümesinin herhangi üç a, b ve c elemanı için hem R(a, b) hem de R(b, c) bağıntıları sağlanıyorsa, o zaman R(a, c) bağıntısı da sağlanmalıdır.",
+    "(hem a\\leq b hem de b\\leq c ise a\\leq c de olmalıdır diye de düşünülebilir, geçişkenlik özelliği olarak bilinir)",
+    "(Doğal sayılar, \\leq bağıntısı) -- (Rasyonel sayılar, \\leq bağıntısı) -- (Reel sayılar, \\leq bağıntısı) -- (Kümeler Uzayı*, \\subset bağıntısı)",
+    "Eğer elimizdeki sıralama nesnesi, yukardaki aksiyomlara ek başka varsayımlar sağlamıyorsa elimizdeki sıralamaya \"kısmi sıralama\" denir.",
+    "Eğer yukardaki aksiyomlara ek olarak X ten seçeceğimiz herhangi iki elemanı karşılaştırabiliyorsak (yani R(a, b) ve R(b, a) bağıntılarından biri mutlaka doğru olmak zorundaysa) o zaman elimizdeki sıralamaya doğrusal sıralama denir.",
+    "Yukardaki örneklerden (Doğal Sayılar, \\leq ), (Rasyonel Sayılar, \\leq ) ve (Reel Sayılar, \\leq ) aynı zamanda doğrusal sıralamalara da örneklerken, (Kümeler Uzayı, \\subset bağıntısı), doğrusal olmayan kısmi bir sıralamadır.",
+    "Nedeni herhangi iki kümeyi \\subset bağıntısına göre karşılaştırmanın mümkün olmamasıdır.",
+    "Son olarak, doğrusal sıralama şartlarını sağlayan (X, R) sıralamalarından, \"X in her alt kümesinin bir en küçük eleman içermesi şartı\"nı sağlayanlara iyi-sıralama denir.",
+    "Yukarıdaki örneklerden reel sayılar ve doğal sayılar iyi-sıralama iken, rasyonel sayılar iyi sıralama değildir.",
+    "Örnek olarak \"karekök ikiden büyük rasyonel sayılar\" kümesinin en küçük bir elemanı olmaması verilebilir.",
+    "Boş olmayan her sonlu kümenin bir en üst ve en alt kümeye sahip olduğu kafesler elde edilir.",
+    "X kümesinin her a elemanı için R(a, a) bağıntısı sağlanmalıdır.",
+    "( a\\leq a şeklinde düşünülebilir, yansıma özelliği olarak bilinir.)",
+    "Her sıralama nesnesi bir topolojik uzay yapısına sahiptir.",
+    "Bu yapının açık kümelerinin temeli \"öyle x elemanları ki a\\leq x\\leq b \" şeklinde ifade edilebilen kümelerden oluşur, a veya b az önceki formülde gözükmüyor da olabilirler.",
+    "Zorn'un Lemması, sayesinde kısmi sıralamalar matematiğin pek çok alanında uygulama bulmuşlardır.",
+    "Mesela halka'larda maksimal ideallerin varlığı Zorn'un Lemması ve ideallarin \\subset bağıntısına göre kısmi bir sıralama oluşturduğu gerçeği kullanılarak ispatlanır.",
+    "Reel sayılar kümesinin rasyonel sayılar kümesini kullanılarak oluşturulmasının bir temeli de Alman matematikçi Richard Dedekind tarafından verilmiştir.",
+    "Dedekind'in yöntemi rasyonel sayılar kümesinin bir iyi-sıralama haline getirilmesine dayanır.",
+    "İyi sıralamar matematikte nispeten nadir gözlenen, çok güçlü özellikler içeren objelerdir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/S%C4%B1ra_teorisi?oldid=36767320",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Sıra teorisi](https://tr.wikipedia.org/wiki/S%C4%B1ra_teorisi?oldid=36767320) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Sıra teorisi",
+    "oldid": 36767320,
+    "revision_timestamp": "2026-02-05T11:54:05Z",
+    "permalink": "https://tr.wikipedia.org/wiki/S%C4%B1ra_teorisi?oldid=36767320",
+    "redirected_from": "Sıra teorisi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Sıra teorisi",
+        "oldid": 36767320,
+        "permalink": "https://tr.wikipedia.org/wiki/S%C4%B1ra_teorisi?oldid=36767320"
+      }
+    ]
+  }
+}

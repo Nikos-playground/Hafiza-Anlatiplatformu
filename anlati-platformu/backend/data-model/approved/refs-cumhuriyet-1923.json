@@ -1,0 +1,24 @@
+{
+  "record_id": "cumhuriyet-1923",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "ataturk-1919",
+      "title": "Mustafa Kemal ve Kurtuluş Savaşı",
+      "score": 0.7
+    },
+    {
+      "id": "kurtulus-1919",
+      "title": "Kurtuluş Savaşı",
+      "score": 0.7
+    },
+    {
+      "id": "harf-1928",
+      "type": "E5_Event",
+      "title": "Harf Devrimi",
+      "score": 0.6,
+      "reason": "Cumhuriyet reformları"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

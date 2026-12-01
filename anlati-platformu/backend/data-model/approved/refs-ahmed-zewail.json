@@ -1,0 +1,19 @@
+{
+  "record_id": "ahmed-zewail",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "afrika-da-bilim-ve-teknoloji-tarihi",
+      "title": "Afrika'da bilim ve teknoloji tarihi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "paleolitik-diyet",
+      "title": "Paleolitik diyet",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

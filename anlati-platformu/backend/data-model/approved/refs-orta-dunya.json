@@ -1,0 +1,50 @@
+{
+  "record_id": "orta-dunya",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "cuce-orta-dunya",
+      "title": "Cüce (Orta Dünya)",
+      "score": 0.99,
+      "reason": "Ortak kavram: orta"
+    },
+    {
+      "id": "berlin-duvari-nin-yikilisi",
+      "title": "Berlin Duvarı'nın Yıkılışı",
+      "score": 0.92,
+      "reason": "Ortak kavram: tamamen"
+    },
+    {
+      "id": "carlos-veiga",
+      "title": "Carlos Veiga",
+      "score": 0.91,
+      "reason": "Ortak kavram: karşı"
+    },
+    {
+      "id": "mana",
+      "title": "Mana",
+      "score": 0.91,
+      "reason": "Ortak kavram: tamamen"
+    },
+    {
+      "id": "sputnik-1957",
+      "title": "Sputnik: uzay çağının başlangıcı",
+      "score": 0.85,
+      "reason": "Ortak kavram: başlangıcı"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "kur-an",
+      "title": "Kur'an",
+      "score": 0.84,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "hristiyan-bilim",
+      "title": "Hristiyan Bilim",
+      "score": 0.8,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

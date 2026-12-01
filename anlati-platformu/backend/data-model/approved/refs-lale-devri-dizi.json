@@ -1,0 +1,50 @@
+{
+  "record_id": "lale-devri-dizi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "ask-mantik-intikam",
+      "title": "Aşk Mantık İntikam",
+      "score": 0.99,
+      "reason": "Ortak kavram: dizi"
+    },
+    {
+      "id": "gaius-cassius-longinus",
+      "title": "Gaius Cassius Longinus",
+      "score": 0.99,
+      "reason": "Ortak kavram: adlı"
+    },
+    {
+      "id": "lemi-filozof",
+      "title": "Lemi Filozof",
+      "score": 0.99,
+      "reason": "Ortak kavram: dizisinde"
+    },
+    {
+      "id": "bilim-kurgudaki-bilim-imkansizin-ardindaki-fizik",
+      "title": "Bilim Kurgudaki Bilim: İmkânsızın Ardındaki Fizik",
+      "score": 0.99,
+      "reason": "Ortak kavram: adıyla"
+    },
+    {
+      "id": "pamukkale-arkeoloji-muzesi",
+      "title": "Pamukkale Arkeoloji Müzesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: yılları"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "i-muaviye",
+      "title": "I. Muâviye",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "dizi-televizyon",
+      "title": "Dizi (televizyon)",
+      "score": 0.9,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

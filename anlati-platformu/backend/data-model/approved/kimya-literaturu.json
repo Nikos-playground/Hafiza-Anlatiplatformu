@@ -1,0 +1,65 @@
+{
+  "id": "kimya-literaturu",
+  "type": "E5_Event",
+  "title": "Kimya literatürü",
+  "time_span": {
+    "begin": "1882",
+    "end": "1969"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "bilim",
+  "core_sentence": "Kimya araştırması yapmak için kullanılabilecek kaynaklar aşağıda listelenmiştir.",
+  "detail_sentences": [
+    "Kimya araştırması yapmak için kullanılabilecek kaynaklar aşağıda listelenmiştir.",
+    "Birincil kaynaklar arasında bilimsel yayınlar, patentler ve tezler sayılabilir.",
+    "Kimyadaki bilimsel yayınları izleyip bunları dizinleyen en önemli kaynak Chemical Abstracts'dır.",
+    "Onun kapsamına alınan dergi sayısı 12.000 kadardır.",
+    "Özgün dergiler, bilim dernekleri ve ticarî kuruluşlar tarafından yayınlanır.",
+    "Patentler, pratik yararı ve uygulanabilirliği olan yeni buluşlardır.",
+    "Patent kaynakları aşağıdaki gibi sınıflandırılabilir: Bilimsel ve teknik dergiler: birçok özetçe dergisi, patentlerin özetçesini yayınlar.",
+    "Ancak bu yayınlar belirli alanlara odaklanmışlardır, kimyanın tamamını kapsamazlar.",
+    "Bunların bazı örnekleri: Chemical Abstracts Zeitschrift für Angevante Chemie (1887-): Alman patentleri Chemiker-Zeitung (1882-) Journal of Applied Chemistry (1954-) verilebilir.",
+    "Patent ofislerinin resmî yayınları: Bunlarda patentlerin özetleri, adları ve numaraları yayınlanır.",
+    "Official Gazette of the U.S. Patent Office (Amerika Birleşik Devletleri) Official Journal of the Patent Office (Birleşik Krallık) Patent Office Record (Kanada) Auszuge Avsden Patents Crifter (Almanya) Bulletin Officiel de la Propriété Industrielle (Fransa) Tezler.",
+    "Üniversitelerde yüksek lisans, doktora ve doçentlik derecelerini almak için bastırılarak sunulan araştırma raporları da birincil kaynaklardır.",
+    "Türkiye'de ULAKBİM yılda bir Tez duyuru bülteni yayınlayarak Türk üniversitelerinde kabul edilmiş doçentlik, doktora ve uzmanlık tezlerini bildirir.",
+    "Bu kaynaklarda, birincil kaynaklardaki bilgi özetlenir, tartışılarak derlenir, dizinlere veya düzenlenmiş kaynaklar olan kaynak yapıtlara yani kaynak kitaplara, el kitaplarına, sözlüklere, monograflara, ansiklopedilere ve ders kitaplarına geçim yapılır.",
+    "Chemical Abstracts (1907-) Chemistches Zentralblatt (1897-) British Abstracts (1953-) Chemischer Informatunsdients Özetçe öncesi duyuru servisleri.",
+    "Current Chemical Papers (1954-1969) Chemical Titles (1960) Current Contents (1958-) Chemical-Biological Actualties (1965-) Tarama yazıları dergileri.",
+    "Organik kimyada tarama yazıları için iki önemli kılavuz vardır: Index of reviews in organic chemistry Index to reviews, symposia volumes and monographs Dizinler (İndeksler).",
+    "Belirli bir bilginin varlığını, yerini veya bulunma yollarını gösteren araçlardır.",
+    "Yazar dizinleri Konu dizinleri Formül dizinleri Patent dizinleri Kaynak yapıtlar.",
+    "Kimya'nın her dalı için geçerlidir.",
+    "Sık sık basılmazlar ve verdikleri bilgi güncel olmayabilir.",
+    "El kitapları: Kimyacıların en çok yararlanacağı, en genel ve güvenilir bilgi, kimyacıya yetecek kadar fizik ve matematik bilgisiyle beraber el kitaplarında toplanmıştır.",
+    "Kaynak kitaplar: Kimya bilgisini eleştirisi ile beraber kaynak göstererek veren bir monograftan daha geniş kapsamlıdır.",
+    "Monograflar: Belli ve tek bir konuda çağdaş bilginin ayrıntılı tarandığı bir eser olarak tanımlanır.",
+    "Ansiklopediler: Genel kimyadaki veya bilim dallarındaki konuların tartışıldığı ayrı bölümlerden oluşur, düzenleme çoğunlukla alfabetiktir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Kimya_literat%C3%BCr%C3%BC?oldid=33825752",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:35:03Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Kimya literatürü](https://tr.wikipedia.org/wiki/Kimya_literat%C3%BCr%C3%BC?oldid=33825752) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Kimya literatürü",
+    "oldid": 33825752,
+    "revision_timestamp": "2024-09-19T09:38:56Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Kimya_literat%C3%BCr%C3%BC?oldid=33825752",
+    "redirected_from": "Kimya literatürü",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Kimya literatürü",
+        "oldid": 33825752,
+        "permalink": "https://tr.wikipedia.org/wiki/Kimya_literat%C3%BCr%C3%BC?oldid=33825752"
+      }
+    ],
+    "record_id": "kimya-literaturu"
+  }
+}

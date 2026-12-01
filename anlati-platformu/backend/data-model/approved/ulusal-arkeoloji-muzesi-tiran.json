@@ -1,0 +1,43 @@
+{
+  "id": "ulusal-arkeoloji-muzesi-tiran",
+  "type": "E5_Event",
+  "title": "Ulusal Arkeoloji Müzesi (Tiran)",
+  "time_span": {
+    "begin": "1948",
+    "end": "2000"
+  },
+  "actors": [],
+  "place": "Osmanlı İmparatorluğu",
+  "discipline": "antropoloji",
+  "core_sentence": "Ulusal Arkeoloji Müzesi , Arnavutluk'un başkenti Tiran'da bulunan bir arkeoloji müzesidir.",
+  "detail_sentences": [
+    "Ulusal Arkeoloji Müzesi , Arnavutluk'un başkenti Tiran'da bulunan bir arkeoloji müzesidir.",
+    "Ayrıca ülkede birçok arkeolojik keşif gezisi yapmaktan sorumludur ve Dıraç Arkeoloji Müzesi de dahil olmak üzere ülkedeki diğer müzelerin ana kurumu olarak faaliyet göstermektedir.",
+    "Müze, Arnavutluk Bilimler Akademisi arkeoloji enstitüsüne bağlıdır ve ülkedeki arkeolojik keşiflerin araştırmasını sunmaktadır.",
+    "Müze, Prehistorik ve Antik Çağ dönemlerinden Orta Çağ, Osmanlı ve Modern dönemlere kadar olan 2000'den fazla eser sergilenmektedir ve bu eserler antik mücevherlerden Roma heykellerine, müzenin katıldığı arkeolojik geziler sırasında bulunan kabuklu deniz hayvanlarıyla kaplı geniş kil çömleklere kadar uzanmaktadır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Ulusal_Arkeoloji_M%C3%BCzesi_(Tiran)?oldid=30856679",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Ulusal Arkeoloji Müzesi (Tiran)](https://tr.wikipedia.org/wiki/Ulusal_Arkeoloji_M%C3%BCzesi_(Tiran)?oldid=30856679) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Ulusal Arkeoloji Müzesi (Tiran)",
+    "oldid": 30856679,
+    "revision_timestamp": "2023-12-23T18:36:25Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Ulusal_Arkeoloji_M%C3%BCzesi_(Tiran)?oldid=30856679",
+    "redirected_from": "Ulusal Arkeoloji Müzesi (Tiran)",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Ulusal Arkeoloji Müzesi (Tiran)",
+        "oldid": 30856679,
+        "permalink": "https://tr.wikipedia.org/wiki/Ulusal_Arkeoloji_M%C3%BCzesi_(Tiran)?oldid=30856679"
+      }
+    ]
+  }
+}

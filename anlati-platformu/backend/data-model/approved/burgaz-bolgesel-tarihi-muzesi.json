@@ -1,0 +1,54 @@
+{
+  "id": "burgaz-bolgesel-tarihi-muzesi",
+  "type": "E5_Event",
+  "title": "Burgaz Bölgesel Tarihi Müzesi",
+  "time_span": {
+    "begin": "1912",
+    "end": "2000"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "tarih",
+  "core_sentence": "Burgaz Bölgesel Tarihi Müzesi, Burgaz'ın tam merkezinde yerleşimli dört ayrı binada bulunan dört sergiden oluşmaktadır – Arkeoloji, Etnografi, Tarih ve Doğa-bilim temalı dört sergi.",
+  "detail_sentences": [
+    "Burgaz Bölgesel Tarihi Müzesi, Burgaz'ın tam merkezinde yerleşimli dört ayrı binada bulunan dört sergiden oluşmaktadır – Arkeoloji, Etnografi, Tarih ve Doğa-bilim temalı dört sergi.",
+    "Burgaz Müzesi, Burgaz topraklarının tarihi geçmişini gün ışığına çıkartmak yönünde çalışan aydınlardan oluşan Debelt Arkeoloji Kuruluşuna bağlı Özel bir Müze olarak 1912 yılında kurulmuştur.",
+    "Müzenin ilk Yöneticisi Pavel Vodeniçarov dur.",
+    "Bugas'da ilk müze koleksiyonları 20. yüzyılın ilk yarısında oluşturulmuştur ve Burgaz çevresindeki arazilerde bulunan arkeolojik değerlere odaklıdır.",
+    "Sozopol, Nesebar, Karnobat bölgelerinden eşyalar dahil edilmiştir.",
+    "1946 yılında Debelt Arkeoloji Kuruluşunun Yönetimi Müzeyi Belediyeye teslim etmiştir ve böylece müzemiz Burgaz Milli Müzesi ilan edilmiştir.",
+    "Müze müdürlüğüne genç bilim insanı ve arkeolog İvan Gilibov (1918 – 1978 г.) atanmıştır.",
+    "İvan Gilibov'un yaptığı incelemeler Güneydoğu Bulgaristan'daki arkeoloji bilimi ve çağdaş müzeciliğin temellerini oluşturmuştur.",
+    "1951 yılında onun yönetimi altında “Burgaz Milli Müzesinden Haberler” serisinin ilk cildi çıkmıştır.",
+    "Önsözünde Gilibov şöyle yazmıştır: “Bu ilk cilt bir başlangıçtır, ancak aynı zamanda sona ermiş bir gelişim döneminin de belgesidir…” 1953 yılında Milli Müze İl Müzesine dönüştürülmüştür, daha sonra ise “Kültürel ve Tarihi Miras” İl Müdürlüğü olmuştur.",
+    "2000 yılından bu yana Bakanlar Kurulunun Kararnamesi ile Burgaz ili Bölgesel Müzesi (Burgaz Bölgesel Tarihi Müzesi) ilan edilmiştir ve faaliyet konusu da bölgedeki kültür mirasını arama, bilimsel inceleme ve araştırma faaliyetlerini düzenlemek, kültür mirasını fonlarında muhafaza etmek ve seyirci önünde sergilemektir.",
+    "Müzenin yönetimi altında tüm Burgaz ili kapsamında arkeolojik araştırmalar yapılmaktadır – bunların arasında en meşhur olanlar Sv.",
+    "İvan adası, Antik ve Orta Çağ Kenti Akve Kalide – Terma, Rusokastro ve Poros Kaleleridir.",
+    "Burgaz Bölgesel Tarihi Müzesi (Web sitesi)"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Burgaz_B%C3%B6lgesel_Tarihi_M%C3%BCzesi?oldid=36735836",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:25:32Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Burgaz Bölgesel Tarihi Müzesi](https://tr.wikipedia.org/wiki/Burgaz_B%C3%B6lgesel_Tarihi_M%C3%BCzesi?oldid=36735836) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Burgaz Bölgesel Tarihi Müzesi",
+    "oldid": 36735836,
+    "revision_timestamp": "2026-01-31T23:17:56Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Burgaz_B%C3%B6lgesel_Tarihi_M%C3%BCzesi?oldid=36735836",
+    "redirected_from": "Burgaz Bölgesel Tarihi Müzesi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Burgaz Bölgesel Tarihi Müzesi",
+        "oldid": 36735836,
+        "permalink": "https://tr.wikipedia.org/wiki/Burgaz_B%C3%B6lgesel_Tarihi_M%C3%BCzesi?oldid=36735836"
+      }
+    ],
+    "record_id": "burgaz-bolgesel-tarihi-muzesi"
+  }
+}

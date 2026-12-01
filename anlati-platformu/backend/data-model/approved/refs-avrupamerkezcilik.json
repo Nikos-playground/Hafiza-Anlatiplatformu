@@ -1,0 +1,49 @@
+{
+  "record_id": "avrupamerkezcilik",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "boykot",
+      "title": "Boykot",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "burokrasi",
+      "title": "Bürokrasi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "charles-tilly",
+      "title": "Charles Tilly",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "incel",
+      "title": "Incel",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "isgal",
+      "title": "İşgal",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kisisel-gelisim",
+      "title": "Kişisel gelişim",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kitle-kaynak",
+      "title": "Kitle kaynak",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

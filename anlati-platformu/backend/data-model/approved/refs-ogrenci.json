@@ -1,0 +1,50 @@
+{
+  "record_id": "ogrenci",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "hacettepe-universitesi-sosyoloji-bolumu",
+      "title": "Hacettepe Üniversitesi Sosyoloji Bölümü",
+      "score": 0.99,
+      "reason": "Ortak kavram: yüksek"
+    },
+    {
+      "id": "t3-vakfi",
+      "title": "T3 Vakfı",
+      "score": 0.99,
+      "reason": "Ortak kavram: birçok"
+    },
+    {
+      "id": "izmir-ekonomi-universitesi",
+      "title": "İzmir Ekonomi Üniversitesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: eğitim"
+    },
+    {
+      "id": "platon-mo387",
+      "title": "Platon'un Akademia'sı",
+      "score": 0.94,
+      "reason": "Ortak kavram: pek"
+    },
+    {
+      "id": "ankara-universitesi-dil-ve-tarih-cografya-fakultesi",
+      "title": "Ankara Üniversitesi Dil ve Tarih-Coğrafya Fakültesi",
+      "score": 0.93,
+      "reason": "Ortak kavram: eğitim"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "sovyetler-birligi-nde-felsefe",
+      "title": "Sovyetler Birliği'nde felsefe",
+      "score": 0.86,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kaliforniya-universitesi-los-angeles",
+      "title": "Kaliforniya Üniversitesi (Los Angeles)",
+      "score": 0.84,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

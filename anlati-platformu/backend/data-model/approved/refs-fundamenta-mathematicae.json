@@ -1,0 +1,50 @@
+{
+  "record_id": "fundamenta-mathematicae",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "varsova-matematik-okulu",
+      "title": "Varşova Matematik Okulu",
+      "score": 0.99,
+      "reason": "Ortak kavram: matematik"
+    },
+    {
+      "id": "wac-aw-sierpi-ski",
+      "title": "Wacław Sierpiński",
+      "score": 0.99,
+      "reason": "Ortak kavram: matematik"
+    },
+    {
+      "id": "turkish-journal-of-mathematics",
+      "title": "Turkish Journal of Mathematics",
+      "score": 0.99,
+      "reason": "Ortak kavram: dergi"
+    },
+    {
+      "id": "matematik-konularinin-listesi",
+      "title": "Matematik konularının listesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: matematik"
+    },
+    {
+      "id": "cernobil-faciasi",
+      "title": "Çernobil Faciası",
+      "score": 0.99,
+      "reason": "Ortak kavram: öldüğü"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "akilcilik",
+      "title": "Akılcılık",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "insan-proteom-projesi",
+      "title": "İnsan Proteom Projesi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

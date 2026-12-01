@@ -1,0 +1,50 @@
+{
+  "record_id": "gebze-teknik-universitesi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "kaliforniya-teknoloji-enstitusu",
+      "title": "Kaliforniya Teknoloji Enstitüsü",
+      "score": 0.99,
+      "reason": "Ortak kavram: üniversitesi"
+    },
+    {
+      "id": "t3-vakfi",
+      "title": "T3 Vakfı",
+      "score": 0.99,
+      "reason": "Ortak kavram: yüksek"
+    },
+    {
+      "id": "adana-alparslan-turkes-bilim-ve-teknoloji-universitesi",
+      "title": "Adana Alparslan Türkeş Bilim ve Teknoloji Üniversitesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: kurulmuştur"
+    },
+    {
+      "id": "tobb-ekonomi-ve-teknoloji-universitesi",
+      "title": "TOBB Ekonomi ve Teknoloji Üniversitesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: haziran"
+    },
+    {
+      "id": "ankara-universitesi-dil-ve-tarih-cografya-fakultesi",
+      "title": "Ankara Üniversitesi Dil ve Tarih-Coğrafya Fakültesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: haziran"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "mustafa-kemal-ataturk",
+      "title": "Mustafa Kemal Atatürk",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "gazi-universitesi-fen-edebiyat-fakultesi",
+      "title": "Gazi Üniversitesi Fen Edebiyat Fakültesi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

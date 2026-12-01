@@ -1,0 +1,57 @@
+{
+  "id": "ankara-da-din",
+  "type": "E5_Event",
+  "title": "Ankara'da din",
+  "time_span": {
+    "begin": "1073",
+    "end": "1428"
+  },
+  "actors": [],
+  "place": "Ankara",
+  "discipline": "din",
+  "core_sentence": "Ankara'da din; gündelik yaşamda hatrı sayılır bir yer kaplamaktadır.",
+  "detail_sentences": [
+    "Ankara'da din; gündelik yaşamda hatrı sayılır bir yer kaplamaktadır.",
+    "Ankara gerek tarihî bağlar gerek de günümüz toplumunun hoşgörüsü sayesinde birçok İbrahimî dinin bir arada yaşayabildiği ve varlığını devam ettirebildiği bir şehirdir.",
+    "Kentte aynı anda hem cami hem kilise hem de sinagog bulunması da bunun en büyük kanıtlarından bir tanesidir.",
+    "Şehirdeki en baskın dinî topluluk Müslümanlardır.",
+    "İslamiyeti kabul eden Türklerle beraber 1073 yılından itibaren İslam'ın etkisi altına giren şehir, 1356 yılında Ankara'nın Osmanlı ordusu tarafından fethedilmesiyle resmen bir Türk-İslam kentine dönüşmüştür.",
+    "1197 yılında tamamlandığı tahmin edilen Sultan Alaeddin Camii ve 1200'lü yılların başlarına tarihlenen Arslanhane Camii şehrin İslam geçmişini yansıtan örneklerindendir.",
+    "1427'de bitirilen Karacabey Camii ve tarihi 1428'e dayanan Hacı Bayram Camii Orta Çağ'da da kentteki baskın nüfuzun İslam'a ait olduğunu göstermektedir.",
+    "Kocatepe Camii'nin şehrin simgesi haline gelmesi ve belediye ambleminde kullanılması da, bu etkinin hala devam ettiğinin bir kanıtıdır.",
+    "Çok uzun bir süre Roma İmparatorluğu'nun egemenliği altında kalan Ankara, Türklerin Anadolu'ya gelişine kadar önemli bir Hristiyanlık merkezi olmuştur.",
+    "Günümüzde atıl vaziyette olsa da, Bizans devrinden kalma Aziz Klementos Kilisesi şehrin önemli bir tarihî kilisesidir.",
+    "Ayrıca Altındağ'ın Ulus semtinde bulunan St. Térèse Kilisesi ise ibadete ve ziyarete açık durumdadır.",
+    "Yahudiler toplumdaki en küçük dinî topluluğu oluştursalar da, şehirdeki varlıkları Roma İmparatorluğu dönemine kadar dayanmakta; dolayısıyla da şehrin en eski ve köklü sakinlerini oluşturmaktadırlar.",
+    "Ankara Yahudileri olarak da bilinen bu topluluğun sayısı günümüzde oldukça azalmış durumdadır.",
+    "Kent tarihiyle ilgili eski kaynaklar araştırıldığında açıkça görülebilir ki 17. yüzyıla kadar Ankara'da 12 adet Yahudi mahallesi bulunmaktaydı.",
+    "O zamanlar toplum içinde azımsanamayacak kadar büyük bir yer kaplayan Yahudileri Evliya Çelebi \"Kentin Yahudi'si çoktur, sade Yahudileri 12 mahalledir.\" sözleriyle betimlemiştir.",
+    "Ancak günümüzde bu 12 mahalleden sadece İstiklal Mahallesi diye bilinen mahalle kalmıştır ve burada da Yahudi nüfusu yok denecek kadar azdır.",
+    "Bu mahallede yaklaşık 750 yıldır kullanımda olan ve şehirdeki tek Yahudi havrası olma özelliğini gösteren Ankara Sinagogu bulunmaktadır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Ankara%27da_din?oldid=37547333",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:14:12Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Ankara'da din](https://tr.wikipedia.org/wiki/Ankara%27da_din?oldid=37547333) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Ankara'da din",
+    "oldid": 37547333,
+    "revision_timestamp": "2026-07-24T20:53:45Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Ankara%27da_din?oldid=37547333",
+    "redirected_from": "Ankara'da din",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Ankara'da din",
+        "oldid": 37547333,
+        "permalink": "https://tr.wikipedia.org/wiki/Ankara%27da_din?oldid=37547333"
+      }
+    ],
+    "record_id": "ankara-da-din"
+  }
+}

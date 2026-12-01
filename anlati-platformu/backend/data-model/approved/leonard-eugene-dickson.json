@@ -1,0 +1,55 @@
+{
+  "id": "leonard-eugene-dickson",
+  "type": "E5_Event",
+  "title": "Leonard Eugene Dickson",
+  "time_span": {
+    "begin": "1862",
+    "end": "1954"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "mantik",
+  "core_sentence": "Leonard Eugene Dickson (22 Ocak 1874 - 17 Ocak 1954), Amerikalı matematikçidir.",
+  "detail_sentences": [
+    "Leonard Eugene Dickson (22 Ocak 1874 - 17 Ocak 1954), Amerikalı matematikçidir.",
+    "Soyut cebir, özellikle sonlu alanlar ve klasik gruplar teorisi alanındaki ilk Amerikalı araştırmacılardan biriydi ve aynı zamanda üç ciltlik bir sayılar teorisi tarihi kitabı ile hatırlanmaktadır.",
+    "Dickson, 1874'te bankacı, tüccar ve emlak yatırımcısı bir babanın, ev hanımı bir annenin oğlu olarak Independence, Iowa'da dünyaya geldi.",
+    "İleriki dönemde Cleburne'ye göçtüler ve Dickson orada büyüdü; kendisini bir Teksaslı olarak görüyordu.",
+    "Gelecekte kendi matematik çalışmalarını teşvik edecek George Bruce Halsted ile tanışacağı Austin'deki Texas Üniversitesi'ne girdi.",
+    "Dickson B.S. 1893'te ve M.S. 1894'te Halsted'in gözetiminde.",
+    "Dickson ilk olarak Halsted'in kendi uzmanlık alanı olan geometride uzmanlaştı.",
+    "Modern algebraic theories 1923, 1928.",
+    "Introduction to the Theory of Numbers 1930.",
+    "Studies in the Theory of Numbers 1935. (G.",
+    "Bliss ile birlikte) \"Biographical Memoir of Eliakim Hastings Moore 1862–1932.\" 1935.",
+    "Researches on Waring's problem 1938. (H.",
+    "Miller ile birlikte) Theory and Applications of Finite Groups 1938.",
+    "Algebras And Their Arithmetics (1923'te 1. baskıda) 1939.",
+    "Modern Elementary Theory of Numbers 1939."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Leonard_Eugene_Dickson?oldid=38706242",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T21:10:37Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Leonard Eugene Dickson](https://tr.wikipedia.org/wiki/Leonard_Eugene_Dickson?oldid=38706242) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Leonard Eugene Dickson",
+    "oldid": 38706242,
+    "revision_timestamp": "2026-11-26T12:30:53Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Leonard_Eugene_Dickson?oldid=38706242",
+    "redirected_from": "Leonard Eugene Dickson",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Leonard Eugene Dickson",
+        "oldid": 38706242,
+        "permalink": "https://tr.wikipedia.org/wiki/Leonard_Eugene_Dickson?oldid=38706242"
+      }
+    ],
+    "record_id": "leonard-eugene-dickson"
+  }
+}

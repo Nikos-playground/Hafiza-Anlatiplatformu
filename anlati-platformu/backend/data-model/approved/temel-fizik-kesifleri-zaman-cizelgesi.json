@@ -1,0 +1,59 @@
+{
+  "id": "temel-fizik-kesifleri-zaman-cizelgesi",
+  "type": "E5_Event",
+  "title": "Temel fizik keşifleri zaman çizelgesi",
+  "time_span": {
+    "begin": "1010",
+    "end": "2001"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "bilim",
+  "core_sentence": "Bu zaman çizelgesi, deneysel keşifler, deneysel olarak doğrulanan teorik öneriler ve modern fizikteki mevcut düşünceyi önemli ölçüde etkileyen teoriler de dahil olmak üzere fizik ve doğa yasalarındaki önemli keşifleri listeler.",
+  "detail_sentences": [
+    "Bu zaman çizelgesi, deneysel keşifler, deneysel olarak doğrulanan teorik öneriler ve modern fizikteki mevcut düşünceyi önemli ölçüde etkileyen teoriler de dahil olmak üzere fizik ve doğa yasalarındaki önemli keşifleri listeler.",
+    "Bu tür keşifler genellikle çok adımlı ve çok kişinin katkısıyla gerçekleşen bir süreçtir.",
+    "Çoklu keşif bazen birden fazla araştırma grubu aynı fenomeni yaklaşık aynı zamanda keşfettiğinde ortaya çıkar ve bilimsel öncelik genellikle tartışmalıdır.",
+    "Aşağıdaki listeler, yayın veya deney tarihine göre en önemli kişi ve fikirlerden bazılarını içermektedir.",
+    "MS 500 – John Philoponus: İtici güç teorisi MS 984 – İbn Sehl: Kırılma Yasası 1010 – İbnü'l-Heysem (Alhazen): Optik, sonlu ışık hızı – İbn Sina (Avicenna): Kuvvet kavramı – el-Biruni: Işık hızı, ses hızından çok daha büyüktür – Ebü'l-Berekât Bağdâdî: Hız ve ivme arasında ayrım yapan hareket teorisi 16. yüzyıl.",
+    "1514 – Nicolaus Copernicus: Heliosentrizm 1589 – Galileo Galilei: Galileo'nun Pisa Kulesi deneyi 17. yüzyıl.",
+    "1610 – Galileo Galilei, Jüpiter'in Galilei uydularını keşfetmek için daha önce Hollanda'da icat edilen teleskobu kullanır.",
+    "1609, 1619 – Kepler: Kepler'in gezegensel hareket yasaları 1613 – Galileo Galilei: Eylemsizlik 1621 – Willebrord Snellius: Snell yasası 1632 – Galileo Galilei: Galile ilkesi (hareket yasaları tüm eylemsiz çerçevelerde aynıdır) 1660 – Blaise Pascal: Pascal yasası 1660 – Robert Hooke: Hooke yasası 1662 – Robert Boyle: Boyle yasası 1663 – Otto von Guericke: ilk Elektrostatik jeneratör 1676 – Ole Rømer: Jüpiter'in uydularından hareket eden Rømer'in ışık hızını belirlemesi.",
+    "1678 – Christiaan Huygens matematiksel ışığın dalga teorisi, Treatise on Light adlı eserinde yayımlandı.",
+    "1687 – Isaac Newton: Newton'un hareket yasaları ve Newton'un evrensel çekim yasası 18. yüzyıl.",
+    "1745-46 – Ewald Georg von Kleist ve Pieter van Musschenbroek: Leyden kavanozunun keşfi 1752 – Benjamin Franklin: Uçurtma deneyi 1782 – Antoine Lavoisier: Kütlenin korunumu 1785 – Charles-Augustin de Coulomb: Elektrik yükleri için Coulomb ters-kare yasası onaylandı.",
+    "Baron Kelvin ve Julius von Mayer: Enerjinin korunumu 1842 – Christian Doppler: Doppler etkisi 1845 – Michael Faraday: Faraday rotasyonu (ışık ve manyetik alan etkileşimi) 1847 – Hermann von Helmholtz & James Prescott Joule: Enerjinin Korunumu 2 1850-51 – William Thomson, 1.",
+    "Thomson: Elektron keşfedildi 20. yüzyıl.",
+    "1900 – Max Planck: Kara cisim radyasyonu için formül – radyasyona kuanta çözümü ultraviyole felaketi 1904 – J.",
+    "Thomson'ın atomun erikli puding modeli 1905 – Albert Einstein: Özel görelilik, fotoelektrik etki, Brown hareketi, Kütle-enerji eşdeğerliğini açıklamak için ışık kuantumunu (daha sonra foton olarak adlandırıldı) önerdi.",
+    "1964 – CP ihlali James Cronin ve Val Fitch tarafından keşfedildi.",
+    "1967 – Zayıf etkileşim ve elektromanyetizmanın birleşmesi (elektrozayıf teori) 1967 – Güneş nötrinosu problemi bulundu 1967 – Pulsarlar (dönen nötron yıldızları) keşfedildi 1968 – Kuarklar için deneysel kanıt bulundu 1968 – Vera Rubin: Karanlık madde teorileri 1970-73 – Temel Parçacıkların Standart Modeli icat edildi 1971 – Helyum-3 süperakışkanlık 1971-75 – Michael Fisher, Kenneth G.",
+    "Wilson ve Leo Kadanoff: Renormalizasyon grubu 1972 – Kara Delik Entropisi 1974 – Kara delik radyasyonu (Hawking radyasyonu) öngörüldü 1974 – Tılsım kuark keşfedildi 1975 – Tau lepton bulundu 1977 – Alt kuark bulundu 1977 – Anderson lokalizasyonu tanındı (1977 Nobel ödülü, Philip W.",
+    "2000 – Kuark-gluon plazması bulundu 2000 – Tau nötrino bulundu 2001 – Güneş nötrino salınımı gözlemlendi ve güneş nötrino problemi çözüldü."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Temel_fizik_ke%C5%9Fifleri_zaman_%C3%A7izelgesi?oldid=35780409",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:04:34Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Temel fizik keşifleri zaman çizelgesi](https://tr.wikipedia.org/wiki/Temel_fizik_ke%C5%9Fifleri_zaman_%C3%A7izelgesi?oldid=35780409) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Temel fizik keşifleri zaman çizelgesi",
+    "oldid": 35780409,
+    "revision_timestamp": "2025-08-08T08:10:03Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Temel_fizik_ke%C5%9Fifleri_zaman_%C3%A7izelgesi?oldid=35780409",
+    "redirected_from": "Temel fizik keşifleri zaman çizelgesi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Temel fizik keşifleri zaman çizelgesi",
+        "oldid": 35780409,
+        "permalink": "https://tr.wikipedia.org/wiki/Temel_fizik_ke%C5%9Fifleri_zaman_%C3%A7izelgesi?oldid=35780409"
+      }
+    ],
+    "record_id": "temel-fizik-kesifleri-zaman-cizelgesi"
+  }
+}

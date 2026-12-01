@@ -1,0 +1,50 @@
+{
+  "record_id": "autodesk-maya",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "mekke",
+      "title": "Mekke",
+      "score": 0.99,
+      "reason": "Ortak kavram: uzun"
+    },
+    {
+      "id": "troya-muzesi",
+      "title": "Troya Müzesi",
+      "score": 0.92,
+      "reason": "Ortak kavram: ettiği"
+    },
+    {
+      "id": "turkish-journal-of-mathematics",
+      "title": "Turkish Journal of Mathematics",
+      "score": 0.88,
+      "reason": "Ortak kavram: tüm"
+    },
+    {
+      "id": "nobel-edebiyat-odulu-sahipleri-listesi",
+      "title": "Nobel Edebiyat Ödülü sahipleri listesi",
+      "score": 0.87,
+      "reason": "Ortak kavram: alanında"
+    },
+    {
+      "id": "gorsel-antropoloji",
+      "title": "Görsel antropoloji",
+      "score": 0.87,
+      "reason": "Ortak kavram: görsel"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "bilim-mikroislemci-1971",
+      "title": "Mikroişlemci: Intel 4004",
+      "score": 0.86,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "derek-parfit",
+      "title": "Derek Parfit",
+      "score": 0.85,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

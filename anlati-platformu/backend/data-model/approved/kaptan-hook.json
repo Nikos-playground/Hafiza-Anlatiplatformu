@@ -1,0 +1,58 @@
+{
+  "id": "kaptan-hook",
+  "type": "E5_Event",
+  "title": "Kaptan Hook",
+  "time_span": {
+    "begin": "1904",
+    "end": "1911"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "edebiyat",
+  "core_sentence": "Kaptan James Hook (Kanca) Peter Pan'ın düşmanı olan korsan kaptanı.",
+  "detail_sentences": [
+    "Kaptan James Hook (Kanca) Peter Pan'ın düşmanı olan korsan kaptanı.",
+    "İlk kez 1904'te James Matthew Barrie'nin Peter Pan Asla Büyümeyen Çocuk adlı tiyatro oyununda ve 1911'de oyunun roman hali olan Peter Pan ve Wendy adlı romanında görünmüştür.",
+    "İsmini kaybettiği sağ elinin yerine taktığı kancadan almaktadır.",
+    "Peter Pan, onun elini bir düello sırasında kesip denize atmış, sonra da iri bir timsah bu eli yutmuştur.",
+    "Hook daha sonra bu timsaha bir de çalar saat yutturmuş, bu sayede gelişini daima önceden tiktaklarla duyabilmiştir.",
+    "Jolly Roger (Kara Bayrak) adlı korsan gemisinin kaptanıdır.",
+    "Gemisi Varolmayan Ülke'de bir koyda demirlidir.",
+    "Daha önceleri Kara Sakal'ın marinel başılığını yapmıştır.",
+    "İkinci kaptanı ve baş subayı İrlandalı Mr.Smee'dir.",
+    "Tayfabaşı Ignatius Starkey, dümencisi Robert Mullins topçusu da Bill Jukes'tur.",
+    "Diğer tayfalarından bazıları Cecco, marangozu Alf Mason, Kara Murphy, Aşçısı Eucrates Cookson, Whibbles, Noddler, Foggerty, Skylights, Damien Salt, Ed Teynte, Chas Turley, Alan Herb, Canary Robb, Guadjo-mo, Black Gilmour, George Scourie, Preston, Harbuckle, Sharky ve Bones'tur.",
+    "Define Adası'ndaki \"Barbekü\" lakaplı sinsi korsan Long John Silver'ın korktuğu tek kişi olarak anılmıştır.",
+    "Tayfalarının bazıları (Bill Jukes, Kara Murphy, Cookson vs.) daha önce Kaptan Flint gibi meşhur başka korsanların emrinde çalışmıştır.",
+    "Hook'tan korkan adamları sık sık ondan \"Jass\" diye bahsetmektedir.",
+    "Türkçe çoğu Peter Pan çevirisinde ismi \"Kaptan Kanca\" olarak yazılmıştır.",
+    "Gerçek ismi belirsizdir. (Yalnız Peter Pan'ın geçmişini anlatan Peter ve Yıldız Avcıları adlı romanda elini kaybetmeden önceki lakabı \"Kara Bıyık\" olarak geçmiştir.",
+    "Barrie aslen iyi bir aileden geldiğini ve Eton college ile Balliol kolejlerinde okuduğunu yazmıştır.",
+    "Gerçek isminin açıklanmasının bugün bile İngiltere'de skandala yol açacağını söylenmesi, giysilerinin Stuart kralı II.Charles'ı andırması ve kanın diğer insanlardan farklı asil bir renkte aktığının söylenmesi aslen kraliyete yakın, asil bir aileden geldiği izlenimini uyandırmaktadır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Kaptan_Hook?oldid=37965145",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:54:53Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Kaptan Hook](https://tr.wikipedia.org/wiki/Kaptan_Hook?oldid=37965145) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Kaptan Hook",
+    "oldid": 37965145,
+    "revision_timestamp": "2026-09-15T13:42:32Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Kaptan_Hook?oldid=37965145",
+    "redirected_from": "Kaptan Hook",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Kaptan Hook",
+        "oldid": 37965145,
+        "permalink": "https://tr.wikipedia.org/wiki/Kaptan_Hook?oldid=37965145"
+      }
+    ],
+    "record_id": "kaptan-hook"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "record_id": "guney-kore",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "kore-1950",
+      "title": "Kore Savaşı",
+      "score": 0.99,
+      "reason": "Ortak kavram: haziran"
+    },
+    {
+      "id": "turkiye-siyasi-tarihi",
+      "title": "Türkiye siyasi tarihi",
+      "score": 0.99,
+      "reason": "Ortak kavram: cumhuriyeti"
+    },
+    {
+      "id": "fifa-dunya-kupasi",
+      "title": "FIFA Dünya Kupası",
+      "score": 0.99,
+      "reason": "Ortak kavram: güney"
+    },
+    {
+      "id": "arap-bizans-savaslari",
+      "title": "Arap-Bizans savaşları",
+      "score": 0.99,
+      "reason": "Ortak kavram: güney"
+    },
+    {
+      "id": "azerbaycan-edebiyati-muzesi",
+      "title": "Azerbaycan Edebiyatı Müzesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: cumhuriyeti"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "sputnik-krizi",
+      "title": "Sputnik Krizi",
+      "score": 0.93,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "sam-bahari",
+      "title": "Şam Baharı",
+      "score": 0.88,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

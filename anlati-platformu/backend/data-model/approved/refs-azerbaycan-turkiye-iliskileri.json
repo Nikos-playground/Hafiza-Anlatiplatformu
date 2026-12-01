@@ -1,0 +1,50 @@
+{
+  "record_id": "azerbaycan-turkiye-iliskileri",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "almanya-turkiye-iliskileri",
+      "title": "Almanya-Türkiye ilişkileri",
+      "score": 0.99,
+      "reason": "Ortak kavram: süregelen"
+    },
+    {
+      "id": "sovyetler-birligi",
+      "title": "Sovyetler Birliği",
+      "score": 0.99,
+      "reason": "Ortak kavram: hemen"
+    },
+    {
+      "id": "canakkale-1915",
+      "title": "Çanakkale Savaşı",
+      "score": 0.99,
+      "reason": "Ortak kavram: hemen"
+    },
+    {
+      "id": "dunya",
+      "title": "Dünya",
+      "score": 0.94,
+      "reason": "Ortak kavram: hemen"
+    },
+    {
+      "id": "cin-turkiye-iliskileri",
+      "title": "Çin-Türkiye ilişkileri",
+      "score": 0.89,
+      "reason": "Ortak kavram: ardından"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "vladimir-lenin",
+      "title": "Vladimir Lenin",
+      "score": 0.82,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bilim-climate-2023",
+      "title": "İklim Krizi: Küresel Isınma",
+      "score": 0.8,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

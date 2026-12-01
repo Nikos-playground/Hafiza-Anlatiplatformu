@@ -1,0 +1,19 @@
+{
+  "record_id": "sozlukbilim",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "dovsing",
+      "title": "Dovsing",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "gostergebilim",
+      "title": "Göstergebilim",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

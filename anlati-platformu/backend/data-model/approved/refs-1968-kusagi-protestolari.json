@@ -1,0 +1,50 @@
+{
+  "record_id": "1968-kusagi-protestolari",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "italya-da-1968-hareketi",
+      "title": "İtalya'da 1968 hareketi",
+      "score": 0.99,
+      "reason": "Ortak kavram: karşı"
+    },
+    {
+      "id": "yugoslavya-da-1968-ogrenci-gosterileri",
+      "title": "Yugoslavya'da 1968 öğrenci gösterileri",
+      "score": 0.99,
+      "reason": "Ortak kavram: karşı"
+    },
+    {
+      "id": "arap-2010",
+      "title": "Arap Baharı",
+      "score": 0.99,
+      "reason": "Ortak kavram: mısır"
+    },
+    {
+      "id": "sam-bahari",
+      "title": "Şam Baharı",
+      "score": 0.99,
+      "reason": "Ortak kavram: sosyal"
+    },
+    {
+      "id": "davranissal-iktisat",
+      "title": "Davranışsal iktisat",
+      "score": 0.99,
+      "reason": "Ortak kavram: sosyal"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "ms-79-vezuv-yanardagi-patlamasi",
+      "title": "MS 79 Vezüv Yanardağı patlaması",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bilim-ve-utopya",
+      "title": "Bilim ve Ütopya",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

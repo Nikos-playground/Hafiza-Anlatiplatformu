@@ -1,0 +1,60 @@
+{
+  "id": "varyasyon-prensibi",
+  "type": "E5_Event",
+  "title": "Varyasyon prensibi",
+  "time_span": {
+    "begin": "1052",
+    "end": "2013"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "bilim",
+  "core_sentence": "Varyasyon presibi, varyasyonlar hesabında kullanılan bilimsel bir prensiptir.",
+  "detail_sentences": [
+    "Varyasyon presibi, varyasyonlar hesabında kullanılan bilimsel bir prensiptir.",
+    "Temel olarak, uygulamanın yapıldığı alanla ilgili nicelikler için en büyük veya en küçük değerleri bulmak için yine bu niceliklere bağlı uygun fonksiyonlar türetmeye dayanır.",
+    "Örneğin, “İki ucundan tutturulmuş bir zincirin şekli nedir?” sorusunun cevabını varyasyon prensipleri ile; yer çekimine bağlı potansiyel enerjinin davranış sonucunda minimize edilmesi olarak bulunabilir.",
+    "Cornelius Lanczos'a göre, herhangi bir fiziksel yasa (mevcut fizik anlayışına göre her fiziksel yasa varyasyon prensipleri ile ifade edilebilir) Hermitian ifadesidir ve Hermitian dönüşümünden etkilenmezler.",
+    "Birçok fiziksel olay ile ilgili varyasyonlar prensibi hem matematiksel olarak simetri ve grup teorisi gibi yüksek düzey konularla hem de gözlemle açıklanabilmektedir.",
+    "Varyasyonlar prensipleri hakkında bilimsel gösterim bulan bilim insanları Fermat Ödülü ile ödüllendirilmektedir.",
+    "S T Epstein 1974 \"The Variation Method in Quantum Chemistry\". (New York: Academic) R.P.",
+    "Feynman, \"The Principle of Least Action\", an almost verbatim lecture transcript in Volume 2, Chapter 19 of The Feynman Lectures on Physics, Addison-Wesley, 1965.",
+    "An introduction in Feynman's inimitable style.",
+    "C Lanczos, The Variational Principles of Mechanics (Dover Publications) R K Nesbet 2003 \"Variational Principles and Methods In Theoretical Physics and Chemistry\". (New York: Cambridge U.P.) S K Adhikari 1998 \"Variational Principles for the Numerical Solution of Scattering Problems\". (New York: Wiley) C G Gray, G Karl G and V A Novikov 1996 Ann.",
+    "Novikov, \"Progress in Classical and Quantum Variational Principles\".",
+    "11 December 2003. physics/0312071 Classical Physics.",
+    "Stephen Wolfram, A New Kind of Science p.",
+    "1052 John Venables, \"The Variational Principle and some applications\".",
+    "Dept of Physics and Astronomy, Arizona State University, Tempe, Arizona (Graduate Course: Quantum Physics) Andrew James Williamson, \"The Variational Principle -- Quantum monte carlo calculations of electronic excitations\".",
+    "Robinson College, Cambridge, Theory of Condensed Matter Group, Cavendish Laboratory.",
+    "September 1996. (dissertation of Doctor of Philosophy) Kiyohisa Tokunaga, \"Variational Principle for Electromagnetic Field\".",
+    "Total Integral for Electromagnetic Canonical Action, Part Two, Relativistic Canonical Theory of Electromagnetics, Chapter VI Komkov, Vadim (1986) Variational principles of continuum mechanics with engineering applications.",
+    "Mathematics and its Applications, 24.",
+    "Cassel, Kevin W.: Variational Methods with Applications in Science and Engineering, Cambridge University Press, 2013."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Varyasyon_prensibi?oldid=32616346",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:26:57Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Varyasyon prensibi](https://tr.wikipedia.org/wiki/Varyasyon_prensibi?oldid=32616346) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Varyasyon prensibi",
+    "oldid": 32616346,
+    "revision_timestamp": "2024-04-28T10:21:01Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Varyasyon_prensibi?oldid=32616346",
+    "redirected_from": "Varyasyon prensibi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Varyasyon prensibi",
+        "oldid": 32616346,
+        "permalink": "https://tr.wikipedia.org/wiki/Varyasyon_prensibi?oldid=32616346"
+      }
+    ],
+    "record_id": "varyasyon-prensibi"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "record_id": "wittgenstein-1921",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "kant-1781",
+      "type": "E5_Event",
+      "title": "Kant'ın Eleştiri'si",
+      "score": 0.6,
+      "reason": "Felsefe"
+    },
+    {
+      "id": "einstein-1905",
+      "type": "E5_Event",
+      "title": "Einstein'ın mucize yılı",
+      "score": 0.6,
+      "reason": "Bilim ve dil"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

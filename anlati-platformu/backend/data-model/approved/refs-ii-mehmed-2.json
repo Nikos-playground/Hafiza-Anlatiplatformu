@@ -1,0 +1,50 @@
+{
+  "record_id": "ii-mehmed-2",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "hacims-seferleri-1095",
+      "title": "Haçlı Seferleri'nin ilanı",
+      "score": 0.99,
+      "reason": "Ortak kavram: avrupa"
+    },
+    {
+      "id": "ii-mehmed",
+      "title": "II. Mehmed",
+      "score": 0.99,
+      "reason": "Ortak kavram: osmanlı"
+    },
+    {
+      "id": "abdulmecid",
+      "title": "Abdülmecid",
+      "score": 0.99,
+      "reason": "Ortak kavram: devleti"
+    },
+    {
+      "id": "turkiye-de-cumhuriyetin-ilani",
+      "title": "Türkiye'de cumhuriyetin ilanı",
+      "score": 0.99,
+      "reason": "Ortak kavram: devleti"
+    },
+    {
+      "id": "1515-1577-osmanli-ispanya-savasi",
+      "title": "1515-1577 Osmanlı-İspanya Savaşı",
+      "score": 0.99,
+      "reason": "Ortak kavram: devleti"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "altin-orda-devleti",
+      "title": "Altın Orda Devleti",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "omer",
+      "title": "Ömer",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

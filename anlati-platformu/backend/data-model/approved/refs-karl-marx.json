@@ -1,0 +1,50 @@
+{
+  "record_id": "karl-marx",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "friedrich-engels",
+      "title": "Friedrich Engels",
+      "score": 0.99,
+      "reason": "Ortak kavram: londra"
+    },
+    {
+      "id": "komunist-1848",
+      "title": "Komünist Manifesto",
+      "score": 0.99,
+      "reason": "Ortak kavram: geldi"
+    },
+    {
+      "id": "dmitri-mendeleyev",
+      "title": "Dmitri Mendeleyev",
+      "score": 0.99,
+      "reason": "Ortak kavram: fransa"
+    },
+    {
+      "id": "turkiye-tarihi",
+      "title": "Türkiye tarihi",
+      "score": 0.99,
+      "reason": "Ortak kavram: den"
+    },
+    {
+      "id": "bilim-uzay-1969",
+      "title": "Ay'a İniş: Apollo 11",
+      "score": 0.99,
+      "reason": "Ortak kavram: savaş"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "ingiltere",
+      "title": "İngiltere",
+      "score": 0.95,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "dunya-savasi",
+      "title": "Dünya savaşı",
+      "score": 0.92,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

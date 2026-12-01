@@ -1,0 +1,50 @@
+{
+  "record_id": "islamiyet-oncesi-turk-edebiyati",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "islamiyet-etkisinde-gelisen-turk-edebiyati",
+      "title": "İslamiyet etkisinde gelişen Türk edebiyatı",
+      "score": 0.99,
+      "reason": "Ortak kavram: slamiyet"
+    },
+    {
+      "id": "fars-edebiyati",
+      "title": "Fars edebiyatı",
+      "score": 0.99,
+      "reason": "Ortak kavram: ait"
+    },
+    {
+      "id": "sik-halk-edebiyati",
+      "title": "Âşık halk edebiyatı",
+      "score": 0.99,
+      "reason": "Ortak kavram: verilen"
+    },
+    {
+      "id": "turk-edebiyati",
+      "title": "Türk edebiyatı",
+      "score": 0.99,
+      "reason": "Ortak kavram: türk"
+    },
+    {
+      "id": "divan-edebiyati",
+      "title": "Divan edebiyatı",
+      "score": 0.99,
+      "reason": "Ortak kavram: türk"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "malazgirt",
+      "title": "Malazgirt",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "mustafa-kemal-ataturk",
+      "title": "Mustafa Kemal Atatürk",
+      "score": 0.89,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

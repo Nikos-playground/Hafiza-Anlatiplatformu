@@ -1,0 +1,50 @@
+{
+  "record_id": "analiz-matematik",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "olcu-matematik",
+      "title": "Ölçü (matematik)",
+      "score": 0.99,
+      "reason": "Ortak kavram: konu"
+    },
+    {
+      "id": "programlama-dili-teorisi",
+      "title": "Programlama dili teorisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: ancak"
+    },
+    {
+      "id": "olasilik-teorisi",
+      "title": "Olasılık teorisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: temel"
+    },
+    {
+      "id": "matematigin-ana-hatlari",
+      "title": "Matematiğin ana hatları",
+      "score": 0.99,
+      "reason": "Ortak kavram: ana"
+    },
+    {
+      "id": "sanat-sosyolojisi",
+      "title": "Sanat sosyolojisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: modern"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "ekonomi-bilim-dali",
+      "title": "Ekonomi (bilim dalı)",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bilim",
+      "title": "Bilim",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

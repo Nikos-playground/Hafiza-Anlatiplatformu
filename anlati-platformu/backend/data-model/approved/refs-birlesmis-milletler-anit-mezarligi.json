@@ -1,0 +1,50 @@
+{
+  "record_id": "birlesmis-milletler-anit-mezarligi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "dunya-bellegi-programi",
+      "title": "Dünya Belleği Programı",
+      "score": 0.99,
+      "reason": "Ortak kavram: bulunan"
+    },
+    {
+      "id": "kadin-haklari",
+      "title": "Kadın hakları",
+      "score": 0.99,
+      "reason": "Ortak kavram: nda"
+    },
+    {
+      "id": "ww2-1939",
+      "title": "İkinci Dünya Savaşı",
+      "score": 0.99,
+      "reason": "Ortak kavram: savaşı"
+    },
+    {
+      "id": "marie-curie",
+      "title": "Marie Curie",
+      "score": 0.99,
+      "reason": "Ortak kavram: kuruldu"
+    },
+    {
+      "id": "kerbela-olayi",
+      "title": "Kerbelâ Olayı",
+      "score": 0.99,
+      "reason": "Ortak kavram: nda"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "protest-1968",
+      "title": "1968 protestoları",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ataturk-1919",
+      "title": "Mustafa Kemal ve Kurtuluş Savaşı",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

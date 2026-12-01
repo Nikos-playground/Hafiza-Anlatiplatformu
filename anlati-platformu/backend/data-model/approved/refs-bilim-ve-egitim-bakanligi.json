@@ -1,0 +1,50 @@
+{
+  "record_id": "bilim-ve-egitim-bakanligi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "sanayi-ve-teknoloji-bakanligi",
+      "title": "Sanayi ve Teknoloji Bakanlığı",
+      "score": 0.99,
+      "reason": "Ortak kavram: cumhuriyeti"
+    },
+    {
+      "id": "ekonomi-bakanligi-azerbaycan",
+      "title": "Ekonomi Bakanlığı (Azerbaycan)",
+      "score": 0.99,
+      "reason": "Ortak kavram: cumhuriyeti"
+    },
+    {
+      "id": "egitim-kultur-spor-bilim-ve-teknoloji-bakanligi",
+      "title": "Eğitim, Kültür, Spor, Bilim ve Teknoloji Bakanlığı",
+      "score": 0.87,
+      "reason": "Ortak kavram: eğitim"
+    },
+    {
+      "id": "magna-carta-1215",
+      "title": "Magna Carta: kralın yetkisinin sınırlandırılması",
+      "score": 0.86,
+      "reason": "Ortak kavram: anayasal"
+    },
+    {
+      "id": "t3-vakfi",
+      "title": "T3 Vakfı",
+      "score": 0.75,
+      "reason": "Ortak kavram: sağlamak"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "sovyetler-birligi-ulusal-ekonomi-yuksek-sovyeti",
+      "title": "Sovyetler Birliği Ulusal Ekonomi Yüksek Sovyeti",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "berlin-1961",
+      "title": "Berlin Duvarı",
+      "score": 0.68,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

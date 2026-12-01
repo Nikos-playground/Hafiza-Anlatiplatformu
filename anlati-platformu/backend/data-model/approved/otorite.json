@@ -1,0 +1,52 @@
+{
+  "id": "otorite",
+  "type": "E5_Event",
+  "title": "Otorite",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "sosyoloji",
+  "core_sentence": "Otorite (veya Yetke), herhangi bir konuda bir şeyin yeterliliğine herkesi inandırarak bir kişinin kendine sağladığı itaat ve güven; hâkimiyet ve emretme kudreti; yaptırım koyma ve kullanma gücüdür.",
+  "detail_sentences": [
+    "Otorite (veya Yetke), herhangi bir konuda bir şeyin yeterliliğine herkesi inandırarak bir kişinin kendine sağladığı itaat ve güven; hâkimiyet ve emretme kudreti; yaptırım koyma ve kullanma gücüdür.",
+    "Max Weber toplumların itaat mekanizmalarını açıklarken otorite tiplerini 3'e ayırır: Geleneksel Otorite: Gücünü geçmişten aktarılan geleneklerden ve kutsal sayılan alışkanlıklardan yani töreden alır. (Örn: Krallıklar, aşiret liderleri.) Toplumsal düzenin ağır değiştiği çağlarda ve kurumlarda görülür.",
+    "Bu tür ortamlarda iktidarın kaynağı; gelenekler ya da yerleşik inançlardır.",
+    "Karizmatik Otorite: Gücünü tamamen liderin şahsına duyulan duygusal bağlılıktan ve onun olağanüstü niteliklerine olan inançtan alır. (Örn: Peygamberler, savaş kahramanları, devrimci liderler.) İktidarın kaynağı, bizzat kişinin doğuştan sahip olduğuna inanılan özelliklerdir.",
+    "Büyük bir kahraman ya da çok zor koşullar içinde toplumu çıkış yoluna sokabilmiş olan bir önderin iktidarının kökeninde karizmatik otorite bulunur.",
+    "Çoğu zaman araştırmaya gerek duyulmadan onun olağanüstü niteliklere sahip olduğuna inanılır.",
+    "Ya da gerçekten var olan yetenekleri yüceltilir ve minnet duyulur.",
+    "Yasal-Rasyonel Otorite: Gücünü yazılı kurallardan, yasalardan ve bürokratik işleyişten alır. (Örn: Modern devlet başkanları, genel müdürler.) iktidarın kaynağını akıl ve kurallar oluşturur.",
+    "Kişiler belirlenmiş kurallara göre iktidara gelir, belirli sınırlar içinde yetkilerini kullanır ve yine kurallara göre iktidardan uzaklaşırlar.",
+    "Bu üç otorite kaynağına, genelde meşru sayılmayan; şiddeti bir yöntem olarak kullanan baskıcı otorite de eklenebilir.",
+    "Köklü siyasal rejim değişikliklerinin bazılarının başlangıç dönemlerinde veya mevcut iktidarı deviren ihtilal, askeri darbe gibi olaylar sonrasında ortaya çıkan siyasal erklerin dayanağını bu tür bir otorite anlayışı oluşturabilir.",
+    "Zamanla diğer otorite türleri devreye girer."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Otorite?oldid=38717101",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:18:13Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Otorite](https://tr.wikipedia.org/wiki/Otorite?oldid=38717101) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Otorite",
+    "oldid": 38717101,
+    "revision_timestamp": "2026-11-28T06:18:58Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Otorite?oldid=38717101",
+    "redirected_from": "Otorite",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Otorite",
+        "oldid": 38717101,
+        "permalink": "https://tr.wikipedia.org/wiki/Otorite?oldid=38717101"
+      }
+    ],
+    "record_id": "otorite"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "record_id": "el-dorado",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "insan-yamyamligi",
+      "title": "İnsan yamyamlığı",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kanada-kizilderilileri",
+      "title": "Kanada Kızılderilileri",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kongo-demokratik-cumhuriyeti",
+      "title": "Kongo Demokratik Cumhuriyeti",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

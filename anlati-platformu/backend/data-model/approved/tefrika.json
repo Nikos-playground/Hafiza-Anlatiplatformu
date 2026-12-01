@@ -1,0 +1,53 @@
+{
+  "id": "tefrika",
+  "type": "E5_Event",
+  "title": "Tefrika",
+  "time_span": {
+    "begin": "1944",
+    "end": "1975"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "edebiyat",
+  "core_sentence": "Tefrika, genellikle edebiyatta süreli süreli yayımlanan ve birbirini tamamlayan (bir romanın bölümleri gibi) yazı dizisidir.",
+  "detail_sentences": [
+    "Tefrika, genellikle edebiyatta süreli süreli yayımlanan ve birbirini tamamlayan (bir romanın bölümleri gibi) yazı dizisidir.",
+    "Bu yazılar, dergilerde yahut gazetelerde tefrika edilebilirler.",
+    "Ayrıca birbirine tamamlamamalarına rağmen bir gazete yayımlanmış şiirler derlenerek bir şiir kitabı oluşturulabilir.",
+    "Eleştiri ve deneme gibi türlerde kitap çıkarılmadan önce genellikle yazılar tek tek gazete veya dergilerde yayımlanır.",
+    "Uygun görüldüğü zaman ise derlenir ve basılır.",
+    "Ahmet Hamdi Tanpınar'ın Mahur Beste isimli eseri, 1944 yılında tamamıyla tefrika edilmiş, lakin 1975'e kadar basılmamıştır.",
+    "Yani tefrika edilen her eser, hemen basılmazlar yahut hiçbir zaman basılmazlar.",
+    "Muharririn yeterli paraya sahip olamaması, birçok yayınevinin kitabı reddetmesi gibi nedenler sıralanabilir.",
+    "Sabahattin Ali'nin en meşhur yapıtı olan Kürk Mantolu Madonna, Hakikat gazetesinde -dönemin çoğu romanı misali- tefrika edilmiştir.",
+    "Başka tefrika aşamasında tutsak kalmış bir yazar örneği Nezih Muhittin'dir.",
+    "Eğer kendi sözüyle anlatırsak: \"Altmışa yakın roman yazdım.",
+    "Bunların çoğu gazete sahifelerinde kaldı.\" Sonradan Yaprak Zihnioğlu'nun hazırladığı üç ciltten oluşan derlemede sadece uzunlu kısalı on altı roman vardır.",
+    "Kalanı tefrikalara esir düşmüş, tutsak kalmışlardır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Tefrika?oldid=36033215",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:13:03Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Tefrika](https://tr.wikipedia.org/wiki/Tefrika?oldid=36033215) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Tefrika",
+    "oldid": 36033215,
+    "revision_timestamp": "2025-09-16T14:20:48Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Tefrika?oldid=36033215",
+    "redirected_from": "Tefrika",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Tefrika",
+        "oldid": 36033215,
+        "permalink": "https://tr.wikipedia.org/wiki/Tefrika?oldid=36033215"
+      }
+    ],
+    "record_id": "tefrika"
+  }
+}

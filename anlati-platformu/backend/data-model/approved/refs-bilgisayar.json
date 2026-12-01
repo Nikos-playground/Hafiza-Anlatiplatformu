@@ -1,0 +1,50 @@
+{
+  "record_id": "bilgisayar",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "canakkale-1915",
+      "title": "Çanakkale Savaşı",
+      "score": 0.99,
+      "reason": "Ortak kavram: olması"
+    },
+    {
+      "id": "internet",
+      "title": "İnternet",
+      "score": 0.99,
+      "reason": "Ortak kavram: sistemi"
+    },
+    {
+      "id": "bilim-internet-1969",
+      "title": "İnternet: ARPANET",
+      "score": 0.99,
+      "reason": "Ortak kavram: küçük"
+    },
+    {
+      "id": "aritmetik-mantik-birimi",
+      "title": "Aritmetik mantık birimi",
+      "score": 0.99,
+      "reason": "Ortak kavram: tam"
+    },
+    {
+      "id": "sayilar-teorisi",
+      "title": "Sayılar teorisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: tam"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "oyun-teorisi",
+      "title": "Oyun teorisi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "escinsel-edebiyati",
+      "title": "Eşcinsel edebiyatı",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

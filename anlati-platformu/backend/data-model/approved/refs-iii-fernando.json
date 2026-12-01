@@ -1,0 +1,50 @@
+{
+  "record_id": "iii-fernando",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "kible",
+      "title": "Kıble",
+      "score": 0.99,
+      "reason": "Ortak kavram: erken"
+    },
+    {
+      "id": "arap-bizans-savaslari",
+      "title": "Arap-Bizans savaşları",
+      "score": 0.99,
+      "reason": "Ortak kavram: dan"
+    },
+    {
+      "id": "ingiltere",
+      "title": "İngiltere",
+      "score": 0.99,
+      "reason": "Ortak kavram: krallığı"
+    },
+    {
+      "id": "michelangelo",
+      "title": "Michelangelo",
+      "score": 0.99,
+      "reason": "Ortak kavram: aziz"
+    },
+    {
+      "id": "maya-uygarligi",
+      "title": "Maya uygarlığı",
+      "score": 0.99,
+      "reason": "Ortak kavram: hüküm"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "theano-filozof",
+      "title": "Theano (filozof)",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "penn-muzesi",
+      "title": "Penn Müzesi",
+      "score": 0.93,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

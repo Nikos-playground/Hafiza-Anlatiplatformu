@@ -1,0 +1,53 @@
+{
+  "id": "bilim-tarihi-dernegi",
+  "type": "E5_Event",
+  "title": "Bilim Tarihi Derneği",
+  "time_span": {
+    "begin": "1912",
+    "end": "2020"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "bilim",
+  "core_sentence": "Bilim Tarihi Derneği (History of Science Society, HSS), Akademik bilim tarihi çalışmaları için birincil profesyonel topluluktur.",
+  "detail_sentences": [
+    "Bilim Tarihi Derneği (History of Science Society, HSS), Akademik bilim tarihi çalışmaları için birincil profesyonel topluluktur.",
+    "1924'te George Sarton, David Eugene Smith ve Lawrence Joseph Henderson tarafından, öncelikle Sarton'un 1912'de yayınına başladığı bir bilim tarihi dergisi olan Isis'in yayınlanmasını desteklemek için kuruldu.",
+    "Topluluğun dünya çapında 3.000'den fazla üyesi vardır.",
+    "Topluluk, üç ayda bir yayımlanan Isis ve her yıl yayımlanan Osiris dergisini çıkarmaya devam ediyor, IsisCB: Bilim Tarihi İndeksi'ne sponsorluk yapıyor ve yıllık bir bilim tarihi konferansı düzenliyor.",
+    "Ocak 2020 itibarıyla HSS'nin şu anki başkanı Jan Golinski'dir.",
+    "HSS, yılda iki özel konferansa sponsor olmaktadır: George Sarton Anma Konuşması: 1960'dan beri (1973'ten 1975'e kadar ara verilse de) Amerikan Bilimi Geliştirme Derneği Yıllık Toplantısında yapılmaktadır.",
+    "Bilim Tarihi Topluluğu Seçkin Dersi (eski adıyla Bilim Tarihi Topluluğu Dersi): 1981'den bu yana HSS'nin yıllık toplantısının genel oturumunda yapılmaktadır.",
+    "Bu konferanslara ek olarak, HSS bir dizi ödül vermektedir: 2006 yılında verilmeye başlanan Suzanne J.",
+    "Levinson Ödülü, iki yılda bir yaşam bilimleri ve doğa tarihi üzerine yazılan bir kitap için verilir.",
+    "1955'te verilmeye başlanan Nathan Reingold Ödülü (eski adıyla Schuman Ödülü), bir yüksek lisans öğrencisi tarafından yazılmış bilim tarihindeki olağanüstü bir makale için verilir.",
+    "Derek Price/Rod Webster Ödülü (eski adıyla Zeitlin-Ver Brugge Ödülü), Isis dergisindeki olağanüstü bir makale için 1978'de verilmeye başlandı.",
+    "Rossiter Bilimde Kadınların Tarihi Ödülü, ilk olarak 1987'de bilimde kadınlar konusunda olağanüstü bir çalışma için verilmiştir (ödül her yıl kitaplar ve dergiler arasında değişmektedir) Bilim tarihi öğretimine olağanüstü katkılarından dolayı 1998 yılında verilmeye başlanan Joseph H.",
+    "Hazen Eğitim Ödülü Bilim tarihi üzerine bir ders kitabı veya popüler bir kitap için 1985 yılında verilmeye başlanan Watson Davis ve Helen Miles Davis Ödülü Bilim tarihinde yayımlanan olağanüstü bir kitap için 1958'de verilmeye başlanan Pfizer Ödülü (bu ödülle birlikte bir madalya da verilir) George Sarton Madalyası, ilk kez 1955'te bilim tarihinde yaşam boyu başarı için verilmeye başlanmıştır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Bilim_Tarihi_Derne%C4%9Fi?oldid=36702420",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:14:31Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Bilim Tarihi Derneği](https://tr.wikipedia.org/wiki/Bilim_Tarihi_Derne%C4%9Fi?oldid=36702420) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Bilim Tarihi Derneği",
+    "oldid": 36702420,
+    "revision_timestamp": "2026-01-24T19:45:22Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Bilim_Tarihi_Derne%C4%9Fi?oldid=36702420",
+    "redirected_from": "Bilim Tarihi Derneği",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Bilim Tarihi Derneği",
+        "oldid": 36702420,
+        "permalink": "https://tr.wikipedia.org/wiki/Bilim_Tarihi_Derne%C4%9Fi?oldid=36702420"
+      }
+    ],
+    "record_id": "bilim-tarihi-dernegi"
+  }
+}

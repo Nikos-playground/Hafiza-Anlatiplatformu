@@ -1,0 +1,49 @@
+{
+  "record_id": "ceatl",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "behzat-c-karakter",
+      "title": "Behzat Ç. (karakter)",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bernie-rhodenbarr",
+      "title": "Bernie Rhodenbarr",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "dodo-alice-harikalar-diyarinda",
+      "title": "Dodo (Alice Harikalar Diyarında)",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "eragon-kitap",
+      "title": "Eragon (kitap)",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "guvenilmez-anlatici",
+      "title": "Güvenilmez anlatıcı",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "hatali-baskahraman",
+      "title": "Hatalı başkahraman",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kentsel-roman",
+      "title": "Kentsel roman",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

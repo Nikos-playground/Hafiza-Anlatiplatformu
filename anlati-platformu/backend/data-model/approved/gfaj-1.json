@@ -1,0 +1,52 @@
+{
+  "id": "gfaj-1",
+  "type": "E5_Event",
+  "title": "GFAJ-1",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "bilim",
+  "core_sentence": "GFAJ-1, fosfor yokluğunda yerine çoğunlukla zehirli olan arseniği kullanabilen, Halomonadaceae familyasından çubuk şekilli, ekstremofil bir bakteri türüdür.",
+  "detail_sentences": [
+    "GFAJ-1, fosfor yokluğunda yerine çoğunlukla zehirli olan arseniği kullanabilen, Halomonadaceae familyasından çubuk şekilli, ekstremofil bir bakteri türüdür.",
+    "Keşfi, uzun süredir tartışılan Dünya dışı yaşam formlarının bambaşka kimyasal karakterlerde olabileceği düşüncesini güçlendirmiştir.",
+    "GFAJ-1, NASA astrobiyologları tarafından Kaliforniya'daki Mono Gölü'nden alınan tortu örneklerinde bulundu.",
+    "Mono Gölü aşırı tuzlu ve yüksek derecede baziktir.",
+    "Ayrıca, Dünya'da arsenik yoğunluğunun en yüksek olduğu yerlerden biridir.",
+    "Halomonadaceae familyasındaki diğer bakteri türleri gibi GFAJ-1 de tuzlu ortamları sever.",
+    "Bu bakteri türlerinin çoğu yüksek seviyelerdeki arseniğe de dayanabilmektedir ama GFAJ-1 bu özelliği bir adım ileri taşımıştır.",
+    "Fosfor eksikliğinde, yerine arsenik kullanabilmektedir.",
+    "İşaretli arsenikle yapılan deneylerde bakterinin, proteinlerinde, lipidlerinde, ATP yapısında ve hatta DNA ve RNA'larında arseniği kullanarak bu şekilde büyümeye ve çoğalmaya devam ettiği görülmüştür.",
+    "GFAJ-1, çok az veya hiç fosfor bulunmayan ortamlarda yaşamını sürdürebildiği bilinen ilk canlı formu olmuştur.",
+    "Bu mikroorganizmanın keşfi, astorbiyoloji alanında yeni çıkarımları da beraberinde getirmiştir.",
+    "Fosforun bulunmadığı ortamlarda da yaşamın filizlenebileceğini göstermiş, dolayısıyla da Dünya dışında yaşam bulma şansımızı arttırmıştır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/GFAJ-1?oldid=30411827",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:01:44Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - GFAJ-1](https://tr.wikipedia.org/wiki/GFAJ-1?oldid=30411827) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "GFAJ-1",
+    "oldid": 30411827,
+    "revision_timestamp": "2023-10-21T11:55:22Z",
+    "permalink": "https://tr.wikipedia.org/wiki/GFAJ-1?oldid=30411827",
+    "redirected_from": "GFAJ-1",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "GFAJ-1",
+        "oldid": 30411827,
+        "permalink": "https://tr.wikipedia.org/wiki/GFAJ-1?oldid=30411827"
+      }
+    ],
+    "record_id": "gfaj-1"
+  }
+}

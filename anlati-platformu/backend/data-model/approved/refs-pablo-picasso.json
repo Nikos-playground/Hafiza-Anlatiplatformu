@@ -1,0 +1,50 @@
+{
+  "record_id": "pablo-picasso",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "picasso-1937",
+      "title": "Picasso: Guernica",
+      "score": 0.99,
+      "reason": "Ortak kavram: fransa"
+    },
+    {
+      "id": "pablo-picasso-2",
+      "title": "Pablo Picasso",
+      "score": 0.99,
+      "reason": "Ortak kavram: picasso"
+    },
+    {
+      "id": "picasso-muzesi-paris",
+      "title": "Picasso Müzesi (Paris)",
+      "score": 0.92,
+      "reason": "Ortak kavram: paris"
+    },
+    {
+      "id": "dokuzeylul-2001",
+      "title": "11 Eylül saldırıları",
+      "score": 0.86,
+      "reason": "Ortak kavram: öldü"
+    },
+    {
+      "id": "turkiye-felsefe-kurumu",
+      "title": "Türkiye Felsefe Kurumu",
+      "score": 0.79,
+      "reason": "Ortak kavram: başladı"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "seriat",
+      "title": "Şeriat",
+      "score": 0.75,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "alain-filozof",
+      "title": "Alain (filozof)",
+      "score": 0.75,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

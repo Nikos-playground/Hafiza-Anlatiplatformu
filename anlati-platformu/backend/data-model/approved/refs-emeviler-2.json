@@ -1,0 +1,50 @@
+{
+  "record_id": "emeviler-2",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "islam-devleti",
+      "title": "İslam devleti",
+      "score": 0.99,
+      "reason": "Ortak kavram: slam"
+    },
+    {
+      "id": "iran-tarihi",
+      "title": "İran tarihi",
+      "score": 0.99,
+      "reason": "Ortak kavram: slam"
+    },
+    {
+      "id": "hilafet-2",
+      "title": "Hilâfet",
+      "score": 0.99,
+      "reason": "Ortak kavram: slam"
+    },
+    {
+      "id": "siilik",
+      "title": "Şiilik",
+      "score": 0.99,
+      "reason": "Ortak kavram: slam"
+    },
+    {
+      "id": "abbasiler",
+      "title": "Abbâsîler",
+      "score": 0.99,
+      "reason": "Ortak kavram: slam"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "kriz-2008",
+      "title": "2008 Küresel Finans Krizi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "aile-benzerligi",
+      "title": "Aile benzerliği",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

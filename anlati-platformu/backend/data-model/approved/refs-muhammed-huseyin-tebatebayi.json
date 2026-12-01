@@ -1,0 +1,49 @@
+{
+  "record_id": "muhammed-huseyin-tebatebayi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "ali-riza-ozdarende",
+      "title": "Ali Rıza Özdarende",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "allahsukur-pasazade",
+      "title": "Allahşükür Paşazade",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bengi-donus",
+      "title": "Bengi dönüş",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "devlet-ateizmi",
+      "title": "Devlet ateizmi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "islam-milleti",
+      "title": "İslam Milleti",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "islamofobi",
+      "title": "İslamofobi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "mustafa-kemal-ataturk-un-dini-inanci",
+      "title": "Mustafa Kemal Atatürk'ün dinî inancı",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

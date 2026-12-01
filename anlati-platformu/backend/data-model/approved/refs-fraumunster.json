@@ -1,0 +1,50 @@
+{
+  "record_id": "fraumunster",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "kume",
+      "title": "Küme",
+      "score": 0.99,
+      "reason": "Ortak kavram: paul"
+    },
+    {
+      "id": "kuantum-mekanigi-tarihi",
+      "title": "Kuantum mekaniği tarihi",
+      "score": 0.89,
+      "reason": "Ortak kavram: şeklinde"
+    },
+    {
+      "id": "ikinci-mesrutiyet",
+      "title": "İkinci Meşrutiyet",
+      "score": 0.83,
+      "reason": "Ortak kavram: üzerinde"
+    },
+    {
+      "id": "alman-sosyoloji-toplulugu",
+      "title": "Alman Sosyoloji Topluluğu",
+      "score": 0.82,
+      "reason": "Ortak kavram: üzerinde"
+    },
+    {
+      "id": "babil-mo539",
+      "title": "Babil'in düşüşü",
+      "score": 0.77,
+      "reason": "Ortak kavram: üzerinde"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "arap-dunyasi",
+      "title": "Arap dünyası",
+      "score": 0.76,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ninova-muharebesi-mo-612",
+      "title": "Ninova Muharebesi (MÖ 612)",
+      "score": 0.75,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

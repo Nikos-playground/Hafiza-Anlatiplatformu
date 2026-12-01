@@ -1,0 +1,56 @@
+{
+  "id": "afganistan-tarihi",
+  "type": "E5_Event",
+  "title": "Afganistan tarihi",
+  "time_span": {
+    "begin": "MÖ 3000",
+    "end": "2009"
+  },
+  "actors": [],
+  "place": "Rusya",
+  "discipline": "tarih",
+  "core_sentence": "Afganistan tarihi, yazılı olarak izleri bölgenin Ahameniş İmparatorluğu hakimiyeti altında olduğu MÖ 500'lü yıllara kadar süren bir tarihtir fakat MÖ 3000 ile 2000 yılları arasında topraklarında ileri düzeyde kentleşmiş bir kültürün var olduğuna dair kanıtlar da bulunmaktadır.",
+  "detail_sentences": [
+    "Afganistan tarihi, yazılı olarak izleri bölgenin Ahameniş İmparatorluğu hakimiyeti altında olduğu MÖ 500'lü yıllara kadar süren bir tarihtir fakat MÖ 3000 ile 2000 yılları arasında topraklarında ileri düzeyde kentleşmiş bir kültürün var olduğuna dair kanıtlar da bulunmaktadır.",
+    "Büyük İskender ve ordusu, Gaugamela Savaşı'nda Pers İmparatorluğu'nu yenilgiye uğrattıktan sonra MÖ 330 yılında Afganistan'a ulaştı.",
+    "Grek-Baktriyalılar, Mauryalılar, Kabil Şahiler, Kuşanlar, Saffârîler, Samanîler, Gazneliler, Gurlular, Timurlar, Babürler, Hotakîler ve Dürraniler dahil birçok güçlü krallık, günümüz Afganistan topraklarında başkentler kurdular.",
+    "Son Afgan imparatorluğu olan Dürrani İmparatorluğu, 1747 yılında Ahmed Şah Dürrani'nin Paştun aşiretlerini birleştirmesiyle kuruldu.",
+    "Zamanla Britanya ve Rusya imparatorlukları arasında bir tampon bölge konumuna gelen Afganistan, 1919'da göstermelik Britanya kontrolünden bağımsızlığını kazandı.",
+    "Kısa süreli bir demokrasi denemesi, 1973'te darbe ve 1978'de komünist karşı darbesi ile sona erdi.",
+    "Sovyetler Birliği, yönetimde kalmakta zorlanan Afgan komünist rejimini desteklemek için 1979 yılında uzun ve yıkıcı bir savaşı tetikleyerek ülkeyi işgal etti.",
+    "SSCB, uluslararası güçlerin destekliği antikomünist mücahitler tarafından baskı altında kalınca 1989 yılında ülkeden geri çekildi.",
+    "Bir dizi iç savaşın ardından Kâbil, 1996 yılında Talibanın kontrolüne geçti.",
+    "Ülkedeki iç savaşı ve anarşiyi sona erdirmek için 1994 yılında ortaya çıkan Taliban, Pakistan tarafından desteklenen radikal bir hareketti.",
+    "11 Eylül 2001'de New York'ta düzenlenen saldırıların ardından Usame bin Ladin'i sakladığı öne sürülen Taliban rejimi, Amerika Birleşik Devletleri ve müttefik devletler ile Taliban karşıtı Kuzey İttifakı tarafından düzenlenen askerî müdahale sonucunda devrildi.",
+    "2001'de Birleşmiş Milletler sponsorluğunda düzenlenen Bonn Konferansı, yeni bir anayasanın kabulü, 2004'te bir başkanlık seçimi ve 2005'te Ulusal Meclis seçimleri dahil olmak üzere, ülkenin siyasi anlamda yeniden yapılanması için bir süreç oluşturdu.",
+    "Hamid Karzai, 7 Aralık 2004'te Afganistan'ın demokratik yollardan seçilen ilk cumhurbaşkanı oldu.",
+    "Afganistan Ulusal Meclisi, 19 Aralık 2005'te açıldı.",
+    "Karzai, 2009'da ikinci dönem için yeniden cumhurbaşkanı seçildi.",
+    "İstikrarlı bir merkezî hükûmet oluşturma konusunda elde edilen kazançlara rağmen, özellikle ülkenin güney ve doğusunda yeniden dirilen Taliban ve taşralarda devam eden istikrarsızlık, Afgan hükûmeti için ciddi sorunlar teşkil etmektedir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Afganistan_tarihi?oldid=36575365",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:19:01Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Afganistan tarihi](https://tr.wikipedia.org/wiki/Afganistan_tarihi?oldid=36575365) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Afganistan tarihi",
+    "oldid": 36575365,
+    "revision_timestamp": "2025-12-27T17:18:40Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Afganistan_tarihi?oldid=36575365",
+    "redirected_from": "Afganistan tarihi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Afganistan tarihi",
+        "oldid": 36575365,
+        "permalink": "https://tr.wikipedia.org/wiki/Afganistan_tarihi?oldid=36575365"
+      }
+    ],
+    "record_id": "afganistan-tarihi"
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "otto-hahn",
+  "type": "E5_Event",
+  "title": "Otto Hahn",
+  "time_span": {
+    "begin": "1879",
+    "end": "1968"
+  },
+  "actors": [],
+  "place": "Almanya",
+  "discipline": "bilim",
+  "core_sentence": "Otto Hahn (8 Mart 1879, Frankfurt - 28 Temmuz 1968, Göttingen), Alman kimyagerdir.",
+  "detail_sentences": [
+    "Otto Hahn (8 Mart 1879, Frankfurt - 28 Temmuz 1968, Göttingen), Alman kimyagerdir.",
+    "20. yüzyılın en önemli bilimsel keşiflerinden biri olan Nükleer fisyon kaşifi olarak tanınır.",
+    "Bu buluşu, atom enerjisi araştırmalarının temelini oluşturmuş ve nükleer enerji üretiminde yeni bir çağ başlatmıştır.",
+    "Hahn'ın bilimsel çalışmaları, nükleer fizik, radyokimya ve kimya alanlarında derin etkiler yaratmış, savaş sonrası dönemde ise nükleer enerjinin barışçıl kullanımı konusundaki görüşleriyle topluma yön vermiştir.",
+    "Otto Hahn, 8 Mart 1879'da Almanya'nın Frankfurt am Main kentinde doğdu.",
+    "Marburg Philipps Üniversitesi ve ardından Münih Üniversitesi’nde kimya eğitimi aldı.",
+    "Kariyerinin ilk yıllarında, radyokimya alanına ilgi duymaya başladı ve radyoaktif elementler üzerine yaptığı çalışmalarla bilim dünyasında kendisine sağlam bir yer edindi.",
+    "Hahn’ın erken dönem araştırmaları arasında radyum, toryum ve aktinyum gibi radyoaktif elementlerin araştırılması yer alır.",
+    "Hahn, 1905 yılında Londra'da Sir William Ramsay ile birlikte çalışarak radyumun bazı bileşiklerini izole etmeyi başardı ve elementlerin radyoaktivitesi üzerine detaylı incelemelerde bulundu.",
+    "Ancak Hahn’ın bilim tarihine en büyük katkısı, 1938 yılında meslektaşı Fritz Strassmann ile birlikte gerçekleştirdiği nükleer fisyon keşfidir.",
+    "Hahn ve Strassmann, Berlin'deki Kaiser Wilhelm Enstitüsü’nde uranyum atomunu nötronlarla bombardımana tuttuklarında, beklenmedik bir sonuç elde ettiler: Baryum gibi daha hafif elementlerin oluştuğunu gözlemlediler.",
+    "Bu keşif, uranyum atomunun ikiye bölünmesi süreci olan nükleer fisyonun temelini oluşturuyordu.",
+    "Hahn’ın eski doktora öğrencisi Lise Meitner ve Meitner’in yeğeni fizikçi Otto Frisch, bu bulgunun teorik temelini açıklayarak sürece \"Nükleer fisyon\" adını verdiler.",
+    "Nükleer fisyon keşfi, fizik ve kimya alanında çığır açan bir gelişme olarak kabul edildi ve İkinci Dünya Savaşı sırasında atom bombasının geliştirilmesinde kritik bir rol oynadı.",
+    "Bu keşif, Otto Hahn'a 1944 yılında Nobel Kimya Ödülü'nü kazandırdı.",
+    "Bu keşif, kısa süre sonra İkinci Dünya Savaşı’nın başlamasıyla birlikte askeri amaçlar için kullanılmaya başlandı ve 1945’te ilk atom bombalarının geliştirilmesine yol açtı.",
+    "Savaş sonrası dönemde Hahn, nükleer enerjinin barışçıl amaçlarla kullanılması gerektiğine yönelik güçlü bir görüş benimsedi ve bu konuda önde gelen bir savunucu haline geldi.",
+    "Fisyonun barışçıl enerji üretimi amacıyla kullanılması ise 1950'lerden itibaren başlamıştır ve günümüzde birçok nükleer santralde enerji kaynağı olarak kullanılmaktadır.",
+    "Hahn, bilimsel kariyerinin yanı sıra, Alman bilim topluluğu içinde de saygın bir yer edindi.",
+    "1946'dan 1960'a kadar Max Planck Topluluğu’nun başkanlığını yaptı ve Almanya'da bilimsel araştırmaların yeniden yapılandırılmasında kilit bir rol üstlendi.",
+    "Otto Hahn’ın yaşamı ve çalışmaları, sadece bilimsel gelişmeleri etkilemekle kalmamış, aynı zamanda savaş sonrası nükleer etik tartışmalarına da ışık tutmuştur.",
+    "1968 yılında Göttingen’de hayatını kaybeden Otto Hahn, \"modern kimyanın babalarından biri\" olarak kabul edilmektedir.",
+    "Nükleer bilim ve radyokimyada açtığı yeni yollar, çağdaş bilimsel çalışmalar için ilham kaynağı olmuştur.",
+    "Bugün, Hahn'ın keşifleri bilim dünyasında hem ilerlemenin hem de bilimsel sorumluluğun simgelerinden biri olarak anılmaktadır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Otto_Hahn?oldid=38049251",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:25:46Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Otto Hahn](https://tr.wikipedia.org/wiki/Otto_Hahn?oldid=38049251) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Otto Hahn",
+    "oldid": 38049251,
+    "revision_timestamp": "2026-09-23T19:13:27Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Otto_Hahn?oldid=38049251",
+    "redirected_from": "Otto Hahn",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Otto Hahn",
+        "oldid": 38049251,
+        "permalink": "https://tr.wikipedia.org/wiki/Otto_Hahn?oldid=38049251"
+      }
+    ],
+    "record_id": "otto-hahn"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "record_id": "civi-yazisi-hukuku",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "saf-sosyoloji",
+      "title": "Saf sosyoloji",
+      "score": 0.99,
+      "reason": "Ortak kavram: genellikle"
+    },
+    {
+      "id": "yazi-mo3200",
+      "title": "Yazının icadı: Sümer kil tabletleri",
+      "score": 0.99,
+      "reason": "Ortak kavram: kullanılan"
+    },
+    {
+      "id": "arkeoloji",
+      "title": "Arkeoloji",
+      "score": 0.99,
+      "reason": "Ortak kavram: modern"
+    },
+    {
+      "id": "philosophi-naturalis-principia-mathematica",
+      "title": "Philosophiæ Naturalis Principia Mathematica",
+      "score": 0.99,
+      "reason": "Ortak kavram: genellikle"
+    },
+    {
+      "id": "hammurabi",
+      "title": "Hammurabi",
+      "score": 0.99,
+      "reason": "Ortak kavram: ancak"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "hammurabi-mo1750",
+      "title": "Hammurabi Kanunları: ilk yazılı hukuk",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "apokrif",
+      "title": "Apokrif",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

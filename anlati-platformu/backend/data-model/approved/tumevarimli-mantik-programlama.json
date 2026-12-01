@@ -1,0 +1,56 @@
+{
+  "id": "tumevarimli-mantik-programlama",
+  "type": "E5_Event",
+  "title": "Tümevarımlı mantık programlama",
+  "time_span": {
+    "begin": "1981",
+    "end": "1991"
+  },
+  "actors": [],
+  "place": "Çin",
+  "discipline": "mantik",
+  "core_sentence": "Tümevarımlı Mantık Programlama terimininilk kullanımı Stephen Muggleton'ın 1991 tarihli bir bildirisinde yapılmıştır.",
+  "detail_sentences": [
+    "Tümevarımlı Mantık Programlama terimininilk kullanımı Stephen Muggleton'ın 1991 tarihli bir bildirisinde yapılmıştır.",
+    "Tümevarımlı mantık programlama (TMP) bilginin mantık programlama ile ifade edildiği bir makine öğrenmesi yöntemidir.",
+    "Tümevarımlı mantık programlama özellikle biyoenformatik ve doğal dil işleme konularında kullanışlıdır.",
+    "Shapiro bunun ilk gerçeklemesini (Model Çıkarsama sistemi) 1981'de yapmıştır: olumlu ve olumsuz gözlemlerden tümevarımlı olarak mantık programları çıkarsayan bir Prolog programı.",
+    "Gordon Plotkin ve Ehud Shapiro mantık çerçevesiyle tümevarımlı makine öğreniminin ilk kuramsal temellerini oluşturmuşlardır.",
+    "Bir mantıksal kuram olarak verilen artalan bilgisi B , genellikle mantık programlamada kullanılan Horn cümleleri şeklindedir. Gözetimli öğrenme için kullanılan olumlu ve olumsuz örnekler E^+ ve E^- , temel ifadeler olarak verilir.",
+    "Mantıksal olgulardan oluşan artalan bilgisi ve gözlemler kümesini içeren bir veritabanı verildiğinde, ILP sistemi tüm olumlu gözlemleri gerektiren ve olumsuz gözlemlerin hiçbirini gerektirmeyen bir hipotez üretir.",
+    "Çerçeve: olumlu gözlemler + olumsuz gözlemler + artalan bilgisi &#x21D2; hipotez.",
+    "Ayrıca her sene yapılan Inductive Logic Programming konferansının kurucusu olan Muggleton, yüklem türetme, ters çözümleme, ve ters gerektirme kavramlarının fikir babasıdır.",
+    "Buradaki \"tümevarım\" kavramı matematiksel (bir özelliğin bir kümedeki her eleman için ispatlanması gibi) olmaktan çok felsefi (gözlemlenen olguları açıklayan bir kuram ortaya koymak gibi) bir tümevarımdır.",
+    "Aşağıdaki gereklilikleri sağlayan bir mantıksal önermeye bir doğru hipotez h denir. \\begin{array}{llll} \\text{Zorunluluk:} & B & \\not\\models & E^+ \\\\ \\text{Yeterlilik:} & B \\land h & \\color{blue}{\\models} & E^+ \\\\ \\text{Zayıf tutarlılık:} & B \\land h & \\not\\models & \\text{yanlış} \\\\ \\text{Güçlü tutarlılık:} & B \\land h \\land E^- & \\not\\models & \\text{yanlış} \\end{array}",
+    "\"Zorunluluk\" hipotez h üzerinde herhangi bir kısıtlama yapmaz, ancak olumlu örnekler bir hipotez olmadan açıklanabilir olduğu sürece yeni bir hipotez oluşturulmasını engeller.",
+    "\"Yeterlilik\" oluşturulan herhangi bir h hipotezinin tüm olumlu örnekleri ( E^+ ) açıklamasını gerektirir.",
+    "\"Zayıf tutarlılık\" artalan bilgisi B ile çelişen bir hipotez h oluşturulmasını yasaklar.",
+    "\"Güçlü tutarlılık\" ayrıca artalan bilgisi B ve olumsuz örnekler E^{-} ile çelişen bir hipotez h oluşturulmasını yasaklar; Zayıf tutarlılık'ı gerektirir; eğer hiç olumsuz örnek verilmemişse bu iki gereklilik aynıdır.",
+    "Džeroski yalnızca Yeterlilik (\"Bütünlük\" olarak adlandırır) ve Güçlü tutarlılık 'ı gerekli tutar.",
+    "Muggleton ters gerektirmeyi ilk olarak sisteminde gerçekleştirmiştir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/T%C3%BCmevar%C4%B1ml%C4%B1_mant%C4%B1k_programlama?oldid=35855662",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Tümevarımlı mantık programlama](https://tr.wikipedia.org/wiki/T%C3%BCmevar%C4%B1ml%C4%B1_mant%C4%B1k_programlama?oldid=35855662) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Tümevarımlı mantık programlama",
+    "oldid": 35855662,
+    "revision_timestamp": "2025-08-18T14:05:10Z",
+    "permalink": "https://tr.wikipedia.org/wiki/T%C3%BCmevar%C4%B1ml%C4%B1_mant%C4%B1k_programlama?oldid=35855662",
+    "redirected_from": "Tümevarımlı mantık programlama",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Tümevarımlı mantık programlama",
+        "oldid": 35855662,
+        "permalink": "https://tr.wikipedia.org/wiki/T%C3%BCmevar%C4%B1ml%C4%B1_mant%C4%B1k_programlama?oldid=35855662"
+      }
+    ]
+  }
+}

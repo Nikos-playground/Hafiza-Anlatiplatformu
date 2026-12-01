@@ -1,0 +1,45 @@
+{
+  "id": "refs-jikji-1377",
+  "record_id": "jikji-1377",
+  "status": "pending",
+  "created_at": "2026-11-22T21:21:26Z",
+  "Benzer Olaylar": [
+    {
+      "id": "bi-sheng-1040",
+      "type": "E5_Event",
+      "title": "Bi Sheng'in dökme harfleri (1040)",
+      "score": 0.5,
+      "reason": "Dökme harf fikrinin Doğu'daki en eski korunmuş kitabı."
+    },
+    {
+      "id": "gutenberg-bible-1455",
+      "type": "E5_Event",
+      "title": "Gutenberg Kutsal Kitabı (1455)",
+      "score": 0.5,
+      "reason": "Aynı teknik ailenin 78 yıl sonraki Avrupa örneği."
+    },
+    {
+      "id": "sample-matbaa-1450",
+      "type": "E5_Event",
+      "title": "Matbaanın icadı (1450)",
+      "score": 0.5,
+      "reason": "Metal harfli basımın iki kıtadaki kırılma noktaları."
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "concept-zen",
+      "type": "E55_Type",
+      "title": "Zen Budizmi",
+      "score": 0.62,
+      "reason": "Jikji'nin içeriğini oluşturan öğreti geleneği."
+    },
+    {
+      "id": "concept-goryeo",
+      "type": "E55_Type",
+      "title": "Goryeo Hanedanlığı",
+      "score": 0.62,
+      "reason": "1377'deki basımın yapıldığı dönem."
+    }
+  ]
+}

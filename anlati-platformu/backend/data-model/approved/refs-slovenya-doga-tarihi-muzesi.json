@@ -1,0 +1,49 @@
+{
+  "record_id": "slovenya-doga-tarihi-muzesi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "1800-ler",
+      "title": "1800'ler",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "aden-protektorasi",
+      "title": "Aden Protektorası",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bhutan-tarihi",
+      "title": "Bhutan tarihi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "devrim",
+      "title": "Devrim",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "dilin-kokeni",
+      "title": "Dilin kökeni",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ekonomi-tarihi",
+      "title": "Ekonomi tarihi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "falkland-adalari-nin-posta-tarihi-ve-posta-pullari",
+      "title": "Falkland Adaları'nın posta tarihi ve posta pulları",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

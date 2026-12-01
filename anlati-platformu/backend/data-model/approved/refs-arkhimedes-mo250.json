@@ -1,0 +1,21 @@
+{
+  "record_id": "arkhimedes-mo250",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "oklid-mo300",
+      "type": "E5_Event",
+      "title": "Öklid: Geometrinin temelleri",
+      "score": 0.6,
+      "reason": "Antik matematik"
+    },
+    {
+      "id": "newton-1687",
+      "type": "E5_Event",
+      "title": "Newton'un Principia'sı",
+      "score": 0.6,
+      "reason": "Mekanik ve fizik"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

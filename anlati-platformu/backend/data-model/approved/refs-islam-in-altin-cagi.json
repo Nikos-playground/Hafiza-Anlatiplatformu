@@ -1,0 +1,50 @@
+{
+  "record_id": "islam-in-altin-cagi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "avicenna-1025",
+      "title": "İbn Sina: Kanun (Tıp)",
+      "score": 0.99,
+      "reason": "Ortak kavram: fars"
+    },
+    {
+      "id": "orta-cag-islam-dunyasinda-bilim",
+      "title": "Orta Çağ İslam dünyasında bilim",
+      "score": 0.99,
+      "reason": "Ortak kavram: fars"
+    },
+    {
+      "id": "kant-1781",
+      "title": "Kant'ın Eleştiri'si",
+      "score": 0.99,
+      "reason": "Ortak kavram: modern"
+    },
+    {
+      "id": "abbasiler",
+      "title": "Abbâsîler",
+      "score": 0.99,
+      "reason": "Ortak kavram: slam"
+    },
+    {
+      "id": "islam-fetih-636",
+      "title": "Yermük Savaşı",
+      "score": 0.99,
+      "reason": "Ortak kavram: orta"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "antik-teknoloji",
+      "title": "Antik teknoloji",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ikinci-veba-salgini",
+      "title": "İkinci veba salgını",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

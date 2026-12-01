@@ -1,0 +1,49 @@
+{
+  "record_id": "tan-olayi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "1950-turkiye-genel-secimleri",
+      "title": "1950 Türkiye genel seçimleri",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "1965-turkiye-genel-secimleri",
+      "title": "1965 Türkiye genel seçimleri",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "1977-turkiye-genel-secimleri",
+      "title": "1977 Türkiye genel seçimleri",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ahmet-haluk-dursun",
+      "title": "Ahmet Halûk Dursun",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ankara-universitesi-dil-ve-tarih-cografya-fakultesi-tiyatro-bolumu",
+      "title": "Ankara Üniversitesi Dil ve Tarih-Coğrafya Fakültesi Tiyatro Bölümü",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "azerbaycan-da-covid-19-pandemisi",
+      "title": "Azerbaycan'da COVID-19 pandemisi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bahriye-ucok",
+      "title": "Bahriye Üçok",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

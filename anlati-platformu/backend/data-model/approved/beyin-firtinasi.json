@@ -1,0 +1,73 @@
+{
+  "id": "beyin-firtinasi",
+  "type": "E5_Event",
+  "title": "Beyin fırtınası",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "sosyoloji",
+  "core_sentence": "Beyin fırtınası veya fikir fırtınası, yaratıcı düşünceyi destekleyen, takım çalışanlarını motive ederek kısa sürede çok fazla fikrin üretilmesine ve süreçlerin neden başarısız olduğuna dair çıkarımlar yapılabilmesine olanak sağlayan bir sürekli kalite geliştirme aracı.",
+  "detail_sentences": [
+    "Beyin fırtınası veya fikir fırtınası, yaratıcı düşünceyi destekleyen, takım çalışanlarını motive ederek kısa sürede çok fazla fikrin üretilmesine ve süreçlerin neden başarısız olduğuna dair çıkarımlar yapılabilmesine olanak sağlayan bir sürekli kalite geliştirme aracı.",
+    "Bu kavram bir reklamcı olan Alex Osborn tarafından geliştirilmiştir.",
+    "Beyin fırtınası, tek başına veya bir grupla yapılabilir.",
+    "Fikirlerin, akla gelir gelmez açığa çıkması istenir.",
+    "Fikirler başta yargılanmaz ve eleştirilmez, hiçbir fikir saçma olarak değerlendirilmez, böylece kişinin tüm fikirlerini çekinmeden, aklına geldiği gibi sunması sağlanmaya çalışılır.",
+    "Yargılama yapılmadığı için fikirlerin birbirini besleyeceği ve evrileceği varsayılır.",
+    "Bir konuya çözüm getirmek, karar vermek, hayal yoluyla düşünce ve fikir üretmek için kullanılan üretimci bir tekniktir.",
+    "Yeni ürün geliştirilmesi: Yeni ürünlerin yaratılması veya varolanların geliştirilmesi için.",
+    "Reklamcılık: Ürün kampanyası geliştirmek için.",
+    "Problem çözmek: Temel nedenler, alternatif çözümler, etki analizi.",
+    "Üretim yönetimi: İşin ve üretim aşamalarının geliştirilmesi.",
+    "Proje yönetimi: Müşteri isteklerinin belirlenmesi, risklerin saptanması, kaynakların, görevlerin, yapılabilir olanların, sorumlulukların ve sorunların belirlenmesi.",
+    "Takım oluşturma: Katılımcıları düşünmeye teşvik ederek fikirlerin paylaşılması ve tartışılması.",
+    "Bir beyin fırtınası toplantısının yöntemi konusunda değişik yollar izlenebilir, aşağıda genel hatları ile izlenecek yöntem özetlenmiştir.",
+    "Orta büyüklükte bir toplantı odası bu amaç için kullanılabilir.",
+    "Odada herkesin oturmasına yetecek kadar sandalye bulunmalıdır.",
+    "Odada dikkati dağıtacak, telefon, saat gibi şeyler olmamalıdır, cep telefonların ve alarmlarının kapatılması gereklidir.",
+    "Odada tahta, projektör cihazı, tepegöz gibi görsel desteklerin bulunması gereklidir.",
+    "Çay, kahve ve yiyecek toplantı sırasında tüketilebilir.",
+    "Konuyla ilgili kişiler toplantıya katılması için davet edilir, bu kişilerin konunun uzmanı olmaları gerekli değildir.",
+    "Toplantıdan önce kişiler toplantı konusu hakkında bilgilendirilmelidir.",
+    "Tartışılacak konu başlığı, genellikle soru olacak şekilde herkesin görebileceği şekilde, bir panoya (veya benzeri) yazılmalıdır.",
+    "Herkesin fikrini bir kağıda veya post-it kâğıtlarına yazması sağlanır veya bir kişi bütün fikirleri tahtaya yazar.",
+    "Bu yazılanların toplantıya katılanların görebileceği bir şekilde düzenlenmesi yapılır.",
+    "Bir kişi toplantı'yı yönlendirmek için seçilir, bu kişi herkesin fikrini belirtmesini, saçma veya komik gözükse de tüm fikirlerin açığa çıkmasını sağlamalıdır.",
+    "Toplantı yönlendiricisi, toplantının odağını kaybetmemesi için uğraş vermelidir.",
+    "Belli bir süre sonunda fikir üretme sürecine son verilir.",
+    "Fikirler, konularına ve ana sorun ile ilişkilerine göre sınıflandırılmalıdır.",
+    "Bu işlemi toplantı yönlendiricisi yapar.",
+    "Fikirlerin tartışılması bu aşamada yapılır, ek fikirler üretilmesi mümkündür.",
+    "Ana konu ve ilgili sorunları ile ilgili fikirler aşamalı olarak tartışılır.",
+    "Liste tekrar gözden geçirilmeli ve herkesin listeyi anlaması sağlanmalıdır.",
+    "Bu sırada yinelenen veya saçma fikirler listeden çıkarılmalıdır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Beyin_f%C4%B1rt%C4%B1nas%C4%B1?oldid=33902487",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:57:49Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Beyin fırtınası](https://tr.wikipedia.org/wiki/Beyin_f%C4%B1rt%C4%B1nas%C4%B1?oldid=33902487) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Beyin fırtınası",
+    "oldid": 33902487,
+    "revision_timestamp": "2024-09-27T14:19:27Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Beyin_f%C4%B1rt%C4%B1nas%C4%B1?oldid=33902487",
+    "redirected_from": "Beyin fırtınası",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Beyin fırtınası",
+        "oldid": 33902487,
+        "permalink": "https://tr.wikipedia.org/wiki/Beyin_f%C4%B1rt%C4%B1nas%C4%B1?oldid=33902487"
+      }
+    ],
+    "record_id": "beyin-firtinasi"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "kira-makarova",
+  "type": "E5_Event",
+  "title": "Kira Makarova",
+  "time_span": {
+    "begin": "2000",
+    "end": "2000"
+  },
+  "actors": [],
+  "place": "Dünya",
+  "discipline": "bilim",
+  "core_sentence": "Kira S. Makarova , CRISPR ve Cas9 biyolojisi üzerine yaptığı araştırmalarla tanınan Estonyalı-Amerikalı bir evrim biyoloğudur. Ulusal Biyoteknoloji Bilgi Merkezi'nde görevli bir bilim insanıdır.",
+  "detail_sentences": [
+    "Kira S. Makarova , CRISPR ve Cas9 biyolojisi üzerine yaptığı araştırmalarla tanınan Estonyalı-Amerikalı bir evrim biyoloğudur. Ulusal Biyoteknoloji Bilgi Merkezi'nde görevli bir bilim insanıdır.",
+    "2001 yılında Koonin, Ulusal Biyoteknoloji Bilgi Merkezi'nde kendisine katılması için Makarova'yı işe aldı.",
+    "Merkezde, 2006'dan başlayarak, Makarova ve iş arkadaşları, CRISPR-Cas9 sistemini ve biyolojik işlevini bakteriyel bir bağışıklık sistemi olarak araştırdı.",
+    "Makarova, daha sonra Sovyetler Birliği'nin bir parçası olan Narva'da ve daha sonra Estonya'da büyüdü ve Sovyet Biyoloji Olimpiyatı'nda ulusal düzeyde yarıştı.",
+    "Makarova'nın kocası Ulusal Biyoteknoloji Bilgi Merkezi'nde Eugene Koonin ile çalışmak üzere ABD'ye taşındığında, Koonin Makarova'ya Uniformed Services University of the Health Sciences'ta, uç koşullarda hayatta kalabilen bir bakteri olan Deinococcus radiodurans üzerinde araştırma görevlisi olarak çalışacağı bir pozisyon önerdi.",
+    "Makarova'nın devam eden araştırması, karşılaştırmalı genomiği ve arkelerin genetiği ve protein işlevlerini içerir.",
+    "Makarova, arkeal proteinlerin bir veri tabanının ve bunların ilişkilerinin sürdürücüsüdür.",
+    "1991'de yüksek lisansını 1996'da Nobosibirsk'teki Rusya Bilimler Akademisi Sitoloji ve Genetik Enstitüsü'nde doktorasını tamamladı.",
+    "Liseyi bitirdikten sonra birkaç yıl Moskova Devlet Üniversitesi'ne girmek için çalıştı ancak başarısız oldu.",
+    "Evlenip çocuk sahibi olduktan sonra, kocasının ailesine daha yakın olmak için Novosibirsk Devlet Üniversitesi'ne geçti.",
+    "Novosibirsk Devlet Üniversitesi'nde, laboratuvar malzemelerinin yetersiz olması nedeniylehesaplamalı biyoloji alanında çalışmaya yöneldi.",
+    "Enstitüdeki çalışmaları, sentetik oligonükleotitlerin tasarımını ve ayrıca proteinleri sınıflandırmak için oligopeptit frekans verilerinin kullanımını içeriyordu.",
+    "Sisteme olan ilgi, diğer araştırmacıların daha sonra onu genom düzenlemesi yapmak için kullanmasından sonra arttı.",
+    "Geç dönem kariyeri ve araştırmaları"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Kira_Makarova?oldid=38696476",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Kira Makarova](https://tr.wikipedia.org/wiki/Kira_Makarova?oldid=38696476) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Kira Makarova",
+    "oldid": 38696476,
+    "revision_timestamp": "2026-11-25T06:58:20Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Kira_Makarova?oldid=38696476",
+    "redirected_from": "Kira Makarova",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Kira Makarova",
+        "oldid": 38696476,
+        "permalink": "https://tr.wikipedia.org/wiki/Kira_Makarova?oldid=38696476"
+      }
+    ]
+  }
+}

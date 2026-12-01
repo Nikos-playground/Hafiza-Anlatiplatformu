@@ -1,0 +1,55 @@
+{
+  "id": "fiziksel-cekicilik",
+  "type": "E5_Event",
+  "title": "Fiziksel çekicilik",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "sosyoloji",
+  "core_sentence": "Fiziksel çekicilik, bir insanın fiziksel özelliklerinin estetik açıdan güzel nitelendirildiği durumu ifade eder.",
+  "detail_sentences": [
+    "Fiziksel çekicilik, bir insanın fiziksel özelliklerinin estetik açıdan güzel nitelendirildiği durumu ifade eder.",
+    "Bu ifade çoğu zaman cinsel çekiciliği veya arzu edilebilirliği ima eder.",
+    "Bir insanın başka bir insandan etkilenmesine neden olan birçok sebep vardır ve fiziksel çekicilik bunlardan biridir.",
+    "Fiziksel çekicilik bütün kültürlerde ortak olan evrensel bir bakışı içerdiği gibi kültürel ve sosyal farklılıklar ve öznel tercihleri de içerir.",
+    "Pek çok kez, insanlar bilinç dışı bir şekilde zeka ve dürüstlük gibi olumlu özellikleri fiziksel olarak çekici insanlara atfederler.",
+    "ABD ve İngiltere'de yapılan araştırmaya göre zeka ve fiziksel çekicilik arasında erkekler kadınlardan daha fazla bağlantı tespit edilmiş.",
+    "Evrimsel psikologlar fiziksel çekiciliği olan bireylerin neden ortalama olarak daha zeki olduklarına cevap aramaya çalışırlar ve zeka ile fiziksel çekiciliğin sağlıklı genlerin bir göstergesi olabileceğini öne sürer.",
+    "Bir kişinin fiziksel özellikleri doğurganlığı ve sağlığı ile ilgili fikir verebilir.",
+    "Bu faktörler dünya üzerinde yaşamın devamı için hayatta kalma ve üremeye katkıda bulunur.",
+    "Erkekler, genel olarak, kendilerinden daha kısa boylu, genç görünümlü, simetrik yüzlü, dolgun göğüslü, dolgun dudaklı ve ince belli kadınlara eğilimlidirler.",
+    "Kadınlar ise, genel olarak, kendilerinden daha uzun boylu, yüksek derecede bir yüz simetrisine sahip, maskülen yüzlü, geniş omuzlu, dar belli ve V şeklinde gövdeye sahip erkeklere eğilimlidirler.",
+    "Genel olarak, fiziksel cazibe tüm insan kültürlerinde aynı olan evrensel bakış açısı, kültürel ve sosyal açı ve öznel seçimler olmak üzere farklı sayıda perspektiften incelenebilir.",
+    "Buna ek olarak cazibe algısı, iş sahibi olma, sosyal fırsatlar, arkadaşlıklar, cinsel aktivite ve evlilikte çok büyük etkiye sahiptir.",
+    "Özellikle vücut ve yüz simetrisi gibi bazı fiziksel özellikler, hem erkeklerde hem de kadınlarda çekicidir.",
+    "Simetri, bir sağlık işareti olarak evrimsel olarak faydalı olabilir, çünkü asimetri geçmiş hastalıkları veya yaralanmaları işaret eder."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Fiziksel_%C3%A7ekicilik?oldid=35608662",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:14:55Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Fiziksel çekicilik](https://tr.wikipedia.org/wiki/Fiziksel_%C3%A7ekicilik?oldid=35608662) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Fiziksel çekicilik",
+    "oldid": 35608662,
+    "revision_timestamp": "2025-07-08T01:10:21Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Fiziksel_%C3%A7ekicilik?oldid=35608662",
+    "redirected_from": "Fiziksel çekicilik",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Fiziksel çekicilik",
+        "oldid": 35608662,
+        "permalink": "https://tr.wikipedia.org/wiki/Fiziksel_%C3%A7ekicilik?oldid=35608662"
+      }
+    ],
+    "record_id": "fiziksel-cekicilik"
+  }
+}

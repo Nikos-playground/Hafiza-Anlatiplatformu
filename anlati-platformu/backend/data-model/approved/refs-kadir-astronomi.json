@@ -1,0 +1,49 @@
+{
+  "record_id": "kadir-astronomi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "bilimkurgu",
+      "title": "Bilimkurgu",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "biyocografya",
+      "title": "Biyocoğrafya",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "jeoloji",
+      "title": "Jeoloji",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kitap",
+      "title": "Kitap",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "temel-fizik-kesifleri-zaman-cizelgesi",
+      "title": "Temel fizik keşifleri zaman çizelgesi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ters-kare-yasasi",
+      "title": "Ters kare yasası",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "varyasyon-prensibi",
+      "title": "Varyasyon prensibi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

@@ -1,0 +1,53 @@
+{
+  "id": "vikitur",
+  "type": "E5_Event",
+  "title": "Vikitür",
+  "time_span": {
+    "begin": "2004",
+    "end": "2019"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "bilim",
+  "core_sentence": "Amacı, tüm türler için kapsamlı bir ücretsiz içerik kataloğu oluşturmaktır; proje genel halka değil bilim adamlarına yöneliktir.",
+  "detail_sentences": [
+    "Amacı, tüm türler için kapsamlı bir ücretsiz içerik kataloğu oluşturmaktır; proje genel halka değil bilim adamlarına yöneliktir.",
+    "Jimmy Wales editörlerin derecelerine faks göndermeleri gerekmediğini, ancak gönderimlerin teknik bir izleyici ile toplanması gerektiğini belirtti.",
+    "Vikitür GNU Özgür Belgeleme Lisansı ve CC BY-SA 3.0 altında bulunabilir.",
+    "Benedikt Mandl, 2004 yazının başlarında projeyle ilgilenmek isteyen ve potansiyel destekçilerle temasa geçen birkaç kişinin çabalarını koordine etti.",
+    "Veri tabanları değerlendirildi ve yöneticilerle temasa geçti, bazıları Vikitür için verilerini sağlamayı kabul etti.",
+    "20 Mayıs 2007'de proje toplam 5.495 kayıtlı kullanıcıyla 100.000 makaleyi aştı.",
+    "8 Eylül 2008'de proje toplam 9.224 kayıtlı kullanıcıyla 150.000 makaleyi aştı.",
+    "16 Haziran 2014'te proje 400.000 makaleye ulaştı.",
+    "7 Ocak 2017'de proje 500.000 makaleye ulaştı.",
+    "30 Ekim 2018'de proje 600.000 makaleye ve toplam 1.12 milyon sayfaya ulaştı.",
+    "8 Aralık 2019'da proje 700.000 makaleye ve toplam 1.33 milyon sayfaya ulaştı.",
+    "Taksonomi ve isimlendirme veritabanı olarak, Vikitür, takson sayfalarını ve ek olarak eş anlamlılar, takson yetkilileri, taksonomik yayınlar ve tip örneği tutan kurumlar veya depolarla ilgili sayfaları içerir.",
+    "Vikitür Şartı, Wales tarafından yazılmış."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Vikit%C3%BCr?oldid=36337873",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:31:11Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Vikitür](https://tr.wikipedia.org/wiki/Vikit%C3%BCr?oldid=36337873) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Vikitür",
+    "oldid": 36337873,
+    "revision_timestamp": "2025-11-03T08:48:22Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Vikit%C3%BCr?oldid=36337873",
+    "redirected_from": "Vikitür",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Vikitür",
+        "oldid": 36337873,
+        "permalink": "https://tr.wikipedia.org/wiki/Vikit%C3%BCr?oldid=36337873"
+      }
+    ],
+    "record_id": "vikitur"
+  }
+}

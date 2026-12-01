@@ -1,0 +1,50 @@
+{
+  "record_id": "fasizm-ekonomisi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "dunya-ekonomisi",
+      "title": "Dünya ekonomisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: ekonomik"
+    },
+    {
+      "id": "kalkinma-teorisi",
+      "title": "Kalkınma teorisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: temel"
+    },
+    {
+      "id": "uluslararasi-iliskiler",
+      "title": "Uluslararası ilişkiler",
+      "score": 0.99,
+      "reason": "Ortak kavram: temel"
+    },
+    {
+      "id": "ekonomi-bilim-dali",
+      "title": "Ekonomi (bilim dalı)",
+      "score": 0.99,
+      "reason": "Ortak kavram: temel"
+    },
+    {
+      "id": "makroekonomi",
+      "title": "Makroekonomi",
+      "score": 0.99,
+      "reason": "Ortak kavram: temel"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "mana",
+      "title": "Mana",
+      "score": 0.93,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "islam-da-kurban",
+      "title": "İslam'da kurban",
+      "score": 0.9,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

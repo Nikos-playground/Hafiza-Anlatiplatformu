@@ -1,0 +1,50 @@
+{
+  "record_id": "fantastik-edebiyat",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "formal-bilim",
+      "title": "Formal bilim",
+      "score": 0.99,
+      "reason": "Ortak kavram: gerçek"
+    },
+    {
+      "id": "edebiyat",
+      "title": "Edebiyat",
+      "score": 0.99,
+      "reason": "Ortak kavram: edebiyat"
+    },
+    {
+      "id": "turk-edebiyati",
+      "title": "Türk edebiyatı",
+      "score": 0.99,
+      "reason": "Ortak kavram: edebiyatı"
+    },
+    {
+      "id": "antik-cag-felsefesi",
+      "title": "Antik Çağ felsefesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: orta"
+    },
+    {
+      "id": "ikinci-yeni",
+      "title": "İkinci Yeni",
+      "score": 0.91,
+      "reason": "Ortak kavram: hayal"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "islami-arastirmalar",
+      "title": "İslami araştırmalar",
+      "score": 0.88,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "islam-ve-bilim",
+      "title": "İslam ve bilim",
+      "score": 0.82,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

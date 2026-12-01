@@ -1,0 +1,50 @@
+{
+  "record_id": "tasavvuf-2",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "semerkant",
+      "title": "Semerkant",
+      "score": 0.99,
+      "reason": "Ortak kavram: ran"
+    },
+    {
+      "id": "cuma-namazi",
+      "title": "Cuma namazı",
+      "score": 0.99,
+      "reason": "Ortak kavram: edilir"
+    },
+    {
+      "id": "kudus-arkeoloji-parki",
+      "title": "Kudüs Arkeoloji Parkı",
+      "score": 0.94,
+      "reason": "Ortak kavram: rastlanmaktadır"
+    },
+    {
+      "id": "arkeoloji",
+      "title": "Arkeoloji",
+      "score": 0.85,
+      "reason": "Ortak kavram: eski"
+    },
+    {
+      "id": "teknoloji-felsefesi",
+      "title": "Teknoloji felsefesi",
+      "score": 0.81,
+      "reason": "Ortak kavram: edilir"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "bilim-tarihi-yaziciligi",
+      "title": "Bilim tarihi yazıcılığı",
+      "score": 0.8,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "filozof",
+      "title": "Filozof",
+      "score": 0.79,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

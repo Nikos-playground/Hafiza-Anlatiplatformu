@@ -1,0 +1,53 @@
+{
+  "id": "kayit-disi-ekonomi",
+  "type": "E5_Event",
+  "title": "Kayıt dışı ekonomi",
+  "time_span": {
+    "begin": "2000",
+    "end": "2000"
+  },
+  "actors": [],
+  "place": "Dünya",
+  "discipline": "sosyoloji",
+  "core_sentence": "Kayıt dışı ekonomi, devletten gizlenen, kayda geçirilmeyen/geçirilemeyen ve bu sebeple denetlenemeyen faaliyetler olarak tanımlanabilir.",
+  "detail_sentences": [
+    "Kayıt dışı ekonomi, devletten gizlenen, kayda geçirilmeyen/geçirilemeyen ve bu sebeple denetlenemeyen faaliyetler olarak tanımlanabilir.",
+    "Enformel ekonomi, yasa dışı ekonomi, gayriresmî ekonomi, gizli ekonomi diye de adlandırılır.",
+    "Genel olarak kayıt dışı ekonominin, mal ve hizmet üretimine konu olmasına karşılık ekonominin geleneksel ölçüm yöntemleriyle bütünüyle tespit edilemeyen ve GSMH hesaplamalarına yansımayan alanları kapsadığı kabul edilmektedir.",
+    "Kayıt dışı istihdam ise kayıt dışı ekonominin önemli bir bileşenidir. ILO'nun 204 sayılı Tavsiye Kararı'na göre; kayıt dışı ekonomideki kayıt dışı işler ile kayıtlı ekonomide yürütülen kayıt dışı faaliyetler \"kayıt dışılık\" kapsamında değerlendirilmektedir.",
+    "Çalışanların ilgili sosyal güvenlik kurumlarına bildirilmemesi temel bir gösterge olmakla birlikte; ev eksenli ücretsiz işlerde (yemek, temizlik, çocuk bakımı vb.) çalışan ancak kayıtlı iş gücüne katılmayan bireyler ile kadınlar ve engelliler gibi dezavantajlı grupların düzenli istihdamda yeterince yer bulamaması da kayıt dışı istihdamın başlıca göstergeleri arasında sayılmaktadır.",
+    "ILO'nun 204 sayılı tavsiye kararına göre kayıt dışı ekonomideki kayıt dışı işler, kayıtlı ekonomideki kayıt dışı faaliyetler kayıt dışılık olarak nitelendirilmiştir.",
+    "Çalışanların ilgili kurum ve kuruluşlara bildirilmemesi kayıt dışı istihdamın bir göstergesi kabul edilmekle beraber ev eksenli çalışan (yemek, temizlik, çocuk bakım) ancak ekonomik hayata katılmayan kişilerin varlığı, çalışma hayatında geride kalan dezavantajlı grupların (engelli, kadın vs) istihdamda yer bulamamaları kayıt dışı istihdamın göstergeleri olarak kabul edilebilmektedir.",
+    "Türk sosyal güvenlik sistemine göre kayıt dışı istihdam; çalışarak istihdama katılan kişilerin, çalışmalarının gün veya ücret olarak ilgili kamu kurum ve kuruluşlarına hiç bildirilmemesi ya da eksik bildirilmesi olarak tanımlanmaktadır.",
+    "Kayıt dışı çalışanlar; Sosyal Güvenlik Kurumunun maddi olarak sağladığı haklardan faydalanamazlar veya olması gerekenden düşük miktarlarda yardım alırlar.",
+    "Buna ek olarak kayıt dışı çalışanlar yıllık izin, kıdem tazminatı gibi çalışma hayatına ilişkin sağlanan diğer haklardan da faydalanamazlar.",
+    "Diğer taraftan Türk sosyal güvenlik mevzuatına göre kayıt dışı işçi çalıştırdığı tespit edilen işverenlere 5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanun'unun 102'nci maddesine göre idari para cezası uygulanmaktadır.",
+    "Kayıt dışı istihdam ise kayıt dışı ekonominin bir parçasıdır.",
+    "Kayıtlılık ve kayıt dışılık kavramları ülkelerin gelişmişlik düzeylerine ve yasal düzenlemelerine göre farklı faaliyetleri kapsayabildiğinden, göstergeleri de ülkeden ülkeye değişiklik göstermektedir.",
+    "Kayıtlılık ve kayıt dışılık farklı ülkelerde farklı faaliyetleri kapsayabilmekte ve göstergeleri de farklı olabilmektedir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Kay%C4%B1t_d%C4%B1%C5%9F%C4%B1_ekonomi?oldid=38693800",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Kayıt dışı ekonomi](https://tr.wikipedia.org/wiki/Kay%C4%B1t_d%C4%B1%C5%9F%C4%B1_ekonomi?oldid=38693800) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Kayıt dışı ekonomi",
+    "oldid": 38693800,
+    "revision_timestamp": "2026-11-24T21:46:52Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Kay%C4%B1t_d%C4%B1%C5%9F%C4%B1_ekonomi?oldid=38693800",
+    "redirected_from": "Kayıt dışı ekonomi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Kayıt dışı ekonomi",
+        "oldid": 38693800,
+        "permalink": "https://tr.wikipedia.org/wiki/Kay%C4%B1t_d%C4%B1%C5%9F%C4%B1_ekonomi?oldid=38693800"
+      }
+    ]
+  }
+}

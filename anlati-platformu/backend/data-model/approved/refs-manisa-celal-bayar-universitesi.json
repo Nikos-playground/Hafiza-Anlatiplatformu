@@ -1,0 +1,19 @@
+{
+  "record_id": "manisa-celal-bayar-universitesi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "i-mihail-eflak-voyvodasi",
+      "title": "I. Mihail (Eflak voyvodası)",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "tarih-i-naima",
+      "title": "Târîh-i Naîmâ",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

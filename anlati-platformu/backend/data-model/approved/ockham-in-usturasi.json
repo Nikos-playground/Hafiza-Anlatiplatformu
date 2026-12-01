@@ -1,0 +1,53 @@
+{
+  "id": "ockham-in-usturasi",
+  "type": "E5_Event",
+  "title": "Ockham'ın usturası",
+  "time_span": {
+    "begin": "1287",
+    "end": "2007"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "mantik",
+  "core_sentence": "Ockham'ın usturası, Occam'ın usturası, Ocham'ın usturası (), tutumluluk yasası veya basitlik yasası (), \"olasılıkların zorunluluk olmadan çoğaltılmaması gerektiği\" prensibine dayanan problem çözme ilkesi.",
+  "detail_sentences": [
+    "Ockham'ın usturası, Occam'ın usturası, Ocham'ın usturası (), tutumluluk yasası veya basitlik yasası (), \"olasılıkların zorunluluk olmadan çoğaltılmaması gerektiği\" prensibine dayanan problem çözme ilkesi.",
+    "Fikir, ilahi mucizeler fikrini savunmak için basitliği tercih eden skolastik filozof ve teolog, İngiliz Fransisken rahibi Ockhamlı William'a ( 1287-1347) atfedilir.",
+    "Bu felsefi ustura, aynı tahminle ilgili rakip hipotezler sunulduğunda, en az varsayıma sahip çözümün seçilmesi gerektiğini savunur.",
+    "Dolayısıyla, farklı tahminler yapan hipotezler arasında seçim yapmanın bir yolu değildir.",
+    "Ockham'ın usturası, bilimde de aday modeller arasında katı bir belirleyici olmaktan ziyade teorik modellerin geliştirilmesinde kaçınıcı bir buluşsal yöntem olarak kullanılır.",
+    "Bilimsel yöntemde Ockham'ın usturası, reddedilemez bir mantık ilkesi veya bilimsel bir sonuç olarak görülmez.",
+    "Bilimsel yöntemde basitlik tercihi yanlışlanabilirliğe dayanmaktadır.",
+    "Bir olgunun kabul edilen her açıklaması için çok ve anlaşılmaz sayıda olası karmaşık seçenekler olabilir.",
+    "Başarısız olan açıklamalar, yanlışlanmalarını önlemek için her zaman ad hoc hipotezlerle temellendirilebileceğinden, daha karmaşık olanlara göre daha basit teoriler tercih edilir çünkü daha test edilebilirdirler.",
+    "Libert Froidmont Ruhun Hristiyan Felsefesi adlı eseriyle kavramı kendisine mal etti.",
+    "Ockham bu ilkeyi icat eden kişi olmasa da kendi adıyla anılıyor oluşunun onun bu yöntemi sık ve etkili biçimde kullanmasından kaynaklanıyor olabileceği belirtilmektedir.",
+    "Ockham, ilkeyi çeşitli şekillerde ifade etse de en popüler ifade olan \"varlıklar zorunluluk olmadan çoğaltılamaz\" () prensibi İrlandalı Fransisken filozof John Punch tarafından, Duns Scotus'un eserleri üzerine yazdığı 1639 tarihli tefsirde belirtilmiştir.",
+    "Ockham's Razor , Sir Anthony Kenny, Marilyn Adams ve Richard Cross ile BBC Radio 4 tartışması (In Our Time, 31 Mayıs 2007)"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Ockham%27%C4%B1n_usturas%C4%B1?oldid=38444191",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:14:52Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Ockham'ın usturası](https://tr.wikipedia.org/wiki/Ockham%27%C4%B1n_usturas%C4%B1?oldid=38444191) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Ockham'ın usturası",
+    "oldid": 38444191,
+    "revision_timestamp": "2026-11-03T12:55:40Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Ockham%27%C4%B1n_usturas%C4%B1?oldid=38444191",
+    "redirected_from": "Ockham'ın usturası",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Ockham'ın usturası",
+        "oldid": 38444191,
+        "permalink": "https://tr.wikipedia.org/wiki/Ockham%27%C4%B1n_usturas%C4%B1?oldid=38444191"
+      }
+    ],
+    "record_id": "ockham-in-usturasi"
+  }
+}

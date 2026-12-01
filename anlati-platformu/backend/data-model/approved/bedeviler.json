@@ -1,0 +1,53 @@
+{
+  "id": "bedeviler",
+  "type": "E5_Event",
+  "title": "Bedeviler",
+  "time_span": {
+    "begin": "1893",
+    "end": "1893"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "antropoloji",
+  "core_sentence": "Bedeviler (Arapça: بدوي), geçmişte göçebe olan ve Büyük Sahra'nın Atlas Okyanusu kıyısından Batı Çölü, Sina Yarımadası ve Necef Çölü üzerinden Arap Çölü'ne kadar uzanan bölgede yaşayan Arap kabileleridir.",
+  "detail_sentences": [
+    "Bedeviler (Arapça: بدوي), geçmişte göçebe olan ve Büyük Sahra'nın Atlas Okyanusu kıyısından Batı Çölü, Sina Yarımadası ve Necef Çölü üzerinden Arap Çölü'ne kadar uzanan bölgede yaşayan Arap kabileleridir.",
+    "Arap olmayan bazı kabilelerin, örneğin Kızıldeniz'in Afrika kıyısındaki Bejalar gibi, Bedevi olarak anıldıkları olmuştur.",
+    "Ana geçim kaynakları develer ile ticaret ve hayvancılıktır; vahalarda bulunan suyu çok dikkatli bir biçimde kullanarak yaşarlar.",
+    "Bedevilerin temel geçim kaynağı göçebe hayvancılıktır.",
+    "En çok besledikleri hayvan, çöle uyum sağlamış develerdir.",
+    "Koyun ve at besleyen Bedevi toplulukları da vardır.",
+    "Kendilerinin ve hayvanlarının su ihtiyaçlarını çölde açılmış su kuyularından karşılarlar.",
+    "Yaşadıkları bölge yılın hiçbir ayında yeterli yağış alamadığı için temel geçim kaynağı hayvancılıktır.",
+    "Bedevilerin geleneksel yemeği fıstıklı pilav üstünde kuzu kızartmasının ikram edildiği mansaftır.",
+    "Dosya:Bedouin Mother and Child NGM-v31-p552.jpg|20. yüzyılın başlarında bir Bedevi kadın ve çocuğu Dosya:Bedouin Resting.jpg|Sina Dağı'nda dinlenen bir bedevi.",
+    "Dosya:Bedouinnasserwadirum.jpg|Çağdaş bir Bedevi ateş yakarken.",
+    "Dosya:Syrian Bedouin Kahlil Sarkees with family,1893 World's Columbian Exposition.jpg|Suriyeli bir Bedevi, 1893.",
+    "Dosya: Anezeh Arabs.jpg |20. yüzyılın başlarında Suriye çölünde yolculuk eden bir kabile."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Bedeviler?oldid=37927814",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:31:52Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Bedeviler](https://tr.wikipedia.org/wiki/Bedeviler?oldid=37927814) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Bedeviler",
+    "oldid": 37927814,
+    "revision_timestamp": "2026-09-10T12:25:53Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Bedeviler?oldid=37927814",
+    "redirected_from": "Bedeviler",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Bedeviler",
+        "oldid": 37927814,
+        "permalink": "https://tr.wikipedia.org/wiki/Bedeviler?oldid=37927814"
+      }
+    ],
+    "record_id": "bedeviler"
+  }
+}

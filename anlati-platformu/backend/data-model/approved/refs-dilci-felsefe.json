@@ -1,0 +1,50 @@
+{
+  "record_id": "dilci-felsefe",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "analitik-felsefe",
+      "title": "Analitik felsefe",
+      "score": 0.99,
+      "reason": "Ortak kavram: felsefe"
+    },
+    {
+      "id": "gorsel-siir",
+      "title": "Görsel şiir",
+      "score": 0.99,
+      "reason": "Ortak kavram: dil"
+    },
+    {
+      "id": "akilcilik",
+      "title": "Akılcılık",
+      "score": 0.99,
+      "reason": "Ortak kavram: olduğunu"
+    },
+    {
+      "id": "perennial-felsefe",
+      "title": "Perennial felsefe",
+      "score": 0.99,
+      "reason": "Ortak kavram: felsefe"
+    },
+    {
+      "id": "postmodern-felsefe",
+      "title": "Postmodern felsefe",
+      "score": 0.99,
+      "reason": "Ortak kavram: felsefe"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "formal-bilim",
+      "title": "Formal bilim",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "felsefi-sorusturmalar",
+      "title": "Felsefi Soruşturmalar",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

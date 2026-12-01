@@ -1,0 +1,50 @@
+{
+  "record_id": "troya-tarihi-milli-parki",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "troya-muzesi",
+      "title": "Troya Müzesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: antik"
+    },
+    {
+      "id": "canakkale-arkeoloji-muzesi",
+      "title": "Çanakkale Arkeoloji Müzesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: arkeolojik"
+    },
+    {
+      "id": "pamukkale-arkeoloji-muzesi",
+      "title": "Pamukkale Arkeoloji Müzesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: antik"
+    },
+    {
+      "id": "kudus-arkeoloji-parki",
+      "title": "Kudüs Arkeoloji Parkı",
+      "score": 0.99,
+      "reason": "Ortak kavram: antik"
+    },
+    {
+      "id": "pompeii-ms79",
+      "title": "Pompeii'nin yok oluşu",
+      "score": 0.99,
+      "reason": "Ortak kavram: bulunan"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "canakkale-1915",
+      "title": "Çanakkale Savaşı",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "mada-adasi",
+      "title": "Mada Adası",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "record_id": "svante-p-bo",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "nobel-ekonomi-odulu-sahipleri-listesi",
+      "title": "Nobel Ekonomi Ödülü sahipleri listesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: tıp"
+    },
+    {
+      "id": "erwin-schrodinger",
+      "title": "Erwin Schrödinger",
+      "score": 0.99,
+      "reason": "Ortak kavram: görüldü"
+    },
+    {
+      "id": "jennifer-doudna",
+      "title": "Jennifer Doudna",
+      "score": 0.99,
+      "reason": "Ortak kavram: tıp"
+    },
+    {
+      "id": "sadi-carnot",
+      "title": "Sadi Carnot",
+      "score": 0.99,
+      "reason": "Ortak kavram: babası"
+    },
+    {
+      "id": "nobel-edebiyat-odulu-sahipleri-listesi",
+      "title": "Nobel Edebiyat Ödülü sahipleri listesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: tıp"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "nobel-ekonomi-odulu",
+      "title": "Nobel Ekonomi Ödülü",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "marie-curie",
+      "title": "Marie Curie",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

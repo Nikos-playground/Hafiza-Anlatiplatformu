@@ -1,0 +1,50 @@
+{
+  "record_id": "nicolaus-copernicus",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "copernicus-1543",
+      "title": "Kopernik: heliosentrik model",
+      "score": 0.99,
+      "reason": "Ortak kavram: modern"
+    },
+    {
+      "id": "kopernik-gunmerkezliligi",
+      "title": "Kopernik günmerkezliliği",
+      "score": 0.99,
+      "reason": "Ortak kavram: modern"
+    },
+    {
+      "id": "astronom-kopernik-veya-tanri-ile-sohbetler",
+      "title": "Astronom Kopernik veya Tanrı ile Sohbetler",
+      "score": 0.99,
+      "reason": "Ortak kavram: etmektedir"
+    },
+    {
+      "id": "ronesans-ta-bilim-tarihi",
+      "title": "Rönesans'ta bilim tarihi",
+      "score": 0.99,
+      "reason": "Ortak kavram: olmuştur"
+    },
+    {
+      "id": "kopernik-devrimi",
+      "title": "Kopernik Devrimi",
+      "score": 0.99,
+      "reason": "Ortak kavram: nikolas"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "felsefe-arkivi",
+      "title": "Felsefe Arkivi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bronis-aw-malinowski",
+      "title": "Bronisław Malinowski",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

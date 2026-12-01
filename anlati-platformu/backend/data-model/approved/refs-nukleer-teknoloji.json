@@ -1,0 +1,50 @@
+{
+  "record_id": "nukleer-teknoloji",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "bilim-radyoaktivite-1896",
+      "title": "Radyoaktivite: Curie ve Becquerel",
+      "score": 0.99,
+      "reason": "Ortak kavram: gelen"
+    },
+    {
+      "id": "bilim-termodinamik-1824",
+      "title": "Termodinamik: Carnot",
+      "score": 0.99,
+      "reason": "Ortak kavram: başka"
+    },
+    {
+      "id": "bilim-atom-1945",
+      "title": "Atom Bombası ve Nükleer Çağ",
+      "score": 0.99,
+      "reason": "Ortak kavram: atom"
+    },
+    {
+      "id": "bilim-ve-teknoloji-tarihi",
+      "title": "Bilim ve teknoloji tarihi",
+      "score": 0.99,
+      "reason": "Ortak kavram: gelen"
+    },
+    {
+      "id": "bilim-elektrik-1882",
+      "title": "Elektrik: Edison ve Tesla",
+      "score": 0.99,
+      "reason": "Ortak kavram: miktarda"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "antik-teknoloji",
+      "title": "Antik teknoloji",
+      "score": 0.93,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "eskisehir-arkeoloji-muzesi",
+      "title": "Eskişehir Arkeoloji Müzesi",
+      "score": 0.81,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

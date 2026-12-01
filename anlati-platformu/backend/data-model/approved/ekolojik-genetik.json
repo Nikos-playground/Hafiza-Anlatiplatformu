@@ -1,0 +1,61 @@
+{
+  "id": "ekolojik-genetik",
+  "type": "E5_Event",
+  "title": "Ekolojik genetik",
+  "time_span": {
+    "begin": "1901",
+    "end": "2004"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "antropoloji",
+  "core_sentence": "Ekolojik genetik, canlılar arasındaki ilişkiler ve canlılarla ortamları arasındaki ilişkiler bağlamında genetiğin araştırmasıdır.",
+  "detail_sentences": [
+    "Ekolojik genetik, canlılar arasındaki ilişkiler ve canlılarla ortamları arasındaki ilişkiler bağlamında genetiğin araştırmasıdır.",
+    "Moleküler genetik genlerin yapı ve işlevlerini moleküler seviyede incelerken, ekolojik genetik (ve onunla ilgili bir saha olan popülasyon genetiği) doğal canlı topluluklarında fenotipik evrim üzerinde çalışır.",
+    "Bu alandaki araştırmalar, ekolojik düzeyde anlamlı olan özellikler üzerinedir.",
+    "Bir diğer deyişle, bu araştırma konuları bir canlının sağ kalımını ve üremesine etki eden biyolojik uyumla ilgili özellikler ile ilgilidir, örneğin, çiçek açma zamanı, kuraklığa dayanıklılık, cinsiyet oranları gibi.",
+    "Araştırmalar çoğu zaman böcekler ve kısa nesil süresi olan diğer canlılar üzerinde yapılır, çünkü bunlarda evrimsel değişiklikler daha çabuk gözlemlenebilir.",
+    "Doğal topluluklar üzerinde çalışmalar daha evvel de yapılmış olsa da, bu sahanın İngiliz biyolog E.B.",
+    "Ford (1901-1988) tarafından 20. yüzyılın başlarında kurulmuş olduğu genel olarak kabul edilir.",
+    "Ford Oxford Universtesi'nde Julian Huxley'den genetik öğrenmiş ve 1924'te doğal toplulukların genetiği üzerinde araştırma yapmaya başlamıştır.",
+    "Ekolojik Genetik (Ecological Genetics) konu üzerindeki onun 1964 tarihli büyük eseridir.",
+    "Diğer kayda değer genetik genetikçiler arasında Theodosius Dobzhansky sayılabilir, Dobzhansky meyve sineklerindeki kromozom polimorfizmleri üzerinde çalışmıştır.",
+    "Rusya'da genç bir genetikçiyken Dobzhansky Sergei Chetverikov tarafından etkilenmişti.",
+    "Chetverikov de bu sahanın öncülerinden sayılmayı hakkeder ama onun katkılarının önemi ancak çok sonraları takdir edilebildi.",
+    "Philip Sheppard, Cyril Clarke, Bernard Kettlewell ve A.J.",
+    "Bunların kariyerleri ikinci Dünya Savaşı sonrasında başlar.",
+    "Toplu olarak bu araştırmacıların lepidoptera ve insan kan grupları üzerindeki çalışmaları bu akademik sahayı yerleştirmiştir.",
+    "Doğal topluluklarda seleksiyon olduğu daha evvelden şüpheyle karşılanırken bunun nasıl olduğunun ayrıntılarını aydınlatmışlardır.",
+    "Bu tür çalışmalar uzun vadeli maddi destek gerektirir, ayrıca hem ekoloji hem de genetik konusunda sağlam bir eğitime sahip olmak gerekir.",
+    "Bazı araştırma projeleri bir araştırmacının kariyerinden daha uzun sürebilir.",
+    "Örneğin taklitçilik üzerine araştırmalar 150 yıl önce başlamış olmasına rağmen hâlâ dinamik şekilde sürmektedir.",
+    "Blackwell Scientific: Oxford. (Provides a good historical background) Conner, J.K.",
+    "Sinauer Associates, Inc.; Sunderland, Mass. (2004) Provides basic and intermediate level processes and methods."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Ekolojik_genetik?oldid=32550705",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:52:59Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Ekolojik genetik](https://tr.wikipedia.org/wiki/Ekolojik_genetik?oldid=32550705) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Ekolojik genetik",
+    "oldid": 32550705,
+    "revision_timestamp": "2024-04-22T20:24:24Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Ekolojik_genetik?oldid=32550705",
+    "redirected_from": "Ekolojik genetik",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Ekolojik genetik",
+        "oldid": 32550705,
+        "permalink": "https://tr.wikipedia.org/wiki/Ekolojik_genetik?oldid=32550705"
+      }
+    ],
+    "record_id": "ekolojik-genetik"
+  }
+}

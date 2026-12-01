@@ -1,0 +1,49 @@
+{
+  "record_id": "daniel-dennett",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "acicilik",
+      "title": "Acıcılık",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "alain-badiou",
+      "title": "Alain Badiou",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "altyapi-ve-ustyapi",
+      "title": "Altyapı ve üstyapı",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "animizm",
+      "title": "Animizm",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bilincsiz-cikarsama",
+      "title": "Bilinçsiz çıkarsama",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bilissel-devrim",
+      "title": "Bilişsel devrim",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bilisselcilik-psikoloji",
+      "title": "Bilişselcilik (psikoloji)",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

@@ -1,0 +1,64 @@
+{
+  "id": "anaksarhos",
+  "type": "E5_Event",
+  "title": "Anaksarhos",
+  "time_span": {
+    "begin": "MÖ 331",
+    "end": "MÖ 327"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "felsefe",
+  "core_sentence": "Anaxarchus (; ; ), Demokritos okulundan antik bir Yunan filozoftu.",
+  "detail_sentences": [
+    "Anaxarchus (; ; ), Demokritos okulundan antik bir Yunan filozoftu.",
+    "Pyrrhon ile birlikte Büyük İskender'e Asya'da eşlik etmiştir.",
+    "Felsefi görüşleriyle ilgili rivayetler onun Yunan şüphecilerin öncüsü olduğunu göstermektedir.",
+    "Asya seferlerinde Büyük İskender'in yoldaşı ve arkadaşıydı.",
+    "Ancak İskender ile olan ilişkisi çelişkili kaynaklar nedeniyle belirsizdir.",
+    "Bazıları Anaksarkos'u bir dalkavuk olarak resmeder, bunların arasında Plutarch, MÖ 327'de Bactra'da Callisthenes ile yaptığı bir tartışmada Anaksarkos'un herkese İskender'e hayattayken bile bir tanrı gibi tapınmalarını tavsiye ettiğine dair bir hikâye anlatır.",
+    "Buna karşın diğerleri Anaksarkhos'u hükümdara karşı alaycı bir üslupla resmeder.",
+    "Diogenes Laertius'a göre, İskender'in Zeus-Ammon'un oğlu olduğu iddiasına karşılık Anaksarkhos kanayan yarasına işaret ederek \"Ölümsüz tanrıların damarlarından akan ichor değil, bir ölümlünün kanına bakın\" demiştir.",
+    "İskender, Yunanların ve Makedonların kendisine proskynesis yapmaları için tanrısal olduğunu göstermeye çalışırken, Anaksarkos İskender'in \"Dionysos veya Herakles'ten daha haklı olarak bir tanrı olarak kabul edilebileceğini\" söyler (Arrian, 104) Diogenes Laertius, Anaksarkos'un MÖ 331 yılında Sur'daki bir ziyafette tiranlara karşı uygunsuz bir şaka yaparak Kıbrıs tiranı Nicocreon'un düşmanlığını kazandığını söyler.",
+    "Daha sonra, Anaksarkhos isteği dışında Kıbrıs'a gitmeye zorlandığında, Nikokreon onun bir havanda dövülerek öldürülmesini emretti.",
+    "Filozof bu işkenceye metanetle katlanmış, krala \"sadece Anaksarkhos'un torbasına vur, Anaksarkhos'a vurma\" diyerek alay etmiştir.",
+    "Nikokreon dilini kesmekle tehdit ettiğinde, Anaksarkhos dilini ısırarak koparmış ve yüzüne tükürmüştür.",
+    "Felsefi görüşleri hakkında çok az şey bilinmektedir.",
+    "Onun Demokritos'un atomizm'i ile kendi çırağı Pyrrho'nun şüpheciliği arasında bir bağlantıyı temsil ettiği düşünülmektedir.",
+    "Ayrıca Kinik ve Kirene okullarıyla da etik özellikler paylaşır.",
+    "Anaksarkos'un Smyrnalı Diogenes'in altında çalıştığı, onun da Chioslu Metrodorus'un altında çalıştığı ve hiçbir şey bilmediğini, hatta hiçbir şey bilmediğini beyan ettiği söylenir.",
+    "Sextus Empiricus'a göre, Anaksarkos \"var olan şeyleri bir sahne resmine benzetmiş ve bunların uykuda veya delilikte yaşanan izlenimlere benzediğini varsaymıştır.\" Pyrrho'nun Anaksarkos'un etkisi altında \"agnostisizm ve yargının askıya alınması biçimini alan...",
+    "Anaxarchus'un Pyrrho'nun \"kayıtsızlığını ve ölçülülüğünü/soğukkanlılığını\" övdüğü söylenir.",
+    "Kendisine \"eudaimonikos\" (\"talihli\") lakabını kazandıran \"metanet ve hayattan memnuniyet\" sahibi olduğu söylenir.",
+    "Şüpheciliği pragmatik gibi görünmektedir; varoluşun belirsizliği karşısında tek geçerli duruşun mutluluk ya da eudaimonia peşinde koşmak olduğunu, bunun için de kayıtsızlık ya da adiaphora geliştirmek gerektiğini öne sürer.",
+    "Ona göre, duyular aracılığıyla doğruyu yanlıştan ayırma çabası hem faydasız hem de mutluluğa zararlıdır.",
+    "Hükümdarlar Hakkında (About the Monarchs) adlı bir eser yazdı.",
+    "Bu eserde, her durumda ne zaman konuşulacağını ve ne söyleneceğini bilme yeteneği olmadan bilginin faydasız olduğunu dile getirmiştir.",
+    "Plutarch, Büyük İskender'e sonsuz sayıda dünya olduğunu söylediğini ve Büyük İskender'in henüz bir tanesini bile fethedemediği için kederlenmesine neden olduğunu söylenir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Anaksarhos?oldid=36778758",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:28:13Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Anaksarhos](https://tr.wikipedia.org/wiki/Anaksarhos?oldid=36778758) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Anaksarhos",
+    "oldid": 36778758,
+    "revision_timestamp": "2026-02-07T22:09:03Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Anaksarhos?oldid=36778758",
+    "redirected_from": "Anaksarhos",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Anaksarhos",
+        "oldid": 36778758,
+        "permalink": "https://tr.wikipedia.org/wiki/Anaksarhos?oldid=36778758"
+      }
+    ],
+    "record_id": "anaksarhos"
+  }
+}

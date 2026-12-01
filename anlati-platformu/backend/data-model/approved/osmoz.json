@@ -1,0 +1,57 @@
+{
+  "id": "osmoz",
+  "type": "E5_Event",
+  "title": "Osmoz",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "bilim",
+  "core_sentence": "Osmoz, çözücü maddelerinin az yoğun ortamdan çok yoğun ortama, seçici geçirgen bir zardan enerji harcamadan geçişidir.",
+  "detail_sentences": [
+    "Osmoz, çözücü maddelerinin az yoğun ortamdan çok yoğun ortama, seçici geçirgen bir zardan enerji harcamadan geçişidir.",
+    "Canlı sistemlerde çözücü madde su olduğu için, biyoloji biliminde osmoz terimi ile kastedilen, suyun çok yoğun ortamdan az yoğun ortama seçici geçirgen bir zardan enerji harcanmadan geçişidir.",
+    "Bu tanımda, seçici geçirgen zardan kasıt, çözünenleri geçirmeyen fakat çözücüleri geçiren bir zardır.",
+    "Süzgeç gibi davranan zar, küçük moleküllerin kolayca geçmelerine olanak verirken büyük moleküllerin geçişini engeller.",
+    "Yoğunluğu daha az olan taraftaki sıvı moleküllerinin, yoğunluğu yüksek tarafa geçmeleri, zarın iki tarafındaki yoğunlukların dengelenmesine yardımcı olur. (bkz: Geçişme dengesi) Canlı bir hücre, konsantrasyonu hücre sitoplazmik konsantrasyonundan daha düşük hipotonik bir ortama konulduğunda, ortamdan hücre içine, hücre zarı vasıtası ile su geçişi, bir başka deyişle osmoz gerçekleşir.",
+    "Bu geçiş, hücrenin sitoplazmik konsantrasyonu, hipotonik çözeltinin konsantrasyonuna seyrelinceye kadar devam eder.",
+    "Hipotonik çözeltilerde hayvan hücreleri şişer, bitki hücreleri ve hücre duvarı bulunan diğer hücreler ise şişmez.",
+    "Eğer, bir hayvan hücresi, hipotonik çözeltinin konsantrasyonunun çok düşük olması sebebiyle çok fazla su alırsa, hücre zarının esnekliği yeterli olmaz ve hücre patlayabilir.",
+    "Hayvan hücresinin patlamasına hemoliz denir.",
+    "Canlı bir hücre, konsantrasyonu hücre sitoplazmik konsantrasyonundan daha yüksek hipertonik bir ortama konulduğunda, hücre içinden ortama, hücre zarı vasıtası ile su geçişi, başka deyişle osmoz gerçekleşir.",
+    "Bu geçiş, hücrenin sitoplazmik konsantrasyonu, hipertonik çözeltinin konsantrasyonuna yükselinceye kadar devam eder.",
+    "Bu durumda, su kaybından dolayı hücrelerin hacimleri küçülür ve büzülürler.",
+    "Canlı bir hücre, konsantrasyonu hücre sitoplazmik konsantrasyonu ile aynı olan izotonik bir ortamda iken, hücre içi ile ortam arasında konsantrasyon dengesi sağlanmış demektir.",
+    "Bu durumda, hücre zarından su geçişi gerçekleşir ama dengelidir.",
+    "Yani hücre içindeki su miktarı aynı kalır.",
+    "Pasif taşıma sırasında ATP harcanmaz.",
+    "Canlı ve cansız ortamda gerçekleşebilir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Osmoz?oldid=37206583",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:31:08Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Osmoz](https://tr.wikipedia.org/wiki/Osmoz?oldid=37206583) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Osmoz",
+    "oldid": 37206583,
+    "revision_timestamp": "2026-05-23T13:51:51Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Osmoz?oldid=37206583",
+    "redirected_from": "Osmoz",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Osmoz",
+        "oldid": 37206583,
+        "permalink": "https://tr.wikipedia.org/wiki/Osmoz?oldid=37206583"
+      }
+    ],
+    "record_id": "osmoz"
+  }
+}

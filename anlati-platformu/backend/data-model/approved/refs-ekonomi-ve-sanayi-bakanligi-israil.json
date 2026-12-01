@@ -1,0 +1,50 @@
+{
+  "record_id": "ekonomi-ve-sanayi-bakanligi-israil",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "ekonomi-bakanligi-azerbaycan",
+      "title": "Ekonomi Bakanlığı (Azerbaycan)",
+      "score": 0.99,
+      "reason": "Ortak kavram: ticaret"
+    },
+    {
+      "id": "sanayi-ve-teknoloji-bakanligi",
+      "title": "Sanayi ve Teknoloji Bakanlığı",
+      "score": 0.99,
+      "reason": "Ortak kavram: yeniden"
+    },
+    {
+      "id": "kudus",
+      "title": "Kudüs",
+      "score": 0.99,
+      "reason": "Ortak kavram: olmuştur"
+    },
+    {
+      "id": "holokost-1941",
+      "title": "Holokost",
+      "score": 0.85,
+      "reason": "Ortak kavram: olmuştur"
+    },
+    {
+      "id": "troya-muzesi",
+      "title": "Troya Müzesi",
+      "score": 0.83,
+      "reason": "Ortak kavram: deki"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "t3-vakfi",
+      "title": "T3 Vakfı",
+      "score": 0.78,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bursa-arkeoloji-muzesi",
+      "title": "Bursa Arkeoloji Müzesi",
+      "score": 0.75,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

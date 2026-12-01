@@ -1,0 +1,64 @@
+{
+  "id": "giambattista-vico",
+  "type": "E5_Event",
+  "title": "Giambattista Vico",
+  "time_span": {
+    "begin": "1668",
+    "end": "1744"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "antropoloji",
+  "core_sentence": "Giovan Battista (Giambattista) Vico, (23 Haziran 1668 - 23 Ocak 1744) ünlü İtalyan siyaset felsefecisi, retoriği, tarihçisi ve hukuk danışmanıdır.",
+  "detail_sentences": [
+    "Giovan Battista (Giambattista) Vico, (23 Haziran 1668 - 23 Ocak 1744) ünlü İtalyan siyaset felsefecisi, retoriği, tarihçisi ve hukuk danışmanıdır.",
+    "Giambattista Vico, 23 Haziran 1668'de Napoli'de doğmuş ve yaşamı boyunca bu kentten ayrılmamıştır.",
+    "Sağlık sorunları nedeniyle zayıf bir bünyeye sahip olan Vico, yoksul bir kitapçının oğluydu.",
+    "Düzenli bir eğitim sürecini tamamlayamamasına rağmen kendisini yetiştirmiş, hayatı boyunca hem maddi sıkıntılarla hem de bedensel rahatsızlıklarla mücadele etmiştir.",
+    "23 Ocak 1744'te yoksulluk içinde hayatını kaybetmiştir.",
+    "Vico'nun düşüncesi büyük ölçüde Yeni Bilim (Scienza Nuova) adlı eserinde toplanır.",
+    "Bu eser yayımlandığı dönemde ilgi görmemiş, ancak 20. yüzyılda yeniden keşfedilmiştir.",
+    "Günümüzde Vico, tarih felsefesinin yanı sıra sosyoloji, antropoloji, filoloji ve dinler tarihi gibi alanların gelişimine katkı sunan öncü bir düşünür olarak kabul edilir.",
+    "Yeni Bilim, Herder, Hegel ve Dilthey gibi düşünürlerin tarih anlayışlarının yanı sıra Marx'ın sınıf çatışması yaklaşımına uzanan bir düşünsel hattın erken örneklerini içerir.",
+    "Özgün bir tarih anlayışı geliştirmiş olan Vico, bilgi ve tarih konusunda araştırmaları konusunda oldukça marjinal bir fikir ortaya koydu.",
+    "Başta René Descartes'tan etkilenmesine rağmen sonraları Descartes'ın tarihe açık ve seçik düşüncelerle yaklaşma tavrına karşı çıkmış ve doğruluğu, kesinliği, açık seçik düşüncelerde değil de, etkinlikte, insan varlıkları tarafından yaratılmış, gerçekleştirilmiş olanda aramıştır.",
+    "Vico'ya göre, tarih, insanların eseridir.",
+    "Tarihsel süreci insanların dil, hukuk, gelenek, hükûmet sistemleri kurup geliştirdiği bir süreç olarak görür.Bu bağlamda tarihin konusuna ilişkin modern görüşün öncüsü sayılabilir.",
+    "Çevrenin insan üzerinde belirli etken olduğu yaklaşımından uzak olduğunu vurgulamıştır.",
+    "İnsan yalnızca kendisinin yarattığı şeyleri bilebilir düşüncesini benimsemiştir.",
+    "Özellikle Descartes'ın meşhur Cogito ergo sum düşüncesini reddetti.",
+    "Vico bu düşüncenin matematiğe dayandığını matematiği ise insanın yaptığı bir şey olduğunu düşünüyordu.",
+    "Vico ortaya yepyeni bir ilke koydu: Verum Factum (gerçek olan yapılandır) Ona göre: Ancak yaptığımız ya da yarattığımız şeyleri kesin olarak bilebilirdik.Vico bu ilkeyi verum et factum convertundur(Olgu ile hakikat birbirlerine dönüştürülebilir) ilkesinde bulur;yani bir şeyi doğru olarak bilmenin koşulu onu bilenin kendisinin yapmış olmasıdır.",
+    "Ayrıca Vico toplumun insanlar tarafından meydana getirildiğini, bu yüzden de ancak insanlar ve onların davranışları açısından anlaşılabileceğini düşünüyordu.",
+    "Değişmez bir insan doğası fikrini reddetmekle ve toplumdaki değişim ile gelişimi bir bütün olarak görmekle radikal bir tutum benimsemişti.",
+    "Vico toplumları anlamak için dile, mitlere, hukuka ve alışkanlıklara bakmanın önemini de vurguluyordu.",
+    "Vico'ya göre, toplum ile insan doğası dinamik kategorilerdi: Vico, insan doğasının, aile gibi kurumların tarihsel gelişimi içerisinde ortaya konması gereken belirli ilkelerde temellendiğini kabul ediyordu.",
+    "Kıta rasyonalizminin hâkim olduğu sonraki yüzyıl boyunca değeri bilinemedi.",
+    "Birçok kesim tarafından deli olarak görüldü."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Giambattista_Vico?oldid=37410534",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:19:55Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Giambattista Vico](https://tr.wikipedia.org/wiki/Giambattista_Vico?oldid=37410534) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Giambattista Vico",
+    "oldid": 37410534,
+    "revision_timestamp": "2026-06-30T08:51:43Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Giambattista_Vico?oldid=37410534",
+    "redirected_from": "Giambattista Vico",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Giambattista Vico",
+        "oldid": 37410534,
+        "permalink": "https://tr.wikipedia.org/wiki/Giambattista_Vico?oldid=37410534"
+      }
+    ],
+    "record_id": "giambattista-vico"
+  }
+}

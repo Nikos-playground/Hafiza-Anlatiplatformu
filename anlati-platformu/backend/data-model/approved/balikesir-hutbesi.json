@@ -1,0 +1,65 @@
+{
+  "id": "balikesir-hutbesi",
+  "type": "E5_Event",
+  "title": "Balıkesir Hutbesi",
+  "time_span": {
+    "begin": "1923",
+    "end": "1923"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "tarih",
+  "core_sentence": "Balıkesir Hutbesi, Atatürk'ün 7 Şubat 1923 Çarşamba günü öğle vakti, Balıkesir şehrindeki Zağnos Paşa Camii'nde okunan mevlidden sonra minbere çıkarak yaptığı konuşma.",
+  "detail_sentences": [
+    "Balıkesir Hutbesi, Atatürk'ün 7 Şubat 1923 Çarşamba günü öğle vakti, Balıkesir şehrindeki Zağnos Paşa Camii'nde okunan mevlidden sonra minbere çıkarak yaptığı konuşma.",
+    "Atatürk hutbesinde Allah'ın birliğinden, şanının yüceliğinden ve İslam dininin son, buna bağlı olarak da kusursuz bir din olduğundan bahsetmiştir.",
+    "Camilerin itaat ve ibadet ile birlikte din ve dünya için ne yapmak gerektiğini düşünmek için yapıldığını belirtmiştir.",
+    "Atatürk hutbeden sonra minberden aşağıya inmiş ve çeşitli kişiler tarafından sorulan yirmiyi aşkın sorunun cevaplarını vermiştir.",
+    "Hutbelerin amacının halkı aydınlatmak ve uyarmak olduğunu söylemiş, hutbelerin tamamen Türkçe ve zamanın gereklerine uygun olması gerektiğini belirtmiştir.",
+    "Allah’ın selameti, atıfeti ve hayrı üzerinize olsun\" diyerek söze başladı ve kurulacak yeni devletin temel esasları ile devrimler ve cumhuriyete ışık tutan mesajlar verdi.",
+    "Allah'ın selâmeti, sevgi ve iyiliği üzerinize olsun.",
+    "Peygamberimiz Efendimiz, Cenâb-ı Hak tarafından insanlara dinî hakikatleri tebliğe memur edilmiş ve resul olmuştur.",
+    "Temel nizamı, hepimizin bildiği Kur'ân-ı Azimüşşan'daki açık ve kesin hükümlerdir.",
+    "İnsanlara maneví mutluluk vermiş olan dinimiz, son dindir, mükemmel dindir.",
+    "Çünkü dinimiz; akla, mantığa ve gerçeklere tamamen uymakta ve uygun gelmektedir.",
+    "Eğer akla, mantığa ve gerçeklere uymamış olsa idi bununla diğer ilâhî tabiat kanunları arasında birbirine zıtlık olması gerekirdi.",
+    "Çünkü bütün tabiat kanunlarını yapan Cenab-ı Hak'tır.",
+    "Cenab-ı Peygamber çalışmalarında iki yere, iki eve sahipti.",
+    "Biri kendi evi, diğeri Allah'ın evi idi.",
+    "Millet işlerini Allah'ın evinde yapardı.",
+    "Beni bu şerefe kavuşturan Balıkesir'in dindar ve kahraman insanlarıdır.",
+    "Bu vesile ile büyük bir sevaba nail olacağımı ümit ediyorum.",
+    "Camiler birbirimizin yüzüne bakmaksızın yatıp kalkmak için yapılmamıştır.",
+    "Camiler, söylenenleri dinleme ve ibadet ile beraber din ve dünya için neler yapılması lazım geldiğini düşünmek, yani birbirimizin görüş ve düşüncelerini almak için yapılmıştır.",
+    "Millet işlerinde her ferdin zihninin başlı başına faaliyette bulunması lâzımdır.",
+    "İşte biz de burada din ve dünya için, geleceğimiz için her şeyden önce hakimiyetimiz için neler düşündüğümüzü meydana koyalım.",
+    "Ben yalnız kendi düşüncemi söylemek istemiyorum.",
+    "Millî emeller, millî irade yalnız bir şahsın düşünmesinden değil, millet fertlerinin tamamının arzularının, emellerinin birleşmesinden ibarettir.",
+    "Bundan dolayı benden ne öğrenmek, ne sormak istiyorsanız serbestçe sormanızı rica ederim."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Bal%C4%B1kesir_Hutbesi?oldid=35686039",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:19:36Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Balıkesir Hutbesi](https://tr.wikipedia.org/wiki/Bal%C4%B1kesir_Hutbesi?oldid=35686039) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Balıkesir Hutbesi",
+    "oldid": 35686039,
+    "revision_timestamp": "2025-07-14T17:57:37Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Bal%C4%B1kesir_Hutbesi?oldid=35686039",
+    "redirected_from": "Balıkesir Hutbesi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Balıkesir Hutbesi",
+        "oldid": 35686039,
+        "permalink": "https://tr.wikipedia.org/wiki/Bal%C4%B1kesir_Hutbesi?oldid=35686039"
+      }
+    ],
+    "record_id": "balikesir-hutbesi"
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "id": "gecmis-seriatler",
+  "type": "E5_Event",
+  "title": "Geçmiş şeriatler",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "din",
+  "core_sentence": "Şeriat kavramının geniş ve detaylı açıklamasını için Şeriat maddesine bakınız.",
+  "detail_sentences": [
+    "Şeriat kavramının geniş ve detaylı açıklamasını için Şeriat maddesine bakınız.",
+    "Şer'ü men kablenâ veya Türkçe karşılığı ile Geçmiş şeriatler, bir İslâm hukuku terimidir.",
+    "En yalın anlamıyla şer'ü men kablenâ (geçmiş şeriatler) İslâm'da son peygamber kabul edilen Muhammed'den önceki peygamberlerin getirdikleri şeriatleri tanımlayan bir terimdir.",
+    "İslam dininde peygamberler, kendisine kitap verilen ve kendisine kitap verilmeyen peygamberler olarak iki ana kola ayrılır.",
+    "İnanca göre Muhammed tüm peygamberlerin sonuncusu, kendisine kitap verilen bir peygamberdir.",
+    "Kendisine kitap verilen peygamberler yeni bir şeriat getirmişlerdir.",
+    "İslam dinine göre her peygamberin (kitabı olsun olmasın) getirdiği din ve çağrısı aynı itikadi (dini esaslar) temellere dayanmaktadır, fakat her şeriat bir diğerinden kaynak olarak farklı olmasa da uygulamalar bakımından farklı olabilir.",
+    "Kısacası, İslâm'a göre farklı peygamberlerin getirdiği şeriatlerde ibadet, muamelat ve ceza konularında farklılık olmuştur.",
+    "Muhammed peygamberin şeriati kendisinden önceki bazı şeriatleri neshetmiş, bir kısmını aynen veya değiştirerek almış, bir kısmını ise alıp almadığı konusunda açıklama yapmamıştır.",
+    "Önceki şeriatlerin neshedilen bazı hükümlerine örnek olarak Kur'an'da, En’âm Suresi 145-146. ayetlere bakılabilir.",
+    "İslâm dinine göre, örneğin kısâs, namaz ve oruç ile ilgili hükümler eski şeriatlerdeki halleri ile veya değiştirilerek benimsenmiştir.",
+    "Bu tür hükümlerin şekil ve miktarlarında bir takım değişikliklerin olduğu kabul edilmiştir.",
+    "Bazı hükümlerinse neshedilip edilmediği belirtilmemiştir; yani bu hükümlerin hâlâ geçerli olup olmadığı belirtilmemiştir.",
+    "Örneğin Kur'an'da Mâide sûresi 45. ayette: Tevrat’ta İsrâiloğulları’na, “Cana can, göze göz, buruna burun, kulağa kulak, dişe diş...",
+    "Kim kısası bağışlarsa bu kendisi için bir kefâret olur.",
+    "Ve her kim Allah’ın indirdiği ile hükmetmezse işte onlar zalimlerin ta kendileridir” diye yazdık.",
+    "Fakat bu ayetin yorumlanmasında, acaba bugün Müslümanların bu kısasa itaat edip edemeyeceklerine karar verilememiştir.",
+    "Zira âyette bu tür bir kısasın Tevrat'ta belirtildiği geçse de, İslâm hukuku için geçerliliğini koruyup korumadığına dair bir bilgi yoktur.",
+    "İşte bu gibi konular, İslâm hukukunca Şer'ü men kablena yani \"Geçmiş şeriatler\" başlığı altında incelenip, değerlendirilmektedir.",
+    "Hanefî, Şâfîi ve Mâlikî mezheplerinin fakihlerinden (İslam hukukçusu) bir kısmı bu hükümlerin Müslümanlar tarafından da uyulması gereken hükümler olduğunu düşünmüş ve kabul etmişlerdir.",
+    "Bu mezheplerin hukukçularından bir kısmı bazı olaylarda Kur'an'da geçen eski peygamberlerin çeşitli uygulama ve lafızları kısacası şeriatlerine dair bilgileri delil getirerek (eğer bu bilgiler neshedilmemiş yani geçersiz sayılmamışsa) çeşitli uygulamalarda bulunmuş, neticeler çıkarmışlardır yani bunlarla istidlâlde bulunmuşlardır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Ge%C3%A7mi%C5%9F_%C5%9Feriatler?oldid=33354048",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:31:28Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Geçmiş şeriatler](https://tr.wikipedia.org/wiki/Ge%C3%A7mi%C5%9F_%C5%9Feriatler?oldid=33354048) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Geçmiş şeriatler",
+    "oldid": 33354048,
+    "revision_timestamp": "2024-06-22T22:09:51Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Ge%C3%A7mi%C5%9F_%C5%9Feriatler?oldid=33354048",
+    "redirected_from": "Geçmiş şeriatler",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Geçmiş şeriatler",
+        "oldid": 33354048,
+        "permalink": "https://tr.wikipedia.org/wiki/Ge%C3%A7mi%C5%9F_%C5%9Feriatler?oldid=33354048"
+      }
+    ],
+    "record_id": "gecmis-seriatler"
+  }
+}

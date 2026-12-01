@@ -1,0 +1,55 @@
+{
+  "id": "uluslararasi-toplum",
+  "type": "E5_Event",
+  "title": "Uluslararası toplum",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "sosyoloji",
+  "core_sentence": "Uluslararası toplum, jeopolitik ve uluslararası ilişkilerde dünyadaki geniş bir insan ve hükûmet grubunu ifade etmek için kullanılan bir terimdir.",
+  "detail_sentences": [
+    "Uluslararası toplum, jeopolitik ve uluslararası ilişkilerde dünyadaki geniş bir insan ve hükûmet grubunu ifade etmek için kullanılan bir terimdir.",
+    "Genel bir tanımlayıcı olarak kullanılmasının yanında, terim tipik olarak belirli insan hakları meseleleri gibi konularda ortak bir bakış açısının varlığını ima etmek için kullanılır.",
+    "Bazen bir düşmana karşı harekete geçilmesi çağrısında kullanılır.",
+    "Örneğin, hedef bir ülkede algılanan siyasi baskıya karşı harekete geçilmesi.",
+    "Terim aynı zamanda yaygın olarak tartışmalı bir konuda bir bakış açısının meşruiyetini ve fikir birliğini ima etmek için de kullanılır.",
+    "Örneğin, Birleşmiş Milletler Genel Kurulunda çoğunluğun oylamasının güvenilirliğini artırmak için.",
+    "Birçok önde gelen hukukçu ve yazar, bu terimin dünyadaki tüm ulusları ya da devletleri değil, daha çok küçük bir devlet azınlığını tanımlamak için kullanıldığını savunmuştur.",
+    "Uluslararası Ceza Mahkemesi hukukçusu Victor P.",
+    "Tsilonis'e göre \"en güçlü devletlerin çıkarları\" ya da \"yedi ila on devlet\" anlamına gelmektedir.",
+    "Uluslararası Deniz Hukuku Mahkemesi Başkanı Paik Jin-hyun ve ortak yazarlar Lee Seokwoo ve Kevin Tan, Bağlantısızlar Hareketi'ne üye olmayanları örnek vererek \"20 kadar varlıklı devlet\" anlamına gelebileceğini savunurken, Warwick Üniversitesi'nden Profesör Peter Burnell bir dizi çok önemli devlet anlamına geldiğini öne sürmektedir.",
+    "Çin, Rusya, Arap ve İslam dünyası gibi ülkeler genellikle \"uluslararası toplum\" kavramına mesafeli durmakta ve örneğin Birleşmiş Milletler Güvenlik Konseyi'ndeki kilit oylamalarda çekimser kalarak bu kavramla ilişkilendirilen her girişimi desteklememektedir.",
+    "Noam Chomsky, bu terimin Amerika Birleşik Devletleri ve müttefikleri ile bağımlı devletlerin yanı sıra bu devletlerin medyasındaki müttefikleri ifade etmek için kullanıldığını belirtmektedir.",
+    "İngiliz gazeteci Martin Jacques ise: \"Hepimiz 'uluslararası toplum' terimiyle neyin kastedildiğini biliyoruz, değil mi?",
+    "Elbette Batı, ne eksik ne fazla. 'Uluslararası toplum' terimini kullanmak Batı'yı yüceltmenin, küreselleştirmenin, daha saygın, daha tarafsız ve daha yüceltici göstermenin bir yoludur.\" Amerikalı siyaset bilimci Samuel P.",
+    "Huntington'a göre bu terim, daha önceki propaganda terimi olan \"Özgür Dünya\"nın yerine kullanılan örtmece bir terimdir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Uluslararas%C4%B1_toplum?oldid=38500168",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:10:38Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Uluslararası toplum](https://tr.wikipedia.org/wiki/Uluslararas%C4%B1_toplum?oldid=38500168) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Uluslararası toplum",
+    "oldid": 38500168,
+    "revision_timestamp": "2026-11-06T22:36:49Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Uluslararas%C4%B1_toplum?oldid=38500168",
+    "redirected_from": "Uluslararası toplum",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Uluslararası toplum",
+        "oldid": 38500168,
+        "permalink": "https://tr.wikipedia.org/wiki/Uluslararas%C4%B1_toplum?oldid=38500168"
+      }
+    ],
+    "record_id": "uluslararasi-toplum"
+  }
+}

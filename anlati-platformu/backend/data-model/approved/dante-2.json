@@ -1,0 +1,68 @@
+{
+  "id": "dante-2",
+  "type": "E5_Event",
+  "title": "Dante",
+  "time_span": {
+    "begin": "1265",
+    "end": "1321"
+  },
+  "actors": [],
+  "place": "Çin",
+  "discipline": "edebiyat",
+  "core_sentence": "Ghibellinolar imparator tarafından destekleniyor, aristokrasiyi savunuyorlardı; Guelfolar ise papa tarafından destekleniyordu.",
+  "detail_sentences": [
+    "Ghibellinolar imparator tarafından destekleniyor, aristokrasiyi savunuyorlardı; Guelfolar ise papa tarafından destekleniyordu.",
+    "\"Popolo grasso\" diye adlandırılan zengin burjuva sınıfı tarafından destekleniyorlardı, reformist düşünceleri vardı, papa ve papalık konusunda da daha temkinli bir görüşe sahiptiler.",
+    "Siyahların başında ise Donati ailesi bulunuyordu. Feodal devirden kalan çeşitli asilzadelerden oluşan bu grup, \"Popolo minuto\" diye adlandırılan küçük zanaatkarlar, işçiler gibi daha düşük bir halk tabakası tarafından destekleniyorlardı.",
+    "Eşi Gemma Donati tarafından Siyahların başkanı konumundaki Donati ailesi ile akraba olsa da Beyazların taraftarı olmuştur.",
+    "Bunun nedeni dönemin yasalarına göre asilzadelerin kamu işlerine girebilmeleri için öncelikle zanaat loncalarından (Corporazioni di Arti e Mestieri) birine kaydolmalarının şart koşulmasıydı.",
+    "Papanın bu girişimleri Floransa'nın önde gelenlerini, özellikle de Beyazlar'ı fazlasıyla rahatsız ediyordu.",
+    "Beyazların Floransa'daki iktidarına son vermek amacıyla Papa Bonifatius harekete geçmeye karar verdi.",
+    "Papa Fransa kralı Philippe le Bel'in kardeşi Charles de Valois'yı Floransa'ya gitmeye ikna etti.",
+    "O sıralarda şehrin iktidarı Beyazların elindeydi ve Siyahların çoğunluğu sürgün edilmişti.",
+    "Charles de Valois Siyahları da kendi saflarına alarak Beyazları şehirden çıkarmıştır.",
+    "Beyazların mallarına el konurken bir kısmına idam cezası verildi, çoğunluğu sürgüne gönderildi.",
+    "Daha sonra hakkında yeni bir karar daha verildi: Floransalı askerler tarafından ele geçirildiği takdirde idam edilecekti.",
+    "Beyazlar Floransa'da iktidarı geri ele geçirebilmek için çeşitli girişimlerde bulundular fakat başarısızlığa uğradılar.",
+    "Bazı zayıf rivayetlere göre Paris'ten sonra Oxford'a da kısa süreliğine geçmiştir.",
+    "Fakat bu çok zayıf bir rivayettir ve bugünkü tarih otoriteleri tarafından sıklıkla yalanlanmıştır.",
+    "Kralın İtalya'yı işgali birçok İtalyan şehrinde büyük bir nefretle karşılandı, Floransa'nın da dahil olduğu bu şehirler birlikte karşı koymak için kendi içlerindeki sorunları bir süreliğine askıya alıyorlardı.",
+    "Daha sonra Ravenna prensi Guido Novelloda Potenta'nın davetiyle Verona'dan Ravenna'ya geçti, kısa geziler ve ayrılıklar dışında ömrünü burada geçirdi.",
+    "Ölüm nedeni kesin olarak bilinmemekle beraber, bazı kaynaklara göre ölüm nedeni sıtmadır.",
+    "Birçok eser kaleme almıştır ama şaheseri hiç kuşkusuz İlahi Komedya'dır (La divina commedia).",
+    "La Divina Commedia (İlahi Komedya) Inferno (Cehennem), Purgatorio (Araf) ve Paradiso (Cennet)",
+    "Devrin Floransa'sında bellibaşlı iki parti vardı: Ghibellinolar ve Guelfolar.",
+    "Sonraları Pistoia Guelfoları \"Beyazlar\" ve \"Siyahlar\" olarak iki ayrıldılar.",
+    "Bu genel anlamda Guelfoların ikiye bölünmesine yol açtı.",
+    "Siyahların düşüncesi daha bağnazdı ve dogmatik anlamda papacıydılar.",
+    "Zamanla arkadaşlarına olan güveni ve inancını kaybetmeye başladı.",
+    "Büyük bir acı içinde olduğu bu günlerde İlahi Komedya'yı yazmaya başladı.",
+    "İlk olarak Verona'ya gitti, bir ara Padova'ya geçti.",
+    "Bazı kaynaklara göre Paris'e de gitmiş ve burada felsefe ile teoloji okumuştur.",
+    "Henry'ye mektuplar yazarak, onu Floransa'ya da savaş açmaya davet etti."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Dante?oldid=38695177",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Dante](https://tr.wikipedia.org/wiki/Dante?oldid=38695177) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Dante",
+    "oldid": 38695177,
+    "revision_timestamp": "2026-11-25T01:25:42Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Dante?oldid=38695177",
+    "redirected_from": "Dante Alighieri",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Dante",
+        "oldid": 38695177,
+        "permalink": "https://tr.wikipedia.org/wiki/Dante?oldid=38695177"
+      }
+    ]
+  }
+}

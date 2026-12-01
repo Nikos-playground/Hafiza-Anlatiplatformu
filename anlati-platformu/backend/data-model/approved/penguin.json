@@ -1,0 +1,73 @@
+{
+  "id": "penguin",
+  "type": "E5_Event",
+  "title": "Penguin",
+  "time_span": {
+    "begin": "1960",
+    "end": "1994"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "bilim",
+  "core_sentence": "Penguin, Norveçli Kongsberg Defence & Aerospace (KDA) firması tarafından üretilen NATO'nun ilk serbest uçuşlu anti-gemi füzesidir.",
+  "detail_sentences": [
+    "Penguin, Norveçli Kongsberg Defence & Aerospace (KDA) firması tarafından üretilen NATO'nun ilk serbest uçuşlu anti-gemi füzesidir.",
+    "Füzenin orijinal adı Penguin olmakla birlikte ABD kodlaması AGM-119'dur.",
+    "Ufak ve orta tonajlı gemilerle satıhtaki denizaltılara karşı taarruz amaçlı geliştirilmiştir.",
+    "Penguin Mk 1 'in geliştirilmesine 1960'lı yıllarda Amerikan Donanmasının mali desteği ile Norveçli Kongsberg Våpenfabrikk tarafından başlanmıştır.",
+    "Küçük gemilerden ve kıyı bataryalardan ateşlenerek ufak ve orta tonajlı gemilere karşı kullanılmak üzere geliştirilmiştir.",
+    "Penguin'in güdüm sistemi İskandinavya'nın doğal coğrafi özelliklerine uygun olarak geliştirilmiştir.",
+    "Derin fiyortlardan ve iç içe geçmiş sarp falezlerden oluşan kıyılar radar dalgalarının kaybolmasına ve dağılmasına neden olduğu için füze IR (kızılötesi) takip güdümlüdür.",
+    "Fırlatıcı platformun sensör ve atış kontrol sistemleri tarafından hedefe ait bilgiler atış gerçekleşmeden önce füzeye aktarılır.",
+    "Ek bir avantaj olarak pasif IR takibi saldırılan hedefin tehlike uyarı zamanını kısaltır.",
+    "Penguin Mk 1, AGM-12 Bullpup'larda da kullanılan 113&nbsp;kg'lık MK 19 harp başlığına sahiptir.",
+    "Norveç Donanmasında 1972'de hizmete giren Penguin Mk 1 serviste fazla kalmamıştır.",
+    "Penguin Mk 2, yüzer platformlardan kullanılmak üzere geliştirilmiş ve 1980 yılında servise girmiştir.",
+    "Mk 1 varyantının sahip olduğu 20&nbsp;km'lik menzil geliştirilerek 30&nbsp;km'ye çıkarılmıştır.",
+    "Hedef arayıcıların gelişmişliğine göre Mod 3, Mod 5 gibi alt varyantları vardır.",
+    "Mk 2 Mod 7, Penguin'in en son geliştirilen varyantıdır.",
+    "Ocak 1986'da Amerikan Donanması ile Norveç Kraliyet Deniz Kuvvetleri, Penguin Mk 2 Mod 3'lerin SH-60B Seahawk helikopterlerine sertifiyesi konusunda bir kontrat imzalanmış, Mk 2 Mod 3'ler çeşitli geliştirmelere tabi tutularak Mk 2 Mod 7 adıyla modifiye edilmiştir.",
+    "ABD Donanması bu füzeleri AGM-119B Penguin adıyla 1994 yılından itibaren kullanmaya başlamıştır.",
+    "Bu füzeler S-70B Seahawk, Bell 412, SH-2 Seasprite ve Super Lynx helikopterleri tarafından kullanılabilmektedir.",
+    "Daha önceki Mk 2 alt varyantlarından temel farkı helikopter gövde altına monte edilebilecek şekilde dizayn edilmesidir.",
+    "AGM-119B, AGM-119A/Mk 3 gibi IR arayıcı ve dijital sinyal işlemciye sahiptir.",
+    "AGM-119B ayrıca diğer varyantlardan farklı olarak WDU-39/B harp başlığı taşımaktadır.",
+    "Penguin Mk 3, Norveç Kraliyet Hava Kuvvetleri'nin F-16 Fighting Falcon uçaklarında kullanılmak üzere geliştirilmiştir.",
+    "1984'te ilk uçuş gerçekleşmiş ve 1987'de Norveç Kraliyet Hava Kuvvetleri envanterine katılmıştır.",
+    "ABD Hava Kuvvetleri tarafından AGM-119A Penguin olarak adlandırılmış fakat envantere katılmamıştır.",
+    "Mk 2'ye göre Mk 3'ün uzunluğu daha fazla, kanatları daha kısa ve menzili daha uzundur.",
+    "Başka bir farklılık olarak Mk 3 dijital uçuş kontrol sistemine sahiptir.",
+    "40&nbsp;km mesafeden hedefe fırlatılabilir, atıştan önce birkaç farklı hedefe programlanabilir.",
+    "Atıştan sonra füze atalet seyrüsefer sistemi ve radar altimetresi kullanarak deniz yüzeyine yakın bir seviyeye alçalır, ardından güvenli bir rota dahilinde hedefe yönelir.",
+    "Füze seyir sırasında arama paternine girdiğinde IR terminal arayıcılarını aktifleştirerek hedefi bulur.",
+    "Türk Deniz Kuvvetleri envanterinde 1975-1977 arasında alınan ve Kartal sınıfı hücumbotlar tarafından kullanılan 60 adet Mk 1 versiyonu ile 2001-2002 arasında alınan ve S-70B Seahawk helikopterleri tarafından kullanılan 16 adet Mk 2 Mod 7 versiyonunda Penguin füzesi bulunmaktadır.",
+    "16 adetlik Penguin alımında Norveç, Türkiye'de insan haklarının ihlal edildiği gerekçesiyle satışa sıcak bakmamış fakat AB adaylık sürecinin başlamasıyla pürüzler giderilerek alım gerçekleşmiştir.",
+    "05 Aralık 2007 tarihinde yapılan Savunma Sanayi İcra Komitesi toplantısında, Türk Deniz Kuvvetleri enventerine katılacak olan ikinci paket 17 adet S-70B Seahawk helikopterlerinde kullanılmak üzere 16 adet Penguin Mk2 Mod7 füzesi alınmasına karar verilmiş olup bu alım için Kongsberg firması ile görüşmeler devam etmektedir.",
+    "Ayrıca Türk Hava Kuvvetleri'nin Öncel Barışı III modernizasyon projesi ile deniz taarruz görevi verilecek F-16 Fighting Falcon filolarında kullanılmak üzere bir miktar AGM-119A Penguin anti-gemi füzesi tedarik etmesi beklenmişse de tercih daha modern ve etkili bir füze olan AGM-84K SLAM-ER'dan yana kullanılmıştır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Penguin?oldid=37224309",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:35:21Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Penguin](https://tr.wikipedia.org/wiki/Penguin?oldid=37224309) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Penguin",
+    "oldid": 37224309,
+    "revision_timestamp": "2026-05-27T12:32:15Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Penguin?oldid=37224309",
+    "redirected_from": "Penguin",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Penguin",
+        "oldid": 37224309,
+        "permalink": "https://tr.wikipedia.org/wiki/Penguin?oldid=37224309"
+      }
+    ],
+    "record_id": "penguin"
+  }
+}

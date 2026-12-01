@@ -1,0 +1,49 @@
+{
+  "record_id": "evrimsel-biyoloji",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "bates-yontemi",
+      "title": "Bates yöntemi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bilimde-romantizm",
+      "title": "Bilimde Romantizm",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bilimsel-yontem",
+      "title": "Bilimsel yöntem",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "biyoenerji-parapsikoloji",
+      "title": "Biyoenerji (parapsikoloji)",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "heaviside-katmani",
+      "title": "Heaviside katmanı",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kutlecekimsel-dalgalarin-ilk-gozlemi",
+      "title": "Kütleçekimsel dalgaların ilk gözlemi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "masa-cevirme",
+      "title": "Masa çevirme",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

@@ -1,0 +1,101 @@
+{
+  "id": "bilim-mikroskop-1665",
+  "type": "E5_Event",
+  "title": "Mikroskop: Hooke ve Leeuwenhoek",
+  "time_span": {
+    "begin": "1665",
+    "end": "1676"
+  },
+  "actors": [
+    "Robert Hooke",
+    "Antonie van Leeuwenhoek"
+  ],
+  "place": "İngiltere/Hollanda",
+  "discipline": "bilim",
+  "core_sentence": "Hooke ve Leeuwenhoek, mikroskopla mikro dünyayı görünür kıldı.",
+  "detail_sentences": [
+    "Mikroskop ( ; ), çıplak gözle görülemeyecek kadar küçük cisimlerin birkaç çeşit mercek yardımıyla büyütülerek görüntüsünün incelenmesini sağlayan bir alettir.",
+    "Öncelikle adından da anlaşılacağı üzere, mikro, yani çok küçük hücrelerin incelenmesinin yanı sıra, sanayi, menakür, genetik, jeoloji, arkeoloji ve kriminalistik alanında da büyük hizmetler görmektedir.",
+    "Mikroskobu, ilk önce Hollandalı Zacharias Janssen'in, 1590 dolaylarında bir teleskobu tadil etmek suretiyle meydana getirdiği kabul edilmektedir.",
+    "Ancak bu sıralarda başka Hollandalı, Alman, İngiliz ve İtalyan bilginleri de, mercek sistemi tersine çevrilmiş bir teleskobun, cisimleri büyütmek için kullanılabileceğinin farkına varmışlardır.",
+    "Nitekim dünyanın güneş etrafında döndüğünü açıkladığı için, engizisyon işkencesine tâbi tutulan ve dünyayı güneş etrafında döndüğünü iddia etmekten vazgeçmesi şartıyla Papa tarafından serbest bırakılan meşhur İtalyan bilgini Galilei Galileo (1564-1642) iki mercek kullanarak bazı tecrübelerde bulunmuştu.",
+    "asırda Hollandalı Anton van Leeuwenhoek ve İngiliz Robert Hooke bulmuşlardır.",
+    "Genel olarak mikroskop iki büyük kısma ayrılarak incelenir: mekanik kısım ve optik kısım.",
+    "Cisimlerin üç boyutlu görüntülerini temin etmek maksadıyla stereoskopik mikroskoplar yapılmıştır.",
+    "İki mikroskop optik sisteminin bir dürbün şeklinde bir sehpa üstüne montesinden ibarettir.",
+    "Objeyi inceleyebilme ve diseksiyon yapma imkânı verebilen, iki gözle bakılarak üç boyutlu görüntü sağlanan mikroskoplardır.",
+    "Bir Carl-Zeiss stereomikroskopta bulunan x6,3 büyütmeli objektif ve x10 büyütmeli oküler ile örneği 63 kez büyüterek dıştan, total olarak incelemek mümkündür.",
+    "Döner bir tabla ile iki nicol prizma veya iki polarıcı çuhayla donatılmış bir optik mikroskoptur.",
+    "Canlı incelemeye uygun olan bu mikroskop hücre ve dokuların bazı kısımlarını polarize ışığa gösterdikleri özel tepkilerden hareketle geliştirilmiştir.",
+    "Siller, keratin, kristal, sinir ve kas fibrilleri, nişasta gibi hücre yapıları ve bölünmedeki mitotik yapı gibi birçok moleküler düzleştiricilerin gösterilmesinde görevli mikroskoplardır.",
+    "Canlı materyal, hücre sitoplazması bu mikroskop ile iyi gösterilmektedir.",
+    "Diferansiyel İnterferens mikroskop: Hücre yüzeyinin daha iyi gösterilmesini sağlar ve benzer bir mikroskoptur.",
+    "Bu tip mikroskoplar, elektron enerjisine ve ölçüm aletinin çalışma moduna göre, geçirimli elektron mikroskobu, taramalı elektron mikroskobu, düşük enerjili elektron mikroskobu gibi farklı sınıflara ayrılır.",
+    "Aydınlanmasında güçlü kaynaklar kullanan (ultra viole ışınları yayan, cıva veya xenon yakan ark lambaları) bir mikroskop çeşididir.",
+    "Bazı modellerinde lazer kullanımında gözlenen mikroskopta obje ışığı absorbe eden moleküller içeriyorsa onu farklı renklerde yayar.",
+    "Işık kaynağı lazer olan optik mikroskoplarla Scanning Elektron mikroskop arasında bir mikroskop çeşididir.",
+    "Fluoresens işaretleyicilerle işaretlenen nükleik asit dizileri bu mikroskopla incelenmektedir.",
+    "Metal veya yarı iletkenlerin yüzey görüntülerinden kristal yapılarını incelemek için, saha emisyon mikroskopları kullanılır.",
+    "Çok yeni bir teknik olan bu mikroskopları elektron ve optik mikroskoplardan ayıran özellik, cisimden ışık veya foton geçirmek yerine cismin kendisinden elektron veya iyon koparma (emisyon) olayıdır.",
+    "Robert Hooke (18 Temmuz 1635 - 3 Mart 1703), teorik ve pratik açıdan yaptığı çalışmalarla bilimsel rönesansta büyük rol oynamış bir İngiliz hezârfen, doğa felsefecisi, mimar, mühendis, filozof ve bilim insanıdır.",
+    "1653'te, Hooke, Oxford'daki İsa Kilisesi'nde koroculuk yerini aldı.",
+    "Robert Boyle bir matematikçi olmadığından, ideal gaz yasasının bir parçası olan Boyle yasasını formülize edenin Hooke olma olasılığı yüksektir.",
+    "Robert Hooke incelemeleri sırasında gördüğü bu odacıklara hücre (cellula) adını verdi.",
+    "1665 yılında mikroskobu icat edip, ilk araştırmasında hücre adını verdiği ölü mantar hücresinin hücre duvarını görmüştür.",
+    "Antonie Philips van Leeuwenhoek (24 Ekim 1632, Delft - 26 Ağustos 1723, Delft), Hollandalı tüccar ve bilim insanıdır.",
+    "90 yaşındayken, 26 Ağustos 1723 tarihinde Hollanda'nın Delft şehrinde öldü.",
+    "Tablanın altına yerleştirilen polarıcı nicol, cismin üzerine polarılmış ışık gönderir; analizleyici nicol ise, objektifin biraz üzerine yerleştirilmiştir.",
+    "Bu iki prizma karşılaştığı zaman, belli bir devranı gücü olan maddelerin veya çift kırılımlı maddelerin bulunduğu bölgeler hariç, mikroskobun alanı karanlık olarak gözükür.",
+    "Kaynakla kondansör arasına konulan polarlayıcı levha ışık demetinin ikiye ayrılmasını sağlar.",
+    "Işık demetlerinden biri objeden diğeri ise kırılarak obje dışından geçer ve tekrar birleşirler.",
+    "Genellikle boyanmamış ve canlı hücrelerde çalışılma zorluğundan tercih sebebi olmaktadırlar.",
+    "Göz, sonsuz bir uyum özelliğine sahip olsaydı mikroskoba ihtiyaç olmazdı.",
+    "Görünen ışığın şeffaf objeden geçişinde, hücre içindeki yapıların ışığı kırma indisleri farkından yararlan ve farklı yapıları ayırt etme prensibinde çalışır.",
+    "Bunun sonucunda ışık dalgaları hücrelerden ayrı fazlarda veya ayrı zamanlarda çıkarlar.",
+    "Hava ile temas eden bir ışık dalgası göze gelen görüntüdeki hücre kısımları farklı olarak ayırt edilebilir.",
+    "Objektif ve kondansör mercekleri amplitüd farklarını ortaya koyan optik yüzeyler bulundurduklarından parlaklıkları indirgenir, ışık dalgası örneği katederken bütün noktalarda olan farklılıkları çıkartır ve obje ışık mikroskobunda görülemezken, burada sağlanmış olan kontrastlık sayesinde detaylı incelenebilir.",
+    "Bir ışık demeti örnekten geçerken diğeri ise ışıktan geçemeyen ışık demetidir, değişik bölgelerin farklı yoğunlukları sayesinde kırılma indisleri ile farklılıkları ortaya koyar ve renkli bir görüntü oluşumunu sağlar.",
+    "Maden parçaları ışığı geçirmediği için mikroskoba kuvvetli bir ışık kaynağı ilave edilmiştir.",
+    "Kaynaktan gelen ışık incelenecek cisme çarptırılarak objektife yansıyan ışıklardan inceleme yapılır.",
+    "Elektron mikroskobu genel olarak cisimden saçılan elektronların görüntülenmesi üzerine kuruludur.",
+    "Kullanım alanları temel bilimlerden (başta katı hal fiziği olmak üzere jeoloji, biyoloji gibi birçok dalı içine alarak), tıbbi ve diğer teknolojik uygulamalara kadar geniş bir yelpazeyi kapsar.",
+    "Karanlık Alanda özel bir kondansör yardımı ile ışıklı bir görüntü oluşturmaktadır. Otradyografide gümüşlenen kısımların ayırt edilmesini sağlar. Tıpta spiroket gibi bakterilerin ayırt edilmesinde önemli yer tutar.",
+    "İnceleme yapılacak materyalde özel boyalar ve özel inceleme işlemleri kullanılır. Parazitoloji ve bakteriolojide önemli yer tutarlar.",
+    "Işıkların, rastladıkları partiküllerle çarpışmaları sonucu yönlerini değiştirmeleri sonucu merceklerde bir görüntü oluşur ve bu prensipte çalışır.",
+    "Bu kırınıma uğrayan x ışınları, merceklerin özelliği sayesinde kaynak haline getirerek obje yansıtılır, buradan ince grenli fotoğraf plağına veya ekrana gelen görüntünün yapısal özelliği, konsantrik çizgi ve noktalardan oluşmasıdır.",
+    "Atomik kuvvet mikroskobu (AFM) kullanılarak atomik boyutta görüntüler elde edilerek yüzey çalışmaları yapılmaktadır."
+  ],
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Mikroskop?oldid=38023570",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-23T18:53:55Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Mikroskop](https://tr.wikipedia.org/wiki/Mikroskop?oldid=38023570), [Vikipedi - Robert Hooke](https://tr.wikipedia.org/wiki/Robert_Hooke?oldid=38050378) ve [Vikipedi - Antonie van Leeuwenhoek](https://tr.wikipedia.org/wiki/Antonie_van_Leeuwenhoek?oldid=38143101) sayfalarından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Mikroskop",
+    "oldid": 38023570,
+    "revision_timestamp": "2026-11-23T18:53:55Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Mikroskop?oldid=38023570",
+    "redirected_from": "Mikroskop",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Mikroskop",
+        "oldid": 38023570,
+        "permalink": "https://tr.wikipedia.org/wiki/Mikroskop?oldid=38023570"
+      },
+      {
+        "article": "Robert Hooke",
+        "oldid": 38050378,
+        "permalink": "https://tr.wikipedia.org/wiki/Robert_Hooke?oldid=38050378"
+      },
+      {
+        "article": "Antonie van Leeuwenhoek",
+        "oldid": 38143101,
+        "permalink": "https://tr.wikipedia.org/wiki/Antonie_van_Leeuwenhoek?oldid=38143101"
+      }
+    ]
+  }
+}

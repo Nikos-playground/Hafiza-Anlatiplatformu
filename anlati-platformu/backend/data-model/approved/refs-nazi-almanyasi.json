@@ -1,0 +1,50 @@
+{
+  "record_id": "nazi-almanyasi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "holokost-1941",
+      "title": "Holokost",
+      "score": 0.99,
+      "reason": "Ortak kavram: kullanılan"
+    },
+    {
+      "id": "berlin",
+      "title": "Berlin",
+      "score": 0.99,
+      "reason": "Ortak kavram: ardından"
+    },
+    {
+      "id": "1965-turkiye-genel-secimleri",
+      "title": "1965 Türkiye genel seçimleri",
+      "score": 0.99,
+      "reason": "Ortak kavram: tek"
+    },
+    {
+      "id": "siyaset-bilimi",
+      "title": "Siyaset bilimi",
+      "score": 0.99,
+      "reason": "Ortak kavram: siyasi"
+    },
+    {
+      "id": "johannes-gutenberg",
+      "title": "Johannes Gutenberg",
+      "score": 0.99,
+      "reason": "Ortak kavram: olmak"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "turkiye-de-tek-partili-donem",
+      "title": "Türkiye'de tek partili dönem",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kutsal-roma-imparatorlugu",
+      "title": "Kutsal Roma İmparatorluğu",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

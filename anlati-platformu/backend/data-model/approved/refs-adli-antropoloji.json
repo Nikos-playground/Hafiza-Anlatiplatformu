@@ -1,0 +1,50 @@
+{
+  "record_id": "adli-antropoloji",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "tibbi-antropoloji",
+      "title": "Tıbbi antropoloji",
+      "score": 0.99,
+      "reason": "Ortak kavram: birey"
+    },
+    {
+      "id": "dinozor",
+      "title": "Dinozor",
+      "score": 0.99,
+      "reason": "Ortak kavram: üzerinde"
+    },
+    {
+      "id": "biyolojik-antropoloji",
+      "title": "Biyolojik antropoloji",
+      "score": 0.99,
+      "reason": "Ortak kavram: alt"
+    },
+    {
+      "id": "sosyal-grup",
+      "title": "Sosyal grup",
+      "score": 0.99,
+      "reason": "Ortak kavram: sahip"
+    },
+    {
+      "id": "edebi-tarz",
+      "title": "Edebî tarz",
+      "score": 0.99,
+      "reason": "Ortak kavram: çocuk"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "irtidad",
+      "title": "İrtidad",
+      "score": 0.98,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ekonomi-egitimi",
+      "title": "Ekonomi eğitimi",
+      "score": 0.94,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

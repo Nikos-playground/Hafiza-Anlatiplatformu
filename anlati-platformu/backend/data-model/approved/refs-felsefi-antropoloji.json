@@ -1,0 +1,50 @@
+{
+  "record_id": "felsefi-antropoloji",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "takiyettin-mengusoglu",
+      "title": "Takiyettin Mengüşoğlu",
+      "score": 0.99,
+      "reason": "Ortak kavram: felsefe"
+    },
+    {
+      "id": "postmodern-felsefe",
+      "title": "Postmodern felsefe",
+      "score": 0.99,
+      "reason": "Ortak kavram: felsefe"
+    },
+    {
+      "id": "arkeoloji-felsefesi",
+      "title": "Arkeoloji felsefesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: genel"
+    },
+    {
+      "id": "oyun-teorisi",
+      "title": "Oyun teorisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: üzere"
+    },
+    {
+      "id": "analitik-felsefe",
+      "title": "Analitik felsefe",
+      "score": 0.99,
+      "reason": "Ortak kavram: felsefe"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "dunya",
+      "title": "Dünya",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kultur-felsefesi",
+      "title": "Kültür felsefesi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

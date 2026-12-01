@@ -1,0 +1,50 @@
+{
+  "record_id": "azerbaycan-edebiyati",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "fars-edebiyati",
+      "title": "Fars edebiyatı",
+      "score": 0.99,
+      "reason": "Ortak kavram: eski"
+    },
+    {
+      "id": "islam-kulturu",
+      "title": "İslam kültürü",
+      "score": 0.99,
+      "reason": "Ortak kavram: yana"
+    },
+    {
+      "id": "formal-bilim",
+      "title": "Formal bilim",
+      "score": 0.99,
+      "reason": "Ortak kavram: ana"
+    },
+    {
+      "id": "herkese-bilim-teknoloji-dergi",
+      "title": "Herkese Bilim Teknoloji (dergi)",
+      "score": 0.94,
+      "reason": "Ortak kavram: çeşitli"
+    },
+    {
+      "id": "sanat-sosyolojisi",
+      "title": "Sanat sosyolojisi",
+      "score": 0.93,
+      "reason": "Ortak kavram: eder"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "tarih",
+      "title": "Tarih",
+      "score": 0.91,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "heterodoks-ekonomi",
+      "title": "Heterodoks ekonomi",
+      "score": 0.88,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

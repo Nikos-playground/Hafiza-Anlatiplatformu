@@ -1,0 +1,56 @@
+{
+  "id": "buhar-kulubesi",
+  "type": "E5_Event",
+  "title": "Buhar kulübesi",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "antropoloji",
+  "core_sentence": "Buhar kulübesi, Kuzey Amerika yerlileri (Kızılderililer) tarafından kullanılan törensel buhar banyosunun gerçekleştirildiği küçük yapıdır.",
+  "detail_sentences": [
+    "Buhar kulübesi, Kuzey Amerika yerlileri (Kızılderililer) tarafından kullanılan törensel buhar banyosunun gerçekleştirildiği küçük yapıdır.",
+    "Çeşitli stillerde yapılan buhar kulübeleri vardır.",
+    "Kubbeli olanları kadar, Kızılderili çadırları (tipi) gibi olanları hatta yerde açılmış basit bir çukur şeklinde olanları da bulunur.",
+    "Kulübe dışında yakılan ateşte kızdırılan taşlar kulübenin ortasındaki bir deliğe yerleştirilerek kulübede yüksek sıcaklık sağlanır.",
+    "Kızılderili ritüel ve gelenekleri bölgeden bölgeye, kabileden kabileye değişmekle birlikte ritüellerde genellikle dualar, davul çalma ve ruhlar dünyasına armağanlar sunma gibi unsurlar içerir.",
+    "Buhar kulübesiyle ilişkili bazı ortak uygulamalar ve temel unsurlar şunlardır: Oryantasyon – Kapı genellikle ateşe dönüktür ve ateş ile kulübe arasındaki ikiliği gösterir.",
+    "Bu ikilik çoğu Kızılderili geleneğinde erkek-kadın veya yer-gök ikiliklerinin temsilidir.",
+    "Bir göl kenarında inşa edilen kulübe gölün ruhuyla temas amacıyla yapılmış olabilir.",
+    "İnşa – Kulübe genellikle büyük bir özenle ve kullanılan malzemeye ve çevreye saygıyla inşa edilir.",
+    "Çoğu gelenekte kulübe inşası sırasında tam bir sessizlik söz konusudur ancak bazen inşa sırasında davullar çalınır.",
+    "Giysi - Geleneksel kulübelerde uygulamaya katılanlar basit bir giysi veya havluya sarınır.",
+    "Sunular - Tütün, tatlı bitkiler, sedir veya diğer bitkiler dua sırasında şükran göstergesi olarak sunulur.",
+    "Barış çubuğu veya mısır koçanı çubuğunda tütün tüttürülebilir, sıcak taşlara veya ateşe su serpilir.",
+    "Kişi kulübeye girmeden önce ruhlar dünyasından destek almak için kendini arındırır.",
+    "Destek – Çoğu Kızılderili geleneğinde bir veya iki kişi (köpek askerler) buhar kulübesinin dışında kalır ve töreni korur ve uygulayıcıya yardım eder.",
+    "Native American Tribes Categori:Native American Tribes"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Buhar_kul%C3%BCbesi?oldid=30269863",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:18:17Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Buhar kulübesi](https://tr.wikipedia.org/wiki/Buhar_kul%C3%BCbesi?oldid=30269863) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Buhar kulübesi",
+    "oldid": 30269863,
+    "revision_timestamp": "2023-09-20T14:50:43Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Buhar_kul%C3%BCbesi?oldid=30269863",
+    "redirected_from": "Buhar kulübesi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Buhar kulübesi",
+        "oldid": 30269863,
+        "permalink": "https://tr.wikipedia.org/wiki/Buhar_kul%C3%BCbesi?oldid=30269863"
+      }
+    ],
+    "record_id": "buhar-kulubesi"
+  }
+}

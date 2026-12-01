@@ -1,0 +1,25 @@
+{
+  "record_id": "fetis",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "buyuk-dini-gruplar",
+      "title": "Büyük dinî gruplar",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "din-karsitligi",
+      "title": "Din karşıtlığı",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "sentientizm",
+      "title": "Sentientizm",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

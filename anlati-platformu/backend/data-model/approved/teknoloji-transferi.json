@@ -1,0 +1,53 @@
+{
+  "id": "teknoloji-transferi",
+  "type": "E5_Event",
+  "title": "Teknoloji transferi",
+  "time_span": {
+    "begin": "2000",
+    "end": "2000"
+  },
+  "actors": [],
+  "place": "Çin",
+  "discipline": "bilim",
+  "core_sentence": "Teknoloji Transferi, teknolojik yeniliklerin üçüncü kişilerin kullanımına sunularak ticarileştirildiği ve sözleşme ile yürütülen süreçtir.",
+  "detail_sentences": [
+    "Teknoloji Transferi, teknolojik yeniliklerin üçüncü kişilerin kullanımına sunularak ticarileştirildiği ve sözleşme ile yürütülen süreçtir.",
+    "Özü itibarıyla bir lisans sözleşmesi olan teknoloji transferi sözleşmesi için literatürde pek çok tanım yapılmıştır.",
+    "Teknoloji transferi sözleşmesi üç tür hakkın; patent, know-how ve yazılım copyright, kullanımının devrini öngören bir lisans sözleşmesidir.",
+    "Teknoloji pazarında transfer edilen teknolojik yenilikler tasarım, prototip, ürün aşamalarında olabilmektedir.",
+    "Teknoloji transfer sürecinde teknoloji geliştiricileri, fon sermaye tedarikçileri ve aracılar (arayüzler) önemli rol oynar.",
+    "Teknoloji geliştiricileri; genellikle akademisyenler, girişimciler, buluşçular, teknokent ve diğer firmalar, Ar-Ge Merkezleri, kuluçka merkezleridir.",
+    "Aracılar ise; TTO (Teknoloji Transfer Ofisleri) ve teknoloji transfer platformları ile birlikte danışmanlar, avukatlar, teknoloji brokerları, inovasyon profesyonellerinden oluşur.",
+    "Teknoloji Transfer Sürecindeki Temel Unsurlar ve Aktörler",
+    "(1) Patent Lisansı Sözleşmeleri: Patent, sahibine belirli bir süre için hakkın üçüncü kişilerce kullanılmasına engel olma yetkisini de içeren mutlak bir hak vermektedir.",
+    "(2) Know-How Lisansı Sözleşmeleri: Know-how, işletmelerin ekonomik faaliyetlerinde (malların üretiminde, satımında, hizmetlerin sunulmasında, organizasyon ve idare gibi işletmeye ilişkin faaliyetlerde) kullanılan teknik, ticari, idari, mali veya başka bir alana ait bilgidir.Türk fikrî mülkiyet mevzuatında know-how tanımına rastlanmamaktadır.",
+    "(3) Yazılım Copyrightı Lisans Sözleşmeleri: Yazılım, bilgisayar programlarının yanı sıra, akış planları, yapı programları, programı tanımlayan diğer geliştirme dokümantasyonları ve programı anlamak için kullanıcıya teslim edilen malzemeyi kapsamaktadır.",
+    "İşletim sistemleri, portallar, özel amaçlı kullanımlara yönelik örneğin istatistik, muhasebe, tasarım yazılımları buna örnek olarak verilebilir.",
+    "Fon ve sermaye tedarikçileri ise; Kamu kurumları, Risk sermayesi, Melek Yatırımcılar, Kuluçka Merkezleri yatırımcı işadamları ve bankalardır.",
+    "Bu hak lisans yoluyla başkalarına kullandırılabilmektedir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Teknoloji_transferi?oldid=33342815",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Teknoloji transferi](https://tr.wikipedia.org/wiki/Teknoloji_transferi?oldid=33342815) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Teknoloji transferi",
+    "oldid": 33342815,
+    "revision_timestamp": "2024-06-21T21:47:32Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Teknoloji_transferi?oldid=33342815",
+    "redirected_from": "Teknoloji transferi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Teknoloji transferi",
+        "oldid": 33342815,
+        "permalink": "https://tr.wikipedia.org/wiki/Teknoloji_transferi?oldid=33342815"
+      }
+    ]
+  }
+}

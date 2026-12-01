@@ -1,0 +1,52 @@
+{
+  "id": "tutarsiz-vahiy-argumani",
+  "type": "E5_Event",
+  "title": "Tutarsız vahiy argümanı",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "din",
+  "core_sentence": "Cehennem sorunu veya tutarsız vahiy argümanı, Tanrı'nın varlığına karşı bir argümandır.",
+  "detail_sentences": [
+    "Cehennem sorunu veya tutarsız vahiy argümanı, Tanrı'nın varlığına karşı bir argümandır.",
+    "Argümana göre, dünya üzerinde binlerce din, tarikat ve mezhep vardır.",
+    "Her bir din, tarikat ve mezhep başka inançlara sahiptir.",
+    "Teologlar birbirleriyle çoğu zaman anlaşamazlar.",
+    "Aynı dine inanan insanlar bile aynı dini başka şekillerde algılarlar.",
+    "Bu da hangi dinin ve inancın doğru olduğuna dair bir paradoks ortaya çıkartır.",
+    "Bir başka görüş ise Tanrı'nın varlığını kişisel vahiyler (Tanrı'dan bir işaret gördüğüne inanmak vs.) dışında kabul etmenin çok zor olduğudur.",
+    "Tanrı'nın varlığına dair argüman ve iddialar bölge ve etnik gruplara göre değişiklik göstermektedir.",
+    "Her bir grubun argümanları diğer bütün grupların argümanları kadar geçerlidir.",
+    "Kişisel bir deneyim veya vahiy olmadan bütün bu iddialara tarafsız bir şekilde bakan bir kişinin bir karara varması çok zordur.",
+    "Bu da Tanrı'nın her insana aynı şekilde ulaşmaması durumunu dolayısıyla Tanrı'nın var olmadığı iddiasını ortaya çıkartır.",
+    "Argümanın Voltaire'in Candide ve Philosophical Dictionary adlı eserlerinde bahsi geçer."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Tutars%C4%B1z_vahiy_arg%C3%BCman%C4%B1?oldid=33242205",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:14:10Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Tutarsız vahiy argümanı](https://tr.wikipedia.org/wiki/Tutars%C4%B1z_vahiy_arg%C3%BCman%C4%B1?oldid=33242205) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Tutarsız vahiy argümanı",
+    "oldid": 33242205,
+    "revision_timestamp": "2024-06-16T17:37:31Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Tutars%C4%B1z_vahiy_arg%C3%BCman%C4%B1?oldid=33242205",
+    "redirected_from": "Tutarsız vahiy argümanı",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Tutarsız vahiy argümanı",
+        "oldid": 33242205,
+        "permalink": "https://tr.wikipedia.org/wiki/Tutars%C4%B1z_vahiy_arg%C3%BCman%C4%B1?oldid=33242205"
+      }
+    ],
+    "record_id": "tutarsiz-vahiy-argumani"
+  }
+}

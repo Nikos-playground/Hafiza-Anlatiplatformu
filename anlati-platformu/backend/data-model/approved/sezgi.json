@@ -1,0 +1,54 @@
+{
+  "id": "sezgi",
+  "type": "E5_Event",
+  "title": "Sezgi",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "felsefe",
+  "core_sentence": "Sezgi; felsefe, mistisizm, ezoterizm ve farklı öğreti sistemlerinde farklı anlamlarda kullanılan terim.",
+  "detail_sentences": [
+    "Sezgi; felsefe, mistisizm, ezoterizm ve farklı öğreti sistemlerinde farklı anlamlarda kullanılan terim.",
+    "Kimi felsefi akımlarda akıl yoluyla kavranamayacak gerçeklerin derin düşünme (tefekkür) yoluyla aranışı sezgi kapsamında değerlendirilir.",
+    "Ruhçulukta sezginin, insanın kendi düşüncesi olmaktan ziyade çeşitli etkenlerden kaynaklanan tesirlerle belirdiği kabul edilir ki, bu etken genellikle bedensiz bir ruhtur.",
+    "Bu yüzden ruhçular yüksek bilgileri içeren tebliğlerin alındığı ruhsal irtibatlara “sezgisel (intuitif) irtibat” derler.",
+    "Gnostiklere ve antikçağ inisiyelerine göre spiritüel aydınlanma yolunda üç tür bilgi mevcuttur ki, bunlardan öğretim yoluyla öğrenilebilir bilgi mathesis, his ya da ıstırap yoluyla edinilebilen bilgi pathesis, sezgi yoluyla öğrenilebilir bilgi de gnosis olarak adlandırılmıştır.",
+    "İnisiyasyonlarda en yüksek aşamaya ulaşanların, yani inisiye oluş aşamasına erişenlerin sezgi yoluyla aldıklarını çevresine aktararak aydınlatması söz konusu olur.",
+    "İnisiye adayının bu hale gelişi kimi inisiyasyonlarda tohumun bitki haline gelmesi sembolizm'iyle, kimi inisiyasyonlarda ise meşale sembolüyle temsil edilmiştir.",
+    "İlham (inspiration) adı verilen sezgi söz veya yazı tarzında dışarı yansıdığında vahiy (revelation) adını alır.",
+    "Vahiy sözcüğü yalnızca peygamberler için kullanılan bir terim değildir.",
+    "Terim Araplar'da İslamiyet gelmeden önce de bilinen ve kullanılan bir terimdi.",
+    "En genel anlamıyla, gerçekliği dolaysız olarak içten ya da içeriden kavrayabilme, tanıyıp bilme yetisi.",
+    "Adım adım ilerleyen gidimli düşünmenin ya da bir takım uğraklardan geçerek yol alan akıl yürütmenin tersine, bir şeyi doğrudan doğruya algılayıp kavrama; bilinçli bir düşünme ve yargıya varma süreci olmaksızın doğrudan, aracısız gerçekleşen anlama ya da bilme; hiçbir çıkarıma dayanmaksızın, dolaysız bir biçimde bilgiye ulaşma yordamı.",
+    "Başka bir deyişle, önermelerden başka önermelere yönelerek, mantıksal yolla çıkarımlar yaparak ilkelerden sonuca ulaşan, tek tek parçalardan bütünlüğü olan bir düşünce oluşturan gidimli düşünme yoluna karşı, doğrudan ya da aracı kullanmaksızın düşünce kuran, bütünü bir kerede, bir bakışta tümüyle ele geçiren, şeylerin özüne dolaysız bir biçimde, doğrudan doğruya ulaşan, şeyleri tüm bir devingenliği içinde bütünlüklü kavrayan içten duyma yolu.",
+    "Metapsişik Terimler Sözlüğü, Ergün Arıkdal Dharma Ansiklopedi, Dharma Yayınları"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Sezgi?oldid=36997937",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:20:03Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Sezgi](https://tr.wikipedia.org/wiki/Sezgi?oldid=36997937) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Sezgi",
+    "oldid": 36997937,
+    "revision_timestamp": "2026-04-03T07:30:54Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Sezgi?oldid=36997937",
+    "redirected_from": "Sezgi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Sezgi",
+        "oldid": 36997937,
+        "permalink": "https://tr.wikipedia.org/wiki/Sezgi?oldid=36997937"
+      }
+    ],
+    "record_id": "sezgi"
+  }
+}

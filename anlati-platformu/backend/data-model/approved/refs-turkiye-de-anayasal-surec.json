@@ -1,0 +1,50 @@
+{
+  "record_id": "turkiye-de-anayasal-surec",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "tanzimat-1839",
+      "title": "Tanzimat Fermanı'nın okunması (1839)",
+      "score": 0.99,
+      "reason": "Ortak kavram: osmanlı"
+    },
+    {
+      "id": "cumhuriyet-1923",
+      "title": "Türkiye Cumhuriyeti'nin ilanı",
+      "score": 0.99,
+      "reason": "Ortak kavram: kanunu"
+    },
+    {
+      "id": "birinci-mesrutiyet",
+      "title": "Birinci Meşrutiyet",
+      "score": 0.99,
+      "reason": "Ortak kavram: kanun"
+    },
+    {
+      "id": "turkiye-buyuk-millet-meclisi",
+      "title": "Türkiye Büyük Millet Meclisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: mart"
+    },
+    {
+      "id": "1965-turkiye-genel-secimleri",
+      "title": "1965 Türkiye genel seçimleri",
+      "score": 0.99,
+      "reason": "Ortak kavram: kasım"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "mustafa-resid-pasa",
+      "title": "Mustafa Reşid Paşa",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "turkiye-de-tek-partili-donem",
+      "title": "Türkiye'de tek partili dönem",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

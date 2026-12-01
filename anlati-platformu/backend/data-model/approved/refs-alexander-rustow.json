@@ -1,0 +1,25 @@
+{
+  "record_id": "alexander-rustow",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "gestalt-psikolojisi",
+      "title": "Gestalt psikolojisi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "herbert-marcuse",
+      "title": "Herbert Marcuse",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "walter-kaufmann",
+      "title": "Walter Kaufmann",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

@@ -1,0 +1,69 @@
+{
+  "id": "sosyal-dislanma",
+  "type": "E5_Event",
+  "title": "Sosyal dışlanma",
+  "time_span": {
+    "begin": "1900",
+    "end": "2004"
+  },
+  "actors": [],
+  "place": "Fransa",
+  "discipline": "sosyoloji",
+  "core_sentence": "Sosyal dışlanma, toplumsal dışlanma ya da sosyal marjinalizasyon, toplum içinde karşılaşılan engeller ve toplumun dışına itilme durumlarını anlatan bir terimdir.",
+  "detail_sentences": [
+    "Sosyal dışlanma, toplumsal dışlanma ya da sosyal marjinalizasyon, toplum içinde karşılaşılan engeller ve toplumun dışına itilme durumlarını anlatan bir terimdir.",
+    "Avrupa'da yaygın olan bu terim ilk olarak Fransa'da kullanılmıştır.",
+    "Eğitim, sosyoloji, psikoloji, siyaset ve ekonomi gibi çeşitli disiplinlerde kullanılır.",
+    "Sosyal dışlanma normal şartlar altında toplum içinde farklı bir grubun üyelerinin sahip olduğu ve toplumla sosyal bütünleşme için temel olan barınma, çalışma, sağlık, medeni haklar, demokratik süreçlere katılım ve eşit yargılanma hakkı gibi çeşitli haklara, olanaklara ve kaynaklara bazı bireylerin ya da grupların erişiminin sistematik olarak engellenmesi, hatta maruz bırakılma sürecidir.",
+    "Sosyal dışlanma sonucunda ortaya çıkan yabancılaşma ya da medeni haklardan mahrumiyet kişilerin toplumsal sınıfına, ırkına, derisinin rengine, eğitim düzeyine, çocukluk ilişkilerine, yaşam standartlarına ya da giyim tarzları ile bağlantılı olabilir.",
+    "Ayrımcılığın bu şekilde dışlayıcı şekilleri aynı zamanda engellilere, azınlıklara, LGBT topluluğuna, uyuşturucu kullananlara, yaşlılara ya da gençlere uygulanabilmektedir.",
+    "Bir toplumda algılanan normlardan sapma gösteren herkes dolayısıyla sosyal dışlanmanın muğlak ya da bariz şekillerinden birine maruz kalabilmektedir.",
+    "Sosyal dışlanmadan etkilenen bireyler ya da gruplar, bunun sonucunda yaşadıkları toplumda ekonomik, sosyal ve siyasal yaşama tümüyle bütünleşmekten engellenmiş olmaktadırlar.",
+    "Buna bir örnek, 1900'lerin sosyal yardım reformlarından önceki dönemde bekar annelerin sosyal yardım sisteminden dışlanmasıdır.",
+    "Modern sosyal yardım sistemi, toplumun organik bir işlevi olarak ve sağlanan toplumsal faydalı emek için bir tazminat olarak, toplumun üretken bir üyesi olmanın temel araçlarına olan hak kavramına dayanır.",
+    "Bekar annelerin topluma katkısı, resmi istihdama değil, çocuklar için sosyal yardım sağlamanın gerekli bir sosyal harcama olduğuna dair bir düşünceye dayanır.",
+    "Bazı kariyer bağlamlarında, bakım işi değersizleştirilir ve annelik, istihdama bir engel olarak görülür.",
+    "Önceleri, bireyin yalnızca \"kazançlı\" istihdam yoluyla topluma anlamlı bir katkıda bulunabileceğine dair görüşler ve evli olmayan annelere karşı kültürel bir önyargı nedeniyle, bekar anneler, çocukların sosyalleşmesindeki önemli rollerine rağmen, toplum tarafından marjinalize edilmiştir.",
+    "Babanın tek görevi, evin geçimini sağlamak olarak görülürken, marjinalleşmesi öncelikle sınıf koşulunun bir fonksiyonuydu.",
+    "Tek babalık, toplumun erkeklerin 'çalışmadan kaçmasına' daha az hoşgörü göstermesi ve toplumda bekar babaların genel görünmezliği/tanımsızlığı nedeniyle ilave zorluklar getirir.",
+    "Katılımcı babaların ihtiyaçlarının tanınması, Amerikan Pediatri Akademisi'nin Mayıs 2004'te yayınlanan babanın rolüne ilişkin orijinal klinik raporundaki değişiklikler incelenerek görülebilir.",
+    "Sekiz haftalık babalık izni, sosyal değişimin iyi bir örneğidir.",
+    "Çocuk sağlık hizmeti sağlayıcıları, babaları destekleyerek ve babanın katılımını artırarak çocuk ve aile yapısı üzerinde daha büyük bir etkiye sahip olma fırsatına sahiptir.",
+    "Daha geniş anlamda, birçok kadın sosyal dışlanmayla karşı karşıya kalmaktadır.",
+    "Moosa-Mitha, Batı'daki feminist hareketi, toplumda beyaz kadınların marjinalizasyonuna doğrudan bir tepki olarak tartışır.",
+    "Kadınlar iş gücünden dışlanmış ve evdeki çalışmaları değer görmemiştir.",
+    "Feministler, erkek ve kadınların, hem kamusal hem özel sektörde ve evde iş gücüne eşit olarak katılmaları gerektiğini savundular.",
+    "Ayrıca, istihdama erişimi artırmak ve çocuk yetiştirmenin değerli bir emek biçimi olarak tanınmasını sağlamak için çalışma yasalarına odaklandılar.",
+    "Bugün bile bazı yerlerde, kadınlar üst düzey yönetim pozisyonlarından marjinalize edilmekte ve üst düzey yönetim pozisyonlarında erkeklerden daha az kazanmaktadır.",
+    "Bireysel marjinalizasyonun bir diğer örneği, engelli bireylerin iş gücünden dışlanmasıdır.",
+    "Grandz, engelli bireyleri istihdam etme konusunda işverenlerin verimliliği tehlikeye attığı, devamsızlık oranını artırdığı ve iş yerinde daha fazla kazaya neden olduğu görüşünü tartışır.",
+    "Çoğu batı ülkesinde bunu önlemeye yönelik mevzuata rağmen, engelli bireylerin marjinalizasyonu bugün de yaygındır ve birçok engelli kişinin akademik başarıları, becerileri ve eğitimi göz ardı edilmektedir.",
+    "Cinsel azınlıkların cinsel yönelimleri, cinsiyet kimlikleri ve/veya cinsel özellikleri nedeniyle dışlanmaları da vardır.",
+    "Yogyakarta İlkeleri, devletlerin ve toplumların LGBT insanlar hakkındaki tüm klişeleri ve klişeleşmiş cinsiyet rollerini ortadan kaldırmasını gerektirir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında. Artık cümleler denetimde kaldırıldı.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Sosyal_d%C4%B1%C5%9Flanma?oldid=35878198",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:21:13Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Sosyal dışlanma](https://tr.wikipedia.org/wiki/Sosyal_d%C4%B1%C5%9Flanma?oldid=35878198) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Sosyal dışlanma",
+    "oldid": 35878198,
+    "revision_timestamp": "2025-08-21T20:20:12Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Sosyal_d%C4%B1%C5%9Flanma?oldid=35878198",
+    "redirected_from": "Sosyal dışlanma",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Sosyal dışlanma",
+        "oldid": 35878198,
+        "permalink": "https://tr.wikipedia.org/wiki/Sosyal_d%C4%B1%C5%9Flanma?oldid=35878198"
+      }
+    ],
+    "record_id": "sosyal-dislanma"
+  }
+}

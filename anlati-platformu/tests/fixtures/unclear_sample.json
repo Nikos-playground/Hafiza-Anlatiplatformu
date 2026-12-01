@@ -1,0 +1,19 @@
+{
+  "id": "fixture-unclear",
+  "type": "E5_Event",
+  "title": "Lisansı belirsiz örnek olay",
+  "time_span": {"begin": "1600", "end": "1600"},
+  "actors": ["Belirsiz Kaynak"],
+  "place": "Bilinmiyor",
+  "discipline": "sosyoloji",
+  "core_sentence": "Bu kaydın lisansı doğrulanmadı; onay kuyruğuna düşer.",
+  "detail_sentences": ["Yayına alınmadan önce kullanıcı onayı gerekir."],
+  "references": [],
+  "source_url": "https://example.org/belirsiz-ornek",
+  "license": "belirsiz",
+  "license_verified": false,
+  "anonymized": false,
+  "collected_at": "2026-11-22T00:00:00Z",
+  "language": "tr",
+  "attribution_text": "Örnek kayıt; dış kaynaktan veri çekilmedi."
+}

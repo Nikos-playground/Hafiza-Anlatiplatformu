@@ -1,0 +1,59 @@
+{
+  "id": "seyirci-etkisi",
+  "type": "E5_Event",
+  "title": "Seyirci etkisi",
+  "time_span": {
+    "begin": "1964",
+    "end": "1969"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "sosyoloji",
+  "core_sentence": "Seyirci etkisi (), yardıma ihtiyaç duyulan bir durumda, çevrede olaya tanıklık eden kişi sayısı ne kadar fazla ise, müdahale eden kişi sayısının o oranda düştüğünü belirten psikolojik terim.",
+  "detail_sentences": [
+    "Seyirci etkisi (), yardıma ihtiyaç duyulan bir durumda, çevrede olaya tanıklık eden kişi sayısı ne kadar fazla ise, müdahale eden kişi sayısının o oranda düştüğünü belirten psikolojik terim.",
+    "Olası bir yardım ihtiyacı durumunda, etrafta çok sayıda tanık varsa, her bir tanık orada bulunan diğerlerinin müdahale edeceğini düşünerek duruma kayıtsız kalıyor ve bu durum hiç kimsenin müdahale etmemesi gibi sonuçlara yol açabiliyor.",
+    "İlk olarak 1964 yılında ortaya atılan etki hakkındaki çalışmalar tanıkların sayısı, grup bağlılığı (İngilizce: Group cohesiveness), sorumluluğun dağılması ( ) gibi farklı faktörler üzerinde yoğunlaşmıştır.",
+    "Otuz sekiz kişi izlerken Kitty Genovese'nin öldürülmesi iddiası üzerine teori üzerine çalışılmaya başlanmıştır.",
+    "Seyirci etkisinin ilk olarak ortaya atılması ve popülerleşmesi 1968 yılında sosyal psikolog olan John M. Darley and Bibb Latané tarafından olmuştur.",
+    "Bu araştırmacıların yayınladığı deneyler sosyal psikoloji alanında en fazla etkisi olan çalışmalardan olmuştur.",
+    "Deneklerin tek başına ve grup halinde olduğu yalancı denekleri barındıran ve barındırmayan çalışmalar yapılmıştır.",
+    "Acil bir durumda deneklerin olaya müdahale edip etmeyeceği ve edecekse ne kadar süreceği gözlemlenmiştir.",
+    "Yapılan çalışmalar deneklerle birlikte olaya şahit olan başkalarının bulunmasının müdahale etme ihtimallerini azalttığı görülmüştür.",
+    "Örneğin, Bibb Latané ve Judith Rodin (1969) yılında yaptığı deneyde; denekler tekken, yanlarında tanımadıkları biri varken ve arkadaşları varken bir kadının tehlikeli bir durumda olduğuna şahit olmaları sağlanmıştır.",
+    "Denekler, tekken yüzde 70 oranında kadına yardım etmek için çabalarken, yanlarında bir yabancı varken %40 oranında yardım etmişlerdir.",
+    "Latané ve Darley, seyircilerin davranışlarını görmek için tehlike içermeyen üç deney yaptı.",
+    "Deneyin sonuçları ise mağdurun yardım isteyiş şeklinin önemine dikkat çekti.",
+    "Deneylerden birinde mağdur, denekten adıyla seslenerek yardım istedi.",
+    "Çoğu insan adlarıyla seslenilince karşılık verdi.",
+    "Deneylerin bir diğerinde mağdurlar deneklerden para istedi.",
+    "Neden paraya ihtiyacı olduğunu açıkladığı zaman yüzde 72 oranında yardım alırken nedenini söylemediğinde yüzde 34 oranında yardım aldı.",
+    "Latané ve Darley'e göre seyircileri etkileyen beş acil durum özelliği vardır.",
+    "Tehdit veya zarar içermesi Olağan dışı veya nadir olması Yardım etmek için gereken eylem Tahmin edilebilir veya beklenebilir olması Hemen harekete geçilmesinin gerekliliği Bu beş özelliğe göre seyirciler beş ayrı bilişsel ve davranışsal süreçten geçmektedir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Seyirci_etkisi?oldid=36768717",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:18:13Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Seyirci etkisi](https://tr.wikipedia.org/wiki/Seyirci_etkisi?oldid=36768717) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Seyirci etkisi",
+    "oldid": 36768717,
+    "revision_timestamp": "2026-02-05T19:00:18Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Seyirci_etkisi?oldid=36768717",
+    "redirected_from": "Seyirci etkisi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Seyirci etkisi",
+        "oldid": 36768717,
+        "permalink": "https://tr.wikipedia.org/wiki/Seyirci_etkisi?oldid=36768717"
+      }
+    ],
+    "record_id": "seyirci-etkisi"
+  }
+}

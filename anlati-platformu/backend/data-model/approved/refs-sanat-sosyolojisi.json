@@ -1,0 +1,50 @@
+{
+  "record_id": "sanat-sosyolojisi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "tibbi-antropoloji",
+      "title": "Tıbbi antropoloji",
+      "score": 0.99,
+      "reason": "Ortak kavram: bugün"
+    },
+    {
+      "id": "egitim-sosyolojisi",
+      "title": "Eğitim sosyolojisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: modern"
+    },
+    {
+      "id": "askeri-sosyoloji",
+      "title": "Askerî sosyoloji",
+      "score": 0.99,
+      "reason": "Ortak kavram: avrupa"
+    },
+    {
+      "id": "ekonomik-sosyoloji",
+      "title": "Ekonomik sosyoloji",
+      "score": 0.99,
+      "reason": "Ortak kavram: modern"
+    },
+    {
+      "id": "makro-sosyoloji",
+      "title": "Makro sosyoloji",
+      "score": 0.99,
+      "reason": "Ortak kavram: ele"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "gorsel-antropoloji",
+      "title": "Görsel antropoloji",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "postmodern-felsefe",
+      "title": "Postmodern felsefe",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

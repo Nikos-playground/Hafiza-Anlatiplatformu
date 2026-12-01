@@ -1,0 +1,19 @@
+{
+  "record_id": "berberi-dilleri",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "gize-platosu",
+      "title": "Gize Platosu",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "misir-tarihi",
+      "title": "Mısır tarihi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

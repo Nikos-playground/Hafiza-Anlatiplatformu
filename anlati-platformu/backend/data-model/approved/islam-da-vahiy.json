@@ -1,0 +1,53 @@
+{
+  "id": "islam-da-vahiy",
+  "type": "E5_Event",
+  "title": "İslam'da vahiy",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "din",
+  "core_sentence": "İslam'da vahiy (), İslamî terminolojide buyruk veya düşüncelerin Allah tarafından peygamberlere bildirilmesine veya bu bildirinin kendisine denir.",
+  "detail_sentences": [
+    "İslam'da vahiy (), İslamî terminolojide buyruk veya düşüncelerin Allah tarafından peygamberlere bildirilmesine veya bu bildirinin kendisine denir.",
+    "İslamî inanışta vahiy peygamberlere gelir ve sadece Cebrail aracılığıyla iner.",
+    "Vahiy ile gelen her türlü söz Allah'ın sözüdür.",
+    "İçinde vahiylerin toplandığı kitapların (kutsal kitaplar) Allah'a ait olduklarına inanılır.",
+    "Müslümanlar, Kur'an dışındaki kutsal kitapların muharref, aslının kaybolup yeniden insan eliyle yazılmış olduğunu iddia ederler.",
+    "İslamî anlayışta Allah'ın insanlara peygamberleri vasıtası ile vahiy göndermesinin birtakım nedenleri bulunmakta olup bunların en önemlisi Allah'ın insanları uyarmak istemesidir.",
+    "Müslümanlar Allah'ın, Kur'an'ı bir öğüt olarak ve anlaşılması için indirdiğine inanır.",
+    "Özet olarak vahiy, insanlığa tek ve gerçek inanç esasları, iyi, doğru ve güzel olanı öğretmek için gönderilmiştir.",
+    "İslam dışı kaynaklarda kutsal kitapların kaynağı “esin” kavramıyla ifade edilir.",
+    "Esin, İslamî terminolojideki ilham karşılığı olarak değerlendirilebilir.",
+    "Ehl-i Sünnet'e göre vahyin iki çeşidi vardır: Vahy-i metlüv (tilâvet edilen/ okunan vahiy): Kur'an'ı meydana getiren ayetlerin tamamı.",
+    "Bu vahiy, İslam'a göre Allah kelamı olup namazda okunur.",
+    "Vahy-i gayri metlüv (tilâvet edilmeyen/ okunmayan vahiy): Hadislerle bugüne gelen ve lafzı Peygamber'e ait olan vahiy."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında. Artık cümleler denetimde kaldırıldı.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/%C4%B0slam%27da_vahiy?oldid=37682316",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:19:13Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - İslam'da vahiy](https://tr.wikipedia.org/wiki/%C4%B0slam%27da_vahiy?oldid=37682316) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "İslam'da vahiy",
+    "oldid": 37682316,
+    "revision_timestamp": "2026-08-04T13:34:29Z",
+    "permalink": "https://tr.wikipedia.org/wiki/%C4%B0slam%27da_vahiy?oldid=37682316",
+    "redirected_from": "İslam'da vahiy",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "İslam'da vahiy",
+        "oldid": 37682316,
+        "permalink": "https://tr.wikipedia.org/wiki/%C4%B0slam%27da_vahiy?oldid=37682316"
+      }
+    ],
+    "record_id": "islam-da-vahiy"
+  }
+}

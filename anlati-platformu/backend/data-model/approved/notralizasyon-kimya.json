@@ -1,0 +1,66 @@
+{
+  "id": "notralizasyon-kimya",
+  "type": "E5_Event",
+  "title": "Nötralizasyon (kimya)",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "bilim",
+  "core_sentence": "Nötralizasyon ya da Türkçe anlamı ile yansızlaştırmak, tarafsızlaştırmak, herhangi bir nesneyi hiçbir taraf tutmamamaya itmektir.",
+  "detail_sentences": [
+    "Nötralizasyon ya da Türkçe anlamı ile yansızlaştırmak, tarafsızlaştırmak, herhangi bir nesneyi hiçbir taraf tutmamamaya itmektir.",
+    "Bunu günlük hayatta çeşitli yollar ile kullanırız.",
+    "Bu işlem ise daha çok bilim dallarında kullanılır.",
+    "Bilim dallarından özellikle kimya, fizik ve mekanik bilimler bu terimi çok kullanır.",
+    "Kimyasal nötralizasyon, atomlar ile alakalıdır, fiziksel nötralizasyon kuantum, atom veya nükleer fizik ile alakalı olabilir.",
+    "Mekanik nötralizasyon makinanın yansız bir şekilde çalışmasıdır.",
+    "Ayrıca matematiksel nötralizasyon iki veya birkaç sayının bir birini nötr sayı olan \"sıfır\" a ulaştırmasıdır.",
+    "Nötralizasyon bilim dallarında çok kullanılan bir işlemdir.",
+    "Özellikle kimya ve matematik bilimi için önemlidir.",
+    "Ayrıca nötralizasyon mekanik ve elektronik anlamlar da taşır.",
+    "Mekanik alanda \"nötralize olmak\" bozulmak, çalışmamak demektir.",
+    "Elektronik anlamda ise kısa devre olması, devrenin çalışmaması ya da elektron veya protonların gereğinde fazla yüklenmesi anlamına gelir.",
+    "Kimyada Nötralizasyon Bir maddenin nötr olması demek onun kimyasal olarak yansız olması demektir.",
+    "Örnek olarak baz maddeler asit maddeleri nötralize ederek yansız hale getirirler.",
+    "Buna en basit örnek şu şekilde verilebilir: O 2 + [Madde+C 2 ] + Ateş = CO 2 + Isı CO 2 + [KOH + CO 2 ] + Isı = Nötralizasyon CO 2 + [NaOH + CO 2 ] + Isı = Nötralizasyon Aynı zamanda bu kimyasal reaksiyon gibi birçok kimyasal madde bir birini yansızlaştırır.",
+    "Tuzlar ve asitler tarafında yakılarak nötralize edilebilir.",
+    "Çözünme bir tür nötralizasyon değildir ve çözünme maddenin taneciksel yapısına kanıt taşıyabilir.",
+    "C 2 H 5 OH (Saf Alkol) içine I (İyot) maddesi koyu turuncu bir karışım verir.",
+    "Bu İyotun, alkolün içine çözündüğünü gösterir.",
+    "Bu olay nötralizasyona örnek verilemez.",
+    "Matematikde nötralizasyon \"Nötr\" terimi, \"nötralizasyon\" işlemi aynı zamanda sayısal anlamda da kullanılabilir.",
+    "Sayılar arasında nötr bir sayı vardır.",
+    "Aynı zamanda herhangi bir sayıyı nötr hale yani \"0\" (sıfır) a getirmek sayısal nötralizasyon işidir.",
+    "Örneğin: 12 + (-12) = 0 (Bu denklem açıldığında \"artı\" ile \"eksi\", \"eksi\" halini alır.) 12 - 12 = 0 (Görüldüğü gibi 12 sayısı nötr sayıya dönüştü.",
+    "Daha ileri gidilirse 12 karşıya geçirilir.) -12 = 0 - 12 (Burada gördüğümüz gibi nötr sayıdan kaçı çıkarırsak negatif bir sayı verir.) Mekanikte ve Elektronikte Nötralizasyon Mekanik alanda nötralizasyon demek makinenin bozulması veya yanlış çalışması anlamına gelir.",
+    "TÜBİTAK Popüler Başvuru Kitaplığı Dizisi, \"Kimya ve Fizik\" adlı kitabı."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/N%C3%B6tralizasyon_%28kimya%29?oldid=24960424",
+  "license": "CC-BY-SA-3.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:05:34Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Nötralizasyon (kimya)](https://tr.wikipedia.org/wiki/N%C3%B6tralizasyon_%28kimya%29?oldid=24960424) sayfasından alınmış olup, CC-BY-SA-3.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Nötralizasyon (kimya)",
+    "oldid": 24960424,
+    "revision_timestamp": "2021-02-24T19:39:47Z",
+    "permalink": "https://tr.wikipedia.org/wiki/N%C3%B6tralizasyon_%28kimya%29?oldid=24960424",
+    "redirected_from": "Nötralizasyon (kimya)",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Nötralizasyon (kimya)",
+        "oldid": 24960424,
+        "permalink": "https://tr.wikipedia.org/wiki/N%C3%B6tralizasyon_%28kimya%29?oldid=24960424"
+      }
+    ],
+    "record_id": "notralizasyon-kimya"
+  }
+}

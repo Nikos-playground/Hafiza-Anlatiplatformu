@@ -1,0 +1,69 @@
+{
+  "id": "teknoloji-felsefesi",
+  "type": "E5_Event",
+  "title": "Teknoloji felsefesi",
+  "time_span": {
+    "begin": "2000",
+    "end": "2000"
+  },
+  "actors": [],
+  "place": "Dünya",
+  "discipline": "bilim",
+  "core_sentence": "Teknoloji felsefesi, teknolojinin doğasıyla ve insana etkileriyle ilgilenen bir felsefe dalıdır.",
+  "detail_sentences": [
+    "Teknoloji felsefesi, teknolojinin doğasıyla ve insana etkileriyle ilgilenen bir felsefe dalıdır.",
+    "İnsanın araç-gereç yapımını ve bunların sonuçlarını sorgular. Antik Yunan'da ortaya çıkan teknoloji felsefesi, en eski disiplinlerden biridir.",
+    "Ernst Kapp, 1877 tarihli eseri Grundlinien einer Philosophie der Technik ile teknoloji felsefesinin kurucularından biri olarak kabul edilir.",
+    "yüzyılın başında yayımlanan iki eserin —Technology and the Good Life (2000) ve American Philosophy of Technology (2001)— teknoloji felsefesini akademik bir disiplin haline getirdiğini öne sürer.",
+    "Antik Yunan'da teknoloji hakkındaki yaygın görüş, doğanın taklidi olduğuydu. Herakleitos ve Demokritos bu görüşü savunmuştur. Platon ise bu görüşü \"tanrı sanatının takliti\" olarak benimsemiştir.",
+    "Teknolojinin insana etkisini detaylıca irdeleyen ilk kişi olan Aristoteles bu görüşü kabul ederken ayrıca \"Teknoloji (tekne, sanat) doğanın tamamlayamadığı işleri bitirebilir\" demiştir.",
+    "Orta çağdan sonra Francis Bacon'ın çalışmaları, ardıllarına ışık tutar. John Dewey, Martin Heidegger, Karl Marx modern teknoloji felsefesine yeni yorumlar getirmiştir. Heidegger teknolojiyi insan gelişiminin merkezi kabul ederken en büyük tehlikeyi de oluşturduğunu söyler.",
+    "yüzyılda John Dewey, Martin Heidegger, Herbert Marcuse, Günther Anders ve Hannah Arendt gibi düşünürler teknoloji felsefesine büyük katkılar yapmıştır.",
+    "Yeni Atlantis (1627) adlı eserinde, “Salomon’un Evi” adlı hayali kurum aracılığıyla bilim ve teknolojinin toplumsal refah için kullanılması gerektiğini savunur.",
+    "Buna göre teknoloji hayatı sarar ve bağışık hale getirir.",
+    "Ona göre teknoloji, hakikate erişimin koşuludur ve bu durum Platon’un Meno eserinde bile gözlemlenebilir.",
+    "Alternatif görüş olan toplumsal determinizm, teknolojilerin nasıl geliştirildiği ve nasıl dağıtıldığına toplumsal yapının karar verdiğini savunur. Batya Friedman’ın “etkileşimsel teknoloji” yaklaşımı, bu iki görüş arasında bir sentez kurar.",
+    "Friedman’a göre toplum ve teknoloji karşılıklı olarak birbirini biçimlendirir.",
+    "Aristoteles, Fizik adlı eserinde, techne’nin doğayı tamamlayabileceğini savunur: “Doğa tamamlayamadığını, techne tamamlar.” O ayrıca doğa (physis) ile techne’yi ontolojik olarak ayırır; çünkü doğa, içkin bir ereksel neden taşırken, teknik nesneler dışsal amaçlarla var olur.",
+    "Platon ise Timaeus’ta dünyayı bir tür tanrısal zanaatkâr (Demiurgos) tarafından yaratılmış olarak tasvir eder.",
+    "Yasalar adlı eserinde de bir zanaatkârın işinin tanrıyı taklit etmek olduğunu belirtir.",
+    "Roma ve Orta Çağ boyunca, Vitruvius’un De Architectura ve Agricola’nın De Re Metallica gibi eserleri, teknolojik bilgiyle ilgili pratik kaynaklardı. Francis Bacon, Rönesans döneminde teknolojinin toplum üzerindeki etkisini konu alan ilk modern yazarlardan biri olarak kabul edilir.",
+    "Teknolojiyi İçeren Soru (Die Frage nach der Technik) adlı çalışmasında “çerçeveleme” adını verdiği işlevden söz eder.",
+    "Hegel’den etkilenmiş olan Kapp, teknolojiyi insan organlarının dışsal yansımaları olarak tanımlar.",
+    "Heidegger, teknolojinin özünü Gestell (çerçeveleme) olarak tanımlar ve bunun insanlık için hem bir tehdit hem de bir imkân olduğunu savunur.",
+    "Jacques Ellul, teknolojik determinizm yaklaşımıyla, teknolojinin kendi iç dinamikleriyle geliştiğini ve toplumsal faktörlerden bağımsız bir güç haline geldiğini savunur.",
+    "Varlığı ve yokluğu hayati önemde tehlikeli ve kullanışlıdır.",
+    "Bu görüşlerini The Question Concerning Technology adlı eserinde detaylandırır.",
+    "Günümüzde Bernard Stiegler, Technics and Time adlı eserinde, teknolojinin felsefe tarihinde bastırılmış bir konu olduğunu iddia eder.",
+    "Alexander Galloway, Eugene Thacker ve McKenzie Wark, Excommunication adlı kitaplarında dijital teknolojilerin felsefenin ön koşulu haline geldiğini savunurlar.",
+    "Galloway’e göre, iletişim süreci içinde bazı mesajlar “mesaj olmayacaklarını” bildirir — bu nedenle her iletişim bir “dışlama” potansiyeli taşır.",
+    "Bu akımlar basit yaşamı tavsiye ederken doğayı yok eden teknolojiyi de kullanmamaya çağırır. Transhümanizm ve Tekno-gelişimcilik ise teknolojinin topluma faydalı olduğunu savunur.",
+    "Teknolojik determinizm, teknolojinin kendine özgü içkin özelliklerinin onun toplumsal etkilerini belirlediğini savunur.",
+    "Neo-Ludizm ve anarko ilkelcilik gibi akımlar teknolojiyi kınar.",
+    "Teknolojinin insanı çevreden ayırdığını ve doğayı yok ettiğini ifade eder."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Teknoloji_felsefesi?oldid=36551672",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Teknoloji felsefesi](https://tr.wikipedia.org/wiki/Teknoloji_felsefesi?oldid=36551672) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Teknoloji felsefesi",
+    "oldid": 36551672,
+    "revision_timestamp": "2025-12-21T21:16:13Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Teknoloji_felsefesi?oldid=36551672",
+    "redirected_from": "Teknoloji felsefesi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Teknoloji felsefesi",
+        "oldid": 36551672,
+        "permalink": "https://tr.wikipedia.org/wiki/Teknoloji_felsefesi?oldid=36551672"
+      }
+    ]
+  }
+}

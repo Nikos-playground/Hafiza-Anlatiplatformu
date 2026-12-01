@@ -1,0 +1,60 @@
+{
+  "id": "lisan-didan",
+  "type": "E5_Event",
+  "title": "Lişan Didan",
+  "time_span": {
+    "begin": "1895",
+    "end": "2006"
+  },
+  "actors": [],
+  "place": "İran",
+  "discipline": "din",
+  "core_sentence": "Lişan Didan bir modern Yahudi Aramicesi dilidir ve genellikle Neo-Aramice denir.",
+  "detail_sentences": [
+    "Lişan Didan bir modern Yahudi Aramicesi dilidir ve genellikle Neo-Aramice denir.",
+    "Asıl olarak Salmas ve Mahabad bölgeleri arasında Urmiye Gölü civarında konuşulurdu.",
+    "Bu dili konuşanların birçoğu şu anda İsrail'de yaşamaktadır.",
+    "Lişan Didan \"bizim dilimiz\" anlamına gelir; bu sebeple bu dil için yakın anlamı olan Lişanan (\"dilimiz\") veya Lişanid Naş Didan (\"kendi dilimiz\") terimleri de kullanılır.",
+    "Bu terimler Lişana Deni ve Lişanid Noşan gibi diğer lehçelerin adlarına benzediği için dilbilimciler daha teknik bir terim olan İran Azerbaycanı Yahudi Neo-Aramicesini tercih ederler.",
+    "Lişan Didan'ı diğer lehçelerden ayırabilmek için edat ve zamirlerinde farklılık olduğunu belirtmek amacıyla bazen Lakhlokhi (\"sana(kız)-sana(erkek)\") veya Galihalu (\"benim-senin\") isimleri de kullanılır.",
+    "Urmiye Gölü, Van Gölü, Musul ve Senendec arasında kalan bölgede çeşitli Neo-Aramice lehçelerine rastlanır.",
+    "Bahsi geçen bölgenin kuzeydoğu köşesinde konuşulan Aramice Hulaula ve Lişanid Noşan dilleriyle benzerlikler gösterir.",
+    "Yahudiler ile Hristiyanların konuştukları Neo-Aramice diller birbirlerine benzemez.",
+    "Lişan Didan iki ana lehçeden oluşur.",
+    "Biri kuzeyde, yani daha çok Urmiye ve Salmas olmak üzere Batı Azerbaycan'dan Van'a kadar olan bölgede konuşulan lehçe, diğeri ise güneyde, yani Mahabad ve Urmiye Gölü'nün güneyinde kalan köylerde konuşulan lehçedir.",
+    "Bu iki lehçeyi konuşan insanlar kolaylıkla anlaşabilirken farklılığın doğmasının sebebi bu dile başta Farsça, Kürtçe ve Türkçe olmak üzere giren yabancı kelimelerdir.",
+    "Dünya Savaşı ve İsrail devletinin kurulmasıyla Tel Aviv ve Kudüs'e yerleşen Azerbaycanlı Yahudiler modern İbranice'ye adapte oldular.",
+    "Yeni nesiller İbranice konuşurken Lişan Didan dilini konuşan 5.000'den az kişi kalmıştır ve bunların çoğunluğu 50 yaşın üzerindedir.",
+    "Bu dil birkaç on yıl içinde neslinin tükenme riskiyle karşı karşıyadır.",
+    "Lişan Didan İbrani alfabesi ile yazılır.",
+    "Fonetik bir dil olan bu dilde yuvarlanan sesler yazılmaz.",
+    "Mahir Ünsal Eriş, Kürt Yahudileri - Din, Dil, Tarih, Kalan Publishing, Ankara, 2006 Maclean, Arthur John (1895).",
+    "Grammar of the dialects of vernacular Syriac: as spoken by the Eastern Syrians of Kurdistan, north-west Persia, and the Plain of Mosul: with notices of the vernacular of the Jews of Azerbaijan and of Zakhu near Mosul.",
+    "Ethnologue'da Lişan Didan (İngilizce) Nash Didan(İbranice) (İbranice/İngilizce/Türkçe)"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Li%C5%9Fan_Didan?oldid=32282183",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:51:47Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Lişan Didan](https://tr.wikipedia.org/wiki/Li%C5%9Fan_Didan?oldid=32282183) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Lişan Didan",
+    "oldid": 32282183,
+    "revision_timestamp": "2024-03-25T13:53:55Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Li%C5%9Fan_Didan?oldid=32282183",
+    "redirected_from": "Lişan Didan",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Lişan Didan",
+        "oldid": 32282183,
+        "permalink": "https://tr.wikipedia.org/wiki/Li%C5%9Fan_Didan?oldid=32282183"
+      }
+    ],
+    "record_id": "lisan-didan"
+  }
+}

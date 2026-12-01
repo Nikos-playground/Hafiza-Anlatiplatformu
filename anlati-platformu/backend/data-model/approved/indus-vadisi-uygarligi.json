@@ -1,0 +1,52 @@
+{
+  "id": "indus-vadisi-uygarligi",
+  "type": "E5_Event",
+  "title": "İndus Vadisi Uygarlığı",
+  "time_span": {
+    "begin": "MÖ 3300",
+    "end": "1922"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "tarih",
+  "core_sentence": "İndus Vadisi Uygarlığı ya da Harappa Uygarlığı, İndus vadisinin bel kemiğini oluşturduğu çok geniş bir bölgeye yayılmış, Güney Asya'daki en eski kent uygarlığıdır.",
+  "detail_sentences": [
+    "İndus Vadisi Uygarlığı ya da Harappa Uygarlığı, İndus vadisinin bel kemiğini oluşturduğu çok geniş bir bölgeye yayılmış, Güney Asya'daki en eski kent uygarlığıdır.",
+    "MÖ 3300 yılları dolaylarında bir kent uygarlığı şeklini aldığı kabul edilmektedir.",
+    "Uygarlığa ilişkin ilk arkeolojik buluntular, 1921 yılında Pakistan'ın Pencap eyaletinde Harappa ve 1922 yılında Sind eyaletindeki Mohenco-daro antik yerleşimlerinde bulunmuştur.",
+    "Bu iki kentin dışında yüzün üstünde kent, kasaba ve köyde hüküm sürdüğü bilinen İndus Uygarlığı'nın 250-500 kadar karakterden oluştuğu sanılan yazı dili henüz çözülememiştir.",
+    "İndus Irmağı'nın verimli ovalarında taşkınları önleyecek, daha verimli tarım yapılmasını sağlayacak teknikleri geliştiren uygarlık, İndus Vadisi boyunca yayılmıştır.",
+    "Ağırlıklı olarak buğday, arpa, bezelye, pamuk ve susam tarımı yapılmaktadır ve kedi, köpek, sığır, kümes hayvanları, manda, domuz ve deve evcilleştirilmiştir.",
+    "Fildişi takılardan, filin de evcilleştirilmiş olduğu anlaşılmaktadır.",
+    "Arkeolojik bulguların büyük bir bölümü, ince işlemeli mühürlerdir.",
+    "Mühürlerde insan, hayvan ve Şiva figürleri kullanılmıştır.",
+    "Bulgular, Mezopotamya ve Mısır uygarlıklarıyla ticari ilişkilerde bulunulduğunu göstermektedir.",
+    "Uygarlık, MÖ 2. binyıl ortalarında kentlere saldıran Ari kabilelerce yıkılmıştır.",
+    "Mimaride evler aynı boyuttaki pişmiş briketlerden inşa edilmiş ve 2 katlıdır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/%C4%B0ndus_Vadisi_Uygarl%C4%B1%C4%9F%C4%B1?oldid=36035310",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:23:10Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - İndus Vadisi Uygarlığı](https://tr.wikipedia.org/wiki/%C4%B0ndus_Vadisi_Uygarl%C4%B1%C4%9F%C4%B1?oldid=36035310) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "İndus Vadisi Uygarlığı",
+    "oldid": 36035310,
+    "revision_timestamp": "2025-09-17T07:01:58Z",
+    "permalink": "https://tr.wikipedia.org/wiki/%C4%B0ndus_Vadisi_Uygarl%C4%B1%C4%9F%C4%B1?oldid=36035310",
+    "redirected_from": "İndus Vadisi Uygarlığı",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "İndus Vadisi Uygarlığı",
+        "oldid": 36035310,
+        "permalink": "https://tr.wikipedia.org/wiki/%C4%B0ndus_Vadisi_Uygarl%C4%B1%C4%9F%C4%B1?oldid=36035310"
+      }
+    ],
+    "record_id": "indus-vadisi-uygarligi"
+  }
+}

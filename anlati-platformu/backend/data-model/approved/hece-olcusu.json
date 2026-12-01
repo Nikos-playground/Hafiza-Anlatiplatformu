@@ -1,0 +1,72 @@
+{
+  "id": "hece-olcusu",
+  "type": "E5_Event",
+  "title": "Hece ölçüsü",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "edebiyat",
+  "core_sentence": "Hece ölçüsü, şiirin her dizesindeki hece sayısının eşit olmasına dayanan bir vezindir.",
+  "detail_sentences": [
+    "Hece ölçüsü, şiirin her dizesindeki hece sayısının eşit olmasına dayanan bir vezindir.",
+    "Türkçenin millî ölçüsü olarak bilinir.",
+    "Türkçede heceler uzunluk kısalık bakımından hemen hemen aynı değerdedir.",
+    "Bu yapısal özellik şiirde hece ölçüsünün kolayca kullanılmasına imkan verir.",
+    "İlk yazılı Türk edebiyatının ürünleri olarak bilinen Göktürk Kitabeleri'nde şiir bulunmamasına rağmen şiirsel özellikler taşıyan ve hece ölçüsüne uyan bölümler vardır.",
+    "Kaşgarlı Mahmut’un Divanü Lugati’t Türk adlı eserindeki şiirler de hece ölçüsüyle yazılmışlardır.",
+    "Türklerin İslamiyet’i kabulünden sonra divan edebiyatı ve aruz ölçüsünün yaygınlaşması hece ölçüsünün yalnızca tekke ve aşık edebiyatına özgü bir ölçü olmasına yol açmıştır.",
+    "Hece ölçüsünde kalıbı dizelerdeki hecelerin sayısı belirler.",
+    "Örneğin her dizesinde 11 hece bulunan bir şiirin kalıbı \"11’li hece ölçüsü\" olarak gösterilir.",
+    "Bir hecenin belli bölümlere ayrılmasına \"durgulanma\", bu bölümlerin okuma sırasında hafifçe durularak vurgulanan yerlerine de \"durak\" denir.",
+    "Kalıplar 2'liden başlayarak 20'lilere kadar çıkar.",
+    "Az heceli, yani 2'liden 6'lıya kadar kalıplar tekerleme, atasözü, bilmece gibi ürünlerin şiirsel parçalarında uyum öğesi olarak yer alır.",
+    "Bu tür kısa kalıpların durakları dizenin sonundadır.",
+    "Hece ölçüsünde durağın önemi büyüktür.",
+    "Bir kalıp en az 2, en çok 5 duraklı olabilir.",
+    "Bir durakta bulunan hece sayısı ise 1 ile 10 arasında değişir.",
+    "Hece kalıpları duraklar ve duraklardaki hece sayıları bakımından bölümlenir.",
+    "Bu kalıplar içinde en çok kullanılanlar 7'li, 8'li, 11'li ve 14'lü olanlardır.",
+    "7'li ölçü daha çok mani türünde kullanılmıştır.",
+    "8'li kalıp semai, varsağı, destan ve türkülerin ölçüsüdür.",
+    "11'li ölçü ise başta koşma ve destan olmak üzere aşık ve tekke edebiyatı şiirlerinde kullanılmıştır.",
+    "14'lü hece ölçüsüne ise daha çok tekke şiiri ve çağdaş Türk şiirinde rastlanır.",
+    "Kafiye, halk edebiyatında, şimdiki manasında bulunmayan bir ögeydi.",
+    "Eserler daha çok söyleyişe dayandığı için yarım kafiye denebilecek asonans oluşumu mevcuttu.",
+    "Onlar için mısraların son hecelerinin birbirine yakınlığı yeterliydi.",
+    "Şair için de söyleyiş kolaylığı verdiği için kullanımı yaygındı.",
+    "Durak, hece ölçüsüne uyum sağlayan bir çeşit ses kesimidir.",
+    "Hece ölçüsüyle yazılan şiirlerde, ses ahengini artırmak amacıyla dizeler okunurken dizelerin belli yerlerinde okuyucu nefes alır.",
+    "Bu uygun nefes alım noktaları birer duraktır.",
+    "Duraklar, bazı istisnalar dışında mutlaka her dizede aynı noktalarda yer alır ve kelime aralarında yer alarak aslı kelime içinde durak olmaz.",
+    "Öte yandan her hece ölçüsüyle yazılmış şiirde durak olması da şart değildir, hece ölçüsüyle yazılmış duraksız şiirler de vardır.",
+    "Divan edebiyatında yoğun olarak kullanılan aruz ölçüsündeki \"takti\" kavramının karşılığı olarak değerlendirilebilir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Hece_%C3%B6l%C3%A7%C3%BCs%C3%BC?oldid=36796249",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:20:32Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Hece ölçüsü](https://tr.wikipedia.org/wiki/Hece_%C3%B6l%C3%A7%C3%BCs%C3%BC?oldid=36796249) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Hece ölçüsü",
+    "oldid": 36796249,
+    "revision_timestamp": "2026-02-12T18:36:58Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Hece_%C3%B6l%C3%A7%C3%BCs%C3%BC?oldid=36796249",
+    "redirected_from": "Hece ölçüsü",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Hece ölçüsü",
+        "oldid": 36796249,
+        "permalink": "https://tr.wikipedia.org/wiki/Hece_%C3%B6l%C3%A7%C3%BCs%C3%BC?oldid=36796249"
+      }
+    ],
+    "record_id": "hece-olcusu"
+  }
+}

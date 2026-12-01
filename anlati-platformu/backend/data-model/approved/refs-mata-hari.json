@@ -1,0 +1,50 @@
+{
+  "record_id": "mata-hari",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "cengiz-han",
+      "title": "Cengiz Han",
+      "score": 0.99,
+      "reason": "Ortak kavram: edilmiştir"
+    },
+    {
+      "id": "cok-partili-sistem",
+      "title": "Çok partili sistem",
+      "score": 0.99,
+      "reason": "Ortak kavram: hindistan"
+    },
+    {
+      "id": "servet-i-funun-edebiyati",
+      "title": "Servet-i Fünûn edebiyatı",
+      "score": 0.99,
+      "reason": "Ortak kavram: kesin"
+    },
+    {
+      "id": "irawati-karve",
+      "title": "Irawati Karve",
+      "score": 0.95,
+      "reason": "Ortak kavram: nden"
+    },
+    {
+      "id": "feminist-felsefe",
+      "title": "Feminist felsefe",
+      "score": 0.94,
+      "reason": "Ortak kavram: söz"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "kriz-2008",
+      "title": "2008 Küresel Finans Krizi",
+      "score": 0.85,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ren-descartes",
+      "title": "René Descartes",
+      "score": 0.8,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

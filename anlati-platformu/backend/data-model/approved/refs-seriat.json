@@ -1,0 +1,50 @@
+{
+  "record_id": "seriat",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "islami-demokrasi",
+      "title": "İslami demokrasi",
+      "score": 0.99,
+      "reason": "Ortak kavram: karşı"
+    },
+    {
+      "id": "islam-da-kurban",
+      "title": "İslam'da kurban",
+      "score": 0.99,
+      "reason": "Ortak kavram: din"
+    },
+    {
+      "id": "tarihsel-sosyoloji",
+      "title": "Tarihsel sosyoloji",
+      "score": 0.99,
+      "reason": "Ortak kavram: din"
+    },
+    {
+      "id": "musluman",
+      "title": "Müslüman",
+      "score": 0.99,
+      "reason": "Ortak kavram: din"
+    },
+    {
+      "id": "norm-felsefe",
+      "title": "Norm (felsefe)",
+      "score": 0.99,
+      "reason": "Ortak kavram: kavramı"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "yorumsal-arkeoloji",
+      "title": "Yorumsal arkeoloji",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "feminist-antropoloji",
+      "title": "Feminist antropoloji",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

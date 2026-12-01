@@ -1,0 +1,60 @@
+{
+  "id": "dede-paradoksu",
+  "type": "E5_Event",
+  "title": "Dede paradoksu",
+  "time_span": {
+    "begin": "1943",
+    "end": "1943"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "mantik",
+  "core_sentence": "Dede paradoksu, zaman yolculuğuyla ilgili olarak ortaya çıkan en ünlü mantık paradokslarından biridir.",
+  "detail_sentences": [
+    "Dede paradoksu, zaman yolculuğuyla ilgili olarak ortaya çıkan en ünlü mantık paradokslarından biridir.",
+    "Bu paradoks, zaman yolculuğu kavramını sorgulayan felsefi ve bilimsel tartışmalarda sıklıkla kullanılır.",
+    "Zaman yolculuğunun mümkün olup olmadığına dair düşünceler üzerine şekillenen dede paradoksu, neden-sonuç ilişkisini ve geçmişe müdahale edebilmenin doğuracağı olası çelişkileri ortaya koyar.",
+    "Paradoksu ilk olarak ortaya atan olarak kabul edilen René Barjavel, 1943 yılında yayınlamış olduğu \"Le Voyageur Imprudent\" adlı kitabında bu paradokstan bahsetmiş ve kitabında ana karakterleri olan Pierre Saint-Menoux, Annette Essaillon ve Noël Essaillon'u bu paradokslar üzerinden çeşitli olaylara maruz bırakmıştır.",
+    "Dede paradoksu, basit bir olay örgüsüne dayanır: Bir kişi geçmişe yolculuk yaparak kendi büyükbabasını öldürmeye çalışır.",
+    "Eğer kişi büyükbabasını öldürürse, büyükbabasının çocuğu (yani zaman yolcusunun ebeveyni) doğmayacak ve dolayısıyla zaman yolcusu da hiç var olmayacaktır.",
+    "Fakat kişi var olmamışsa, büyükbabasını öldürmek için geçmişe gidemez.",
+    "Bu durumda, büyükbabası yaşayacak ve kişi tekrar doğacak, böylece paradoks sonsuza dek devam edecektir.",
+    "Bu paradoks, zaman yolculuğunun neden mantıksal bir çelişkiye yol açabileceğini göstermektedir.",
+    "Geçmişteki olaylara müdahale etmenin, neden-sonuç ilişkilerinde düzensizlik yaratacağını savunmaktadır.",
+    "Çoklu Evrenler Teorisi (Multiverse Theory): Bu teoriye göre, zaman yolcusu büyükbabasını öldürdüğünde, kendi evreninden farklı bir paralel evrene geçer.",
+    "Kendi evreninde hâlâ var olduğu için paradoks oluşmaz; çünkü geçmişe yaptığı müdahale, başka bir evrenin tarihini değiştirir, ancak kendi evreninin geleceğini değiştirmez.",
+    "Çoklu evrenler teorisi, dede paradoksunu çözmenin en popüler yollarından biridir.",
+    "Tutarlılık İlkesi (Consistency Principle): Bu ilkeye göre, zaman yolcusu ne yaparsa yapsın, geçmişteki olayları değiştiremez.",
+    "Örneğin, büyükbabasını öldürmeye çalışsa bile, bunu başaramaz.",
+    "Ya silah çalışmayacak ya da başka bir engel çıkacaktır.",
+    "Geçmişteki olaylar, bugünkü durumu yaratan olaylardır ve zaman yolcusu bunları değiştiremeyecektir.",
+    "Sabit Zaman Çizgisi (Fixed Timeline): Bu görüşe göre, zaman sabittir ve değiştirilemez.",
+    "Zaman yolculuğu mümkün olsa bile, geçmişe yapılan müdahaleler geleceği değiştirmez, çünkü bu müdahaleler zaten olmuş olayların bir parçasıdır.",
+    "Kişi büyükbabasını öldürmeye çalışsa da bu olay, onun doğuşuna giden süreci etkilemeyecektir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Dede_paradoksu?oldid=37678166",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:30:47Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Dede paradoksu](https://tr.wikipedia.org/wiki/Dede_paradoksu?oldid=37678166) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Dede paradoksu",
+    "oldid": 37678166,
+    "revision_timestamp": "2026-08-03T12:33:29Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Dede_paradoksu?oldid=37678166",
+    "redirected_from": "Dede paradoksu",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Dede paradoksu",
+        "oldid": 37678166,
+        "permalink": "https://tr.wikipedia.org/wiki/Dede_paradoksu?oldid=37678166"
+      }
+    ],
+    "record_id": "dede-paradoksu"
+  }
+}

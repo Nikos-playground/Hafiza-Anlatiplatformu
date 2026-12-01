@@ -1,0 +1,50 @@
+{
+  "record_id": "kazan-tataristan",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "altin-orda-devleti",
+      "title": "Altın Orda Devleti",
+      "score": 0.99,
+      "reason": "Ortak kavram: kaldı"
+    },
+    {
+      "id": "semerkant",
+      "title": "Semerkant",
+      "score": 0.99,
+      "reason": "Ortak kavram: başkenti"
+    },
+    {
+      "id": "sovyetler-birligi-ulusal-ekonomi-yuksek-sovyeti",
+      "title": "Sovyetler Birliği Ulusal Ekonomi Yüksek Sovyeti",
+      "score": 0.99,
+      "reason": "Ortak kavram: cumhuriyeti"
+    },
+    {
+      "id": "cernobil-faciasi",
+      "title": "Çernobil Faciası",
+      "score": 0.99,
+      "reason": "Ortak kavram: cumhuriyeti"
+    },
+    {
+      "id": "iran-tarihi",
+      "title": "İran tarihi",
+      "score": 0.99,
+      "reason": "Ortak kavram: yılları"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "cernobil-1986",
+      "title": "Çernobil felaketi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "buhara",
+      "title": "Buhara",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

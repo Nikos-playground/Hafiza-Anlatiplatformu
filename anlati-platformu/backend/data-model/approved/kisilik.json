@@ -1,0 +1,58 @@
+{
+  "id": "kisilik",
+  "type": "E5_Event",
+  "title": "Kişilik",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "sosyoloji",
+  "core_sentence": "Kişilik kavramı, (kişi kelimesinden türetilmiştir), her bir insanın veya hayvanın bireyselliğini konu alır ve genellikle yaşam tecrübesi olan, olgun ve belirgin karakter özelliklerine sahip bir insanı ifade eder.",
+  "detail_sentences": [
+    "Kişilik kavramı, (kişi kelimesinden türetilmiştir), her bir insanın veya hayvanın bireyselliğini konu alır ve genellikle yaşam tecrübesi olan, olgun ve belirgin karakter özelliklerine sahip bir insanı ifade eder.",
+    "Burada söz konusu olan, insanların bireyler olarak veya gruplar halinde birbirlerinden hangi psikolojik özellikler açısından farklılaştıkları sorusudur.",
+    "Psikolojide ağırlıklı bir yer taşır ve değişik anlayışlara göre farklı biçimlerde tanımlanır.",
+    "En genel anlatımla kişilik, bilinçli bir insanın kendini (ben) benzersiz ve süregen bir özne olarak kavrama işlevini dile getirir.",
+    "Kişiliğin oluşumunda belirleyici ağırlığı fizyolojik, psikolojik, toplumsal öğelerden herhangi birine vermekle birbirinden farklı anlayışlara ulaşılır.",
+    "Tarih içinde insan kişiliklerini tiplere ayırma anlayışı esas olarak XIX.",
+    "Fizyolojik özelliklere bağlı olarak insanlar kimi tip sınırlarının içine sokulmaya çalışıldı.",
+    "Salgı bezlerinin işlev görme özelliklerinden, kandaki kalsiyum-potasyum oranının büyüklüğü ne dek değişik göstergeler bu tiplemede rol oynadı.E.",
+    "Sheldon tarafından dış görünüşe göre tiplemelere gidilerek insanlar piknik, astenik, atletik ya da egdoformik ve mezoformik diye adlandırdıkları üçlü sınıflamalar içine sokulmaya çalışıldı.",
+    "Aynı tekyanlı yaklaşım, bu kez psikolojik öğeye ağırlık verilerek XX.",
+    "Jung'un içedönük ve dışadönük tiplerinin yanında E.",
+    "Spanger teorik, ekonomik, estetik, toplumsal, siyasal ve dinsel olarak sıraladığı ana değerlerden egemen değer yönünün saptanmasına dayalı bir tiplemeye gitti.",
+    "Ne ki insan kişiliğini böyle tiplere sokma girişimlerinin yerinde olmadığı anlayışı bilim çevrelerinde ortaya konunca, kişilik analizinde yeni kavram ve yöntemler savunuldu.",
+    "Allport, bu özelliği biyolojik yapı temelinde deneyim boyunca kazanılmış psiko-fizyolojik durum olarak tanımlayarak, fizyolojik, psikolojik ve toplumsal öğeleri dengelemeye çalıştı.",
+    "Kimi psikologlar kişilik yapısının oluşumunu incelemeye yöneldi; değişik yöntem ve test uygulamalarına gidildi.",
+    "Çocukluğun, toplumsal çevrenin kişiliğin oluşumundaki rolü incelendi.",
+    "Diyalektik maddeci anlayışta ise kişilik, insanı oluşturan sosyo-politik, manevi ve kültürel koşulların bağlamı içinde ele alınır.",
+    "Toplumsal ilişkilerin toplamı olarak görülen insanın kişiliği büyük ölçüde bu bağlamda, özellikle bağlı olduğu sınıfın çıkarları ve ona özgü psikolojik öğeler çerçevesinde biçimlenir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Ki%C5%9Filik?oldid=36803488",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:02:20Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Kişilik](https://tr.wikipedia.org/wiki/Ki%C5%9Filik?oldid=36803488) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Kişilik",
+    "oldid": 36803488,
+    "revision_timestamp": "2026-02-14T15:04:41Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Ki%C5%9Filik?oldid=36803488",
+    "redirected_from": "Kişilik",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Kişilik",
+        "oldid": 36803488,
+        "permalink": "https://tr.wikipedia.org/wiki/Ki%C5%9Filik?oldid=36803488"
+      }
+    ],
+    "record_id": "kisilik"
+  }
+}

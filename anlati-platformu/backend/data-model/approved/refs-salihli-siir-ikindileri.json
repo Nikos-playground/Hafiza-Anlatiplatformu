@@ -1,0 +1,50 @@
+{
+  "record_id": "salihli-siir-ikindileri",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "fifa-dunya-kupasi-tarihi",
+      "title": "FIFA Dünya Kupası tarihi",
+      "score": 0.99,
+      "reason": "Ortak kavram: kez"
+    },
+    {
+      "id": "cemal-sureya-siir-odulu",
+      "title": "Cemal Süreya Şiir Ödülü",
+      "score": 0.99,
+      "reason": "Ortak kavram: yılından"
+    },
+    {
+      "id": "sputnik-krizi",
+      "title": "Sputnik Krizi",
+      "score": 0.99,
+      "reason": "Ortak kavram: kez"
+    },
+    {
+      "id": "turkiye-de-anayasal-surec",
+      "title": "Türkiye'de anayasal süreç",
+      "score": 0.97,
+      "reason": "Ortak kavram: dönemin"
+    },
+    {
+      "id": "turkiye-felsefe-kurumu",
+      "title": "Türkiye Felsefe Kurumu",
+      "score": 0.93,
+      "reason": "Ortak kavram: itibaren"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "turkiye-kupasi",
+      "title": "Türkiye Kupası",
+      "score": 0.93,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "berlin-duvari-nin-yikilisi",
+      "title": "Berlin Duvarı'nın Yıkılışı",
+      "score": 0.89,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

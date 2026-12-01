@@ -1,0 +1,49 @@
+{
+  "record_id": "istanbul-kurt-enstitusu",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "ali-bulac",
+      "title": "Ali Bulaç",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ayhan-aktar",
+      "title": "Ayhan Aktar",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "cuneyt-budak-mimar",
+      "title": "Cüneyt Budak (mimar)",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "eren-guvener",
+      "title": "Eren Güvener",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "galatasaray-universitesi",
+      "title": "Galatasaray Üniversitesi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "istanbul-sehir-universitesi",
+      "title": "İstanbul Şehir Üniversitesi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kucuk-iskender",
+      "title": "Küçük İskender",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

@@ -1,0 +1,50 @@
+{
+  "record_id": "turk-tarih-kurumu",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "turkiye-felsefe-kurumu",
+      "title": "Türkiye Felsefe Kurumu",
+      "score": 0.99,
+      "reason": "Ortak kavram: kısaca"
+    },
+    {
+      "id": "mustafa-kemal-ataturk",
+      "title": "Mustafa Kemal Atatürk",
+      "score": 0.99,
+      "reason": "Ortak kavram: kanun"
+    },
+    {
+      "id": "turkiye-siyasi-tarihi",
+      "title": "Türkiye siyasi tarihi",
+      "score": 0.99,
+      "reason": "Ortak kavram: kısaca"
+    },
+    {
+      "id": "tarih-vakfi",
+      "title": "Tarih Vakfı",
+      "score": 0.99,
+      "reason": "Ortak kavram: tarih"
+    },
+    {
+      "id": "cumhuriyet-1923",
+      "title": "Türkiye Cumhuriyeti'nin ilanı",
+      "score": 0.99,
+      "reason": "Ortak kavram: kanun"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "bilim-akademisi",
+      "title": "Bilim Akademisi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "turkiye-de-arkeoloji",
+      "title": "Türkiye'de arkeoloji",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

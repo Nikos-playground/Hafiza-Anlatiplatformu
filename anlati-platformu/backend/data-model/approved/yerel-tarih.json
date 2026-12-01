@@ -1,0 +1,53 @@
+{
+  "id": "yerel-tarih",
+  "type": "E5_Event",
+  "title": "Yerel tarih",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "İngiltere",
+  "discipline": "antropoloji",
+  "core_sentence": "Yerel tarih, tarihin muhtelif konularda daha dar ölçekli yazımıdır.",
+  "detail_sentences": [
+    "Yerel tarih, tarihin muhtelif konularda daha dar ölçekli yazımıdır.",
+    "Yüzyılın ikinci yarısından sonra etkili olmaya başlasa da tarihsel kökleri 16.",
+    "Yüzyıllarda çeşitli hanedan, kontluk veya bölgelerin yerel ölçekli tarih yazımları yapılmıştı.",
+    "Bunda kendi tarihini yazdırmak arzusunda olan aristokrasinin varlığı, dini güçlerin meşruiyet düşüncesi ve kentsel meclislerin ortaya çıkması etkili oldu.",
+    "İlk başlarda amatör tarihçiler ve gönüllüler ekseninde etkili olurken İngiltere'de 200 ciltlik VCH (Victoria County History) projesi yapıldı ve 19.",
+    "Yüzyıla sistematize olmuş bir yerel tarih yöntemi ortaya çıktı.",
+    "Fransa ve Amerika'da ise amatörler etkili oluyordu, Amerika'da ancak bağımsızlığın 100. yılı sonrasında yerel tarih yazımları etkinlik kazandı.",
+    "Dünya Savaşı sonrasındaki sosyal, ekonomik ve kültürel değişimle oldu.",
+    "Tarihin kapsamı genişlerken yerel tarih akademik çevrelerce de ilgi odağı oldu.",
+    "Annales Ekolü tüm bu süreci en çok etkileyen yaklaşımdı.",
+    "Onun kadar olmasa da Immanuel Wallerstein'ın dünya sistemi kuramı da yerel tarihte kent tarihi ekseninde etkisini gösterdi.",
+    "Yerel tarih kapsamı kent tarihi, sözlü tarih, toplumsal tarih vs. ile hemhal olmuş durumdadır.",
+    "Kendine has bir metolojisi ve sınırlılıkları bulunmaktadır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Yerel_tarih?oldid=38553005",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:02:28Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Yerel tarih](https://tr.wikipedia.org/wiki/Yerel_tarih?oldid=38553005) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Yerel tarih",
+    "oldid": 38553005,
+    "revision_timestamp": "2026-11-10T20:28:44Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Yerel_tarih?oldid=38553005",
+    "redirected_from": "Yerel tarih",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Yerel tarih",
+        "oldid": 38553005,
+        "permalink": "https://tr.wikipedia.org/wiki/Yerel_tarih?oldid=38553005"
+      }
+    ],
+    "record_id": "yerel-tarih"
+  }
+}

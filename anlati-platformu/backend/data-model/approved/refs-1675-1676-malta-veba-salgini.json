@@ -1,0 +1,50 @@
+{
+  "record_id": "1675-1676-malta-veba-salgini",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "kara-veba-1347",
+      "title": "Kara Veba salgını",
+      "score": 0.99,
+      "reason": "Ortak kavram: veba"
+    },
+    {
+      "id": "arap-bizans-savaslari",
+      "title": "Arap-Bizans savaşları",
+      "score": 0.99,
+      "reason": "Ortak kavram: eden"
+    },
+    {
+      "id": "ikinci-veba-salgini",
+      "title": "İkinci veba salgını",
+      "score": 0.99,
+      "reason": "Ortak kavram: kez"
+    },
+    {
+      "id": "dinozor",
+      "title": "Dinozor",
+      "score": 0.99,
+      "reason": "Ortak kavram: yaklaşık"
+    },
+    {
+      "id": "birlesik-arap-emirlikleri-ndeki-yahudilerin-tarihi",
+      "title": "Birleşik Arap Emirlikleri'ndeki Yahudilerin tarihi",
+      "score": 0.97,
+      "reason": "Ortak kavram: eden"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "ingiltere",
+      "title": "İngiltere",
+      "score": 0.92,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "alfred-radcliffe-brown",
+      "title": "Alfred Radcliffe-Brown",
+      "score": 0.91,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

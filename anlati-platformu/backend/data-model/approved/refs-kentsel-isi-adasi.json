@@ -1,0 +1,37 @@
+{
+  "record_id": "kentsel-isi-adasi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "bireycilik",
+      "title": "Bireycilik",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "grup-dinamigi",
+      "title": "Grup dinamiği",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kantitatif-psikoloji",
+      "title": "Kantitatif psikoloji",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "marcello-musto",
+      "title": "Marcello Musto",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "sokak-cocuklari",
+      "title": "Sokak çocukları",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

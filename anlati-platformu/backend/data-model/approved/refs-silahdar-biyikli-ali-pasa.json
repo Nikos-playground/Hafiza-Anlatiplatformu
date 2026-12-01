@@ -1,0 +1,19 @@
+{
+  "record_id": "silahdar-biyikli-ali-pasa",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "gurcu-ismail-pasa",
+      "title": "Gürcü İsmail Paşa",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "seyyid-abdullah-pasa",
+      "title": "Seyyid Abdullah Paşa",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

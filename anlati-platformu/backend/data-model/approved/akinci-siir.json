@@ -1,0 +1,46 @@
+{
+  "id": "akinci-siir",
+  "type": "E5_Event",
+  "title": "Akıncı (şiir)",
+  "time_span": {
+    "begin": "1919",
+    "end": "1919"
+  },
+  "actors": [],
+  "place": "Osmanlı İmparatorluğu",
+  "discipline": "edebiyat",
+  "core_sentence": "Akıncı, Yahya Kemal Beyatlı tarafından yazılan ve 1919 yılında Şair Nedim dergisinde yayımlanan epik bir şiirdir.",
+  "detail_sentences": [
+    "Akıncı, Yahya Kemal Beyatlı tarafından yazılan ve 1919 yılında Şair Nedim dergisinde yayımlanan epik bir şiirdir.",
+    "İsminin de belirttiği üzere teması Osmanlı İmparatorluğu tarafından görevlendirilen akıncı atlı birlikleridir.",
+    "Şiir ikişerli gruplanmış on iki mısradan oluşmaktadır.",
+    "'Bin atlı çocuklar gibi şendik' mısrası Türk popüler kültüründe çeşitli yerlerde kullanılmıştır ve şiire göndermeler yapılması oldukça olağandır.",
+    "Şiirin yapısı ve sözcük seçimi coşkulu bir hava yaratmaktadır ama dokuz ve onuncu mısralar bu genel duruma ters düşmektedir.",
+    "Şair \"Mef’ûlü Mefâ’îlü Mefâ’îlü Fe’ûlün\" şeklindeki aruz kalıbını benimsemiş olsa da günümüz Türkçesine daha yakın sözcük seçimi şiire modern bir hava katmaktadır.",
+    "Kendi Gök Kubbemiz adlı kitabında yer alan şiirlerden biridir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Ak%C4%B1nc%C4%B1_(%C5%9Fiir)?oldid=35630670",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Akıncı (şiir)](https://tr.wikipedia.org/wiki/Ak%C4%B1nc%C4%B1_(%C5%9Fiir)?oldid=35630670) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Akıncı (şiir)",
+    "oldid": 35630670,
+    "revision_timestamp": "2025-07-08T19:56:58Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Ak%C4%B1nc%C4%B1_(%C5%9Fiir)?oldid=35630670",
+    "redirected_from": "Akıncı (şiir)",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Akıncı (şiir)",
+        "oldid": 35630670,
+        "permalink": "https://tr.wikipedia.org/wiki/Ak%C4%B1nc%C4%B1_(%C5%9Fiir)?oldid=35630670"
+      }
+    ]
+  }
+}

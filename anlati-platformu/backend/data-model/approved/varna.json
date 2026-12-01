@@ -1,0 +1,60 @@
+{
+  "id": "varna",
+  "type": "E5_Event",
+  "title": "Varna",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "tarih",
+  "core_sentence": "Varna (), Bulgaristan'ın kuzeydoğusunda, Karadeniz kıyısında yer alan ve ülkenin en önemli liman, turizm ve kültür merkezlerinden biri olan bir şehirdir.",
+  "detail_sentences": [
+    "Varna (), Bulgaristan'ın kuzeydoğusunda, Karadeniz kıyısında yer alan ve ülkenin en önemli liman, turizm ve kültür merkezlerinden biri olan bir şehirdir.",
+    "Nüfus bakımından Bulgaristan'ın önde gelen şehirleri arasında yer alan Varna, stratejik konumu, gelişmiş altyapısı ve tarihsel mirasıyla hem ulusal hem de uluslararası düzeyde önemli bir yer tutar.",
+    "Karadeniz'in batı kıyısındaki konumu sayesinde tarih boyunca ticaret, denizcilik ve kültürel etkileşim açısından kilit bir merkez olmuştur.",
+    "Varna, Karadeniz kıyısında, Varna Körfezi çevresinde konumlanmıştır.",
+    "Şehir; deniz, göl ve yeşil alanların bir arada bulunduğu çeşitli bir coğrafi yapıya sahiptir.",
+    "Varna Gölü ve Beloslav Gölü, kentin doğal yapısının önemli unsurlarıdır.",
+    "İklim genel olarak ılıman karasal ile Karadeniz iklimi arasında geçiş özelliği gösterir.",
+    "Yazlar ılık ve güneşli, kışlar ise nispeten yumuşak geçer.",
+    "Bu iklim özellikleri, şehrin turizm potansiyelini artıran başlıca faktörler arasındadır.",
+    "Varna'nın tarihi antik çağlara kadar uzanır.",
+    "Şehrin bilinen en eski adı Odessos olup, Antik Yunan döneminde önemli bir yerleşim ve ticaret merkeziydi.",
+    "Roma ve Bizans dönemlerinde de stratejik önemini koruyan Varna, Orta Çağ'da Bulgar krallıklarının hâkimiyeti altına girmiştir.",
+    "Osmanlı İmparatorluğu döneminde de önemli bir liman kenti olan Varna, 19. yüzyılda modernleşme sürecine girmiştir.",
+    "20. yüzyılda Bulgaristan'ın gelişen şehirlerinden biri haline gelen Varna, günümüzde tarihsel mirası modern kent yaşamıyla birleştiren bir yapıya sahiptir.",
+    "Varna ekonomisi büyük ölçüde liman faaliyetleri, turizm, ticaret ve hizmet sektörüne dayanmaktadır.",
+    "Varna Limanı, Bulgaristan'ın en büyük ve en işlek limanlarından biridir.",
+    "Turizm, özellikle yaz aylarında şehrin ekonomik hayatında belirleyici bir rol oynar.",
+    "Bunun yanı sıra gemi yapımı, lojistik, eğitim ve sağlık hizmetleri de şehir ekonomisinin önemli bileşenleri arasında yer alır.",
+    "Bulgaristan Ulusal İstatistik Enstitüsü (NSI) yayınları.",
+    "UNESCO Dünya Mirası ve kültürel miras raporları."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Varna?oldid=38528179",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:48:06Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Varna](https://tr.wikipedia.org/wiki/Varna?oldid=38528179) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Varna",
+    "oldid": 38528179,
+    "revision_timestamp": "2026-11-09T00:39:08Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Varna?oldid=38528179",
+    "redirected_from": "Varna",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Varna",
+        "oldid": 38528179,
+        "permalink": "https://tr.wikipedia.org/wiki/Varna?oldid=38528179"
+      }
+    ],
+    "record_id": "varna"
+  }
+}

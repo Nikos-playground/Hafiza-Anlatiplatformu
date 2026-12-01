@@ -1,0 +1,62 @@
+{
+  "id": "cok-kisa-oyku",
+  "type": "E5_Event",
+  "title": "Çok kısa öykü",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "edebiyat",
+  "core_sentence": "Çok kısa öyküler, kısa kısa öykü ya da küçürek öykü, uzunluğu oldukça kısa olan bir yazım türüdür.",
+  "detail_sentences": [
+    "Çok kısa öyküler, kısa kısa öykü ya da küçürek öykü, uzunluğu oldukça kısa olan bir yazım türüdür.",
+    "Bazı kaynaklar bu tür öykülerin uzunluğunun üç yüz kelime kadar kısa olabileceğini belirtir.",
+    "Bin kelime kadar uzun öyküleri de bu kategoriye sokanlar vardır.",
+    "Bu kavram için ayrıca kısa kısa öykü, kıpkısa öykü, küçürek öykü, mini-kurmaca ya da minimal öykü isimlendirmeleri de kullanılmıştır.",
+    "New Times adlı yayının editörü olan Steve Moss'a göre bu tür için gereken uzunluk tam 55 kelimedir.",
+    "Bir diğer görüş ise öykünün başlığının yedi kelimeden uzun olamayacağı yönündedir.",
+    "Tirelerin kelime sayısını etkilemediği var sayılmaktadır; ancak İngilizce gibi dillerde tire ile iki parçaya ayrılmış olan birleşik kelimeler iki kelime olarak sayılır.",
+    "Türün tarihi Ezop Masalları'na kadar uzanır.",
+    "Bu türün yazarları arasında Sadi, Bolesław Prus, Anton Çehov, O.",
+    "Lovecraft, Ernest Hemingway, Julio Cortázar, Arthur C. Clarke, Ray Bradbury, Kurt Vonnegut, Jr., Fredric Brown ve Lydia Davis vardır.",
+    "İnternetle birlikte gelen kısa ve öz öyküler için istek, bu tür öyküleri daha da yaygınlaştırmıştır.",
+    "E-dergiler ve hipermetin siteleri (ia(¶) gibi) bu tür öyküler yazmaları için yazarları teşvik etmişlerdir.",
+    "Buna rağmen pek çok basılı dergi de çok kısa öyküler yayımlamaktadır.",
+    "Bunların arasında İngilizce yayın yapan SmokeLong Quarterly, Flash Fiction Online, ve Vestal Review.",
+    "Her gün birçok kısa öykü yayımlama amaçlı projeler de mevcuttur.",
+    "Micro Ödülü sadece bu tür eserler için kurulmuş olan ilk ödüldür.",
+    "Çok kısa öykülerin kelime sayısına dayanan türleri vardır.",
+    "Bunun örnekleri \"Nanofiction\", Drabble ve 69'luktur.",
+    "Drabble ise başlık dışında tam yüz kelimeden oluşur.",
+    "69'luk adlı tür ise yine başlık hariç olmak üzere 69 kelimedir.",
+    "69'luk bir Kanada dergisi olan NFGnin düzenli olarak yayımladığı bir türdü, dergi her hafta bu tür bir öykü yayımlıyordu.",
+    "Çok kısa öykü yazarı Bruce Holland Rogers bir başlık ve üç tane 69'luktan oluşan \"369\" diye adlandırdığı öyküler yazmıştır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/%C3%87ok_k%C4%B1sa_%C3%B6yk%C3%BC?oldid=38491657",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:27:18Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Çok kısa öykü](https://tr.wikipedia.org/wiki/%C3%87ok_k%C4%B1sa_%C3%B6yk%C3%BC?oldid=38491657) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Çok kısa öykü",
+    "oldid": 38491657,
+    "revision_timestamp": "2026-11-06T11:17:42Z",
+    "permalink": "https://tr.wikipedia.org/wiki/%C3%87ok_k%C4%B1sa_%C3%B6yk%C3%BC?oldid=38491657",
+    "redirected_from": "Çok kısa öykü",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Çok kısa öykü",
+        "oldid": 38491657,
+        "permalink": "https://tr.wikipedia.org/wiki/%C3%87ok_k%C4%B1sa_%C3%B6yk%C3%BC?oldid=38491657"
+      }
+    ],
+    "record_id": "cok-kisa-oyku"
+  }
+}

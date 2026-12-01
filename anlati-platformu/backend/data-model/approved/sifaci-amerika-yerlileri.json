@@ -1,0 +1,52 @@
+{
+  "id": "sifaci-amerika-yerlileri",
+  "type": "E5_Event",
+  "title": "Şifacı (Amerika yerlileri)",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "antropoloji",
+  "core_sentence": "Şifacı, Amerika'nın yerli halkları topluluğuna hizmet eden bir geleneksel şifacı ve ruhani liderdir.",
+  "detail_sentences": [
+    "Şifacı, Amerika'nın yerli halkları topluluğuna hizmet eden bir geleneksel şifacı ve ruhani liderdir.",
+    "Her bir kültürün kendi dilinde, ruhani şifacılarına ve tören liderlerine verdikleri isimler vardır.",
+    "Kuzey Amerika Yerli toplulukları'nın törensel bağlamında \"tıp\" genellikle \"ruhani\" şifa anlamına gelir.",
+    "Tıp adamları/kadınları, çok sayıda Kızılderili ve İlk Ulus hanesinde çok yaygın olan bir uygulama olan Kızılderili etnobotaniği kullananlarla karıştırılmamalıdır.",
+    "Tıp insanları veya törensel insanlar terimleri bazen Amerikan Yerlileri ve First Nation (İlk Ulus) topluluklarında kullanılmaktadır, örneğin Amerikan Yerlileri Ulusal Müzesi'nden Arwen Nuttall (Çeroki) şöyle yazmaktadır: \"Tıp insanlarının sahip olduğu bilgi ayrıcalıklıdır ve genellikle belirli ailelerde kalır.\" Amerikan yerlileri tıp veya tıp insanları ile ilgili konuları Kızılderili olmayanlarla tartışmak konusunda oldukça isteksizdir.",
+    "Bazı kültürlerde insanlar bu konuları diğer kabilelerden Amerikan yerlileriyle bile tartışmazlar.",
+    "Çoğu kabilede, tıp büyüklerinin reklam yapmaları veya kendilerini bu şekilde tanıtmaları yasaktır.",
+    "Şaman terimi gibi şifacı adam/kadın terimi de Amerikan yerlilerinin yanı sıra din ve antropoloji alanlarındaki diğer uzmanlar tarafından eleştirilmiştir.",
+    "Yerli olmayan antropologlar Amerika kıtası da dahil olmak üzere dünya çapındaki Yerli şifacılar için sıklıkla \"şaman\" terimini kullanırken, \"şaman\" Sibirya'daki Tunguz halklarından ruhani bir arabulucunun özel adıdır ve Kızılderili ya da First Nation topluluklarında kullanılmaz.",
+    "Kendilerini Cherokee \"şamanları\" olarak tanıtan birçok sahtekâr şifacı ve dolandırıcı sanatçı bulunmaktadır ve Çerokiler bu kişilere karşı konuşmak zorunda kalmış hatta konuyla ilgilenmek üzere bir görev gücü oluşturmuştur.",
+    "Bir Çeroki şifacısından yardım almak için, kişinin toplumda kendisine kefil olabilecek ve bir yönlendirme sağlayabilecek birini tanıması gerekir.",
+    "Genellikle şifacıyı tanıyan bir akraba aracılığıyla iletişime geçilir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/%C5%9Eifac%C4%B1_%28Amerika_yerlileri%29?oldid=38517505",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:49:01Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Şifacı (Amerika yerlileri)](https://tr.wikipedia.org/wiki/%C5%9Eifac%C4%B1_%28Amerika_yerlileri%29?oldid=38517505) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Şifacı (Amerika yerlileri)",
+    "oldid": 38517505,
+    "revision_timestamp": "2026-11-08T04:44:34Z",
+    "permalink": "https://tr.wikipedia.org/wiki/%C5%9Eifac%C4%B1_%28Amerika_yerlileri%29?oldid=38517505",
+    "redirected_from": "Şifacı (Amerika yerlileri)",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Şifacı (Amerika yerlileri)",
+        "oldid": 38517505,
+        "permalink": "https://tr.wikipedia.org/wiki/%C5%9Eifac%C4%B1_%28Amerika_yerlileri%29?oldid=38517505"
+      }
+    ],
+    "record_id": "sifaci-amerika-yerlileri"
+  }
+}

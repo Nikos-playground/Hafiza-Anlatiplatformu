@@ -1,0 +1,50 @@
+{
+  "record_id": "halim-bayram",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "turkiye-de-tek-partili-donem",
+      "title": "Türkiye'de tek partili dönem",
+      "score": 0.99,
+      "reason": "Ortak kavram: yılları"
+    },
+    {
+      "id": "1965-turkiye-genel-secimleri",
+      "title": "1965 Türkiye genel seçimleri",
+      "score": 0.99,
+      "reason": "Ortak kavram: partisi"
+    },
+    {
+      "id": "turkiye-de-kadinlara-secme-ve-secilme-hakkinin-taninmasi",
+      "title": "Türkiye'de kadınlara seçme ve seçilme hakkının tanınması",
+      "score": 0.99,
+      "reason": "Ortak kavram: aday"
+    },
+    {
+      "id": "cokparti-1946",
+      "title": "Çok partili hayata geçiş",
+      "score": 0.99,
+      "reason": "Ortak kavram: türk"
+    },
+    {
+      "id": "servicen-efendi",
+      "title": "Serviçen Efendi",
+      "score": 0.86,
+      "reason": "Ortak kavram: nden"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "turkiye-siyasi-tarihi",
+      "title": "Türkiye siyasi tarihi",
+      "score": 0.83,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "thomas-jefferson",
+      "title": "Thomas Jefferson",
+      "score": 0.69,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

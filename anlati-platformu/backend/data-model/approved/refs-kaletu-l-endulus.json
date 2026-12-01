@@ -1,0 +1,50 @@
+{
+  "record_id": "kaletu-l-endulus",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "picasso-1937",
+      "title": "Picasso: Guernica",
+      "score": 0.98,
+      "reason": "Ortak kavram: nüfusu"
+    },
+    {
+      "id": "mersin-arkeoloji-muzesi",
+      "title": "Mersin Arkeoloji Müzesi",
+      "score": 0.95,
+      "reason": "Ortak kavram: bulunan"
+    },
+    {
+      "id": "sezar-mo49",
+      "title": "Sezar'ın Rubicon'u geçişi",
+      "score": 0.87,
+      "reason": "Ortak kavram: bulunan"
+    },
+    {
+      "id": "altin-orda-devleti",
+      "title": "Altın Orda Devleti",
+      "score": 0.79,
+      "reason": "Ortak kavram: başkent"
+    },
+    {
+      "id": "endulus-711",
+      "title": "Endülüs'ün fethi",
+      "score": 0.76,
+      "reason": "Ortak kavram: müslümanların"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "amerika-birlesik-devletleri",
+      "title": "Amerika Birleşik Devletleri",
+      "score": 0.74,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "irlanda-da-islam",
+      "title": "İrlanda'da İslam",
+      "score": 0.73,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

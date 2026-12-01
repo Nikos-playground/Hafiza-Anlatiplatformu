@@ -1,0 +1,54 @@
+{
+  "id": "brunn-minkowski-teoremi",
+  "type": "E5_Event",
+  "title": "Brunn-Minkowski teoremi",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "mantik",
+  "core_sentence": "Matematikte bazı teoremler yalnızca bir eşitsizlik olmaktan çok daha fazlasını ifade eder.",
+  "detail_sentences": [
+    "Matematikte bazı teoremler yalnızca bir eşitsizlik olmaktan çok daha fazlasını ifade eder.",
+    "Brunn–Minkowski teoremi, konveks geometri ve analiz arasındaki güçlü bağlardan biridir.",
+    "Bu teorem, kümelerin Minkowski toplamı üzerinden hacimlerin nasıl davrandığını açıklar.",
+    "Minkowski toplamı şu şekilde tanımlanır: A+B={a+b∣a∈A,b∈B}.",
+    "Yani A kümesindeki her noktayla B kümesindeki her noktayı toplar, ortaya çıkan tüm noktaları yeni bir küme olarak kabul ederiz.",
+    "A,B⊆Rn ölçülebilir (özellikle konveks) kümeler olsun.",
+    "O zaman Brunn–Minkowski teoremi şunu söyler: ∣A+B∣ n1 ​≥ ∣A∣ n1+∣B∣n1​ Burada ∣⋅∣, n-boyutlu Lebesgue ölçüsüdür (yani hacim).",
+    "Başka bir ifadeyle: Minkowski toplamının hacminin n-inci kökü, kümelerin hacimlerinin n-inci köklerinin toplamından küçük olamaz.",
+    "Bu eşitsizlik bize şunu anlatır: İki şekli birleştirdiğinizde, ortaya çıkan yeni şekil hacim bakımından tahmin ettiğinizden “daha büyük” olur.",
+    "Özellikle konveks kümelerde bu büyüme çok düzenlidir.",
+    "Diyelim ki A bir alanı ∣A∣=1 olan kare, B ise alanı ∣B∣=4 olan başka bir kare olsun.",
+    "Yani iki karenin Minkowski toplamı en az 9 alanına sahip olur.",
+    "Brunn–Minkowski teoremi, basit bir eşitsizlik gibi görünse de, modern matematikte temel bir araçtır.",
+    "İzoperimetrik eşitsizlik, kütle taşıma teorisi ve bilgi teorisindeki bazı sonuçlar bu güçlü ilkenin doğrudan veya dolaylı ürünleridir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Brunn-Minkowski_teoremi?oldid=36154565",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T21:10:24Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Brunn-Minkowski teoremi](https://tr.wikipedia.org/wiki/Brunn-Minkowski_teoremi?oldid=36154565) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Brunn-Minkowski teoremi",
+    "oldid": 36154565,
+    "revision_timestamp": "2025-10-09T20:40:24Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Brunn-Minkowski_teoremi?oldid=36154565",
+    "redirected_from": "Brunn-Minkowski teoremi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Brunn-Minkowski teoremi",
+        "oldid": 36154565,
+        "permalink": "https://tr.wikipedia.org/wiki/Brunn-Minkowski_teoremi?oldid=36154565"
+      }
+    ],
+    "record_id": "brunn-minkowski-teoremi"
+  }
+}

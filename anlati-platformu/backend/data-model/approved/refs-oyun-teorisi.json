@@ -1,0 +1,50 @@
+{
+  "record_id": "oyun-teorisi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "matematiksel-sosyoloji",
+      "title": "Matematiksel sosyoloji",
+      "score": 0.99,
+      "reason": "Ortak kavram: davranış"
+    },
+    {
+      "id": "siyaset-bilimi",
+      "title": "Siyaset bilimi",
+      "score": 0.99,
+      "reason": "Ortak kavram: siyasi"
+    },
+    {
+      "id": "ekonomi-bilim-dali",
+      "title": "Ekonomi (bilim dalı)",
+      "score": 0.99,
+      "reason": "Ortak kavram: temel"
+    },
+    {
+      "id": "kalkinma-teorisi",
+      "title": "Kalkınma teorisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: temel"
+    },
+    {
+      "id": "bilim-tarihi",
+      "title": "Bilim tarihi",
+      "score": 0.99,
+      "reason": "Ortak kavram: sosyal"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "bilim-evrim-1859",
+      "title": "Evrim Kuramı: Darwin ve doğal seçilim",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "islam-tarihi",
+      "title": "İslam tarihi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

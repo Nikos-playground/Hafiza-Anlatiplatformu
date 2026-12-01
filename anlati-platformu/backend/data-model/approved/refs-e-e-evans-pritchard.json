@@ -1,0 +1,50 @@
+{
+  "record_id": "e-e-evans-pritchard",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "londra-ekonomi-okulu",
+      "title": "Londra Ekonomi Okulu",
+      "score": 0.99,
+      "reason": "Ortak kavram: dan"
+    },
+    {
+      "id": "nermin-erdentug",
+      "title": "Nermin Erdentuğ",
+      "score": 0.99,
+      "reason": "Ortak kavram: yaptığı"
+    },
+    {
+      "id": "yapay-zeka",
+      "title": "Yapay zekâ",
+      "score": 0.99,
+      "reason": "Ortak kavram: birçok"
+    },
+    {
+      "id": "derek-parfit",
+      "title": "Derek Parfit",
+      "score": 0.99,
+      "reason": "Ortak kavram: birçok"
+    },
+    {
+      "id": "kastamonu-arkeoloji-muzesi",
+      "title": "Kastamonu Arkeoloji Müzesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: dan"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "friedrich-engels",
+      "title": "Friedrich Engels",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bilim-tarihi",
+      "title": "Bilim tarihi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

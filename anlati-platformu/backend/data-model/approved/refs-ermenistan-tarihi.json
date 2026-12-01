@@ -1,0 +1,25 @@
+{
+  "record_id": "ermenistan-tarihi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "brezilya-tarihi",
+      "title": "Brezilya tarihi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "raffaello-sanzio",
+      "title": "Raffaello Sanzio",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "urdun-deki-yahudilerin-tarihi",
+      "title": "Ürdün'deki Yahudilerin tarihi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

@@ -1,0 +1,50 @@
+{
+  "record_id": "sosyologlarin-listesi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "postyapisalci-felsefe",
+      "title": "Postyapısalcı felsefe",
+      "score": 0.99,
+      "reason": "Ortak kavram: roland"
+    },
+    {
+      "id": "vladimir-solovyov-filozof",
+      "title": "Vladimir Solovyov (filozof)",
+      "score": 0.97,
+      "reason": "Ortak kavram: edebiyat"
+    },
+    {
+      "id": "cok-partili-sistem",
+      "title": "Çok partili sistem",
+      "score": 0.97,
+      "reason": "Ortak kavram: brezilya"
+    },
+    {
+      "id": "mandira-filozofu",
+      "title": "Mandıra Filozofu",
+      "score": 0.75,
+      "reason": "Ortak kavram: yaşayan"
+    },
+    {
+      "id": "sosyoloji-sosyolojisi",
+      "title": "Sosyoloji sosyolojisi",
+      "score": 0.74,
+      "reason": "Ortak kavram: sosyal"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "nobel-edebiyat-odulu",
+      "title": "Nobel Edebiyat Ödülü",
+      "score": 0.67,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "sosyoloji-tarihi",
+      "title": "Sosyoloji tarihi",
+      "score": 0.65,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

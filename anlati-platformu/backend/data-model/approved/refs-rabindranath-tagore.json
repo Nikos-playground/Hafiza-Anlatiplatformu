@@ -1,0 +1,50 @@
+{
+  "record_id": "rabindranath-tagore",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "turkiye-de-mimarlik",
+      "title": "Türkiye'de mimarlık",
+      "score": 0.67,
+      "reason": "Ortak kavram: yıllara"
+    },
+    {
+      "id": "karlomayn-ms800",
+      "title": "Şarlman'ın taç giymesi",
+      "score": 0.62,
+      "reason": "Ortak kavram: hukuk"
+    },
+    {
+      "id": "karolenj-768",
+      "title": "Şarlman'ın yükselişi",
+      "score": 0.62,
+      "reason": "Ortak kavram: hukuk"
+    },
+    {
+      "id": "apollonios-yeni-pisagorcu-filozof",
+      "title": "Apollonios (Yeni Pisagorcu filozof)",
+      "score": 0.62,
+      "reason": "Ortak kavram: denk"
+    },
+    {
+      "id": "seriat",
+      "title": "Şeriat",
+      "score": 0.6,
+      "reason": "Ortak kavram: oluşturulan"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "bilim-muzesi",
+      "title": "Bilim müzesi",
+      "score": 0.57,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "werner-heisenberg",
+      "title": "Werner Heisenberg",
+      "score": 0.53,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

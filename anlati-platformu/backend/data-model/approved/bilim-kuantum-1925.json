@@ -1,0 +1,101 @@
+{
+  "id": "bilim-kuantum-1925",
+  "type": "E5_Event",
+  "title": "Kuantum Mekaniği: Heisenberg ve Schrödinger",
+  "time_span": {
+    "begin": "1925",
+    "end": "1927"
+  },
+  "actors": [
+    "Werner Heisenberg",
+    "Erwin Schrödinger"
+  ],
+  "place": "Göttingen/Avrupa",
+  "discipline": "bilim",
+  "core_sentence": "Kuantum mekaniği, atom altı dünyayı açıklama modeli sundu.",
+  "detail_sentences": [
+    "(aşağıya doğru artarak: n=1,2,3,...) ve açısal momentum'lardaki (sağa doğru artarak: s, p, d,...) bir hidrojen atomu elektronunun dalga fonksiyonları.",
+    "Kuantum mekaniği veya kuantum fiziği , atom altı parçacıkları inceleyen temel bir fizik dalıdır.",
+    "Kuantum mekaniği, moleküllerin, atomların ve bunları meydana getiren elektron, proton, nötron, kuark ve gluon gibi parçacıkların özelliklerini açıklamaya çalışır.",
+    "Kuantum, Latince 'quantus' (ne kadar, ne büyüklükte) sözcüğünden gelir ve kuramın belirli fiziksel nicelikler için kullandığı kesikli birimlere gönderme yapar.",
+    "Quantus sözcüğünün anlamından yola çıkarak, Türkçede kuantum kelimesinin yanı sıra nicem sözcüğü de kullanılmıştır.",
+    "Klasik mekanik, her ne kadar başarılı olsa da, 1800'lü yılların sonlarına doğru kara cisim ışıması, tayf çizgileri ve fotoelektrik etki gibi birtakım olayları açıklamada yetersiz kalmıştır.",
+    "Klasik fizik, evreni bir \"süreklilik\" olarak modellemekteydi. Max Planck bazı deneysel gözlemleri açıklayabilmek adına, 1900'de enerjinin; 5 yıl sonra da Albert Einstein ışığın paketçiklerden oluştuğunu, yani hem ışığın hem de enerjinin süreksizlik gösterdiğini buldu.",
+    "Geçici bir çözüm Niels Bohr’dan gelmiştir: \"Elektronlar belli kuantizasyon kurallarınca, belli yörüngelerde hareket ederler, enerjileri belli bir değere ulaşmadıkça ışıma yapamazlar; bu sayede sistem dengede durabilir.\" Bu geçici çözüm Hidrojen gibi küçük elementlerde işe yaramakta; fakat daha büyük kütleli elementlerde işe yaramamaktadır. Bohr Atom Modeli'nin deneylerle uyumlu hale gelmesi için modelde birçok düzenleme yapılmıştır.",
+    "Ancak Bohr'un atom modeli 1920'lere gelindiğinde artık iş görmemekte, deneylerde gözlenen tayf çizgilerinin yoğunluğunu yanlış vermekte, çok elektronlu atomlarda salınım ve emilim dalga boylarını tahmin etmede başarısız olmakta, atomik sistemlerin zamana bağlı hareket denklemini verememekte ve birkaç konuda daha deneysel gerçeklere uymamaktaydı.",
+    "Kuantum mekaniğinin önemli geliştiricilerinden biri de, Fransız fizikçi De Broglie'dir. Louis de Broglie; birçok elçi, bakan ve Dük yetiştirmiş, aristokrat bir Fransız ailesinin çocuğuydu.",
+    "Enteresan bir şekilde, 1925-1926 yılları arasında Werner Heisenberg, Max Born, Wolfgang Pauli ve Pascual Jordan, Matris Mekaniği ile kuantum mekaniğinin formal tanımını yaptılar.",
+    "1926 yılında Erwin Schrödinger bir dizi denklemle dalga mekaniğini yeniden canlandırdı.",
+    "Sonunda kendi dalga mekaniğinden Heisenberg'in matris mekaniğini de türetip iki formalizmin matematiksel olarak denk olduğunu da gösterdi (son makalelerinden birinde Schrödinger, rölativistik bir dalga denklemi de sunar).",
+    "1950'li ve 60'lı yıllar ise Kuantum renk dinamiğinin gelişimine tanık olmuştur.",
+    "1900: Max Planck, kara cisim ışımasını kuantumlanmış enerji yayımı ile açıkladı, kuantum kuramı böylece doğmuş oldu.",
+    "1924: Satyendra Nath Bose-Albert Einstein, kuantum parçacıklarını saymak için, Bose-Einstein istatistiği diye adlandırılan yeni bir yöntem buldular.",
+    "Klasik mekanik çok başarılı olmasına karşın, 1800'lü yılların sonlarına doğru, siyah cisim ışıması, tayf çizgileri, fotoelelektrik etki gibi birtakım olayları açıklamada yetersiz kalmıştır.",
+    "Olguları büyük bir doğrulukla açıklaması, yeni olgulara ışık tutması bir teoriden beklenen özelliklerdir ve kuantum mekaniği bu işi gerçekten oldukça iyi başarmıştır.",
+    "Kuantum Kimyası: Atom ve moleküllerin kuantum mekaniği (Fizik'te genelde Atom ve Molekül Fiziği ismi tercih edilir)",
+    "Kuantum mekaniğinin temelleri Heisenberg belirsizlik ilkesinin formüle edildiği 1927 yılından bu zamana dek hiçbir değişikliğe uğramamıştır.",
+    "Rosen'in 1935 yılında \"Doğanın Kuantum Mekaniksel Tasviri Tamamlanmış Kabul Edilebilir mi?\" başlığıyla yayınladıkları ve yazarlarının adlarının baş harfleriyle \"EPR Paradoksu\" olarak adlandırılan makalesiyle başlamış olup, hâlen de önemini korumaktadır.",
+    "Napolitano, Modern Kuantum Mekaniği, Palme Yayıncılık 2012 (ISBN 9780805382914).",
+    "Karl Werner Heisenberg (5 Aralık 1901, Würzburg - 1 Şubat 1976, Münih), Alman teorik fizikçidir.",
+    "Atom yapısı bilgisine katkılarından dolayı 1932 yılında Nobel Fizik Ödülü'ne layık görüldü.",
+    "1941 yılında atom bombası yapımında Almanya'ya destek olması için Bohr'u ikna etmeye çalıştı, ancak ahlaki nedenler yüzünden Bohr teklifi reddetti.",
+    "Heisenberg (1925'te) ve Erwin Schrödinger (1926'da) çok yakın zamanlarda birbirlerinden bağımsız olarak atomun kuantum (dalga) mekaniğini farklı olarak, fakat matematik yönünden eşit şekilde formüllendirdiler.",
+    "1941 senesinde şimdiki Max Planck Enstitüsü'nün müdürü olan Heisenberg, 1952 senesinde Alman hükümeti adına CERN'ün kuruluş sözleşmesini imzaladı.",
+    "1958'de, atomun içindeki temel parçacıkların yapısını izah eden, birleşik alan teorisinin formülünü ortaya koydu.",
+    "Schrödinger, kuantum mekaniğinin kurucularından biri olarak kabul edilir.",
+    "Atom teorisinin yeni, üretken işlevlerinin keşfedilmesine yaptığı katkılar için 1933'te Paul Dirac ile birlikte Nobel Fizik Ödülü'ne layık görüldü.",
+    "Yukarıda ele alınan kuantum mekaniği, öklidyen bir uzayda çalışılmış kuantum mekaniğidir, diğer bir deyişle göreceli değildir.",
+    "Einstein'ın özel görelilik kuramına uyan bir kuantum mekaniği türetmek mümkündür.",
+    "Kuantum mekaniği tarihi gelişimi boyunca birçok sınavdan alnının akıyla çıkmayı başarmıştır.",
+    "Kuantum mekaniği her ne kadar çok küçüklerin dünyasını modelleyen bir kuram olsa da uygulama alanları gerek dolaysız gerek dolaylı yollarla çok geniştir.",
+    "Kuantum mekaniği biyoloji, malzeme bilimi, elektronik gibi birçok alanın günümüzdeki anlamına kavuşmasını sağlamıştır.",
+    "Laser, maser, yarı iletkenler gibi günümüzün olmazsa olmazlarının icatları, kuantum mekaniği sayesinde mümkün olmuştur.",
+    "İstatistiki bir dağılımı temsil eden olasılık genliğinin altta yatan “fiziksel gerçeklik” ile bağlantısını sorgularsak ve bunu genel bir çerçeveye oturtmak istersek, o zaman, kuantum mekaniği felsefesi yapmış oluruz.",
+    "Kuantum mekaniği doğduğu andan itibaren temel ilkelerin anlaşılması bakımından büyük tartışmalara yol açmıştır.",
+    "Bu bakımdan kuantum mekaniği deneylerle büyük bir uyum gösterdiği için doğru kabul edilir.",
+    "Fiziksel gerçeklik ölçütünün kuantum mekaniği çerçevesinde nasıl kullanıldığı makalede şu örnekle açıklanmıştır.",
+    "Klasik mekanik, kuantum mekaniği ve kuantum mekaniğinin matematiği",
+    "Bunun yanı sıra kuantum mekaniği yapısı gereği belirsizlikler barındırır.",
+    "Katı Hal Kimyası (Fiziği): Katı halin kuantum mekaniği",
+    "Sıvı Hal Kimyası (Fiziği): Sıvı halin kuantum mekaniği",
+    "Kuantum mekaniği bugüne kadar girdiği tüm sınavlardan başarıyla çıkmıştır.",
+    "Kuantum mekaniği net ve sağlam matematik temeller üzerine kurulmuştur.",
+    "Nicem mekaniği veya dalga mekaniği adlarıyla da anılır.",
+    "Tarih eğitimi gördükten sonra fiziğe geçmiş ve 1923'te verdiği doktora tezinde, ışığın hem dalga hem de parçacık karakteri olmasından esinlenerek, aslında bütün madde çeşitlerinin aynı özelliği gösterebileceğini önermiştir.",
+    "T=\\frac{p^2}{2m} şeklinde tanımlanırken kuantum fiziğinde kinetik enerji operatörü yine aynı ifadeyle yazılır.",
+    "Kuantum fikrine ve özel göreliliğe biraz aşina olan biri bile çözüme kolayca ulaşır."
+  ],
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Kuantum_mekani%C4%9Fi?oldid=38299392",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-23T18:51:48Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Kuantum mekaniği](https://tr.wikipedia.org/wiki/Kuantum_mekani%C4%9Fi?oldid=38299392), [Vikipedi - Werner Heisenberg](https://tr.wikipedia.org/wiki/Werner_Heisenberg?oldid=37734533) ve [Vikipedi - Erwin Schrödinger](https://tr.wikipedia.org/wiki/Erwin_Schr%C3%B6dinger?oldid=38629654) sayfalarından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Kuantum mekaniği",
+    "oldid": 38299392,
+    "revision_timestamp": "2026-11-23T18:51:48Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Kuantum_mekani%C4%9Fi?oldid=38299392",
+    "redirected_from": "Kuantum mekaniği",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Kuantum mekaniği",
+        "oldid": 38299392,
+        "permalink": "https://tr.wikipedia.org/wiki/Kuantum_mekani%C4%9Fi?oldid=38299392"
+      },
+      {
+        "article": "Werner Heisenberg",
+        "oldid": 37734533,
+        "permalink": "https://tr.wikipedia.org/wiki/Werner_Heisenberg?oldid=37734533"
+      },
+      {
+        "article": "Erwin Schrödinger",
+        "oldid": 38629654,
+        "permalink": "https://tr.wikipedia.org/wiki/Erwin_Schr%C3%B6dinger?oldid=38629654"
+      }
+    ]
+  }
+}

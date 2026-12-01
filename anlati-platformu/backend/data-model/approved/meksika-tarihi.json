@@ -1,0 +1,53 @@
+{
+  "id": "meksika-tarihi",
+  "type": "E5_Event",
+  "title": "Meksika tarihi",
+  "time_span": {
+    "begin": "1519",
+    "end": "1920"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "tarih",
+  "core_sentence": "Meksika'nın tarihi, Kuzey Amerika'nın güney kısmında bulunan bir ülke olan Meksika'nın, üç bin yıl olarak bilinen sürecini kapsamaktadır.",
+  "detail_sentences": [
+    "Meksika'nın tarihi, Kuzey Amerika'nın güney kısmında bulunan bir ülke olan Meksika'nın, üç bin yıl olarak bilinen sürecini kapsamaktadır.",
+    "İlk olarak 13,000 yıl önce uygarlıklar tarafından bulunulmuştur.",
+    "Bölge, 16. yüzyılda İspanyollar tarafından işgal edilmeden önce, Meksika Kızılderilileri ve Aztekler olarak anılan yerli uygarlıklar bulunmaktaydı.",
+    "1519 yılında, Meksika'nın en köklü yerli medeniyetleri, İspanyollar ile kaynaşmaya başlamış, Avrupa Kültürü'nü benimsemeye doğru yol almışlardır.",
+    "Ülke, dünyanın en fazla İspanyolca konuşulan bölgesi olsa da, Amerika yerli dilleri konuşulması bakımından da Kuzey Amerika'nın büyük bir kısmına ev sahipliği yapmaktadır.",
+    "Üç asır boyunca İspanyol İmparatorluğu'nun parçası olan ülke, İspanyolca dilinin yanında Katolizm ve Batı kültüründen de etkilenmiştir.",
+    "Uzun süren bir mücadeleden sonra Meksika, 1810 yılında İspanya'dan bağımsızlığını ilan etti.",
+    "1846 yılında, Meksika-Amerika Savaşı'nın patlak vermesiyle, iki yıl süren savaşta Meksika, kendi topraklarının neredeyse yarısını ABD'ye bırakmıştır.",
+    "Daha sonra 19. yüzyılda Fransa, Meksika'yı istila etti (1861) ve I.",
+    "Maximilian'ı tahta geçirerek İkinci Meksika İmparatorluğu'nu kurdu.",
+    "Ancak bu rejim 1867 yılına kadar sürdü.",
+    "Bir yarım yüzyıl süren ekonomik durgunluk ve siyasi kaosun ardından 1884 yılında başa geçen Porfirio Díaz devletin gücünü düzenledi ve toplum ile ekonominin modernizasyonunu sağladı.",
+    "Ancak Meksika devrimi ile başlayan süreç (1910–1920), Porfirio Díaz'ın tahttan indirilmesi ve Meksika'nın Dolaşım ordularının ülkenin nüfusunun onda birini öldürmesiyle son buldu."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Meksika_tarihi?oldid=32953509",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:51:57Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Meksika tarihi](https://tr.wikipedia.org/wiki/Meksika_tarihi?oldid=32953509) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Meksika tarihi",
+    "oldid": 32953509,
+    "revision_timestamp": "2024-05-30T21:19:05Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Meksika_tarihi?oldid=32953509",
+    "redirected_from": "Meksika tarihi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Meksika tarihi",
+        "oldid": 32953509,
+        "permalink": "https://tr.wikipedia.org/wiki/Meksika_tarihi?oldid=32953509"
+      }
+    ],
+    "record_id": "meksika-tarihi"
+  }
+}

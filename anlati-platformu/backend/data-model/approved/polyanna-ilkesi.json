@@ -1,0 +1,55 @@
+{
+  "id": "polyanna-ilkesi",
+  "type": "E5_Event",
+  "title": "Polyanna ilkesi",
+  "time_span": {
+    "begin": "1913",
+    "end": "1978"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "edebiyat",
+  "core_sentence": "Polyanna ilkesi (Polyannacılık veya olumluluk önyargısı olarak da adlandırılır.), insanların hoş öğeleri hoş olmayanlardan daha doğru hatırlama eğilimidir.",
+  "detail_sentences": [
+    "Polyanna ilkesi (Polyannacılık veya olumluluk önyargısı olarak da adlandırılır.), insanların hoş öğeleri hoş olmayanlardan daha doğru hatırlama eğilimidir.",
+    "Araştırmalar, bilinçaltı düzeyde, zihnin iyimser olana odaklanma eğiliminde olduğunu, bilinç düzeyinde ise olumsuza odaklanma eğiliminde olduğunu gösteriyor.",
+    "Bu bilinçaltı önyargısı, Forer etkisine benzer.",
+    "Porter'ın 1913 tarihli Pollyanna romanından türetilmiş ve her durumda mutlu olacak bir şeyler bulmaya çalışan \"mutluluk oyunu\" oynayan bir kızı anlatıyor.",
+    "Roman, en ünlüsü 1920 ve 1960'ta olmak üzere birçok kez filme uyarlanmıştır.",
+    "1969'da Boucher ve Osgood tarafından ruh bilimsel kaynakta \"Polyanna\" adının erken kullanımı, Polyanna varsayımını iletişimde olumsuz kelimelerden daha sık ve farklı bir şekilde olumlu sözcükler kullanma eğilimi olarak tanımladı.",
+    "Bu eğilimin deneysel kanıtı, büyük metin yapısının hesaplamalı çözümlemeleri ile sağlanmıştır.",
+    "Polyanna ilkesi, 1978'de Margaret Matlin ve David Stang tarafından Polyanna kök örneği kullanılarak, insanların geçmişi düşünürken sahip oldukları olumlu önyargıyı betimleyen ruh bilimsel bir ilke olarak tanımlandı.",
+    "Polyanna ilkesine göre beyin, hoş olan ve hoşa giden bilgileri, hoş olmayan bilgilere kıyasla daha kesin ve kesin bir şekilde işler.",
+    "Aslında geçmiş deneyimleri gerçekte meydana geldiklerinden daha pembe hatırlama eğilimindeyiz.",
+    "İnsanların kendilerini olumlu uyaranlara maruz bıraktıklarını ve olumsuz uyaranlardan kaçındıklarını, neyin hoş ve güvenli olandan daha rahatsız edici veya tehdit edici olduğunu fark etmelerinin daha uzun sürdüğünü ve olumlu uyaranlarla gerçekte olduğundan daha sık karşılaştıklarını bildirdiler.",
+    "Matlin ve Stang ayrıca seçici hatırlamanın, hatırlama ertelendiğinde daha olası bir olay olduğunu belirlediler: Gecikme ne kadar uzun olursa, daha seçici hatırlama meydana geldi.",
+    "Polyana ilkesi çevrimiçi sosyal ağlarda da gözlemlendi.",
+    "Örneğin, Twitter kullanıcıları tercihen daha fazla paylaşımda bulunur ve olumlu bilgilerden duygusal olarak daha sık etkilenir.",
+    "Bununla birlikte, Polyanna ilkesi, daha depresif gerçekçiliğe veya olumsuz bir önyargıya sahip olma eğiliminde olan bunalım veya kaygıdan muzdarip bireyler için her zaman geçerli değildir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Polyanna_ilkesi?oldid=33989708",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:07:42Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Polyanna ilkesi](https://tr.wikipedia.org/wiki/Polyanna_ilkesi?oldid=33989708) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Polyanna ilkesi",
+    "oldid": 33989708,
+    "revision_timestamp": "2024-10-12T05:12:44Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Polyanna_ilkesi?oldid=33989708",
+    "redirected_from": "Polyanna ilkesi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Polyanna ilkesi",
+        "oldid": 33989708,
+        "permalink": "https://tr.wikipedia.org/wiki/Polyanna_ilkesi?oldid=33989708"
+      }
+    ],
+    "record_id": "polyanna-ilkesi"
+  }
+}

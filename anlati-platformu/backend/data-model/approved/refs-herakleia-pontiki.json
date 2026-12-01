@@ -1,0 +1,50 @@
+{
+  "record_id": "herakleia-pontiki",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "apollonios-yeni-pisagorcu-filozof",
+      "title": "Apollonios (Yeni Pisagorcu filozof)",
+      "score": 0.99,
+      "reason": "Ortak kavram: yazmıştır"
+    },
+    {
+      "id": "roma-imparatoru",
+      "title": "Roma imparatoru",
+      "score": 0.99,
+      "reason": "Ortak kavram: mparatorluğu"
+    },
+    {
+      "id": "dunya",
+      "title": "Dünya",
+      "score": 0.99,
+      "reason": "Ortak kavram: bilinen"
+    },
+    {
+      "id": "islam-fetih-636",
+      "title": "Yermük Savaşı",
+      "score": 0.99,
+      "reason": "Ortak kavram: mparatorluğu"
+    },
+    {
+      "id": "turkiye-tarihi",
+      "title": "Türkiye tarihi",
+      "score": 0.99,
+      "reason": "Ortak kavram: mparatorluğu"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "emeviler",
+      "title": "Emevîler",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bursa-arkeoloji-muzesi",
+      "title": "Bursa Arkeoloji Müzesi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

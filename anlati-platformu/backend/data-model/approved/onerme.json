@@ -1,0 +1,59 @@
+{
+  "id": "onerme",
+  "type": "E5_Event",
+  "title": "Önerme",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "Türkiye",
+  "discipline": "mantik",
+  "core_sentence": "Mantıkta, doğrulanabilir ya da yanlışlanabilir olmak zorunda olan ifadelere önerme denir.",
+  "detail_sentences": [
+    "Mantıkta, doğrulanabilir ya da yanlışlanabilir olmak zorunda olan ifadelere önerme denir.",
+    "Kesin olan cümleler yanlış veya doğru da olsa önermedir; yani cümlenin yanlış veya doğru olduğunun bilinmesi gerekmez, doğrulanabilir olduğunun bilinmesi yeterlidir.",
+    "Soru tümceleri önerme olamaz çünkü bir soru doğruluk ifade etmez.",
+    "Mantığın önermelerle ilgilenen dalı önermeler mantığıdır ve matematiğin konusudur.",
+    "Türkiye'nin başkenti Ankara'dır. (Doğru bir önerme) 7 = 8 (Yanlış bir önerme).",
+    "İstanbul Amerika'nın başkenti midir?(önerme değildir) 78=79 (bu önerme yanlış bir önermedir) 3<5 (bu önerme doğru bir önermedir) Saat kaç? (Önerme değildir) x + 3 = 7 (Önermedir) Tanımdan anlaşılacağı gibi, aynı önerme olmaları için ifadelerin aynı şekilde dile getirilmesi gerekmez.",
+    "Aşağıdaki önermelerin hepsi aynı önermedir ve değerleri aynıdır (hepsi doğrudur).",
+    "2x2=4 2'yi 2 ile çarpınca sonuç 4 çıkar.",
+    "Doğruluk değeri bilinmese de kesin hüküm bildirip, doğru veya yanlış olan cümleler önermedir.",
+    "Örnek 1: \"her çift sayı iki asal sayının toplamıdır\" cümlesi Goldbach Sanısı adıyla bilinen, doğruluğu ya da yanlışlığı ispatlanamamış bir önermedir.",
+    "Örnek 2: \"Uganda'nın başkenti Wagadugu'dur\" cümlesi, okuyan kişi doğruluğunu ya da yanlışlığını bilmese de önermedir.",
+    "Örnek 3: \"Ahmet okula gitti\" cümlesindeki Ahmet kimdir, okul nerededir, gitti mi gitmedi mi bilinmese de bu cümle de önermedir.",
+    "Cümle göreceli olsa da olmasa da, kesin hüküm bildirip, doğru veya yanlışsa önermedir.",
+    "Zaten göreceli konusu içinden çıkılması zor bir konudur.",
+    "Eğer göreceli cümleler önerme olarak kabul edilmezse, literatürdeki pek çok kabul görmüş önerme bile önerme olma özelliğini kaybedecektir.",
+    "Örnek 1: \"Güneş sıcaktır\", \"kar beyazdır\", Örnek 2: \"KKTC'nin başkenti Lefkoşa'dır\" cümlesi de görecelidir.",
+    "Çünkü KKTC çoğu ülke tarafından tanınmaz ve çoğu ülke vatandaşına göre başkenti de yoktur.",
+    "Yani bu cümle Türkiye dışındaki dünyada genel olarak yanlış kabul edilirken, Türkiye'de doğru kabul edilir.",
+    "Ama bu durum bu cümlenin önerme olmasını değiştirmez."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/%C3%96nerme?oldid=38346667",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:14:52Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Önerme](https://tr.wikipedia.org/wiki/%C3%96nerme?oldid=38346667) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Önerme",
+    "oldid": 38346667,
+    "revision_timestamp": "2026-10-28T11:36:20Z",
+    "permalink": "https://tr.wikipedia.org/wiki/%C3%96nerme?oldid=38346667",
+    "redirected_from": "Önerme",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Önerme",
+        "oldid": 38346667,
+        "permalink": "https://tr.wikipedia.org/wiki/%C3%96nerme?oldid=38346667"
+      }
+    ],
+    "record_id": "onerme"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "record_id": "prima-materia",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "barok-muzik",
+      "title": "Barok müzik",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "baruch-spinoza",
+      "title": "Baruch Spinoza",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "cambridge-platonculari",
+      "title": "Cambridge Platoncuları",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "etika-kitap",
+      "title": "Etika (kitap)",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "francisco-suarez",
+      "title": "Francisco Suárez",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "nicholas-malebranche",
+      "title": "Nicholas Malebranche",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "olasilik",
+      "title": "Olasılık",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

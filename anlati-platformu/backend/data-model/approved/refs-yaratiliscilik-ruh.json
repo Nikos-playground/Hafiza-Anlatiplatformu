@@ -1,0 +1,43 @@
+{
+  "record_id": "yaratiliscilik-ruh",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "ataerkillik",
+      "title": "Ataerkillik",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "genesis-felsefesi",
+      "title": "Genesis Felsefesi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "george-herbert-mead",
+      "title": "George Herbert Mead",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "insanin-evrimi",
+      "title": "İnsanın evrimi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "katil-maymun-teorisi",
+      "title": "Katil maymun teorisi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "toplumsal-sinif",
+      "title": "Toplumsal sınıf",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

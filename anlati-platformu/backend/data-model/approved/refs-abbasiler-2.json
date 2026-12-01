@@ -1,0 +1,50 @@
+{
+  "record_id": "abbasiler-2",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "hilafet",
+      "title": "Hilâfet",
+      "score": 0.99,
+      "reason": "Ortak kavram: döneminde"
+    },
+    {
+      "id": "islam-in-altin-cagi",
+      "title": "İslam'ın Altın Çağı",
+      "score": 0.99,
+      "reason": "Ortak kavram: ran"
+    },
+    {
+      "id": "farabi",
+      "title": "Fârâbî",
+      "score": 0.99,
+      "reason": "Ortak kavram: iyi"
+    },
+    {
+      "id": "abbasiler",
+      "title": "Abbâsîler",
+      "score": 0.99,
+      "reason": "Ortak kavram: bağdat"
+    },
+    {
+      "id": "kur-an",
+      "title": "Kur'an",
+      "score": 0.96,
+      "reason": "Ortak kavram: yapılan"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "berlin-duvari-nin-yikilisi",
+      "title": "Berlin Duvarı'nın Yıkılışı",
+      "score": 0.89,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "gaziantep-arkeoloji-muzesi",
+      "title": "Gaziantep Arkeoloji Müzesi",
+      "score": 0.87,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

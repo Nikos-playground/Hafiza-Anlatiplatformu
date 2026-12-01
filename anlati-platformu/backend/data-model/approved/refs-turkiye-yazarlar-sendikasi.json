@@ -1,0 +1,43 @@
+{
+  "record_id": "turkiye-yazarlar-sendikasi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "istanbul-universitesi-edebiyat-fakultesi",
+      "title": "İstanbul Üniversitesi Edebiyat Fakültesi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "radyo",
+      "title": "Radyo",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "salihli-siir-ikindileri",
+      "title": "Salihli Şiir İkindileri",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "sinirli-sorumlu-yazar-ve-cevirmenler-yayin-uretim-kooperatifi",
+      "title": "Sınırlı Sorumlu Yazar ve Çevirmenler Yayın Üretim Kooperatifi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "turkiye-de-medya",
+      "title": "Türkiye'de medya",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "yenibutuncu-siir",
+      "title": "Yenibütüncü Şiir",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

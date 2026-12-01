@@ -1,0 +1,94 @@
+{
+  "id": "parthenon-mo447",
+  "type": "E5_Event",
+  "title": "Parthenon'un inşası",
+  "time_span": {
+    "begin": "MÖ 447",
+    "end": "MÖ 432"
+  },
+  "actors": [
+    "Perikles",
+    "Phidias"
+  ],
+  "place": "Atina",
+  "discipline": "edebiyat",
+  "core_sentence": "Parthenon, Atina'nın altın çağının sanatsal simgesidir.",
+  "detail_sentences": [
+    "Partenon (Antik Yunanca: Παρθενών; Modern Yunanca: Παρθενώνας), Athena'nın tapınağıdır, MÖ 5.",
+    "Antik Yunanistan'dan günümüze kalan yapılar arasında en iyi bilinenidir ve Antik Yunan mimarisinin en büyük eseri olarak kabul edilir.",
+    "Tamamen mermerden inşa edilen tapınağın mimarları İktinos ve Kallikrates'tir.",
+    "Dış cephesinde kullanılan heykeltıraşlığın, Yunan sanatının en yüksek noktası olduğu düşünülür.",
+    "Dünyanın en büyük kültürel abidelerinden biri olarak Partenon, Antik Yunan'ın ve Atina demokrasisinin de sembolüdür.",
+    "Partenon isminin Athena Parthenos'un kült heykelinden geldiği sanılmaktadır.",
+    "Bu heykel Fidias tarafından fildişi ve altın kullanılarak yapılmıştır, Athena'nın sıfatı Partenos (παρθένος, bakire) tanrıçanın bekaretini simgelemektedir.",
+    "cepheden bakıldığında, genişliğinin yüksekliğine oranı, neredeyse tam olarak altın oran'a eşittir.",
+    "Kutsal iç mekânda (naos) çatıyı destekleyen U biçiminde iki katlı sütun sıraları, Dor üslubundaki dış sütun sıralarından farklı olarak İon Düzeni'ndedir.",
+    "Yapıdaki İon özelliklerinden biri de naos dış duvarının üst kısmı boyunca uzanan figürlü bir frize sahip olmasıdır.",
+    "Modern araştırmalar ve Vitruvius gibi Antik Çağ yazarlarının aktarımları, Parthenon'u inşa eden mimarların tapınağı ideal oranlar sistemine göre tasarladıklarını ve yapının görünümünde ortaya çıkan optik yanılmalara çözümler getirdiklerini ortaya koymuştur.",
+    "Dış sütun sıralarının birbirine oranı 4/9, aritmetik ifade ile x=2y+1'dir.",
+    "Bu oran, aynı zamanda kutsal mekânı sınırlayan (naos) duvarlarının ve tapınağın yükseldiği üst tabanın (stylobatın) kenar ölçülerinin sayısal değerine (1/2.25) ve saçaklık dahil olmak üzere tapınağın yüksekliğinin genişliğine oranına ve sütun çaplarının sütunlar arasındaki mesafeye oranına eşittir.",
+    "Yapının her yerinde dikkatlice uygulanmış bu oranlar sistemi, dönem heykeltıraşları gibi Parthenon'un mimarlarının da ideal görünüme uyumlu sayısal oranlara bağlı kalınarak ulaşılacağına inandıklarını açıkça göstermektedir.",
+    "Perikles (Grekçe: Περικλῆς; y. MÖ 495 – 429), Atina'nın Altın Çağı sırasında yaşamış Yunan politikacı ve generaldir.",
+    "Antik Atina siyasetinde, özellikle Grek-Pers Savaşları ve Peloponez Savaşı arasında, öne çıkmış ve etkili olmuştur.",
+    "Dönemin tarihçisi Thukydides tarafından \"Atina'nın ilk vatandaşı\" olarak nitelendirilmiştir.",
+    "Perikles, Delos Birliği'ni bir Atina imparatorluğuna dönüştürmüş ve Peloponez Savaşı'nın ilk iki yılında vatandaşlarına liderlik etmiştir.",
+    "Yaklaşık olarak MÖ 461'den 429'a kadar Atina'ya Arkhon (yönetici) olarak liderlik ettiği dönem, bazen \"Perikles Çağı\" olarak adlandırılmaktadır; ancak bu terim, Pers Savaşları kadar erken veya sonraki yüzyıla kadar uzanan zamanları da kapsayabilir.",
+    "Perikles, sanat ve edebiyatı ciddi oranda teşvik etti ve Atina, esasen onun çabaları sayesinde Antik Yunanistan'ın eğitim ve kültür merkezi olarak ün kazandı.",
+    "Akropolis'teki hayatta kalan yapıların çoğunu, özellikle Parthenon'u içeren iddialı bir projeyi başlattı.",
+    "Bu proje, şehri oldukça güzelleştirdi, korudu, Atina'nın ihtişamını sergiledi ve halkına iş sağladı.",
+    "Bununla birlikte, Perikles Atina demokrasisini o ölçüde geliştirdi ki, eleştirmenler onu popülist olarak adlandırdı.",
+    "Perikles, annesi aracılığıyla güçlü ve tarihsel olarak etkili olan Alkmaionid ailesinden gelmektedir.",
+    "O ve aile üyelerinden bazılarının, MÖ 429'da Atina Vebası'na yenik düşmesiyle, Sparta ile süregelen çatışmada şehir devleti zayıflamıştır.",
+    "Fidias (Yunanca: Φειδίας; MÖ 490 - MÖ 430) Antik Yunanistan´da dünyaca ünlü bir heykeltıraştır.",
+    "Atina Akropolü'nde bulunan tanrıça Atena tapınağını ve Partenon'daki Zeus Heykeli'nin kaidesini yapmıştır.",
+    "Perikles tarafından desteklenen heykeltıraşın yaptığı işlere karşılık Delos Antlaşması'ndan alınan paralar kullanılmıştır.",
+    "PlutarKhos, Fidias'ın Yunan devlet adamı Perikles ile olan dostluğunu tartışır ve Perikles'in düşmanlarının Partenon'un Athena heykeli için altın çalmakla ve heykelin kalkanında kendisini ve Perikles'i saygısızca tasvir etmekle suçlanan Fidias aracılığıyla ona saldırmaya çalıştıklarını kaydeder.",
+    "Bu anlatımın tarihsel değeri ve 'Perikles çemberi'ne yönelik suçlamalarla ilgili efsane tartışmalıdır ancak Aristofanes o sıralarda Fidias ile ilgili bir olaydan bahseder.",
+    "Daha sonra Venediklilerin eline geçen Parthenon'a eklenen minare yıkılıp yerine (bugün var olmayan) çan kulesi yapılmış ve Partenon, Katolik kilisesine çevrilmiştir.",
+    "Parthenon 2004 - The Campaign to Return the Parthenon Marbles to Athens",
+    "Bakire Meryem'e adanan bir kiliseye çevrilmiştir. Osmanlı Devleti'nin fethinden sonra 1456 yılında ise cami olarak kullanılmaya başlanmış ve yanına bir minare eklenmiştir.",
+    "1687 Akropolis Kuşatması'nda Türkler burayı cephanelik olarak kullanırken, bina Venedik tarafından bombardımana tutulmuştur.",
+    "Hellenic Ministry of Culture — The Acropolis of Athens: The Parthenon (Resmî site)",
+    "Metropolitan Government of Nashville and Davidson County — The Parthenon",
+    "Partenon, Perslerin MÖ 480'de eski Athena tapınağını yok etmesinden sonra yapılmıştır.",
+    "Yunan isyanı sırasında Yunanlar tarafından savunma amaçlı olarak da kullanılmıştır.",
+    "Tapınağın kısa tarafında 8, uzun tarafında 17 sütun bulunur.",
+    "Birçok Yunan tapınağı gibi Partenon da hazine olarak kullanılmıştır.",
+    "yüzyılda heykel parçaları Lord Elgin tarafından İngiltere'ye taşınmıştır ve şu anda Britanya Müzesi'nde sergilenmektedir.",
+    "Acropolis of Athens - AcropolisofAthens.gr - one monument, one heritage"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Parthenon?oldid=9123480",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-23T14:43:46Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Partenon](https://tr.wikipedia.org/wiki/Partenon?oldid=38046098), [Vikipedi - Perikles](https://tr.wikipedia.org/wiki/Perikles?oldid=38242285) ve [Vikipedi - Fidias](https://tr.wikipedia.org/wiki/Fidias?oldid=37454066) sayfalarından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Parthenon",
+    "oldid": 9123480,
+    "revision_timestamp": "2026-11-23T14:43:46Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Parthenon?oldid=9123480",
+    "redirected_from": "Parthenon",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Partenon",
+        "oldid": 38046098,
+        "permalink": "https://tr.wikipedia.org/wiki/Partenon?oldid=38046098"
+      },
+      {
+        "article": "Perikles",
+        "oldid": 38242285,
+        "permalink": "https://tr.wikipedia.org/wiki/Perikles?oldid=38242285"
+      },
+      {
+        "article": "Fidias",
+        "oldid": 37454066,
+        "permalink": "https://tr.wikipedia.org/wiki/Fidias?oldid=37454066"
+      }
+    ]
+  }
+}

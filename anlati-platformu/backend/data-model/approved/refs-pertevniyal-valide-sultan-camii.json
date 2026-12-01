@@ -1,0 +1,49 @@
+{
+  "record_id": "pertevniyal-valide-sultan-camii",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "azerbaycan-da-din",
+      "title": "Azerbaycan'da din",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bati-ezoterizmi",
+      "title": "Batı ezoterizmi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "devlet-ateizmi",
+      "title": "Devlet ateizmi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "din-halkin-afyonudur",
+      "title": "Din halkın afyonudur",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "endonezya-daki-yahudilerin-tarihi",
+      "title": "Endonezya'daki Yahudilerin tarihi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kazakistan-da-din",
+      "title": "Kazakistan'da din",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "mustafa-kemal-ataturk-un-dini-inanci",
+      "title": "Mustafa Kemal Atatürk'ün dinî inancı",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

@@ -1,0 +1,67 @@
+{
+  "id": "geoffrey-chaucer",
+  "type": "E5_Event",
+  "title": "Geoffrey Chaucer",
+  "time_span": {
+    "begin": "1400",
+    "end": "1400"
+  },
+  "actors": [],
+  "place": "İngiltere",
+  "discipline": "edebiyat",
+  "core_sentence": "25 Ekim 1400, Londra), İngiltere'nin şairi ve yazarı.",
+  "detail_sentences": [
+    "25 Ekim 1400, Londra), İngiltere'nin şairi ve yazarı.",
+    "Genç yaşında hizmetli olarak sarayda bulundu.",
+    "Kralın oğullarından John of Gaunt onu himayesine aldı.",
+    "Fidyesi ödendi ve serbest bırakıldı.",
+    "Çeşitli görevlerle değişik ülkelere seyahat etti.",
+    "Rönesans'ın başlamış olduğu İtalya'da bulundu.",
+    "Fransızca ile beraber İtalyancayı da öğrendi.",
+    "Dış görevlerinden ülkesine döndükten sonra parlamento üyeliği dahil değişik memurluklar yaptı.",
+    "Daha sonra ölen bazı şairlerin Chaucer'e yakın yerlere gömülmek istemeleri üzerine buraya \"şairler köşesi\" denildi.",
+    "Chaucer yaşamı boyunca farklı ülkelerde bulundu.",
+    "Yüzyıl savaşlarına, veba salgınına, köylü ayaklanmasına ve Katolik kilisesinin baskısına tanıklık etti.",
+    "Hayatı boyunca edindiği tecrübeler, okuduğu kitaplar, etkilendiği yazarlar ve doğaya olan bakışı incelenmeye değerdir.",
+    "Geoffrey Chaucer çağdaşı William Langland ile beraber İngiliz edebiyatında Rönesans'ın habercileridirler.",
+    "Edebiyata getirdikleri yenilikler şöyle özetlenebilir: İçinde yaşadığı çağın felaketlerine ve içinden çıktığı edebiyatın geleneğine rağmen Chaucer karamsar değil, neşeli bir tarzı benimsemiştir.",
+    "Kuzeyin Anglo-Sakson şiir geleneği ve Orta Çağ Katolik Kilisesinin baskıcı karanlık yapısı Chaucer ile birlikte Normanların aydınlık yapısına dönüşür.",
+    "Değindiği konular benzer olsa da Chaucer'i okuyanlar kendilerini ahlak dersinden çıkmış ve öfkeli hissetmezler.",
+    "Aksine kişilere ve topluma yönelttiği eleştiriler sempatik ve içtendir.",
+    "Karakterler kendi durumları ile bile alay eder haldedirler.",
+    "Orta Çağ'ın sıklıkla tercih edilen alegorik üslubu, sembolik kişilerin ve toplumun ele alınışı Chaucer'de kişilerin gerçekçi tasvirleri biçimindedir.",
+    "Bu da bireyin değer kazandığı Rönesans'a yönelimdir.",
+    "Ele aldığı konular din, kahramanlık öyküleri ve ulaşılmaz aşkların ötesine kişilerin gerçekçi tecrübelerine dönüşür.",
+    "Şiirlerinde geleneksel aliterasyonları değil, Fransız ve İtalyan şairlerin kullandıkları uyakları benimsemiştir.",
+    "Eserlerinde kendinden öncekiler ve çağdaşlarının aksine tamamen İngilizce yazmıştır.",
+    "Günümüz İngilizcesinin gelişimi açısından önemli bir basamaktır.",
+    "Yazarın başyapıtı The Canterbury Tales (Canterbury Hikâyeleri) hem İngilizce edebiyatın hem de Orta Çağ edebiyatının en önemli eserlerinden biridir .",
+    "The Book of the Duchess (1369) The Parliament of Fowls (1380) The House of Fame (1380) The Legend of Good Women Troylus and Cryseyde The Canterbury Tales (1386) The Book of the Lion (Yazarın kitapları arasında saydığı ama henüz bulunamamış eseri) Romaunt of the Rose (Çeviri) De Consolatione Philosophiae (Çeviri) Treatise on the Astrolobe (Çeviri) Kitapları.",
+    "Canterbury Hikâyeleri tanıtım bölümü (Çeviri), Nazmi Ağıl, Yapı Kredi Yayınları, Aralık 1994 İngiliz Edebiyat Tarihi, Mina Urgan, Yapı Kredi Yayınları, Ekim 2003"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Geoffrey_Chaucer?oldid=36345570",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:35:49Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Geoffrey Chaucer](https://tr.wikipedia.org/wiki/Geoffrey_Chaucer?oldid=36345570) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Geoffrey Chaucer",
+    "oldid": 36345570,
+    "revision_timestamp": "2025-11-05T11:07:44Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Geoffrey_Chaucer?oldid=36345570",
+    "redirected_from": "Geoffrey Chaucer",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Geoffrey Chaucer",
+        "oldid": 36345570,
+        "permalink": "https://tr.wikipedia.org/wiki/Geoffrey_Chaucer?oldid=36345570"
+      }
+    ],
+    "record_id": "geoffrey-chaucer"
+  }
+}

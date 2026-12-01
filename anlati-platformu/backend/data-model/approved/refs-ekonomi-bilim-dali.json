@@ -1,0 +1,50 @@
+{
+  "record_id": "ekonomi-bilim-dali",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "makroekonomi",
+      "title": "Makroekonomi",
+      "score": 0.99,
+      "reason": "Ortak kavram: temel"
+    },
+    {
+      "id": "karma-ekonomi",
+      "title": "Karma ekonomi",
+      "score": 0.99,
+      "reason": "Ortak kavram: ekonomik"
+    },
+    {
+      "id": "ekonomi",
+      "title": "Ekonomi",
+      "score": 0.99,
+      "reason": "Ortak kavram: ana"
+    },
+    {
+      "id": "yesil-ekonomi",
+      "title": "Yeşil ekonomi",
+      "score": 0.99,
+      "reason": "Ortak kavram: ekonomik"
+    },
+    {
+      "id": "kriz-2008",
+      "title": "2008 Küresel Finans Krizi",
+      "score": 0.99,
+      "reason": "Ortak kavram: ekonomik"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "oyun-teorisi",
+      "title": "Oyun teorisi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kulturel-antropoloji",
+      "title": "Kültürel antropoloji",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

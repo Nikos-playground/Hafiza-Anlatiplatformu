@@ -1,0 +1,19 @@
+{
+  "record_id": "fatih-sultan-mehmet-vakif-universitesi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "ahmet-yildiz-bilim-insani",
+      "title": "Ahmet Yıldız (bilim insanı)",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "istanbul-universitesi-cerrahpasa",
+      "title": "İstanbul Üniversitesi-Cerrahpaşa",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

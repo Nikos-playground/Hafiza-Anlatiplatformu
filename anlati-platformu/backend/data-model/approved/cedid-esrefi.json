@@ -1,0 +1,52 @@
+{
+  "id": "cedid-esrefi",
+  "type": "E5_Event",
+  "title": "Cedid Eşrefi",
+  "time_span": {
+    "begin": "1106",
+    "end": "1759"
+  },
+  "actors": [],
+  "place": "İstanbul",
+  "discipline": "tarih",
+  "core_sentence": "Cedid Eşrefi (Cedit Zolota), Osmanlı dönemindeki gümüş paralardan biridir.",
+  "detail_sentences": [
+    "Cedid Eşrefi (Cedit Zolota), Osmanlı dönemindeki gümüş paralardan biridir.",
+    "Ahmed döneminde 90 akçeye tekabül ederdi.",
+    "İstanbul ve Mısır'da basılan Eşrefi altınlar rayiç olarak eşit tutulmasına rağmen ne ağırlık ne de ayar olarak birbirini tutmuyordu.",
+    "İstanbul'da basılan yüksek ayarlı altınlar Mısır'a götürülüp burada eritiliyor, piyasaya düşük ayarlı Mısır altını olarak sürülüyordu.",
+    "Bu duruma mani olmak için bakır ve gümüş ilave edilen yeni altınlara Tuğra basılmış, 300 akçeye karşılık olacağı benimsenen bu yeni paraya Cedid Eşrefi adı verilmiştir.",
+    "Bu paralar çoğalıncaya kadar diğer altınların darphane-i Amire'ye getirilerek eritilmesi ve yeni tipte tuğralı olarak darp edilmesine karar verilmiştir.",
+    "Mısır valisine de ferman ile 22 ayarda 100 adedi 115 vezine eşit sikke kesilmesi emredilmiştir.",
+    "İlk olarak 1696 yılında (hicri 1106) II.",
+    "Mustafa adına basılan bu paralar tuğranın altın üzerinde ilk uygulama olması açısından çok önemli olup, örnek teşkil etmiş, her ne kadar Cedid Eşrefi adı verilmişse de halk arasında Eşrefi adı ile veya Tuğralı Altun adı ile anılmaya devam etmiştir.",
+    "Cedid Zer-i Mahbub, Osmanlı döneminde III.",
+    "Mustafa namına 1757 ve 1759 senelerinde bastırılan paralardır.",
+    "Osmanlı paraları (Ottoman Coins) Türkiye Cumhuriyeti banknotları (Turkish Republic Banknotes)"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Cedid_E%C5%9Frefi?oldid=36151795",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:58:44Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Cedid Eşrefi](https://tr.wikipedia.org/wiki/Cedid_E%C5%9Frefi?oldid=36151795) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Cedid Eşrefi",
+    "oldid": 36151795,
+    "revision_timestamp": "2025-10-09T04:11:47Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Cedid_E%C5%9Frefi?oldid=36151795",
+    "redirected_from": "Cedid Eşrefi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Cedid Eşrefi",
+        "oldid": 36151795,
+        "permalink": "https://tr.wikipedia.org/wiki/Cedid_E%C5%9Frefi?oldid=36151795"
+      }
+    ],
+    "record_id": "cedid-esrefi"
+  }
+}

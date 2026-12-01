@@ -1,0 +1,13 @@
+{
+  "record_id": "encumen-i-danis",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "hukuk-fakultesi",
+      "title": "Hukuk fakültesi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

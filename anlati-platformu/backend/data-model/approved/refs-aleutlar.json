@@ -1,0 +1,31 @@
+{
+  "record_id": "aleutlar",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "karacaylar",
+      "title": "Karaçaylar",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "mal-ta-buret-kulturu",
+      "title": "Mal'ta-Buret' kültürü",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "saul-bellow",
+      "title": "Saul Bellow",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "weichselian-buzullasmasi",
+      "title": "Weichselian buzullaşması",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

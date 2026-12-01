@@ -1,0 +1,50 @@
+{
+  "record_id": "arap-birligi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "arap-2010",
+      "title": "Arap Baharı",
+      "score": 0.99,
+      "reason": "Ortak kavram: arap"
+    },
+    {
+      "id": "omer",
+      "title": "Ömer",
+      "score": 0.99,
+      "reason": "Ortak kavram: den"
+    },
+    {
+      "id": "arap-kisi",
+      "title": "Arap Kışı",
+      "score": 0.99,
+      "reason": "Ortak kavram: avrupa"
+    },
+    {
+      "id": "islam-da-kadin",
+      "title": "İslam'da kadın",
+      "score": 0.99,
+      "reason": "Ortak kavram: genel"
+    },
+    {
+      "id": "kongre",
+      "title": "Kongre",
+      "score": 0.99,
+      "reason": "Ortak kavram: kurulmuştur"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "canakkale-1915",
+      "title": "Çanakkale Savaşı",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "arap-bizans-savaslari",
+      "title": "Arap-Bizans savaşları",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

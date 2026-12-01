@@ -1,0 +1,50 @@
+{
+  "record_id": "sirianos",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "arhelaos-filozof",
+      "title": "Arhelaos (filozof)",
+      "score": 0.99,
+      "reason": "Ortak kavram: antik"
+    },
+    {
+      "id": "deksippos-filozof",
+      "title": "Deksippos (filozof)",
+      "score": 0.99,
+      "reason": "Ortak kavram: antik"
+    },
+    {
+      "id": "speusippos",
+      "title": "Speusippos",
+      "score": 0.99,
+      "reason": "Ortak kavram: antik"
+    },
+    {
+      "id": "sokrates-in-yargilanmasi",
+      "title": "Sokrates'in yargılanması",
+      "score": 0.99,
+      "reason": "Ortak kavram: adlı"
+    },
+    {
+      "id": "filozof",
+      "title": "Filozof",
+      "score": 0.99,
+      "reason": "Ortak kavram: antik"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "musluman",
+      "title": "Müslüman",
+      "score": 0.82,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "issos-muharebesi",
+      "title": "İssos Muharebesi",
+      "score": 0.82,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

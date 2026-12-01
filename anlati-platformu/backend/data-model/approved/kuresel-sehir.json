@@ -1,0 +1,61 @@
+{
+  "id": "kuresel-sehir",
+  "type": "E5_Event",
+  "title": "Küresel şehir",
+  "time_span": {
+    "begin": "2020",
+    "end": "2020"
+  },
+  "actors": [],
+  "place": "İstanbul",
+  "discipline": "sosyoloji",
+  "core_sentence": "Dünya şehirleri ya da küresel şehirler, küresel ekonomide önemli bir merkez hâline gelmiş yerlerdir.",
+  "detail_sentences": [
+    "Dünya şehirleri ya da küresel şehirler, küresel ekonomide önemli bir merkez hâline gelmiş yerlerdir.",
+    "Dünya şehirlerini diğer büyükşehirlerden ayıran en önemli özellik, dünya ekonomisinin ayrılmaz parçalarından biri olmalarıdır.",
+    "Dünya şehirleri pek çok alt bölgeye/ilçeye ayrılmış olsalar da, bu şehirlerin tüm bunları tek çatı altında birleştiren uluslararası adları vardır. (Örneğin: İstanbul ve ilçeleri) Uluslararası olay ve toplantılar ile dünya ilişkilerinde etkin rol oynar önemli uluslararası kuruluşlara ev sahipliği yaparlar. (örneğin: Birleşmiş Milletler Genel Merkezi'ne ev sahipliği yapan New York) Metropolitan bir bölge içinde en az bir milyonluk bir nüfusa sahiptirler.",
+    "Pek çok uluslararası havayolu şirketini bünyesinde barındıran bir uluslararası havaalanına sahiptirler.",
+    "Otobüs, vapur, bölgesel demiryolu, hafif raylı sistem, ekspres yol, gelişmiş bir toplu taşıma gibi ileri bir ulaşım ağını barındırırlar.",
+    "Uluslararası finans kuruluşlarının, hukuk bürolarının, büyük şirketlerin, holdinglerin, borsaların ya da dünya ekonomisinde önemi olan başka kuruşların merkezlerine ev sahipliği yaparlar.",
+    "Fiberoptik, Wi-Fi, cep operatörü, hızlı iletişim ağı gibi gelişmiş haberleşme altyapısına sahiptirler.",
+    "Müze ya da üniversite gibi dünyaca ünlü kurumlara ev sahipliği yaparlar.",
+    "Sanat galerileri, film festivalleri, orkestralar, tiyartolar, operaevleri gibi tanınmış kültürel merkezlere ev sahipliği yaparlar.",
+    "BBC, Reuters gibi dünya çapında yayın yapan önemli yayın kuruluşlarına ev sahipliği yaparlar.",
+    "Şehirler 2020 yılının verilerine göre sıralanmıştır.",
+    "Hong Kong Singapur Şangay Pekin Dubai Paris Tokyo Alpha şehirler.",
+    "Sidney Los Angeles Toronto Mumbai Amsterdam Milano Frankfurt Meksiko Sao Paulo Chicago Kuala Lumpur Madrid Moskova Jakarta Brüksel Alpha - şehirler.",
+    "Varşova Seul Johannesburg Zürih Melbourne İstanbul Bangkok Stockholm Viyana Guangzhou Dublin Taipei Buenos Aires San Fransisco Lüksemburg Montreal Münih Delhi Santiago Boston Manila Shenzhen Riyad Lizbon Prag Bangalore Beta + şehirler.",
+    "Washington DC Dallas Bogota Miami Roma Hamburg Houston Berlin Chengdu Düsseldorf Tel Aviv Barselona Budapeşte Doha Lima Kopenhag Atlanta Bükreş Vancouver Brisbane Kahire Beyrut Auckland Beta şehirler.",
+    "Ho Chi Minh City Atina Denver Tianjin Abu Dhabi Perth Kazablanka Kiev Montevideo Oslo Helsinki Chennai Hanoi Nanjing Philadelphia Cape Town Hangzhou Nairobi Seattle Manama Karachi Rio de Janeiro Chongqing Panama City Beta - şehirler.",
+    "Wuhan Manchester Cenevre Osaka Stuttgart Belgrad Calgary Monterrey Kuveyt City Caracas Changsha Bratislava Sofya San José Zagreb Dhaka Xiamen Tampa Zhengzhou Tunus Almatı Şenyang Lyon Minneapolis Lefkoşa San Diego Amman Şian Guatemala Dalian Sankt-Peterburg Lagos Jinan San Salvador Kampala George Town Muskat Detroit Edinburgh Cidde Haydarabad Lahor Austin Gamma + şehirler.",
+    "San Jose Kalküta Charlotte St. Louis Pune Anvers Rotterdam Adelaide Porto Bakü Guadalajara Ljubljana Çingdao Cezayir Suzhou Belfast Medellin Glasgow Medellin Köln Phnom Penh İslamabad Phoenix Tiflis Riga Kunming Ahmedabad Darüsselam Hefei Orlando Baltimore Gamma şehirler.",
+    "Durban Vilnius Göteborg San Juan Nantes Ankara Santo Domingo Wrocław Ottawa Dakar Malmö Bristol Tiran Kolombo Torino Valensiya Guayaquil Taichung Managua La Paz Nashville Tegucigalpa Haikou Wellington Gamma - şehirler.",
+    "Port Louis Accra Asuncion Bilbao Maputo Douala Nassau Harare Poznań Luanda Cleveland Fuzhou Nagoya Kansas City Katowice Málaga Querétaro Harbin Milwaukee Penang Salt Lake City Columbus Kaohsiung Limasol Sacramento Belo Horizonte Lozan Taiyuan Edmonton Dünya kent oluşum sürecinde güçlü kanıt gösteren şehirler.",
+    "Birmingham Kraków Abuja Tijuana Port of Spain Abidjan Curitiba Ningbo Hartford Yangon Sevilla Puebla Raleigh Indianapolis Brasília Johor Bahru Lahey Erivan Strazburg Macau San Antonio Leeds Lusaka Ulan Bator Dammam Cincinnati Porto Alegre Bazı kanıtlar taşıyan kentler."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/K%C3%BCresel_%C5%9Fehir?oldid=38704103",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:10:38Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Küresel şehir](https://tr.wikipedia.org/wiki/K%C3%BCresel_%C5%9Fehir?oldid=38704103) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Küresel şehir",
+    "oldid": 38704103,
+    "revision_timestamp": "2026-11-26T00:57:45Z",
+    "permalink": "https://tr.wikipedia.org/wiki/K%C3%BCresel_%C5%9Fehir?oldid=38704103",
+    "redirected_from": "Küresel şehir",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Küresel şehir",
+        "oldid": 38704103,
+        "permalink": "https://tr.wikipedia.org/wiki/K%C3%BCresel_%C5%9Fehir?oldid=38704103"
+      }
+    ],
+    "record_id": "kuresel-sehir"
+  }
+}

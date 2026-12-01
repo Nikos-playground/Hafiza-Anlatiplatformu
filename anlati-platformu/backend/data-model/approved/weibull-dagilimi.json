@@ -1,0 +1,69 @@
+{
+  "id": "weibull-dagilimi",
+  "type": "E5_Event",
+  "title": "Weibull dağılımı",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "mantik",
+  "core_sentence": "Weibull dağılımı için yığmalı olasılık fonksiyonu bir gerilmiş üstel (stretched) fonksiyondur.",
+  "detail_sentences": [
+    "Weibull dağılımı için yığmalı olasılık fonksiyonu bir gerilmiş üstel (stretched) fonksiyondur.",
+    "Yaşama, hayatta kalım ve yetmezlikle yıkım süreçlerini inceleyen verilerin analizi alanında Weibull dağılımı çok elastik olup kolayca değiştirilebildiği için çok kullanılmaktadır.",
+    "Değişik parametre değerleri kullanılarak normal dağılım, üstel dağılım gibi çok popüler diğer istatistiksel dağılımların davranışların Weibull dağılımı kullanarak aynen taklid etme imkânı bulunmaktadır.",
+    "Eğer k = 3.4 ise, Weibull dağılımı normal dağılımına benzerlik gösterir.",
+    "Eğer k = 1 ise o zaman Weibull dağılımı üstel dağılımına dönüşür.",
+    "Weibull dağılımı için ninci ham momenti şu ifadeyle verilmiştir: m_n = \\lambda^n \\Gamma(1+n/k)\\, € Burada \\Gamma bir Gamma fonksiyonu olur.",
+    "Weibull rassal değişkeni için beklenen değer ve standart sapma şöyle verilir: \\textrm{E}(X) = \\lambda \\Gamma(1+1/k)\\, ve \\textrm{var}(X) = \\lambda^2[\\Gamma(1+2/k) - \\Gamma^2(1+1/k)]\\,.",
+    "Fazla basıklık ifadesi şudur: \\gamma_2=\\frac{-6\\Gamma_1^4+12\\Gamma_1^2\\Gamma_2-3\\Gamma_2^2 -4\\Gamma_1\\Gamma_3+\\Gamma_4}{[\\Gamma_2-\\Gamma_1^2]^2} Burada \\Gamma_i=\\Gamma(1+i/k) .",
+    "Fazla basıklık ifadesi şöyle de yazılabilir: \\gamma_{2}=\\frac{\\lambda^4\\Gamma(1+\\frac{4}{k})-4\\gamma_{1}\\sigma^3\\mu-6\\mu^2\\sigma^2-\\mu^4}{\\sigma^4} İstatistik kaynakları çok kere biraz değişik olan genelleştirilmiş 3-parametreli Weibull dağılımı bulunduğunu bildirmektedirler.",
+    "Bu genelleştirilmiş Weibull dağılımı için olasılık dağılımı fonksiyonu şudur: f(x;k,\\lambda, \\theta)={k \\over \\lambda} \\left({x - \\theta \\over \\lambda}\\right)^{k-1} e^{-({x-\\theta \\over \\lambda})^k}\\, Burada x \\geq \\theta ve f(x; k, λ, θ) = 0 eğer x k >0 şekil parametresi, \\lambda >0 ölçek parametresi ve \\theta dağılım için konum parametresisir.",
+    "Limitte θ=0, olduğu zaman bu ifade 2-parametreli değişime dönüşür.",
+    "2-parametreli Weibull dağılımı için yığmalı dağılım fonksiyonu şöyle verilmiştir: F(x;k,\\lambda) = 1- e^{-(x/\\lambda)^k}\\, eğer x ≥ 0 ve F(x; k; λ) = 0 eğer x F(x;k,\\lambda, \\theta) = 1- e^{-({x-\\theta \\over \\lambda})^k} Burada x ≥ θ ve F(x; k, λ, θ) = 0f eğer x h(x;k,\\lambda) = {k \\over \\lambda} \\left({x \\over \\lambda}\\right)^{k-1}.",
+    "Weibull dağılımı gösteren rassal değişir üretilmesi. (0,&nbsp;1) aralığında bulunan bir tekdüze dağılımından elde edilmiş bir rassal değişir olarak U ele alınsın.",
+    "O zaman şu X=\\lambda (-\\ln(U))^{1/k}\\, parametreleri k ve λ olan bir Weibull dağılımı gösterir.",
+    "Bu sonuç yığmalı dağılım fonksiyonunun şekilden hemen elde edilir.",
+    "Ancak (0,1) aralığından rassal değişkenler üretilmekte iken ele geçirilmesi çok az olasılıklı olan 0 değeri bir şans eseri ele geçerse (bu değerin doğal logaritması sonsuz olacağı için) bu çekilimin bir kenara bırakılması ve yeni bir tane daha rassal sayı elde edilmesi gerekir.",
+    "Eger X \\sim \\mathrm{Weibull}(k = 1, \\lambda^{-1}) ise, X \\sim \\mathrm{Exponential}(\\lambda) ifadesi bir üstel dağılım olur.",
+    "Eğer X \\sim \\mathrm{Weibull}(k = 2, \\sqrt{2} \\beta) ise X \\sim \\mathrm{Rayleigh}(\\beta) bir Rayleigh dağılımı olur.",
+    "Eğer X \\sim \\mathrm{Uniform}(0,1) ise \\lambda(-\\ln(X))^{1/k}\\, bir Weibull dağılımı olur.",
+    "Ters Weibull dağılımı için olasılık dağılım fonksiyonu f(x;k,\\lambda)=(k/\\lambda) (\\lambda/x)^{(k+1)} e^{-(\\lambda/x)^k} olur.",
+    "Genellestirilmis uçsal değer dağılımı maddesine de bakınız.",
+    "Weibull dağılımı pratikte çok kere normal dağılım yerine kullanılmaktadır.",
+    "Buna neden Weibull değisebiliri değerlerinin kolay matematik işlemlerle ortaya çıkan ters alma usulu ile üretilebilmekte ve buna karşılık normal değişebilir değerleri rettmek için tipik olarak daha karmaşık işlemler gerektiren (her normal değer için iki tane tekdüze dağılım değişebilir değeri isteyen) Box-Muller yöntemi ile elde etmek gerekmektedir.",
+    "Endüstriyel mühendislik dalında fabrikasyon ve mal teslim zamanlarını temsil etmek için modellemelerde Weibull dağılımı kullanılmaktadır.",
+    "Weibull dağılımı Lucasl değer teorisi ve meteorolojide hava tahmin modellemesinde önemli rol oynamaktadır.",
+    "Radar sistemlerinin modelleme alanında Weibull dağılımı çok popüler olarak rüzgâr hızı dağılımını tanımlamak için kullanılır çünkü doğasal pratik rüzgâr hızı çizelgelerine teorik Weibull şekli çok uygun olmaktadır.",
+    "Weibull dağılımı (örnekler, özellikler ve hesaplayıcılar ektedir).",
+    "Özel Weibull tipi grafik kâğıtıdır.",
+    "Mathpages - Weibull Analizi Weibull Analizi için Excel kullanılması Waloddi Weibull'un biografisi SOCR Bu eğitim kaynağı Weibull dağılımı için etkileşimli gösterim ."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Weibull_da%C4%9F%C4%B1l%C4%B1m%C4%B1?oldid=36034284",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T21:10:51Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Weibull dağılımı](https://tr.wikipedia.org/wiki/Weibull_da%C4%9F%C4%B1l%C4%B1m%C4%B1?oldid=36034284) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Weibull dağılımı",
+    "oldid": 36034284,
+    "revision_timestamp": "2025-09-16T20:22:29Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Weibull_da%C4%9F%C4%B1l%C4%B1m%C4%B1?oldid=36034284",
+    "redirected_from": "Weibull dağılımı",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Weibull dağılımı",
+        "oldid": 36034284,
+        "permalink": "https://tr.wikipedia.org/wiki/Weibull_da%C4%9F%C4%B1l%C4%B1m%C4%B1?oldid=36034284"
+      }
+    ],
+    "record_id": "weibull-dagilimi"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "record_id": "arkeoloji-ve-etnografya-muzesi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "tekkekoy-magaralari-arkeoloji-vadisi-muze-evi",
+      "title": "Tekkeköy Mağaraları Arkeoloji Vadisi Müze Evi",
+      "score": 0.99,
+      "reason": "Ortak kavram: orta"
+    },
+    {
+      "id": "ulusal-arkeoloji-muzesi-tiran",
+      "title": "Ulusal Arkeoloji Müzesi (Tiran)",
+      "score": 0.99,
+      "reason": "Ortak kavram: orta"
+    },
+    {
+      "id": "bursa-arkeoloji-muzesi",
+      "title": "Bursa Arkeoloji Müzesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: nden"
+    },
+    {
+      "id": "sitya-arkeoloji-muzesi",
+      "title": "Sitya Arkeoloji Müzesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: arkeoloji"
+    },
+    {
+      "id": "odtu-arkeoloji-muzesi",
+      "title": "ODTÜ Arkeoloji Müzesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: nden"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "bilim-tarihi",
+      "title": "Bilim tarihi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "teknoloji-tarihi",
+      "title": "Teknoloji tarihi",
+      "score": 0.94,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

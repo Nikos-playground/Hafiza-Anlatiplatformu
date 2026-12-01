@@ -1,0 +1,50 @@
+{
+  "record_id": "askeri-sosyoloji",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "egitim-sosyolojisi",
+      "title": "Eğitim sosyolojisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: arasındaki"
+    },
+    {
+      "id": "siyaset-bilimi",
+      "title": "Siyaset bilimi",
+      "score": 0.99,
+      "reason": "Ortak kavram: günümüzde"
+    },
+    {
+      "id": "uygulamali-sosyoloji",
+      "title": "Uygulamalı sosyoloji",
+      "score": 0.99,
+      "reason": "Ortak kavram: sosyal"
+    },
+    {
+      "id": "kamu-sosyolojisi",
+      "title": "Kamu sosyolojisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: bulunan"
+    },
+    {
+      "id": "sanat-sosyolojisi",
+      "title": "Sanat sosyolojisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: avrupa"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "sosyal-bilimler",
+      "title": "Sosyal bilimler",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "tibbi-antropoloji",
+      "title": "Tıbbi antropoloji",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

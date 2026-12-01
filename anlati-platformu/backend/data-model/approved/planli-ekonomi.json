@@ -1,0 +1,43 @@
+{
+  "id": "planli-ekonomi",
+  "type": "E5_Event",
+  "title": "Planlı ekonomi",
+  "time_span": {
+    "begin": "2000",
+    "end": "2000"
+  },
+  "actors": [],
+  "place": "Dünya",
+  "discipline": "sosyoloji",
+  "core_sentence": "Planlı ekonomi; üretim faktörlerinin tümü veya büyük kısmının devlet denetiminde bulunduğu, üretim ve dağıtım kararlarının devlet tarafından alındığı ekonomik sistemdir.",
+  "detail_sentences": [
+    "Planlı ekonomi; üretim faktörlerinin tümü veya büyük kısmının devlet denetiminde bulunduğu, üretim ve dağıtım kararlarının devlet tarafından alındığı ekonomik sistemdir.",
+    "Planlı ekonomiler, kuramsal olarak devlet denetiminin olmadığı serbest piyasa ekonomilerinin tam olarak zıddı bir ekonomik sistemi temsil ederler.",
+    "Her iki sistemin de özelliklerini taşıyan karma ekonomiler çoğunlukla görülen ekonomik sistemlerdir. Sovyet tipi ekonomik planlama bu ekonomi türüne örnektir.",
+    "Dünyada bu iki uçta bulunan ülke ekonomilerinden söz etmek çok mümkün değildir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Planl%C4%B1_ekonomi?oldid=33036874",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Planlı ekonomi](https://tr.wikipedia.org/wiki/Planl%C4%B1_ekonomi?oldid=33036874) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Planlı ekonomi",
+    "oldid": 33036874,
+    "revision_timestamp": "2024-06-05T21:58:36Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Planl%C4%B1_ekonomi?oldid=33036874",
+    "redirected_from": "Planlı ekonomi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Planlı ekonomi",
+        "oldid": 33036874,
+        "permalink": "https://tr.wikipedia.org/wiki/Planl%C4%B1_ekonomi?oldid=33036874"
+      }
+    ]
+  }
+}

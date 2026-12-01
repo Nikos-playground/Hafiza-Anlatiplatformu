@@ -1,0 +1,61 @@
+{
+  "id": "haysiyet",
+  "type": "E5_Event",
+  "title": "Haysiyet",
+  "time_span": {
+    "begin": "2024",
+    "end": "2024"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "sosyoloji",
+  "core_sentence": "Haysiyet, bireyin kendisine veya başkalarına duyduğu saygı ve değer bilinci olarak tanımlanır.",
+  "detail_sentences": [
+    "Haysiyet, bireyin kendisine veya başkalarına duyduğu saygı ve değer bilinci olarak tanımlanır.",
+    "İnsan haklarının temel kavramlarından biri olan haysiyet, bireylerin eşit ve doğuştan gelen bir hak olarak değerlendirilmektedir.",
+    "Farklı kültürlerde, dinlerde ve felsefi yaklaşımlarda çeşitli şekillerde ele alınmıştır.",
+    "Arapça ḥays̠iyya(t) (حيثيّة), “ilgi, itibar, şeref, kalite” anlamlarına gelir.",
+    "Bu kelime, Arapça ḥays̠ (حيث), yani “yer veya neden belirten bağlaç, nerede, nasıl ki, bundan ötürü” anlamındaki kökten türemiştir. ḥays̠ köküne, soyut isim türetme işlevi gören -īya(t) ekinin eklenmesiyle türetilmiş yapay bir mastardır.",
+    "Antik Roma'da \"dignitas\", bireyin toplumsal statüsünü, onurunu ve topluma katkılarını ifade eden bir terimdir.",
+    "Orta Çağ'da ve Rönesans döneminde haysiyet, insanın Tanrı karşısındaki sorumluluğu ve ahlaki yüceliği ile ilişkilendirilmiştir.",
+    "Giovanni Pico della Mirandola'nın İnsanın Haysiyeti Üzerine Söylev adlı eseri, insanın özgürlüğünü ve yaratıcı potansiyelini vurgulayan önemli bir metindir.",
+    "Modern felsefede haysiyet, insan haklarının temelinde yer alır.",
+    "Immanuel Kant, bireyin bir \"amaç\" olarak görülmesi gerektiğini ve insanların araç olarak kullanılmaması gerektiğini savunarak haysiyeti ahlaki bir gereklilik olarak değerlendirmiştir.",
+    "Birçok din, haysiyeti Tanrı'ya itaat ve insana sevgi çerçevesinde ele alır.",
+    "Örneğin, Hristiyanlıkta, insanın Tanrı'nın suretinde yaratıldığı fikri, haysiyete ilahi bir boyut kazandırır.",
+    "İslam'da da her insanın yaratılış itibarıyla onurlu olduğu ifade edilir (İsra Suresi 17:70).",
+    "Sosyolojide haysiyet, bireyler arası ilişkilerde statü ve itibarla bağlantılıdır.",
+    "Toplumların haysiyeti nasıl algıladığı, kültürel normlar ve tarihsel bağlamlarla şekillenir.",
+    "Örneğin, bireyin topluma katkıları ya da toplum içindeki konumu, haysiyet algısını etkileyebilir.",
+    "Birleşmiş Milletler İnsan Hakları Evrensel Beyannamesi'nde haysiyet, insan haklarının temel dayanağı olarak kabul edilir.",
+    "Beyannameye göre, bütün insanlar \"doğuştan özgür ve haysiyet ve haklar bakımından eşit\" olarak değerlendirilir (Madde 1).",
+    "Giovanni Pico della Mirandola, Oration on the Dignity of Man [Erişim tarihi: 2024-11-18].",
+    "Immanuel Kant, Groundwork of the Metaphysics of Morals.",
+    "Birleşmiş Milletler, İnsan Hakları Evrensel Beyannamesi."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Haysiyet?oldid=36443983",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:24:33Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Haysiyet](https://tr.wikipedia.org/wiki/Haysiyet?oldid=36443983) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Haysiyet",
+    "oldid": 36443983,
+    "revision_timestamp": "2025-11-25T18:55:39Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Haysiyet?oldid=36443983",
+    "redirected_from": "Haysiyet",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Haysiyet",
+        "oldid": 36443983,
+        "permalink": "https://tr.wikipedia.org/wiki/Haysiyet?oldid=36443983"
+      }
+    ],
+    "record_id": "haysiyet"
+  }
+}

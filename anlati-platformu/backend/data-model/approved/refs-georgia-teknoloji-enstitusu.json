@@ -1,0 +1,50 @@
+{
+  "record_id": "georgia-teknoloji-enstitusu",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "kaliforniya-teknoloji-enstitusu",
+      "title": "Kaliforniya Teknoloji Enstitüsü",
+      "score": 0.99,
+      "reason": "Ortak kavram: bulunan"
+    },
+    {
+      "id": "izmir-yuksek-teknoloji-enstitusu",
+      "title": "İzmir Yüksek Teknoloji Enstitüsü",
+      "score": 0.99,
+      "reason": "Ortak kavram: bulunan"
+    },
+    {
+      "id": "cumhuriyet-bilim-ve-teknoloji",
+      "title": "Cumhuriyet Bilim ve Teknoloji",
+      "score": 0.99,
+      "reason": "Ortak kavram: birinci"
+    },
+    {
+      "id": "huari-bumedyen-fen-ve-teknoloji-universitesi",
+      "title": "Huari Bumedyen Fen ve Teknoloji Üniversitesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: eğitim"
+    },
+    {
+      "id": "turkmen-devlet-ekonomi-ve-yonetim-enstitusu",
+      "title": "Türkmen Devlet Ekonomi ve Yönetim Enstitüsü",
+      "score": 0.99,
+      "reason": "Ortak kavram: bulunan"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "izmir-ekonomi-universitesi",
+      "title": "İzmir Ekonomi Üniversitesi",
+      "score": 0.86,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "turkiye-de-medya",
+      "title": "Türkiye'de medya",
+      "score": 0.85,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

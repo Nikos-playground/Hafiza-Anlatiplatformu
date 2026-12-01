@@ -1,0 +1,50 @@
+{
+  "record_id": "birlesik-arap-emirlikleri-ndeki-yahudilerin-tarihi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "libya-daki-yahudilerin-tarihi",
+      "title": "Libya'daki Yahudilerin tarihi",
+      "score": 0.99,
+      "reason": "Ortak kavram: tarihi"
+    },
+    {
+      "id": "evrim",
+      "title": "Evrim",
+      "score": 0.99,
+      "reason": "Ortak kavram: modern"
+    },
+    {
+      "id": "islam-ve-antisemitizm",
+      "title": "İslam ve antisemitizm",
+      "score": 0.99,
+      "reason": "Ortak kavram: karşı"
+    },
+    {
+      "id": "latin-amerika-daki-yahudilerin-tarihi",
+      "title": "Latin Amerika'daki Yahudilerin tarihi",
+      "score": 0.99,
+      "reason": "Ortak kavram: bulunmaktadır"
+    },
+    {
+      "id": "holokost-1941",
+      "title": "Holokost",
+      "score": 0.99,
+      "reason": "Ortak kavram: edilen"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "pamukkale-arkeoloji-muzesi",
+      "title": "Pamukkale Arkeoloji Müzesi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "1675-1676-malta-veba-salgini",
+      "title": "1675-1676 Malta veba salgını",
+      "score": 0.97,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

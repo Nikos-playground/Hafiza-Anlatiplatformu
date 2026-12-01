@@ -1,0 +1,43 @@
+{
+  "record_id": "friedrich-schleiermacher",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "buyuk-dini-gruplar",
+      "title": "Büyük dinî gruplar",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "din-karsitligi",
+      "title": "Din karşıtlığı",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "dini-savas",
+      "title": "Dinî savaş",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "fetis",
+      "title": "Fetiş",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kambocya-da-din",
+      "title": "Kamboçya'da din",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "sentientizm",
+      "title": "Sentientizm",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

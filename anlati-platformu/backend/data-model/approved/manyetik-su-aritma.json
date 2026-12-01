@@ -1,0 +1,57 @@
+{
+  "id": "manyetik-su-aritma",
+  "type": "E5_Event",
+  "title": "Manyetik su arıtma",
+  "time_span": {
+    "begin": "1996",
+    "end": "1996"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "bilim",
+  "core_sentence": "Manyetik su arıtımı (anti-ölçekli manyetik arıtma veya AMT olarak da bilinir), sert suyun, su yumuşatmasına kimyasal olmayan bir alternatif olarak manyetik bir alandan geçerek etkilerini azaltma yöntemidir.",
+  "detail_sentences": [
+    "Manyetik su arıtımı (anti-ölçekli manyetik arıtma veya AMT olarak da bilinir), sert suyun, su yumuşatmasına kimyasal olmayan bir alternatif olarak manyetik bir alandan geçerek etkilerini azaltma yöntemidir.",
+    "Manyetik su arıtımı kanıtlanmamış ve bilimsel bulgulardan yoksun olarak kabul edilir.",
+    "Manyetik su arıtma cihazlarının satıcıları, iddialarını desteklemek için sıklıkla resim ve referanslar kullanırlar, ancak niceliksel ayrıntıları ve iyi kontrol edilen çalışmaları atlarlar.",
+    "Reklamlar ve promosyonlar genellikle korozyon veya sistem kütle dengesi analitikleri gibi sistem değişkenlerinin yanı sıra sertlik iyonlarının konsantrasyonu veya asılı partiküllerin dağılımı, yapısı ve morfolojisi gibi arıtma sonrası su ölçümlerini atlar.",
+    "Maruz kalma süresi ve alan şiddeti, eğim, değişim hızı ve akış boyunca veya akışa dik yönlendirme, sonuçlar için önemli olarak gösterilmektedir.",
+    "Manyetik su arıtma savunucusu Klaus Kronenberg, çözünmüş kireç moleküllerinin şekillerinin kuvvetli manyetik alanlarla modifiye edilmesini ve sert kristal tabakaları veya plateletleri olarak çökelmek yerine küresel veya yuvarlak kristaller olarak çökelmelerini önermiştir.",
+    "Cranfield Üniversitesi Su Bilimleri Fakültesi'nden Simon Parsons, manyetik alanın küçük parçacıklar üzerindeki yüzey yükünü azalttığını ve ölçek olarak biriktirmek yerine akışla kalan büyük parçacıklar olarak pıhtılaşma eğilimini artırdığını öne sürdü.",
+    "Bununla birlikte, 1996 yılında Lawrence Livermore Ulusal Laboratuvarı'nda yapılan dahili bir araştırma, manyetik su arıtma sistemlerinde biriken ölçeğin tercih edilen kristal yapısında hiçbir fark bulamadı.",
+    "Manyetik işlemin etkisi borunun özelliklerine bağlıdır.",
+    "Etkinin büyüklüğü boru iletkenliğine ve yüzey pürüzlülüğüne bağlıdır.",
+    "Manyetik kireç önleyici cihazlar da bu gruba dahildir.",
+    "Bu cihazlar, su tesisatlarında ve evsel kullanımda kireç oluşumunu azaltmaya yönelik olarak üretilmiştir.",
+    "Literatürde bu cihazların etkinliğiyle ilgili farklı görüşler bulunsa da, çeşitli deneysel çalışmalar ve patent başvuruları mevcuttur.",
+    "Türkiye'de de benzer ürünler evsel ölçekte pazarlanmakta olup, örneğin Buzsu Ultramag Manyetik Kireç Önleyici bu amaçla kullanılan cihazlara bir örnektir.",
+    "Benzer ölçek inhibisyonu iddiaları ile 50 yılı aşkın bir süredir pazarlanan çeşitli fiziksel fenomenlere dayanan ilgili kimyasal olmayan cihazlar vardır.",
+    "Elektrolitik cihazlar gibi bazıları etkili olmakla birlikte, çoğu çalışmaz.",
+    "Manyetik yakıt tasarrufu, yakıt tasarrufu olarak pazarlanan benzer manyetik cihazlardır, ancak hidrokarbon yakıtların kayda değer bir elektrik direnci ve iletkenliği olmadığı ve manyetik çekiciliğe duyarlı olmadıkları için hiçbir etkisi yoktur."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Manyetik_su_ar%C4%B1tma?oldid=38711234",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:54:38Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Manyetik su arıtma](https://tr.wikipedia.org/wiki/Manyetik_su_ar%C4%B1tma?oldid=38711234) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Manyetik su arıtma",
+    "oldid": 38711234,
+    "revision_timestamp": "2026-11-27T09:05:00Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Manyetik_su_ar%C4%B1tma?oldid=38711234",
+    "redirected_from": "Manyetik su arıtma",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Manyetik su arıtma",
+        "oldid": 38711234,
+        "permalink": "https://tr.wikipedia.org/wiki/Manyetik_su_ar%C4%B1tma?oldid=38711234"
+      }
+    ],
+    "record_id": "manyetik-su-aritma"
+  }
+}

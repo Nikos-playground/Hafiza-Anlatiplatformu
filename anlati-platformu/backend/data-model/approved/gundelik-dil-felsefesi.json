@@ -1,0 +1,56 @@
+{
+  "id": "gundelik-dil-felsefesi",
+  "type": "E5_Event",
+  "title": "Gündelik dil felsefesi",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "mantik",
+  "core_sentence": "Gündelik dil felsefesi (), 20. yüzyılda ortaya çıkan bir dil felsefesi akımıdır.",
+  "detail_sentences": [
+    "Gündelik dil felsefesi (), 20. yüzyılda ortaya çıkan bir dil felsefesi akımıdır.",
+    "Bir felsefe yapma tarzı olarak, mantıkçı pozitivizmin ideal dil anlayışını eleştiren Austin, Searle, Grice gibi filozofların çalışmalarını nitelendirmektedir.",
+    "Bu filozoflara göre, gündelik hayatta kullanılan dil eksik ve kusurlu değildir, bilakis dilin gündelik kullanımını analiz ederek, dil ve insan hakkında önemli bilgilere ulaşılabilir.",
+    "Gündelik dil filozofları, mantıkçı pozitivistlerin ideal dil anlayışının, doğal dillerin olağan kullanımı olan gündelik konuşma formlarını ihmâl ettiğini düşünerek bu formları temel alan bir anlam teorisi geliştirmiştir.",
+    "Onlar, man&shy;tıkçı pozitivistlerin aksine, gündelik dilin bayağı ve göz ardı edilebilir olduğunu düşünmemektedir.",
+    "Felsefe tarihinde dilin, insanı tanımlayan özelliği ilk dönemlerden itibaren fark edilmiştir.",
+    "Bu yüzden dile dair felsefi düşünme faaliyeti, muhtemelen felsefe tarihinin kendisi kadar eskidir.",
+    "Filozoflar dili, varlık, düşünce ve kelime ilişkisi ekseninde incelemişlerdir.",
+    "Nitekim bu konuda müstakil ilk eseri, Platon vermiştir.",
+    "Dil üzerine yürütülen felsefi çalışmalar, Yeniçağda özellikle Locke ve Leibniz ile dil, felsefi düşüncede gittikçe artan bir önemi haiz olmuştur ve dil felsefesi en parlak dönemini şüphesiz 20. yüzyılda yaşamıştır.",
+    "Dil felsefesinin yükselişe geçtiği ilk dönemde, bilhassa Leibniz'in etkisiyle, gündelik dilin felsefe ve bilim alanında yetersiz olduğu önkabülünden yola çıkılmıştır.",
+    "Bu anlayış ilk olarak Ludwig Wittgenstein tarafından sorgulanmaya başlamıştır.",
+    "Wittgenstein eleştirisinin temelinde dilin, nesne ve isim ilişkisine indirgenemeyeceği kanaati yatmaktadır.",
+    "Felsefenin ancak ve ancak gündelik dilde geçen sözcüklerin anlamlarının, yapı ve kökenlerinin analiz edilmesi suretiyle gelişebileceğini, felsefenin anlamsız ve sonuçsuz spekülasyonlardan, yalnızca gündelik dilin felsefi çerçevesinin ve gerçeklikle ilgili önkabülleri araştırılması yoluyla kurtarılarak, problemlerinin çözülebileceğini savunan bu felsefe anlayışı, geleneksel felsefe anlayışına ve metafiziğe karşı çıkmaktadır.",
+    "Buna göre gündelik dilin felsefesi amaçlar için fazlasıyla uygundur ve bu dil özü itibarıyla doğru olan bir gerçeklik görüşüne dayanmaktadır.",
+    "Gündelik dil felsefesi, çözülemez felsefi problemlerin, gündelik dilden uzaklaşıp, temeli olmayan metafiziksel bir dil yaratmaktan, gündelik dilde geçen sözcükleri yanlış kullanıp anlamlarını çarpıtmaktan kaynaklandığını savunmaktadır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/G%C3%BCndelik_dil_felsefesi?oldid=32822969",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:22:19Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Gündelik dil felsefesi](https://tr.wikipedia.org/wiki/G%C3%BCndelik_dil_felsefesi?oldid=32822969) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Gündelik dil felsefesi",
+    "oldid": 32822969,
+    "revision_timestamp": "2024-05-20T09:36:42Z",
+    "permalink": "https://tr.wikipedia.org/wiki/G%C3%BCndelik_dil_felsefesi?oldid=32822969",
+    "redirected_from": "Gündelik dil felsefesi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Gündelik dil felsefesi",
+        "oldid": 32822969,
+        "permalink": "https://tr.wikipedia.org/wiki/G%C3%BCndelik_dil_felsefesi?oldid=32822969"
+      }
+    ],
+    "record_id": "gundelik-dil-felsefesi"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "record_id": "sophie-freud",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "irawati-karve",
+      "title": "Irawati Karve",
+      "score": 0.99,
+      "reason": "Ortak kavram: babası"
+    },
+    {
+      "id": "sadi-carnot",
+      "title": "Sadi Carnot",
+      "score": 0.99,
+      "reason": "Ortak kavram: babası"
+    },
+    {
+      "id": "freud-muzesi",
+      "title": "Freud Müzesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: sigmund"
+    },
+    {
+      "id": "sigmund-freud",
+      "title": "Sigmund Freud",
+      "score": 0.99,
+      "reason": "Ortak kavram: sigmund"
+    },
+    {
+      "id": "kafka-1915",
+      "title": "Kafka: Dönüşüm",
+      "score": 0.99,
+      "reason": "Ortak kavram: haziran"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "huseyin",
+      "title": "Hüseyin",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "wittgenstein-1921",
+      "title": "Wittgenstein: Tractatus",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

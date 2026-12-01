@@ -1,0 +1,52 @@
+{
+  "id": "siyah-ucgen",
+  "type": "E5_Event",
+  "title": "Siyah üçgen",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "sosyoloji",
+  "core_sentence": "Siyah üçgen, günümüzde lezbiyenler tarafından kullanılan bir \"gurur\" ve \"dayanışma\" sembolüdür.",
+  "detail_sentences": [
+    "Siyah üçgen, günümüzde lezbiyenler tarafından kullanılan bir \"gurur\" ve \"dayanışma\" sembolüdür.",
+    "Siyah Üçgen, Pembe Üçgen gibi ilk defa Nazi Almanyası döneminde (her mahkûmun kendi \"türünü\" belirlemek için üniformasının üstünde bir sembol taşımaya zorlandığı Toplama Kamplarında) ortaya çıkan bir semboldür.",
+    "Nazi Almanyası döneminde bu sembolü takmaya zorlanan mahkûmlar \"asosyal\" olarak nitelendirilen ve sosyal davranışlara aykırı eylemlerde bulundukları iddia edilenlerdir.",
+    "Siyah Üçgen takan mahkûmların çoğunluğunu evsizler ve zeka geriliği olan kişiler oluşturmaktadır.",
+    "Bir kısım alkolikler, işsizler ve fahişelere de bu sembol layık görülmüştür.",
+    "Nazi Toplama Kamplarındaki çingeneler de (asosyal oldukları düşünüldüğünden) siyah üçgen takmaya zorlanmışlardır.",
+    "Ancak bazı toplama kamplarında Çingenelere \"Kahverengi Üçgen\" verilmiştir.",
+    "Nazi kayıtlarında Siyah Üçgen'in lezbiyenlere zorla taktırılan bir sembol olduğuna ilişkin herhangi bir kayıt bulunmamakla birlikte Nazi idealine göre kadınlığın \"üç K\" kuralına (Kirche, Küche, Kinder - kilise, mutfak, çocuk) dayanması gerektiği göz önüne alındığında, siyah üçgeni \"hak eden\" kadınların lezbiyenler, fahişeler, çocuk sahibi olmayı reddeden ve diğer toplum dışı davranış sergileyen kadınlar olduğu söylenebilir.",
+    "Toplama Kamplarındaki Fransız mahkûmlardan Fania Fénélon'un \"Playing for Time\" ismini taşıyan ve anılarını yazdığı kitabının da Nazi döneminde Siyah Üçgen'in lezbiyenlerce de takıldığına ilişkin inancı kuvvetlendirdiği düşünülmektedir.",
+    "Fénélon'un söz konusu hatıraları lezbiyen temalara yer vermekte ve \"Siyah Üçgenliler Baloları\"na değinmektedir.",
+    "Tarihsel kökeni ne olursa olsun Siyah Üçgen zaman içinde lezbiyenlerce baskı ve ayrımcılığa karşı mücadeleyi simgeleyen bir sembol olarak benimsenmiştir.",
+    "Günümüzde erkek eşçinsellerce kullanılan Pembe Üçgen'in kadın eşcinsellerce kullanılan karşılığı olarak da kabul görmektedir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Siyah_%C3%BC%C3%A7gen?oldid=38239661",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:55:01Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Siyah üçgen](https://tr.wikipedia.org/wiki/Siyah_%C3%BC%C3%A7gen?oldid=38239661) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Siyah üçgen",
+    "oldid": 38239661,
+    "revision_timestamp": "2026-10-13T16:28:45Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Siyah_%C3%BC%C3%A7gen?oldid=38239661",
+    "redirected_from": "Siyah üçgen",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Siyah üçgen",
+        "oldid": 38239661,
+        "permalink": "https://tr.wikipedia.org/wiki/Siyah_%C3%BC%C3%A7gen?oldid=38239661"
+      }
+    ],
+    "record_id": "siyah-ucgen"
+  }
+}

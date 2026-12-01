@@ -1,0 +1,49 @@
+{
+  "record_id": "muhtar-kul-muhammed",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "ampirik-sosyoloji",
+      "title": "Ampirik sosyoloji",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "cin-de-kuresellesme",
+      "title": "Çin'de küreselleşme",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "cin-sosyolojisi",
+      "title": "Çin sosyolojisi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "friedrich-engels",
+      "title": "Friedrich Engels",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "komprador",
+      "title": "Komprador",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "marksist-ekonomi",
+      "title": "Marksist ekonomi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "nobel-ekonomi-odulu",
+      "title": "Nobel Ekonomi Ödülü",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

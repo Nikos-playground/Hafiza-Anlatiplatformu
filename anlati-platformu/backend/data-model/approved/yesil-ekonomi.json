@@ -1,0 +1,58 @@
+{
+  "id": "yesil-ekonomi",
+  "type": "E5_Event",
+  "title": "Yeşil ekonomi",
+  "time_span": {
+    "begin": "2011",
+    "end": "2011"
+  },
+  "actors": [],
+  "place": "Çin",
+  "discipline": "sosyoloji",
+  "core_sentence": "2011 UNEP Yeşil Ekonomi Raporunda, \"Yeşil olmak için bir ekonominin sadece verimli değil, aynı zamanda adil olması gerekiyor.",
+  "detail_sentences": [
+    "2011 UNEP Yeşil Ekonomi Raporunda, \"Yeşil olmak için bir ekonominin sadece verimli değil, aynı zamanda adil olması gerekiyor.",
+    "ICC, 2012 yılında iki yılda bir danışılan uluslararası uzmanların katkılarını içeren Yeşil Ekonomi Yol Haritası'nı yayınladı. Bu yol haritası, \"yeşil ekonomi\" kavramını netleştirmek için kapsamlı ve çok disiplinli bir çabayı temsil ederek küresel zorluklara çözüm getirmede işletmenin rolünü vurgular.",
+    "Yeşil ekonomi, çevresel riskleri ve ekolojik kıtlıkları azaltmayı hedefleyen ve çevreyi bozmadan sürdürülebilir kalkınmayı hedefleyen bir ekonomidir. Ekolojik ekonomi ile yakından ilişkilidir, ancak daha politik olarak uygulamalı bir odağı vardır.",
+    "Uluslararası Ticaret Odası (ICC), yeşil ekonomiyi \"Ekonomik büyüme ve çevresel sorumluluğun, sosyal kalkınmadaki ilerlemeyi desteklerken, karşılıklı olarak pekiştirici bir şekilde birlikte çalıştığı bir ekonomi\" olarak tanımlamaktadır.",
+    "Yeşil Etiket ve eko-etiket uygulamaları, çevreye duyarlılığın ve sürdürülebilir kalkınmanın tüketiciye dönük göstergeleri olarak ortaya çıktı.",
+    "Adalet, özellikle düşük karbonlu, kaynakları verimli kullanan ve sosyal açıdan kapsayıcı bir ekonomiye Adil Geçişin sağlanmasında küresel ve ulusal düzeyde eşitlik boyutlarının tanınması anlamına gelir.\" ifadesi kullanıldı.",
+    "Onu önceki ekonomik rejimlerden ayıran nokta, doğal kaynakların ve ekolojik hizmetlerin, ekonomik değere sahip olarak doğrudan değerlemesi ve maliyetlerin ekosistemler aracılığıyla topluma yansıtılan tam maliyet muhasebesi rejimidir.",
+    "Bir doğal varlığa zarar veren veya onu ihmal eden işletme, güvenilir bir şekilde takip edilir ve işlenen zararlar bu işletmenin borçları olarak kabul edilir.",
+    "Birçok endüstri, küreselleşen ekonomide yeşillendirme uygulamalarını teşvik etmenin bir yolu olarak bu standartları benimsemeye başlıyor.",
+    "Sürdürülebilirlik standartları olarak da bilinen bu standartlar, satın aldığınız ürünlerin çevreye zarar vermemesini sağlayan özel kurallardır.",
+    "Bu standartlar genel olarak ormancılık, çiftçilik, madencilik veya balıkçılık gibi ekonomik sektörlere odaklanıp su kaynaklarını ve biyolojik çeşitliliği korumak veya sera gazı emisyonlarını azaltmak gibi çevreyi korumaya yönelik amaçlar güder ve sosyal haklarla işçi haklarını destekler",
+    "poly 138 194 148 219 164 240 182 257 219 277 263 291 261 311 264 331 272 351 283 366 300 383 316 394 287 408 261 417 224 424 182 426 154 423 119 415 87 403 58 385 40 368 24 347 17 328 13 309 16 286 26 263 43 240 64 224 84 212 107 202 Environment",
+    "poly 324 219 334 226 343 234 351 242 359 251 366 263 371 276 375 287 400 279 417 272 438 263 453 252 466 241 477 229 488 214 497 193 482 189 463 188 423 188 398 191 376 196 352 204 Equitable",
+    "poly 319 221 330 229 337 235 347 244 357 258 365 270 371 287 358 289 344 291 321 292 303 292 284 290 268 288 272 275 278 261 287 249 297 239 Sustainable",
+    "poly 142 192 167 188 185 187 211 187 235 190 263 196 286 203 304 212 316 219 305 227 295 236 285 246 276 259 269 272 264 287 249 284 229 277 208 268 190 256 172 242 158 226 149 212 Bearable (Social ecology)",
+    "poly 267 291 265 304 267 320 275 345 284 360 293 371 304 381 319 392 332 384 343 374 354 362 364 347 371 332 373 317 374 305 372 292 362 293 344 295 323 296 301 296 286 294 Viable (Environmental economics)",
+    "poly 501 193 519 197 541 205 561 215 582 228 604 248 616 267 623 286 626 305 623 326 617 343 607 359 596 373 580 386 563 397 538 409 517 417 494 422 468 425 432 426 413 424 396 421 375 416 353 409 335 401 323 394 335 386 349 372 360 359 374 331 377 313 377 299 376 290 388 288 410 280 458 256 481 233 Economic",
+    "poly 141 188 139 173 143 147 152 126 169 107 191 88 216 75 242 65 280 55 310 53 352 54 379 60 415 71 447 88 461 99 475 112 488 128 496 147 500 162 500 176 500 189 471 185 452 183 410 185 369 194 337 206 319 216 305 208 279 197 257 191 230 185 199 183 199 182 199 183 Social",
+    "Bu standartların sayısı son yıllarda giderek artıyor."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Ye%C5%9Fil_ekonomi?oldid=35877044",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Yeşil ekonomi](https://tr.wikipedia.org/wiki/Ye%C5%9Fil_ekonomi?oldid=35877044) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Yeşil ekonomi",
+    "oldid": 35877044,
+    "revision_timestamp": "2025-08-21T19:15:18Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Ye%C5%9Fil_ekonomi?oldid=35877044",
+    "redirected_from": "Yeşil ekonomi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Yeşil ekonomi",
+        "oldid": 35877044,
+        "permalink": "https://tr.wikipedia.org/wiki/Ye%C5%9Fil_ekonomi?oldid=35877044"
+      }
+    ]
+  }
+}

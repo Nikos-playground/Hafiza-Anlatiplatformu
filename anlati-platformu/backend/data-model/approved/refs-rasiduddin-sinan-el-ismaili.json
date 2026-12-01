@@ -1,0 +1,37 @@
+{
+  "record_id": "rasiduddin-sinan-el-ismaili",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "dai",
+      "title": "Dâî",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "hashasiler",
+      "title": "Haşhaşîler",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ibnu-l-cevzi",
+      "title": "İbnü'l-Cevzî",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kiyam-i-kiyamet",
+      "title": "Kıyâm-ı Kıyâmet",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "nizarilik",
+      "title": "Nizarîlik",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

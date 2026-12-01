@@ -1,0 +1,31 @@
+{
+  "id": "refs-sample-matbaa-1450",
+  "record_id": "sample-matbaa-1450",
+  "status": "pending",
+  "created_at": "2026-11-22T20:55:13Z",
+  "Benzer Olaylar": [
+    {
+      "id": "ref-kagidin-icadi-105",
+      "type": "E5_Event",
+      "title": "Kağıdın icadı (105)",
+      "score": 0.75,
+      "reason": "Kağıt üretimi, basımın yayılması için gerekli malzeme zincirinin parçası."
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "ref-ronesans",
+      "type": "E55_Type",
+      "title": "Rönesans",
+      "score": 0.65,
+      "reason": "Bilginin çoğaltılmasıyla beslenen tarihsel akım."
+    },
+    {
+      "id": "ref-reform",
+      "type": "E55_Type",
+      "title": "Reform",
+      "score": 0.62,
+      "reason": "Basılı metinlerin yayılmasıyla ilişkili dini ve toplumsal hareket."
+    }
+  ]
+}

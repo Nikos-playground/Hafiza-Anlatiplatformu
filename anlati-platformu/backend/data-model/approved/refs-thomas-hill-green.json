@@ -1,0 +1,49 @@
+{
+  "record_id": "thomas-hill-green",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "alman-felsefesi",
+      "title": "Alman felsefesi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "altyapi-ve-ustyapi",
+      "title": "Altyapı ve üstyapı",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "animizm",
+      "title": "Animizm",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "benedetto-croce",
+      "title": "Benedetto Croce",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bilincsiz-cikarsama",
+      "title": "Bilinçsiz çıkarsama",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "dilbilim",
+      "title": "Dilbilim",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "dogal-hukuk",
+      "title": "Doğal hukuk",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

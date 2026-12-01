@@ -1,0 +1,62 @@
+{
+  "id": "duygu-sosyolojisi",
+  "type": "E5_Event",
+  "title": "Duygu sosyolojisi",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "sosyoloji",
+  "core_sentence": "Duygu sosyolojisi, insani duyguların incelenmesini ele alarak, sosyolojik teoriler ve tekniklerden yararlanır.",
+  "detail_sentences": [
+    "Duygu sosyolojisi, insani duyguların incelenmesini ele alarak, sosyolojik teoriler ve tekniklerden yararlanır.",
+    "Sosyoloji modernleşmenin getirdiği olumsuz faktörler incelemek için ortaya çıktığından, birçok alt dalı da duygularla ilgilenmektedir.",
+    "Duygularla ilgilenen birçok araştırma bulunmaktadır, örnek olarak Georg Simmel, kentselleşmenin bireyler üzerindeki etkisini araştırırken, Karl Marx ise kapitalizmin insan varlığına zarar verdiğini belirtti.",
+    "Duygular, sosyal hayat içerisinde etkileşimden etkilenerek ortaya çıkar ve sosyoloji içerisinde minimum inceleme alanı olarak kendine yer bulur.",
+    "Sosyoloji alanında manipüle edilebilen \"duygular\", farklı amaçlar için kullanılabilir.",
+    "Kültürel sınıflaşmayı incelerken, bu sınıfın oluşmasına neden olan tiksinme, küçük görme duygularını ele almak gerekir.",
+    "Bireyler toplum içerisinde, toplum kurallarına ve ahlak kurallarına göre duygularımızı düzenlemeye çalışırız.",
+    "Bu yüzden ortaya çıkan grup etkileşim sistemi de, duyguların toplum içerisindeki gelişimini ve gerilim halindeki tepkileri incelemek için ortaya çıkmıştır.",
+    "Etnometodoloji, kuralların bilerek ihlal edilmesi sonucunda günlük ilkeler ile duygusal bağlılıkların birbirine bağlı olduğunu dile getirdi.",
+    "Örneğin yapılan bir çalışmada, iki gruba ayrılan öğrenciler incelendi.",
+    "Birinci grup aile evinde kalan öğrencilerden oluşurken diğer grup ise yatılı olarak kalan öğrencilerden oluşmaktaydı.",
+    "Aile yanında kalan öğrencilere duyguları sorulduğun; kabalık, düşüncesizlik, bencillik hisettiklerini belirtmektedirler.",
+    "Yatılı olarak kalan öğrenciler ise şaşkınlık, kaygı ve öfke duygularının ağır bastığını belirtmektedir.",
+    "David Kemper, yaşam içerisinde insanların ilişkilerinde iki boyutta olduklarını belirtir, statü ve güç.",
+    "Duygular, etkileşim sonucu bireylerin statülerini ve güçlerini değiştirerek ortaya çıktığını belirtti.",
+    "Sosyolog Chris Lucerne'e göre ise duyguların rengi bulunmamaktadır.",
+    "Kısaca iyi veya kötü diye bir duygu kavramı yoktur.",
+    "Lucerne'nin teorisine göre duygular, iletişim kurmamızdaki en büyük yardımcımız arasında bulunmaktadır.",
+    "Chris Lucerne ayrıca duygulara karşı hareketlerimi kontrol altında tutamadığımızı da belirtmektedir.",
+    "Sosyolog Randall Collins ise duyguların sevgi, nefret, yaşama arzusu vb. konular için enerjimizi depolayan güç olarak tanımlamaktadır.",
+    "Duygusal enerji çeşitli şekillerde eylemlere neden olur, flört etmek, ailece yemek yemek, organizasyonlara katılmak Collins'e göre duygusal enerjinin getirdikleridir.",
+    "Duygusal Kültür ve Kimlik (CEMİD) , ,"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Duygu_sosyolojisi?oldid=34424886",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:13:11Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Duygu sosyolojisi](https://tr.wikipedia.org/wiki/Duygu_sosyolojisi?oldid=34424886) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Duygu sosyolojisi",
+    "oldid": 34424886,
+    "revision_timestamp": "2024-11-30T17:20:15Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Duygu_sosyolojisi?oldid=34424886",
+    "redirected_from": "Duygu sosyolojisi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Duygu sosyolojisi",
+        "oldid": 34424886,
+        "permalink": "https://tr.wikipedia.org/wiki/Duygu_sosyolojisi?oldid=34424886"
+      }
+    ],
+    "record_id": "duygu-sosyolojisi"
+  }
+}

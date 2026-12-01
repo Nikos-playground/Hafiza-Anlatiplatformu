@@ -1,0 +1,53 @@
+{
+  "id": "vilayat-i-sitte",
+  "type": "E5_Event",
+  "title": "Vilâyat-ı Sitte",
+  "time_span": {
+    "begin": "1877",
+    "end": "1918"
+  },
+  "actors": [],
+  "place": "Türkiye",
+  "discipline": "tarih",
+  "core_sentence": "Vilayat-ı Sitte (ولایات سته; anlam: Altı vilayet, Altı il), 13 Temmuz 1878 tarihli Berlin Antlaşması'na göre Osmanlı Devleti'nin Erzurum, Van, Harput, Diyarbekir, Sivas, Bitlis olmak üzere altı vilayetin adı.",
+  "detail_sentences": [
+    "Vilayat-ı Sitte (ولایات سته; anlam: Altı vilayet, Altı il), 13 Temmuz 1878 tarihli Berlin Antlaşması'na göre Osmanlı Devleti'nin Erzurum, Van, Harput, Diyarbekir, Sivas, Bitlis olmak üzere altı vilayetin adı.",
+    "30 Ekim 1918 tarihli Mondros Mütarekesinin 24. maddesinde \"Altı Ermeni ili\" olarak bahsedilmiştir.",
+    "Ermeniler tarafından Batı Ermenistan (Ermenice: Արեւմտեան Հայաստան / Arevmdyan Hayasdan) olarak adlandırılan bölge Türkiye sınırları içerisindedir.",
+    "Vilayet-i Sitte, yani altı Vilayet tabiri 1877-1878 Osmanlı-Rus Savaşından sonra imzalanan Ayastefanos Ateşkes ve Berlin Antlaşmalarından sonra kullanılmaya başlanmıştır.",
+    "Adı geçen Vilayet-i Sitte; Erzurum, Sivas, Mamüratü'l-Aziz (Harput), Bitlis, Van ve Diyarbakır vilayetlerini kapsayan bir coğrafi bölge idi.",
+    "İngiltere, Rusya ve müttefikleri bölgede bir Ermeni Devleti kurulmasına zemin hazırlayacak bir ıslahat projesini tatbik etmeye çalışıyorlardı.",
+    "Bu devletler amaçlarına ulaşmak için Osmanlı Devleti'ne her türlü siyasi baskıyı yapmaktaydılar.",
+    "Bu tarihlerde bölgeyi teftişe giden Ahmet Şakir Paşa'nın verdiği raporlarda Ermenilerin Müslümanlardan daha iyi hayat şartlarına sahip olduklarını ve gerçek ıslahata Müslüman ahalinin muhtaç olduğunu raporunda ortaya koymuştu.",
+    "Burada asıl gayenin Ermenilerin maşa olarak kullanılıp bölgenin Osmanlılardan ayrılması olduğu düşünülüyordu.",
+    "Osmanlı Hükûmetinin ise Ermenileri bağımsızlığa götürecek her türlü siyasi baskıya direndiği iddia ediliyordu.",
+    "Yukarıda bahsedilen bu vilayetlerde Ermeniler lehine bir nüfus çoğunluğu mevcut değildi.",
+    "19. yüzyılın sonlarında yapılmış nüfus sayımları ile yabancı kaynaklardaki nüfus istatistikleri de bunu kanıtlamaktadır.",
+    "Vilâyat-ı Selâse (Üç İl: Kosova, Manastır ve Selanik) Elviye-i Selâse (Üç Liva: Batum, Kars ve Ardahan)"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Vil%C3%A2yat-%C4%B1_Sitte?oldid=36275101",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:58:49Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Vilâyat-ı Sitte](https://tr.wikipedia.org/wiki/Vil%C3%A2yat-%C4%B1_Sitte?oldid=36275101) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Vilâyat-ı Sitte",
+    "oldid": 36275101,
+    "revision_timestamp": "2025-10-28T07:45:16Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Vil%C3%A2yat-%C4%B1_Sitte?oldid=36275101",
+    "redirected_from": "Vilâyat-ı Sitte",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Vilâyat-ı Sitte",
+        "oldid": 36275101,
+        "permalink": "https://tr.wikipedia.org/wiki/Vil%C3%A2yat-%C4%B1_Sitte?oldid=36275101"
+      }
+    ],
+    "record_id": "vilayat-i-sitte"
+  }
+}

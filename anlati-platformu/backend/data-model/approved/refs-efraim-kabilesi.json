@@ -1,0 +1,19 @@
+{
+  "record_id": "efraim-kabilesi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "dan-kabilesi",
+      "title": "Dan kabilesi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "issakar-kabilesi",
+      "title": "İssakar kabilesi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

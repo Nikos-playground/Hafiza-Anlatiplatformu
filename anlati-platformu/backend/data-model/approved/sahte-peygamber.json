@@ -1,0 +1,52 @@
+{
+  "id": "sahte-peygamber",
+  "type": "E5_Event",
+  "title": "Sahte peygamber",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "din",
+  "core_sentence": "Sahte peygamber veya yalancı peygamber, teolojide peygamber olduğunu iddia eden ancak o dinin veya aynı gelenekten gelen başka dinlerin inananları tarafından peygamberliği kabul edilmeyen kişileri tanımlamak için kullanılan bir kavram.",
+  "detail_sentences": [
+    "Sahte peygamber veya yalancı peygamber, teolojide peygamber olduğunu iddia eden ancak o dinin veya aynı gelenekten gelen başka dinlerin inananları tarafından peygamberliği kabul edilmeyen kişileri tanımlamak için kullanılan bir kavram.",
+    "Bu kavram zaman zaman Mesih olduğunu iddia eden kişiler için sahte Mesih şeklinde de kullanılır.",
+    "Tarih boyunca başka dinlerin mensuplarınca sahte peygamber veya sahte Mesih addedilen kişiler kendilerine az veya çok taraftar bulmuşlardır.",
+    "Yahudilik bir Mesih beklentisi içinde olmakla beraber, Yahudilere göre İsa beklenen Mesih değildir; bu yüzden onun Mesihlik iddiası kabul edilmemiştir.",
+    "Yine Yahudilerin kendi içlerinden çıkan ve değişik Mesihlik iddialarında bulunan David Alroy, Sabetay Sevi, Gazzeli Natan gibi şahsiyetler Mesih olarak görülmemişlerdir.",
+    "İsa'nın geleceğini bildirdiği Paraklit bir kişi değil, Kutsal Ruh olduğundan Paraklit'i sahiplenen değişik isimlerin peygamberliği Hristiyanlarca reddedilmiştir.",
+    "Gnostikler, Paraklit'i Mani için bir meşruiyet kaynağı olarak ileri sürmüştür.",
+    "İsa kendisinden sonra sahte peygamberler geleceği ve onları meyvelerinden tanımak gerektiği ilkesine öğretileri arasında yer vermiştir.",
+    "Hristiyanlar peygamberlik iddiasında bulunan öğretilerin kurucuları Mani (bkz. Maniheizm), Muhammed (bkz. İslam), Joseph Smith (bkz. Mormonluk) gibi kişileri peygamber olarak tanımamıştır.",
+    "Kur'an'ın Ahzab Suresi'ne göre (ayet 40) son peygamber Muhammed'dir.",
+    "Muhammed'den sonra peygamberlik iddiasında bulunan öğretilerin kurucuları Bahaullah (bkz. Bahailik), Wallace D.",
+    "Fard (bkz. İslam Milleti) gibi kişiler Müslümanlarca peygamber olarak görülmezler."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Sahte_peygamber?oldid=35787542",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:26:13Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Sahte peygamber](https://tr.wikipedia.org/wiki/Sahte_peygamber?oldid=35787542) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Sahte peygamber",
+    "oldid": 35787542,
+    "revision_timestamp": "2025-08-08T14:37:00Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Sahte_peygamber?oldid=35787542",
+    "redirected_from": "Sahte peygamber",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Sahte peygamber",
+        "oldid": 35787542,
+        "permalink": "https://tr.wikipedia.org/wiki/Sahte_peygamber?oldid=35787542"
+      }
+    ],
+    "record_id": "sahte-peygamber"
+  }
+}

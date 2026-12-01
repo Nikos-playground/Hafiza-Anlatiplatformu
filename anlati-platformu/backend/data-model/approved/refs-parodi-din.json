@@ -1,0 +1,49 @@
+{
+  "record_id": "parodi-din",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "apateizm",
+      "title": "Apateizm",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "din-bu",
+      "title": "Din Bu",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "dispensasyonalizm",
+      "title": "Dispensasyonalizm",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "jineoloji",
+      "title": "Jineoloji",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kolektif-sorumluluk",
+      "title": "Kolektif sorumluluk",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "nihai-boeing-747-gambiti",
+      "title": "Nihai Boeing 747 gambiti",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "pastafaryanizm",
+      "title": "Pastafaryanizm",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

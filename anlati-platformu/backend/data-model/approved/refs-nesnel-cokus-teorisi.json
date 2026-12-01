@@ -1,0 +1,50 @@
+{
+  "record_id": "nesnel-cokus-teorisi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "efektif-alan-teorisi",
+      "title": "Efektif alan teorisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: gerçek"
+    },
+    {
+      "id": "kuantum-termodinamigi",
+      "title": "Kuantum termodinamiği",
+      "score": 0.99,
+      "reason": "Ortak kavram: vardır"
+    },
+    {
+      "id": "kuantum-mekanigi-tarihi",
+      "title": "Kuantum mekaniği tarihi",
+      "score": 0.99,
+      "reason": "Ortak kavram: kuantum"
+    },
+    {
+      "id": "tarih",
+      "title": "Tarih",
+      "score": 0.99,
+      "reason": "Ortak kavram: çünkü"
+    },
+    {
+      "id": "oyun-teorisi",
+      "title": "Oyun teorisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: davranış"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "bilim-kuantum-1925",
+      "title": "Kuantum Mekaniği: Heisenberg ve Schrödinger",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "dilci-felsefe",
+      "title": "Dilci felsefe",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

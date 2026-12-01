@@ -1,0 +1,19 @@
+{
+  "record_id": "antisemitizm",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "din-bilimleri",
+      "title": "Din bilimleri",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "tapinak",
+      "title": "Tapınak",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

@@ -1,0 +1,52 @@
+{
+  "id": "victor-frankenstein",
+  "type": "E5_Event",
+  "title": "Victor Frankenstein",
+  "time_span": {
+    "begin": "1931",
+    "end": "2011"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "bilim",
+  "core_sentence": "Victor Frankenstein Mary Shelley'in Frankenstein ya da Modern Prometheus isimli romanının baş karakteri.",
+  "detail_sentences": [
+    "Victor Frankenstein Mary Shelley'in Frankenstein ya da Modern Prometheus isimli romanının baş karakteri.",
+    "Edebiyatta çılgın bilim insanı tiplemesinin ilk örneklerindendir.",
+    "Cenevreli yargıç Alphonse Frankenstein ve karısı Caroline Beaufort Frankenstein'ın en büyük oğludur.",
+    "Ernest ve William adlı iki kardeşi vardır.",
+    "Yaratığı, tıp okumak için gittiği Ingolstadt'da yaratmıştır.",
+    "Mary Shelley bu karakteri yaratırken çoğunlukla Alman Simyacı Johann Konrad Dippel ve İtalyan bilim insanı Giovanni Aldini'den esinlenmiştir.",
+    "Peggy Webling'in oyunu Frankenstein;a game in Macabre ve bu oyundan hareket eden, romanın uyarlaması, 1931 yapımı, Universal'ın Frankenstein\"ında Victor Frankenstein ve arkadaşı Henry Clerval'ın ilk adları yer değiştirmiş, böylece baş karakterin adı Henry Frankenstein olmuştur.",
+    "Bu filmde ve romana dayanan devamı Frankenstein'ın gelini'nde aktör Colin Clive tarafından canlandırılmıştır.",
+    "2004'te Dean Koontz'un, orijinal romanın devamı olarak yazdığı, Frankenstein serisinde orijinal hikâyenin romandakinden daha farklı geliştiğini anlatmaktadır.",
+    "Helios soyadını seçen ve vücuduna elektrik vererek iki yüzyıl yaşamayı başaran Victor Frankenstein insan ırkını yok edip, kendi yarattığı yeni ırkını onların yerine geçirmeye çalışmaktadır ve hikâyesini öğrenip roman haline getiren Mary Shelley'e, romanında kendisini bir pişmanlık ve hayal kırıklığı örneği olarak gösterdiği için öfke duymaktadır.",
+    "2011'de Kenneth Oppel'in yazdığı Frankenstein'ın Çıraklık Dönemi serisinin ilk kitabı Karanlık İşler, karakterin çocukluk yıllarındaki ilk simya çalışmalarını anlatmaktadır.",
+    "Bu ilk kitapta Victor'un, Ernest ve William'dan başka Konrad adlı bir ikiz kardeşi bulunmaktadır ve çaresi bulunamayan bir hastalığa yakalanınca Victor kuzeni Elizabeth ve dostu Henry Clerval ile onu iyileştirmek için simya çalışmalarına başlarr ve bir hayat iksirinin sırrını keşfederler."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Victor_Frankenstein?oldid=38096148",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:07:10Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Victor Frankenstein](https://tr.wikipedia.org/wiki/Victor_Frankenstein?oldid=38096148) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Victor Frankenstein",
+    "oldid": 38096148,
+    "revision_timestamp": "2026-09-30T21:33:44Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Victor_Frankenstein?oldid=38096148",
+    "redirected_from": "Victor Frankenstein",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Victor Frankenstein",
+        "oldid": 38096148,
+        "permalink": "https://tr.wikipedia.org/wiki/Victor_Frankenstein?oldid=38096148"
+      }
+    ],
+    "record_id": "victor-frankenstein"
+  }
+}

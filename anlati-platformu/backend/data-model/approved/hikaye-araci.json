@@ -1,0 +1,55 @@
+{
+  "id": "hikaye-araci",
+  "type": "E5_Event",
+  "title": "Hikâye aracı",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "edebiyat",
+  "core_sentence": "Hikâye aracı tek amacı anlatının ilerlemesini sağlayan veya altarnetif olarak hikâyedeki bölümlerde zorluklar çıkmasına sebep olan, hikâyedeki nesne veya karakterlere verilen addır.",
+  "detail_sentences": [
+    "Hikâye aracı tek amacı anlatının ilerlemesini sağlayan veya altarnetif olarak hikâyedeki bölümlerde zorluklar çıkmasına sebep olan, hikâyedeki nesne veya karakterlere verilen addır.",
+    "Hikâyedeki, okuyucuyu rahatsız edebilen veya aşırı şaşırtan, yapmacık ya da keyfi olarak oluşturulmuş kurgusal bölümler okuyucunun güven derecesini azaltabildiği gibi iyi hazırlanmış bir kurgu veya kendiliğinden ortaya çıkan karakter ya da bölümler okuyucu tarafından kabul görüp hatta tahmin edilebilir.",
+    "Hikâye araçları bu kurguların oluşmasını sağlayan baş etkenlerdir.",
+    "Özellikle fantezi türü olmak üzere birçok hikâye türü nesne veya nesneleri büyük güçlere sahip şekilde sergilerler.",
+    "Genellikle hikâyeyi sürükleyen etki bu nesnenin kahraman tarafından karşıt kişiden önce bulunması ve bu gücün kötülük yerine iyilik amaçlı kullanılması olmaktadır.",
+    "Eğer nesne karşıt kişi ise bu sefer de bu karakteri yok etme amaçlı bir kurgu kurulabilir.",
+    "Bazı durumlarda hikâye aracı olan nesnenin yok edilmesi karşıt kişinin de yok edilmesini sağlayacaktır.",
+    "Indiana Jones film serilerinde, Jones genellikle mistik eserlerin peşinde koşmaktadır.",
+    "Kristal Kafatası Krallığı'nda Kristal Kafataslarını, Son macera'da Kutsal Kase'yi aramaktadır.",
+    "Hikâye aracı kavramı, Arap gecelerinin binbir gece masallarından olan ve arkeolojik keşif üzerinde seyahat eden bir grubu anlatan Pirinçten Şehir ile Orta Çağa kadar uzanmaktadır.",
+    "Sahra Çölü'ne yapılan yolculuk bir keresinde Süleyman'ın Cin'i tuzağa düşürebilmek için kullandığı pirinç gemisini bulabilmek adına yapılır.",
+    "Harry Potter serilerinin birçoğunda da hikâye için bir araç kullanılmıştır.",
+    "Örneğin Harry Potter ve Felsefe Taşı'nda Harry Hogwarts da özel güçleri olan büyülü bir taş olduğuna inanır.",
+    "Lord Voldemort'un vücudunu geri kazanabilmesi için bu taşa ihtiyacı vardır ve kurgu boyunca Harry taşı Voldemort'dan önce bulup onun geri dönüşünü engellemeye çalışır.",
+    "Tolkien'in Yüzüklerin Efendisi romanında da özel güçleri olan bir yüzüğü yok etme çalışmaları tüm roman boyunca hikâye için kullanılan başlıca araç olmuştur."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Hik%C3%A2ye_arac%C4%B1?oldid=32831306",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:35:26Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Hikâye aracı](https://tr.wikipedia.org/wiki/Hik%C3%A2ye_arac%C4%B1?oldid=32831306) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Hikâye aracı",
+    "oldid": 32831306,
+    "revision_timestamp": "2024-05-20T20:05:13Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Hik%C3%A2ye_arac%C4%B1?oldid=32831306",
+    "redirected_from": "Hikâye aracı",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Hikâye aracı",
+        "oldid": 32831306,
+        "permalink": "https://tr.wikipedia.org/wiki/Hik%C3%A2ye_arac%C4%B1?oldid=32831306"
+      }
+    ],
+    "record_id": "hikaye-araci"
+  }
+}

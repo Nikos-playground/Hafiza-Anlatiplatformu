@@ -1,0 +1,50 @@
+{
+  "record_id": "cumle-mantik",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "tumleme-mantik",
+      "title": "Tümleme (mantık)",
+      "score": 0.99,
+      "reason": "Ortak kavram: doğru"
+    },
+    {
+      "id": "korkuluk-mantik-hatasi",
+      "title": "Korkuluk mantık hatası",
+      "score": 0.99,
+      "reason": "Ortak kavram: kullanılan"
+    },
+    {
+      "id": "mantik-baglaci",
+      "title": "Mantık bağlacı",
+      "score": 0.99,
+      "reason": "Ortak kavram: kullanılan"
+    },
+    {
+      "id": "saf-kume",
+      "title": "Saf küme",
+      "score": 0.99,
+      "reason": "Ortak kavram: boş"
+    },
+    {
+      "id": "klasik-mantik",
+      "title": "Klasik mantık",
+      "score": 0.97,
+      "reason": "Ortak kavram: kullanılan"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "halk",
+      "title": "Halk",
+      "score": 0.77,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "emeviler",
+      "title": "Emevîler",
+      "score": 0.73,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

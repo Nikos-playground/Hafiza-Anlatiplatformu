@@ -1,0 +1,50 @@
+{
+  "record_id": "izmir-yuksek-teknoloji-enstitusu",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "georgia-teknoloji-enstitusu",
+      "title": "Georgia Teknoloji Enstitüsü",
+      "score": 0.99,
+      "reason": "Ortak kavram: bulunan"
+    },
+    {
+      "id": "kaliforniya-teknoloji-enstitusu",
+      "title": "Kaliforniya Teknoloji Enstitüsü",
+      "score": 0.99,
+      "reason": "Ortak kavram: bulunan"
+    },
+    {
+      "id": "t3-vakfi",
+      "title": "T3 Vakfı",
+      "score": 0.99,
+      "reason": "Ortak kavram: yüksek"
+    },
+    {
+      "id": "izmir-ekonomi-universitesi",
+      "title": "İzmir Ekonomi Üniversitesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: bulunan"
+    },
+    {
+      "id": "malzeme-bilimi",
+      "title": "Malzeme bilimi",
+      "score": 0.99,
+      "reason": "Ortak kavram: araştırma"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "ekonomi-egitimi",
+      "title": "Ekonomi eğitimi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "gazi-universitesi-fen-edebiyat-fakultesi",
+      "title": "Gazi Üniversitesi Fen Edebiyat Fakültesi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

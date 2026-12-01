@@ -1,0 +1,50 @@
+{
+  "record_id": "grup-teorisi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "kumeler-teorisi",
+      "title": "Kümeler teorisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: dalıdır"
+    },
+    {
+      "id": "sayilar-teorisi",
+      "title": "Sayılar teorisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: temel"
+    },
+    {
+      "id": "matematiksel-mantik",
+      "title": "Matematiksel mantık",
+      "score": 0.99,
+      "reason": "Ortak kavram: temel"
+    },
+    {
+      "id": "sira-teorisi",
+      "title": "Sıra teorisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: arasındaki"
+    },
+    {
+      "id": "olasilik-teorisi",
+      "title": "Olasılık teorisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: temel"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "dilbilimsel-antropoloji",
+      "title": "Dilbilimsel antropoloji",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "askeri-sosyoloji",
+      "title": "Askerî sosyoloji",
+      "score": 0.83,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

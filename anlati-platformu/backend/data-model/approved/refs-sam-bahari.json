@@ -1,0 +1,50 @@
+{
+  "record_id": "sam-bahari",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "turkiye-de-medya",
+      "title": "Türkiye'de medya",
+      "score": 0.99,
+      "reason": "Ortak kavram: devam"
+    },
+    {
+      "id": "arap-2010",
+      "title": "Arap Baharı",
+      "score": 0.99,
+      "reason": "Ortak kavram: dizi"
+    },
+    {
+      "id": "irtidad",
+      "title": "İrtidad",
+      "score": 0.99,
+      "reason": "Ortak kavram: hapis"
+    },
+    {
+      "id": "irak-2003",
+      "title": "Irak Savaşı",
+      "score": 0.99,
+      "reason": "Ortak kavram: geri"
+    },
+    {
+      "id": "arap-kisi",
+      "title": "Arap Kışı",
+      "score": 0.99,
+      "reason": "Ortak kavram: eden"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "1968-kusagi-protestolari",
+      "title": "1968 kuşağı protestoları",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ulusal-antropoloji-muzesi-ispanya",
+      "title": "Ulusal Antropoloji Müzesi (İspanya)",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

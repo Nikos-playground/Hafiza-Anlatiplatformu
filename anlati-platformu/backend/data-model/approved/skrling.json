@@ -1,0 +1,59 @@
+{
+  "id": "skrling",
+  "type": "E5_Event",
+  "title": "Skræling",
+  "time_span": {
+    "begin": "2000",
+    "end": "2005"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "antropoloji",
+  "core_sentence": "Skræling (çoğul hali skrælingar), Grönland’da yaşayan Vikinglerin Grönland’da yaşayan Thule halkına verdikleri isim.",
+  "detail_sentences": [
+    "Skræling (çoğul hali skrælingar), Grönland’da yaşayan Vikinglerin Grönland’da yaşayan Thule halkına verdikleri isim.",
+    "Buradaki Vikingler, Vinland olarak adlandırdıkları bölgede Kuzey Amerika kıtasına yaptıkları keşiflerde karşılaştıkları yerel halkları da bu isimle tanımlamışlardır.",
+    "Kelime olarak skræling Orta Çağ Grönland Vikingleri tarafından konuşulan eski Viking lehçesinden günümüze kadar gelen tek kelimedir.",
+    "Modern İzlandacada skrælingi, barbar veya yabancı anlamına gelmektedir.",
+    "Kelimenin kökeni bilinmemekle beraber eski Viking lehçesinde deri anlamına gelen skrá kelimesiyle bağı olması düşünülmektedir.",
+    "Vikinglerin karşılaştıkları İnuit, Thule ve Dorset halkları, yünlü elbiseler giyen Vikinglerin aksine deri kıyafetler giymekteydiler.",
+    "Bazı araştırmacılar ise skrælingi kelimesini İskandinav dillerindeki skral veya İzlandacadaki skrælna kelimesinden geldiğini savunmuşlardır.",
+    "Bu kelime çoğunlukla zayıf, hasta veya çelimsiz anlamına gelmektedir.",
+    "Ancak bu savın geçerli olduğuna dair bir kanıt bulunamamıştır, kelime bu haliyle Orta Çağ metinlerinde geçmemektedir.",
+    "Modern Norveççede ise skræeling güçsüz anlamına gelmektedir.",
+    "Babcock’un konuyla ilgili kitabında iddia ettiği bir teoriye göre skræling kelimesi Vikinglerin temas ettiği yerli bir halkın ismi de olabilir.",
+    "Kuzey Amerika’da bulunan skrælingar ilk olarak İzlanda Sagalarında geçmektedir.",
+    "Bu efsanede Grönland’daki Vikinglerin Amerika kıtasına yerleşmek için gittiklerinde bu yerli halkla teması da anlatılmaktadır.",
+    "Efsanede anlatılan ve Vinland olarak adlandırılan yerin ormanlık olduğu ve yiyecek sıkıntısı bulunmadığı (hatta üzüm yetiştiği) belirtiliyor.",
+    "Buna göre Vikinglerin ilk yerleştikleri yerin günümüz Kanada sınırları içerisinde doğu sahillerinde olması beklenebilir.",
+    "Fitzhugh, in Vikings: The North Atlantic Saga.",
+    "Washington, DC: Smithsonian Institution, 2000. s.193-205.",
+    "Hans Christian Gulløv, Grønlands Forhistorie, Copenhagen: Gyldendal, 2005.",
+    "Kolomb Öncesi Okyanus Ötesi Temas L'Anse aux Meadows Vinland Haritası Vikingler İnuitler ve İnuit halkları"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Skr%C3%A6ling?oldid=36409544",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:57:57Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Skræling](https://tr.wikipedia.org/wiki/Skr%C3%A6ling?oldid=36409544) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Skræling",
+    "oldid": 36409544,
+    "revision_timestamp": "2025-11-17T21:22:27Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Skr%C3%A6ling?oldid=36409544",
+    "redirected_from": "Skræling",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Skræling",
+        "oldid": 36409544,
+        "permalink": "https://tr.wikipedia.org/wiki/Skr%C3%A6ling?oldid=36409544"
+      }
+    ],
+    "record_id": "skrling"
+  }
+}

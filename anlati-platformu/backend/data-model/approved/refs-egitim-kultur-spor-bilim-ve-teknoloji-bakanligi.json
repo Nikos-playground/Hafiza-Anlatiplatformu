@@ -1,0 +1,50 @@
+{
+  "record_id": "egitim-kultur-spor-bilim-ve-teknoloji-bakanligi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "dunya-bellegi-programi",
+      "title": "Dünya Belleği Programı",
+      "score": 0.99,
+      "reason": "Ortak kavram: üzere"
+    },
+    {
+      "id": "ekonomi-bakanligi-azerbaycan",
+      "title": "Ekonomi Bakanlığı (Azerbaycan)",
+      "score": 0.99,
+      "reason": "Ortak kavram: ocak"
+    },
+    {
+      "id": "marie-curie",
+      "title": "Marie Curie",
+      "score": 0.99,
+      "reason": "Ortak kavram: uluslararası"
+    },
+    {
+      "id": "giyilebilir-teknoloji",
+      "title": "Giyilebilir teknoloji",
+      "score": 0.99,
+      "reason": "Ortak kavram: genel"
+    },
+    {
+      "id": "huari-bumedyen-fen-ve-teknoloji-universitesi",
+      "title": "Huari Bumedyen Fen ve Teknoloji Üniversitesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: olmak"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "stuttgart-bilimsel-illustratorler-veritabani-1450-1950",
+      "title": "Stuttgart Bilimsel İllüstratörler Veritabanı 1450-1950",
+      "score": 0.95,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "uluslararasi-felsefe-olimpiyati",
+      "title": "Uluslararası Felsefe Olimpiyatı",
+      "score": 0.92,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

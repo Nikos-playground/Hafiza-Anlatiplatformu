@@ -1,0 +1,54 @@
+{
+  "id": "ankara-haci-bayram-veli-universitesi",
+  "type": "E5_Event",
+  "title": "Ankara Hacı Bayram Veli Üniversitesi",
+  "time_span": {
+    "begin": "1500",
+    "end": "2023"
+  },
+  "actors": [],
+  "place": "Türkiye",
+  "discipline": "tarih",
+  "core_sentence": "Ankara Hacı Bayram Veli Üniversitesi (AHBV), 2018 yılında Ankara'da kurulan bir devlet üniversitesidir.",
+  "detail_sentences": [
+    "Ankara Hacı Bayram Veli Üniversitesi (AHBV), 2018 yılında Ankara'da kurulan bir devlet üniversitesidir.",
+    "18 Mayıs 2018 tarihinde Gazi Üniversitesinden ayrılarak oluşturulmuştur.",
+    "Mevcut rektörü 2 Ağustos 2023 tarihinden beri Prof. Dr. Naci Bostancı'dır.",
+    "Ankara Hacı Bayram Veli Üniversitesi, kısa adıyla HBV, 18 Mayıs 2018 tarihinde Gazi Üniversitesinden ayrılarak kurulan Türkiye'deki bir devlet üniversitesidir.",
+    "Gazi Üniversitesi Hukuk Fakültesi, İktisadi ve İdari Bilimler Fakültesi, Edebiyat Fakültesi gibi 7141 sayılı kanun uyarınca Gazi Üniversitesinden ayrılan bazı fakülteler yeni kurulan Ankara Hacı Bayram Veli Üniversitesinin bir parçası haline gelmiştir.",
+    "Ankara, Beşevler'de konuşlanan yerleşkesi, şehir merkezinde olmakla birlikte, rektörlük kampüsüne de yaklaşık 1500 metre uzaklıktadır.",
+    "Metro, belediye ve halk otobüsü, dolmuş gibi toplu taşıma araçlarıyla ulaşım mümkündür.",
+    "75 araçlık kapalı otoparkı ve yaklaşık 300 araçlık açık otoparkı bulunan fakültede, 480 oturaklı kapalı spor salonu, açık hava basketbol sahası, içinde sauna bulunan fitness salonu, seminer, sempozyum, panel ve törenlerin yapıldığı 100.",
+    "Yıl Kültür Merkezi gibi yapılar bulunmaktadır.",
+    "Bünyesinde Hukuk Fakültesi, İktisadi ve İdari Bilimler Fakültesi ve Finansal Bilimler Fakültesi bulunan Beşevler Yerleşkesi, Türk siyasetinde aktif olan birçok ünlü ismi mezun etmiştir.",
+    "Cumhuriyet Halk Partisinin lideri Kemal Kılıçdaroğlu ve Milliyetçi Hareket Partisinin lideri Devlet Bahçeli, söz konusu İktisadi ve İdari Bilimler Fakültesinden mezun olmuşlardır.",
+    "Edebiyat Fakültesi Finansal Bilimler Fakültesi Güzel Sanatlar Fakültesi Hukuk Fakültesi İktisadi ve İdari Bilimler Fakültesi İlahiyat Fakültesi İletişim Fakültesi Polatlı Fen Edebiyat Fakültesi Sanat ve Tasarım Fakültesi Turizm Fakültesi Yüksekokullar (4 yıllık).",
+    "Tapu Kadastro Yüksekokulu Yabancı Diller Yüksekokulu Meslek Yüksek Okulları (2 yıllık).",
+    "Adalet MYO Mutfak Sanatları MYO Polatlı Sosyal Bilimler MYO Polatlı Teknik Bilimler MYO Dergiler."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Ankara_Hac%C4%B1_Bayram_Veli_%C3%9Cniversitesi?oldid=37724871",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:06:54Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Ankara Hacı Bayram Veli Üniversitesi](https://tr.wikipedia.org/wiki/Ankara_Hac%C4%B1_Bayram_Veli_%C3%9Cniversitesi?oldid=37724871) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Ankara Hacı Bayram Veli Üniversitesi",
+    "oldid": 37724871,
+    "revision_timestamp": "2026-08-09T12:03:49Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Ankara_Hac%C4%B1_Bayram_Veli_%C3%9Cniversitesi?oldid=37724871",
+    "redirected_from": "Ankara Hacı Bayram Veli Üniversitesi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Ankara Hacı Bayram Veli Üniversitesi",
+        "oldid": 37724871,
+        "permalink": "https://tr.wikipedia.org/wiki/Ankara_Hac%C4%B1_Bayram_Veli_%C3%9Cniversitesi?oldid=37724871"
+      }
+    ],
+    "record_id": "ankara-haci-bayram-veli-universitesi"
+  }
+}

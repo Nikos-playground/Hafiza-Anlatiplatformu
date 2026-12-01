@@ -1,0 +1,61 @@
+{
+  "id": "latin-edebiyati",
+  "type": "E5_Event",
+  "title": "Latin edebiyatı",
+  "time_span": {
+    "begin": "2000",
+    "end": "2000"
+  },
+  "actors": [],
+  "place": "Dünya",
+  "discipline": "edebiyat",
+  "core_sentence": "Latin edebiyatı ya da Roma edebiyatı, Antik Roma yazılı kültürünün oluşturduğu edebî birikim. Yunan edebiyatının etkisinde olan bu edebiyat Yunan edebiyatının devamı niteliğindedir.",
+  "detail_sentences": [
+    "Latin edebiyatı ya da Roma edebiyatı, Antik Roma yazılı kültürünün oluşturduğu edebî birikim. Yunan edebiyatının etkisinde olan bu edebiyat Yunan edebiyatının devamı niteliğindedir.",
+    "Tam olarak saptanamayan bir tarihten Birinci Pön Savaşı'nın sonuna dek olan dönem. Eski Latince eserler verilen bu döneme ayrıca Erken Latin Edebiyatı adı da verilir.",
+    "Latin edebiyatının en büyük üç şairinin yetiştiği ve eserler verdiği dönem olarak nitelendirilmektedir.",
+    "MÖ 240-80 Latin edebiyatının ilk veya başlangıç çağı",
+    "Kum Tanelerini Saymak: Latin Şiirinde Öznel Zaman Algısına Kavramsal Metafor Açısından Bakış.",
+    "En verimli ve parlak dönemini MÖ 78 ile MS 14 yılları arasında Altın Çağ adı verilen dönemde yaşamıştır.",
+    "Bu dönemde şair Vergilius, Horatius, Ovidius, Titus Livius, Tacitus ve Seneca'nın eserleriyle karşılaşılır.",
+    "İç savaşlardan sonra gelen Augustus dönemi ile başlayan Pax Romana barış ve iç huzuru getirmiştir.",
+    "Augustus döneminden başlayarak dışarıda toprak ele geçirmek amacıyla çıkılan seferler de gittikçe azalmıştır.",
+    "İmparatorların pek çoğu Roma İmparatorluğu'nun yeterince büyüdüğünü kabul etmişlerdir.",
+    "Bu dönemde ele geçirilen toprakların büyük bir kesimi Yunan ve Roma kültürünün izlerini taşıyacaktır ve birçoğunda da Latince egemen olacaktır.",
+    "yüzyıllarda daha çok yayılarak ve düşünülmeyen gelişmelerle birlikte ilerlemesini sürdürür.",
+    "MÖ 241'den Sulla'nın MÖ 78'deki ölümüne dek olan dönem.",
+    "Sulla'nın ölümünden 14'te Augustus'un ölümüne dek süren dönem.",
+    "Klasik Dönem adı da verilmekte olup iki alt başlıkta incelenmektedir.",
+    "Sulla'nın ölümünden MÖ 44'te Caesar'ın ya da MÖ 43'te Cicero'nun ölümüne dek.",
+    "Konsül, söylevci Cicero ile Lucreitus'un yapıtlarının gerçekleştiği dönemdir.",
+    "Yazarların didaktik üslubu dolayısıyla bir söylev dönemi havasında geçmiştir.",
+    "Bununla birlikte dışarıdaki genişleme bu dönem boyunca sürmüştür.",
+    "İmparatorluk Dönemi de denen bu çağ da kendi içinde üçe ayrılır.",
+    "193'ten Corpus Iuris Civilis'in yürürlüğe girmesine dek (550).",
+    "Hristiyan dünyası bu edebiyat sayesinde tüm Avrupa'da kendisini ifade etmeyi sürdürmüştür."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Latin_edebiyat%C4%B1?oldid=33916847",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Latin edebiyatı](https://tr.wikipedia.org/wiki/Latin_edebiyat%C4%B1?oldid=33916847) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Latin edebiyatı",
+    "oldid": 33916847,
+    "revision_timestamp": "2024-09-29T18:13:28Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Latin_edebiyat%C4%B1?oldid=33916847",
+    "redirected_from": "Latin edebiyatı",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Latin edebiyatı",
+        "oldid": 33916847,
+        "permalink": "https://tr.wikipedia.org/wiki/Latin_edebiyat%C4%B1?oldid=33916847"
+      }
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "record_id": "celal-sahir-erozan",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "abdulhak-hamit-tarhan",
+      "title": "Abdülhak Hâmit Tarhan",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bilge-karasu",
+      "title": "Bilge Karasu",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ismail-hikmet-ertaylan",
+      "title": "İsmail Hikmet Ertaylan",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "samim-kocagoz",
+      "title": "Samim Kocagöz",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "turk-edebiyatinda-siir",
+      "title": "Türk edebiyatında şiir",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "turkcede-italyan-edebiyati",
+      "title": "Türkçede İtalyan edebiyatı",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "turkiye-de-tek-partili-donem",
+      "title": "Türkiye'de tek partili dönem",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

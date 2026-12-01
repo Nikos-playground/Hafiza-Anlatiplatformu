@@ -1,0 +1,52 @@
+{
+  "id": "yerel-toplum",
+  "type": "E5_Event",
+  "title": "Yerel toplum",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "sosyoloji",
+  "core_sentence": "Yerel toplum, (İngilizce: Local community) yeryüzünün belli bir bölgesinde yaşayan ve düşünce, duygu, ilgi ve uğraşı bakımından ortak özellikler taşıyan, kimi durumlarda aralarında akrabalık bağları da bulunan insan topluluğu.",
+  "detail_sentences": [
+    "Yerel toplum, (İngilizce: Local community) yeryüzünün belli bir bölgesinde yaşayan ve düşünce, duygu, ilgi ve uğraşı bakımından ortak özellikler taşıyan, kimi durumlarda aralarında akrabalık bağları da bulunan insan topluluğu.",
+    "Genellikle bir haneden daha büyük sosyal birimler için kullanılır.",
+    "Şehir, kasaba ve köyler yerel toplum örnekleridir.",
+    "Toplum veya topluluk duygusu, insanların karşılıklı bağlantı ve bağımlılıklarını; ortak sorumluluk ve hedef algılarını ifade eder.",
+    "Bir topluluğu anlamak o topluluğun ihtiyaç ve kaynakları hakkında bilgi sahibi olmayı, o topluluğa saygı duyarak kilit topluluk üyelerini programlara dahil etmeyi gerektirir.",
+    "Aksi takdirde söz konusu topluluk hakkında isabetli bilgi elde edilemeyecektir.",
+    "Toplum kelimesi İngilizce community kelimesinin karşılığı olarak getirilmiştir.",
+    "Köken bakımından \"mecmu\" manasındaki toplu kelimesi ile +Im ekinin birleştirilmesiyle oluşturulmuştur.",
+    "Bu şekilde anlamı \"Aynı toprak parçası üzerinde bir arada yaşayan ve temel çıkarlarını sağlamak için iş birliği yapan insanların tümü, cemiyet\" şeklinde olmaktadır.",
+    "Yerel kelimesi de \"yöresel\" manasına gelmektedir ve birlikte \"belirli bir bölgede, ortak bir özellik veya özellikler etrafında bir arada yaşayan topluluk\" şeklinde bir mana kazanır.",
+    "İngilizce community kelimesi ise Fransızca communauté “topluluk, cemaat” sözcüğünden alıntıdır.",
+    "Bu sözcük Geç Latince'de aynı anlama gelen communalitas sözcüğünden evrilmiştir ve Latince communalis “umuma ait” sözcüğünden +itas ekiyle türetilmiştir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Yerel_toplum?oldid=34166079",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:15:03Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Yerel toplum](https://tr.wikipedia.org/wiki/Yerel_toplum?oldid=34166079) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Yerel toplum",
+    "oldid": 34166079,
+    "revision_timestamp": "2024-11-03T10:35:50Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Yerel_toplum?oldid=34166079",
+    "redirected_from": "Yerel toplum",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Yerel toplum",
+        "oldid": 34166079,
+        "permalink": "https://tr.wikipedia.org/wiki/Yerel_toplum?oldid=34166079"
+      }
+    ],
+    "record_id": "yerel-toplum"
+  }
+}

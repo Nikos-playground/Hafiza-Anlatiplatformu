@@ -1,0 +1,52 @@
+{
+  "id": "ceatl",
+  "type": "E5_Event",
+  "title": "CEATL",
+  "time_span": {
+    "begin": "1987",
+    "end": "1993"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "edebiyat",
+  "core_sentence": "CEATL (Conseil Européen des Associations de Traducteurs Littéraires – Avrupa Kitap Çevirmenleri Birlikleri Konseyi), kâr amacı gütmeyen uluslararası bir birliktir.",
+  "detail_sentences": [
+    "CEATL (Conseil Européen des Associations de Traducteurs Littéraires – Avrupa Kitap Çevirmenleri Birlikleri Konseyi), kâr amacı gütmeyen uluslararası bir birliktir.",
+    "Belçika yasalarına tabi olan kurum, kitap çevirisi ile kitap çevirmenlerinin temsilciliğini üstlenir.",
+    "Avrupa ülkelerinin kitap çevirmenleri dernek ve birlikleri CEATL'a üye olabilir.",
+    "1987 yılında Arles kentindeki Kitap Çevirmenleri Kongresi sırasında, Avrupa çapında bir birlik kurma fikrine sahip kitap çevirmenleri arasında gayriresmî bir toplantı gerçekleştirildi.",
+    "Ama CEATL'ın Belçika yasalarına göre kâr amacı gütmeyen uluslararası bir birlik olarak kurulması, ancak 1993 yılında, İtalya'nın Procida adasında gerçekleşebildi.",
+    "Kurucu üye ülkeler Almanya, Avusturya, Belçika, İspanya, Fransa, Yunanistan, İtalya, Hollanda ve İsviçre oldular.",
+    "Bugün, CEATL 24 Avrupa ülkesinden 29 birliği barındırmaktadır ve yaklaşık 8500 bireysel eser sahibini temsil etmektedir.",
+    "Son yıllarda kimi eski Doğu Bloku ülkeleri ve Türkiye'den birlikler (Çevbir) de örgüte katılmıştır.",
+    "CEATL'ın biri iç biri dış olmak üzere iki hedefi vardır.",
+    "İçte üye ülkelerdeki kitap çevirmenlerinin ve çevirilerinin durumuyla ilgili bilgi toplar ve bu ülkelerdeki deneyimleri ve en iyi uygulama örneklerini paylaşır.",
+    "Dışta CEATL Avrupa bağlamında kitap çevirmenlerinin yasal, toplumsal ve ekonomik çıkarlarını savunur, buna Avrupa Birliği nezdinde lobicilik faaliyetleri yürütmek ve mesleği ya da kitap çevirisinin niteliğini etkileyen olay ve eğilimlere kamu tepkisi yaratmak da dâhildir.",
+    "Üye örgütleri, kendi ülkelerindeki kitap çevirmenlerinin konumunu güçlendirmek amacıyla münferiden destekler."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/CEATL?oldid=33857692",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:03:33Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - CEATL](https://tr.wikipedia.org/wiki/CEATL?oldid=33857692) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "CEATL",
+    "oldid": 33857692,
+    "revision_timestamp": "2024-09-22T21:18:25Z",
+    "permalink": "https://tr.wikipedia.org/wiki/CEATL?oldid=33857692",
+    "redirected_from": "CEATL",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "CEATL",
+        "oldid": 33857692,
+        "permalink": "https://tr.wikipedia.org/wiki/CEATL?oldid=33857692"
+      }
+    ],
+    "record_id": "ceatl"
+  }
+}

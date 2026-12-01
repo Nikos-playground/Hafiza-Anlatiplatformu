@@ -1,0 +1,61 @@
+{
+  "id": "sadrettin-konevi-camii",
+  "type": "E5_Event",
+  "title": "Sadrettin Konevi Camii",
+  "time_span": {
+    "begin": "1274",
+    "end": "1899"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "din",
+  "core_sentence": "Sadrettin Konevi Camii, Konya'da 13. yüzyıl Selçuklu dönemine ait tarihi cami.",
+  "detail_sentences": [
+    "Sadrettin Konevi Camii, Konya'da 13. yüzyıl Selçuklu dönemine ait tarihi cami.",
+    "Caminin Sadreddin Konevî'nin türbesinin cami bahçesinde olmasıyla ayrı bir önemi vardır.",
+    "Şehrin merkez Meram ilçesinde, aynı isimli Şeyh Sadrettin mahallesinde bulunan cami Meram Müftülüğüne bağlı ve faal durumdadır.",
+    "Cami girişindeki kitabeye göre, mutasavvıf Sadrettin Konevi adına 1274 yılında inşa edilmiştir.",
+    "Konya Valisi Ferit Paşa tarafından 1899 yılında kapsamlı bir tadilattan geçirilmiştir.",
+    "Bu tadilata dair kitabe de cami girişinde bulunmaktadır.",
+    "Cami dikdörtgen yapılıdır ve kesme taş ile moloz taştan inşa edilmiştir.",
+    "Bu kapı üzerindeki mahfilde küçük bir kütüphane bulunur.",
+    "Yine giriş kapısının yan tarafından türbeye geçilmektedir.",
+    "İlk yapıldığı zamanlarda çinilerle bezeli olan caminin bu süslemeleri zaman içinde yok olmuştur.",
+    "Fakat sivri kemerli mihrabı üzerindeki çini süslemeleri hâlen görülebilir.",
+    "Caminin ilk inşasındaki kitabe hala sağlamdır.",
+    "Kitabenin metni şu şekildedir: Enşa hazihi'l-imarati'l-mübaraketi mea't-türbeti'lleti fı'ha li'ş-Şeyhi'l-imami'l&shy; muhakkıkı'l-alimi'r-rabbani Sadru'd-din Muhammed ibnü ishak ibnü Muhammed razıyallahü anhü.",
+    "Ve daru'l-kütübi'lleti fıha lehi eyzan mea kütübihi'l-mevküfeti aleyha kema zükira zalike ve şu rita ve beyyine fı'l-vakfiyyeti.",
+    "Bi resmi'l-fukarai's-salihiyne min ashabihi'l-müteveccihiyne bikulübihim ve kalibihim ilailahi tea la fı şuhüri senetin selasün ve seb'ine ve sittemiye.",
+    "Günümüz Türkçe çevirisi: \"Bu mübarek mamure, içindeki muhakkık ve rabbani alim Sadreddin Muhammed b.",
+    "Muhammed'in türbesi; vaktiyesinde şartları belli edildiği ve yazıldığı vechile, kendisinin vakfeylediği kitapları ihtiva eden kütüphanesiyle beraber, ashabından kalbieri ve kalıplarıyla Allah'a yönelen salih fakirler adına 673/1274 yılı aylarında yapıldı.\" Türbe.",
+    "Sadreddin Konevî'ye ait olan türbe caminin doğusundadır.",
+    "Klasik Selbuklu kümbetlerine benzer konik bir çatısı vardır.",
+    "Bu çatı ahşaptır ve kafes şeklinde örülüdür.",
+    "Sanduka mermerden olup ilk zamanlarda üzerinin açık olduğu bilinmektedir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Sadrettin_Konevi_Camii?oldid=36711401",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:26:39Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Sadrettin Konevi Camii](https://tr.wikipedia.org/wiki/Sadrettin_Konevi_Camii?oldid=36711401) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Sadrettin Konevi Camii",
+    "oldid": 36711401,
+    "revision_timestamp": "2026-01-26T00:48:32Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Sadrettin_Konevi_Camii?oldid=36711401",
+    "redirected_from": "Sadrettin Konevi Camii",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Sadrettin Konevi Camii",
+        "oldid": 36711401,
+        "permalink": "https://tr.wikipedia.org/wiki/Sadrettin_Konevi_Camii?oldid=36711401"
+      }
+    ],
+    "record_id": "sadrettin-konevi-camii"
+  }
+}

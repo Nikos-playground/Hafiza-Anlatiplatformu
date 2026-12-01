@@ -1,0 +1,47 @@
+{
+  "id": "hacettepe-universitesi-sosyoloji-bolumu",
+  "type": "E5_Event",
+  "title": "Hacettepe Üniversitesi Sosyoloji Bölümü",
+  "time_span": {
+    "begin": "1967",
+    "end": "2018"
+  },
+  "actors": [],
+  "place": "Dünya",
+  "discipline": "sosyoloji",
+  "core_sentence": "Hacettepe Üniversitesi Sosyoloji Bölümü, 1967 yılında Profesör Doktor Nihat Nirun başkanlığında kurulmuştur.",
+  "detail_sentences": [
+    "Hacettepe Üniversitesi Sosyoloji Bölümü, 1967 yılında Profesör Doktor Nihat Nirun başkanlığında kurulmuştur.",
+    "Sosyoloji bölümünde tarih ve felsefe bölümleri ile çift anadal imkânı ve üniversitede kayıtlı diğer bölüm öğrencilerine açık olan yandal eğitimi sunulmaktadır.",
+    "2017-2018 öğretim yılı verilerine göre; lisans programına kayıtlı 441 öğrenci, yüksek lisans programına kayıtlı 104 öğrenci, kadın ve toplumsal cinsiyet çalışmaları yüksek lisans programına kayıtlı 51 öğrenci ve doktora programına kayıtlı 62 öğrenci öğrenim görmektedir.",
+    "Bölümde; 2017-2018 öğretim yılı itibarıyla 5 profesör, 5 doçent, 3 yardımcı doçent ve 1 öğretim görevlisi bulunmaktadır.",
+    "Bölümde; lisans, bilim hazırlığı, yüksek lisans, doktora ve kadın ve toplumsal cinsiyet çalışmaları yüksek lisans programları bulunmaktadır.",
+    "Profesör Doktor Tuğça Poyraz Tacoğlu",
+    "Doçent Doktor Aslıhan Öğün Boyacıoğlu",
+    "Yardımcı Doçent Doktor Halim Çavuşoğlu"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Hacettepe_%C3%9Cniversitesi_Sosyoloji_B%C3%B6l%C3%BCm%C3%BC?oldid=32824289",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Hacettepe Üniversitesi Sosyoloji Bölümü](https://tr.wikipedia.org/wiki/Hacettepe_%C3%9Cniversitesi_Sosyoloji_B%C3%B6l%C3%BCm%C3%BC?oldid=32824289) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Hacettepe Üniversitesi Sosyoloji Bölümü",
+    "oldid": 32824289,
+    "revision_timestamp": "2024-05-20T10:44:07Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Hacettepe_%C3%9Cniversitesi_Sosyoloji_B%C3%B6l%C3%BCm%C3%BC?oldid=32824289",
+    "redirected_from": "Hacettepe Üniversitesi Sosyoloji Bölümü",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Hacettepe Üniversitesi Sosyoloji Bölümü",
+        "oldid": 32824289,
+        "permalink": "https://tr.wikipedia.org/wiki/Hacettepe_%C3%9Cniversitesi_Sosyoloji_B%C3%B6l%C3%BCm%C3%BC?oldid=32824289"
+      }
+    ]
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": "bir-gen-bir-enzim-hipotezi",
+  "type": "E5_Event",
+  "title": "Bir gen bir enzim hipotezi",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "bilim",
+  "core_sentence": "Bir gen bir enzim hipotezi, genlerin enzimler aracılığıyla etkilerini gösterdiği fikridir, öyle ki her gen bir enzimin üretiminden sorumludur, o enzim de metabolik bir yolakta bir adıma etki eder.",
+  "detail_sentences": [
+    "Bir gen bir enzim hipotezi, genlerin enzimler aracılığıyla etkilerini gösterdiği fikridir, öyle ki her gen bir enzimin üretiminden sorumludur, o enzim de metabolik bir yolakta bir adıma etki eder.",
+    "Bu kavram George Beadle ve Edward Tatum tarafından Neurospora crassa küfündeki genetik mutasyonlar hakkındaki önemli bir makalede ilk defa dile getirilmiş, daha sonra iş arkadaşları Norman Horowitz tarafından \"Bir gen bir enzim hipotezi\" olarak adlandırılmıştır.",
+    "Sonraları moleküler biyoloji olarak adlandırılacak bilim dalının ilk önemli buluşu sayılmasına rağmen, bu fikrin kısa süre sonra aşırı basit olduğu anlaşılmıştır.",
+    "Daha sonradan \"bir gen-bir polipeptit\" olarak yeniden ifade edildikten sonra dahi günümüzde genler ile proteinler arasındaki ilişkiyi açıklamakta yetersiz sayılmaktadır.",
+    "Ökaryotlarda alternatif alternatif uçbirleştirme ile bir genden çeşitli proteinlerin üretilebilmesi bir gen-bir polipeptit hipotezi ile uyuşmamaktadır.",
+    "Canlıda her enzim proteinden yapılmıştır.",
+    "Her protein bir gen tarafından programlandırılarak görevlendirilmiştir.",
+    "Bu ilişkiye bir gen bir enzim hipotezi denir.",
+    "Genler sentezlemiş olduğu proteine ne yapacağını da şifrelemiştir.",
+    "Bir reaksiyon için birden fazla enzim çalışabilir.",
+    "Bu enzimler bir takım çalışması gibi faaliyet gösterirler.",
+    "Bir enzimin substratı, diğer enzimin ürününü oluşturur.",
+    "Örneğin; Gen1 Gen2 Gen3 ↓ ↓ ↓ Enzim1 Enzim2 Enzim3 ↓ ↓ ↓ A -----> B -----> C -----> D Böyle bir durumda bir gen zarar görürse o genin programladığı enzim oluşmaz ve reaksiyon durur.",
+    "Örneğin, Gen2 zarar görürse Enzim2 sentezlenemez.",
+    "Canlının D molekülünü sentezleyebilmesi için ya enzim2 verilmelidir ya da C molekülü verilmelidir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Bir_gen_bir_enzim_hipotezi?oldid=32661350",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T21:11:35Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Bir gen bir enzim hipotezi](https://tr.wikipedia.org/wiki/Bir_gen_bir_enzim_hipotezi?oldid=32661350) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Bir gen bir enzim hipotezi",
+    "oldid": 32661350,
+    "revision_timestamp": "2024-05-01T19:44:40Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Bir_gen_bir_enzim_hipotezi?oldid=32661350",
+    "redirected_from": "Bir gen bir enzim hipotezi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Bir gen bir enzim hipotezi",
+        "oldid": 32661350,
+        "permalink": "https://tr.wikipedia.org/wiki/Bir_gen_bir_enzim_hipotezi?oldid=32661350"
+      }
+    ],
+    "record_id": "bir-gen-bir-enzim-hipotezi"
+  }
+}

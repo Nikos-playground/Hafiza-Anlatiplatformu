@@ -1,0 +1,52 @@
+{
+  "id": "ivan-bunin",
+  "type": "E5_Event",
+  "title": "İvan Bunin",
+  "time_span": {
+    "begin": "1891",
+    "end": "1953"
+  },
+  "actors": [],
+  "place": "Rusya",
+  "discipline": "edebiyat",
+  "core_sentence": "8 Kasım 1953, Paris), Rus yazar ve şair.",
+  "detail_sentences": [
+    "8 Kasım 1953, Paris), Rus yazar ve şair.",
+    "Yoksul düşmüş soylu bir aileden geliyordu.",
+    "Moskova Üniversitesi'nde oku&shy;duktan sonra bir süre Orta Rusya'daki köy yönetimlerinde çalıştı.",
+    "Avrupa ve Asya'ya yolculuklar yapıp Çehov ve Gorki ile tanıştı.",
+    "Daha sonrasında Gorki ile birlikte çalışan demokratik yazarlar topluluğuna katıldı fakat kendilerinin demokrat fikirlerini benimsemedi.1891'de ilk şiir kitabı yayımlandı.",
+    "19.yy'ın son yıllarında İngiliz şairlerin yapıtlarını Rusçaya çevirerek ve kırsal kesimde, taşrada yaşayan sıradan Rus insanının gündelik yaşamını yansıttığı şiirleriyle ün kazandı.",
+    "1933'te \"nesirde klasik Rus edebiyatı geleneğini sanatkarlıktan ödün vermeden devam ettirmesi\" nedeniyle Nobel Edebiyat Ödülü'nü alan ilk Rus yazar oldu.",
+    "Gospodin iz San-Fransisko, 1915, (San Fransisco'dan Gelen Beyefendi).",
+    "Tyomnıye Alleyi, 1943, (Karanlık Yollar).",
+    "Mitina Iyubov, 1925, (Mitya'nın Aşkı).",
+    "Jizn Arsenyeva, 1930, (Arsenyev'in Yaşamı).",
+    "Osvobojdeniye Tolstogo, 1937, (Tols&shy;toy'un Kurtuluşu)."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/%C4%B0van_Bunin?oldid=37734594",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:28:52Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - İvan Bunin](https://tr.wikipedia.org/wiki/%C4%B0van_Bunin?oldid=37734594) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "İvan Bunin",
+    "oldid": 37734594,
+    "revision_timestamp": "2026-08-10T16:58:40Z",
+    "permalink": "https://tr.wikipedia.org/wiki/%C4%B0van_Bunin?oldid=37734594",
+    "redirected_from": "İvan Bunin",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "İvan Bunin",
+        "oldid": 37734594,
+        "permalink": "https://tr.wikipedia.org/wiki/%C4%B0van_Bunin?oldid=37734594"
+      }
+    ],
+    "record_id": "ivan-bunin"
+  }
+}

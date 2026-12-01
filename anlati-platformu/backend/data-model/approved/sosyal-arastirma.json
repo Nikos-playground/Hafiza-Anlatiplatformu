@@ -1,0 +1,72 @@
+{
+  "id": "sosyal-arastirma",
+  "type": "E5_Event",
+  "title": "Sosyal araştırma",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "sosyoloji",
+  "core_sentence": "Sosyal araştırma, sosyal bilimciler tarafından sistematik bir plan izlenerek yürütülen araştırmalardır.",
+  "detail_sentences": [
+    "Sosyal araştırma, sosyal bilimciler tarafından sistematik bir plan izlenerek yürütülen araştırmalardır.",
+    "Sosyal araştırma metodolojileri nicel ve nitel olarak sınıflandırılabilir.",
+    "Kantitatif çalışma tasarımları; miktarla ilgilidir, sosyal olgulara nicel kanıtlar aracılığıyla yaklaşır, geçerli ve güvenilir genel iddialar oluşturmak için çoğu zaman birçok vakanın istatistiksel analizine dayanır.",
+    "Niteliksel çalışma tasarımları; kalite ile ilgilidir, doğrudan gözlem, katılımcılarla iletişim veya metinlerin analizi yoluyla sosyal fenomenlerin anlaşılmasını vurgular ve genellikten ziyade bağlamsal öznel doğruluğu vurgulayabilir.",
+    "Yöntemler nicel veya nitel olarak sınıflandırılabilirken, çoğu yöntem her ikisinin öğelerini içerir.",
+    "Örneğin, nitel veri analizi, genellikle, ham verileri sistematik bilgilere kodlamak ve kodlayıcılar arası güvenilirliği ölçmek için oldukça yapılandırılmış bir yaklaşımı içerir.",
+    "Bu nedenle, \"nitel\" ve \"niceliksel\" yaklaşımlar arasında basit bir ayrım çizerek önerildiğinden daha karmaşık bir ilişki vardır.",
+    "Sosyal bilimciler, çok geniş bir sosyal fenomeni analiz etmek için bir dizi yöntem kullanır: milyonlarca bireyden elde edilen nüfus sayımı anket verilerinden tek bir failin sosyal deneyimlerinin derinlemesine analizine; çağdaş sokaklarda neler olup bittiğini izlemekten, eski tarihi belgelerin araştırılmasına kadar.",
+    "Kökleri klasik sosyoloji ve istatistikte bulunan yöntemler, siyaset bilimi, medya çalışmaları, program değerlendirme ve pazar araştırması gibi diğer disiplinlerdeki araştırmaların temelini oluşturmuştur.",
+    "Sosyal bilimciler, belirli araştırma teknikleri için destek kamplarına bölünmüştür.",
+    "Bu tartışmalar, sosyal teorinin tarihsel özüyle (pozitivizm ve antipozitivizm; yapı ve faillik) ilgilidir.",
+    "Birçok yönden çok farklı olmakla birlikte, hem nitel hem de nicel yaklaşımlar, teori ve veri arasında sistematik bir etkileşimi içerir.",
+    "Yöntem seçimi genellikle büyük ölçüde araştırmacının araştırmayı amaçladığı şeye bağlıdır.",
+    "Örneğin, tüm popülasyonda istatistiksel bir genelleme yapmakla ilgilenen bir araştırmacı, temsili bir örnek popülasyona bir anket anketi uygulayabilir.",
+    "Buna karşılık, bireyin sosyal eylemlerinin tam bağlamsal bir anlayışını arayan bir araştırmacı, etnografik katılımcı gözlemi veya açık uçlu görüşmeleri seçebilir.",
+    "Çalışmalar genellikle çok stratejili bir tasarımın parçası olarak nicel ve nitel yöntemleri birleştirecek veya üçgenleştirecektir.",
+    "Tipik olarak bir popülasyon çok büyüktür ve bu popülasyondaki tüm değerlerin numaralandırılmasını veya tam bir nüfus sayımını olanaksız hale getirir.",
+    "Bir örnek böylece bir popülasyonun yönetilebilir bir alt kümesini oluşturur.",
+    "Pozitivist araştırmalarda, bir örneklemden elde edilen istatistikler, bir bütün olarak popülasyona ilişkin çıkarımlarda bulunmak için analiz edilir.",
+    "Bir örnekten bilgi toplama işlemine örnekleme denir.",
+    "Örnekleme yöntemleri rastgele (basit rastgele örnekleme, sistematik örnekleme, tabakalı örnekleme, küme örnekleme) veya rastgele olmayan/olasılıksız (kolay örnekleme, amaçlı örnekleme, kartopu örnekleme) olabilir.",
+    "Örneklemenin en yaygın nedeni, bir popülasyon hakkında bilgi elde etmektir.",
+    "Örnekleme, tam bir nüfus sayımından daha hızlı ve daha ucuzdur.",
+    "Center for the Advanced Study of Communities and Information, ABD.",
+    "Centre of Research in Theories and Practices that Overcome Inequalities Economic and Social Research Council, Birleşik Krallık National Centre of Research in Social and Cultural Anthropology, Cezayir Institute for Social Research, Almanya Mass Observation, Birleşik Krallık Melbourne Institute of Applied Economic and Social Research, Avustralya National Centre for Social Research, Birleşik Krallık National Opinion Research Center, ABD.",
+    "New School for Social Research, ABD.",
+    "Social Science Research Network ABD.",
+    "Glenn Firebaugh, Seven Rules for Social Research, Princeton University Press, 2008, Mills, C. Wright.",
+    "Appendix to Sociological Imagination (1959).",
+    "Appendix, On Intellectual Craftsmanship, pp.&nbsp;195–226.",
+    "Earl Babbie, The Practice of Social Research, 10th edition, Wadsworth, Thomson Learning Inc., W.",
+    "Free Resources for Social Research Methods Evaluation Portal American Evaluation Association Evaluation Portal"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Sosyal_ara%C5%9Ft%C4%B1rma?oldid=38322029",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:39:42Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Sosyal araştırma](https://tr.wikipedia.org/wiki/Sosyal_ara%C5%9Ft%C4%B1rma?oldid=38322029) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Sosyal araştırma",
+    "oldid": 38322029,
+    "revision_timestamp": "2026-10-24T19:24:00Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Sosyal_ara%C5%9Ft%C4%B1rma?oldid=38322029",
+    "redirected_from": "Sosyal araştırma",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Sosyal araştırma",
+        "oldid": 38322029,
+        "permalink": "https://tr.wikipedia.org/wiki/Sosyal_ara%C5%9Ft%C4%B1rma?oldid=38322029"
+      }
+    ],
+    "record_id": "sosyal-arastirma"
+  }
+}

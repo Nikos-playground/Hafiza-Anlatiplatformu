@@ -1,0 +1,49 @@
+{
+  "record_id": "john-leslie-mackie",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "acicilik",
+      "title": "Acıcılık",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "agorizm",
+      "title": "Agorizm",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "anlambilim",
+      "title": "Anlambilim",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ciftdusun",
+      "title": "Çiftdüşün",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "elestirel-rasyonalizm",
+      "title": "Eleştirel rasyonalizm",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "folkhemmet",
+      "title": "Folkhemmet",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "hermenotik",
+      "title": "Hermenötik",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

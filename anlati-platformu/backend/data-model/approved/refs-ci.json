@@ -1,0 +1,49 @@
+{
+  "record_id": "ci",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "akilli-tasarim",
+      "title": "Akıllı tasarım",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "akiskanlar-mekanigi-tarihi",
+      "title": "Akışkanlar mekaniği tarihi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "askeri-teknoloji",
+      "title": "Askerî teknoloji",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bilgisayar-bilimi",
+      "title": "Bilgisayar bilimi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bilim-tarihi",
+      "title": "Bilim tarihi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bilim-tarihi-yaziciligi",
+      "title": "Bilim tarihi yazıcılığı",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bilim-ve-teknoloji-tarihi",
+      "title": "Bilim ve teknoloji tarihi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

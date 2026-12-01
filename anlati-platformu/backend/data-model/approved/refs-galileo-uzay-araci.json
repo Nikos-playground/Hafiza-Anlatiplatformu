@@ -1,0 +1,50 @@
+{
+  "record_id": "galileo-uzay-araci",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "kaliforniya-teknoloji-enstitusu",
+      "title": "Kaliforniya Teknoloji Enstitüsü",
+      "score": 0.99,
+      "reason": "Ortak kavram: adını"
+    },
+    {
+      "id": "cin-ay-kesif-programi",
+      "title": "Çin Ay Keşif Programı",
+      "score": 0.99,
+      "reason": "Ortak kavram: ekim"
+    },
+    {
+      "id": "astronomi",
+      "title": "Astronomi",
+      "score": 0.99,
+      "reason": "Ortak kavram: ardından"
+    },
+    {
+      "id": "gunmerkezlilik",
+      "title": "Günmerkezlilik",
+      "score": 0.99,
+      "reason": "Ortak kavram: jüpiter"
+    },
+    {
+      "id": "galileo-1609",
+      "title": "Galileo'nun teleskopu",
+      "score": 0.99,
+      "reason": "Ortak kavram: talyan"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "makedonya-ulusal-arkeoloji-muzesi",
+      "title": "Makedonya Ulusal Arkeoloji Müzesi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "apollo-ay-modulu",
+      "title": "Apollo Ay Modülü",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

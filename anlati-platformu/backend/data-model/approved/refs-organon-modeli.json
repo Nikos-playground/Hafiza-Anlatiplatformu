@@ -1,0 +1,50 @@
+{
+  "record_id": "organon-modeli",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "aleksey-nikolayevic-tolstoy",
+      "title": "Aleksey Nikolayeviç Tolstoy",
+      "score": 0.76,
+      "reason": "Ortak kavram: roman"
+    },
+    {
+      "id": "kopernik-gunmerkezliligi",
+      "title": "Kopernik günmerkezliliği",
+      "score": 0.75,
+      "reason": "Ortak kavram: adlı"
+    },
+    {
+      "id": "kant-1781",
+      "title": "Kant'ın Eleştiri'si",
+      "score": 0.74,
+      "reason": "Ortak kavram: yazmıştır"
+    },
+    {
+      "id": "saf-sosyoloji",
+      "title": "Saf sosyoloji",
+      "score": 0.73,
+      "reason": "Ortak kavram: geliştirilen"
+    },
+    {
+      "id": "personlicher-stab-reichsfuhrer-ss",
+      "title": "Persönlicher Stab Reichsführer-SS",
+      "score": 0.69,
+      "reason": "Ortak kavram: olacak"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "sovyetler-birligi-nde-felsefe",
+      "title": "Sovyetler Birliği'nde felsefe",
+      "score": 0.69,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "franz-boas",
+      "title": "Franz Boas",
+      "score": 0.68,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "record_id": "lockheed-martin-x-44-manta",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "ardisik-devre",
+      "title": "Ardışık devre",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "berber-paradoksu",
+      "title": "Berber paradoksu",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bulanik-kume",
+      "title": "Bulanık küme",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "gelmis-gecmis-en-zor-mantik-bulmacasi",
+      "title": "Gelmiş geçmiş en zor mantık bulmacası",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "gettier-problemi",
+      "title": "Gettier Problemi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "hey-mama-the-black-eyed-peas-sarkisi",
+      "title": "Hey Mama (The Black Eyed Peas şarkısı)",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ikilem",
+      "title": "İkilem",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

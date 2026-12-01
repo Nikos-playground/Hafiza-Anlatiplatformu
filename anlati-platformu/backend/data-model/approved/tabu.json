@@ -1,0 +1,69 @@
+{
+  "id": "tabu",
+  "type": "E5_Event",
+  "title": "Tabu",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "antropoloji",
+  "core_sentence": "Tabu, insan davranışlarının belli alanlara ya da belli normlarla ilişkili olarak kutsal veya dokunulmaz olarak tanımlanmış oldukça güçlü sosyal yasaklara denir.",
+  "detail_sentences": [
+    "Tabu, insan davranışlarının belli alanlara ya da belli normlarla ilişkili olarak kutsal veya dokunulmaz olarak tanımlanmış oldukça güçlü sosyal yasaklara denir.",
+    "Etnologlar tarafından Polinezya dillerinden alınıp kullanılmaya başlanmıştır.",
+    "Hem \"kutsal\" hem \"kirlenmiş\" şeyler tabu olabilirler.",
+    "Örneğin \"kirlenen\" kişiler, nesneler \"kutsal\" olandan ayrı tutulmalıdır.",
+    "Hastaları ve ölüleri toplumun geri kalanından ayırmak en eski zamandan beri bir gelenektir.",
+    "Bazı tabular ise kadınlara, cinselliğe, doğuma veya belli olaylara yöneliktir.",
+    "Dövüşte ölmüş bir horozu yemek, reisi silah altında olan bir evin erkek hayvanını öldürmek vb. Bazı tabular geçici, belli dönemler içinken bazıları süreklidir.",
+    "Bazı kozmik ya da kutsal sayılan bölgeler, kimsenin yaklaşmaya cesaret edemediği yerler, bazı mezarlar gibi.",
+    "Bugün farkında olmadan uygulanan bazı gelenekler de tabulardan kaynaklanmıştır.",
+    "Bazı bölgelerde hükümdar toprağa dokunmamalıydı, çünkü güçleriyle toprağın ölmesine neden olabilirdi; bu nedenle taşınmalı ya da halı üzerinde yürümeliydi.",
+    "Evrensel bir tabu yoktur ancak tabu mekanizması her zaman aynıdır.",
+    "Bazı nesneler, kişiler ya da bölgeler tamamen farklı bir ontolojik sisteme dahil olurlar ve bunlara dokunmak ontolojik düzlemde ölümcül sonuçlar doğuracak bir kırılmaya neden olur.",
+    "Bazı tabu örnekleri kaygı ve uzaklaşma yaratan, tuhaf, uğursuz, gizemli vb. olanların normal olanlardan ayrılarak tabu haline getirildiğini gösteriyor.",
+    "Bu nesne, kişi ya da davranışlar aşağılanmaz, tersine bir değer atfedilir.",
+    "Kızılderililerde, birçok Afrika kabilesinde, Şamanlarda kutsal güçlere sahip olan kişilerin itici görünüşe sahip, nöropat, sinirsel açıdan dengesiz ya da çirkin kişilerden seçilmesi gibi.",
+    "Son olarak Sigmund Freud'dan bahsetmek gerekir.",
+    "Freud tabuların bilimsel bir analizini yapmış ve bu tür yasaklara karşı güçlü bilinçaltı güdülerle hareket edildiğini ortaya çıkarmıştır.",
+    "Kutsal yasaklar, Türk halk kültüründe \"Koruğ\" sözcüğü ile karşılanır.",
+    "Bu kelime \"Kor\" sözcüğünden türemiştir ve korumak fiilinden gelir.",
+    "Türk halk inancında, şamanizmde ve mitolojide sık sık rastlanan bu yasaklara Koru veya Korı da denir.",
+    "Yapılması, dokunulması, gidilmesi, söylenmesi dinsel veya metafizik içerikli bir sonuca bağlanmış olan yasak.",
+    "Masallarda ve efsanelerde sık sık görülen yasaklar şu şekildedir.",
+    "Bakma yasağı: Savaşçının geriye dönüp bakmaması gerekir.",
+    "Bazen de herkesin başını çevirip bakması yasaklanır.",
+    "Uyuma yasağı: Bir ağacın altında ejderhayı bekleyen yiğidin uyumaması gerekir.",
+    "Bunun için kolunu keserek tuz basar.",
+    "Söyleme Yasağı: Bazı sözlerin söylenmemesi veya hiç kimseyle konuşulmaması gerekir.",
+    "Özellikle kutlu hayvanların adı anılmaz.",
+    "Bazı soyut varlıkları anmak da onları çağırmak dermektir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Tabu?oldid=35592041",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:52:53Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Tabu](https://tr.wikipedia.org/wiki/Tabu?oldid=35592041) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Tabu",
+    "oldid": 35592041,
+    "revision_timestamp": "2025-07-05T19:20:07Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Tabu?oldid=35592041",
+    "redirected_from": "Tabu",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Tabu",
+        "oldid": 35592041,
+        "permalink": "https://tr.wikipedia.org/wiki/Tabu?oldid=35592041"
+      }
+    ],
+    "record_id": "tabu"
+  }
+}

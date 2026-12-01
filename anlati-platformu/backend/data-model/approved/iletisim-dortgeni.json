@@ -1,0 +1,56 @@
+{
+  "id": "iletisim-dortgeni",
+  "type": "E5_Event",
+  "title": "İletişim Dörtgeni",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "sosyoloji",
+  "core_sentence": "İletişim Dörtgeni&nbsp;(ya da Dört Kulak Modeli) Friedemann Schulz von Thun&nbsp;tarafından geliştirilen bir iletişim modelidir.",
+  "detail_sentences": [
+    "İletişim Dörtgeni&nbsp;(ya da Dört Kulak Modeli) Friedemann Schulz von Thun&nbsp;tarafından geliştirilen bir iletişim modelidir.",
+    "Bu modele göre bir mesaj dört farklı şekilde yorumlanır.",
+    "Bu dört farklı yorumlama yöntemi, gönderilen mesajın anlaşılma ihtimallerini de kapsamaktadır.",
+    "Ne hakkında konuşuluyor, hangi konuda bilgi verildiğinin açıklandığı temel aşama.",
+    "Mesajın içeriğinde kişi kendisi hakkında bir takım bilgiler verir.",
+    "Buna bağlı olarak nasıl görünmek istediği belirgin bir biçimde açığa çıkardığı noktalarca anlaşılabilir.",
+    "İletişimde olunan kişi hakkında hangi düşüncelere sahip olunduğu açığa vurulan bir aşamadır.",
+    "Hangi beklentiler içinde olunduğunun ifade edildiği bir aşamadır.",
+    "Hareket halindeki bir araçta iki kişi seyahat etmektedir.",
+    "Bir trafik lambasından geçerken seyahat edenlerden birisi bir diğerine \"yeşil yandı.\" der.",
+    "Bu mesaj ile hangi bilgiler aktarılmak istenmektedir.",
+    "Konu: Yeşil trafik lambası yanıyor.",
+    "Kendini bildirme: İletişimi kuran kişi Türkçe biliyor, renklere ve trafik kurallarına hakim ve bunlara dikkat ediyor.",
+    "İlişki: Aracı süren kişi muhtemelen ışığı görmedi.",
+    "İletişimi kuran kişi şoförün yardıma ihtiyacı olduğunu düşünüyor.",
+    "Dilek: İletişimi kuran kişi yolculuğun ışıklarda durmadan devam etmesini istiyor."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/%C4%B0leti%C5%9Fim_D%C3%B6rtgeni?oldid=38502839",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:14:55Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - İletişim Dörtgeni](https://tr.wikipedia.org/wiki/%C4%B0leti%C5%9Fim_D%C3%B6rtgeni?oldid=38502839) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "İletişim Dörtgeni",
+    "oldid": 38502839,
+    "revision_timestamp": "2026-11-07T02:43:03Z",
+    "permalink": "https://tr.wikipedia.org/wiki/%C4%B0leti%C5%9Fim_D%C3%B6rtgeni?oldid=38502839",
+    "redirected_from": "İletişim Dörtgeni",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "İletişim Dörtgeni",
+        "oldid": 38502839,
+        "permalink": "https://tr.wikipedia.org/wiki/%C4%B0leti%C5%9Fim_D%C3%B6rtgeni?oldid=38502839"
+      }
+    ],
+    "record_id": "iletisim-dortgeni"
+  }
+}

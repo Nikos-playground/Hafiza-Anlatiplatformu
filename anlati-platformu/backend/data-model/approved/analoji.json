@@ -1,0 +1,53 @@
+{
+  "id": "analoji",
+  "type": "E5_Event",
+  "title": "Analoji",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "mantik",
+  "core_sentence": "Analoji ya da andırışma; iki farklı şey arasındaki benzerlik veya benzerliklerden hareket edilerek birincisi için dile getirilenlerin diğeri için de söz konusu olduğunu ifade etmektir (çıkarım).",
+  "detail_sentences": [
+    "Analoji ya da andırışma; iki farklı şey arasındaki benzerlik veya benzerliklerden hareket edilerek birincisi için dile getirilenlerin diğeri için de söz konusu olduğunu ifade etmektir (çıkarım).",
+    "Astronomi, antropoloji, psikoloji gibi daha çok benzetmeler yoluyla sonuca gitmek zorunda kalınan bilgi dallarında kullanılan bir problem çözme/sonuca ulaşma ve akıl yürütme yöntemidir.",
+    "Ulaşılan sonuçlar, gözlem ve deneyle kanıtlanmadıkça olasılık düzeyinde kalır.",
+    "Analojide benzetme ilişkinin muhakeme edilmesini gerektiren analoji türüdür.",
+    "Basit bir dille açıklamak gerekirse \"a:b=c:d\" ifadesinde belirtilen (kuş:tüy=köpek:?) ilişkinin kurulmasını gerektirir.",
+    "Yapısal teoride benzerliğin kurulması benzerliğin anlaşılmasını sağlayan kurallarla ilgilidir.",
+    "Temsil edilen bilginin sözdizimi kuralları bu kurallara bağlıdır.",
+    "Soyutlanmış yüklemler yerine, üst düzey ilişkilerin kullanılarak yapıldığı planlamalar tercih edilir.",
+    "Pragmatik teori ise analojiyi, amacı doğrultusunda ele alır.",
+    "Amaç bilinmeyenin bilinenler ile benzeştirme yoluyla anlaşılır kılınmasıdır.",
+    "Pragmatik teoride ana etken bir kaynaktan hedefe doğru planlanırken bilginin amacı anlaşılır olmasıdır.",
+    "Bu nedenle kaynak analogtan hedef analoga transfer edilen şeyin ne olduğu çeşitli faktörlerle belirlenir.",
+    "Örneğin deprem oluşumu yaydaki gerilimin boşalması ile şu şekilde anlatılır; Hedef kavramının tanıtılması (deprem) Benzer kavramın incelenmesi (ok ve yay) Hedef ve benzer kavram ile ilgili açıklayıcı tanımlamanın yapılması (toprak ve ip) Benzerliğin ayrıntısının çıkarılması (enerji) Sonucun çıkarılması (toprakta oluşan gerilim enerjisi Analoji yapılırken benzerliğin uymayan yönünün belirtilmesi gereklidir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Analoji?oldid=37700312",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:13:03Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Analoji](https://tr.wikipedia.org/wiki/Analoji?oldid=37700312) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Analoji",
+    "oldid": 37700312,
+    "revision_timestamp": "2026-08-06T14:31:38Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Analoji?oldid=37700312",
+    "redirected_from": "Analoji",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Analoji",
+        "oldid": 37700312,
+        "permalink": "https://tr.wikipedia.org/wiki/Analoji?oldid=37700312"
+      }
+    ],
+    "record_id": "analoji"
+  }
+}

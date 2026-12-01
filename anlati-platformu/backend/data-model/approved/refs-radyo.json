@@ -1,0 +1,50 @@
+{
+  "record_id": "radyo",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "bilim-televizyon-1927",
+      "title": "Televizyon: Baird ve Farnsworth",
+      "score": 0.99,
+      "reason": "Ortak kavram: anlamında"
+    },
+    {
+      "id": "radyo-galaksisi",
+      "title": "Radyo galaksisi",
+      "score": 0.97,
+      "reason": "Ortak kavram: arasındaki"
+    },
+    {
+      "id": "cumhuriyet-donemi-turk-edebiyati",
+      "title": "Cumhuriyet dönemi Türk edebiyatı",
+      "score": 0.96,
+      "reason": "Ortak kavram: arasındaki"
+    },
+    {
+      "id": "harf-1928",
+      "title": "Harf Devrimi",
+      "score": 0.92,
+      "reason": "Ortak kavram: verilen"
+    },
+    {
+      "id": "nwchem",
+      "title": "NWChem",
+      "score": 0.9,
+      "reason": "Ortak kavram: sıra"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "cumhuriyet-bilim-ve-teknoloji",
+      "title": "Cumhuriyet Bilim ve Teknoloji",
+      "score": 0.89,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "maya-biyoloji",
+      "title": "Maya (biyoloji)",
+      "score": 0.84,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

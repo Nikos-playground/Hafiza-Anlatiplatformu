@@ -1,0 +1,52 @@
+{
+  "id": "sehrazad",
+  "type": "E5_Event",
+  "title": "Şehrâzâd",
+  "time_span": {
+    "begin": "1001",
+    "end": "1001"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "edebiyat",
+  "core_sentence": "Şehrâzâd, efsanevî Fars prensesi ve Binbir Gece Masalları'nın anlatıcısıdır.",
+  "detail_sentences": [
+    "Şehrâzâd, efsanevî Fars prensesi ve Binbir Gece Masalları'nın anlatıcısıdır.",
+    "Binbir Gece Masallarının ana çerçevesini oluşturan masal, Şehrâzâd ile Şehriyar'ınkidir.",
+    "Efsaneye göre Pers Şehinşahı (şahlar şahı) Şehriyar, eşi kendisini aldatınca tüm kadınlardan intikam almaya karar verir.",
+    "Her gün bir bakire kız ile evlenir ve beraber oldukları gecenin sabahı kızın kafasını vurdurur.",
+    "Vezir'in kızı Şehrâzâd, babasının tüm itirazlarına rağmen Şehriyar ile evlenmeye razı olur.",
+    "Evlendikleri gece çok sevdiği kız kardeşine veda etmek için Şehriyar'dan müsaade ister.",
+    "Bu veda esnasında kız kardeşine bir masal anlatır.",
+    "Masalı yattığı yerden dinleyen Şehriyar Şehrâzâd'dan kendisine de bir masal anlatmasını ister, gece yarısında vakit kalmadığını söyler ve masalın tamamlamasını ertesi güne aktarır.",
+    "Diğer gece aynısını, farklı bir masal ile yapar, o bitince bir masal daha...",
+    "Şehrâzâd Şehriyar'ı masalları ile eğitir, erdemli ve iyi kalpli bir insan olmasını sağlar.",
+    "1001. gecesinde masalı kalmadığını söyler ve o sırada Şehrâzâd, Şehriyarı sevdiğini ve ona güvendiğini anlar.",
+    "1001 gecede üç oğlan çocukları olur."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/%C5%9Eehr%C3%A2z%C3%A2d?oldid=37136422",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:23:43Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Şehrâzâd](https://tr.wikipedia.org/wiki/%C5%9Eehr%C3%A2z%C3%A2d?oldid=37136422) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Şehrâzâd",
+    "oldid": 37136422,
+    "revision_timestamp": "2026-05-08T12:58:54Z",
+    "permalink": "https://tr.wikipedia.org/wiki/%C5%9Eehr%C3%A2z%C3%A2d?oldid=37136422",
+    "redirected_from": "Şehrâzâd",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Şehrâzâd",
+        "oldid": 37136422,
+        "permalink": "https://tr.wikipedia.org/wiki/%C5%9Eehr%C3%A2z%C3%A2d?oldid=37136422"
+      }
+    ],
+    "record_id": "sehrazad"
+  }
+}

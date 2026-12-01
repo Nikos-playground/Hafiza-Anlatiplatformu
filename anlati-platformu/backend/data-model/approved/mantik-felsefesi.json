@@ -1,0 +1,61 @@
+{
+  "id": "mantik-felsefesi",
+  "type": "E5_Event",
+  "title": "Mantık felsefesi",
+  "time_span": {
+    "begin": "2000",
+    "end": "2000"
+  },
+  "actors": [],
+  "place": "Dünya",
+  "discipline": "mantik",
+  "core_sentence": "Felsefi çalışmaların gelişmesi sürecinde on dokuzuncu yüzyılda sembolik mantık ile yürüyen mantık, yirminci yüzyılda matematiksel mantıkla devam ederken, geleneksel olarak basit mantığın ötesine geçiyorsa, mantığın bir parçası olarak değil de felsefi mantık veya mantık felsefesi olarak değerlendirildi.",
+  "detail_sentences": [
+    "Felsefi çalışmaların gelişmesi sürecinde on dokuzuncu yüzyılda sembolik mantık ile yürüyen mantık, yirminci yüzyılda matematiksel mantıkla devam ederken, geleneksel olarak basit mantığın ötesine geçiyorsa, mantığın bir parçası olarak değil de felsefi mantık veya mantık felsefesi olarak değerlendirildi.",
+    "Mantığın tarihinde karşılaştırma yapılırsa, mantık felsefesi ve felsefi mantık arasındaki farklar son zamanlarda ortaya çıksa da yine de her zaman tam net değildir.",
+    "Mantık felsefesi, mantığın kapsamını ve doğasını incelemeye adanmış felsefe alanıdır.",
+    "Mantık felsefesi, mantıkta araştırma, eleştirel analiz ve entelektüel yansımalardan ortaya çıkan sorulardır.",
+    "Felsefi mantık; referans, yüklem, özdeşlik, doğruluk, niceleme, varoluş, gereklilik ile ilgili sorularla ilgilenen çalışma dalıdır.",
+    "Mantık; doğru, yanlış, tutarsız, geçerli ve kendi içinde çelişkili gibi terimler kullanır.",
+    "Felsefi mantık, biçimsel mantık tekniklerinin felsefi sorunlara uygulanmasıdır.",
+    "Bu terimlerin kullanımıyla da Strawson'ın (1952) yazdığı gibi sorular ortaya çıkmaktadır.",
+    "The concept of truth in formalized languages, pp. 152–278, Logic, semantics, metamathematics, papers from 1923 to 1938, ed. John Corcoran (logician), Hackett, Indianapolis 1983.",
+    "Goble, Lou, ed., 2001. (The Blackwell Guide to) Philosophical Logic. Oxford: Blackwell. .",
+    "Jacquette, Dale, ed., 2002. A Companion to Philosophical Logic. Oxford Blackwell. .",
+    "Sainsbury, Mark, 2001. Logical Forms: An Introduction to Philosophical Logic. 2nd ed.",
+    "Aristotle der ki; Bir şeyi söylerken o şeyin olmadığını veya o şeyin o şey olmadığını söylemek yanlıştır; o şeyin o şey olduğunu veya o şeyin şey olmamasının şey olmadığını söylemek doğrudur.",
+    "(Var olanın var olmadığını veya varlığı olmadığını söylemek yanlıştır; var olanın var olduğunu veya var olmayanın var olmadığını söylemek doğrudur.)",
+    "(a) Bu mantıksal değerlendirme sözcüklerini kullandığımızda, tam olarak değerlendirdiğimiz nedir?",
+    "Zorunlu doğru; dünyanın durumu ne olursa olsun veya bazı durumlarda mümkün olan her dünyada doğrudur.",
+    "Mantıksal doğru, zorunlu gerçeklerdeki mantıksal sabitler doğru olduğu sürece gerektiğinde doğrudur.",
+    "Biçimsel mantıkta doğru, tüm olası şartlar altında doğru olan bir \"ifade\"den (hiçbir değişkenin serbest olmadığı semboller dizisi) ibarettir.",
+    "Analitik doğru, mantıksal doğru, geçerlilik, mantıksal sonuçlar ve zorunluluk",
+    "Analitik doğru, belirtilen kavramın konusundaki kavramı içeren doğrudur.",
+    "Eğer doğru olması gereken doğrular varsa, onları doğru yapan nedir?",
+    "Analitik doğru ile sentetik doğru arasındaki fark sahte midir?"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Mant%C4%B1k_felsefesi?oldid=38032828",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Mantık felsefesi](https://tr.wikipedia.org/wiki/Mant%C4%B1k_felsefesi?oldid=38032828) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Mantık felsefesi",
+    "oldid": 38032828,
+    "revision_timestamp": "2026-09-21T05:39:27Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Mant%C4%B1k_felsefesi?oldid=38032828",
+    "redirected_from": "Mantık felsefesi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Mantık felsefesi",
+        "oldid": 38032828,
+        "permalink": "https://tr.wikipedia.org/wiki/Mant%C4%B1k_felsefesi?oldid=38032828"
+      }
+    ]
+  }
+}

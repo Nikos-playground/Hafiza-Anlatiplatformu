@@ -1,0 +1,52 @@
+{
+  "id": "ummet",
+  "type": "E5_Event",
+  "title": "Ümmet",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "din",
+  "core_sentence": "Ümmet (Arapça أمة), İslam toplumunun tamamını ifade eden bir kavram.",
+  "detail_sentences": [
+    "Ümmet (Arapça أمة), İslam toplumunun tamamını ifade eden bir kavram.",
+    "Ümmet kelime olarak bir anneden doğan çocuklara verilen isimdir.",
+    "Daha sonra İslam inancına sahip herkesi içine alan bir anlama kavuşmuştur.",
+    "İslam inancının en önemli kaynağı Kur'an'da birçok yerde geçmiştir.",
+    "Müslümanların içindeki bir cemaate de zaman zaman ümmet denildiği görülmektedir.",
+    "Ümmet bu bakımdan bazen bütün bir Müslüman toplumunu ifade ederken, bazen de Müslümanların içinde farklı özelliklere sahip daha küçük gruplardan her birini de ifade etmektedir.",
+    "Diğer yandan ümmet kelimesi aynı zamanda her bir Müslüman için de kullanılmaktadır.",
+    "Örneğin \"Peygamberimize sadık bir ümmet olmak istiyorum.\" gibi.",
+    "Ümmet, \"imam\" kelimesi ile aynı kökten gelmektedir.",
+    "Her peygamber, birer imâm, rehber olarak kabul edilir ve ona tabi olanlara da onun ümmeti denir.",
+    "Muhammed tarafından 622'de düzenlenen Medine Sözleşmesi ile Medine'deki Müslüman, Yahudi ve Pagan toplulukları Ümmet adı altında tek bir topluluk olarak toplamak için hepsinin payına düşen haklar ve sorumluluklar oluşturuldu.",
+    "Daha sonraki yıllarda bu topluluk İslam devletlerinden ilki olarak sınıflandırılan Medine Şehir Devleti olarak anıldı."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/%C3%9Cmmet?oldid=36067632",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:26:23Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Ümmet](https://tr.wikipedia.org/wiki/%C3%9Cmmet?oldid=36067632) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Ümmet",
+    "oldid": 36067632,
+    "revision_timestamp": "2025-09-26T17:20:31Z",
+    "permalink": "https://tr.wikipedia.org/wiki/%C3%9Cmmet?oldid=36067632",
+    "redirected_from": "Ümmet",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Ümmet",
+        "oldid": 36067632,
+        "permalink": "https://tr.wikipedia.org/wiki/%C3%9Cmmet?oldid=36067632"
+      }
+    ],
+    "record_id": "ummet"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "record_id": "olum-tehdidi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "ataerkillik",
+      "title": "Ataerkillik",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "escinsellik",
+      "title": "Eşcinsellik",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "federation-of-saskatchewan-indian-nations",
+      "title": "Federation of Saskatchewan Indian Nations",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "genesis-felsefesi",
+      "title": "Genesis Felsefesi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "george-herbert-mead",
+      "title": "George Herbert Mead",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "gucinler",
+      "title": "Guçinler",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "hanlar-alaska",
+      "title": "Hanlar (Alaska)",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

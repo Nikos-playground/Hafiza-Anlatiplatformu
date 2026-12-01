@@ -1,0 +1,50 @@
+{
+  "record_id": "marcel-mauss",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "islevselcilik-sosyoloji",
+      "title": "İşlevselcilik (sosyoloji)",
+      "score": 0.99,
+      "reason": "Ortak kavram: antropoloji"
+    },
+    {
+      "id": "felsefe-sosyolojisi",
+      "title": "Felsefe sosyolojisi",
+      "score": 0.9,
+      "reason": "Ortak kavram: sosyoloji"
+    },
+    {
+      "id": "bilim-radyoaktivite-1896",
+      "title": "Radyoaktivite: Curie ve Becquerel",
+      "score": 0.8,
+      "reason": "Ortak kavram: bugün"
+    },
+    {
+      "id": "tibbi-antropoloji",
+      "title": "Tıbbi antropoloji",
+      "score": 0.79,
+      "reason": "Ortak kavram: bugün"
+    },
+    {
+      "id": "din-sosyolojisi",
+      "title": "Din sosyolojisi",
+      "score": 0.75,
+      "reason": "Ortak kavram: eseri"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "sosyoloji-sosyolojisi",
+      "title": "Sosyoloji sosyolojisi",
+      "score": 0.68,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kant-1781",
+      "title": "Kant'ın Eleştiri'si",
+      "score": 0.66,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

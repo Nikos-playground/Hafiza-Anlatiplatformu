@@ -1,0 +1,54 @@
+{
+  "id": "walter-kaufmann",
+  "type": "E5_Event",
+  "title": "Walter Kaufmann",
+  "time_span": {
+    "begin": "1921",
+    "end": "2001"
+  },
+  "actors": [],
+  "place": "Almanya",
+  "discipline": "felsefe",
+  "core_sentence": "1 Temmuz 1921, Freiburg im Breisgau, Almanya - ö.",
+  "detail_sentences": [
+    "1 Temmuz 1921, Freiburg im Breisgau, Almanya - ö.",
+    "4 Eylül 1980, Princeton, ABD), öncelikle Nietzsche'yi İngilizceye tercüme ederek ün kazanmış bir Alman-Amerikalı filozoftur.",
+    "Kaufmann, aslen Yahudi olan ve kısmen Hıristiyanlığa geçmiş bir aileye mensuptu.",
+    "Kendisi de bir Lüteryen olarak büyümüş ve 12 yaşında Yahudiliğe geçmişti.",
+    "Daha sonra ateist olduğunu ilan etmiştir.",
+    "Kaufmann, 1939'da Amerika Birleşik Devletleri'ne göç etti ve orada felsefe okudu.",
+    "İkinci Dünya Savaşı sırasında 15 ay askerlik yaptıktan sonra Nietzsche'nin Değerler Teorisi üzerine tezini yazdı.",
+    "1947'de Princeton Üniversitesi'ne felsefe profesörü olarak atandı ve 1980'deki ölümüne kadar bu görevi sürdürdü.",
+    "Zaten 1960 yılında Amerikan vatandaşlığına geçmişti.",
+    "Kaufmann, Anglosakson felsefesinin temsilcileri tarafından esas olarak Nietzsche'nin eserlerinin tercümeleriyle tanınır.",
+    "Bununla birlikte, felsefî çalışmaları varoluşçuluk, antik tragedya ve felsefe arasındaki ilişki ve din ve felsefenin sınırları üzerine ayrıntılı çalışmalar gibi çok daha fazlasını içerir.",
+    "Kaufmann, ayrıca Hegel ve Goethe'nin yanı sıra Almanca şairler antolojisini de İngilizceye tercüme etmiştir.",
+    "Walter Kaufmann, Dostoyevski'den Sartre'a Varoluşçuluk, Çev.",
+    "Akşit Göktürk, İstanbul 2001, Yapı Kredi Yay., s. 1."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Walter_Kaufmann?oldid=38624869",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:29:46Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Walter Kaufmann](https://tr.wikipedia.org/wiki/Walter_Kaufmann?oldid=38624869) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Walter Kaufmann",
+    "oldid": 38624869,
+    "revision_timestamp": "2026-11-18T19:31:32Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Walter_Kaufmann?oldid=38624869",
+    "redirected_from": "Walter Kaufmann",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Walter Kaufmann",
+        "oldid": 38624869,
+        "permalink": "https://tr.wikipedia.org/wiki/Walter_Kaufmann?oldid=38624869"
+      }
+    ],
+    "record_id": "walter-kaufmann"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "id": "ma-yuan",
+  "type": "E5_Event",
+  "title": "Ma Yuan",
+  "time_span": {
+    "begin": "1160",
+    "end": "1225"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "mantik",
+  "core_sentence": "Ma Yuan (; 1160'lar-1225), Güney Song Hanedanı döneminde yaşamış Çinli bir ressamdı.",
+  "detail_sentences": [
+    "Ma Yuan (; 1160'lar-1225), Güney Song Hanedanı döneminde yaşamış Çinli bir ressamdı.",
+    "Çalışmaları, Xia Gui'ninkiyle birlikte, sözde Ma-Xia resim okulunun temelini oluşturdu ve dönemin en iyileri arasında kabul edilmektedir.",
+    "Eserleri hem Zhe okulunun Çinli sanatçılarına hem de ilk Japon ressamlar Shūbun ve Sesshū'ye ilham verdi.",
+    "Ma Yuan, Qiantang'da (şimdilerde Hangzhou, Zhejiang) ressamlar olan bir ailede doğdu.",
+    "12. yüzyılın başlarında, büyük büyükbabası Kuzey Song hanedanında ressam olarak görev aldı ve aynı zamanda büyükbabası ve babası da aynı pozisyonu Güney Song hanedanında aldı.",
+    "1189'dan biraz sonra, Ma Yuan aynı pozisyonu İmparator Guangzong hizmetinde aldı.",
+    "Hanedandaki yüksek şöhretten açıkça zevk aldı ve İmparator Ningzong'un favorilerinden biriydi.",
+    "Oğlu Ma Lin, beklemedeki ressam rütbesine kadar ulaştı ve ailedeki son ressamdı .",
+    "Ma, çok yönlü bir ressam olmasına rağmen, günümüzde genellikle manzara resimleriyle tanınır.",
+    "Teknik olarak, birçok çağdaşı gibi, başlangıçta Li Tang'tan esinlenmiştir.",
+    "Sonunda Ma, belirgin dekoratif unsurlarla kişisel bir tarz geliştirdi (\"çam ağaçları [...] demir tel gibi güçlü\", çağdaş bir kaynakta anlatıldığı gibi).",
+    "Birçok resmin karakteristik bir özelliği, gerçek konuların bir köşeye veya bir tarafa itildiği, diğer kısmının aşağı yukarı boş bırakıldığı \"bir köşe\" kompozisyonudur.",
+    "Manzara resimlerinin yanı sıra, Ma'nın günümüze ulaşan eserleri arasında birçok farklı türde eser bulunmaktadır.",
+    "Bunlar arasında bir dizi narin çiçek tablosu (Taipei Ulusal Saray Müzesi), su ve dağların resimleri (Pekin Saray Müzesi), bazı Zen ustalarının resimleri (Kyoto'daki Tenryū-ji'de iki adet), vb. yer almaktadır.",
+    "Ma Yuan'a atfedilebilecek birçok albüm yaprağı günümüze ulaşmıştır, ancak Ma'nın dönemindeki popülaritesi, birçok ressamın tarzını taklit etmesine yol açtığından, bunların birkaçı dışındakiler için Ma'nın yazarlığı tartışmalıdır.",
+    "İlkbaharda Dağ Yolunda Yürümek (Ulusal Saray Müzesi), güvenilir atfı olan albüm yaprakları arasındadır, ayrıca Boston Güzel Sanatlar Müzesi koleksiyonundaki iki yaprak ve Cleveland, Ohio'daki Perry Ailesi Koleksiyonu'ndaki bir yaprak da vardır.",
+    "Bir grup el yazması da günümüze ulaşmıştır, bunlar arasında Cincinnati Sanat Müzesi koleksiyonundaki en önemli eserlerden biri olan Shangshan'ın Dört Bilgesi bulunmaktadır.",
+    "Çin'deki bilim ve teknoloji tarihinde, Ma Yuan'ın, bir balıkçı makarasını sanat eserinde tasvir eden ilk kişi olarak hatırlanır (yani, adlı resminde) .",
+    "Ma Yuan Painting Gallery at China Online Museum Sung and Yuan paintings , an exhibition catalog from The Metropolitan Museum of Art Libraries (fully available online as PDF), which contains material on Ma Yuan (see list of paintings) Galeri."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Ma_Yuan?oldid=35536268",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:16:58Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Ma Yuan](https://tr.wikipedia.org/wiki/Ma_Yuan?oldid=35536268) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Ma Yuan",
+    "oldid": 35536268,
+    "revision_timestamp": "2025-06-18T19:42:58Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Ma_Yuan?oldid=35536268",
+    "redirected_from": "Ma Yuan",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Ma Yuan",
+        "oldid": 35536268,
+        "permalink": "https://tr.wikipedia.org/wiki/Ma_Yuan?oldid=35536268"
+      }
+    ],
+    "record_id": "ma-yuan"
+  }
+}

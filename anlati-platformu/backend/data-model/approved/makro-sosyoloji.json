@@ -1,0 +1,44 @@
+{
+  "id": "makro-sosyoloji",
+  "type": "E5_Event",
+  "title": "Makro sosyoloji",
+  "time_span": {
+    "begin": "2000",
+    "end": "2000"
+  },
+  "actors": [],
+  "place": "Çin",
+  "discipline": "sosyoloji",
+  "core_sentence": "Makro sosyoloji terimi, sosyolojideki çeşitli analiz düzeylerinden birisini ifade etmek üzere kullanılır.",
+  "detail_sentences": [
+    "Makro sosyoloji terimi, sosyolojideki çeşitli analiz düzeylerinden birisini ifade etmek üzere kullanılır.",
+    "Makro sosyoloji, mikro sosyolojinin küçük gruplarıın ilişkilerini ele alan yaklaşımının tersine, 'makro' düzeyde ya şehir ve kilise gibi büyük kollektivitelerin ya da daha soyut bir şekilde, sosyal sistemler ve sosyal yapıların analiziyle ilgilenir.",
+    "yüzyıl sosyologlarının yaklaşımları, makro sosyolojik anlayışı yansıtır.",
+    "Günümüze kadar yapılan sosyolojik çalışmaların pek çoğu, genellikle bu türdendir.",
+    "Onlar vardıkları sonuçlardan, bütün toplumlar için geçerli olabileceğini iddia ettikleri genel değerlendirmelere ulaşmışlardır. Auguste Comte, Durkheim, Herbert Spencer gibi 19."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Makro_sosyoloji?oldid=35714036",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Makro sosyoloji](https://tr.wikipedia.org/wiki/Makro_sosyoloji?oldid=35714036) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Makro sosyoloji",
+    "oldid": 35714036,
+    "revision_timestamp": "2025-07-21T21:22:26Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Makro_sosyoloji?oldid=35714036",
+    "redirected_from": "Makro sosyoloji",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Makro sosyoloji",
+        "oldid": 35714036,
+        "permalink": "https://tr.wikipedia.org/wiki/Makro_sosyoloji?oldid=35714036"
+      }
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "tugba-celik",
+  "type": "E5_Event",
+  "title": "Tuğba Çelik",
+  "time_span": {
+    "begin": "1977",
+    "end": "2020"
+  },
+  "actors": [],
+  "place": "Ankara",
+  "discipline": "edebiyat",
+  "core_sentence": "1977, Samsun) Türk yazar ve akademisyendir.",
+  "detail_sentences": [
+    "1977, Samsun) Türk yazar ve akademisyendir.",
+    "1999 yılında Erciyes Üniversitesi Türk Dili ve Edebiyatı Bölümü'nden mezun oldu.",
+    "2000'de Hacettepe Üniversitesi Edebiyat Fakültesi’nde Yeni Türk Edebiyatı Anabilim Dalında yüksek lisansa başladı.",
+    "Buradan, “Alev Alatlı’nın Romanlarında Modernizm ve Postmodernizmin Yansımaları” başlıklı teziyle 2002'de mezun oldu.",
+    "2005'te Ankara Üniversitesi DTCF Dilbilim bölümüne bağlı Türkçenin Eğitimi ve Öğretimi Anabilim Dalında doktora öğrenimine başladı.",
+    "2016 yılında Türkçe Eğitimi alanında doçent oldu.",
+    "Kayseri'de başladığı edebiyat öğretmenliği görevine Ankara'da devam etti.",
+    "Ankara Reha Alemdaroğlu Anadolu Lisesi'nde çalıştığı 2007-2010 yılları arasında “Sahaf” adında sıra dışı bir edebiyat dergisi çıkardı.",
+    "Bir yıl KKTC Doğu Akdeniz Üniversitesi'nde öğretim üyesi olarak görev yaptı.",
+    "2012-2020 yıları arasında Niğde Ömer Halisdemir Üniversitesi'nde öğretim üyeliği yaptı.",
+    "2011 Orhan Kemal Öykü Ödülleri'nde mansiyon aldı.",
+    "Yazar, Yazma Eğitimi, Edebiyat Felsefesi, Edebiyat Eleştirisi ve Çocuk Edebiyatı, üzerine dil ve edebiyat dergilerinde yazılar yazmaktadır.",
+    "Deneysel yazılarına ise, “düş odası” adlı blog adresinde yayımlıyor."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Tu%C4%9Fba_%C3%87elik?oldid=37791907",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:48:27Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Tuğba Çelik](https://tr.wikipedia.org/wiki/Tu%C4%9Fba_%C3%87elik?oldid=37791907) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Tuğba Çelik",
+    "oldid": 37791907,
+    "revision_timestamp": "2026-08-19T09:08:35Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Tu%C4%9Fba_%C3%87elik?oldid=37791907",
+    "redirected_from": "Tuğba Çelik",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Tuğba Çelik",
+        "oldid": 37791907,
+        "permalink": "https://tr.wikipedia.org/wiki/Tu%C4%9Fba_%C3%87elik?oldid=37791907"
+      }
+    ],
+    "record_id": "tugba-celik"
+  }
+}

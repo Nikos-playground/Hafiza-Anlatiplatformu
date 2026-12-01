@@ -1,0 +1,50 @@
+{
+  "record_id": "dunya-siyasi-tarihi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "sosyal-bilimler",
+      "title": "Sosyal bilimler",
+      "score": 0.99,
+      "reason": "Ortak kavram: tarih"
+    },
+    {
+      "id": "turk-tarihi-kronolojisi",
+      "title": "Türk tarihi kronolojisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: var"
+    },
+    {
+      "id": "turk-askeri-tarihi",
+      "title": "Türk askerî tarihi",
+      "score": 0.99,
+      "reason": "Ortak kavram: yıl"
+    },
+    {
+      "id": "sik-halk-edebiyati",
+      "title": "Âşık halk edebiyatı",
+      "score": 0.99,
+      "reason": "Ortak kavram: boyunca"
+    },
+    {
+      "id": "turkiye-siyasi-tarihi",
+      "title": "Türkiye siyasi tarihi",
+      "score": 0.99,
+      "reason": "Ortak kavram: siyasi"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "heterodoks-ekonomi",
+      "title": "Heterodoks ekonomi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "turkiye-de-tek-partili-donem",
+      "title": "Türkiye'de tek partili dönem",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

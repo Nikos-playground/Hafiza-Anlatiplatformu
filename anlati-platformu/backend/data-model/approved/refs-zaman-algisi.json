@@ -1,0 +1,49 @@
+{
+  "record_id": "zaman-algisi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "astronom",
+      "title": "Astronom",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bernoulli-ilkesi",
+      "title": "Bernoulli ilkesi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "biyolog",
+      "title": "Biyolog",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "biyolojik-determinizm",
+      "title": "Biyolojik determinizm",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "doga-tarihi",
+      "title": "Doğa tarihi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "gozun-evrimi",
+      "title": "Gözün evrimi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kimyager",
+      "title": "Kimyager",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

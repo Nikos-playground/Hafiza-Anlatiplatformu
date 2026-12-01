@@ -1,0 +1,64 @@
+{
+  "id": "sosyoteknoloji",
+  "type": "E5_Event",
+  "title": "Sosyoteknoloji",
+  "time_span": {
+    "begin": "1998",
+    "end": "2005"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "sosyoloji",
+  "core_sentence": "Sosyoteknoloji (\"sosyal teknoloji\"nin kısaltması), toplum ve teknolojinin kesişmesindeki süreçlerin incelenmesidir.",
+  "detail_sentences": [
+    "Sosyoteknoloji (\"sosyal teknoloji\"nin kısaltması), toplum ve teknolojinin kesişmesindeki süreçlerin incelenmesidir.",
+    "Vojinović ve Abbott, bunu \"sosyal ve teknik olanın bölünmez bir şekilde birleştiği süreçlerin incelenmesi\" olarak tanımlar.",
+    "Sosyoteknoloji, \"hem sosyal hem de teknik yönleri olan karışık sistemlere dahil olan şeyleri tasarlamak\" olarak tanımlanan sosyo-teknik tasarımın önemli bir parçasıdır.",
+    "O, bunu toplum mühendisliği ve yönetim biliminin bir gruplandırması olarak tanımlıyor.",
+    "Dolayısıyla o bunu, mühendislik, biyoteknoloji, bilgi teknolojisi ve genel teknoloji gibi başka dallardan ayrılan bir teknoloji formu olarak görüyor.",
+    "Amacı, sosyal bilimler araştırmasından yararlanırken sosyosistemlerin mühendisliğine yardımcı olmak ve performanslarını değerlendirmektir.",
+    "Kısacası sosyoteknoloji, sosyal sistemlerin yaratılması, değiştirilmesi ve sürdürülmesi olarak görülebilir.",
+    "Sosyoteknik değişim üzerine yazan Bijker şunları yazıyor: \"Toplum teknoloji tarafından belirlenmediği gibi teknoloji de toplum tarafından belirlenmez.",
+    "Her ikisi de sosyoteknik madalyonun iki yüzü olarak ortaya çıkar.\" Teknoloji, sosyal grupların kendi medeniyetlerindeki maddi nesneleri inşa etme yollarının toplamıdır.",
+    "Yapılan şeyler, teknik olarak inşa edildiği kadar sosyal olarak inşa edilir.",
+    "Bu iki şeyin, inşaat ve içgörünün birleşmesi sosyoteknolojidir.",
+    "Teknik faktörlerin yanı sıra sosyal faktörler de \"hiçliğe giden bir köprüye\" yol açabilir - ve hepimiz bunlarla sorunu olan en az bir kişi tanıyoruz \".",
+    "Halüsinasyon (yapay zekâ) Yapay zeka güvenliği Algoritmik Önyargı Konuyla ilgili okumalar.",
+    "Communication Technology Enabled Knowledge Organizations.",
+    "Gordonsville, VA, USA: Palgrave Macmillan, 2000.",
+    "ProQuest Bunge, M. (1998), Social Science under debate.",
+    "Global Technological Change: From Hard to Soft Technology.",
+    "Bristol, GBR: Intellect Ltd., 2005.",
+    "Communication, Technology and Cultural Change.",
+    "London, GBR: SAGE Publications Inc. (US), 2005.",
+    "Nieto, C. C., Neotropica, F., & Durbin, P.",
+    "Sustainable development and philosophies of technology.",
+    "Society for Philosophy and Technology, Vol.",
+    "Alone Together: Why We Expect More from Technology and Less from Each Other."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında. Artık cümleler denetimde kaldırıldı.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Sosyoteknoloji?oldid=38312107",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:14:43Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Sosyoteknoloji](https://tr.wikipedia.org/wiki/Sosyoteknoloji?oldid=38312107) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Sosyoteknoloji",
+    "oldid": 38312107,
+    "revision_timestamp": "2026-10-22T22:31:54Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Sosyoteknoloji?oldid=38312107",
+    "redirected_from": "Sosyoteknoloji",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Sosyoteknoloji",
+        "oldid": 38312107,
+        "permalink": "https://tr.wikipedia.org/wiki/Sosyoteknoloji?oldid=38312107"
+      }
+    ],
+    "record_id": "sosyoteknoloji"
+  }
+}

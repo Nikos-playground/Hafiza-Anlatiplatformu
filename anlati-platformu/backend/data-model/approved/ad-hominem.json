@@ -1,0 +1,69 @@
+{
+  "id": "ad-hominem",
+  "type": "E5_Event",
+  "title": "Ad hominem",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "edebiyat",
+  "core_sentence": "Ad hominem (/æd ˈhɒmənɛm -ˌnɛm, ɑd‐/), argumentum ad hominem ya da kişi karalama safsatası; kalıplaşmış bir Latince deyimdir.",
+  "detail_sentences": [
+    "Ad hominem (/æd ˈhɒmənɛm -ˌnɛm, ɑd‐/), argumentum ad hominem ya da kişi karalama safsatası; kalıplaşmış bir Latince deyimdir.",
+    "Bir reaksiyonun belirli bir kişinin herhangi bir konudaki duruşu yerine şahsına yöneltilmesidir.",
+    "Örneğin bir argümana cevap verirken argümanı eleştirmekten ziyade, argümanı ortaya atan kişinin konuyla ilgisiz bir özelliğini gündeme getirerek fikirlerini çürütmeye çalışmaktır.",
+    "Önerme yerine önerme yapan kişi, tartışma konusu edilerek iddialara karşı çıkmak yoluyla yapılır.",
+    "Ad hominem mantıksal bir safsata olarak kabul edilir.",
+    "Ad hominem kavramı birebir çevrildiğinde \"kişiye yönelik\" veya \"kişiye\" anlamına gelir.",
+    "Kişi karalama safsatası, saldırı safsataları türünde bir safsatadır.",
+    "Saldırı safsataları, Kişi Karalama Safsatası, Niteliksel Kişi Karalama Safsatası, Sen de Safsatası ve Önyargı Oluşturma (Dolduruşa Getirme) Safsatası olarak dört başlık altında sınıflandırılır.",
+    "Kişi karalama safsatası (Argumentum ad hominem).",
+    "Bir önerinin reddedilmesini sağlamak için önerinin kendisi yerine öneriyi yapan kişinin karakteri ya da davranışlarıyla ilişkilendirilip tartışma konusu yapılmasıdır.",
+    "Örnekler: Tanrı'nın olmadığını mı tartışıyorsun?",
+    "Senin müdür hakkında söylediklerini duydum.",
+    "Nankör adam, sen müdürün o kadar ekmeğini yedin ki.",
+    "Niteliksel kişi karalama safsatası (Circumstantial ad hominem).",
+    "Bir önerinin reddedilmesini sağlamak için önerinin kendisi yerine öneriyi yapan kişinin etnik kökeni, politik tutumu, dini görüşü gibi niteliklerine saldırmak gerekir.",
+    "Örnekler: Başkan bu konuda haklı olamaz.",
+    "Çünkü kanının son damlasına kadar liberaldir.",
+    "Onun önerisini kabul edemeyiz çünkü o karşı partiden.",
+    "Sen de safsatası (Ad hominem tu quoque).",
+    "Bir kişinin iddiası ya da söyledikleri hareketleriyle çelişiyor diye iddianın yanlış olduğu savı.",
+    "Örnekler: Vergi gelirlerinin yeni spor salonu için kullanılmasına karşı olmanız makul bir tutum değil.",
+    "Yeni senfoni binası için lehte oy kullanmıştınız ve maliyeti de vergi gelirleriyle karşılanmıştı.",
+    "Bize o kadar sigara içmeyin zararlıdır diyorsun ama sen de içiyorsun.",
+    "Önyargı oluşturma safsatası (Poisoning the well).",
+    "Dolduruşa getirme safsatası da denir.",
+    "Kişi Karalama Safsatası'nın bir alt türüdür.",
+    "Bir insan hakkında önceden olumsuz bilgiler (doğru ya da yanlış) verilerek onun söyleyecekleri gözden düşürülür ve önyargı oluşturulur.",
+    "Örnekler: Biz onun cemaziyel evvelini biliriz.",
+    "Hasan ünlü bir avukat olmuş, öyle mi?"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Ad_hominem?oldid=36799370",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:04:52Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Ad hominem](https://tr.wikipedia.org/wiki/Ad_hominem?oldid=36799370) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Ad hominem",
+    "oldid": 36799370,
+    "revision_timestamp": "2026-02-13T16:23:46Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Ad_hominem?oldid=36799370",
+    "redirected_from": "Ad hominem",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Ad hominem",
+        "oldid": 36799370,
+        "permalink": "https://tr.wikipedia.org/wiki/Ad_hominem?oldid=36799370"
+      }
+    ],
+    "record_id": "ad-hominem"
+  }
+}

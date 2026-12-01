@@ -1,0 +1,49 @@
+{
+  "record_id": "gao-xingjian",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "cocuk-siirleri",
+      "title": "Çocuk Şiirleri",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "edebiyat-teorisi",
+      "title": "Edebiyat teorisi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "fil-ayagi-cernobil",
+      "title": "Fil Ayağı (Çernobil)",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "husun-ve-siir",
+      "title": "Hüsün ve Şiir",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ikinci-yeni",
+      "title": "İkinci Yeni",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "irk-bitig",
+      "title": "Irk Bitig",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "italya-da-1968-hareketi",
+      "title": "İtalya'da 1968 hareketi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

@@ -1,0 +1,50 @@
+{
+  "record_id": "dijital-antropoloji",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "ulusal-antropoloji-muzesi-ispanya",
+      "title": "Ulusal Antropoloji Müzesi (İspanya)",
+      "score": 0.99,
+      "reason": "Ortak kavram: eden"
+    },
+    {
+      "id": "londra-ekonomi-okulu",
+      "title": "Londra Ekonomi Okulu",
+      "score": 0.99,
+      "reason": "Ortak kavram: alanında"
+    },
+    {
+      "id": "biyolojik-antropoloji",
+      "title": "Biyolojik antropoloji",
+      "score": 0.89,
+      "reason": "Ortak kavram: insan"
+    },
+    {
+      "id": "tarih",
+      "title": "Tarih",
+      "score": 0.87,
+      "reason": "Ortak kavram: insan"
+    },
+    {
+      "id": "mimari-teknoloji",
+      "title": "Mimari teknoloji",
+      "score": 0.85,
+      "reason": "Ortak kavram: farklı"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "mana",
+      "title": "Mana",
+      "score": 0.85,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "teknoloji",
+      "title": "Teknoloji",
+      "score": 0.74,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

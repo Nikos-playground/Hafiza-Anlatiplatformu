@@ -1,0 +1,49 @@
+{
+  "record_id": "muftu",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "apateizm",
+      "title": "Apateizm",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "banglades-te-din",
+      "title": "Bangladeş'te din",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "birlesik-arap-emirlikleri-nde-din",
+      "title": "Birleşik Arap Emirlikleri'nde din",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "din-bu",
+      "title": "Din Bu",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "dispensasyonalizm",
+      "title": "Dispensasyonalizm",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "jineoloji",
+      "title": "Jineoloji",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "karadag-da-din",
+      "title": "Karadağ'da din",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

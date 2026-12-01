@@ -1,0 +1,19 @@
+{
+  "record_id": "alfabe-tarihi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "yazi-tarihi",
+      "title": "Yazı tarihi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "yesil-hat-israil",
+      "title": "Yeşil Hat (İsrail)",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

@@ -1,0 +1,52 @@
+{
+  "id": "philosophe",
+  "type": "E5_Event",
+  "title": "Philosophe",
+  "time_span": {
+    "begin": "1300",
+    "end": "1998"
+  },
+  "actors": [],
+  "place": "Fransa",
+  "discipline": "felsefe",
+  "core_sentence": "Newton'un buluşları ile birçok Avrupalı entelektüel doğaya dair her türlü çalışma metodunun akıl ve mantık temelli olması gerektiğine inanmaya başlamıştır.",
+  "detail_sentences": [
+    "Newton'un buluşları ile birçok Avrupalı entelektüel doğaya dair her türlü çalışma metodunun akıl ve mantık temelli olması gerektiğine inanmaya başlamıştır.",
+    "Dönemin bu akımının sonucu olarak Fransa'da, daha sonraları Aydınlanma hareketi ve Fransız Devrimi'nin önemli isimlerinden olacak, bir entelektüel grubu doğmuştur.",
+    "Bunlar akıl ve mantığın öğrenme ve gelişimin tek yolu olduğuna, cehalet ve hurafeciliğin bilgi ve eğitim ile yok edilebileceğine inanıyorlardı.",
+    "Görüşleri belki de en güzel biçimde Encyclopédie (1751-1772) isimli eserde vücut bulmuştur.",
+    "Eserin editörleri philosophes ' den Denis Diderot ve Jean le Rond d'Alembert idi ve eser genel olarak her şeyin insanlar tarafından sınıflandırılıp, kategorize edilebileceği inancını taşıyan philosophe fikrinin ürünüydü.",
+    "Onlara göre felsefenin görevi, sadece tartışmak değil, dünyayı değiştirmektir.",
+    "Dönemin Fransa'sında devlet ve kiliseyi açıkça eleştirmek yasa dışı olduğundan, bu şahıslar genellikle ince mesajlar taşıyan oyun, roman, tarih, sözlük ve ansiklopedi yazarak fikirlerini ortaya koymuşlardır.",
+    "Örnek olarak Montesquieu'nun \"Fars Mektupları\" (Lettres Persanes, \"İran Mektupları\" olarak da çevrilmiştir) isimli eseri verilebilir.",
+    "Her ne kadar temel fikri yapıları aynı olsa da philosophes detaylarda farklı fikirlere sahipti.",
+    "Birleştikleri ortak görüşlerden ikisi deizm ve hoşgörüdür.",
+    "The Philosophes Kagan, Donald et al.",
+    "The Western Heritage, since 1300: Sixth Edition, Prentice-Hall, 1998."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Philosophe?oldid=36450399",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:25:33Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Philosophe](https://tr.wikipedia.org/wiki/Philosophe?oldid=36450399) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Philosophe",
+    "oldid": 36450399,
+    "revision_timestamp": "2025-11-27T18:30:09Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Philosophe?oldid=36450399",
+    "redirected_from": "Philosophe",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Philosophe",
+        "oldid": 36450399,
+        "permalink": "https://tr.wikipedia.org/wiki/Philosophe?oldid=36450399"
+      }
+    ],
+    "record_id": "philosophe"
+  }
+}

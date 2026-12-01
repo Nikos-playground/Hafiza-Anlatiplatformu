@@ -1,0 +1,50 @@
+{
+  "record_id": "sokratik-yontem",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "sokrates-mo399",
+      "title": "Sokrates'in yargılanması",
+      "score": 0.99,
+      "reason": "Ortak kavram: yunan"
+    },
+    {
+      "id": "hippo-filozof",
+      "title": "Hippo (filozof)",
+      "score": 0.99,
+      "reason": "Ortak kavram: antik"
+    },
+    {
+      "id": "sokrates-in-yargilanmasi",
+      "title": "Sokrates'in yargılanması",
+      "score": 0.99,
+      "reason": "Ortak kavram: atina"
+    },
+    {
+      "id": "arhelaos-filozof",
+      "title": "Arhelaos (filozof)",
+      "score": 0.99,
+      "reason": "Ortak kavram: antik"
+    },
+    {
+      "id": "antik-cag-felsefesi",
+      "title": "Antik Çağ felsefesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: antik"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "oklid-mo300",
+      "title": "Öklid: Geometrinin temelleri",
+      "score": 0.95,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "perikles",
+      "title": "Perikles",
+      "score": 0.94,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

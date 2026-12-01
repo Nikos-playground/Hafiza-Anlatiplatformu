@@ -1,0 +1,50 @@
+{
+  "record_id": "ms-79-vezuv-yanardagi-patlamasi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "pompeii-ms79",
+      "title": "Pompeii'nin yok oluşu",
+      "score": 0.99,
+      "reason": "Ortak kavram: boyunca"
+    },
+    {
+      "id": "emeviler",
+      "title": "Emevîler",
+      "score": 0.99,
+      "reason": "Ortak kavram: roma"
+    },
+    {
+      "id": "kudus-arkeoloji-parki",
+      "title": "Kudüs Arkeoloji Parkı",
+      "score": 0.99,
+      "reason": "Ortak kavram: birinci"
+    },
+    {
+      "id": "jul-sezar-in-rubicon-u-gecisi",
+      "title": "Jül Sezar'ın Rubicon'u geçişi",
+      "score": 0.99,
+      "reason": "Ortak kavram: adlı"
+    },
+    {
+      "id": "dinozor",
+      "title": "Dinozor",
+      "score": 0.99,
+      "reason": "Ortak kavram: yaklaşık"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "1968-kusagi-protestolari",
+      "title": "1968 kuşağı protestoları",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kible",
+      "title": "Kıble",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

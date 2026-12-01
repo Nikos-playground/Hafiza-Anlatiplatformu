@@ -1,0 +1,55 @@
+{
+  "id": "karsit-olma-karsi-gelme-bozuklugu",
+  "type": "E5_Event",
+  "title": "Karşıt olma karşı gelme bozukluğu",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "antropoloji",
+  "core_sentence": "Karşıt olma karşı gelme bozukluğu (ODD), duygu ve davranış kontrolüyle ilgili sorunları içeren çocukluk bozukluğudur.",
+  "detail_sentences": [
+    "Karşıt olma karşı gelme bozukluğu (ODD), duygu ve davranış kontrolüyle ilgili sorunları içeren çocukluk bozukluğudur.",
+    "Uzun vadede sinirli bir ruh hali, meydan okuyan davranışlar ve başkalarına karşı kindarlık şeklinde kendini gösterir.",
+    "Komplikasyonlar arasında anksiyete bozuklukları, ruh hâli bozuklukları, davranış bozuklukları ve madde kötüye kullanımı yer alır.",
+    "Altta yatan nedenin genetik, çevresel ve sosyal faktörleri içerdiği düşünülmektedir.",
+    "Bu durumun riskinin yaklaşık yarısının genetik olduğuna inanılmakta.",
+    "Diğer risk faktörleri arasında çocuk istismarı, yoksulluk ve zayıf akran grubu yer almaktadır.",
+    "Tanı, çocukla etkileşimde bulunan kişilerle yapılan mülakat sonucunda koyulur.",
+    "Tanı koymada bir dizi değerlendirme aracı kullanılabilir.",
+    "ODD, davranış bozukluğundan semptomların daha az şiddetli olması bakımından farklıdır.",
+    "Yönetim, ebeveyn eğitimi, okul desteği ve bilişsel davranış terapisi ile yapılmaktadır.",
+    "Bu yeterince etkili olmazsa antipsikotikler kullanılabilir.",
+    "İlişkili durum ayrıca tedavi gerektirebilir.",
+    "Karşı gelme bozukluğunun insanların %2 ila %11'ini etkilediği tahmin edilmektedir.",
+    "Erkekler kadınlara göre daha sık etkilenir.",
+    "Başlangıç genellikle okulun başlangıcında olur ve yaş ilerledikçe etkisi azalır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Kar%C5%9F%C4%B1t_olma_kar%C5%9F%C4%B1_gelme_bozuklu%C4%9Fu?oldid=37948336",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:03:41Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Karşıt olma karşı gelme bozukluğu](https://tr.wikipedia.org/wiki/Kar%C5%9F%C4%B1t_olma_kar%C5%9F%C4%B1_gelme_bozuklu%C4%9Fu?oldid=37948336) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Karşıt olma karşı gelme bozukluğu",
+    "oldid": 37948336,
+    "revision_timestamp": "2026-09-13T03:49:58Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Kar%C5%9F%C4%B1t_olma_kar%C5%9F%C4%B1_gelme_bozuklu%C4%9Fu?oldid=37948336",
+    "redirected_from": "Karşıt olma karşı gelme bozukluğu",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Karşıt olma karşı gelme bozukluğu",
+        "oldid": 37948336,
+        "permalink": "https://tr.wikipedia.org/wiki/Kar%C5%9F%C4%B1t_olma_kar%C5%9F%C4%B1_gelme_bozuklu%C4%9Fu?oldid=37948336"
+      }
+    ],
+    "record_id": "karsit-olma-karsi-gelme-bozuklugu"
+  }
+}

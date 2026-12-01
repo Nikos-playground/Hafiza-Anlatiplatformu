@@ -1,0 +1,50 @@
+{
+  "record_id": "kuantum-mekanigi-tarihi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "erwin-schrodinger",
+      "title": "Erwin Schrödinger",
+      "score": 0.99,
+      "reason": "Ortak kavram: kuantum"
+    },
+    {
+      "id": "bilim-kuantum-1925",
+      "title": "Kuantum Mekaniği: Heisenberg ve Schrödinger",
+      "score": 0.99,
+      "reason": "Ortak kavram: kuantum"
+    },
+    {
+      "id": "bilim-gorelilik-1905",
+      "title": "Görelilik: Einstein'ın mucize yılı",
+      "score": 0.99,
+      "reason": "Ortak kavram: alman"
+    },
+    {
+      "id": "werner-heisenberg",
+      "title": "Werner Heisenberg",
+      "score": 0.99,
+      "reason": "Ortak kavram: alman"
+    },
+    {
+      "id": "nesnel-cokus-teorisi",
+      "title": "Nesnel çöküş teorisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: kuantum"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "saf-kume",
+      "title": "Saf küme",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "osmanli-imparatorlugu",
+      "title": "Osmanlı İmparatorluğu",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

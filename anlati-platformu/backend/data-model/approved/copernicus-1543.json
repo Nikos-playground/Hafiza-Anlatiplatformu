@@ -1,0 +1,110 @@
+{
+  "id": "copernicus-1543",
+  "type": "E5_Event",
+  "title": "Kopernik: heliosentrik model",
+  "time_span": {
+    "begin": "1543",
+    "end": "1543"
+  },
+  "actors": [
+    "Nicolaus Copernicus"
+  ],
+  "place": "Polonya",
+  "discipline": "mantik",
+  "core_sentence": "Kopernik, Güneş'i evrenin merkezine koyarak kozmolojiyi değiştirir.",
+  "detail_sentences": [
+    "Nikolas Kopernik (Asıl ismi Niklas Koppernigk, Lehçe: Mikolaj Kopernik; Almanca: Nikolaus Kopernikus; 19 Şubat 1473, Toruń - 24 Mayıs 1543, Frombork), Kraliyet Prusyası'na bağlı Ermland Derebeyliği'nde Katolik piskopos danışmanı, boş zamanlarında matematik, astronomi ve harita bilimi ile meşgul olan bilim insanı.",
+    "Nikolas Kopernik, \"De revolutionibus orbium coelestium\" (Göksel kürelerin devinimleri üzerine) başlığını taşıyan başyapıtında Güneş Sistemi'nin tarifini yapmış; gezegenlerin, Güneş'in merkezde olduğu sabit yörüngeler üzerinde hareket ettiğini kabul eden günmerkezlilik yasasını savunmuştur.",
+    "1543 yılında Kopernik'in ölümünden kısa bir süre önce yayımlanan bu kitap, \"Kopernik Günmerkezliliği\" denilen astronomik modelin başlangıcını oluşturur ve modern astronomik ve bilimsel gelişmelerin başlangıç noktası olarak gösterilerek bilim tarihinde bir dönüm noktası teşkil etmektedir.",
+    "Kopernik Devrimi, Dünya'yı kozmosun ve evrenin merkezinde durağan olarak tanımlayan Batlamyus gök modelinden, Güneş'in Güneş Sistemi'nin merkezinde olduğu Güneş merkezli modele doğru yapılan bir paradigma değişimini ifade eder.",
+    "Bu devrim iki aşamadan meydana gelmektedir.",
+    "Bunlardan ilki doğası gereği son derece matematikseldir ve Dünya'nın Güneş'in etrafında dönüşünün gözlemlenmesidir.",
+    "İkinci aşama ise 1610 yılında Galileo'nun bir broşürünün yayımlanmasıyla başlar.",
+    "Nicolaus Copernicus'un \"De revolutionibus orbium coelestium\"unun yayınlanmasıyla başlayan \"devrime\" katkılar, bundan yaklaşık bir asır sonra Isaac Newton'un çalışmalarına kadar devam etmiştir.",
+    "Kopernik günmerkezliliği, Nicolaus Copernicus tarafından geliştirilen ve 1543 yılında yayımlanan bir astronomik modeldir.",
+    "Bu modele göre Güneş, evrenin merkezinde hareketsiz olarak konumlandırılmıştı ve her şeyin başlangıcı olarak kabul edilirdi.",
+    "Modern astronomik ve bilimsel gelişmelerin başlangıç noktası olarak gösterilir.",
+    "Dünya ve diğer gezegenler ise sabit Güneş etrafında, sabit hızla periyodik hareketler yapmaktadırlar.",
+    "Kopernik, halihazırda Antik Yunan Aristarkhos'un Güneş merkezli evren teorisini ileri sürdüğünün farkındaydı.",
+    "Kopernik, Aristarkhos'u kendi teorisi için referans noktası olarak gösterdi, fakat Aristarkhos'un teorisi yayınlanmadan önce kaldırılmıştı.",
+    "Yine de Kopernik'in Aristarkhos'un teorisine dair bilgi sahibi olduğuna veya teorinin spesifik detaylarına erişebildiğine dair hiçbir kanıt bulunamamıştı.",
+    "Kopernik çalışma arkadaşlarına kendi Güneş merkezli teorisine ait ön çalışmasını 1514 tarihinden önce göstermiş olsa da öğrencisi Retikus'un ısrarlarına dek çalışmasını yayınlamayı hiç düşünmedi.",
+    "Kopernik'in bu modeli daha zarifti ve Güneş yılının uzunluğunu metafiziksel olaylardan kaçınıp matematiksel bir sıra halinde hesaplayarak ptolemik model için daha pratik bir model teşkil ediyordu.",
+    "Fakat Kopernik'in Güneş merkezli modeli de ptolemik modeldeki bazı unsurlardan dolayı meydana gelen hataları da içeriyordu.",
+    "Bu unsurlar gezegenlerin dairesel yörüngeleri, dış çemberler ve sabit hızlardan oluşmaktaydı.",
+    "Dünya da birkaç gezegen gibi belli bir sırada dizilmiş olarak sabit Güneş etrafında döner.",
+    "Dünya'nın üç farklı dönme şekli vardır: İlki kendi etrafındaki günlük dönüşü, ikincisi Güneş etrafındaki yıllık dönüşü ve üçüncüsü ise kendi ekseni etrafında yıllık olarak yatık olarak dönmesi.",
+    "Dünya'nın hareketiyle gezegenlerin ters yönde döner.",
+    "Dünya'dan Güneş'e olan uzaklık, yıldızlar arasındaki uzaklığa kıyasla çok kısadır.",
+    "Astronom Kopernik veya Tanrı ile Sohbetler (Lehçe: Astronom Kopernik, czyli rozmowa z Bogiem), Polonyalı ressam Jan Matejko tarafından yapılmış olan ve Nikolas Kopernik'i bir kulenin balkonunda gökyüzünü gözlemlerken tasvir eden bir yağlı boya tablosudur.",
+    "Matejko'nun 1873 yılında tamamladığı eser, günümüzde Kraków'daki Jagiellon Üniversitesi'nin koleksiyonunda yer almakta ve üniversiteye ait ana binanın büyük salonunda sergilenmektedir.",
+    "Matejko bu tabloyu, halka ilham vermek adına Polonya tarihindeki önemli kişi ve olayları aktarmayı hedeflediği bir serinin parçası olarak resmetmiştir.",
+    "Organon Modeli, Alman psikolog ve dilbilimci Karl Bühler tarafından geliştirilen bir iletişim modelidir.",
+    "Almanca olarak 1934'te yayımlanmış, 1990'a kadar İngilizceye çevrilmemiştir.",
+    "Bühler bu eserinde dilsel iletişimin tanımlanabileceği işlevleri incelemiş ve tanımlamıştır.",
+    "Organon Modeli'nde iletişim, göndericinin iç unsurları ve alıcının durum ve davranışı ile bunların yönlendirenle",
+    "Aynı yıl (8 Kasım 1512'den önce) Kopernik dini meclisin ekonomik girişimlerini yönetmek için sorumluluğu üstlendi (1530'da tekrar bu ofise sahip olacaktı).",
+    "1516 ve 1521 arasında Kopernik Olsztyn kalesinde Warmia, Olsztyn ve Pieniezno'nun ekonomik yöneticisi olarak kaldı.",
+    "Yine de 1551 yılında yani Kopernik öldükten 8 yıl sonra astronom Erasmus Reinhold Kopernik'in eski askeri düşmanı olan Protestan Duke Albert'in sponsorluğuyla Kopernik'in çalışmalarına dayanan bir dizi astronomi tablosundan oluşan Prusya tablolarını yayımladı ve astrologlar öncülleri yerine bunu hemen benimsediler.",
+    "1532 civarı Kopernik De revolutionibus orbium coelestiumdaki çalışmasını ana hatlarıyla tamamladı, fakat arkadaşlarının ısrarlarına rağmen fikirlerini açık bir şekilde ifade etmekten hor görülme riskine karşı çekiniyordu.",
+    "1533 yılında Johann Albrecht Widmannstetter Roma'da Kopernik'in teorisinin girişini anlatan bir dizi ders verdi.",
+    "1542'de Rheticus Kopernik'in trigonometri üzerine bilimsel bir kitabını yayımladı (Daha sonra De revolutionibus'un ikinci kitabında yer aldı).",
+    "Fakat 2005'in ağustosunda arkeoloji ve antropoloji enstitüsü başkanı Jerzy Gassowki başkanlığında bir takım katedralin tabanının altını taradıktan sonra Kopernik'in kalıntısı olduğuna inandıkları şeyler keşfettiler.",
+    "Köyün ismi Kopernik'in değişik biçimde hecelenmesinden oluşmuştur, Copernik, Copernic, Kopernic, Coprirnik, Kopernik ve bugünkü adıyla Koperniki. 14.",
+    "Bu savaşta hansa birliğindeki şehirler, Danzig ve Nikolas Kopernik'in memleketi olan Torun gibi, Töton şövalyelerine karşı, şehirlerin geleneksel engin bağımsızlıklarına saygı göstereceğine söz veren Polonya kralı 4.",
+    "Kopernik'in ilk şiirsel çalışması Barbara Zapolya'nın 1512'de Kral 1.",
+    "1514'ten bir süre önce Kopernik \"Commentariolus\"u arkadaşlarına sundu.",
+    "1542 yakınlarına doğru, Kopernik beyin kanaması ve felç geçirdi.",
+    "22 Mayıs 2010'da Kopernik'in ikinci cenaze töreni yapıldı.",
+    "Barthel erken yaşlarda ölünce geride bıraktığı beş çocuğuna Kopernik baktı.",
+    "Watzenrode’ların evliliğe dayalı geniş çaplı aile ilişkileri aracılığıyla Kopernik Torun, Danzig ve Elbing’in varlıklı aileleriyle ve Prusya’nın öne çıkan asil ailelerinden olan Czapski’lerle, Dzialynski’lerle, Konopacki’lerle ve Koscielecki’lerle ilişki kurmuştur.",
+    "Watzenrode Warmia'daki en güçlü adam olarak kabul edilmeye başlandı ve onun zenginliği, bağlantıları ve etkisi ona Kopernik'in eğitimini ve Frombork Katedralinde Aziz olarak yaptığı kariyerini güvence altına almasını sağladı.",
+    "Kopernik'in günümüze ulaşan çalışmalarının büyük çoğunluğu onun zamanında Avrupa'da akademi dili olan Latincedir.",
+    "Bu yüzden Kopernik’in kiliseyle ve Polonyalı liderlerle yaptığı bütün yazışmalar Latinceydi.",
+    "Alman felsefe profesörü Martin Carrier bu durumu Kopernik’in anadilinin Almanca olduğunun kabul edilmesine bir sebep olarak sayar.",
+    "Ancak, Fransız filozof Alexandre Koyre’ye göre, Kopernik’in Natio Germanorum’a katılmış olması tek başına Kopernik’in kendisini alman olarak kabul ettiği anlamına gelmez."
+  ],
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Kopernik?oldid=9111617",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-23T14:43:46Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Nicolaus Copernicus](https://tr.wikipedia.org/wiki/Nicolaus_Copernicus?oldid=38643537), [Vikipedi - Kopernik Devrimi](https://tr.wikipedia.org/wiki/Kopernik_Devrimi?oldid=37689375), [Vikipedi - Kopernik günmerkezliliği](https://tr.wikipedia.org/wiki/Kopernik_g%C3%BCnmerkezlili%C4%9Fi?oldid=37782875), [Vikipedi - Astronom Kopernik veya Tanrı ile Sohbetler](https://tr.wikipedia.org/wiki/Astronom_Kopernik_veya_Tanr%C4%B1_ile_Sohbetler?oldid=35224287) ve [Vikipedi - Organon Modeli](https://tr.wikipedia.org/wiki/Organon_Modeli?oldid=33149527) sayfalarından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Kopernik",
+    "oldid": 9111617,
+    "revision_timestamp": "2026-11-23T14:43:46Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Kopernik?oldid=9111617",
+    "redirected_from": "Kopernik",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Nicolaus Copernicus",
+        "oldid": 38643537,
+        "permalink": "https://tr.wikipedia.org/wiki/Nicolaus_Copernicus?oldid=38643537"
+      },
+      {
+        "article": "Kopernik Devrimi",
+        "oldid": 37689375,
+        "permalink": "https://tr.wikipedia.org/wiki/Kopernik_Devrimi?oldid=37689375"
+      },
+      {
+        "article": "Kopernik günmerkezliliği",
+        "oldid": 37782875,
+        "permalink": "https://tr.wikipedia.org/wiki/Kopernik_g%C3%BCnmerkezlili%C4%9Fi?oldid=37782875"
+      },
+      {
+        "article": "Astronom Kopernik veya Tanrı ile Sohbetler",
+        "oldid": 35224287,
+        "permalink": "https://tr.wikipedia.org/wiki/Astronom_Kopernik_veya_Tanr%C4%B1_ile_Sohbetler?oldid=35224287"
+      },
+      {
+        "article": "Organon Modeli",
+        "oldid": 33149527,
+        "permalink": "https://tr.wikipedia.org/wiki/Organon_Modeli?oldid=33149527"
+      }
+    ]
+  }
+}

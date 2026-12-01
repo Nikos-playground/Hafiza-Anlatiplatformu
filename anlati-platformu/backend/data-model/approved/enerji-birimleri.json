@@ -1,0 +1,64 @@
+{
+  "id": "enerji-birimleri",
+  "type": "E5_Event",
+  "title": "Enerji birimleri",
+  "time_span": {
+    "begin": "1000",
+    "end": "2005"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "bilim",
+  "core_sentence": "Enerji çeşitli bilim dallarında, teknoloji ve ticarette kullanılan bir niceliktir.",
+  "detail_sentences": [
+    "Enerji çeşitli bilim dallarında, teknoloji ve ticarette kullanılan bir niceliktir.",
+    "Buna bağlı olarak her bilim dalının kendi enerji birimi vardır.",
+    "Aşağıda bu birimlerin temel birim joule ile olan ilişkisi belirtilmektedir.",
+    "Fizikte Uluslararası Birimler Sistemi (SI) birimi joule’dur.",
+    "Joule birimi İngiliz fizikçi James Prescott Joule'un (1818-1889) isminden üretilmiştir.",
+    "Daha önce kullanılan cgs sisteminde enerji birimi Yunanca iş anlamına gelen ergon kelimesinden türetilmiş olan erg ti.",
+    "1 gram suyu 1^0 C Isıtan enerji kalori olarak bilinir.",
+    "Kalori Latince'de ısı anlamına gelir.",
+    "Bu birim biyolojide kullanıldığı zaman üst katı yani 1000 misli kullanılır.",
+    "1000 kalori kilokalori olarak bilinir .",
+    "Kilokalori kısaltması büyük harf kullanılarak Cal dır.",
+    "Boşlukta bir elektonun 1 voltluk gerilim altında kazandığı veya kaybettiği enerji miktarına elektronvolt denilir.",
+    "Elektronvolt birimindeki \"volt\" İtalyan bilim insanı Alessandro Volta'nın (1745-1827) isminden türetilmiştir.",
+    "Joule biriminin yanı sıra ticarette daha pratik olan kilowatt saat birimi kullanılır.",
+    "Kilowat saat 1 kilowatlik gücün 1 saat (3600 saniye) süresince uygulanmasi sonucu elde edilen enerjidir.",
+    "Birim adındaki watt İngiliz bilim insanı James Watt'ın (1736-1819) isminden türetilmiştir.",
+    "Bir gram TNT nin patlamasının 1 kilokalorilik bir enerji ürettiği kabul edilir.",
+    "Buna göre 1 000 tonluk TNT patlamının enerjisi megaton birimiyle tanımlanır.",
+    "Bu birim nükleer silah enerjileri söz konusu olduğunda kullanılır.",
+    "Astronomide süpernova enerjilerini sıradan birimlerle ölçmek güç olduğundan foe birimi kullanılır.",
+    "Bazen de aynı değere sahip olan ve bilim insanı Hans Bethe'nin (1906-2005) adından türetilmiş olan Bethe birimi kullanılır.",
+    "İngiliz ölçüleriyle oluşturulan British Termal Unit ısıtma ve soğutma cihazlarında kullanılır.",
+    "Görecelik yasasına göre madde enerjiye dönüşür.",
+    "Buna göre kütle birimleri de enerji birimi sayılabilir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Enerji_birimleri?oldid=33934819",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:39:23Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Enerji birimleri](https://tr.wikipedia.org/wiki/Enerji_birimleri?oldid=33934819) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Enerji birimleri",
+    "oldid": 33934819,
+    "revision_timestamp": "2024-10-03T22:59:58Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Enerji_birimleri?oldid=33934819",
+    "redirected_from": "Enerji birimleri",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Enerji birimleri",
+        "oldid": 33934819,
+        "permalink": "https://tr.wikipedia.org/wiki/Enerji_birimleri?oldid=33934819"
+      }
+    ],
+    "record_id": "enerji-birimleri"
+  }
+}

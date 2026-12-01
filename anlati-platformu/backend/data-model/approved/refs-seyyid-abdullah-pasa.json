@@ -1,0 +1,37 @@
+{
+  "record_id": "seyyid-abdullah-pasa",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "gurcu-ismail-pasa",
+      "title": "Gürcü İsmail Paşa",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "hresili-muharebesi",
+      "title": "Hresili Muharebesi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "nizam-i-cedid",
+      "title": "Nizâm-ı Cedîd",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "osmanli-imparatorlugu-gerileme-donemi",
+      "title": "Osmanlı İmparatorluğu gerileme dönemi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "silahdar-biyikli-ali-pasa",
+      "title": "Silahdar Bıyıklı Ali Paşa",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

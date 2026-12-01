@@ -1,0 +1,25 @@
+{
+  "record_id": "salomon-bochner",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "arthur-rosenthal",
+      "title": "Arthur Rosenthal",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "braess-paradoksu",
+      "title": "Braess paradoksu",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "maya-plisetskaya",
+      "title": "Maya Plisetskaya",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

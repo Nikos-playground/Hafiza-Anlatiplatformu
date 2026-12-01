@@ -1,0 +1,50 @@
+{
+  "record_id": "cevdet-kudret-edebiyat-odulu",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "turk-edebiyati",
+      "title": "Türk edebiyatı",
+      "score": 0.99,
+      "reason": "Ortak kavram: türk"
+    },
+    {
+      "id": "tevhit-edebiyat",
+      "title": "Tevhit (edebiyat)",
+      "score": 0.99,
+      "reason": "Ortak kavram: türk"
+    },
+    {
+      "id": "cemal-sureya-siir-odulu",
+      "title": "Cemal Süreya Şiir Ödülü",
+      "score": 0.99,
+      "reason": "Ortak kavram: verilen"
+    },
+    {
+      "id": "erdal-oz-edebiyat-odulu",
+      "title": "Erdal Öz Edebiyat Ödülü",
+      "score": 0.99,
+      "reason": "Ortak kavram: türk"
+    },
+    {
+      "id": "tubitak-bilim-odulu",
+      "title": "TÜBİTAK Bilim Ödülü",
+      "score": 0.99,
+      "reason": "Ortak kavram: verilen"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "bilim-bilgisayar-1945",
+      "title": "Bilgisayar: ENIAC",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kayseri-arkeoloji-muzesi",
+      "title": "Kayseri Arkeoloji Müzesi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

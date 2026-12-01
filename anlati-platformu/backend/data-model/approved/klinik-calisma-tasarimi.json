@@ -1,0 +1,53 @@
+{
+  "id": "klinik-calisma-tasarimi",
+  "type": "E5_Event",
+  "title": "Klinik çalışma tasarımı",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "bilim",
+  "core_sentence": "Klinik çalışma tasarımı, insan üzerinde tıbbi, klinik ve diğer araştırma türlerinde (örneğin epidemiyolojik) gözlemsel çalışmaların yanı sıra deneme ve deneylerin biçimlendirilmesidir.",
+  "detail_sentences": [
+    "Klinik çalışma tasarımı, insan üzerinde tıbbi, klinik ve diğer araştırma türlerinde (örneğin epidemiyolojik) gözlemsel çalışmaların yanı sıra deneme ve deneylerin biçimlendirilmesidir.",
+    "Bir klinik çalışmanın amacı, bir sağlık otoritesi tarafından araştırma aşamasındaki bir tıbbi ürünün veya prosedürünün veya geliştirilmekte olan ancak potansiyel olarak henüz onaylanmamış yeni ilaç veya cihazın güvenliğini, etkililiğini ve/veya etki mekanizmasını değerlendirmektir.",
+    "Ayrıca, halihazırda onaylanmış ancak tipik olarak uzun vadeli etkiler veya maliyet etkinliği açısından daha fazla araştırmaya ihtiyaç duyan bir ilacı, cihazı veya prosedürü araştırmak da olabilmektedir.",
+    "Klinik çalışmalar için tasarım türlerinin ana hatları.",
+    "Randomize kontrollü çalışma Kör deneme Kör olmayan deneme Uyarlanabilir klinik çalışması Randomize olmayan deneme (yarım deney) Kesintili zaman serisi tasarımı Gözlemsel çalışmalar.",
+    "1.Tanımlayıcı Olgu sunumu Vaka serisi Nüfus çalışması 2.",
+    "Analitik Kohort çalışması a) Prospektif kohort b) Retrospektif kohort c) Zaman serisi çalışması Vaka kontrol çalışması a) İç içe vaka kontrol çalışması Kesitsel çalışma a) Topluluk araştırması Ekolojik çalışma Önemli noktalar.",
+    "Bir çalışma tasarımı seçerken, birçok faktör dikkate alınmalıdır.",
+    "Farklı çalışma türleri, farklı önyargı türlerine tabidir.",
+    "Örneğin, deneklerin risk faktörlerine maruz kalmalarını hatırlamalarının istendiği kesitsel veya vaka kontrol çalışmalarında hatırlama yanlılığının ortaya çıkması muhtemeldir.",
+    "İlgili duruma (örneğin meme kanseri) sahip olan denekler, bu duruma sahip olmayan deneklere göre, maruz kaldıkları ilgili maruziyetleri (örneğin hormon replasman tedavisi) hatırlama olasılıkları daha yüksek olabilmektedir.",
+    "Çalışmaların mevsimsel endikasyonlarda (alerjiler, mevsimsel duygudurumu bozukluğu, grip ve diğerleri gibi) yürütülmesi, hastaların hızlı bir şekilde kaydedilmesi gerektiğinden denemeyi karmaşıklaştırabilmektedir.",
+    "Ek olarak, mevsimsel değişiklikler ve hava durumu modelleri mevsimsel bir çalışmayı etkileyebilmektedir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Klinik_%C3%A7al%C4%B1%C5%9Fma_tasar%C4%B1m%C4%B1?oldid=36832591",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:07:12Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Klinik çalışma tasarımı](https://tr.wikipedia.org/wiki/Klinik_%C3%A7al%C4%B1%C5%9Fma_tasar%C4%B1m%C4%B1?oldid=36832591) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Klinik çalışma tasarımı",
+    "oldid": 36832591,
+    "revision_timestamp": "2026-02-23T03:02:13Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Klinik_%C3%A7al%C4%B1%C5%9Fma_tasar%C4%B1m%C4%B1?oldid=36832591",
+    "redirected_from": "Klinik çalışma tasarımı",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Klinik çalışma tasarımı",
+        "oldid": 36832591,
+        "permalink": "https://tr.wikipedia.org/wiki/Klinik_%C3%A7al%C4%B1%C5%9Fma_tasar%C4%B1m%C4%B1?oldid=36832591"
+      }
+    ],
+    "record_id": "klinik-calisma-tasarimi"
+  }
+}

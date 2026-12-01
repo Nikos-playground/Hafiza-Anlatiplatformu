@@ -1,0 +1,67 @@
+{
+  "collector": "wikipedia",
+  "collected_at": "2026-11-22T20:55:13Z",
+  "confirmed": true,
+  "query": "Matbaa",
+  "resolved_title": "Matbaacılık",
+  "fetch_method": "PowerShell Invoke-RestMethod (Python CA paketindeki süresi dolmus sertifika nedeniyle)",
+  "endpoints": [
+    "https://tr.wikipedia.org/w/api.php (extracts, revisions, images)",
+    "https://tr.wikipedia.org/w/api.php (tam metin extracts)",
+    "https://commons.wikimedia.org/w/api.php (imageinfo/extmetadata)"
+  ],
+  "counts": {
+    "accepted": 1,
+    "ambiguous_license": 0,
+    "foreign_language": 0,
+    "failures": 0
+  },
+  "accepted": [
+    "sample-matbaa-1450"
+  ],
+  "license": {
+    "text": "CC-BY-SA-4.0",
+    "verified": true,
+    "permalink": "https://tr.wikipedia.org/wiki/Matbaac%C4%B1l%C4%B1k?oldid=37442107",
+    "modified": true,
+    "note": "Son duzenlenme 2023-06-07 sonrasi oldugu icin CC-BY-SA-4.0 uygulandi."
+  },
+  "media": [
+    {
+      "file_name": "Budgetgpo.jpg",
+      "license": "public-domain",
+      "license_verified": true,
+      "attribution_required": false,
+      "queue_target": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Budgetgpo.jpg",
+      "artist": "Unknown authorUnknown author"
+    },
+    {
+      "file_name": "Die Buchdruckerei by Daniel Chodowiecki (150289207).jpg",
+      "license": "public-domain",
+      "license_verified": true,
+      "attribution_required": false,
+      "queue_target": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Die_Buchdruckerei_by_Daniel_Chodowiecki_(150289207).jpg",
+      "artist": "Daniel Nikolaus Chodowiecki"
+    },
+    {
+      "file_name": "OOjs UI icon edit-ltr-progressive.svg",
+      "license": "public-domain",
+      "license_verified": true,
+      "attribution_required": false,
+      "queue_target": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:OOjs_UI_icon_edit-ltr-progressive.svg",
+      "artist": "https://phabricator.wikimedia.org/diffusion/GOJU/browse/master/AUTHORS.txt"
+    }
+  ],
+  "reference_suggestions": {
+    "status": "pending",
+    "path": "approval-queue/references/refs-sample-matbaa-1450.json"
+  },
+  "publication": {
+    "local_copy": "backend/data-model/approved/sample-matbaa-1450.json",
+    "environment": "local-development",
+    "deployment": "none"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "record_id": "l-anse-aux-meadows",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "biruni",
+      "title": "Bîrûnî",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "deneler",
+      "title": "Deneler",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "homo",
+      "title": "Homo",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kolomb-oncesi-okyanus-otesi-temas",
+      "title": "Kolomb öncesi okyanus ötesi temas",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "vinland",
+      "title": "Vinland",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

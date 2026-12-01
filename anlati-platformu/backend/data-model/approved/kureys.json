@@ -1,0 +1,55 @@
+{
+  "id": "kureys",
+  "type": "E5_Event",
+  "title": "Kureyş",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "antropoloji",
+  "core_sentence": "Kureyş (), rivayet kültüründe İslam peygamberi Muhammed'in mensup olduğu Arap kabilesidir.",
+  "detail_sentences": [
+    "Kureyş (), rivayet kültüründe İslam peygamberi Muhammed'in mensup olduğu Arap kabilesidir.",
+    "Bazı İslam araştırmacıları, Kur'anın 105 ve 106. surelerini birlikte ele alıyor ve Kureyş'i Muhammed'in mensubu olduğu kabilenin adı ve Ebabil'i bir kırlangıç türü gösteren geleneksel açıklamaları tatmin edici bulmuyorlar.",
+    "İslam peygamberinin kabilesi olmakla beraber aynı zamanda Müslümanların en çok savaştığı kabiledir.",
+    "Muhammed, Kureyş kabilesinin Haşimoğulları sülalesine mensuptur.",
+    "Kurucusu Muhammed'in büyük dedelerinden Kusay bin Kilab'dır.",
+    "Kureyş kabilesi, Muhammed'in on bir göbekten atası Fihr bin Malik'in erkek çocuklarının soyundan gelen asil bir kabiledir.",
+    "Bazı tarihçilere göre Kureyş kabilesi, Nuh peygamberin torunu İbrahim peygamberin oğlu İsmail'in neslinden olduğu kabul edilen Adnan'ın soyundan gelir.",
+    "Kusay bin Kilab (Zeyd), Abdülmuttalib'in büyük-büyük-büyükbabası ve Muhammed'in beşinci göbekten atasıdır.",
+    "Kabe'den sorumlu olan Huza Kabilesi'nden kız alarak Kabe'nin koruyuculuğuna terfi etmişti.",
+    "Harabe durumundaki Kabe'yi restore ettirdi.",
+    "Arapların Kabe etrafında ev inşa etmelerine izin verdi.",
+    "Arap Yarımadası'ndaki ilk belediye binasını (Dar'un Nedve) inşa ettirdi.",
+    "Burada diğer kabile liderleriyle siyasi, ekonomik ve kültürel sorunları tartışıp çözüm bulmaya çalıştı.",
+    "Topladığı vergilerle İslam'dan çok önce Kabe'ye gelmekte olan hacılara yiyecek ve su sağladı.",
+    "Kabileye ait alt boylar (klan) aşağıda gösterildi: Haris Lüey bin Galib Amir Ka'b Adiyy Mürre Teym Yakaza Mahzum Kilab Zühra Kusay Abdüddar Abdumenaf Abduşems Nevfel Haşim Mutallib Abdüluzza Esad Husays Amr Sehm Cuma Rivayetlere göre Kureyş soyağacı."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Kurey%C5%9F?oldid=37342855",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:24:11Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Kureyş](https://tr.wikipedia.org/wiki/Kurey%C5%9F?oldid=37342855) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Kureyş",
+    "oldid": 37342855,
+    "revision_timestamp": "2026-06-16T12:19:11Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Kurey%C5%9F?oldid=37342855",
+    "redirected_from": "Kureyş",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Kureyş",
+        "oldid": 37342855,
+        "permalink": "https://tr.wikipedia.org/wiki/Kurey%C5%9F?oldid=37342855"
+      }
+    ],
+    "record_id": "kureys"
+  }
+}

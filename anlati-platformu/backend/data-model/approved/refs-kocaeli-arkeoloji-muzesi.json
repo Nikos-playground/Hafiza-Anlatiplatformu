@@ -1,0 +1,50 @@
+{
+  "record_id": "kocaeli-arkeoloji-muzesi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "eskisehir-arkeoloji-muzesi",
+      "title": "Eskişehir Arkeoloji Müzesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: bulunan"
+    },
+    {
+      "id": "izmir-arkeoloji-muzesi",
+      "title": "İzmir Arkeoloji Müzesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: eserlerin"
+    },
+    {
+      "id": "gaziantep-arkeoloji-muzesi",
+      "title": "Gaziantep Arkeoloji Müzesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: bulunan"
+    },
+    {
+      "id": "ulusal-arkeoloji-muzesi-tiran",
+      "title": "Ulusal Arkeoloji Müzesi (Tiran)",
+      "score": 0.99,
+      "reason": "Ortak kavram: bulunan"
+    },
+    {
+      "id": "sinop-arkeoloji-muzesi",
+      "title": "Sinop Arkeoloji Müzesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: bulunan"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "ahmet-arif-edebiyat-muzesi",
+      "title": "Ahmet Arif Edebiyat Müzesi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "islam-tarihi",
+      "title": "İslam tarihi",
+      "score": 0.93,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "record_id": "1515-1577-osmanli-ispanya-savasi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "turkiye-tarihi",
+      "title": "Türkiye tarihi",
+      "score": 0.99,
+      "reason": "Ortak kavram: mparatorluğu"
+    },
+    {
+      "id": "katalonya-ya-selam",
+      "title": "Katalonya'ya Selam",
+      "score": 0.99,
+      "reason": "Ortak kavram: savaşı"
+    },
+    {
+      "id": "abdulmecid",
+      "title": "Abdülmecid",
+      "score": 0.99,
+      "reason": "Ortak kavram: haziran"
+    },
+    {
+      "id": "ii-mehmed-2",
+      "title": "II. Mehmed",
+      "score": 0.99,
+      "reason": "Ortak kavram: devleti"
+    },
+    {
+      "id": "armada-1588",
+      "title": "İspanyol Armadası'nın yenilgisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: spanya"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "ispanya",
+      "title": "İspanya",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "apacik-radyo",
+      "title": "Apaçık Radyo",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

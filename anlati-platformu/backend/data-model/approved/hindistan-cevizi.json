@@ -1,0 +1,58 @@
+{
+  "id": "hindistan-cevizi",
+  "type": "E5_Event",
+  "title": "Hindistan cevizi",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "Hindistan",
+  "discipline": "antropoloji",
+  "core_sentence": "Hindistan cevizi (Cocos nucifera), palmiyegiller (Arecaceae) familyasından tropik bölgelerde yetişen meyvesi yenen bir palmiye türü.",
+  "detail_sentences": [
+    "Hindistan cevizi (Cocos nucifera), palmiyegiller (Arecaceae) familyasından tropik bölgelerde yetişen meyvesi yenen bir palmiye türü.",
+    "Ayrıca beyaz tanecikler halinde kek ve pastayı süslemek ve tat katmak amacıyla da kullanılmaktadır.",
+    "Boyu 20 metreyi aşan Hindistan cevizinin özsuyu mayalanarak bir tür \"palmiye şarabı\" üretilir.",
+    "Meyvesinden elde edilen bir sıvı da tıpta kullanılmaktadır.",
+    "Hindistan cevizi 7-13 yaşları arası meyve vermeye başlar.",
+    "Genellikle toz hâlinde satılır, sert kabuğunun altında hindistan cevizi suyu denen yoğun sıvı bulunur.",
+    "Hindistan cevizi çok besleyici, güçlendirici ve şişmanlatıcı bir besindir.",
+    "Yüksek oranda fakat kolayca sindirilebilen yağ içerir.",
+    "Vücut bu yağdan diğer yağlara nazaran daha kolay yararlanır.",
+    "Bu yağ hem fiziksel hem de kimyasal özelliği bakımından tereyağına çok benzer.",
+    "Hindistan cevizi bütün amino asitleri içeren yüksek kalitede protein içeriğine sahiptir.",
+    "Potasyum, sodyum, magnezyum ve kükürt açısından da zengin bir besindir.",
+    "Kurutulmuş hindistan cevizinin enerji değerleri oldukça yüksektir.",
+    "Olgunlaşmış kuru bir hindistan cevizi midedeki fazla asit problemlerinin tedavisinde de etkilidir ve hastada rahatlama sağlar.",
+    "Hindistan cevizinin özü sindirim sistemi rahatsızlıklarının tedavisinde oldukça etkilidir.",
+    "Hazımsızlık, kolit, mide ülseri, ishal, kusma, gaz, dizanteri gibi rahatsızlıklara karşı da oldukça değerli bir besindir.",
+    "Kusmayı yatıştırmak için diğer metotlar başarısız kaldığında hindistan cevizi kullanılabilir.",
+    "Filipinler, Endonezya ve Hindistan, dünyadaki toplam kurutulmuş Hindistan cevizi içi'nin yaklaşık %70'ini üretmektedir, Filipinler ve Endonezya da dünyanın ana Hindistan cevizi yağı ihracatçılarıdır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Hindistan_cevizi?oldid=38661847",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:55:27Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Hindistan cevizi](https://tr.wikipedia.org/wiki/Hindistan_cevizi?oldid=38661847) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Hindistan cevizi",
+    "oldid": 38661847,
+    "revision_timestamp": "2026-11-22T15:58:27Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Hindistan_cevizi?oldid=38661847",
+    "redirected_from": "Hindistan cevizi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Hindistan cevizi",
+        "oldid": 38661847,
+        "permalink": "https://tr.wikipedia.org/wiki/Hindistan_cevizi?oldid=38661847"
+      }
+    ],
+    "record_id": "hindistan-cevizi"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "record_id": "francisco-mojica",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "jennifer-doudna",
+      "title": "Jennifer Doudna",
+      "score": 0.99,
+      "reason": "Ortak kavram: üniversitesi"
+    },
+    {
+      "id": "kira-makarova",
+      "title": "Kira Makarova",
+      "score": 0.99,
+      "reason": "Ortak kavram: crispr"
+    },
+    {
+      "id": "evrim",
+      "title": "Evrim",
+      "score": 0.97,
+      "reason": "Ortak kavram: dair"
+    },
+    {
+      "id": "crispr-gen-duzenleme",
+      "title": "CRISPR gen düzenleme",
+      "score": 0.86,
+      "reason": "Ortak kavram: alanda"
+    },
+    {
+      "id": "ankara-universitesi-dil-ve-tarih-cografya-fakultesi",
+      "title": "Ankara Üniversitesi Dil ve Tarih-Coğrafya Fakültesi",
+      "score": 0.84,
+      "reason": "Ortak kavram: üniversitesi"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "polonya-sosyolojisi",
+      "title": "Polonya sosyolojisi",
+      "score": 0.78,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "evrimsel-antropoloji",
+      "title": "Evrimsel antropoloji",
+      "score": 0.75,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

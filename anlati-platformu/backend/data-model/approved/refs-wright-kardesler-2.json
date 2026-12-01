@@ -1,0 +1,50 @@
+{
+  "record_id": "wright-kardesler-2",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "wright-kardesler",
+      "title": "Wright Kardeşler",
+      "score": 0.99,
+      "reason": "Ortak kavram: kardeşler"
+    },
+    {
+      "id": "matbaacilik",
+      "title": "Matbaacılık",
+      "score": 0.99,
+      "reason": "Ortak kavram: kaynak"
+    },
+    {
+      "id": "birinci-mesrutiyet-2",
+      "title": "Birinci Meşrutiyet",
+      "score": 0.99,
+      "reason": "Ortak kavram: kaynak"
+    },
+    {
+      "id": "kristof-kolomb",
+      "title": "Kristof Kolomb",
+      "score": 0.99,
+      "reason": "Ortak kavram: kaynak"
+    },
+    {
+      "id": "matbaacilik-2",
+      "title": "Matbaacılık",
+      "score": 0.99,
+      "reason": "Ortak kavram: kaynak"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "pablo-picasso-2",
+      "title": "Pablo Picasso",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bilim-ucak-1903",
+      "title": "Uçak: Wright Kardeşler",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

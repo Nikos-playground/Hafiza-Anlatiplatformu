@@ -1,0 +1,33 @@
+{
+  "record_id": "istanbul-1453",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "istanbul-fetih-1453",
+      "title": "İstanbul'un Fethi (1453)",
+      "score": 1.0
+    },
+    {
+      "id": "hacims-seferleri-1095",
+      "type": "E5_Event",
+      "title": "Haçlı Seferleri'nin ilanı",
+      "score": 0.6,
+      "reason": "Doğu-Batı çatışması"
+    },
+    {
+      "id": "malazgirt-1071",
+      "type": "E5_Event",
+      "title": "Malazgirt Savaşı",
+      "score": 0.6,
+      "reason": "Türk tarihi"
+    },
+    {
+      "id": "kanuni-1520",
+      "type": "E5_Event",
+      "title": "Kanuni Sultan Süleyman dönemi",
+      "score": 0.6,
+      "reason": "Osmanlı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

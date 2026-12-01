@@ -1,0 +1,19 @@
+{
+  "record_id": "istanbul-sehir-universitesi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "kuresel-sehir",
+      "title": "Küresel şehir",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "mehmet-karakas",
+      "title": "Mehmet Karakaş",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

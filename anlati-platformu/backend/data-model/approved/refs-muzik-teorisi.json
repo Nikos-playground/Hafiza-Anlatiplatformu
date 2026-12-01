@@ -1,0 +1,50 @@
+{
+  "record_id": "muzik-teorisi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "sayilar-teorisi",
+      "title": "Sayılar teorisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: temel"
+    },
+    {
+      "id": "siir",
+      "title": "Şiir",
+      "score": 0.99,
+      "reason": "Ortak kavram: temel"
+    },
+    {
+      "id": "uluslararasi-iliskiler",
+      "title": "Uluslararası ilişkiler",
+      "score": 0.99,
+      "reason": "Ortak kavram: temel"
+    },
+    {
+      "id": "makroekonomi",
+      "title": "Makroekonomi",
+      "score": 0.99,
+      "reason": "Ortak kavram: temel"
+    },
+    {
+      "id": "ekonomi-bilim-dali",
+      "title": "Ekonomi (bilim dalı)",
+      "score": 0.99,
+      "reason": "Ortak kavram: temel"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "fizik-tarihi",
+      "title": "Fizik tarihi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "termodinamik-tarihi",
+      "title": "Termodinamik tarihi",
+      "score": 0.94,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

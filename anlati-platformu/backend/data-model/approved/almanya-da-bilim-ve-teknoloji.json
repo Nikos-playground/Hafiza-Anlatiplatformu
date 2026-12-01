@@ -1,0 +1,71 @@
+{
+  "id": "almanya-da-bilim-ve-teknoloji",
+  "type": "E5_Event",
+  "title": "Almanya'da bilim ve teknoloji",
+  "time_span": {
+    "begin": "1846",
+    "end": "1940"
+  },
+  "actors": [],
+  "place": "Almanya",
+  "discipline": "bilim",
+  "core_sentence": "Almanya'nın bilim ve teknoloji alanındaki başarısı ülke ekonomisinin ileri düzeyde olmasını sağlayan önemli bir parçadır.",
+  "detail_sentences": [
+    "Almanya'nın bilim ve teknoloji alanındaki başarısı ülke ekonomisinin ileri düzeyde olmasını sağlayan önemli bir parçadır.",
+    "Almanya birçok önemli bilim disiplininde öne çıkmıştır; özellikle de fizik, matematik, kimya ve mühendislik alanlarında.",
+    "Ülkedeki bilimsel araştırmalar; endüstri ve üniversiteler ve Max Planck Topluluğu gibi özel araştırma enstitüleri tarafından desteklenir.",
+    "Modern Almanya'nın 1871 yılında kurulmasında rağmen, ülkedeki bilimsel araştırmalar çok da eskiye dayanır.",
+    "Almanya; Leipzig, Heidelberg, Freiburg, Tübingen gibi Avrupa'nın en eski üniversitelerinden bazılarına ev sahipliği yapmaktadır.",
+    "Bu merkezler, kuruluşlarından günümüze felsefe, din, hukuk ve fen bilimleri alanında önemli katkılar gerçekleştirmiştir.",
+    "Albert Einstein ve Max Planck'ın çalışmaları modern fiziğin kurulmasına öncülük etmiştir.",
+    "Bu çalışmalar daha sonra Werner Heisenberg ve Erwin Schrödinger tarafından geliştirilmiştir.",
+    "Bu isimler Hermann von Helmholtz, Joseph von Fraunhofer ve Daniel Gabriel Fahrenheit gibi diğer önemli fizikçilerden önde gelmektedir.",
+    "Wilhelm Conrad Röntgen, X ışınlarını bulmuş ve bu başarısı onu 1901 yılında ilk Nobel Fizik Ödülü'nün sahibi yapmıştır ve sonraları anısına röntgenyuma ismi verilmiştir.",
+    "Heinrich Rudolf Hertz'in elektromanyetik ışın alanındaki çalışmaları, modern telekomünikasyonun oluşturulmasına öncülük etmiştir.",
+    "20. yüzyılın başından itibaren, Almanya, verilen ilk otuz bir Nobel Kimya Ödülü'nün on dördünü kazanmıştır.",
+    "İlk olarak 1901 yılında Hermann Emil Fischer tarafından alınan bu ödül, otuz bir yıllık periyodun sonunda 1931'de Carl Bosch ve Friedrich Bergius taradfından alınmıştır.",
+    "Otto Hahn'ın radyoaktivite ve radyokimyaya öncülük ettiği düşünülmektedir.",
+    "Almanya; Gauss, Hilbert, Riemann, Weierstrass, Dirichlet ve Weyl gibi çok önemli matematikçiler yetiştirmiştir.",
+    "Gottfried Leibniz, göze batan bir Alman felsefecisi, bağımsız olarak kalkülüsü bulmuştur.",
+    "Almanya birçok ünlü mucit ve mühendis yetiştirmiştir.",
+    "Örneğin; Johannes Gutenberg, Avrupa'ya matbaayı getirmiştir; Hans Geiger, Geiger sayacını icat etmiştir; Konrad Zuse, ilk bilgisayarı yapmıştır.",
+    "Zeppelin, Daimler, Diesel, Otto, Wankel, Von Braun ve Benz gibi Alman mühendisler, mucitler, iş adamları; otomotiv ve hava taşımacılığı teknolojilerinin başlamasına ve geliştirilmesine öncülük etmiştirler.",
+    "Mikrobiyolojiyi kuran üç kişiden ikisi Almanya doğumludur.",
+    "Bunlar: Ferdinand Cohn ve Robert Koch'dur.",
+    "Alexander von Humboldt'un doğal bir bilim insanı olarak yaptığı çalışmaları ve buluşları sayesinde biyocoğrafya bilimi kurulmuştur.",
+    "Rusya doğumlu bir Alman olan Wladimir Köppen (1846-1940), botanik ve iklimbilim alanında uğraşmıştır.",
+    "Köppen; iklim, flora ve toprak arasındaki ilişkiyi inceleyerek günümüzde de kullanılan bir iklim sınıflandırması yapmıştır.",
+    "Alfred Wegener (1880-1930), interdisipliner bir bilim insanı olarak Kıta Kayması Kuramı'nı teorileştiren ilk insandır.",
+    "Kuramı daha sonraları yapılan araştırmalarla bir jeolojik teori olan levha hareketleri'ne öncülük etmiştir.",
+    "Wilhelm Wundt psikoloji alanında tarihteki ilk laboratuvarı kurmuş.",
+    "Laboratuvar 1879 yılında Leipzig Üniversitesi'nde kurulmuştur.",
+    "Alman araştırmacılar, diğer bilimlerde olduğu gibi insani bilimler alanına da önemli katkılarda bulunmuştur.",
+    "Aynı zamanda yaşamış örneklerden bazıları; felsefeci Jürgen Habermas, Mısır bilimci Jan Assmann, sosyolog Niklas Luhmann, tarihçi Reinhart Koselleck ve yasal tarihçi Michael Stolleis'dir.",
+    "Karl Marx, Friedrich Engels ve Max Weber önemli sosyal bilimcilerdir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Almanya%27da_bilim_ve_teknoloji?oldid=34643107",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:16:21Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Almanya'da bilim ve teknoloji](https://tr.wikipedia.org/wiki/Almanya%27da_bilim_ve_teknoloji?oldid=34643107) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Almanya'da bilim ve teknoloji",
+    "oldid": 34643107,
+    "revision_timestamp": "2025-01-14T18:41:32Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Almanya%27da_bilim_ve_teknoloji?oldid=34643107",
+    "redirected_from": "Almanya'da bilim ve teknoloji",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Almanya'da bilim ve teknoloji",
+        "oldid": 34643107,
+        "permalink": "https://tr.wikipedia.org/wiki/Almanya%27da_bilim_ve_teknoloji?oldid=34643107"
+      }
+    ],
+    "record_id": "almanya-da-bilim-ve-teknoloji"
+  }
+}

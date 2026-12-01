@@ -1,0 +1,54 @@
+{
+  "id": "ali-riza-avni-tinaz",
+  "type": "E5_Event",
+  "title": "Ali Rıza Avni Tınaz",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "Türkiye",
+  "discipline": "din",
+  "core_sentence": "Ali Rıza Avni Tınaz, Klasik Türk musikisi bestekârı, müzik araştırmacısı, şâir, yazar ve \"Ses ve Saz Dünyamızdan\" adlı açıklamalı Klasik Türk musikisi programının yapımcısıdır.",
+  "detail_sentences": [
+    "Ali Rıza Avni Tınaz, Klasik Türk musikisi bestekârı, müzik araştırmacısı, şâir, yazar ve \"Ses ve Saz Dünyamızdan\" adlı açıklamalı Klasik Türk musikisi programının yapımcısıdır.",
+    "Soyadını genellikle kullanmadığı için daha çok Ali Rıza Avni olarak tanınmıştır.",
+    "İzmir Yüksek Ticaret ve Ekonomi Okulu'nu bitirdi.",
+    "Uzun süre Türkiye Cumhuriyeti Devlet Demiryolları'nda yönetici olarak görev yaptı.",
+    "İzmir Radyosu ve Ege Üniversitesi'nde görev yaptı.",
+    "Çocukluğundan itibaren Klasik Türk musikisine ilgi duyan Ali Rıza Avni 19 yaşında ilk bestesini yaptı.",
+    "Dini ve din dışı musiki formlarında ve klasik tarza sadık kalarak yaptığı 111 bestesinin listesi Yılmaz Öztuna tarafından verilmektedir.",
+    "TRT arşivinde bulunan eserlerinin sayısı ise bunun çok altındadır.",
+    "Ali Rıza Avni, bestekarlığının yanı sıra musiki araştırmacılığı ve arşivciliği ile de ilgilenmiştir.",
+    "Çok büyük bir belge ve ses arşivi meydana getirmiştir.",
+    "TRT İzmir Radyosu'nda 25 yıl süre ile devam eden \"Ses ve Saz Dünyamızdan\" adlı programda, arşivinde bulunan eserleri dinleyicilere sunmuştur.",
+    "Ali Rıza Avni edebiyat ve şiirle de ilgilenmiştir.",
+    "Pek çok bestesinin güftesi de kendisine aittir.",
+    "Yılmaz Öztuna: Büyük Türk Musikisi Ansiklopedisi TRT Arşivi"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Ali_R%C4%B1za_Avni_T%C4%B1naz?oldid=35511007",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:10:19Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Ali Rıza Avni Tınaz](https://tr.wikipedia.org/wiki/Ali_R%C4%B1za_Avni_T%C4%B1naz?oldid=35511007) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Ali Rıza Avni Tınaz",
+    "oldid": 35511007,
+    "revision_timestamp": "2025-06-18T16:15:08Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Ali_R%C4%B1za_Avni_T%C4%B1naz?oldid=35511007",
+    "redirected_from": "Ali Rıza Avni Tınaz",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Ali Rıza Avni Tınaz",
+        "oldid": 35511007,
+        "permalink": "https://tr.wikipedia.org/wiki/Ali_R%C4%B1za_Avni_T%C4%B1naz?oldid=35511007"
+      }
+    ],
+    "record_id": "ali-riza-avni-tinaz"
+  }
+}

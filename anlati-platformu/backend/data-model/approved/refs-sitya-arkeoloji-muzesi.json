@@ -1,0 +1,50 @@
+{
+  "record_id": "sitya-arkeoloji-muzesi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "ulusal-arkeoloji-muzesi-tiran",
+      "title": "Ulusal Arkeoloji Müzesi (Tiran)",
+      "score": 0.99,
+      "reason": "Ortak kavram: roma"
+    },
+    {
+      "id": "picasso-muzesi-paris",
+      "title": "Picasso Müzesi (Paris)",
+      "score": 0.99,
+      "reason": "Ortak kavram: müzesi"
+    },
+    {
+      "id": "arkeoloji-ve-etnografya-muzesi",
+      "title": "Arkeoloji ve Etnografya Müzesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: arkeoloji"
+    },
+    {
+      "id": "turkiye-de-arkeoloji",
+      "title": "Türkiye'de arkeoloji",
+      "score": 0.99,
+      "reason": "Ortak kavram: tarih"
+    },
+    {
+      "id": "konya-arkeoloji-muzesi",
+      "title": "Konya Arkeoloji Müzesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: geniş"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "londra-ekonomi-okulu",
+      "title": "Londra Ekonomi Okulu",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "cahiliye-donemi",
+      "title": "Cahiliye Dönemi",
+      "score": 0.92,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

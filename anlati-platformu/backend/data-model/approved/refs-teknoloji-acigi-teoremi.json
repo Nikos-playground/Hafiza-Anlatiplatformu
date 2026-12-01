@@ -1,0 +1,50 @@
+{
+  "record_id": "teknoloji-acigi-teoremi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "dunya-ekonomisi",
+      "title": "Dünya ekonomisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: arasındaki"
+    },
+    {
+      "id": "irtidad",
+      "title": "İrtidad",
+      "score": 0.99,
+      "reason": "Ortak kavram: üzerinde"
+    },
+    {
+      "id": "buhran-1929",
+      "title": "Büyük Buhran",
+      "score": 0.99,
+      "reason": "Ortak kavram: ancak"
+    },
+    {
+      "id": "sanayi-1760",
+      "title": "Sanayi Devrimi: makine çağı",
+      "score": 0.94,
+      "reason": "Ortak kavram: arasındaki"
+    },
+    {
+      "id": "islam-dunyasi",
+      "title": "İslam dünyası",
+      "score": 0.94,
+      "reason": "Ortak kavram: üzerinde"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "ekonomi-bilim-dali",
+      "title": "Ekonomi (bilim dalı)",
+      "score": 0.9,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "avrupa-tarihi",
+      "title": "Avrupa tarihi",
+      "score": 0.89,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

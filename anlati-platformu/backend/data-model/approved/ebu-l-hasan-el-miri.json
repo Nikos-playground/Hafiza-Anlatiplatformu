@@ -1,0 +1,48 @@
+{
+  "id": "ebu-l-hasan-el-miri",
+  "type": "E5_Event",
+  "title": "Ebü'l-Hasan el-Âmirî",
+  "time_span": {
+    "begin": "2000",
+    "end": "2000"
+  },
+  "actors": [],
+  "place": "Çin",
+  "discipline": "felsefe",
+  "core_sentence": "Ebu Hasan el-Amiri, Horasanlı filozof ve felsefe tarihçisidir.",
+  "detail_sentences": [
+    "Ebu Hasan el-Amiri, Horasanlı filozof ve felsefe tarihçisidir.",
+    "Felsefeyi dinle uzlaştırmaya çalıştı. Tasavvufu anlayışını İslam geleneklerine yerleştirmeye çalıştı.",
+    "İslamın ortaya çıkarılan gerçeklerinin felsefenin en önemli mantıksal içeriklerine sahip olduğunu söyledi.",
+    "Özellikle Zerdüştlük ve Maniheizme bu açıdan yaklaştı. Kindi geleneğini takip eden filozoflar arasında en çok öne çıkan filozoftur. İbn Miskeveyh'in çağdaşıdır. Farabi ve İbni Sina'dan yarım yüzyıl önce yaşamıştır.",
+    "Nişabur'da doğdu. Buhara, Bağdat, Rey gibi şehirlerde bulundu.",
+    "Felsefi konular hakkında araştırmalar yaptı.",
+    "Felsefe ve dinin çakışmadığını anlatmaya çalıştı.",
+    "İslam içindeki bölünnmeler arasında anlaşa ve sentez aradı.",
+    "İslamın diğer dinlere ahlaki olarak üst konumda bulunduğunu yazdı."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Eb%C3%BC%27l-Hasan_el-%C3%82mir%C3%AE?oldid=36675574",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Ebü'l-Hasan el-Âmirî](https://tr.wikipedia.org/wiki/Eb%C3%BC%27l-Hasan_el-%C3%82mir%C3%AE?oldid=36675574) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Ebü'l-Hasan el-Âmirî",
+    "oldid": 36675574,
+    "revision_timestamp": "2026-01-20T14:52:46Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Eb%C3%BC%27l-Hasan_el-%C3%82mir%C3%AE?oldid=36675574",
+    "redirected_from": "Ebü'l-Hasan el-Âmirî",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Ebü'l-Hasan el-Âmirî",
+        "oldid": 36675574,
+        "permalink": "https://tr.wikipedia.org/wiki/Eb%C3%BC%27l-Hasan_el-%C3%82mir%C3%AE?oldid=36675574"
+      }
+    ]
+  }
+}

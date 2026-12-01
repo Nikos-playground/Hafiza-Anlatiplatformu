@@ -1,0 +1,25 @@
+{
+  "record_id": "turing-makinesi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "manda-diplomasi",
+      "title": "Manda (diplomasi)",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "slavoj-zizek",
+      "title": "Slavoj Žižek",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ystein-ore",
+      "title": "Øystein Ore",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

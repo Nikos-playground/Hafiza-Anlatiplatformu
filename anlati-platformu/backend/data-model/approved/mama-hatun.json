@@ -1,0 +1,46 @@
+{
+  "id": "mama-hatun",
+  "type": "E5_Event",
+  "title": "Mama Hatun",
+  "time_span": {
+    "begin": "1191",
+    "end": "1201"
+  },
+  "actors": [],
+  "place": "Dünya",
+  "discipline": "mantik",
+  "core_sentence": "Mama Hatun'un 10 yıl süren yeğenlerine karşı iktidarı elinde tutmaya çalıştığı değerlendirilmektedir.",
+  "detail_sentences": [
+    "Mama Hatun'un 10 yıl süren yeğenlerine karşı iktidarı elinde tutmaya çalıştığı değerlendirilmektedir.",
+    "Mama Hatun tarafından Erzurum-Erzincan kervan yolu üzerinde inşa ettirilen külliye, günümüz Tercan yerleşiminin kurulmasına ön ayak olmuştur.",
+    "Mama Hatun Arap kaynaklarında “Erzurum sâhibesi” olarak tanımlanmaktadır.",
+    "Mama Hatun'un sonraki yaşamı hakkında bilgi bulunmamaktadır.",
+    "Abisi Nâsırüddin Muhammed'in ardından 1191 yılında hükümdar olmuştur.",
+    "Hükümdarlığının ilk yılında Malazgirt'i kuşatan Eyyubi hükümdarı Selahaddin Eyyubi'nin yeğeni Takıyyüddin Ömer'e yardıma gitse de onun ölümü üzerine kuşatma kaldırılmıştır.",
+    "Nablus Valisi Fârisüddin Meymûn el-Kasrî ile evlendirilmek üzereyken yeğeni Alâeddin Melikşah tarafından tahttan indirilerek hapsedilmiştir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Mama_Hatun?oldid=37286787",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Mama Hatun](https://tr.wikipedia.org/wiki/Mama_Hatun?oldid=37286787) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Mama Hatun",
+    "oldid": 37286787,
+    "revision_timestamp": "2026-06-09T19:06:22Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Mama_Hatun?oldid=37286787",
+    "redirected_from": "Mama Hatun",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Mama Hatun",
+        "oldid": 37286787,
+        "permalink": "https://tr.wikipedia.org/wiki/Mama_Hatun?oldid=37286787"
+      }
+    ]
+  }
+}

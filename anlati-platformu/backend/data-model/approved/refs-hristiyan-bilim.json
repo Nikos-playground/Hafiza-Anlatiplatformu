@@ -1,0 +1,50 @@
+{
+  "record_id": "hristiyan-bilim",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "turkiye-felsefe-kurumu",
+      "title": "Türkiye Felsefe Kurumu",
+      "score": 0.81,
+      "reason": "Ortak kavram: özel"
+    },
+    {
+      "id": "orta-dunya",
+      "title": "Orta Dünya",
+      "score": 0.8,
+      "reason": "Ortak kavram: eserinde"
+    },
+    {
+      "id": "genetik",
+      "title": "Genetik",
+      "score": 0.79,
+      "reason": "Ortak kavram: yapılan"
+    },
+    {
+      "id": "robert-hooke",
+      "title": "Robert Hooke",
+      "score": 0.78,
+      "reason": "Ortak kavram: kilisesi"
+    },
+    {
+      "id": "reform-1517",
+      "title": "Protestan Reformu: Luther'in 95 tezi",
+      "score": 0.77,
+      "reason": "Ortak kavram: kilisesi"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "wall-street",
+      "title": "Wall Street",
+      "score": 0.76,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "mana",
+      "title": "Mana",
+      "score": 0.73,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

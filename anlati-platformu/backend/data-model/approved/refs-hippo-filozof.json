@@ -1,0 +1,50 @@
+{
+  "record_id": "hippo-filozof",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "arhelaos-filozof",
+      "title": "Arhelaos (filozof)",
+      "score": 0.99,
+      "reason": "Ortak kavram: antik"
+    },
+    {
+      "id": "sokrates-oncesi-filozoflar",
+      "title": "Sokrates öncesi filozoflar",
+      "score": 0.99,
+      "reason": "Ortak kavram: öncesi"
+    },
+    {
+      "id": "onatas-filozof",
+      "title": "Onatas (filozof)",
+      "score": 0.99,
+      "reason": "Ortak kavram: olduğunu"
+    },
+    {
+      "id": "sokratik-yontem",
+      "title": "Sokratik yöntem",
+      "score": 0.99,
+      "reason": "Ortak kavram: antik"
+    },
+    {
+      "id": "antik-cag-felsefesi",
+      "title": "Antik Çağ felsefesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: antik"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "akiskanlar-mekanigi-tarihi",
+      "title": "Akışkanlar mekaniği tarihi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "arkhimedes-mo250",
+      "title": "Arşimet'in kaldıraç ve hidrostatik",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

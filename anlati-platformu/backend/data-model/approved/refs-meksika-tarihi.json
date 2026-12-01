@@ -1,0 +1,43 @@
+{
+  "record_id": "meksika-tarihi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "brezilya-tarihi",
+      "title": "Brezilya tarihi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "el-salvador-tarihi",
+      "title": "El Salvador tarihi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ermenistan-tarihi",
+      "title": "Ermenistan tarihi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "megrelya-prensligi",
+      "title": "Megrelya Prensliği",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "raffaello-sanzio",
+      "title": "Raffaello Sanzio",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "urdun-deki-yahudilerin-tarihi",
+      "title": "Ürdün'deki Yahudilerin tarihi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

@@ -1,0 +1,50 @@
+{
+  "record_id": "neil-armstrong",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "ay-1969",
+      "title": "Ay'a iniş",
+      "score": 0.99,
+      "reason": "Ortak kavram: altı"
+    },
+    {
+      "id": "bilim-uzay-1969",
+      "title": "Ay'a İniş: Apollo 11",
+      "score": 0.99,
+      "reason": "Ortak kavram: altı"
+    },
+    {
+      "id": "amerika-birlesik-devletleri",
+      "title": "Amerika Birleşik Devletleri",
+      "score": 0.99,
+      "reason": "Ortak kavram: yaklaşık"
+    },
+    {
+      "id": "kanuni-1520",
+      "title": "Kanuni Sultan Süleyman dönemi",
+      "score": 0.99,
+      "reason": "Ortak kavram: boyunca"
+    },
+    {
+      "id": "sadi-carnot",
+      "title": "Sadi Carnot",
+      "score": 0.99,
+      "reason": "Ortak kavram: babası"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "nikola-tesla",
+      "title": "Nikola Tesla",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "nobel-edebiyat-odulu-sahipleri-listesi",
+      "title": "Nobel Edebiyat Ödülü sahipleri listesi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "maya-biyoloji",
+  "type": "E5_Event",
+  "title": "Maya (biyoloji)",
+  "time_span": {
+    "begin": "1500",
+    "end": "1500"
+  },
+  "actors": [],
+  "place": "Çin",
+  "discipline": "mantik",
+  "core_sentence": "Maya hücreleri, türe ve çevresel ortama göre, genellikle 3–4 µm (mikrometre) olsalar da, 40 µm'ye kadar varan farklı boyutlarda olabilirler.",
+  "detail_sentences": [
+    "Maya hücreleri, türe ve çevresel ortama göre, genellikle 3–4 µm (mikrometre) olsalar da, 40 µm'ye kadar varan farklı boyutlarda olabilirler.",
+    "En yaygın kullanılan maya olan Saccharomyces cerevisiae, binlerce yıl önce şarap, bira ve ekmek yapımı için evcilleştirilmiştir.",
+    "Maya türleri zorunlu aerobik veya istemli anaerobik (fakültatif anaerobik) fizyolojiye sahip olabilirler.",
+    "En yaygın maya olarak Saccharomyces cerevisiae kullanılır. Bira mayası bira fermantasyonunda kullanılır.",
+    "Modern biyoteknolojide maya başka canlılara ait proteinlerin ucuz yolla üretiminde kullanılmaktadır.",
+    "Örneğin, insülin, interferon gibi insan proteinleri, hepatit B virüsünün kabuk proteinleri (aşı üretimi için) maya tarafından üretilebilmektedir.",
+    "Kökenleri 300 milyon yıl öncesine kadar uzanmaktadır ve bilinen en az 1500 türü bulunmaktadır.",
+    "Şekerlerin maya tarafında fermantasyonu bu teknolojinin en eski uygulamasıdır.",
+    "Maya üretmek için kullanılan yaygın bir büyüme ortamı patates dekstroz agar (PDA) veya patates dekstroz ortamıdır.",
+    "Çoğu maya, yüksek şekerli çevresel nümunelerden izole edilebilir.",
+    "Mayalar, ökaryot, tek hücreli, fungi (mantarlar) alemi içerisinde sınıflandırılan mikroorganizmalardır.",
+    "Mayalar çok hücreli atalardan evrimleşmiş, tek hücreli organizmalardır, fakat bazı türleri, pseudohif olarak bilinen, birbirine zincirleme eklenen tomurcuklanmış hücre dizileri oluşturarak, çok hücreli organizma benzeri özellikler gösterme yeteneğine sahiptirler.",
+    "Filogenetik çeşitlilikleri nedeniyle iki farklı şube altında sınıflandırılırlar: Ascomycota ve Basidiomycota.",
+    "Tomucuklanan mayalar veya diğer bir tabirle \"gerçek mayalar\" Ascomycota şubesinin Saccharomycetales ordosunda yer alırlar.",
+    "Bazı türleri ekmek kabartmak, alkollü içecek fermantasyonu ve hatta yakıt pillerinin çalışmasında kullanılır.",
+    "Bazı mayalar, örneğin Candida albicans insanlarda enfeksiyona yol açar (kandidiyaz).",
+    "Pembe mayalar (Rhodotorula), duş perdelerinde ve evdeki nemli yüzeyde yaşar, yüzeyler üzerinde lekeli bir görünüm oluşturur.",
+    "Oksijen yokluğunda fermantatif mayalar enerji elde etmek için karbonhidratları karbon dioksit ve etanol (alkol) veya laktik asite dönüştürürler.",
+    "Biracılık ve şarapçılıkta ortaya çıkan etanol şişelenir, ekmek yapımında ise etanol buharlaşır, açığa çıkan karbondioksit ekmeği kabartır.",
+    "Mayanın faydalı fizyolojik özellikleri onun biyoteknoloji alanında kullanılmasına yol açmıştır.",
+    "Mayalar da diğer mantarlar gibi, eşeyli ve eşeysiz olarak üreme döngülerine sahiptirler.",
+    "Mayalar tek bir taksonomik veya filogenetik grup içerisinde yer almazlar.",
+    "Tomurcuklanmada ana hücreden tomurcuk veya yavru hücre adı verilen bir yapı gelişir.",
+    "Ana hücrenin nukleusu bir yavru nukleus oluşturmak üzere bölünür ve yavru nukleus tomurcuğa taşınır.",
+    "Tomurcuk, ana hücreden ayrılıp yeni bir hücre oluşturuncaya dek büyümeye devam eder.",
+    "Schizosaccharomyces pombe gibi bazı mayalar tomurcuklanma yerine bölünerek çoğalırlar ve aynı boyutta iki yavru hücre meydana getirirler.",
+    "Genellikle, besin azlığı gibi çevresel stres koşullarında haploid hücreler ölürler, ancak aynı ortamda diploid hücreler sporla eşeyli üreme (mayoz) yoluna giderler ve haploid sporlar oluştururlar.",
+    "Haploid sporlar ise yetişkin hale geldiklerinde, konjugasyon yoluyla tekrar diploid hücreleri oluştururlar.",
+    "Meyvelerde, örneğin üzüm, elma veya şeftaliden, bitki özsuyu sızmalarında bulunur.",
+    "200 dilimlenmiş patates 5-10 dakika suda haşlanır, sıvı kısım başka bir kaba aktarılır.",
+    "Dekstroz (glikoz) eklenir (20 g/l) veya PDA için ilaveten 20 g agar eklenir, ortam otoklavlanarak sterilize edilir.",
+    "Oluşan yeni hücre genellikle ana hücreden daha küçüktür.",
+    "Daha sonra üzerine saf su eklenerek 1 l'ye tamamlanır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Maya_(biyoloji)?oldid=38143109",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Maya (biyoloji)](https://tr.wikipedia.org/wiki/Maya_(biyoloji)?oldid=38143109) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Maya (biyoloji)",
+    "oldid": 38143109,
+    "revision_timestamp": "2026-10-04T09:29:20Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Maya_(biyoloji)?oldid=38143109",
+    "redirected_from": "Maya (biyoloji)",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Maya (biyoloji)",
+        "oldid": 38143109,
+        "permalink": "https://tr.wikipedia.org/wiki/Maya_(biyoloji)?oldid=38143109"
+      }
+    ]
+  }
+}

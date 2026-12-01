@@ -1,0 +1,50 @@
+{
+  "record_id": "marx-in-yabancilasma-teorisi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "mantik-baglaci",
+      "title": "Mantık bağlacı",
+      "score": 0.99,
+      "reason": "Ortak kavram: sahiptir"
+    },
+    {
+      "id": "kant-1781",
+      "title": "Kant'ın Eleştiri'si",
+      "score": 0.99,
+      "reason": "Ortak kavram: olduğunu"
+    },
+    {
+      "id": "dunya",
+      "title": "Dünya",
+      "score": 0.99,
+      "reason": "Ortak kavram: sahiptir"
+    },
+    {
+      "id": "astronom-kopernik-veya-tanri-ile-sohbetler",
+      "title": "Astronom Kopernik veya Tanrı ile Sohbetler",
+      "score": 0.99,
+      "reason": "Ortak kavram: tanrı"
+    },
+    {
+      "id": "kumeler-teorisi",
+      "title": "Kümeler teorisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: alman"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "felsefi-antropoloji",
+      "title": "Felsefi antropoloji",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "diyalektik-materyalizm",
+      "title": "Diyalektik materyalizm",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

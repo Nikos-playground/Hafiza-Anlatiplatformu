@@ -1,0 +1,53 @@
+{
+  "id": "sophie-piccard",
+  "type": "E5_Event",
+  "title": "Sophie Piccard",
+  "time_span": {
+    "begin": "1904",
+    "end": "1990"
+  },
+  "actors": [],
+  "place": "Dünya",
+  "discipline": "mantik",
+  "core_sentence": "Sophie Piccard (1904-1990), İsviçre'de ilk kadın profesör (ordinaryüs profesör) olan Rus-İsviçreli bir matematikçiydi.",
+  "detail_sentences": [
+    "Sophie Piccard (1904-1990), İsviçre'de ilk kadın profesör (ordinaryüs profesör) olan Rus-İsviçreli bir matematikçiydi.",
+    "Sophie Piccard'ın Rusça diploması İsviçre'de değersizdi ve 1927'de Lozan Üniversitesi'nden bir diploma daha alarak 1929'da Dmitry Mirimanoff'un gözetiminde doktorasını tamamladı.",
+    "Piccard, 27 Eylül 1904'te Sankt-Peterburg'da Fransız Huguenot bir anne ve İsviçreli bir babanın çocuğu olarak dünyaya geldi.",
+    "Babası Eugène-Ferdinand Piccard'ın üniversite profesörü, annesinin ise lisede dil öğretmeni olduğu Smolensk'te 1925 yılında diploma aldı.",
+    "Piccard 1932'de ve 1936'da Uluslararası Matematikçiler Kongresi'nde davetli konuşmacı olmuştur.",
+    "Piccard, 6 Ocak 1990'da Fribourg'da öldü.",
+    "Kısa bir süre sonra, annesi Eulalie Piccard'ın hakkında yazdığı yazılarla tanınacağı Rusya'daki huzursuzluktan kaçarak ailesiyle birlikte İsviçre'ye taşındı.",
+    "Rudolf Gaberel'in asistanı olarak Neuchâtel Üniversitesi'nde yarı zamanlı ders vermeye başladığı 1936 yılına kadar matematik dışında çalıştı.",
+    "Gaberel 1938'de ölünce onun pozisyonunu devraldı ve doçent oldu; 1943'te Neuchâtel'de yüksek geometri ve olasılık teorisi kürsüsünde ordinaryüs profesörlüğe terfi etti.",
+    "1939'da Sur les ensembles de distances des ensembles de points d'un espace Euclidean (Mémoires de L'Université de Neuchâtel 13, Paris, Fransa: Libraire Gauthier-Villars and Cie., 1939) kitabını yayınladı.",
+    "Araştırmaları küme teorisi, grup teorisi, lineer cebir ve matematik tarihi ile ilgiliydi.",
+    "Konusu, Öklid uzayı içindeki bir nokta koleksiyonunun belirleyebileceği uzaklık kümeleriydi.",
+    "Bu kitap, Golomb cetvelleri, tek boyutlu bir uzaydaki sonlu tamsayı nokta kümeleri ve bunların uzaklıklarının hepsinin farklı olması özelliği üzerine ilk araştırmaları içeriyordu.",
+    "Aynı uzaklık kümesine sahip her iki Golomb cetvelinin birbiriyle uyumlu olması gerektiğini iddia eden bir teorem yayınladı; bunun altı noktadan oluşan belirli kümeler için yanlış olduğu, ancak diğer durumlarda doğru olduğu ortaya çıktı."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Sophie_Piccard?oldid=38378214",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Sophie Piccard](https://tr.wikipedia.org/wiki/Sophie_Piccard?oldid=38378214) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Sophie Piccard",
+    "oldid": 38378214,
+    "revision_timestamp": "2026-10-31T10:34:28Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Sophie_Piccard?oldid=38378214",
+    "redirected_from": "Sophie Piccard",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Sophie Piccard",
+        "oldid": 38378214,
+        "permalink": "https://tr.wikipedia.org/wiki/Sophie_Piccard?oldid=38378214"
+      }
+    ]
+  }
+}

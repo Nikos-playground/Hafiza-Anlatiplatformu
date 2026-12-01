@@ -1,0 +1,50 @@
+{
+  "record_id": "platonculuk",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "helenistik-felsefe",
+      "title": "Helenistik felsefe",
+      "score": 0.99,
+      "reason": "Ortak kavram: felsefe"
+    },
+    {
+      "id": "skolastik-felsefe",
+      "title": "Skolastik felsefe",
+      "score": 0.99,
+      "reason": "Ortak kavram: felsefe"
+    },
+    {
+      "id": "platon-mo387",
+      "title": "Platon'un Akademia'sı",
+      "score": 0.99,
+      "reason": "Ortak kavram: felsefe"
+    },
+    {
+      "id": "yucelik",
+      "title": "Yücelik",
+      "score": 0.99,
+      "reason": "Ortak kavram: felsefe"
+    },
+    {
+      "id": "orta-cag-felsefesi",
+      "title": "Orta Çağ felsefesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: felsefe"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "renesans-1400",
+      "title": "Rönesans: insan merkezli dönüşüm",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "islam-dunyasi",
+      "title": "İslam dünyası",
+      "score": 0.87,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

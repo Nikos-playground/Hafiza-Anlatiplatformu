@@ -1,0 +1,55 @@
+{
+  "id": "konrad-lorenz",
+  "type": "E5_Event",
+  "title": "Konrad Lorenz",
+  "time_span": {
+    "begin": "1903",
+    "end": "1989"
+  },
+  "actors": [],
+  "place": "Amerika Birleşik Devletleri",
+  "discipline": "bilim",
+  "core_sentence": "Konrad Zacharias Lorenz (7 Kasım 1903 - 27 Şubat 1989), Avusturyalı bir etoloji uzmanıdır.",
+  "detail_sentences": [
+    "Konrad Zacharias Lorenz (7 Kasım 1903 - 27 Şubat 1989), Avusturyalı bir etoloji uzmanıdır.",
+    "Viyana'da karşılaştırmalı anatomi ve hayvan psikolojisi dersleri verdikten sonra, 1940 yılında Konigsberg Üniversitesi'nde profesör oldu.",
+    "1949 - 1951 yıları arasında Attenburg Karşılaştırmalı Etoloji Enstitüsü'nü, sonra Buldern'de Max-Planck Davranış Fizyoljisi Enstitüsü'nü, 1954'te de Seewiesen Enstitüsü'nü yönetti.",
+    "Lorenz babasının arzusuyla 1922 yılında Columbia Üniversitesi'nde tıp okumak için Amerika Birleşik Devletleri'ne gönderildi.",
+    "Columbia'da iki yıl kaldıktan sonra, Viyana'ya geri dönerek çalışmalarını burada sürdürdü.",
+    "Bir yandan tıp okurken diğer yandan da koloni halinde yaşayan küçük karga türünün sosyal organizasyon biçimini, bu topluluk içinde yaşayan bireylerin birbirleriyle birer sinyal niteliği taşıyan davranışlarla kurdukları iletişimi araştırıp ortaya çıkarmayı hiç bırakmadı.",
+    "Kargalar üzerine yaptığı çalışma, zamanın en prestijli dergilerinden birinde basıldı.",
+    "1938'de Nazilere katıldı ve bütün çalışmalarını nasyonal sosyalist düşünceye adadığını açıkladı, daha sonra II.",
+    "Dünya Savaşı'nda Ruslara esir düştü ve bir süre esir kamplarında yaşadı.",
+    "Savaş bitip geri döndüğünde, 1950 yılında ünlü Max-Planck Enstitüsü'nde Karşılaştırmalı Etoloji Bölümü'nü kurdu.",
+    "Çalışmaları hayvanların doğal ortamlarındaki davranış özellikleri üzerinedir.",
+    "Bu çalışmalarıyla Lorenz etolojinin gelişmesine büyük katkıda bulundu ve 1973 yılında meslekdaşları Karl von Frisch ve Nikolaas Tinbergen ile birlikte Nobel Fizyoloji veya Tıp Ödülü'nü aldı.",
+    "Lorenz'e göre insan ve hayvan davranışının kaynağında endogen nitelikte, anahtar uyarımlarla tetiklenen ve deneyimden bağımsız işleyen, doğuştan verili (kalıtımla devredilen) motorlar vardır (itki, güdüm anlamında).",
+    "Bunun fizyolojik açıklaması orta beyinde tanımlı belirli hareket kombinasyonlarını sırayla belirmesiyle sonuçlanan bir tetikleme programı uyandırmadır.",
+    "Bu davranış programları türeyim tarihinde kendini ispatlamış, mutasyon (kalıtım değişikliği) ve seleksiyon (seçme-ayıklama) ilkelerince geçerlilikleri defalarca sınanmış ve zaman içinde sembolleşerek belirli bir türde alıcı ile verici arasındaki iletişim zemini haline gelmiştir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Konrad_Lorenz?oldid=38049562",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:27:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Konrad Lorenz](https://tr.wikipedia.org/wiki/Konrad_Lorenz?oldid=38049562) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Konrad Lorenz",
+    "oldid": 38049562,
+    "revision_timestamp": "2026-09-23T20:18:44Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Konrad_Lorenz?oldid=38049562",
+    "redirected_from": "Konrad Lorenz",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Konrad Lorenz",
+        "oldid": 38049562,
+        "permalink": "https://tr.wikipedia.org/wiki/Konrad_Lorenz?oldid=38049562"
+      }
+    ],
+    "record_id": "konrad-lorenz"
+  }
+}

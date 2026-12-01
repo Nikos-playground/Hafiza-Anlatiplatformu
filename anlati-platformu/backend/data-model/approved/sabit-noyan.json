@@ -1,0 +1,72 @@
+{
+  "id": "sabit-noyan",
+  "type": "E5_Event",
+  "title": "Sabit Noyan",
+  "time_span": {
+    "begin": "1877",
+    "end": "1967"
+  },
+  "actors": [],
+  "place": "İstanbul",
+  "discipline": "tarih",
+  "core_sentence": "Mehmet Sabit Noyan (30 Mart 1877, İstanbul - 1967), Türk asker.",
+  "detail_sentences": [
+    "Mehmet Sabit Noyan (30 Mart 1877, İstanbul - 1967), Türk asker.",
+    "14 Aralık 1902 tarihinde Harp Okulu'na girdi.",
+    "27 Mayıs 1905 tarihinde Teğmen rütbesi ile Harp Okulu'nu bitirdi.",
+    "26 Eylül 1905 tarihinde Üsteğmen oldu.",
+    "1 Eylül 1908 tarihinde Harp Akademisi'ni Mümtaz Yüzbaşı olarak bitirdi.",
+    "19 Ağustos 1914 tarihinde Binbaşı rütbesine terfi etti.",
+    "Hicaz Tümeni Kurmaylığı, 8 Temmuz 1915 tarihinde 22.",
+    "Hicaz Tümeni Kurmay Başkanlığı yaptı.",
+    "23 Eylül 1916 tarihinde Taif'te esir düştü ve Mısır'a götürüldü.",
+    "21 Temmuz 1919 tarihinde esaretten döndü.",
+    "6 Ağustos 1919'da İstanbul'da Genelkurmay 4.",
+    "8 Aralık 1920 tarihinde Türk Kurtuluş Savaşı'na katıldı.",
+    "1 Mart 1921 tarihinde Yarbay rütbesine terfi etti.",
+    "10 Şubat 1921 tarihinde Ankara Subay Adayları Talimgâh Müdürü, 4 Haziran 1921 tarihinde Kurtuluş Savaşı Batı Cephesi emrinde 61.",
+    "Alay Komutanı, 19 Ekim 1921 tarihinde Askeri Okullar Müfettiş Muavini, 1 Şubat 1922 tarihinde 6.",
+    "Tümen Piyade Komutanı, 9 Ağustos 1922 tarihinde 1.",
+    "Ordu Kurmay Başkan Yardımcısı görevlerinde bulundu.",
+    "31 Ağustos 1922 tarihinde Albay rütbesine terfi etti.",
+    "4 Eylül 1922 tarihinde Büyük Taarruz sırasında savaş için önemli bir tepeyi söz verdiği saatte alamayınca intihar eden Reşat Bey'in yerine 57.",
+    "Savaştan sonra Kırmızı şeritli İstiklâl Madalyası ile taltif edildi.",
+    "10 Kasım 1924 tarihinde Genelkurmay İstihbarat Daire Başkanı oldu.",
+    "30 Ağustos 1927 tarihinde Tümgeneral rütbesine terfi etti.",
+    "Kafkas Tümen Komutanı, 26 Ekim 1928 tarihinde 5.",
+    "Kolordu Komutan Vekili, 13 Nisan 1931 tarihinde 3.",
+    "Ordu Kurmay Başkanı, 1 Ocak 1933 tarihinde MSB Kara Müsteşarı, 2 Haziran 1934 tarihinde 20.",
+    "Tümen Komutanı, Nisan 1935 tarihinde 2.",
+    "30 Ağustos 1935 tarihinde Korgeneral rütbesine terfi etti.",
+    "27 Temmuz 1938 tarihinde Genelkurmay Eğitim Başkan Muavini, 13 Haziran 1940 tarihinde 1.",
+    "Kolordu Komutanı, 25 Kasım 1941 tarihinde Sıkıyönetim Komutanı, 29 Şubat 1944 tarihinde Sıkıyönetim Komutanlığı uhdesinde kalmak üzere İstanbul Komutanı, 29 Ağustos 1945 tarihinde 3.",
+    "30 Ağustos 1945 tarihinde Orgeneral rütbesine terfi etti.",
+    "31 Ocak 1946 tarihinde Yüksek Askerî Şûra Üyesi, 18 Mayıs 1948 tarihinde emekli oldu.",
+    "İstanbul Zincirlikuyu Mezarlığı'ndaki naaşı, 29 Kasım 1988 tarihinde Devlet Mezarlığı'na nakledildi."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Sabit_Noyan?oldid=35740686",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:14:23Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Sabit Noyan](https://tr.wikipedia.org/wiki/Sabit_Noyan?oldid=35740686) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Sabit Noyan",
+    "oldid": 35740686,
+    "revision_timestamp": "2025-07-30T06:21:27Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Sabit_Noyan?oldid=35740686",
+    "redirected_from": "Sabit Noyan",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Sabit Noyan",
+        "oldid": 35740686,
+        "permalink": "https://tr.wikipedia.org/wiki/Sabit_Noyan?oldid=35740686"
+      }
+    ],
+    "record_id": "sabit-noyan"
+  }
+}

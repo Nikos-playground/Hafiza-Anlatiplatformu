@@ -1,0 +1,50 @@
+{
+  "record_id": "turkiye",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "dunya-mirasi",
+      "title": "Dünya Mirası",
+      "score": 0.99,
+      "reason": "Ortak kavram: genel"
+    },
+    {
+      "id": "turkiye-de-tek-partili-donem",
+      "title": "Türkiye'de tek partili dönem",
+      "score": 0.99,
+      "reason": "Ortak kavram: yılları"
+    },
+    {
+      "id": "turkiye-de-medya",
+      "title": "Türkiye'de medya",
+      "score": 0.99,
+      "reason": "Ortak kavram: genel"
+    },
+    {
+      "id": "ikinci-veba-salgini",
+      "title": "İkinci veba salgını",
+      "score": 0.99,
+      "reason": "Ortak kavram: avrupa"
+    },
+    {
+      "id": "seriat",
+      "title": "Şeriat",
+      "score": 0.99,
+      "reason": "Ortak kavram: tek"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "kulturel-antropoloji",
+      "title": "Kültürel antropoloji",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "islam-da-kadin",
+      "title": "İslam'da kadın",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

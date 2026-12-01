@@ -1,0 +1,55 @@
+{
+  "id": "beni-becile",
+  "type": "E5_Event",
+  "title": "Benî Becîle",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "antropoloji",
+  "core_sentence": "Becile, Becîle kabilesi, Adnânî veya Kahtânî kökenli olduğuna dair farklı rivayetler bulunan, İslamiyet'in yayılışında ve İslam'ın yayılışında kritik roller oynamış köklü bir Arap kabilesidir.",
+  "detail_sentences": [
+    "Becile, Becîle kabilesi, Adnânî veya Kahtânî kökenli olduğuna dair farklı rivayetler bulunan, İslamiyet'in yayılışında ve İslam'ın yayılışında kritik roller oynamış köklü bir Arap kabilesidir.",
+    "Kabileye adını veren Becîle’nin, Enmâr bin Nizâr’ın oğlu veya kızı olduğu kabul edilir.",
+    "Enmâr'ın, kardeşi Mudar ile yaşadığı anlaşmazlık sonrası Hicaz'dan Yemen'e göç ederek Kahtânîler arasına karışması, kabilenin nesebi hakkında kaynaklarda ikili bir anlatı doğurmuştur.",
+    "Serat dağlarına yerleşen Enmâr’ın soyu zamanla çoğalarak Tâif yakınlarındaki Tebâle ile Yemen'in dağlık bölgeleri arasındaki geniş sahaya yayılmıştır.",
+    "Bedevî bir yaşam süren Becîle mensupları, iç çekişmeler ve dış savaşlar sebebiyle tarih boyunca farklı kollara ayrılarak muhtelif kabilelere iltihak etmişlerdir.",
+    "İslam Öncesi İnanç: Diğer cahiliye kabileleri gibi putperest olan Becîle, kendi putlarının yanı sıra kardeş kabile Has'am ile ortaklaşa Zü'l-Halasa adlı puta tapmaktaydı.",
+    "Hicretin 10. yılında kabilenin reisi Cerîr bin Abdullah el-Becelî önderliğindeki 150 kişilik bir heyet ile kabilenin Ahmes koluna mensup 250 kişilik diğer bir heyet Medine'ye gelerek İslamiyet’i kabul etmiştir.",
+    "Muhammed, biatın ardından Cerîr bin Abdullah’ı görevlendirerek kabilenin kutsal saydığı Zü'l-Halasa putunu tahrip ettirmiş ve bölgedeki Has'am kabilesinin de Müslüman olmasını sağlamıştır.",
+    "Muhammed’in vefatı sonrasında kabile içinde baş gösteren dinden dönme (Ridde Savaşları) hareketleri, Ebû Bekir'in talimatıyla hareket eden Cerîr bin Abdullah tarafından bastırılmış ve kabile yeniden İslam dairesine alınmıştır.",
+    "Ömer döneminde ganimetin dörtte birini almak şartıyla Sasani cephesine (Irak) gitmeyi kabul eden Becîleliler, Kadisiye Muharebesi'nde İslam ordusunun dörtte birini oluşturacak kadar kitlesel bir askeri güç haline gelmişlerdir.",
+    "Fetihlerin ardından kabile mensuplarının büyük kısmı Kufe'ye yerleşerek burada kendilerine ait bir mahalle kurmuş; bir kısmı ise Basra, Şam, Mekke ve Endülüs gibi bölgelere dağılmıştır.",
+    "Günümüzde Irak'ın Hanekin ve Hulvân bölgelerinde yaşayan Bâcelân halkı bu kökene dayanmaktadır.",
+    "Kabile, Ali ile Muâviye arasındaki iç savaşda gerçekleşen Sıffin Muharebesi'nde Ali'nin safında yer almıştır.",
+    "Daha sonraki dönemlerde Muhtar es-Sekafî'nin kumandanı Ahmer bin Şümeyt ile birlikte Mus'ab bin Zübeyr'e karşı savaşmışlarsa da mağlup olmuşlardır.",
+    "Emevî Irak valisi Hâlid bin Abdullah el-Kasrî ve kardeşi Hoeasan valisi Esed bin Abdullah el-Kasrî ve Hanefî mezhebinin kurucu fakihlerinden, Ebû Hanîfe'nin baş talebesi Ebû Yûsuf bu kabileye mensup en tanınmış kişilerdir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Ben%C3%AE_Bec%C3%AEle?oldid=37681452",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:35:37Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Benî Becîle](https://tr.wikipedia.org/wiki/Ben%C3%AE_Bec%C3%AEle?oldid=37681452) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Benî Becîle",
+    "oldid": 37681452,
+    "revision_timestamp": "2026-08-04T10:25:49Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Ben%C3%AE_Bec%C3%AEle?oldid=37681452",
+    "redirected_from": "Benî Becîle",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Benî Becîle",
+        "oldid": 37681452,
+        "permalink": "https://tr.wikipedia.org/wiki/Ben%C3%AE_Bec%C3%AEle?oldid=37681452"
+      }
+    ],
+    "record_id": "beni-becile"
+  }
+}

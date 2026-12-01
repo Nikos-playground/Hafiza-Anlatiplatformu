@@ -1,0 +1,50 @@
+{
+  "record_id": "mimari-teknoloji",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "insan-biyolojisi",
+      "title": "İnsan biyolojisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: farklı"
+    },
+    {
+      "id": "malzeme-bilimi",
+      "title": "Malzeme bilimi",
+      "score": 0.99,
+      "reason": "Ortak kavram: farklı"
+    },
+    {
+      "id": "norm-felsefe",
+      "title": "Norm (felsefe)",
+      "score": 0.99,
+      "reason": "Ortak kavram: kullanılan"
+    },
+    {
+      "id": "huari-bumedyen-fen-ve-teknoloji-universitesi",
+      "title": "Huari Bumedyen Fen ve Teknoloji Üniversitesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: teknoloji"
+    },
+    {
+      "id": "siyaset-bilimi",
+      "title": "Siyaset bilimi",
+      "score": 0.99,
+      "reason": "Ortak kavram: bilimi"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "tarih",
+      "title": "Tarih",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "askeri-sosyoloji",
+      "title": "Askerî sosyoloji",
+      "score": 0.9,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

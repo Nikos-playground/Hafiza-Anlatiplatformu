@@ -1,0 +1,50 @@
+{
+  "record_id": "ibn-rusd",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "farabi",
+      "title": "Fârâbî",
+      "score": 0.99,
+      "reason": "Ortak kavram: yazmıştır"
+    },
+    {
+      "id": "alain-filozof",
+      "title": "Alain (filozof)",
+      "score": 0.99,
+      "reason": "Ortak kavram: öğretim"
+    },
+    {
+      "id": "platon-mo387",
+      "title": "Platon'un Akademia'sı",
+      "score": 0.99,
+      "reason": "Ortak kavram: yazmıştır"
+    },
+    {
+      "id": "ibn-abdulhakem",
+      "title": "İbn Abdülhakem",
+      "score": 0.99,
+      "reason": "Ortak kavram: yazmıştır"
+    },
+    {
+      "id": "kant-1781",
+      "title": "Kant'ın Eleştiri'si",
+      "score": 0.99,
+      "reason": "Ortak kavram: yazmıştır"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "skolastik-felsefe",
+      "title": "Skolastik felsefe",
+      "score": 0.97,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bilim-evrim-1859",
+      "title": "Evrim Kuramı: Darwin ve doğal seçilim",
+      "score": 0.95,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

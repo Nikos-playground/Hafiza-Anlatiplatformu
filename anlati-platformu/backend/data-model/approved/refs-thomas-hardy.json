@@ -1,0 +1,19 @@
+{
+  "record_id": "thomas-hardy",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "humpty-dumpty",
+      "title": "Humpty Dumpty",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "rudyard-kipling",
+      "title": "Rudyard Kipling",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

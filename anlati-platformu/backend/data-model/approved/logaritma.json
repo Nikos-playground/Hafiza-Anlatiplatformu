@@ -1,0 +1,73 @@
+{
+  "id": "logaritma",
+  "type": "E5_Event",
+  "title": "Logaritma",
+  "time_span": {
+    "begin": "1000",
+    "end": "1790"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "bilim",
+  "core_sentence": "Matematikte logaritma, üstel fonksiyonların tersi olan bir matematiksel fonksiyondur.",
+  "detail_sentences": [
+    "Matematikte logaritma, üstel fonksiyonların tersi olan bir matematiksel fonksiyondur.",
+    "Mesela, 1000'in 10 tabanına göre logaritması 3'tür çünkü 1000, 10'un 3. kuvvetidir, Daha genel bir ifadeyle: x=b^y \\Leftrightarrow log_b(x)=y Tabanın 10 olması durumunda işlev, onluk logaritma ya da genel logaritma olarak adlandırılır.",
+    "Onluk logaritmanın fen ve mühendislikte pek çok kullanım alanı vardır.",
+    "Taban e sayısı olursa buna doğal logaritma denir.",
+    "Doğal logaritma, soyut matematikte çok sık kullanılır.",
+    "Bir diğer logaritma şekli de ikilik logaritmadır, bilgisayar bilimlerinde önemli bir yere sahiptir.",
+    "Logaritma 17. yüzyılın başında John Napier tarafından hesaplamaları kolaylaştırmak için oluşturuldu.",
+    "Denizciler, bilim insanları, mühendisler ve daha hızlı hesap yapmak isteyen kişiler tarafından hızlıca benimsenen logaritma, hesap cetvelleri ve logaritma tabloları aracılığıyla kullanılabiliyordu.",
+    "Uzun zaman alan çok basamaklı çarpma işlemleri logaritmanın şu özelliği sayesinde oldukça kolaylaştı: \\log_b(xy) = \\log_b (x) + \\log_b (y). \\, Logaritmanın bugünkü yazım şekli 18. yüzyıla dayanır.",
+    "Leonhard Euler logaritmanın üstel işlevlerle olan ilişkisini keşfetmiş ve bugünkü yazımı oluşturmuştur.",
+    "Logaritma, üstel işlevlerin tersinin hesaplanmasına duyulan ihtiyaç sonucu ortaya çıkmıştır.",
+    "Burada 3'ü ifade etmek için logaritmaya ihtiyaç vardır.",
+    "Logaritma, birbirinden habersiz çalışan iki kişi tarafından keşfedilmiştir.",
+    "Bunlar; 1614'te İskoçyalı John Napier ve 1620'de İsviçreli Joost Bürgi'dir.",
+    "Logaritmaya önemli katkı sağlayan bir diğer isim de cebirin babası olarak tanınan Fars matematikçi Harezmi'dir.",
+    "Aynı zamanda ondalık sayıyı bulmuştur ve sıfırı kullanan ilk kişidir.",
+    "Logaritma üzerinde önemli çalışmaları olan bir Türk matematikçi Gelenbevi İsmail Efendi'dir.",
+    "Kendisi büyük bir matematikçi olup, mantıkla da uğraşmıştır.",
+    "1730-1790 yıllarında yaşayan bu büyük alimin Logaritma Risalesi isimli çok açık, anlaşılır yazılmış bir eseri mevcuttur.",
+    "Bu risaledeki metinler, bilim insanlarına hesap yapabilen bir cihaz tasarlama fikrini vermiştir.",
+    "İsmail Efendi'nin bilim dünyasına bu açıdan bakıldığında büyük katkıları olduğu açıkça fark edilmektedir.",
+    "Logaritmanın Türkiye'ye gelişine ve uygulanışına dair en detaylı bilgileri veren bilimsel bir makalede bu konu bilim tarihi bakımından ve Salih Murat Üzdilek'in hatıralarıyla beraber açıklanmakta ve Türkiye'de logaritma konusunda ilk çalışmanın Halifezade İsmail Efendi tarafından 1765 yılında yayınlanan Tuhfe-i Behic-i Rasini Tercüme-i Zic-i Kasini adlı yazma tercüme eser olduğu ve logaritmanın Türkiye'ye Batı'dan J.",
+    "Cassini üzerinden yapılma tercümeyle geldiğini kabul etmek gerektiği gösterilmektedir.",
+    "Taban değiştirme. \\log_b(x) = \\frac{\\log_k(x)}{\\log_k(b)}.\\, Hesap makineleri istenen logaritma değerini hesaplamak için şu formülü kullanır: \\log_b (x) = \\frac{\\log_{10} (x)}{\\log_{10} (b)} = \\frac{\\log_{e} (x)}{\\log_{e} (b)}. \\, Özel tabanlar.",
+    "Yaygın olarak kullanılan üç tane taban vardır. \\ln{x}=\\log_{2.718281828459045\\ldots}{x}=\\int_{1}^{x}1/t\\text{dt}\\approx0.01\\log_{1.01005}{x}\\approx\\log_4{x}+\\log_{36}{x} Negatif ve imajiner logaritma.",
+    "Negatif logaritma üzerinde en önemli çalışmalar yapan matematikçi Leonhard Euler dir.",
+    "Euler özdeşliği yardımıya negatif sayıların logaritması alınabilir.",
+    "Bu logaritmayı alabilmek için logaritmanın özellikleri ve Euler özdeşliği bilinmelidir.",
+    "Burada log_a(-1)=\\frac{ln(-1)}{lna} şeklinde de yazılabilir.",
+    "Bu logaritmanın ln ile genişletmesinin sebebi e^{i \\pi} + 1 = 0 denklemi uygun bir logaritma olan ln logaritma fonksiyonudur.",
+    "Bu sonuç da x=log_ab+log_a(-1) denkleminde yerine yazılırsa x=log_ab+\\frac{i \\pi}{lna} sonucuna ulaşılır.",
+    "Negatif logaritmaya benzer bir şekilde Euler özdeşliğinden i \\pi=ln(-1) şeklinde bulunmuştu (yukarıda) denklem düzenlenirse i=\\sqrt{-1} den dolayı i \\pi=ln(-1) \\Rightarrow i \\pi=lni^2 \\Rightarrow \\frac{i \\pi}{2}=lni olur.",
+    "Yerine yazılırsa log_im=\\frac{1}{\\frac{i \\pi}{2lnm}} düzenlenirse log_im=\\frac{2lnm}{i \\pi} sonucuna ulaşılır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Logaritma?oldid=36848902",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:52:08Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Logaritma](https://tr.wikipedia.org/wiki/Logaritma?oldid=36848902) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Logaritma",
+    "oldid": 36848902,
+    "revision_timestamp": "2026-02-28T07:33:06Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Logaritma?oldid=36848902",
+    "redirected_from": "Logaritma",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Logaritma",
+        "oldid": 36848902,
+        "permalink": "https://tr.wikipedia.org/wiki/Logaritma?oldid=36848902"
+      }
+    ],
+    "record_id": "logaritma"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "record_id": "mantik-felsefesi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "analitik-felsefe",
+      "title": "Analitik felsefe",
+      "score": 0.99,
+      "reason": "Ortak kavram: felsefe"
+    },
+    {
+      "id": "niceleme-mantik",
+      "title": "Niceleme (mantık)",
+      "score": 0.99,
+      "reason": "Ortak kavram: sembolik"
+    },
+    {
+      "id": "matematigin-dallari",
+      "title": "Matematiğin dalları",
+      "score": 0.99,
+      "reason": "Ortak kavram: sembolik"
+    },
+    {
+      "id": "dilci-felsefe",
+      "title": "Dilci felsefe",
+      "score": 0.99,
+      "reason": "Ortak kavram: felsefe"
+    },
+    {
+      "id": "klasik-mantik",
+      "title": "Klasik mantık",
+      "score": 0.99,
+      "reason": "Ortak kavram: mantık"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "orta-cag-felsefesi",
+      "title": "Orta Çağ felsefesi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "heterodoks-ekonomi",
+      "title": "Heterodoks ekonomi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

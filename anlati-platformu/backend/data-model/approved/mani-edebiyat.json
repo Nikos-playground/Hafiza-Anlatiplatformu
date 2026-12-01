@@ -1,0 +1,64 @@
+{
+  "id": "mani-edebiyat",
+  "type": "E5_Event",
+  "title": "Mâni (edebiyat)",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "edebiyat",
+  "core_sentence": "Mânî, başta aşk olmak üzere hemen her konuda yazılabilen bir halk edebiyatı nazım biçimdir.",
+  "detail_sentences": [
+    "Mânî, başta aşk olmak üzere hemen her konuda yazılabilen bir halk edebiyatı nazım biçimdir.",
+    "Halk kültüründe goşa (koşa) olarak da bilinir.",
+    "Goşa kelimesi Türkçede çiftlenmiş (ikili) demektir ve mânînin kafiye yapısından dolayı bu ad verilmiştir.",
+    "Koşa kelimesi \"beyit\" manası da taşır.",
+    "Anonim halk edebiyatında en küçük nazım biçimidir.",
+    "Çoğunlukla 7 heceli dört mısralık bir bentten meydana gelir.",
+    "Ama mısraları 4-5-8-10-14 heceli kalıplarla söylenmiş mânîler de vardır.",
+    "Birinci, ikinci dördüncü mısralar birbirleriyle kafiyeli, üçüncü mısra serbesttir.",
+    "İlk iki mısra hazırlık dizeleridir.",
+    "Son iki mısra ile anlam bağlantısı yoktur.Asıl anlatılmak istenen son iki dizede verilir.",
+    "En çok kullanılanlar düz ya da tam mânî, kesik mânî, cinaslı mânî, yedekli mânî, artık mânîdir.",
+    "Deyiş : İki kişinin karşılıklı söylediği mânîlerdir.",
+    "Bir başka kişinin ağzındanmış gibi aktarıldığı şekilleri de vardır.",
+    "Mânî insanların hoş olarak ve olmayarak söyledikleri şeylerdir.",
+    "Düz mânî : Yedişer heceli dört dizeden oluşur.",
+    "Kesik mânî : Birinci dizesi 7 heceden az, anlamlı ya da anlamsız bir kelime grubu olan mânîler.",
+    "Bu kesik mısra sadece kafiyeyi hazırlar.",
+    "Eğer meydan ve kahvehanelerde söylenen ve ilk mısraları \"aman aman\" ünlemi ile doldurulan mânîlerse bunlara İstanbul mânîleri denir.",
+    "Kirpikli mânî : Kesik mânîlerde eğer kafiye cinaslı ise bunlara cinaslı mânî denir.",
+    "Yedekli mânî : Düz mânînin sonuna aynı kafiyede iki mısra daha eklenerek söylenen mânîler.",
+    "Cinaslı kafiye kullanılmaz, birinci mısraları anlamlıdır.",
+    "Yedekli mânîye artık mânî de denir.",
+    "Kıstaklı mânî : Yazılışı bakımından düz mânî ile aynıdır ancak okunurken kendine özel ritimler davul, kopuz ve saz ile çalınır.Günümüzde Türkistan ve İran Türkleri arasında yaygındır Ramazan mânisi: Nazım biçimi olarak düz maniye benzer, okunurken basit ritimler ile davul çalınır, amacı insanları sahura uyandırmaktır.",
+    "Şarkışla Manileri (Mani Örnekleri, Derleyen: İhsan Öztürk)"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/M%C3%A2ni_%28edebiyat%29?oldid=35062098",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:13:16Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Mâni (edebiyat)](https://tr.wikipedia.org/wiki/M%C3%A2ni_%28edebiyat%29?oldid=35062098) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Mâni (edebiyat)",
+    "oldid": 35062098,
+    "revision_timestamp": "2025-03-01T06:08:09Z",
+    "permalink": "https://tr.wikipedia.org/wiki/M%C3%A2ni_%28edebiyat%29?oldid=35062098",
+    "redirected_from": "Mâni (edebiyat)",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Mâni (edebiyat)",
+        "oldid": 35062098,
+        "permalink": "https://tr.wikipedia.org/wiki/M%C3%A2ni_%28edebiyat%29?oldid=35062098"
+      }
+    ],
+    "record_id": "mani-edebiyat"
+  }
+}

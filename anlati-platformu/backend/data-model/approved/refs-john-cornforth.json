@@ -1,0 +1,50 @@
+{
+  "record_id": "john-cornforth",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "john-bardeen",
+      "title": "John Bardeen",
+      "score": 0.99,
+      "reason": "Ortak kavram: yüksek"
+    },
+    {
+      "id": "james-dewey-watson",
+      "title": "James Dewey Watson",
+      "score": 0.99,
+      "reason": "Ortak kavram: the"
+    },
+    {
+      "id": "marie-curie",
+      "title": "Marie Curie",
+      "score": 0.99,
+      "reason": "Ortak kavram: üniversitesi"
+    },
+    {
+      "id": "londra-ekonomi-okulu",
+      "title": "Londra Ekonomi Okulu",
+      "score": 0.99,
+      "reason": "Ortak kavram: the"
+    },
+    {
+      "id": "jennifer-doudna",
+      "title": "Jennifer Doudna",
+      "score": 0.99,
+      "reason": "Ortak kavram: üniversitesi"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "marvin-minsky",
+      "title": "Marvin Minsky",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "nobel-edebiyat-odulu-sahipleri-listesi",
+      "title": "Nobel Edebiyat Ödülü sahipleri listesi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

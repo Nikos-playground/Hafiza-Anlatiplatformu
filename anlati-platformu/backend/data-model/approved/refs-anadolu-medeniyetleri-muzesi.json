@@ -1,0 +1,37 @@
+{
+  "record_id": "anadolu-medeniyetleri-muzesi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "afet-inan",
+      "title": "Afet İnan",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "anitkabir-tarihi",
+      "title": "Anıtkabir tarihi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "cumhuriyet-1923",
+      "title": "Türkiye Cumhuriyeti'nin ilanı",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "huseyin-anka-ozkan",
+      "title": "Hüseyin Anka Özkan",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "incesu-deresi",
+      "title": "İncesu Deresi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

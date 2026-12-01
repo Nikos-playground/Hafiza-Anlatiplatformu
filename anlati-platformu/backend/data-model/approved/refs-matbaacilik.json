@@ -1,0 +1,50 @@
+{
+  "record_id": "matbaacilik",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "matbaacilik-2",
+      "title": "Matbaacılık",
+      "score": 0.99,
+      "reason": "Ortak kavram: kaynak"
+    },
+    {
+      "id": "wright-kardesler-2",
+      "title": "Wright Kardeşler",
+      "score": 0.99,
+      "reason": "Ortak kavram: kaynak"
+    },
+    {
+      "id": "birinci-mesrutiyet-2",
+      "title": "Birinci Meşrutiyet",
+      "score": 0.99,
+      "reason": "Ortak kavram: kaynak"
+    },
+    {
+      "id": "kristof-kolomb",
+      "title": "Kristof Kolomb",
+      "score": 0.99,
+      "reason": "Ortak kavram: kaynak"
+    },
+    {
+      "id": "pablo-picasso-2",
+      "title": "Pablo Picasso",
+      "score": 0.99,
+      "reason": "Ortak kavram: kaynak"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "bin-dokuz-yuz-seksen-dort",
+      "title": "Bin Dokuz Yüz Seksen Dört",
+      "score": 0.32,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "egitim-sosyolojisi",
+      "title": "Eğitim sosyolojisi",
+      "score": 0.32,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

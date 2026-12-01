@@ -1,0 +1,53 @@
+{
+  "id": "berim",
+  "type": "E5_Event",
+  "title": "Berim",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "mantik",
+  "core_sentence": "Berim (İngilizce computing), bilgi işlemlemesi ile ilgili genel bir terimdir.",
+  "detail_sentences": [
+    "Berim (İngilizce computing), bilgi işlemlemesi ile ilgili genel bir terimdir.",
+    "Çoğunlukla sayısal veri işlemlemesi için kullanılsa da, en dar anlamıyla hesaplama ile, insan düşünmesine (bilişim) kadar uzanan olgular için kullanılan bir kavramdır.",
+    "Berim, iyi tanımlanmış bir modeldir ve bir algoritma, protokol, ağ topolojisi, vb. şekilde ifade edilebilir.",
+    "Berim, ayrıca bilgisayar biliminin bir ana konusudur; berimsel yolla neyin yapılabileceğini veya yapılamayacağını araştırır.",
+    "Berim en az üç bağımsız kritere göre sınıflandırılabilir: sayısal veya analog, dizisel veya paralel veya eşzamanlı ve yığın işlemli ('batch') veya etkileşimli (interaktif).",
+    "Pratikte, sayısal berim çoğu zaman doğal süreçleri (örneğin evrimsel berim) simüle etmek için kullanılır ki bunların bazılarının analog berim modelleri ile betimlenmesi daha doğaldır.",
+    "Bu tür durumlarda berimsel mekanizma ile simülasyon modelinin ayrımının yapılması önemlidir.",
+    "Bir berim, bilgisayar gibi kapalı bir fiziksel sistem içinde gerçekleşen tamamen fiziksel bir olgu olarak görülebilir.",
+    "Bu tür fiziksel sistemlere örnek olarak, sayısal bilgisayarlar, kuantum bilgisayarları, DNA bilgisayarları, moleküler bilgisayarlar, analog bilgisayarlar verilebilir.",
+    "Bu bakış açısı, kuramsal fizikte berim fiziği adı verilen sahaya aittir.",
+    "Berim kuramı içinde bilgisayarlarla ilgili çeşitli matematiksel modeller geliştirilmiştir.",
+    "Bazı tipik bilgisayar modelleri şunlardır: Turing makinesi, sonlu durum makinesi gibi durumsal model Fonksiyon modelleri (lambda kalkulusu gibi) Mantık modelleri (Mantık programlaması gibi) Eşzamanlı modeller (aktör modeli ve işlem kalkulusu gib) Etimoloji.",
+    "Berim kavramı bilgisayar bilimi ile ortaya çıkmıştır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Berim?oldid=35729154",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:18:45Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Berim](https://tr.wikipedia.org/wiki/Berim?oldid=35729154) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Berim",
+    "oldid": 35729154,
+    "revision_timestamp": "2025-07-26T17:47:20Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Berim?oldid=35729154",
+    "redirected_from": "Berim",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Berim",
+        "oldid": 35729154,
+        "permalink": "https://tr.wikipedia.org/wiki/Berim?oldid=35729154"
+      }
+    ],
+    "record_id": "berim"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "record_id": "malazgirt-meydan-muharebesi-2",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "malazgirt-1071",
+      "title": "Malazgirt Savaşı",
+      "score": 0.99,
+      "reason": "Ortak kavram: muharebesi"
+    },
+    {
+      "id": "malazgirt-meydan-muharebesi",
+      "title": "Malazgirt Meydan Muharebesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: muharebesi"
+    },
+    {
+      "id": "anadolu-tarihi-kronolojisi",
+      "title": "Anadolu tarihi kronolojisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: devleti"
+    },
+    {
+      "id": "mogollar-in-harezmsahlar-i-istilasi",
+      "title": "Moğollar'ın Harezmşahlar'ı istilası",
+      "score": 0.99,
+      "reason": "Ortak kavram: devleti"
+    },
+    {
+      "id": "alp-arslan",
+      "title": "Alp Arslan",
+      "score": 0.99,
+      "reason": "Ortak kavram: selçuklu"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "buyuk-selcuklu-imparatorlugu-2",
+      "title": "Büyük Selçuklu İmparatorluğu",
+      "score": 0.98,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "islam-fetih-636",
+      "title": "Yermük Savaşı",
+      "score": 0.9,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

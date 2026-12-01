@@ -1,0 +1,50 @@
+{
+  "record_id": "almanya-tarihi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "berlin",
+      "title": "Berlin",
+      "score": 0.99,
+      "reason": "Ortak kavram: krallığı"
+    },
+    {
+      "id": "karolenj-imparatorlugu",
+      "title": "Karolenj İmparatorluğu",
+      "score": 0.99,
+      "reason": "Ortak kavram: kutsal"
+    },
+    {
+      "id": "avrupa-tarihi",
+      "title": "Avrupa tarihi",
+      "score": 0.99,
+      "reason": "Ortak kavram: kutsal"
+    },
+    {
+      "id": "kutsal-roma-imparatorlugu",
+      "title": "Kutsal Roma İmparatorluğu",
+      "score": 0.99,
+      "reason": "Ortak kavram: kutsal"
+    },
+    {
+      "id": "i-dunya-savasi",
+      "title": "I. Dünya Savaşı",
+      "score": 0.99,
+      "reason": "Ortak kavram: kutsal"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "westphalia-1648",
+      "title": "Westphalia Barışı: modern devletler",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "hacims-seferleri-1095",
+      "title": "Haçlı Seferleri'nin ilanı",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

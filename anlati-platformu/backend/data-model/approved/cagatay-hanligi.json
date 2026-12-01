@@ -1,0 +1,67 @@
+{
+  "id": "cagatay-hanligi",
+  "type": "E5_Event",
+  "title": "Çağatay Hanlığı",
+  "time_span": {
+    "begin": "1227",
+    "end": "1370"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "din",
+  "core_sentence": "Çağatay Hanlığı, Moğol hükümdarı Cengiz Han'ın oğullarından Çağatay Han'ın adını taşıyan Türkleşmiş Moğol devletidir.",
+  "detail_sentences": [
+    "Çağatay Hanlığı, Moğol hükümdarı Cengiz Han'ın oğullarından Çağatay Han'ın adını taşıyan Türkleşmiş Moğol devletidir.",
+    "Cengiz Han ölmeden önce topraklarını oğulları arasında paylaştırmıştı.",
+    "Yıktıkları Kara Hıtay'ın toprakları olan Kaşgar civarı ile Maveraünnehir'in büyük bölümünü Çağatay'a vermişti.",
+    "Çağatay'ın bu topraklarda 1227'de kurduğu devlet 1370'e değin varlığın sürdürdü.",
+    "Çağatay Han, önce ağabeyi Cuci Han ve ardından babası ölünce hanedanın en yaşlı üyesi oldu.",
+    "Buna karşın kardeşi Ögeday'ın kağan (büyük han) olmasına karşı çıkmadı ve topraklarını ona bağlı kalarak yönetti.",
+    "Çağatay Han'ın 1241'de ölümünden sonra Çağatay Hanlığı merkezi Moğol devletine karşı mücadeleye girişti.",
+    "Çağatay'ın torunu Algu, Kubilay Han ile Arık Böke arasındaki başlayan Tuluy İç Savaşı'nın yol açtığı iktidar boşluğundan yararlanarak Harezmşahlar, Batı Türkistan ve Afganistan'ı da sınırlarına kattı.",
+    "1266'da tahta çıkan Mübarek Şah, İslam dinini kabul eden ilk Çağatay hanı oldu.",
+    "Ondan önceki Çağatay hükümdarları Şamanizm inancını benimsiyorlardı.",
+    "Çağatay Hanlığı en parlak dönemini Kebek Han'ın yönetiminde (1318-26) yaşadı.",
+    "Kebek Han göçebe hayatını bırakıp Karesi'de sarayı yaptırarak yerleşmiş, Çağatay ekonomisi gelişmiş ve ilk Çağatay parası Kebek tarafından basılmıştır.",
+    "Bu yerleşme ve şehirlileşme ile birlikte din açısından İslamlaşma ve dil açısından Türkleşme yaşanmıştır.",
+    "Ancak bu durum boylar arasındaki siyasi çatışmanın sebebi yaratılmıştır.",
+    "Aslında Çağatay Han döneminde İslam'ın dinî alışkanlıkları yasaklanmıştır.",
+    "Fakat Kara Hülagû'den sonraki Hanlar Orta Asya'nın çoğunluğunu oluşturan Müslümanlara barışık davranmaya başlamıştır.",
+    "Mübarek Şah müslüman olduysa da kendisinden sonraki Hanlar Kebek Han'a kadar Budist idi.",
+    "Moğol Hanların ciddi İslamlaşması ise Tarmaşirin'nin İslam'ı kabul etmesinden sonra yaşanmıştır.",
+    "Bu dönemde Maveraünnehir'de oturan ve kent kültürüne alışarak Türkleşmiş Batı Çağatay Hanlığı bünyesindekiler kendilerine \"Çağataylı\" olarak hitap etmeye başlamıştır.",
+    "Bu dince İslamlaşmış dilce Türkçeleşmiş \"Çağataylı\"lar bazı tarihçiler tarafından Çağatay Türkleri ve kullandıkları dili de Çağatayca olarak adlandırılmaktadır.",
+    "Bu \"Çağataylı\"lara karşın doğuda İli vadisi ve Tanrıdağı kuzeyinde göçebe hayvancılığını sürdürmüş boylar kendilerine \"Moghul (Moğol)\" olarak hitap ederek Moğol kültüründen gururu duymaya devam etmişler ve Moğolluğunu yitirmiş \"Çağataylı\"lara \"Karaunas (Melez)\" diyerek aşağılamıştır.",
+    "Bu durumda Tarmaşirin'den sonraki Çağatay Hanlığı, Duva Han'ın oğullarının güç mücadelesinin sahnesi olmuş ve 1340'tan sonra Pamir Dağlarının doğusunu yöneten Doğu Çağatay Hanlığı ile batısını yöneten Batı Çağatay Hanlığı olmak üzere ikiye bölünmüştür.",
+    "Doğuda tahta çıkan Tuğluk Timur (1359-70) batı bölgesini ele geçirerek Çağatay topraklarını yeniden birleştirdi.",
+    "Çağatay Hanlığı Altıshahr (Yarkand Hanlığı), Moghulistan ve Uyguristan gibi üç bölgeden oluşmuştur.",
+    "Bu sırada Doğu Çağatay kökenli Barlas boyundan Timur, hanlık için bir tehlike olarak belirmeye başlamıştı.",
+    "Çağatay Hanlığı'na bağlı Semerkant emirinin hizmetinde bulunan Timur, önce Semerkant'ı, sonra Çağatay topraklarını ele geçirdi.",
+    "Çağatay Hanlığı böylece yıkılmasına karşın, Çağataylılar 17. yüzyıl sonlarına kadar varlıklarını sürdürdüler."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/%C3%87a%C4%9Fatay_Hanl%C4%B1%C4%9F%C4%B1?oldid=37774369",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:06:32Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Çağatay Hanlığı](https://tr.wikipedia.org/wiki/%C3%87a%C4%9Fatay_Hanl%C4%B1%C4%9F%C4%B1?oldid=37774369) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Çağatay Hanlığı",
+    "oldid": 37774369,
+    "revision_timestamp": "2026-08-15T21:01:02Z",
+    "permalink": "https://tr.wikipedia.org/wiki/%C3%87a%C4%9Fatay_Hanl%C4%B1%C4%9F%C4%B1?oldid=37774369",
+    "redirected_from": "Çağatay Hanlığı",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Çağatay Hanlığı",
+        "oldid": 37774369,
+        "permalink": "https://tr.wikipedia.org/wiki/%C3%87a%C4%9Fatay_Hanl%C4%B1%C4%9F%C4%B1?oldid=37774369"
+      }
+    ],
+    "record_id": "cagatay-hanligi"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "record_id": "geri-bildirim",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "bertrand-russell",
+      "title": "Bertrand Russell",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "deizm",
+      "title": "Deizm",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "esitlik-matematik",
+      "title": "Eşitlik (matematik)",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "sematik-akil-yurutme",
+      "title": "Şematik akıl yürütme",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "tumevarim",
+      "title": "Tümevarım",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

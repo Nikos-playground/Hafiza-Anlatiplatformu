@@ -1,0 +1,50 @@
+{
+  "record_id": "varsova-matematik-okulu",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "fundamenta-mathematicae",
+      "title": "Fundamenta Mathematicae",
+      "score": 0.99,
+      "reason": "Ortak kavram: matematik"
+    },
+    {
+      "id": "wac-aw-sierpi-ski",
+      "title": "Wacław Sierpiński",
+      "score": 0.99,
+      "reason": "Ortak kavram: yıl"
+    },
+    {
+      "id": "gyula-k-nig",
+      "title": "Gyula Kőnig",
+      "score": 0.99,
+      "reason": "Ortak kavram: yıl"
+    },
+    {
+      "id": "thoralf-skolem",
+      "title": "Thoralf Skolem",
+      "score": 0.99,
+      "reason": "Ortak kavram: mantık"
+    },
+    {
+      "id": "kuantum-termodinamigi",
+      "title": "Kuantum termodinamiği",
+      "score": 0.99,
+      "reason": "Ortak kavram: yıl"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "dunya-bankasi",
+      "title": "Dünya Bankası",
+      "score": 0.91,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kita-felsefesi",
+      "title": "Kıta felsefesi",
+      "score": 0.89,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

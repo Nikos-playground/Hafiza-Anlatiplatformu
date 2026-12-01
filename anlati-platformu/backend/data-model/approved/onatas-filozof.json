@@ -1,0 +1,44 @@
+{
+  "id": "onatas-filozof",
+  "type": "E5_Event",
+  "title": "Onatas (filozof)",
+  "time_span": {
+    "begin": "2000",
+    "end": "2000"
+  },
+  "actors": [],
+  "place": "Dünya",
+  "discipline": "felsefe",
+  "core_sentence": "Yazar (\"Sözde-Onatas\"), evrenin kendisinin Tanrı değil, yalnızca ilahi olmasına rağmen Tanrı'nın evrenin bir yönetim parçası olduğunu iddia etmekle birlikte evrendeki birçok \"güç\" temelinde yer alan tek tanrı inancına karşı çıkar; ona göre farklı yetenekler farklı tanrılara ait olmalıdır.",
+  "detail_sentences": [
+    "Yazar (\"Sözde-Onatas\"), evrenin kendisinin Tanrı değil, yalnızca ilahi olmasına rağmen Tanrı'nın evrenin bir yönetim parçası olduğunu iddia etmekle birlikte evrendeki birçok \"güç\" temelinde yer alan tek tanrı inancına karşı çıkar; ona göre farklı yetenekler farklı tanrılara ait olmalıdır.",
+    "Onatas (Grekçe: Ὀνάτας), Croton veya Tarentum'da doğan bir Pisagor filozofuydu.",
+    "Hayatı hakkında neredeyse hiçbir şey bilinmemekle birlikte, Tanrı ve Tanrısal Üzerine (Grekçe: Περὶ θεοῦ καὶ θείου) adlı eserinden uzun bir pasajı, Yunan filozoflardan alıntılar derleyen yazar Stobaeus'un kitabında korunmuştur.",
+    "yüzyıla ait olduğu düşünülmektedir ve Neo-Pisagor edebiyatının bir parçasıdır.",
+    "Ayrıca vücudun toprak karışımının ruhun saflığını kirlettiğini iddia etmiştir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Onatas_(filozof)?oldid=30751385",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Onatas (filozof)](https://tr.wikipedia.org/wiki/Onatas_(filozof)?oldid=30751385) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Onatas (filozof)",
+    "oldid": 30751385,
+    "revision_timestamp": "2023-12-14T16:12:01Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Onatas_(filozof)?oldid=30751385",
+    "redirected_from": "Onatas (filozof)",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Onatas (filozof)",
+        "oldid": 30751385,
+        "permalink": "https://tr.wikipedia.org/wiki/Onatas_(filozof)?oldid=30751385"
+      }
+    ]
+  }
+}

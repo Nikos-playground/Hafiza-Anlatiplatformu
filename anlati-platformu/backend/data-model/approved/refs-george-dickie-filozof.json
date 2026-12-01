@@ -1,0 +1,50 @@
+{
+  "record_id": "george-dickie-filozof",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "donald-davidson-filozof",
+      "title": "Donald Davidson (filozof)",
+      "score": 0.99,
+      "reason": "Ortak kavram: mart"
+    },
+    {
+      "id": "felsefi-sorusturmalar",
+      "title": "Felsefi Soruşturmalar",
+      "score": 0.99,
+      "reason": "Ortak kavram: birçok"
+    },
+    {
+      "id": "dorothy-e-smith",
+      "title": "Dorothy E. Smith",
+      "score": 0.99,
+      "reason": "Ortak kavram: birçok"
+    },
+    {
+      "id": "edward-sapir",
+      "title": "Edward Sapir",
+      "score": 0.99,
+      "reason": "Ortak kavram: the"
+    },
+    {
+      "id": "ibn-abdulhakem",
+      "title": "İbn Abdülhakem",
+      "score": 0.99,
+      "reason": "Ortak kavram: the"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "ismaililik",
+      "title": "İsmailîlik",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "homeros-mo800",
+      "title": "Homeros ve epik şiir",
+      "score": 0.96,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

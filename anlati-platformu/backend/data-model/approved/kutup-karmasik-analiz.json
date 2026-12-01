@@ -1,0 +1,57 @@
+{
+  "id": "kutup-karmasik-analiz",
+  "type": "E5_Event",
+  "title": "Kutup (karmaşık analiz)",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "mantik",
+  "core_sentence": "Bu, fonksiyonun kutuplarda sonsuz olduğunu gösterir (solda).",
+  "detail_sentences": [
+    "Bu, fonksiyonun kutuplarda sonsuz olduğunu gösterir (solda).",
+    "Karmaşık analizde kutup ya da doğru bir söylemle bir meromorf fonksiyonun kutbu, 1/z n 'nin z = 0 noktasındaki tekilliği gibi davranan matematiksel bir tekilliktir.",
+    "Bu özellikle şu anlama gelir: Bir f(z) fonksiyonun z = a noktasındaki kutbu, z noktası a noktasına yaklaştıkça f(z)'yi sonsuza düzgün bir şekilde yaklaştıran noktadır.",
+    "U, karmaşık düzlem C 'nin açık bir altkümesi olsun.",
+    "U - {a} 'daki her z noktası için f(z) = \\frac{g(z)}{(z-a)^n} ifadesinin sağlandığı g : U → C fonksiyonu ve negatif olmayan bir n tam sayısı varsa, o zaman a 'ya f 'nin bir kutup noktası adı verilir.",
+    "Yukarıdaki şartı sağlayan en küçük n sayısına ise kutbun mertebesi denilir.",
+    "Mertebesi 1 olan bir kutba basit kutup denirken, mertebesi 0 olan bir kutba ise kaldırılabilir tekillik adı verilir.",
+    "Yukarıdaki çeşitli denk tariflerden ise şunlar çıkartılabilir: Eğer n, a noktasındaki kutbun mertebesiyse, o zaman muhakkak yukarıdaki ifadede yer alan g fonksiyonu için g(a) ≠ 0 'dır.",
+    "Böylece, a noktasının etrafındaki açık bir komşulukta holomorf olan ve a 'da n inci mertebeden sıfır olan bir h fonksiyonu için f(z) = \\frac{1}{h(z)} diyebiliriz.",
+    "Yani, matematik kesinlik bir kenera bırakılıp tarif edilecek olursa, kutuplar holomorf fonksiyonların sıfırlarının terslerinde (kesir olarak) olur.",
+    "Bu sonlu ana kısmı olan bir Laurent serisidir.",
+    "U üzerindeki ∑ k ≥ 0 a k (z - a) k holomorf fonksiyonuna f 'nin düzenli kısmı denir.",
+    "Böylece, a noktasının f 'nin n mertebeli bir kutup noktası olması ancak ve ancak f 'nin a noktası etrafındaki Laurent serisi açılımındaki derecesi -n 'den küçük olan terimler yoksa ve -n dereceli terim sıfırdan farklıysa mümkündür.",
+    "Eğer f 'nin birinci türevinin a noktasında basit bir kutbu varsa, o zaman a 'ya f 'nin dallanma noktası adı verilir. (Tersi durum doğru olmak zorunda değildir).",
+    "Kutup veya dallanma noktası olmayan kaldırılamaz bir tekilliğe esaslı tekillik adı verilir.",
+    "Bazı izole edilmiş noktalar dışında holomorf olan ve tekillikleri sadece kutuplar olan karmaşık bir fonksiyona meromorf fonksiyon adı verilir.",
+    "MathWorld'deki ilgili bilgi Sıfırlar ve Kutuplar Modülü, John H."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Kutup_%28karma%C5%9F%C4%B1k_analiz%29?oldid=35384288",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T21:16:02Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Kutup (karmaşık analiz)](https://tr.wikipedia.org/wiki/Kutup_%28karma%C5%9F%C4%B1k_analiz%29?oldid=35384288) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Kutup (karmaşık analiz)",
+    "oldid": 35384288,
+    "revision_timestamp": "2025-05-22T15:45:02Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Kutup_%28karma%C5%9F%C4%B1k_analiz%29?oldid=35384288",
+    "redirected_from": "Kutup (karmaşık analiz)",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Kutup (karmaşık analiz)",
+        "oldid": 35384288,
+        "permalink": "https://tr.wikipedia.org/wiki/Kutup_%28karma%C5%9F%C4%B1k_analiz%29?oldid=35384288"
+      }
+    ],
+    "record_id": "kutup-karmasik-analiz"
+  }
+}

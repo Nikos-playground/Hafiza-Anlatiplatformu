@@ -1,0 +1,50 @@
+{
+  "record_id": "tekkekoy-magaralari-arkeoloji-vadisi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "tekkekoy-magaralari-arkeoloji-vadisi-muze-evi",
+      "title": "Tekkeköy Mağaraları Arkeoloji Vadisi Müze Evi",
+      "score": 0.99,
+      "reason": "Ortak kavram: edilmesiyle"
+    },
+    {
+      "id": "bafra-arkeoloji-ve-etnografya-muzesi",
+      "title": "Bafra Arkeoloji ve Etnografya Müzesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: edilmesiyle"
+    },
+    {
+      "id": "pamukkale-arkeoloji-muzesi",
+      "title": "Pamukkale Arkeoloji Müzesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: arkeolojik"
+    },
+    {
+      "id": "odtu-arkeoloji-muzesi",
+      "title": "ODTÜ Arkeoloji Müzesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: edilen"
+    },
+    {
+      "id": "gobeklitepe-mo9600",
+      "title": "Göbeklitepe: bilinen en eski tapınak (MÖ 9600)",
+      "score": 0.99,
+      "reason": "Ortak kavram: bilinen"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "ahmet-arif-edebiyat-muzesi",
+      "title": "Ahmet Arif Edebiyat Müzesi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kudus",
+      "title": "Kudüs",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

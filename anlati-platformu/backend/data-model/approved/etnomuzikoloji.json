@@ -1,0 +1,52 @@
+{
+  "id": "etnomuzikoloji",
+  "type": "E5_Event",
+  "title": "Etnomüzikoloji",
+  "time_span": {
+    "begin": "1891",
+    "end": "1960"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "antropoloji",
+  "core_sentence": "Etnomüzikoloji, müzik biliminde tarihsel müzikolojinin komşu disiplinidir ve aynı zamanda etnolojinin (eskiden Halk Bilimi) bir dalıdır.",
+  "detail_sentences": [
+    "Etnomüzikoloji, müzik biliminde tarihsel müzikolojinin komşu disiplinidir ve aynı zamanda etnolojinin (eskiden Halk Bilimi) bir dalıdır.",
+    "Tüm dünyada müziğin ve dansın ses, kültür ve sosyal bağlamlarını araştırır.",
+    "Müzik etnolojisi, Kültürel müzikoloji veya karşılaştırmalı müzik bilimi de dendiği gibi \"Sosyolojik ve antropolojik yaklaşımla müzik\" olarak da tanımlanmaktadır.",
+    "İngilizcesi olan Ethnomusicology terimi Hollandalı müzik etnoloğu Jaap Kunst (1891-1960) tarafından 1950 yılında tanıtılmış ve programlı olarak yayılmıştır.",
+    "Kunst'un amacı o zamana kadar comperative musicology (karşılaştırmalı müzikoloji) olarak tanımlanan müzikal yapı ve stillerin karşılıklı ve karşılaştırmalı analiz çalışmalarında ana vurgunun araştırma alanına ilişkin kültürel bağlamlara kaydırılmasıdır.",
+    "Etnomüzikologlar arasında müzikbilimcisi (müzikolog) müziğin kendisi üzerine çalışırken, etnomüzikolog ise tıpkı kültürel müzikolojide olduğu gibi müziği daha geniş kültürel çerçevesde inceler görüşü yaygındır.",
+    "Etnomüzikologların, sadece derlemeci olduğuna dair yaygın ancak \"yanlış\" söylentiler vardır.",
+    "Günümüzde etnomüzikologlar her ne kadar popüler kültür alanındaki ürünlere yönelmiş olsalar da, kimileri yeni notasyon teknikleri ve açıklamalı çaışmalar içerisinde yer almaktadırlar.",
+    "Etnomüzikoloji disiplinler arası önemli bir yerde bulunmakta ve antropoloji, tarih, sosyoloji, etimoloji, semiotik, matematik ve birçok başka bilim dalından yararlanmaktadır.",
+    "Bunun en büyük nedeni ise çalışılmakta olunan alan üzerinde hakimiyetin büyük ölçüde kurulabilinmesini sağlamaktır.",
+    "Etnomüzikologlar ilk zamanlarında kayıtlarını işitsel olarak alıyor olsalar da günümüzde teknolojinin de gelişmesiyle görsel ve işitsel kayıtları çok daha çağdaş bir biçimde kendi lehlerine çevirmektedirler.",
+    "Constantin Brăiloiu Batuhan Aydın Melih Duygulu"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Etnom%C3%BCzikoloji?oldid=32528701",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:13:32Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Etnomüzikoloji](https://tr.wikipedia.org/wiki/Etnom%C3%BCzikoloji?oldid=32528701) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Etnomüzikoloji",
+    "oldid": 32528701,
+    "revision_timestamp": "2024-04-19T18:18:49Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Etnom%C3%BCzikoloji?oldid=32528701",
+    "redirected_from": "Etnomüzikoloji",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Etnomüzikoloji",
+        "oldid": 32528701,
+        "permalink": "https://tr.wikipedia.org/wiki/Etnom%C3%BCzikoloji?oldid=32528701"
+      }
+    ],
+    "record_id": "etnomuzikoloji"
+  }
+}

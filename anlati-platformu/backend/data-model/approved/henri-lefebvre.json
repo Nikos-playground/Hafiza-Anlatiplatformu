@@ -1,0 +1,52 @@
+{
+  "id": "henri-lefebvre",
+  "type": "E5_Event",
+  "title": "Henri Lefebvre",
+  "time_span": {
+    "begin": "1901",
+    "end": "1991"
+  },
+  "actors": [],
+  "place": "Fransa",
+  "discipline": "felsefe",
+  "core_sentence": "Henri Lefebvre (16 Haziran 1901 – 29 Haziran 1991), Fransız sosyolog, entelektüel ve felsefecidir.",
+  "detail_sentences": [
+    "Henri Lefebvre (16 Haziran 1901 – 29 Haziran 1991), Fransız sosyolog, entelektüel ve felsefecidir.",
+    "Daha çok Neo-Marksist olarak bilinir.",
+    "Lefebvre, Hagetmau, Landes, Fransa'da doğdu.",
+    "Paris Üniversitesi (Sorbonne)'nde felsefe okudu ve 1920 yılında mezun oldu.",
+    "1924 yılında beraber çalıştığı Paul Nizan, Norbert Guterman, Georges Friedmann, Georges Politzer ve Pierre Morhange ile \"Philosophies\" adlı felsefe grubunda bir \"felsefi devrim\" arayışındaydı.",
+    "Bu çaba, Fransız Komünist Partisi (FKP)'ne doğru kaymadan önce, Gerçeküstücüler ve diğer gruplarla temasa geçmelerini sağladı.",
+    "1930 - 1940 yılları arasında Lefebvre, felsefe profesörü olarak çalıştı ve 1940'ta Fransız Direnişine katıldı.",
+    "1944 - 1949 yıllarında Radiodiffusion Française'de yönetici oldu ve Toulouse'da Fransızca radyo yayıncılığı yaptı.",
+    "Gündelik hayat eleştirileri ilk olarak 1947 yılında basıldığında, COBRA ve Durumcular arasında entelektüel bir etki oluşturdu.",
+    "Daha sonraki yıllarda Arguments ve New Left dergisinde yayın kuruluna katıldı.",
+    "1965 yılında Nanterre'deki üniversiteye geçmeden önce, 1961 yılında başladığı Strasbourg Üniversitesi'nde sosyoloji dersleri verdi.",
+    "Fransızca, İngilizce ve Almanca yazdı."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Henri_Lefebvre?oldid=38595954",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:18:34Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Henri Lefebvre](https://tr.wikipedia.org/wiki/Henri_Lefebvre?oldid=38595954) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Henri Lefebvre",
+    "oldid": 38595954,
+    "revision_timestamp": "2026-11-14T14:17:28Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Henri_Lefebvre?oldid=38595954",
+    "redirected_from": "Henri Lefebvre",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Henri Lefebvre",
+        "oldid": 38595954,
+        "permalink": "https://tr.wikipedia.org/wiki/Henri_Lefebvre?oldid=38595954"
+      }
+    ],
+    "record_id": "henri-lefebvre"
+  }
+}

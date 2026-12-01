@@ -1,0 +1,57 @@
+{
+  "id": "gunluk-yasam",
+  "type": "E5_Event",
+  "title": "Günlük yaşam",
+  "time_span": {
+    "begin": "1970",
+    "end": "1970"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "felsefe",
+  "core_sentence": "Günlük yaşam, gündelik yaşam ya da gündelik hayat, zamanın geniş ve olağan akışında her gün tekrarlanan ve her gün gerçekleşen rutinlerdir.",
+  "detail_sentences": [
+    "Günlük yaşam, gündelik yaşam ya da gündelik hayat, zamanın geniş ve olağan akışında her gün tekrarlanan ve her gün gerçekleşen rutinlerdir.",
+    "Kavram kendi içinde bir sıradanlığı ifade etmektedir.",
+    "Genel olarak düşünme, yeme, içme, uyuma, uyanma, temizlik, çalışma, ev hayatı vb. gibi tekrarlanan faaliyetlere karşılık gelir.",
+    "Bu rutinler coğrafya, siyaset, kültür ve ekonomik gelişmişliğe göre değişiklik göstermektedir.",
+    "Günlük yaşam ilk zamanlardan beri değerler ve gizemlerde var olan bir kavramdı.",
+    "Özellikle üretim biçimini değiştiren Neolitik devrim, Tarım devrimi, yerleşik hayat ve Sanayi Devrimi gibi etkenler günlük yaşam üzerinde en ciddi değişimleri yarattı.",
+    "Yüzyılda devam eden teknolojik gelişmeler de insanların günlük yaşam standart, tercih ve zorunlulukları üzerinde ciddi bir etki yarattı.",
+    "Günlük yaşam edebi eserlerdeki temalardan biridir.",
+    "James Joyce'nin Ulyssesi günlük yaşamın roman sanatına yansımasında başat örneklerden biridir.",
+    "Tarihin bir bilim olarak görünürlük kazandığı Leopold von Ranke devrinde ağırlıkla büyük anlatılara yer veriliyordu.",
+    "Bu noktada büyük anlatılardan detaylara iniş ağırlıkla II.",
+    "Genel ve resmi tarih yazımına alternatif olarak mikro tarih ve bunu izdüşümleri olan sözlü tarih, yerel tarih gibi alanlar ortaya çıktı.",
+    "Annales Ekolü'yle günlük yaşam tarihin bir parçası haline geldi ve sıradan insanlar tarihin bir araştırma konusu oldu.",
+    "Düşünce tarihi üzerine çalışan Lucien Febvre gündelik yaşam üzerine de ağırlıkla durdu ve eleştirel değerlendirmelerde bulundu.",
+    "Sosyoloji de ise günlük yaşam 1970'lerden sonra kendisine bir alan bulabildi.",
+    "Sanatta günlük yaşamda karşılaşılan sahneler sanatçılar için önemli bir temadır.",
+    "Janr resimlerde öne çıkan isimler Caravaggio, köylüleri konu edinen Pieter Brueghel, Diego Velázquez, Frans Hals, Rembrandt, Le Nain, Henri Fantin-Latour, Antoine Watteau, Jean-Baptiste-Siméon Chardin ve Francisco Goya ilk örneklerken bu türde en öne çıkan isim Honoré Daumier idi."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/G%C3%BCnl%C3%BCk_ya%C5%9Fam?oldid=35275107",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:09:45Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Günlük yaşam](https://tr.wikipedia.org/wiki/G%C3%BCnl%C3%BCk_ya%C5%9Fam?oldid=35275107) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Günlük yaşam",
+    "oldid": 35275107,
+    "revision_timestamp": "2025-04-28T04:37:11Z",
+    "permalink": "https://tr.wikipedia.org/wiki/G%C3%BCnl%C3%BCk_ya%C5%9Fam?oldid=35275107",
+    "redirected_from": "Günlük yaşam",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Günlük yaşam",
+        "oldid": 35275107,
+        "permalink": "https://tr.wikipedia.org/wiki/G%C3%BCnl%C3%BCk_ya%C5%9Fam?oldid=35275107"
+      }
+    ],
+    "record_id": "gunluk-yasam"
+  }
+}

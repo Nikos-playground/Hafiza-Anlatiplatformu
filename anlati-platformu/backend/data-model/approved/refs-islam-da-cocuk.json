@@ -1,0 +1,50 @@
+{
+  "record_id": "islam-da-cocuk",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "musluman",
+      "title": "Müslüman",
+      "score": 0.99,
+      "reason": "Ortak kavram: slam"
+    },
+    {
+      "id": "ali",
+      "title": "Ali",
+      "score": 0.99,
+      "reason": "Ortak kavram: slam"
+    },
+    {
+      "id": "hilafet-2",
+      "title": "Hilâfet",
+      "score": 0.99,
+      "reason": "Ortak kavram: slam"
+    },
+    {
+      "id": "seriat",
+      "title": "Şeriat",
+      "score": 0.99,
+      "reason": "Ortak kavram: karşı"
+    },
+    {
+      "id": "cuma-namazi",
+      "title": "Cuma namazı",
+      "score": 0.99,
+      "reason": "Ortak kavram: slam"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "italya-da-1968-hareketi",
+      "title": "İtalya'da 1968 hareketi",
+      "score": 0.93,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ibn-sinacilik",
+      "title": "İbn Sinacılık",
+      "score": 0.91,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

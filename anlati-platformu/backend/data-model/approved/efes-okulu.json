@@ -1,0 +1,53 @@
+{
+  "id": "efes-okulu",
+  "type": "E5_Event",
+  "title": "Efes Okulu",
+  "time_span": {
+    "begin": "MÖ 500",
+    "end": "MÖ 500"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "felsefe",
+  "core_sentence": "Efes Okulu, MÖ 500 yıllarında zengin bir kıyı kenti olan Efes'te kurulmuş Milet Okulu'ndan sonraki felsefe okuludur.",
+  "detail_sentences": [
+    "Efes Okulu, MÖ 500 yıllarında zengin bir kıyı kenti olan Efes'te kurulmuş Milet Okulu'ndan sonraki felsefe okuludur.",
+    "Bu okulun başlıca ismi Herakleitos'tur.",
+    "Herakleitos de Milet okulu filozofları gibi arkhe sorunuyla ilgilenmiş ve onlar gibi madde temelli açıklamalara yönelmiştir.",
+    "Maddenin varoluşu ve yok oluşu konularında onlarla paralel düşüncelere sahiptir, ancak Herakleitos için arkhe ateş'tir.",
+    "Evren ateşten meydana gelmiştir ve tekrar ateşe dönüşecektir, ona göre bu varoluş ve yok oluş periyodik bir süreçtir.",
+    "Arkhe elementinin (ateş) hareketi, sürecin nihai sonucu uyum olsa da ahenksiz ve uyumsuzdur.",
+    "Herakleitos bir başka konuda ise değişimin ve hareketin sürekli olduğu, hiçbir şeyin sabit kalamayacağı düşüncesidir.",
+    "Her şey ateş gibi sürekli bir değişim hâlindedir.",
+    "Değişimi sağlayan ise her şeyin karşıtıyla birlikte var olmasıdır.",
+    "Böylece Efes Okulu ile birlikte felsefeye değişim ve çatışma kavramları da girmiş olmaktadır ki diyalektiği sürekli bir değişim ve çelişki olarak anlayanlar için Herakleitos bir anlamda diyalektiğin babası sayılmaktadır.",
+    "Hiçbir zaman resmî bir \"Efes Okulu\" olmamasına rağmen, Diogenes Laertios (ix.",
+    "6) Herakleitos felsefesinin, kendilerine \"Herakleitosçular\" diyen takipçileri olduğundan bahseder.",
+    "Platon, Kratylos'u Herakleitos'un bir öğrencisi olarak aynı adı taşıyan diyaloğunda tasvir eder."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Efes_Okulu?oldid=35132365",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:22:06Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Efes Okulu](https://tr.wikipedia.org/wiki/Efes_Okulu?oldid=35132365) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Efes Okulu",
+    "oldid": 35132365,
+    "revision_timestamp": "2025-03-21T10:23:10Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Efes_Okulu?oldid=35132365",
+    "redirected_from": "Efes Okulu",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Efes Okulu",
+        "oldid": 35132365,
+        "permalink": "https://tr.wikipedia.org/wiki/Efes_Okulu?oldid=35132365"
+      }
+    ],
+    "record_id": "efes-okulu"
+  }
+}

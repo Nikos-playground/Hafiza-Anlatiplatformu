@@ -1,0 +1,50 @@
+{
+  "record_id": "dinozor",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "adli-antropoloji",
+      "title": "Adli antropoloji",
+      "score": 0.99,
+      "reason": "Ortak kavram: üzerinde"
+    },
+    {
+      "id": "akilli-tasarim",
+      "title": "Akıllı tasarım",
+      "score": 0.99,
+      "reason": "Ortak kavram: yaşamış"
+    },
+    {
+      "id": "ms-79-vezuv-yanardagi-patlamasi",
+      "title": "MS 79 Vezüv Yanardağı patlaması",
+      "score": 0.99,
+      "reason": "Ortak kavram: yaklaşık"
+    },
+    {
+      "id": "troya",
+      "title": "Troya",
+      "score": 0.99,
+      "reason": "Ortak kavram: zaman"
+    },
+    {
+      "id": "pompeii-ms79",
+      "title": "Pompeii'nin yok oluşu",
+      "score": 0.99,
+      "reason": "Ortak kavram: yaklaşık"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "perennial-felsefe",
+      "title": "Perennial felsefe",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "budizm",
+      "title": "Budizm",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

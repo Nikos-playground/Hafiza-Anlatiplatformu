@@ -1,0 +1,31 @@
+{
+  "record_id": "judeo-paganizm",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "farabi",
+      "title": "Fârâbî",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "islam-kulturu",
+      "title": "İslam kültürü",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kahire",
+      "title": "Kahire",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "omer",
+      "title": "Ömer",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

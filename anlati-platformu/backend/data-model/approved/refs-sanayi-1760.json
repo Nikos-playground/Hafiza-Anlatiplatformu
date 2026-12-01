@@ -1,0 +1,28 @@
+{
+  "record_id": "sanayi-1760",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "fransiz-1789",
+      "type": "E5_Event",
+      "title": "Fransız Devrimi",
+      "score": 0.6,
+      "reason": "Devrim ve sanayi"
+    },
+    {
+      "id": "bagimsizlik-1776",
+      "type": "E5_Event",
+      "title": "Amerikan Bağımsızlık Bildirgesi",
+      "score": 0.6,
+      "reason": "Sanayi ve bağımsızlık"
+    },
+    {
+      "id": "bilim-climate-2023",
+      "type": "E5_Event",
+      "title": "İklim Krizi: Küresel Isınma",
+      "score": 0.6,
+      "reason": "İklim ve sanayi"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

@@ -1,0 +1,43 @@
+{
+  "record_id": "letonya-daki-yahudilerin-tarihi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "el-salvador-tarihi",
+      "title": "El Salvador tarihi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "genel-kriz",
+      "title": "Genel Kriz",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "jamestown-virginia",
+      "title": "Jamestown, Virginia",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "megrelya-prensligi",
+      "title": "Megrelya Prensliği",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "sigiliografya",
+      "title": "Sigiliografya",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "tarih-oncesi-gurcistan",
+      "title": "Tarih öncesi Gürcistan",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

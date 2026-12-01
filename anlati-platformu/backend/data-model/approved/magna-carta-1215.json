@@ -1,0 +1,77 @@
+{
+  "id": "magna-carta-1215",
+  "type": "E5_Event",
+  "title": "Magna Carta: kralın yetkisinin sınırlandırılması",
+  "time_span": {
+    "begin": "1215",
+    "end": "1215"
+  },
+  "actors": [
+    "Kral John",
+    "Baronlar"
+  ],
+  "place": "Runnymede (İngiltere)",
+  "discipline": "sosyoloji",
+  "core_sentence": "Magna Carta, kralın yetkisini hukukla sınırlama girişimidir.",
+  "detail_sentences": [
+    "Magna Carta (Latince: \"Büyük Sözleşme\") veya Magna Carta Libertatum (Latince: \"Büyük Özgürlükler Sözleşmesi\"), 1215 yılında imzalanmış bir İngiliz belgesidir.",
+    "Bu belge ile İngiltere kralının; yetkilerinin birkaçından feragat etmesi, yasalara uygun davranması ve hukukun arzu ve isteklerinden daha üstün olduğunu kabul etmesi zorunlu kılınarak İngiltere tarihinde kralın yetkileri ilk kez kısıtlanmış ve derebeylere bazı haklar tanımıştır.",
+    "Magna Carta, günümüzdeki anayasal düzene ulaşana kadar yaşanılan tarihsel sürecin en önemli basamaklarından birisidir.",
+    "Belgenin hazırlanmasında rol alan olaylar Normanların İngiltere'yi ele geçirmelerine kadar dayanır.",
+    "Belgenin hazırlanmasına yol açan olaylar",
+    "İngiliz krallarının amacı, fetihten sonra iktidarı ele geçirerek derebeylerini saf dışı bırakmaktır.",
+    "Bu alanda yapılan tüm faaliyetler ülkedeki baronları rahatsız etmeye başlamıştı.",
+    "Gitgide artan bu rahatsızlıklar ileride isyanlara sebep oldu.",
+    "150 yıldır süren kral ve baronlar arası çekişme, Kral John'un girişimleri ile iyice idare edilemez bir hal aldı.",
+    "Bunun üzerine kral, bütün gücünü derebeylerine karşı kullandı.",
+    "İleriki zamanlarda Kral John'un Fransızlarla yaptığı savaşta (1214) yenilmesini bir fırsat olarak gören baronlar ülkedeki imtiyazlarını, topraklarını, kalelerini ve buna benzer diğer haklarını geri almak için harekete geçtiler.",
+    "Baronlar bir araya toplanarak isteklerini bir beyan halinde krala sunmaya karar verdiler.",
+    "Bu davranış derebeyleri sinirlendirdi.",
+    "Kralın isteklerini reddetmesi durumunda savaşacaklarına dair kendi aralarında sözleştiler.",
+    "Bu karardan sonra baronlar 1215'te kral ile görüştüler.",
+    "Görüşmenin sonunda isteklerini ileriki zamanlarda cevaplandıracağını söyleyen kral sözünde durmadı.",
+    "İngiltere'nin mühim yer ve şehirlerini ele geçiren baronlar kralı anlaşmaya mecbur ettiler.",
+    "1215'in Haziran ayında imzalanan Magna Carta ile kral hakimiyetinin \"baron\" adı verilen toprak sahipleri adına kısıtlanmasını kabul etti.",
+    "Bu sayede kralın kayıtsız sultası kalkmış, kral ve derebeylerin karşılıklı vazifeleri belirlenmişti.",
+    "Fermanın ilan edilmesi ile derebeyler büyük imtiyazlar elde etti ve derebeylik mefhumu sağlam bir zemine oturtuldu.",
+    "Halk ise yine serf olarak kalmış, derebeylerin toprakla birlikte alıp sattığı konumdan kurtulamamıştı.",
+    "Vatandaşların özgürlüklerini belirlemekten çok, toplumdaki egemen güçler arasında bir denge kuran Magna Carta, kralın sonsuz olan yetkilerini derebeyler ve din adamları adına sınırlamıştır.",
+    "O tarihlerde mutlak bir güç olan kralın yetkisi tanrı tarafından doğrudan ona verilmiş bir görev olduğu inancı yaygındı.",
+    "Magna Carta ile bu görüş yıkılmış, kralın yanında lordlardan oluşan bir parlamento kral ile birlikte hüküm vermeye başlamıştır.",
+    "Bu süreç kilisenin de gücünün azalmasına yol açmıştır.",
+    "Kral John (İngilizce: The Life and Death of King John) ünlü İngiliz oyun yazarı ve ozanı William Shakespeare tarafından yazılmış olan 5 perdelik bir oyundur.",
+    "Bu oyunun janrı tarih oyunu olarak verilmektedir; çünkü İngiliz Kralı II.",
+    "Henry ve kraliçe Akitanya Düşesi Eleanor'un oğlu ve İngiliz Kralı III.",
+    "Henry'nin babası olan 1199 – 1216 döneminde İngiliz Kralı olan Kral John'un hayat hikâyesini dramatik bir şekilde temsil etmektedir.",
+    "Bu oyun 1590'li yılların ortalarında yazılıp temsil edilmiş olduğu sanılmaktadır; fakat ilk basılı şekli 1623 tarihli birinci folyo edisyonunda bulunmaktadır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Magna_Carta?oldid=37284279",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-23T14:43:46Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Magna Carta](https://tr.wikipedia.org/wiki/Magna_Carta?oldid=37284279) ve [Vikipedi - Kral John](https://tr.wikipedia.org/wiki/Kral_John?oldid=36768414) sayfalarından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Magna Carta",
+    "oldid": 37284279,
+    "revision_timestamp": "2026-11-23T14:43:46Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Magna_Carta?oldid=37284279",
+    "redirected_from": "Magna Carta",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Magna Carta",
+        "oldid": 37284279,
+        "permalink": "https://tr.wikipedia.org/wiki/Magna_Carta?oldid=37284279"
+      },
+      {
+        "article": "Kral John",
+        "oldid": 36768414,
+        "permalink": "https://tr.wikipedia.org/wiki/Kral_John?oldid=36768414"
+      }
+    ]
+  }
+}

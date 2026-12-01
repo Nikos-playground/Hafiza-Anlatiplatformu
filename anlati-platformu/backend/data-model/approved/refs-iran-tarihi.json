@@ -1,0 +1,50 @@
+{
+  "record_id": "iran-tarihi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "islam-tarihi",
+      "title": "İslam tarihi",
+      "score": 0.99,
+      "reason": "Ortak kavram: slam"
+    },
+    {
+      "id": "kazan-tataristan",
+      "title": "Kazan, Tataristan",
+      "score": 0.99,
+      "reason": "Ortak kavram: yılları"
+    },
+    {
+      "id": "insanlik-tarihi",
+      "title": "İnsanlık tarihi",
+      "score": 0.99,
+      "reason": "Ortak kavram: tarihi"
+    },
+    {
+      "id": "emeviler-2",
+      "title": "Emevîler",
+      "score": 0.99,
+      "reason": "Ortak kavram: slam"
+    },
+    {
+      "id": "napolyon-1804",
+      "title": "Napolyon'un imparatorluğu",
+      "score": 0.99,
+      "reason": "Ortak kavram: biri"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "timur-imparatorlugu",
+      "title": "Timur İmparatorluğu",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "semerkant",
+      "title": "Semerkant",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

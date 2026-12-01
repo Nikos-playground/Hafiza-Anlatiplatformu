@@ -1,0 +1,49 @@
+{
+  "record_id": "turkiye-de-elektrigin-tarihi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "bahriye-ucok",
+      "title": "Bahriye Üçok",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ermeni-kirimi-nin-tarihyazimi",
+      "title": "Ermeni Kırımı'nın tarihyazımı",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "hikmet-kivilcimli",
+      "title": "Hikmet Kıvılcımlı",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ilber-ortayli",
+      "title": "İlber Ortaylı",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "istanbul-universitesi-tarih-bolumu",
+      "title": "İstanbul Üniversitesi Tarih Bölümü",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kurtulus-savasi-muzesi",
+      "title": "Kurtuluş Savaşı Müzesi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kuzey-kibris-turk-cumhuriyeti",
+      "title": "Kuzey Kıbrıs Türk Cumhuriyeti",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

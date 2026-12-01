@@ -1,0 +1,25 @@
+{
+  "record_id": "cahit-bagci",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "anthony-giddens",
+      "title": "Anthony Giddens",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "demiryolu-tutkunu",
+      "title": "Demiryolu tutkunu",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "uluslararasi-sosyal-arastirma-programi",
+      "title": "Uluslararası Sosyal Araştırma Programı",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

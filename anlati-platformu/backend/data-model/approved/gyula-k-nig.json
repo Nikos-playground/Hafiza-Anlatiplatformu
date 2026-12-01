@@ -1,0 +1,69 @@
+{
+  "id": "gyula-k-nig",
+  "type": "E5_Event",
+  "title": "Gyula Kőnig",
+  "time_span": {
+    "begin": "1849",
+    "end": "1913"
+  },
+  "actors": [],
+  "place": "Dünya",
+  "discipline": "mantik",
+  "core_sentence": "Gyula Kőnig (16 Aralık 1849 (Győr) - 8 Nisan 1913 (Budapeşte)) Macar matematikçi. Almanca yazdığı matematik yayınlarını Julius König adıyla yayınladı.",
+  "detail_sentences": [
+    "Gyula Kőnig (16 Aralık 1849 (Győr) - 8 Nisan 1913 (Budapeşte)) Macar matematikçi. Almanca yazdığı matematik yayınlarını Julius König adıyla yayınladı.",
+    "1904'te Heidelberg'deki Üçüncü Uluslararası Matematikçiler Kongresi'nde Kőnig, Cantor'un süreklilik hipotezini çürütmek için bir konuşma yaptı.",
+    "Kőnig hayatının son bölümünü, ölümünden bir yıl sonra 1914'te yayınlanan küme teorisi, mantık ve aritmetik konusundaki kendi yaklaşımı üzerinde çalışarak geçirdi.",
+    "Herkesin Kőnig'in katkısını duyabilmesi için diğer tüm bölüm toplantıları iptal edildi.",
+    "Kőnig, Hilbert'in öğrencisi Felix Bernstein'ın tezinde kanıtlanmış bir teoremi uyguladı; ancak, bu teorem, Bernstein'ın iddia ettiği kadar genel geçerli değildi.",
+    "Bununla birlikte, Kőnig küme teorisinin bazı kısımlarını çürütme çabalarını sürdürdü.",
+    "Kőnig'in çıkardığı sonuç katı değildir ve argümanı, süreyin iyi-sıralı olabileceği olasılığını dışlamaz; aksine, \"sürey bir L dilindeki bir tanımla iyi-sıralı olabilir\" ve \"L dilinde tanımlanabilir olma özelliği, L dilinde tanımlanabilirdir\" bağlacını elemektedir.",
+    "Hem edebiyatta hem de matematikte ve doğa bilimlerinde oldukça yetenekli olan Julius König, ilk önce Viyana'da ve 1868'den itibaren de Heidelberg'de tıp okudu. Hermann von Helmholtz ile sinirlerin elektriksel uyarımı üzerine çalıştıktan sonra, 1870 yılında, Heidelberg'de, Leo Königsberger'in danışmanlığında Zur Theorie der Modulargleichungen der elliptischen Functionen başlıklı ve sadece 24 sayfadan oluşan teziyle doktorasını aldı.",
+    "1874 yılında oradaki Teknik Üniversite'ye profesör olarak atandı ve hayatı boyunca burada çalıştı.",
+    "Kőnig, Cantor'un gözünden kaçan ondalık sayılar içeren basit bir yöntem buldu.",
+    "1905'te tüm kümelerin iyi sıralı olamayacağını kanıtladığını iddia eden bir makale yayınladı.",
+    "1905'te emekli oldu ama ilgi alanları üzerine ders vermeye devam etti.",
+    "1905'te, Bernstein'ın kendi teoremini düzelten kısa notları bulundu.",
+    "Zur Theorie der Modulargleichungen der elliptischen Functionen, Doktora tezi, Heidelberg 1870.",
+    "Gesellschaft der Wissenschaften und der Georg-August-Universität zu Göttingen, No. 9 (1872) 157-164.",
+    "Über die Grundlagen der Mengenlehre und das Kontinuumproblem, Mathematische Annalen 61 (1905) 156-160.",
+    "Über die Grundlagen der Mengenlehre und das Kontinuumproblem (Zweite Mitteilung), Mathematische Annalen 63 (1907) 217-221.",
+    "König, Berlin'de Leopold Kronecker ve Karl Weierstrass ile matematik çalışmalarını derinleştirdi ve ardından öğretim görevlisi olarak Budapeşte'ye gitti.",
+    "Polinom idealleri, diskriminantlar ve eleme teorisi üzerine yaptığı çalışmaları Leopold Kronecker ve David Hilbert arasında ve hatta Emmy Noether arasında bir bağlantı olarak görülebilir.",
+    "König, en başta König teoremi de dahil olmak üzere Cantor'un kümeler teorisine yaptığı katkılara itirazları ile hatırlanmaktadır.",
+    "Georg Cantor'un en büyük başarılarından biri, sürekli kesirler yoluyla bir karenin noktaları ile kenarlarından birinin noktaları arasında birebir bir ilişki kurmasıydı.",
+    "Cantor'un toplu eserlerinin daha sonraki editörü olan Ernst Zermelo, hatayı ertesi gün buldu.",
+    "Cantor'un aksine, şu anda matematikçilerin çoğunluğu tanımlanamayan sayıları saçmalık olarak görmüyor.",
+    "Einleitung in die allgemeine Theorie der Algebraischen Groessen, Leipzig 1903.",
+    "Zum Kontinuum-Problem , Mathematische Annalen 60 (1905) 177-180.",
+    "Neue Grundlagen der Logik, Arithmetik und Mengenlehre, Leipzig 1914.",
+    "Ayrıca, üç dönem boyunca dekan ve rektör olarak görev yaptı.",
+    "Duyuru sansasyon yarattı ve basında geniş yer buldu.",
+    "Ueber eine reale Abbildung der s.g. Nicht-Euclidischen Geometrie, Nachrichten von der Königl.",
+    "İkincisi ifade, artık genel olarak doğru kabul görmemektedir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Gyula_K%C5%91nig?oldid=34217594",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Gyula Kőnig](https://tr.wikipedia.org/wiki/Gyula_K%C5%91nig?oldid=34217594) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Gyula Kőnig",
+    "oldid": 34217594,
+    "revision_timestamp": "2024-11-15T05:42:51Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Gyula_K%C5%91nig?oldid=34217594",
+    "redirected_from": "Gyula Kőnig",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Gyula Kőnig",
+        "oldid": 34217594,
+        "permalink": "https://tr.wikipedia.org/wiki/Gyula_K%C5%91nig?oldid=34217594"
+      }
+    ]
+  }
+}

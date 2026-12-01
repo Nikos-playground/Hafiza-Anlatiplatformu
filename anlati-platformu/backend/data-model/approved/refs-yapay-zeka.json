@@ -1,0 +1,50 @@
+{
+  "record_id": "yapay-zeka",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "bilissel-bilim",
+      "title": "Bilişsel bilim",
+      "score": 0.99,
+      "reason": "Ortak kavram: deki"
+    },
+    {
+      "id": "bilim-uzay-1969",
+      "title": "Ay'a İniş: Apollo 11",
+      "score": 0.99,
+      "reason": "Ortak kavram: lerin"
+    },
+    {
+      "id": "e-e-evans-pritchard",
+      "title": "E. E. Evans-Pritchard",
+      "score": 0.99,
+      "reason": "Ortak kavram: birçok"
+    },
+    {
+      "id": "bilim-yapayzeka-2022",
+      "title": "Yapay Zekâ: ChatGPT ve LLM'ler",
+      "score": 0.99,
+      "reason": "Ortak kavram: alanına"
+    },
+    {
+      "id": "kongre",
+      "title": "Kongre",
+      "score": 0.99,
+      "reason": "Ortak kavram: olduğunu"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "oyun-teorisi",
+      "title": "Oyun teorisi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "sanayi-1760",
+      "title": "Sanayi Devrimi: makine çağı",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "id": "hippasus",
+  "type": "E5_Event",
+  "title": "Hippasus",
+  "time_span": {
+    "begin": "2000",
+    "end": "2000"
+  },
+  "actors": [],
+  "place": "Dünya",
+  "discipline": "felsefe",
+  "core_sentence": "Metapontumlu Hippasus veya Híppasos ( MÖ 530 - 450), Pisagorcu bir filozof ve matematikçi",
+  "detail_sentences": [
+    "Metapontumlu Hippasus veya Híppasos ( MÖ 530 - 450), Pisagorcu bir filozof ve matematikçi",
+    "Hippasus, Iamblichus'un \"tüm şehirlerin Pisagorcuları\" listesinde Sybaris kenti altında kaydedilmiştir.",
+    "Ayrıca Iamblichus Hippasus'un Acusmatici'ye karşıt olarak Mathematici olarak adlandırılan Pisagor mezhebinin kurucusu olduğunu belirtir; ancak başka yerlerde onu Mathematici'nin aksine Acusmatici'nin kurucusu yapar. Iamblichus, Hippasus'un ölümünü aşağıdaki gibi anlatmaktadır;",
+    "Bir ifadeye göre, Hippasus hiçbir yazı bırakmadı, bir başkasına göre, Pisagor'u itibarını zedelemek için yazılmış Mistik Söylem in yazarıydı.",
+    "İrrasyonel sayıların keşfinin Pisagorcular için şok edici olduğu söylenir ve Hippasus'un, görünüşe göre bunu ifşa ettiği için tanrılar tarafından bir ceza olarak denizde boğulmuş olduğu tahmin edilmektedir.",
+    "Bununla birlikte, bu hikâyeyi anlatan birkaç antik kaynak ya Hippasus'tan adıyla bahsetmez (örneğin Pappus) ya da alternatif olarak Hippasus'un kürenin içinde bir on iki yüzlüyü nasıl inşa edeceğini açıkladığı için boğulduğunu söyler. İrrasyonalitenin keşfi, herhangi bir eski yazar tarafından özellikle Hippasus'a atfedilmemiştir.",
+    "Başka bir açıklamada, on iki yüzlünün inşasına ihanet ettiği ve bu yapının kendisi için kredi aldığı için denizde boğulanın Hippasus olduğunu anlatır; ama başka bir hikâyede, bu aynı ceza, irrasyonel bilgisini ifşa eden Pisagorcuya atfedilir.",
+    "Bu hikâyeler genellikle irrasyonelliğin keşfini Hippasus'a atfetmek için bir araya getirilir, ancak yapıp yapmadığı belirsizdir.",
+    "yüzyılın başlarında bazı akademisyenler Hippasus'a \\sqrt{2} 'nin irrasyonelliğinin keşfini atfettiler. Platon, Theaetetus adlı eserinde, Cyreneli Theodorus'un (MÖ 400) \\sqrt{3} , \\sqrt{5} , vs. \\sqrt{17} 'ye kadar irrasyonelliğini nasıl kanıtladığını açıklar, bu da daha önceki bir matematikçinin \\sqrt{2} 'nin irrasyonelliğini zaten kanıtladığını ima eder.",
+    "Thomas Taylor'ın Pisagor'un Hayatı ( 1918 çevirisi) adlı eserinde Iamblichus (yaklaşık MS 245-325)'a göre;",
+    "Bazı yazarlar Hippasus'un keşfini bir gemideyken yaptığını ve bunun sonucunda Pisagorlu gemi arkadaşlarının onu denize attığını söylerlerken, bir yazar, \" \\sqrt{2} 'nin irrasyonel bir sayı olduğunu\" göstererek Pisagor'un \"ebedi utancına\" sebep olduğundan Hippasus'u boğarak ölüme mahkûm ettiğini bile söylemektedir.",
+    "yüzyılın sonlarında, Pisagor zamanından yaklaşık bir yüzyıl sonra yaşamış olabilir.",
+    "İtalya'daki Metapontum (Magna Graecia) genellikle doğum yeri olarak anılır, Iamblichus'a göre bazıları Metapontum'un doğum yeri olduğunu iddia ederken, bazıları da yakındaki Croton şehrini söylemektedir.",
+    "Platon'un Phaedoundaki marjinal bir bursiyer notu, onu müzik teorisinde erken bir deneyci olarak not eder ve 4:3, 3:2 ve 2:1 gibi temel müzik oranlarını keşfetmek için bronz disklerden yararlandığını iddia eder.",
+    "Hayatı veya inançları hakkında çok az şey bilinmektedir, ancak bazen irrasyonel sayıların varlığının keşfi ile anılır.",
+    "Pisagorcular, tüm sayıların tam sayıların oranı olarak ifade edilebileceğini telkin ettiler ve irrasyonel sayıların keşfinin onları şok ettiği söylenir.",
+    "Pappus sadece irrasyonel sayıların bilgisinin Pisagor Okulundan kaynaklandığını ve sırrı ilk ifşa eden üyenin boğularak telef olduğunu söylüyor.",
+    "Bir hikâyede bir Pisagorcunun irrasyonel olanın doğasını ifşa ettiği için nasıl kovulduğunu anlatır; ancak daha sonra kürenin içindeki düzgün on iki yüzlünün inşasını bildiği için denizde boğulan Pisagor efsanesini aktarır.",
+    "Iamblichus, denizde boğulmanın tanrıların dinsiz davranışları için verdiği bir ceza olduğunu açıkça belirtir.",
+    "Prensip olarak, hikâyeler birleştirilebilir, çünkü on iki yüzlüleri oluştururken irrasyonel sayıları keşfetmek mümkündür.",
+    "Sonsuz ters çıkarma ile irrasyonellik, düzgün beşgenin Altın Oranında kolayca görülebilir.",
+    "Aristoteles, \\sqrt{2} 'nin irrasyonelliğinin bir kanıtı yöntemine atıfta bulundu ve bu aynı çizgide tam bir antik ispat olan Öklid'in X.",
+    "Yöntem, bir karenin köşegeninin kenar ile orantılı olduğu varsayılırsa, o zaman aynı sayının hem tek hem de çift olması gerektiğini gösteren çelişkiye dayalı veya \"reduktio ad absurdum\" bir kanıttır.",
+    "Modern yazarların elinde, belirsiz antik raporların ve modern tahminlerin bu birleşimi bazen çok daha empatik ve renkli bir masala dönüşmüştür."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Hippasus?oldid=37206167",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Hippasus](https://tr.wikipedia.org/wiki/Hippasus?oldid=37206167) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Hippasus",
+    "oldid": 37206167,
+    "revision_timestamp": "2026-05-23T12:24:37Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Hippasus?oldid=37206167",
+    "redirected_from": "Hippasus",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Hippasus",
+        "oldid": 37206167,
+        "permalink": "https://tr.wikipedia.org/wiki/Hippasus?oldid=37206167"
+      }
+    ]
+  }
+}

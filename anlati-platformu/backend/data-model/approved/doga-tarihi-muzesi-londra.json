@@ -1,0 +1,53 @@
+{
+  "id": "doga-tarihi-muzesi-londra",
+  "type": "E5_Event",
+  "title": "Doğa Tarihi Müzesi (Londra)",
+  "time_span": {
+    "begin": "1963",
+    "end": "1992"
+  },
+  "actors": [],
+  "place": "Londra",
+  "discipline": "tarih",
+  "core_sentence": "Londra Doğal Tarih Müzesi, Londra'da bulunan bu müze doğal tarihinin çeşitli kesimlerinden gelen örneklerden geniş bir yelpazede sergiler.",
+  "detail_sentences": [
+    "Londra Doğal Tarih Müzesi, Londra'da bulunan bu müze doğal tarihinin çeşitli kesimlerinden gelen örneklerden geniş bir yelpazede sergiler.",
+    "Güney Kensington'da bulunan 3 büyük müzeden biridir.",
+    "Müzenin ana cephesi Cromwell Yolu'na bakar.",
+    "Botanik, entomoloji (böcek bilimi), mineraloji, paleontoloji (taşıl ya da fosil bilim) ve zooloji hakkında: yaklaşık 80 milyon ürün içeren yaşam ve yer bilimleri örneklerine ev sahipliği yapmaktadır.",
+    "Müze taksonomi'nin, tanımlanması ve korunması konusunda uzmanlaşmış dünyaca ünlü bir merkezdir.",
+    "Kurumun yaşı göz önüne alındığında pek çok koleksiyonun Charles Darwin numunelerini topladığı için hem tarihsel hem de bilimsel değere sahip.",
+    "Müze Diplodocus dinozorunun iskeletlerinin kemikleri ile süslü.",
+    "Doğal Tarih Müzesi Kütüphanesi çalışma ve bilimsel bölümlerin araştırma ile bağlantılı geniş kitap, dergi, el yazmaları ve sanat koleksiyonlarını içerir.",
+    "Kütüphaneye erişim için sadece randevu gereklidir.",
+    "Yaygın olarak Doğal Tarih Müzesi olarak anılmasına rağmen içindeki koleksiyonlardan kaynaklanarak 1963'ten 1992'ye kadar \"Doğa Tarihi\" olarak biliniyordu.",
+    "Birleşik Krallık tarafında finanse edilen diğer müzeler gibi bu müzede de giriş ücreti talep edilmez.",
+    "Müze Kültür, Medya ve Spor Bakanlığınca desteklenmeyen bir kamu kuruluşudur.",
+    "Müzede yaklaşık 850 personel çalışıyor."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Do%C4%9Fa_Tarihi_M%C3%BCzesi_%28Londra%29?oldid=34577414",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:13:02Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Doğa Tarihi Müzesi (Londra)](https://tr.wikipedia.org/wiki/Do%C4%9Fa_Tarihi_M%C3%BCzesi_%28Londra%29?oldid=34577414) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Doğa Tarihi Müzesi (Londra)",
+    "oldid": 34577414,
+    "revision_timestamp": "2025-01-02T20:26:42Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Do%C4%9Fa_Tarihi_M%C3%BCzesi_%28Londra%29?oldid=34577414",
+    "redirected_from": "Doğa Tarihi Müzesi (Londra)",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Doğa Tarihi Müzesi (Londra)",
+        "oldid": 34577414,
+        "permalink": "https://tr.wikipedia.org/wiki/Do%C4%9Fa_Tarihi_M%C3%BCzesi_%28Londra%29?oldid=34577414"
+      }
+    ],
+    "record_id": "doga-tarihi-muzesi-londra"
+  }
+}

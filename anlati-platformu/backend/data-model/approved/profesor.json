@@ -1,0 +1,65 @@
+{
+  "id": "profesor",
+  "type": "E5_Event",
+  "title": "Profesör",
+  "time_span": {
+    "begin": "1706",
+    "end": "2022"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "bilim",
+  "core_sentence": "Profesör (kısaca Prof.), en yüksek düzeydeki akademik rütbe ve akademik ünvana sahip kişilere verilen ünvandır.",
+  "detail_sentences": [
+    "Profesör (kısaca Prof.), en yüksek düzeydeki akademik rütbe ve akademik ünvana sahip kişilere verilen ünvandır.",
+    "Bilimler akademisi, üniversite, okul ve diğer yükseköğretim kurumlarında çalışır.",
+    "Profesörler üniversite dersi ve seminerler, bilimsel araştırmalar yapabilir.",
+    "Bazı ülke ve kurumlarda \"profesör\" kelimesi üye profesör, yardımcı doçent ve doktora gibi ünvanlarda da kullanılmaktadır.",
+    "Sözcük, \"bir sanat ya da bilim dalında en yüksek düzeyde uzman\" anlamına gelen Latince professorün karşılığı olarak Türkçeye girmiştir.",
+    "Uzun yazım biçimi \"profesör\" bir ünvan olarak ilk kez 1706 yılında, kısa yazım biçimi \"prof.\" ise 1838 yılında kullanılmaya başlanmıştır.",
+    "Pek çok ülkede aynı adla anılan profesör ünvanı İngiltere'deki \"chair\" ve \"reader\" ünvanlarına denk düşmektedir.",
+    "Kürsüsüz profesör gibi bir ünvan da kullanılmakla birlikte, bunun İngiliz akademik ünvanlar sıralamasındaki \"reader\"a karşılık geldiği söylenebilir.",
+    "Günümüzde bilimsel yetkinliği ifade etmeden ziyade, bir akademik ünvan olarak kullanılmaktadır.",
+    "Profesör unvanının kullanımı ve şartları ülkeden ülkeye farklılık göstermektedir.",
+    "ABD'de \"profesör\" kelimesi aynı zamanda doçent ve yardımcı doçent gibi alt kademede yer alan öğretim üyelerini kapsar şekilde kullanılmaktadır.",
+    "ABD'de PhD ünvanına sahip olup 4 yıl süreyle kolej veya üniversitelerde ders veren öğretim üyelerine profesör ünvanı verilmekte olduğundan, bu ülkede profesör ünvanına sahip kişi oranı yüksektir.",
+    "Amerika Birleşik Devletleri'nde profesör ünvanı edinmek görev süresi ve iş güvencesi ile ilgilidir.",
+    "Türkiye'de üniversitelerde profesörlüğe yükseltilerek atamada doçentlik ünvanını aldıktan sonra en az beş yıl süreyle, açık bulunan profesörlük kadrosu ile ilgili bilim alanında çalışmış olmak ve doçentlik ünvanını aldıktan sonra, ilgili bilim alanında özgün yayınlar veya çalışmalar yapmış olmak gereklidir.",
+    "Profesörlük kadrosuna başvuran adayların durumlarını ve bilimsel niteliklerini tespit etmek için üniversite veya yüksek teknoloji enstitüsü yönetim kurulunca en az üçü başka üniversitelerden veya yüksek teknoloji enstitülerinden olmak üzere ilan edilen kadronun bilim alanıyla ilgili beş profesör seçilir.",
+    "Bu profesörler her aday için ayrı ayrı olmak üzere birer rapor yazarlar ve kadroya atanacak birden fazla aday varsa tercihlerini bildirirler.",
+    "Üniversite veya yüksek teknoloji enstitüsü yönetim kurulunun bu raporları göz önünde tutarak alacağı karar üzerine, rektör atamayı yapar.",
+    "Türkiye'de 2022 yılı itibarıyla, 32.185 profesör görev yapmaktadır.",
+    "Fransa'da profesör ünvanının kullanımı her derecedeki eğitim kurumunda eğitim veren kişi şeklindedir.",
+    "Bu nedenle Fransa'da (Türkçe: üniversite profesörü) ayrı bir terim olarak kullanılmaktadır.",
+    "Üniversitelerde profesör ünvanının alınması, üniversitedeki görev ve kadro ile ilgilidir.",
+    "Üniversite profesör atamaları cumhurbaşkanı tarafından yapılmaktadır.",
+    "Bu göreve başvurmak için profesörlüğe takdim tezinin yazılması, savunulması ve bu işlemin Ulusal Üniversiteler Konseyi tarafından onaylanmış olması gereklidir.",
+    "Ordinaryüs profesör en az beş yıl profesörlük yapmış, bilimsel çalışmalarıyla kendini tanıtmış öğretim üyeleri arasından seçilerek bir kürsünün yönetimiyle görevlendirilen kimselere verilen ünvandır.",
+    "Emeritus profesör, çeşitli nedenlerle emekli olan, ancak akademik çalışmalarını sürdüren kişilere verilen \"onursal profesör\" anlamında bir ünvandır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Profes%C3%B6r?oldid=38527582",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:39:20Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Profesör](https://tr.wikipedia.org/wiki/Profes%C3%B6r?oldid=38527582) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Profesör",
+    "oldid": 38527582,
+    "revision_timestamp": "2026-11-08T23:13:24Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Profes%C3%B6r?oldid=38527582",
+    "redirected_from": "Profesör",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Profesör",
+        "oldid": 38527582,
+        "permalink": "https://tr.wikipedia.org/wiki/Profes%C3%B6r?oldid=38527582"
+      }
+    ],
+    "record_id": "profesor"
+  }
+}

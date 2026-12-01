@@ -1,0 +1,54 @@
+{
+  "id": "ad-hoc",
+  "type": "E5_Event",
+  "title": "Ad hoc",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "felsefe",
+  "core_sentence": "Ad hoc (IPA: [at hɔk]); \"amaca özel, niyete mahsus\" anlamına gelen Latince ibaredir.",
+  "detail_sentences": [
+    "Ad hoc (IPA: [at hɔk]); \"amaca özel, niyete mahsus\" anlamına gelen Latince ibaredir.",
+    "Genelde bir soruna yönelik, geçici bir çözümü anlatmak için kullanılır.",
+    "Bazen de bir yetersizliği ya da üstünkörü üretilen çözümleri vurgulamak için kullanılır.",
+    "Örneğin geçici olarak kurulan mahkemeler ya da araştırma tetkik komisyonları \"ad hoc\" komitelerdir.",
+    "Bir kuramın geçerliliğini desteklemek üzere kurama ilave edilen varsayımdır.",
+    "Kendi başına bir değeri bulunmamakla birlikte \"ad hoc varsayım\" bir kuramı, çürütülmesine karşı korumak amacıyla kullanılır.",
+    "Bilimsel hipotezlere karşı duran gerçek verilerin açıklanmasında da bazen \"ad hoc hipotezler\" sırf o durumu açıklamak için üretilebilir.",
+    "Çok bilinen bir örneği, Albert Einstein tarafından Özel Görelilik Kuramı'na eklenen \"kozmolojik sabit\"idir.",
+    "Einstein, görecelik denklemlerinin gösterdiğinin aksine, uzaydaki kararlı yapının açıklanabilmesi için, denkleme denge durumunu ortaya çıkaran bir sabit eklemiştir.",
+    "Kendisi tarafından önceleri \"en büyük yanlışım\" olarak tarif edilse de, sonradan kara enerji kuramı ile desteklenmiştir.",
+    "Görev kuvveti genel anlamında kullanılır.",
+    "Belirli bir görev için oluşturulan bir teşkildir ve hizmet süresi bu görevin yerine getirilmesiyle sınırlıdır.",
+    "Bu tür görevler genellikle, öngörülemeyen bir durumun ortaya çıkmasında, hızlı tepki verebilmek için farklı sınıflardan unsurların bir araya gelmesi gerektiğinde kendini gösterir.",
+    "Örneğin cephe hattının bir kesimde yarılması ya da ileri hareketin, düşmanın bir direnç noktası tarafından engellenmesi durumlarında bu tür teşkillere baş vurulur."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Ad_hoc?oldid=32155592",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:18:28Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Ad hoc](https://tr.wikipedia.org/wiki/Ad_hoc?oldid=32155592) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Ad hoc",
+    "oldid": 32155592,
+    "revision_timestamp": "2024-03-17T06:24:52Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Ad_hoc?oldid=32155592",
+    "redirected_from": "Ad hoc",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Ad hoc",
+        "oldid": 32155592,
+        "permalink": "https://tr.wikipedia.org/wiki/Ad_hoc?oldid=32155592"
+      }
+    ],
+    "record_id": "ad-hoc"
+  }
+}

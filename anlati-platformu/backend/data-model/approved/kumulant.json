@@ -1,0 +1,55 @@
+{
+  "id": "kumulant",
+  "type": "E5_Event",
+  "title": "Kümülant",
+  "time_span": {
+    "begin": "1838",
+    "end": "1910"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "mantik",
+  "core_sentence": "Olasılık kuramı ve istatistik bilim dallarında bir rassal değişken Xin μ = E(X) olarak ifade edilen beklenen değeri ve σ² = E((X - μ)²) olarak ifade edilen varyansı bulunur.",
+  "detail_sentences": [
+    "Olasılık kuramı ve istatistik bilim dallarında bir rassal değişken Xin μ = E(X) olarak ifade edilen beklenen değeri ve σ² = E((X - μ)²) olarak ifade edilen varyansı bulunur.",
+    "Bunlar ilk iki kümülant olarak belirlenirler; yani κ 1 = μ ve κ² = σ².",
+    "Bu fonksiyonun türevleri var olduğu kabul edilirse, kümülantlar g(t) fonksiyonunun (sıfırda) türevleri ile şöyle verilir: κ 1 = μ = g ' (0), κ 2 = σ² = g ' ' (0), κ n = g (n) (0). κ n kümülantlari verilmiş olan bir olasılık dağılımı Edgeworth serileri açılımı suretiyle yaklaşık olarak bulunabilir.",
+    "Kümülant kavramı 1889'da Danimarkalı matematikçi ve istatistikçi Thorvald N.",
+    "Thiele (1838 - 1910) tarafından yarı-değişmezler adı altında ortaya atılmıştır.",
+    "Kümülant adı ilk defa İngiliz istatistikçisi Ronald Fisher tarafından ortaya atılıp sonradan bu kavram Fisher ve İngiliz istatistikçi Wishart tarafından geliştirilmiştir.",
+    "Bir olasılık dağılımı için kümülantlar o dağılımın momentleri ile yakından ilişkilidir.",
+    "Kümülant kavramının geliştirilmesi ve bunların momentler kavramına pratik kullanımda tercih edilmesi nedeni bağımsız iki rassal değişken X ve Y için şu ifadenin bulunmasına bağlıdır; g_{X+Y}(t)=\\log(E(e^{t\\cdot (X+Y)}))=\\log(E(e^{tX})\\cdot E(e^{tY}))=\\log(E(e^{tX}))+\\log(E(e^{tY}))=g_{X}(t)+g_{Y}(t) \\,.",
+    "Böylece her kümülant daha önce toplam olarak elde edilmiş karşıt kümülantların toplamının bir toplamı olur.",
+    "Moment üreten fonksiyon şöyle verilir: 1+\\sum_{n=1}^\\infty \\frac{\\mu'_n t^n}{n!}=\\exp\\left(\\sum_{n=1}^\\infty \\frac{\\kappa_n t^n}{n!}\\right) = \\exp(g(t)).",
+    "Böylece kümülant üreten fonksiyon moment üreten fonksiyonun logaritmasıdır.",
+    "Birinci kümülant beklenen değer; ikinci kümülant varyans ve ikinci ve üçüncü kümülant merkezsel momentler olur.",
+    "Ancak daha yüksek derecede kümülantlar ne momentler ne de merkezsel momentlere karşıttırlar.",
+    "Kümülantlar momentlere şu (yineleme) formülü ile bağlıdırlar: \\kappa_n=\\mu'_n-\\sum_{k=1}^{n-1}{n-1 \\choose k-1}\\kappa_k \\mu_{n-k}'.",
+    "Bazı istatistikçiler kümülant üreten fonksiyonu başka bir yol kullanarak karakteristik fonksiyonlar yoluyla şöyle tanımlamayı tercih ederler."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/K%C3%BCm%C3%BClant?oldid=32915142",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T21:16:07Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Kümülant](https://tr.wikipedia.org/wiki/K%C3%BCm%C3%BClant?oldid=32915142) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Kümülant",
+    "oldid": 32915142,
+    "revision_timestamp": "2024-05-26T18:10:14Z",
+    "permalink": "https://tr.wikipedia.org/wiki/K%C3%BCm%C3%BClant?oldid=32915142",
+    "redirected_from": "Kümülant",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Kümülant",
+        "oldid": 32915142,
+        "permalink": "https://tr.wikipedia.org/wiki/K%C3%BCm%C3%BClant?oldid=32915142"
+      }
+    ],
+    "record_id": "kumulant"
+  }
+}

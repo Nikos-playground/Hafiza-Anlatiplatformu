@@ -1,0 +1,50 @@
+{
+  "record_id": "tubitak-populer-bilim-kitaplari-listesi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "populer-bilim",
+      "title": "Popüler bilim",
+      "score": 0.99,
+      "reason": "Ortak kavram: popüler"
+    },
+    {
+      "id": "bilim-ve-teknik",
+      "title": "Bilim ve Teknik",
+      "score": 0.99,
+      "reason": "Ortak kavram: popüler"
+    },
+    {
+      "id": "turkish-journal-of-mathematics",
+      "title": "Turkish Journal of Mathematics",
+      "score": 0.95,
+      "reason": "Ortak kavram: yayınlanan"
+    },
+    {
+      "id": "bilim-cocuk",
+      "title": "Bilim Çocuk",
+      "score": 0.87,
+      "reason": "Ortak kavram: tübi"
+    },
+    {
+      "id": "tubitak-bilim-odulu",
+      "title": "TÜBİTAK Bilim Ödülü",
+      "score": 0.79,
+      "reason": "Ortak kavram: tübi"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "escinsel-edebiyati",
+      "title": "Eşcinsel edebiyatı",
+      "score": 0.67,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "akinci-siir",
+      "title": "Akıncı (şiir)",
+      "score": 0.62,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "record_id": "budist-felsefe",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "budizm",
+      "title": "Budizm",
+      "score": 0.99,
+      "reason": "Ortak kavram: felsefe"
+    },
+    {
+      "id": "kita-felsefesi",
+      "title": "Kıta felsefesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: felsefe"
+    },
+    {
+      "id": "postanalitik-felsefe",
+      "title": "Postanalitik felsefe",
+      "score": 0.99,
+      "reason": "Ortak kavram: felsefe"
+    },
+    {
+      "id": "akilcilik",
+      "title": "Akılcılık",
+      "score": 0.99,
+      "reason": "Ortak kavram: çeşitli"
+    },
+    {
+      "id": "feminist-felsefe",
+      "title": "Feminist felsefe",
+      "score": 0.99,
+      "reason": "Ortak kavram: felsefe"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "islami-arastirmalar",
+      "title": "İslami araştırmalar",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "chicago-ekonomi-okulu",
+      "title": "Chicago ekonomi okulu",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

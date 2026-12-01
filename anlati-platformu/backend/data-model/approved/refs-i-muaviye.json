@@ -1,0 +1,50 @@
+{
+  "record_id": "i-muaviye",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "abbasiler",
+      "title": "Abbâsîler",
+      "score": 0.99,
+      "reason": "Ortak kavram: slam"
+    },
+    {
+      "id": "hilafet",
+      "title": "Hilâfet",
+      "score": 0.99,
+      "reason": "Ortak kavram: slam"
+    },
+    {
+      "id": "ali",
+      "title": "Ali",
+      "score": 0.99,
+      "reason": "Ortak kavram: slam"
+    },
+    {
+      "id": "ebu-bekir",
+      "title": "Ebû Bekir",
+      "score": 0.99,
+      "reason": "Ortak kavram: babası"
+    },
+    {
+      "id": "bedir-muharebesi",
+      "title": "Bedir Muharebesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: slam"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "muhammed-2",
+      "title": "Muhammed",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "istanbul-fetih-1453",
+      "title": "İstanbul'un Fethi (1453)",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

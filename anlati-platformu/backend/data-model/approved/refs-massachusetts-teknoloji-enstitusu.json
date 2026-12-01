@@ -1,0 +1,50 @@
+{
+  "record_id": "massachusetts-teknoloji-enstitusu",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "bilim-internet-1969",
+      "title": "İnternet: ARPANET",
+      "score": 0.99,
+      "reason": "Ortak kavram: abd"
+    },
+    {
+      "id": "kaliforniya-teknoloji-enstitusu",
+      "title": "Kaliforniya Teknoloji Enstitüsü",
+      "score": 0.99,
+      "reason": "Ortak kavram: bulunan"
+    },
+    {
+      "id": "avrupa-da-bilim-ve-teknoloji",
+      "title": "Avrupa'da bilim ve teknoloji",
+      "score": 0.99,
+      "reason": "Ortak kavram: birçok"
+    },
+    {
+      "id": "karlsruhe-teknoloji-enstitusu",
+      "title": "Karlsruhe Teknoloji Enstitüsü",
+      "score": 0.99,
+      "reason": "Ortak kavram: üniversitesi"
+    },
+    {
+      "id": "oyun-teorisi",
+      "title": "Oyun teorisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: günümüzde"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "izmir-ekonomi-universitesi",
+      "title": "İzmir Ekonomi Üniversitesi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "neil-armstrong",
+      "title": "Neil Armstrong",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

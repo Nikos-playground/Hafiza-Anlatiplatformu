@@ -1,0 +1,58 @@
+{
+  "id": "boyle-yasasi",
+  "type": "E5_Event",
+  "title": "Boyle yasası",
+  "time_span": {
+    "begin": "1620",
+    "end": "1691"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "bilim",
+  "core_sentence": "Boyle yasası (Bazen Boyle-Mariotte yasası veya Uçucu Gazların Sıvılaştırılması olarak da bilinir), gaz yasalarından biridir.",
+  "detail_sentences": [
+    "Boyle yasası (Bazen Boyle-Mariotte yasası veya Uçucu Gazların Sıvılaştırılması olarak da bilinir), gaz yasalarından biridir.",
+    "1662'de İrlandalı doğa filozofu Robert Boyle (Lismore, County Waterford, 1627-1691) tarafından ilk defa basılmıştır.",
+    "Yasa, Richard Towneley ve Henry Power tarafından Boyle'ın önüne getirilmiş ve Boyle da deneyleri yapıp sonuçları basmıştır.",
+    "Robert Gunther ve bazı diğer otoritelere göre, deneyin aparatını hazırlayan Boyle'ın asistanı Robert Hooke, yasayı formülize eden insan olabilir.",
+    "Hooke'un matematik konusundaki becerileri Boyle'ı aşıyordu.",
+    "Hooke ayrıca, deneyler için gerekli olan vakum pompalarını da icat etmiştir.",
+    "Fransız fizikçi Edme Mariotte (1620-1684), Boyle'dan bağımsız olarak formülü 1676'da bulmuştur.",
+    "Bu nedenle de bu yasa, Mariotte ya da Mariotte-Boyle yasası olarak da isimlendirilebilir.",
+    "Boyle yasasına göre, sıcaklıklar sabit tutulduğu sürece, belirli ölçüde alınan bir ideal gazın hacmiyle basıncının çarpımı sabittir.",
+    "Matematiksel bir anlatımla: \\qquad\\qquad PV = k P paskal olarak basınç, V kübik metre olarak hacim, k gaz sabiti (8.3145 J/(mol K).",
+    "Sistemde bir değişiklik yaparak - ki bu genellikle gazı içinde bulunduran kabın hacminin değiştirilmesiyle yapılır - yeni hacim ve basınç ölçülmüştür.",
+    "Bu işlemlerin sonunda çıkan basınç ve hacmin çarpımı k sabitinin değeri olur.",
+    "Bu noktada tamamıyla doğru olmamakla beraber, V olan hacim arttırıldığında, sıcaklığın sabit tutulduğu göze alınırsa, P olan basınç da bu arttırılmaya oranla azalır.",
+    "Tam tersi de aynı şekilde geçerlidir; gazın hacmini düşürmek, basıncı arttırır.",
+    "Boyle yasası, genellikle, sadece hacim ya da basınç anlamında yapılan bir değişikliğin sonuçlarını önceden tahmin etmek için kullanılır.",
+    "Belirli ölçüdeki herhangi bir gazın, sıcaklığın sabit tutulması şartıyla (bunun için soğutma ve ısıtma kullanılmalıdır), \"önce\" ve \"sonraki\" hacim-basınç ilişkisi aşağıdaki gibidir: \\qquad P_1V_1 = P_2V_2 Bu denklem, genellikle herhangi bir (basınç ya da hacim) \"sonra\" öğesinin bulunması için kullanılır.",
+    "Örnek: \\qquad P_2 = P_1V_1/V_2 Boyle yasası, Charles yasası ve Gay-Lussac yasası, birlikte toplam gaz yasası'nı ortaya çıkarırlar.",
+    "Bu yasaya bir de Avogadro yasası'nın eklenmesi, ideal gaz yasasını ortaya çıkarır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında. Artık cümleler denetimde kaldırıldı.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Boyle_yasas%C4%B1?oldid=36387838",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:23:36Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Boyle yasası](https://tr.wikipedia.org/wiki/Boyle_yasas%C4%B1?oldid=36387838) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Boyle yasası",
+    "oldid": 36387838,
+    "revision_timestamp": "2025-11-13T11:57:23Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Boyle_yasas%C4%B1?oldid=36387838",
+    "redirected_from": "Boyle yasası",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Boyle yasası",
+        "oldid": 36387838,
+        "permalink": "https://tr.wikipedia.org/wiki/Boyle_yasas%C4%B1?oldid=36387838"
+      }
+    ],
+    "record_id": "boyle-yasasi"
+  }
+}

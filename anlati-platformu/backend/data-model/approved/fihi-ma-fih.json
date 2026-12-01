@@ -1,0 +1,48 @@
+{
+  "id": "fihi-ma-fih",
+  "type": "E5_Event",
+  "title": "Fîhi Mâ Fîh",
+  "time_span": {
+    "begin": "2000",
+    "end": "2000"
+  },
+  "actors": [],
+  "place": "Çin",
+  "discipline": "mantik",
+  "core_sentence": "Fîhi Mâ-Fîh, ilk defa Türkçeye Ahmet Avni Konuk (1868-1938) tarafından tercüme edilmiştir.",
+  "detail_sentences": [
+    "Fîhi Mâ-Fîh, ilk defa Türkçeye Ahmet Avni Konuk (1868-1938) tarafından tercüme edilmiştir.",
+    "Fîhi Mâ Fîh , Arapça sözcük karşılığı \"ne varsa içindedir\" manasına gelen, anlam karşılığı ise \"ne varsa onun içinde var\" veya \"ne varsa onda var\"a gelen Mevlânâ Celâleddîn-i Rûmî'nin bir eseri.",
+    "Bu eser Mevlânâ'nın çeşitli meclislerde yaptığı sohbetlerin, oğlu Sultan Veled tarafından toplanması ile meydana gelmiştir.",
+    "75 bölümden oluşmaktadır ve bu bölümlerin 6'sı Arapça diğerleri ise Farsça kaleme alınmıştır.",
+    "Bu bölümlerden bir kısmı, Selçuklu Veziri Süleyman Pervane'ye hitaben kaleme alınmıştır.",
+    "Eserde bazı siyasi olaylara da temas edilmesi yönünden, bu eser aynı zamanda tarihi bir kaynak olarak da kabul edilmektedir.",
+    "Eserde Mevlânâ'nın düşünüşü, dünya görüşü, devrini bildirişi, din ve insanlık hakkındaki düşünüşleri, anlatılır.",
+    "Cennet ve cehennem, dünya ve âhiret, mürşit ve mürîd, aşk ve semâ gibi konular işlenmiştir.",
+    "Esere \"Fihi Ma-Fih\" isminin hangi nedenle verildiğini kesin bir tarzda söylemek doğru olmadığı gibi; \"içinde olması gereken şeyler buradadır\" manasının kastedilmiş olabileceği ihtimali düşünülmelidir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/F%C3%AEhi_M%C3%A2_F%C3%AEh?oldid=37954228",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Fîhi Mâ Fîh](https://tr.wikipedia.org/wiki/F%C3%AEhi_M%C3%A2_F%C3%AEh?oldid=37954228) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Fîhi Mâ Fîh",
+    "oldid": 37954228,
+    "revision_timestamp": "2026-09-13T18:59:04Z",
+    "permalink": "https://tr.wikipedia.org/wiki/F%C3%AEhi_M%C3%A2_F%C3%AEh?oldid=37954228",
+    "redirected_from": "Fîhi Mâ Fîh",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Fîhi Mâ Fîh",
+        "oldid": 37954228,
+        "permalink": "https://tr.wikipedia.org/wiki/F%C3%AEhi_M%C3%A2_F%C3%AEh?oldid=37954228"
+      }
+    ]
+  }
+}

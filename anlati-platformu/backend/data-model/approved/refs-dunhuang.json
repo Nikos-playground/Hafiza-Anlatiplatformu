@@ -1,0 +1,50 @@
+{
+  "record_id": "dunhuang",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "tang-hanedani",
+      "title": "Tang Hanedanı",
+      "score": 0.99,
+      "reason": "Ortak kavram: döneminde"
+    },
+    {
+      "id": "dunya-bellegi-programi",
+      "title": "Dünya Belleği Programı",
+      "score": 0.96,
+      "reason": "Ortak kavram: bulunan"
+    },
+    {
+      "id": "turkiye-de-medya",
+      "title": "Türkiye'de medya",
+      "score": 0.92,
+      "reason": "Ortak kavram: olmuştur"
+    },
+    {
+      "id": "yeniceri",
+      "title": "Yeniçeri",
+      "score": 0.87,
+      "reason": "Ortak kavram: kara"
+    },
+    {
+      "id": "servicen-efendi",
+      "title": "Serviçen Efendi",
+      "score": 0.83,
+      "reason": "Ortak kavram: olmuştur"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "aile-benzerligi",
+      "title": "Aile benzerliği",
+      "score": 0.75,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "buhara",
+      "title": "Buhara",
+      "score": 0.74,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

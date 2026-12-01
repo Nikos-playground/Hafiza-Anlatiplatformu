@@ -1,0 +1,45 @@
+{
+  "id": "ahmet-arif-edebiyat-muzesi",
+  "type": "E5_Event",
+  "title": "Ahmet Arif Edebiyat Müzesi",
+  "time_span": {
+    "begin": "2011",
+    "end": "2011"
+  },
+  "actors": [],
+  "place": "Dünya",
+  "discipline": "edebiyat",
+  "core_sentence": "Ahmet Arif Edebiyat Müzesi, Diyarbakır'ın Sur ilçesinde yer alan bir müzedir.",
+  "detail_sentences": [
+    "Ahmet Arif Edebiyat Müzesi, Diyarbakır'ın Sur ilçesinde yer alan bir müzedir.",
+    "Müze, Diyarbakır doğumlu şair Ahmed Arif'e ithaf edilmiştir ve 2011 yılında faaliyete girmiştir.",
+    "Müzenin bulunduğu 120 yıllık konak, Kültür ve Turizm Bakanlığı tarafından kamulaştırılıp restore edilerek Ahmed Arif adına tahsis edilmiştir.",
+    "Müzede Arif'in kişisel eşyaları, el yazısıyla yazdığı şiirleri ve Güneydoğu'da yetişmiş birçok şairin fotoğrafları sergilenmektedir.",
+    "Altı odalı ve avlulu bir plâna sahip olan müzede yaklaşık 2 bin 500 kitaplık bir kütüphane mevcuttur.",
+    "Müze ayrıca Cahit Sıtkı Tarancı'nın doğduğu ve günümüzde müze olan evinin hemen yanında yer alır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Ahmet_Arif_Edebiyat_M%C3%BCzesi?oldid=35106809",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Ahmet Arif Edebiyat Müzesi](https://tr.wikipedia.org/wiki/Ahmet_Arif_Edebiyat_M%C3%BCzesi?oldid=35106809) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Ahmet Arif Edebiyat Müzesi",
+    "oldid": 35106809,
+    "revision_timestamp": "2025-03-13T10:07:54Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Ahmet_Arif_Edebiyat_M%C3%BCzesi?oldid=35106809",
+    "redirected_from": "Ahmet Arif Edebiyat Müzesi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Ahmet Arif Edebiyat Müzesi",
+        "oldid": 35106809,
+        "permalink": "https://tr.wikipedia.org/wiki/Ahmet_Arif_Edebiyat_M%C3%BCzesi?oldid=35106809"
+      }
+    ]
+  }
+}

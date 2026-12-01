@@ -1,0 +1,50 @@
+{
+  "record_id": "mata-utu",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "chapultepec",
+      "title": "Chapultepec",
+      "score": 0.9,
+      "reason": "Ortak kavram: sıra"
+    },
+    {
+      "id": "makedonya-ulusal-arkeoloji-muzesi",
+      "title": "Makedonya Ulusal Arkeoloji Müzesi",
+      "score": 0.9,
+      "reason": "Ortak kavram: sıra"
+    },
+    {
+      "id": "mata-hari",
+      "title": "Mata Hari",
+      "score": 0.81,
+      "reason": "Ortak kavram: fransa"
+    },
+    {
+      "id": "abdulmecid",
+      "title": "Abdülmecid",
+      "score": 0.8,
+      "reason": "Ortak kavram: bunun"
+    },
+    {
+      "id": "radyo",
+      "title": "Radyo",
+      "score": 0.72,
+      "reason": "Ortak kavram: dili"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "irlanda-da-islam",
+      "title": "İrlanda'da İslam",
+      "score": 0.72,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "nazi-almanyasi",
+      "title": "Nazi Almanyası",
+      "score": 0.72,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

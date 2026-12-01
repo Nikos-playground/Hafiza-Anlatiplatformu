@@ -1,0 +1,64 @@
+{
+  "id": "salomon-bochner",
+  "type": "E5_Event",
+  "title": "Salomon Bochner",
+  "time_span": {
+    "begin": "1912",
+    "end": "1993"
+  },
+  "actors": [],
+  "place": "Almanya",
+  "discipline": "mantik",
+  "core_sentence": "2 Mayıs 1982), matematiksel analiz, olasılık teorisi ve diferansiyel geometri alanındaki çalışmalarıyla tanınan Galiçya doğumlu Amerikalı bir matematikçidir.",
+  "detail_sentences": [
+    "2 Mayıs 1982), matematiksel analiz, olasılık teorisi ve diferansiyel geometri alanındaki çalışmalarıyla tanınan Galiçya doğumlu Amerikalı bir matematikçidir.",
+    "Salomon Bochner, Avusturya-Macaristan İmparatorluğu sınırları içerisinde kalan ve bugün Polonya sınırları içerisinde olan Podgórze'de (Kraków yakınlarında) Yahudi bir ailede doğdu.",
+    "Dünya Savaşı'nın başında Galiçya'da bir Rus işgalinden korkan ailesi, daha fazla güvenlik arayışıyla Almanya'ya taşındı.",
+    "Bochner, Berlin'deki bir lisede ve ardından Berlin Humboldt Üniversitesi'nde eğitim gördü.",
+    "Orada, Erhard Schmidt'in öğrencisi oldu ve daha sonra Bergman çekirdeği olarak adlandırılacak olan kavramı içeren bir tez yazdı.",
+    "Bundan kısa bir süre sonra, artan enflasyon karşısında ailesine yardım etmek için akademiden ayrıldı.",
+    "Matematik araştırmalarına döndükten sonra 1924'ten 1933'e kadar Münih Üniversitesi'nde ders verdi.",
+    "Almanya'daki akademik kariyeri, Nazilerin 1933'te iktidara gelmesinden sonra sona erdi ve Princeton Üniversitesi'nde bulduğu bir pozisyon için Almanya'dan ayrıldı.",
+    "1945-1948 yılları arasında İleri Araştırmalar Enstitüsü'nde konuk akademisyen olarak bulundu.",
+    "1959 yılında Henry Burchard Fine Profesörü olarak atandı ve 1968 yılında emekli oldu.",
+    "Princeton'dan emekli olduğunda yetmiş yaşında olmasına rağmen Bochner, Rice Üniversitesi'nde Edgar Odell Lovett Matematik Profesörü olarak atandı ve 1982'deki ölümüne kadar bu kürsüyü elinde tuttu.",
+    "1969 yılında Rice'ta Bölüm Başkanı oldu ve bu görevi 1976 yılına kadar sürdürdü.",
+    "1925'te neredeyse periyodik fonksiyonlar üzerinde çalışmaya başladı ve Harald Bohr'un yaklaşımını kompaktlık ve yaklaşık özdeşlik argümanlarını kullanarak basitleştirdi.",
+    "1933'te vektör değerli fonksiyonlar için Bochner integralini tanımladı.",
+    "Bochner'in Fourier dönüşümleri teoremi 1932'de bir kitapta yer aldı.",
+    "Teknikleri Pontryagin dualliği olarak kendini gösterdi ve sonraki yıllarda yerel kompakt grupların temsil teorisini geliştirildi.",
+    "Daha sonra, çoklu Fourier serileri üzerinde çalıştı ve Bochner-Riesz ortalamaları sorusunu ortaya attı.",
+    "Bu çalışmaları, Öklid uzayındaki Fourier dönüşümünün dönüşler altında nasıl davrandığını açıklayan sonuçlara yol açtı.",
+    "Diferansiyel geometride, 1946'da eğrilik üzerine olan Bochner formülü yayımlandı.",
+    "Kentaro Yano (1912–1993) ile ortak çalışma, 1953'teki Curvature and Betti Numbers kitabının yazılmasına vesile oldu.",
+    "Bu kitabın Kodaira sıfırlaşma teorisi, temsil teorisi ve spin manifoldları için elde edilen sonuçlara katkıları olmuştur.",
+    "Bochner ayrıca çok değişkenli karmaşık analiz üzerinde de çalıştı.",
+    "Bochner–Martinelli formülü bu alana yönelik elde ettiği sonuçlardandır.",
+    "1948'de William Ted Martin ile birlikte yazdığı Several Complex Variables İngilizce literatüre bu alanda yazılmış en öncü kitaplardandır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Salomon_Bochner?oldid=38213360",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T21:13:49Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Salomon Bochner](https://tr.wikipedia.org/wiki/Salomon_Bochner?oldid=38213360) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Salomon Bochner",
+    "oldid": 38213360,
+    "revision_timestamp": "2026-10-09T06:38:23Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Salomon_Bochner?oldid=38213360",
+    "redirected_from": "Salomon Bochner",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Salomon Bochner",
+        "oldid": 38213360,
+        "permalink": "https://tr.wikipedia.org/wiki/Salomon_Bochner?oldid=38213360"
+      }
+    ],
+    "record_id": "salomon-bochner"
+  }
+}

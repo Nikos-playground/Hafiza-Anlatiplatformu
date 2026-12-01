@@ -1,0 +1,49 @@
+{
+  "record_id": "esra-ozyurek",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "apacik-radyo",
+      "title": "Apaçık Radyo",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ayla-sevim-erol",
+      "title": "Ayla Sevim Erol",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "hatay-arkeoloji-muzesi",
+      "title": "Hatay Arkeoloji Müzesi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "makedonya-ulusal-arkeoloji-muzesi",
+      "title": "Makedonya Ulusal Arkeoloji Müzesi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "odtu-arkeoloji-muzesi",
+      "title": "ODTÜ Arkeoloji Müzesi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "pamukkale-arkeoloji-muzesi",
+      "title": "Pamukkale Arkeoloji Müzesi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "tekkekoy-magaralari-arkeoloji-vadisi-muze-evi",
+      "title": "Tekkeköy Mağaraları Arkeoloji Vadisi Müze Evi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

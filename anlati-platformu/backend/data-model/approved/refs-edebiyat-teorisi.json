@@ -1,0 +1,50 @@
+{
+  "record_id": "edebiyat-teorisi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "cok-partili-sistem",
+      "title": "Çok partili sistem",
+      "score": 0.99,
+      "reason": "Ortak kavram: karşı"
+    },
+    {
+      "id": "bilim-ve-utopya",
+      "title": "Bilim ve Ütopya",
+      "score": 0.99,
+      "reason": "Ortak kavram: karşı"
+    },
+    {
+      "id": "bilim-ve-teknik",
+      "title": "Bilim ve Teknik",
+      "score": 0.99,
+      "reason": "Ortak kavram: dergisi"
+    },
+    {
+      "id": "insan-proteom-projesi",
+      "title": "İnsan Proteom Projesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: ocak"
+    },
+    {
+      "id": "s-ren-kierkegaard",
+      "title": "Søren Kierkegaard",
+      "score": 0.94,
+      "reason": "Ortak kavram: başında"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "cumhuriyet-bilim-ve-teknoloji",
+      "title": "Cumhuriyet Bilim ve Teknoloji",
+      "score": 0.93,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "felsefe-arkivi",
+      "title": "Felsefe Arkivi",
+      "score": 0.91,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

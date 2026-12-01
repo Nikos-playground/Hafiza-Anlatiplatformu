@@ -1,0 +1,50 @@
+{
+  "record_id": "kible",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "hac-islam",
+      "title": "Hac (İslam)",
+      "score": 0.99,
+      "reason": "Ortak kavram: erken"
+    },
+    {
+      "id": "islam-tarihi",
+      "title": "İslam tarihi",
+      "score": 0.99,
+      "reason": "Ortak kavram: erken"
+    },
+    {
+      "id": "kur-an",
+      "title": "Kur'an",
+      "score": 0.99,
+      "reason": "Ortak kavram: muhammed"
+    },
+    {
+      "id": "islam-devleti-2",
+      "title": "İslam devleti",
+      "score": 0.99,
+      "reason": "Ortak kavram: dan"
+    },
+    {
+      "id": "iii-fernando",
+      "title": "III. Fernando",
+      "score": 0.99,
+      "reason": "Ortak kavram: erken"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "norm-felsefe",
+      "title": "Norm (felsefe)",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "siir",
+      "title": "Şiir",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

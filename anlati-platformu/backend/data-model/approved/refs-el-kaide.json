@@ -1,0 +1,50 @@
+{
+  "record_id": "el-kaide",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "irak-2003",
+      "title": "Irak Savaşı",
+      "score": 0.99,
+      "reason": "Ortak kavram: asker"
+    },
+    {
+      "id": "thomas-edison",
+      "title": "Thomas Edison",
+      "score": 0.99,
+      "reason": "Ortak kavram: ekim"
+    },
+    {
+      "id": "kathy-reichs",
+      "title": "Kathy Reichs",
+      "score": 0.99,
+      "reason": "Ortak kavram: merkezi"
+    },
+    {
+      "id": "arap-2010",
+      "title": "Arap Baharı",
+      "score": 0.99,
+      "reason": "Ortak kavram: başında"
+    },
+    {
+      "id": "arap-kisi",
+      "title": "Arap Kışı",
+      "score": 0.99,
+      "reason": "Ortak kavram: aralık"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "franz-boas",
+      "title": "Franz Boas",
+      "score": 0.96,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "sputnik-1957",
+      "title": "Sputnik: uzay çağının başlangıcı",
+      "score": 0.89,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

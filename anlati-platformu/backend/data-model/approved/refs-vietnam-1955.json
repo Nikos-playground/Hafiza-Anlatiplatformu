@@ -1,0 +1,43 @@
+{
+  "record_id": "vietnam-1955",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "atom-1945",
+      "title": "Hiroşima ve Nagasaki",
+      "score": 0.7
+    },
+    {
+      "id": "irak-2003",
+      "title": "Irak Savaşı",
+      "score": 0.7
+    },
+    {
+      "id": "soguk-1947",
+      "title": "Soğuk Savaş",
+      "score": 0.7
+    },
+    {
+      "id": "kore-1950",
+      "type": "E5_Event",
+      "title": "Kore Savaşı",
+      "score": 0.6,
+      "reason": "Soğuk Savaş savaşları"
+    },
+    {
+      "id": "protest-1968",
+      "type": "E5_Event",
+      "title": "1968 protestoları",
+      "score": 0.6,
+      "reason": "Savaş ve protesto"
+    },
+    {
+      "id": "berlin-1961",
+      "type": "E5_Event",
+      "title": "Berlin Duvarı",
+      "score": 0.6,
+      "reason": "Soğuk Savaş"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

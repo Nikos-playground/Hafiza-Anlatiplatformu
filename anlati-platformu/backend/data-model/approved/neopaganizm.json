@@ -1,0 +1,64 @@
+{
+  "id": "neopaganizm",
+  "type": "E5_Event",
+  "title": "Neopaganizm",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "din",
+  "core_sentence": "Çağdaş paganizm, modern paganizm veya neopaganizm, modern çağ öncesi Avrupa'daki pagan inanışları başta olmak üzere tarihi pagan inanışlarının devamı olduğunu ya da bu inanışlardan türediklerini iddia eden çağdaş dini hareketlere verilen genel ad.",
+  "detail_sentences": [
+    "Çağdaş paganizm, modern paganizm veya neopaganizm, modern çağ öncesi Avrupa'daki pagan inanışları başta olmak üzere tarihi pagan inanışlarının devamı olduğunu ya da bu inanışlardan türediklerini iddia eden çağdaş dini hareketlere verilen genel ad.",
+    "Kendi içlerinde birçok benzerlik barındırmalarına rağmen çağdaş Pagan inanışları tek bir inanç, ibadet şekli ya da kutsal metin etrafında toplanmayıp çeşitlilik gösterirler.",
+    "Çağdaş Paganizm, tarihsel pratik ile günümüzdeki anlayış arasında sentezlenmiştir ve Hristiyanlık öncesi folklorik ve etnografik kaynaklardan etkilenmiştir.",
+    "Bugün bu kaynakların neopaganlarca kullanımı çeşitlilik gösterir.",
+    "Birçoğu bu dini tamamıyla modern bir anlayışla yorumlarken, bir bölümü de bu dinleri tarihi ve folklörik kaynaklarda gördükleri şekilde canlandırma eğilimi gösterir.",
+    "Genel olarak politeizm, animizm ve panteizm Pagan teolojisinin ortak unsurlarıdır.",
+    "Paganların birçok kutlama gününün arasında en yaygın olanları mevsimsel festivaller ve yıl döngüsüdür.",
+    "Pagan kelimesi günümüzde de genel bir ad olup, sistemleştirilen öğretiler farklı isimler alıp, birer din oluşturmaktadır.",
+    "Genel olarak çağdaş paganlar birçok tanrı ve tanrıçanın varlığına inanır.",
+    "Ayrıca çok sayıda ‘daha alt seviyede’ varlıklara da inanırlar.",
+    "Bazıları bir yüce varlıka inansa da, ona insani nitelikler yüklemez.",
+    "Bu yüce varlık Zeus, Jüpiter veya İslam öncesi çok tanrılı Arap dinlerindeki gibi bir tanrıdansa, Tao veya güç gibi kavramlara daha yakındır.",
+    "Böyle bir varlığa inananlar olsa da neopaganizm genel olarak çok tanrılı bir inanıştır ve gezegenle bağlantılı tanrı ve tanrıçalara odaklanır.",
+    "Neopaganlar kadınların ve erkeklerin eşit derecede kutsal olduklarına inanır.",
+    "Tanrıları ve tanrıçaları arasında da cinsiyete dayalı bir ayrım yoktur.",
+    "Feminen ve maskülen davranışlar, değerler ve roller, onu uygulayan beden hangi toplumsal cinsiyette olursa olsun aynı öneme sahiptir.",
+    "Azınlıkta kalsalar da, bazı neopaganlar, günümüz dünyasındaki aşırı maskülen kültürü dengelemek için feminen enerjilere daha fazla önem verilmesi gerektiğini düşünüp, sadece tanrıçalara tapar.",
+    "Paganların sayısı hakkında kesin bir figürden bahsetmek oldukça zordur.",
+    "Gizlilik ve işkence korkusuna bağlı olarak, sadece sınırlı sayıdaki insan dinini açıkça belirtebilmektedir.",
+    "Paganizmin merkez dışındaki doğası ve bir cemaate mensup olmadan tek başına ibadet eden insanlar hala bir sorundur.",
+    "Bunlara karşın bu konudaki veriler için bir çoğalma söz konusudur.",
+    "Batı dünyasından gelen istatistikler Paganları dünya çapında bir milyonun üzerinde hesaplamaktadır.",
+    "Türkiye Cumhuriyeti tarihinde özellikle Türkçüler arasında Tengricilik hareketleri görülmüştür.",
+    "Çoğunluğu belirli bir sistem ve öğreti bütünlüğü taşımayan bu gruplar, genellikle temsili ve kültürel gösteri tarzında ibadetler gerçekleştiren Deist Türk milliyetçilerinden oluşur."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Neopaganizm?oldid=35642495",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:38:58Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Neopaganizm](https://tr.wikipedia.org/wiki/Neopaganizm?oldid=35642495) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Neopaganizm",
+    "oldid": 35642495,
+    "revision_timestamp": "2025-07-08T23:11:13Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Neopaganizm?oldid=35642495",
+    "redirected_from": "Neopaganizm",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Neopaganizm",
+        "oldid": 35642495,
+        "permalink": "https://tr.wikipedia.org/wiki/Neopaganizm?oldid=35642495"
+      }
+    ],
+    "record_id": "neopaganizm"
+  }
+}

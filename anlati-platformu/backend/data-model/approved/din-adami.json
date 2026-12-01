@@ -1,0 +1,52 @@
+{
+  "id": "din-adami",
+  "type": "E5_Event",
+  "title": "Din adamı",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "din",
+  "core_sentence": "Din adamı, herhangi bir organize dinde çeşitli dinî görevleri yerine getiren kişi.",
+  "detail_sentences": [
+    "Din adamı, herhangi bir organize dinde çeşitli dinî görevleri yerine getiren kişi.",
+    "Değişik dinlerdeki karşılığı farklılık göstermekle birlikte genellikle dini ayinlerin yönetilmesi işlerini vazife edinmiş ve bu konuda bilgili kişiler için kullanılan bir tabirdir.",
+    "Çoğu din adamı bu ünvanlarını yerel ve resmî bir otoritenin onayıyla alır.",
+    "Nadiren din konusunda akademik ünvan sahibi teologların da din adamı diye nitelendirildiği olur.",
+    "Bunun sebebi birçok teologoun aynı zamanda mensup olduğu dinin otoriteleri tarafından yetkilendirilmiş olmasıdır.",
+    "Din adamı ünvanı veren bazı resmî kurumlar; Birçok İslam ülkesinde, resmî kurumlar ABD'de ve birçok Hristiyan çoğunluğun yaşadığı ülkede, yerel dini otorite (Kilise) Lâikât sınıfı mensupları.",
+    "Gayriresmî olarak din adamı ünvanı kazanılması da mümkündür.",
+    "Bütün dinler mezhep ve tarikâtlara ayrılmış durumdadır.",
+    "Mezheplerin ve tarikatların önde gelenleri genelde hayatlarını bu işe adamış insanlardır.",
+    "Bu durum bu kişilerin, mezhebin mensupları tarafından gayriresmî olsa dahi, din adamı olarak görülmesine sebep olur.",
+    "Din adamı kabul edilebilecek kişilerin kullandığı resmî ve gayriresmî ünvanlardan bazıları: İmam, hoca, vâiz (hatip), müftü, şeyh, derviş, molla, ayetullah, şeyhülislam, mutasavvıf, pir, dede, evliya, şaman, rahip, rahibe, haham, peder, aziz, azize, kardinal, patrik, papaz, papa, başpiskopos.",
+    "Din adamı olarak kabul edilemeyecek fakat din konusunda akademiksel olarak veya kendini yetiştirip uzmanlaşarak herhangi bir yetiye sahip olunduğunu ifade eden ünvanlardan bazıları: Hâfız, müezzin, muhaddis, müfessir, fâkih, teolog (ilâhiyatçı)."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Din_adam%C4%B1?oldid=34494798",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:16:56Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Din adamı](https://tr.wikipedia.org/wiki/Din_adam%C4%B1?oldid=34494798) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Din adamı",
+    "oldid": 34494798,
+    "revision_timestamp": "2024-12-16T19:16:05Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Din_adam%C4%B1?oldid=34494798",
+    "redirected_from": "Din adamı",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Din adamı",
+        "oldid": 34494798,
+        "permalink": "https://tr.wikipedia.org/wiki/Din_adam%C4%B1?oldid=34494798"
+      }
+    ],
+    "record_id": "din-adami"
+  }
+}

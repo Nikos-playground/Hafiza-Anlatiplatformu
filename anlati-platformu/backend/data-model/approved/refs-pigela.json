@@ -1,0 +1,43 @@
+{
+  "record_id": "pigela",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "amerika-tarihi",
+      "title": "Amerika tarihi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "dogu-timor-tarihi",
+      "title": "Doğu Timor tarihi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "giyim-tarihi",
+      "title": "Giyim tarihi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "izmit",
+      "title": "İzmit",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "lefkosa",
+      "title": "Lefkoşa",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "libya-tarihi",
+      "title": "Libya tarihi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

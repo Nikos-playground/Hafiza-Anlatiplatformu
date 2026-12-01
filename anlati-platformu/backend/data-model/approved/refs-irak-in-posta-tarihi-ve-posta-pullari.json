@@ -1,0 +1,37 @@
+{
+  "record_id": "irak-in-posta-tarihi-ve-posta-pullari",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "berlin-antlasmasi-1878",
+      "title": "Berlin Antlaşması (1878)",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "dogu-rumeli-nin-posta-tarihi-ve-posta-pullari",
+      "title": "Doğu Rumeli'nin posta tarihi ve posta pulları",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "fezleke-i-tarih-i-osmani",
+      "title": "Fezleke-i Tarih-i Osmânî",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ismail-hakki-uzuncarsili",
+      "title": "İsmail Hakkı Uzunçarşılı",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "tarih-i-devlet-i-aliyye-i-osmaniyye",
+      "title": "Târîh-i Devlet-i Aliyye-i Osmâniyye",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

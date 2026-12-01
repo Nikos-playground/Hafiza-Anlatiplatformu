@@ -1,0 +1,53 @@
+{
+  "id": "pontius-pilatus",
+  "type": "E5_Event",
+  "title": "Pontius Pilatus",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "Roma",
+  "discipline": "din",
+  "core_sentence": "Pontius Pilatus (? - yaklaşık MS 36), MS 26-36 yılları arasında Roma İmparatorluğu'nun Yahudiye eyaletinin valisi.",
+  "detail_sentences": [
+    "Pontius Pilatus (? - yaklaşık MS 36), MS 26-36 yılları arasında Roma İmparatorluğu'nun Yahudiye eyaletinin valisi.",
+    "Bazı kaynaklarda savcı olduğu belirtilir.",
+    "Pilatus'un hayatı hakkındaki bilgilerin çoğu İncil'den gelmektedir.",
+    "Yahudilerin binlerce yıldır beklediği kurtarıcı, Mesih olduğunu iddia eden İsa, \"halkı isyana teşvik etmek\" suçuyla yargılandı.",
+    "Pontius Pilatus bu mahkemeye başkanlık etti.",
+    "Yargıç, din adamlarına \"Ben İsa'nın kanını almam!",
+    "Siz ne yaparsanız yapın!\" diyerek yargılamadan kaçındığına inanılır.",
+    "Her ne kadar İncil'in farklı bölümlerinde farklı diyaloglar olsa da, Hristiyan kaynakları özü itibarıyla bu konuda hemfikirdir.",
+    "Pontius'un karısı Procula, İsa'yı rüyasında gördüğünü ve rüyasında İsa adına acı çektiğini söyleyerek, eşinden İsa'yı ölüm cezasına çarptırmamasını istedi.",
+    "Procula'nın bu isteği kabul edilmedi ama Pilatus yargılamadan çekildi.",
+    "Bu nedenle Procula, Ortodoks kiliselerinde azîze kabul edilir.",
+    "Ceza infaz edildi ve İsa, Hristiyan kaynaklarına göre çarmıhta can verip üç gün sonra dirildi.",
+    "Oxford Dictionary of English 2e, Pontius Pilate maddesi."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Pontius_Pilatus?oldid=38373986",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:06:26Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Pontius Pilatus](https://tr.wikipedia.org/wiki/Pontius_Pilatus?oldid=38373986) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Pontius Pilatus",
+    "oldid": 38373986,
+    "revision_timestamp": "2026-10-30T16:40:02Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Pontius_Pilatus?oldid=38373986",
+    "redirected_from": "Pontius Pilatus",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Pontius Pilatus",
+        "oldid": 38373986,
+        "permalink": "https://tr.wikipedia.org/wiki/Pontius_Pilatus?oldid=38373986"
+      }
+    ],
+    "record_id": "pontius-pilatus"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "turkiye-felsefe-kurumu",
+  "type": "E5_Event",
+  "title": "Türkiye Felsefe Kurumu",
+  "time_span": {
+    "begin": "1974",
+    "end": "1997"
+  },
+  "actors": [],
+  "place": "Türkiye",
+  "discipline": "felsefe",
+  "core_sentence": "Türkiye Felsefe Kurumu veya kısaca TFK, Türkiye'de insanların kamu ve özel hayat içerisinde felsefi bilginin farkına varmasını sağlamak; felsefenin toplumsal işlevini açığa çıkarmak ve Türkiye'deki felsefe çalışmalarını uluslararası kamuoyunda tanıtmak amacıyla 1974 tarihinde kurulmuş olan dernektir.",
+  "detail_sentences": [
+    "Türkiye Felsefe Kurumu veya kısaca TFK, Türkiye'de insanların kamu ve özel hayat içerisinde felsefi bilginin farkına varmasını sağlamak; felsefenin toplumsal işlevini açığa çıkarmak ve Türkiye'deki felsefe çalışmalarını uluslararası kamuoyunda tanıtmak amacıyla 1974 tarihinde kurulmuş olan dernektir.",
+    "Kurumun ortaya çıkışı, İoanna Kuçuradi'nin Varna'da 16.sı düzenlenen Dünya Felsefe Kongresine gittiğinde orada Türkiye'yi temsil eden bir felsefe kuruluşunun olmadığını fark etmesiyle başlamıştır. Kuçuradi ülkeye döndüğünde Ankara'daki üniversitelerde çalışan sekiz felsefeciyle bir araya geldi ve 'Felsefe Kurumu' adıyla 1974 yılında faaliyetlerine başladı.",
+    "Kurum, 1979 yılında \"Türkiye Felsefe Kurumu\" adını alarak Uluslararası Felsefe Kurumları Federasyonu üyesi oldu.",
+    "1993 yılından itibaren Türkiye Felsefe Olimpiyatı'nı düzenlemektedir.",
+    "Bu Türkiye'nin felsefe kongrelerinde ilk defa ülke düzeyinde temsil edilmesini sağlamıştır.",
+    "1979 yılından beri Uluslararası Felsefe Kurumları Federasyonu (FISP) üyesidir.",
+    "1992 yılında Çocuklar İçin Felsefe birimi kuruldu.",
+    "Kurum kuruluşundan bu yana birçok konferans; seminer, anma töreni gibi etkinlikler düzenleyerek felsefe alanında katkı sunmaktadır.",
+    "sırayı alan öğrenciler Uluslararası Felsefe Olimpiyatı'na katılım hakkı elde etmektedir.",
+    "28 Ekim 1997 tarihli Bakanlar Kurulu kararıyla kamu yararına çalışan dernek statüsü almıştır.",
+    "İstanbul Seminerleri: 1989 yılından beri günümüze dek sürdürülen bu seminerler her yılın sonbahar aylarında yapılmaktadır.",
+    "1980 yılından beri başkanlığını İoanna Kuçuradi üstlenmektedir.",
+    "2005 yılından itibaren üniversiteler ile işbirliği içerisinde düzenlenmektedir.",
+    "Kurum, Türk Felsefesi veya Simurg; seminerler ve çeviri dizisi başta olmak üzere çeşitli kitaplar yayınlamaktadır.",
+    "En yaşlı üye sıfatıyla kurumun ilk başkanı Nusret Hızır oldu."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye_Felsefe_Kurumu?oldid=33629538",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Türkiye Felsefe Kurumu](https://tr.wikipedia.org/wiki/T%C3%BCrkiye_Felsefe_Kurumu?oldid=33629538) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Türkiye Felsefe Kurumu",
+    "oldid": 33629538,
+    "revision_timestamp": "2024-08-07T19:17:52Z",
+    "permalink": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye_Felsefe_Kurumu?oldid=33629538",
+    "redirected_from": "Türkiye Felsefe Kurumu",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Türkiye Felsefe Kurumu",
+        "oldid": 33629538,
+        "permalink": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye_Felsefe_Kurumu?oldid=33629538"
+      }
+    ]
+  }
+}

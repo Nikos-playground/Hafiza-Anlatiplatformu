@@ -1,0 +1,59 @@
+{
+  "id": "bodo-kafatasi",
+  "type": "E5_Event",
+  "title": "Bodo kafatası",
+  "time_span": {
+    "begin": "1250",
+    "end": "1976"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "antropoloji",
+  "core_sentence": "Bodo kafatası, soyu tükenmiş bir hominin türünün fosilidir.",
+  "detail_sentences": [
+    "Bodo kafatası, soyu tükenmiş bir hominin türünün fosilidir.",
+    "1976'da Jon Kalb liderliğindeki bir keşif gezisinin üyeleri tarafından bulundu.",
+    "Rift Vadisi Araştırma Misyonu, Bodo kafatasının yanı sıra Aşölyen aletlerinin ve hayvan fosillerinin bulgularına yol açan bir dizi araştırma yaptı.",
+    "İlk keşif, daha düşük bir yüz bulan Alemayhew Asfaw ve Charles Smart tarafından yapıldı.",
+    "İki hafta sonra Paul Whitehead ve Craig Wood yüzün üst kısmını buldular.",
+    "Etiyopya'daki Awash Nehri'nin kuru dallarından birinin yüzeyi boyunca kafatası parçaları keşfedildi.",
+    "Kafatası, eserler ve diğer hayvan fosilleri, nispeten geniş bir orta kum alanı üzerinde bulundu ve kafatasının yakınında sadece birkaç alet bulundu.",
+    "Kafatası 600.000 yaşındadır ve şu anda H.",
+    "Bu örnek, yaşı için alışılmadık derecede büyük bir kafatası kapasitesine sahiptir ve kranyal kapasitesinin modern Homo sapiens (daha düşük) aralığında yaklaşık 1250 cc (yaklaşık 1.200–1.325 cc aralığında) olarak tahmin edilmektedir.",
+    "Kafatası yüzü, ön kemiğin çoğunu, orta kubbenin kısımlarını ve foramen magnumun önündeki kaideyi içerir.",
+    "Kafatası uzunluğu, genişliği ve yüksekliği sırasıyla 21&nbsp;cm (8,3 inç), 15,87&nbsp;cm (6,2 inç) ve 19,05&nbsp;cm'dir (7,5 inç).",
+    "Araştırmacılar, Bodo'nun hayvanları kestiğini, çünkü bölgede Aşölyen el baltaları ve baltaları ile birlikte hayvan kemikleri bulunduğunu öne sürdüler.",
+    "Bodo kafatasındaki kesikler, bir kişinin bir taş alet kullanarak ölümünden hemen sonra ölünün etinin çıkarmasına dair en eski kanıtlarını göstermektedir.",
+    "Kafatası üzerinde belirli desenler ve yönsellik ile simetrik kesim işaretlerinin bulguları, et çıkarmanın özellikle morg uygulamaları için yapıldığına dair güçlü kanıtlar olarak hizmet eder ve faydacı olmayan morg uygulamalarının en eski kanıtını temsil eder.",
+    "Kesik izleri, \"maksilla arasında yanal olarak\" yerleştirilmişti ve araştırmacılar arasında et çıkarmanın özel nedeninin mandibulayı çıkarmak olduğu yönünde spekülasyonlara neden oldu.",
+    "Kafatası, taksonomisi üzerinde tartışmalara yol açan sıra dışı bir görünüme sahiptir.",
+    "Modern insanlara daha çok benzeyen bir kraniyal kapasite ve daha çok Homo erectus'a benzeyen çıkıntı yapan bir supraorbital torus gibi hem ilkel hem de türetilmiş özellikler gösterir.",
+    "Bodo ve diğer Orta-Pleyistosen hominin fosilleri, Homo erectus ile anatomik olarak modern insanlar arasındaki bir soyu temsil ediyor gibi görünüyor, ancak insanın evrim ağacındaki tam yeri hala belirsizdir.",
+    "Bodo kafatası gibi fosillerde görülen artan ansefalizasyonun, anatomik olarak modern insanların türleşmesinde itici bir güç olduğu düşünülmektedir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında. Artık cümleler denetimde kaldırıldı.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Bodo_kafatas%C4%B1?oldid=37873841",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:18:17Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Bodo kafatası](https://tr.wikipedia.org/wiki/Bodo_kafatas%C4%B1?oldid=37873841) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Bodo kafatası",
+    "oldid": 37873841,
+    "revision_timestamp": "2026-09-03T12:45:28Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Bodo_kafatas%C4%B1?oldid=37873841",
+    "redirected_from": "Bodo kafatası",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Bodo kafatası",
+        "oldid": 37873841,
+        "permalink": "https://tr.wikipedia.org/wiki/Bodo_kafatas%C4%B1?oldid=37873841"
+      }
+    ],
+    "record_id": "bodo-kafatasi"
+  }
+}

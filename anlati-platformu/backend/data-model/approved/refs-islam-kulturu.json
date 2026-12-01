@@ -1,0 +1,50 @@
+{
+  "record_id": "islam-kulturu",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "orta-cag-islam-dunyasinda-bilim",
+      "title": "Orta Çağ İslam dünyasında bilim",
+      "score": 0.99,
+      "reason": "Ortak kavram: fars"
+    },
+    {
+      "id": "turk-edebiyati",
+      "title": "Türk edebiyatı",
+      "score": 0.99,
+      "reason": "Ortak kavram: fars"
+    },
+    {
+      "id": "fars-edebiyati",
+      "title": "Fars edebiyatı",
+      "score": 0.99,
+      "reason": "Ortak kavram: fars"
+    },
+    {
+      "id": "islam-fetih-636",
+      "title": "Yermük Savaşı",
+      "score": 0.99,
+      "reason": "Ortak kavram: boyunca"
+    },
+    {
+      "id": "timur-imparatorlugu",
+      "title": "Timur İmparatorluğu",
+      "score": 0.99,
+      "reason": "Ortak kavram: fars"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "tevhit-edebiyat",
+      "title": "Tevhit (edebiyat)",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "azerbaycan-edebiyati",
+      "title": "Azerbaycan edebiyatı",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

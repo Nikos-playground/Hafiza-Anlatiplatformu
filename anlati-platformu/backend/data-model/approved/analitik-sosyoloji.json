@@ -1,0 +1,53 @@
+{
+  "id": "analitik-sosyoloji",
+  "type": "E5_Event",
+  "title": "Analitik sosyoloji",
+  "time_span": {
+    "begin": "2000",
+    "end": "2000"
+  },
+  "actors": [],
+  "place": "Çin",
+  "discipline": "sosyoloji",
+  "core_sentence": "Analitik sosyoloji, tipik inançlar, kültürel zevkler, ortak davranışlar, sosyal ağlar ve onların yapıları gibi sosyal olguları açıklamakla ilgilenen bir sosyoloji dalıdır.",
+  "detail_sentences": [
+    "Analitik sosyoloji, tipik inançlar, kültürel zevkler, ortak davranışlar, sosyal ağlar ve onların yapıları gibi sosyal olguları açıklamakla ilgilenen bir sosyoloji dalıdır.",
+    "Analitik sosyoloji, sosyal olguları sadece diğer mikro ve makro düzeydeki eylemlerle ilişkilendirerek açıklamak yerine, onları unsurlarına ayrıştırır, soyutlar ve net bir açıklama sunar.",
+    "Analitik sosyoloji, birbirleriyle etkileşim halindeki bireylerin ortaya çıkardığı makro düzeydeki sonuçlara da odaklanmasıyla, sosyoloji içindeki \"karmaşıklık dönüşünün\" bir parçasıdır.",
+    "Analitik sosyoloji üzerine çalışan çağdaş akademisyenler arasında Peter Bearman, Peter Hedström, Michael Macy ve Gianluca Manzo bulunmaktadır.",
+    "Analitik yaklaşım, uygun açıklamaların ve sosyal sonuçların ortaya çıktığı \"dişleri ve çarkları\" detaylandıran öncülüne dayanır.",
+    "Birbiriyle bağlantılı eylemlerin bu şekilde düzenli olarak belirli tipte sonuçlara nasıl sebep olduğunu araştırır.",
+    "İnsan motivasyonu, bilişsel süreçler, bilgiye erişim veya sosyal ilişkiler hakkındaki ampirik olan yanlış varsayımlar, açıklanacak sonucu ne kadar iyi tahmin etse de, mekanik bir açıklamada anlatım yükünü taşıyamaz.",
+    "Yakın zamana kadar sosyologlar, karmaşık sistemlerin dinamiklerini analiz etmek için gerekli araçlara sahip değildi.",
+    "Ancak, şimdi güçlü bilgisayarlar ve simülasyon yazılımları, resmi önemli ölçüde değiştirdi. Ajan tabanlı olarak adlandırılan bilgisayar simülasyonları, büyük karmaşık sistemlerin titiz teorik analizlerine izin verir.",
+    "Bilgisayar simülasyonları bu yüzden sosyolojinin önemli kısımlarını dönüştürmektedir.",
+    "Bu tür analizlerin arka planında, analistin teorik fikirlerini ve bireylerin eylemini etkileyen sosyal mekanizmalar hakkında, ampirik temelli bilgileri yansıtan sanal deneyler gerçekleştirilmektedir.",
+    "Kilit nokta, iş başındaki temel mekanizmaları belirlemek, onları bir simülasyon modelinde birleştirmektir.",
+    "Ve bireylerin bu mekanizmalara uygun olarak hareket ederken ve etkileşimde bulunurken ortaya çıkardığı makro düzeydeki sonuçları tanımlamaktır.",
+    "Onların üretildiği mekanizmaları kesin bir şekilde detaylandırır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Analitik_sosyoloji?oldid=38468761",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Analitik sosyoloji](https://tr.wikipedia.org/wiki/Analitik_sosyoloji?oldid=38468761) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Analitik sosyoloji",
+    "oldid": 38468761,
+    "revision_timestamp": "2026-11-04T23:48:27Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Analitik_sosyoloji?oldid=38468761",
+    "redirected_from": "Analitik sosyoloji",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Analitik sosyoloji",
+        "oldid": 38468761,
+        "permalink": "https://tr.wikipedia.org/wiki/Analitik_sosyoloji?oldid=38468761"
+      }
+    ]
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "id": "istanbul-universitesi-tarih-bolumu",
+  "type": "E5_Event",
+  "title": "İstanbul Üniversitesi Tarih Bölümü",
+  "time_span": {
+    "begin": "1900",
+    "end": "1989"
+  },
+  "actors": [],
+  "place": "Türkiye",
+  "discipline": "tarih",
+  "core_sentence": "İstanbul Üniversitesi Tarih Bölümü, İstanbul Üniversitesi Edebiyat Fakültesi uhdesinde tarih eğitimi veren bölümdür.",
+  "detail_sentences": [
+    "İstanbul Üniversitesi Tarih Bölümü, İstanbul Üniversitesi Edebiyat Fakültesi uhdesinde tarih eğitimi veren bölümdür.",
+    "Bölüm, Türkiye'de kurulan ilk tarih bölümü olma özelliğini taşımaktadır.",
+    "Dârülfünûn'un 1900 yılında tekrar açılmasıyla birlikte yeniden kurulan Edebiyat Mekteb-i Âlîsi (Edebiyat Fakültesi'nin öncülü) bünyesinde edebiyat, tarih, felsefe, pedagoji ve arkeoloji dersleri bir arada verilmiştir.",
+    "Mektebin (fakültenin) ilk yıllarındaki tarih dersleri, Abdurrahman Şeref ve Efdaleddin Efendiler tarafından verilmiştir.",
+    "Bu dönemde, henüz ihtisaslaşma olmadığı için farklı disiplinler bir arada okutuldu ise de, bu durum İkinci Meşrutiyet rejiminin yönetimi devralmasıyla değişmiş ve Edebiyat Mekteb-i Âlîsi, Dârülfunûn'un diğer kısımlarıyla beraber kapsamlı bir reforma tabî tutulmuştur.",
+    "Tarih ve Coğrafya, tek bir kısım olarak Ulûm-ı Edebiyye Şubesi içerisinde yer almıştır.",
+    "Dünya Savaşı'nın sona ermesinin ardından da Tarih ve Coğrafya kısımları birbirlerinden ayrılarak müstakil hale getirilmişlerdir.",
+    "Yapılan yeni reform çalışmaları neticesinde Tarih Şubesi'nin (Bölümü) ders seçenekleri artmıştır.",
+    "Cumhuriyetin ilanı sonrasında (1924), tekrar yapılan düzenlemeler ile birlikte hem Fakültede hem de Tarih Bölümünde Türklük ile ilgili konuların ağırlığı artırılmıştır.",
+    "Bu değişiklik süreci devam ederek Üniversite Reformu ile zirveye ulaşmıştır.",
+    "Üniversite Reformuyla birlikte akademik kadrolarda değişikliğe gidilmiş, reforma uyum sağlamayanlar tasfiye edilmiştir.",
+    "Avrupa'dan (bilhassa Nazi Almanyasından) gelen yabancı kadrolar (örneğin: Clemens Bosch) ve Avrupa'ya Mustafa Kemal Atatürk'ün direktifiyle eğitim almaya gönderilen öğrencilerin geri dönüp kurum bünyesinde hizmet vermeye başlamasıyla birlikte, Tarih Bölümü (ve Edebiyat Fakültesi) modern eğitime adapte olmuştur.",
+    "İlerleyen yıllar içerisinde açılan kürsüler ve anabilim dalları ile birlikte (Ortaçağ Kürsüsü, 1946; Yakınçağ Kürsüsü, 1952; Osmanlı Müesseseleri ve Medeniyeti Kürsüsü, 1961; Türkiye Cumhuriyeti Anabilim Dalı, 1989) Tarih Bölümü, günümüzdeki halini almıştır.",
+    "Bölümün; 1949'dan beri yayınlanan Tarih Dergisi, Anadolu Araştırmaları Dergisi ve Güneydoğu Avrupa Araştırmaları Dergisi isminde üç adet süreli yayını bulunmaktadır.",
+    "Bölümde ders vermiş öğretim görevlileri.",
+    "Prof. Dr. Hamdi Şahin (Ana Bilim Dalı Başkanı) Prof. Dr. Erkan Konyar Doç.",
+    "Seda Gaznevi Genel Türk Tarihi Anabilim Dalı.",
+    "Prof. Dr. Dinçer Koç (Ana Bilim Dalı Başkanı) Prof. Dr. Kürşat Yıldırım Prof.Dr. Mualla Uydu Yücel Doç.",
+    "Samet Atalay Ortaçağ Tarihi Anabilim Dalı.",
+    "Prof. Dr. Ebru Altan (Ana Bilim Dalı Başkanı) Prof. Dr. Birsel Küçüksipahioğlu Prof. Dr. Muharrem Kesik Doç.",
+    "Mahmut Olgaç Yeniçağ Tarihi Anabilim Dalı.",
+    "Prof. Dr. Fikret Sarıcaoğlu (Ana Bilim Dalı Başkanı) Prof. Dr. Mahmut Ak Doç.",
+    "İsmail Emre Pamuk Yakınçağ Tarihi Anabilim Dalı.",
+    "Prof. Dr. Mahir Aydın (Ana Bilim Dalı Başkanı) Prof. Dr. Ali Fuat Örenç Prof. Dr. Gültekin Yıldız Doç.",
+    "Dr. Neriman Ersoy Hacısalihoğlu Dr. Öğr.",
+    "Bahadır Yolcu Osmanlı Müesseseleri ve Medeniyeti Tarihi Anabilim Dalı.",
+    "Prof. Dr. Arzu Terzi (Ana Bilim Dalı Başkanı) Dr. Öğr.",
+    "İbrahim Çelebican Türkiye Cumhuriyeti Tarihi Anabilim Dalı.",
+    "Prof. Dr. Fatih Mehmet Sancaktar (Ana Bilim Dalı Başkanı) Prof. Dr. Abdurrahman Bozkurt Prof. Dr. Ali Arslan Prof. Dr. Cezmi Eraslan Prof. Dr. Halil Bal Prof. Dr. Ramazan Erhan Güllü Dr. Öğr."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/%C4%B0stanbul_%C3%9Cniversitesi_Tarih_B%C3%B6l%C3%BCm%C3%BC?oldid=36710768",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:28:31Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - İstanbul Üniversitesi Tarih Bölümü](https://tr.wikipedia.org/wiki/%C4%B0stanbul_%C3%9Cniversitesi_Tarih_B%C3%B6l%C3%BCm%C3%BC?oldid=36710768) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "İstanbul Üniversitesi Tarih Bölümü",
+    "oldid": 36710768,
+    "revision_timestamp": "2026-01-25T23:09:37Z",
+    "permalink": "https://tr.wikipedia.org/wiki/%C4%B0stanbul_%C3%9Cniversitesi_Tarih_B%C3%B6l%C3%BCm%C3%BC?oldid=36710768",
+    "redirected_from": "İstanbul Üniversitesi Tarih Bölümü",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "İstanbul Üniversitesi Tarih Bölümü",
+        "oldid": 36710768,
+        "permalink": "https://tr.wikipedia.org/wiki/%C4%B0stanbul_%C3%9Cniversitesi_Tarih_B%C3%B6l%C3%BCm%C3%BC?oldid=36710768"
+      }
+    ],
+    "record_id": "istanbul-universitesi-tarih-bolumu"
+  }
+}

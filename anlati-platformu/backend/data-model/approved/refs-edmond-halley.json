@@ -1,0 +1,50 @@
+{
+  "record_id": "edmond-halley",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "halley-1705",
+      "title": "Halley'in kuyruklu yıldız öngörüsü (1705)",
+      "score": 0.99,
+      "reason": "Ortak kavram: geri"
+    },
+    {
+      "id": "philosophi-naturalis-principia-mathematica",
+      "title": "Philosophiæ Naturalis Principia Mathematica",
+      "score": 0.99,
+      "reason": "Ortak kavram: tek"
+    },
+    {
+      "id": "astronomi",
+      "title": "Astronomi",
+      "score": 0.99,
+      "reason": "Ortak kavram: güneş"
+    },
+    {
+      "id": "kuyruklu-yildiz",
+      "title": "Kuyruklu yıldız",
+      "score": 0.99,
+      "reason": "Ortak kavram: olduğunu"
+    },
+    {
+      "id": "dunya-descartes",
+      "title": "Dünya (Descartes)",
+      "score": 0.99,
+      "reason": "Ortak kavram: güneş"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "newton-1687",
+      "title": "Newton'un Principia'sı",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "descartes-1637",
+      "title": "Descartes: 'Düşünüyorum, öyleyse varım'",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

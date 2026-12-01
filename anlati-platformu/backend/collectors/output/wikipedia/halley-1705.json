@@ -1,0 +1,42 @@
+{
+  "id": "halley-1705",
+  "type": "E5_Event",
+  "title": "Halley'in kuyruklu yıldız öngörüsü (1705)",
+  "time_span": {
+    "begin": "1705",
+    "end": "1705"
+  },
+  "actors": [
+    "Edmond Halley"
+  ],
+  "place": "İngiltere",
+  "discipline": "tarih",
+  "core_sentence": "1705'te Edmond Halley, 1531, 1607 ve 1682'de görülen kuyruklu yıldızların aynı cisim olduğunu hesapladı ve 1758'de geri döneceğini öngördü.",
+  "detail_sentences": [
+    "Hesapladığı yörünge üç eski görünüşle çakıştı; 1758 dönüşü öngörüsü doğrulandı ve gök cismi Halley'in adını aldı.",
+    "Belirişler en az MÖ 240'tan beri kaydedilmişti; 1066'daki görünüş Bayeux İşlemesi'nde anılmış, 1682'de yeniden gözlenmiştir.",
+    "Doğrulanan öngörünün ardından kuyruklu yıldız 1758, 1835, 1910 ve 1986'da tekrar göründü; yaklaşık 74-79 yılda bir döner.",
+    "1986 Mart'ında ESA'nın Giotto görevi bir kuyruklu yıldız çekirdeğini ayrıntılı inceleyen ilk uzay aracı oldu; Vega 1 ve 2 de 6 ve 9 Mart'ta yakın geçiş yaptı.",
+    "Gözlemler, Fred Whipple'ın su, karbondioksit ve amonyak buzlarıyla toz karışımını öngören 'kirli kartopu' modelini doğruladı.",
+    "Bir sonraki geçişin 2061 yılının ortalarında gerçekleşmesi bekleniyor."
+  ],
+  "references": [
+    "organon-mo4",
+    "gutenberg-bible-1455"
+  ],
+  "source_url": "https://tr.wikipedia.org/wiki/Halley_kuyruklu_y%C4%B1ld%C4%B1z%C4%B1?oldid=38043755",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-23T00:35:00Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Halley Kuyruklu Yıldızı](https://tr.wikipedia.org/wiki/Halley_kuyruklu_y%C4%B1ld%C4%B1z%C4%B1?oldid=38043755) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Halley Kuyruklu Yıldızı",
+    "oldid": 38043755,
+    "revision_timestamp": "2026-09-22T14:01:07Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Halley_kuyruklu_y%C4%B1ld%C4%B1z%C4%B1?oldid=38043755",
+    "redirected_from": "Halley Kuyruklu Yıldızı",
+    "text_modified": true
+  }
+}

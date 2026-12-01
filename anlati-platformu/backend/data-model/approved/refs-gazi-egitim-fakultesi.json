@@ -1,0 +1,31 @@
+{
+  "record_id": "gazi-egitim-fakultesi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "bilim-ve-teknik",
+      "title": "Bilim ve Teknik",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "laurent-bili",
+      "title": "Laurent Bili",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "tubitak-bilim-odulu",
+      "title": "TÜBİTAK Bilim Ödülü",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "turk-bilim-kadinlari",
+      "title": "Türk bilim kadınları",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

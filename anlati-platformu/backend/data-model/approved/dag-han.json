@@ -1,0 +1,56 @@
+{
+  "id": "dag-han",
+  "type": "E5_Event",
+  "title": "Dağ Han",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "edebiyat",
+  "core_sentence": "Dağ Han - Türk ve Altay mitolojisinde Dağ Kağanı.",
+  "detail_sentences": [
+    "Dağ Han - Türk ve Altay mitolojisinde Dağ Kağanı.",
+    "Tav (Tağ, Tak, Dak) Han olarak da söylenir.",
+    "Dağ han oğulları Salur, Eymür, Alayuntlu, Yüreğir.",
+    "Bu dört oğlundan dört boy uzamıştır.",
+    "Oğuz Kağan'ın ilk eşinden olan oğullarından biridir.",
+    "Türk Devleti'nin ululuğunu ve büyüklüğünü simgeler.",
+    "Bazı dağlar Türklerce kutsal kabul edilir.",
+    "Altay Dağı, Tanrı Dağı vs. Ayrıca mitolojik dağ motifleri mevcuttur.",
+    "Demir Dağ, Bakır Dağ, Buz Dağ, Kil Dağ, Or Dağ, Kuz Dağ, Kur Dağ, Ak Dağ gibi… Ongunu Uçkuş'dur.",
+    "Mitolojik dağların en önemli üç tanesi şu şekildedir.",
+    "Dokuz rüzgarın kesiştiği yerde başlar.",
+    "Dokuz yeraltı denizinin birleştiği yerdedir.",
+    "Büyük bir yükselti oluşturan toprak ve/veya kaya kitlesi.",
+    "Kelime kökünde yükseklik anlamı bulunur.",
+    "Moğolcada Dah/Dağah saözcüğü dayanıklılık demektir.",
+    "Eski Türkçe Daga, Moğolca ve Tunguzca Dağa sözcükleri yakınlaşmak anlamı taşır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Da%C4%9F_Han?oldid=36475284",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:02:00Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Dağ Han](https://tr.wikipedia.org/wiki/Da%C4%9F_Han?oldid=36475284) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Dağ Han",
+    "oldid": 36475284,
+    "revision_timestamp": "2025-12-04T04:33:21Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Da%C4%9F_Han?oldid=36475284",
+    "redirected_from": "Dağ Han",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Dağ Han",
+        "oldid": 36475284,
+        "permalink": "https://tr.wikipedia.org/wiki/Da%C4%9F_Han?oldid=36475284"
+      }
+    ],
+    "record_id": "dag-han"
+  }
+}

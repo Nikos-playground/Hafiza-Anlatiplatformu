@@ -1,0 +1,52 @@
+{
+  "id": "madencilik",
+  "type": "E5_Event",
+  "title": "Madencilik",
+  "time_span": {
+    "begin": "1627",
+    "end": "1762"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "bilim",
+  "core_sentence": "Bazıları iş kıyafetleri ve sefer tasları ile görülmektedir.",
+  "detail_sentences": [
+    "Bazıları iş kıyafetleri ve sefer tasları ile görülmektedir.",
+    "Madencilik, yeraltındaki maden cevherlerinin araştırılması, çıkarılması ve işletilmesiyle ilgili teknik ve yöntemlerin bütünüdür.",
+    "Yer kabuğunda bulunan cevher, endüstriyel hammadde, kömür ve petrol gibi ekonomik ekli doğal hammaddeyi sağlamaktır.",
+    "Ekonomik önemi bulunan mineralleri rasyonel bir şekilde endüstriye sağlamak için geliştirilmiş uygulamalı bilim dalıdır.",
+    "Maden yataklarının aranması, projelendirilmesi, işletilmesi ve çıkarılan madenin zenginleştirilmesi ile ilgili işlemleri içerir.",
+    "Madencilikte ilk defa bir patlayıcı çeşidi olan karabarut 1627 yılında, Slovakya'da bir maden kuyusunun açılması sırasında kullanılmıştır.",
+    "Bu kasabada 1762 yılında dünyanın ilk madencilik akademisi de kurulmuştur.",
+    "Tarihte bilinen en eski maden Esvatini'daki Aslan Mağarası'dır.",
+    "43.000 yıllık olduğu radyokarbon tarihleme yöntemiyle tespit edilen bu sahada, paleolitik dönem insanları demir ihtiva eden hematit madeni çıkarmışlardır.",
+    "Benzer yaşlardaki Neandertal dönem insanların silah yapımında kullanılmak üzere çakmak taşı madenciliği yaptıkları sahalar Macaristan'da da bulunmuştur.",
+    "Erken dönemlerde yapılan madenciliğe başka bir örnek de eski Mısırlılarca Sina Yarımadası'nda işletilen turkuaz madenidir.",
+    "Turkuaz, ayrıca Kristof Kolomb öncesi Amerika'da New Mexico'daki Cerillos Maden Bölgesi'nde de çıkarılmıştır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Madencilik?oldid=38044277",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:10:46Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Madencilik](https://tr.wikipedia.org/wiki/Madencilik?oldid=38044277) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Madencilik",
+    "oldid": 38044277,
+    "revision_timestamp": "2026-09-22T16:59:01Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Madencilik?oldid=38044277",
+    "redirected_from": "Madencilik",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Madencilik",
+        "oldid": 38044277,
+        "permalink": "https://tr.wikipedia.org/wiki/Madencilik?oldid=38044277"
+      }
+    ],
+    "record_id": "madencilik"
+  }
+}

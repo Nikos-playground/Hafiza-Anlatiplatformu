@@ -1,0 +1,58 @@
+{
+  "id": "baginti",
+  "type": "E5_Event",
+  "title": "Bağıntı",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "mantik",
+  "core_sentence": "Matematikte iki kümenin kartezyen çarpımının herhangi bir alt kümesi bağıntı olarak tanımlanır.",
+  "detail_sentences": [
+    "Matematikte iki kümenin kartezyen çarpımının herhangi bir alt kümesi bağıntı olarak tanımlanır.",
+    "Bir kümedeki bir öğeyi başka bir kümedeki bir öğeye götürür.",
+    "Yâni iki öğe arasında bir bağ kurar.",
+    "Örneğin, göndermeler tek yönlü bir bağıntıdır.",
+    "A \\times B 'nin herhangi bir altkümesine bağıntı denir: (2)İki ya da daha çok şey arasındaki karşılıklı ilişki, ilinti.",
+    "Eşyayı, kavramları ya da tasarımları birlik, bağlılık, birliktelik gibi durumlarda toplayan görünüş ya da nitelik, görelik, °izafiyet, °rölativite. \\beta=\\{(a,b) \\, | \\, a \\in A, \\, b \\in B \\} \\sube A \\times B burada a ile b öğeleri arasında bir bağ vardır.",
+    "Dikkat edilirse bir bağıntı boş olabilir.",
+    "Çünkü kümedeki öğelerin varlığından söz edilmiyor.",
+    "Eğer \\exist simgesi olsaydı o zaman öğelerin varlığı zorunlu olurdu.",
+    "Boşküme de kartezyen uzayın bir altkümesi olduğu için boş bağıntı mümkündür.",
+    "Daha genel olarak, birbirinden farklı olması gerekmeyen n küme ( A_1, A_2, ..., A_n ) arasındaki n 'li bağıntı ( \\beta ), bu kümelerin kartezyen çarpımının herhangi bir alt kümesidir. \\beta = {(a_1, \\cdots, a_n) \\, | \\, a_i \\in A_i} \\subseteq A_1 \\times A_2 \\times \\cdots \\times A_n n, iki ise ikili bağıntı olarak adlandırılır.",
+    "A={Ayşe, Fatma, Esra, Ali, Veli, Ahmet, Mehmet} A ile A arasındaki hayali bir evlilik ilişki (E) aşağıdaki gibi olabilir: E={(Ayşe, Ali), (Ali, Ayşe), (Esra, Mehmet), (Mehmet, Esra)} Buna göre A kümesinin elemanlarından, Ayşe ve Ali, Esra ve Mehmet evlidir.",
+    "Bütün ilişkiler simetrik olmak zorunda değildir.",
+    "Örneğin K kümesinden, yaşça büyüklük ilişkisi (B) şöyle olabilir.",
+    "K={Ayşe, Fatma, Esra} B={(Fatma, Ayşe), (Fatma, Esra), (Esra, Ayşe)} Bu ilişkiye göre yaş sıralaması büyükten küçüğe Fatma, Esra, Ayşe şeklindedir.",
+    "Denklik bağıntısı: Bağıntıda yansıma, simetri ve geçişme özelliği olan bağıntı.",
+    "Sıralama bağıntısı: Bağıntıda yansıma, ters simetri ve geçişme özelliği olan bağıntı.",
+    "İlişkisel cebir Mantık bağlacı Mantık cümlesi Gönderme (Fonksiyon) Küme"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Ba%C4%9F%C4%B1nt%C4%B1?oldid=38588326",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:50:57Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Bağıntı](https://tr.wikipedia.org/wiki/Ba%C4%9F%C4%B1nt%C4%B1?oldid=38588326) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Bağıntı",
+    "oldid": 38588326,
+    "revision_timestamp": "2026-11-13T17:03:09Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Ba%C4%9F%C4%B1nt%C4%B1?oldid=38588326",
+    "redirected_from": "Bağıntı",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Bağıntı",
+        "oldid": 38588326,
+        "permalink": "https://tr.wikipedia.org/wiki/Ba%C4%9F%C4%B1nt%C4%B1?oldid=38588326"
+      }
+    ],
+    "record_id": "baginti"
+  }
+}

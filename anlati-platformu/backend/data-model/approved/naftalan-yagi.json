@@ -1,0 +1,54 @@
+{
+  "id": "naftalan-yagi",
+  "type": "E5_Event",
+  "title": "Naftalan yağı",
+  "time_span": {
+    "begin": "1141",
+    "end": "1887"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "bilim",
+  "core_sentence": "Naftalan yağı, nörolojik, jinekolojik, ürolojik ve cilt hastalıklarının yanı sıra karaciğer hastalıkları, eklemler ve kas-iskelet sisteminin eklem dışı yumuşak dokularının tedavisi için kullanılan ilaçlardan biridir.",
+  "detail_sentences": [
+    "Naftalan yağı, nörolojik, jinekolojik, ürolojik ve cilt hastalıklarının yanı sıra karaciğer hastalıkları, eklemler ve kas-iskelet sisteminin eklem dışı yumuşak dokularının tedavisi için kullanılan ilaçlardan biridir.",
+    "Adını bulunduğu yer olan Azerbaycan'ın Naftalan kentinden almıştır.",
+    "Alternatif tıptaki kullanımları ile bilinir.",
+    "Azerbaycan'da bu Naftalan yağı kullananlar genellikle banyolarda oturur ve kendilerini boyunlarına kadar yağla kaplarlar.",
+    "Naftalan şehrinde çok sayıda Naftalan yağı kaplıcası bulunmaktadır.",
+    "Naftalan yağı kelime öbeği ilk kez Azerbaycanlı şair ve düşünür Nizâmî-i Gencevî'nin (1141-1201) eserlerinde geçmektedir.",
+    "1887'de bir Alman mühendis Almanya'da Naftalan merhemi üretmeye başladı.",
+    "Bu merhem dünyanın birçok ülkesine ihraç edildi.",
+    "Rus-Japon Savaşı sırasında, Japon askerleri çantalarında küçük kaplarda Naftalan merhemi taşırlardı.",
+    "Kavanozların üzerinde \"Bu merhem kimde varsa, hiçbir yaradan korkmasın\" yazısı bulunuyordu.",
+    "Naftalan merhemi (yunanca: náphtha — neft), Naftalan yağı ile (70 %) parafin (18 %) ve petrolatyum (12 %).",
+    "Ana aktif bileşen Naftalan yağıdır.",
+    "Cilde uygulandığında merhem yumuşatıcı, dezenfektan ve ağrı kesici etkiye sahiptir.",
+    "Deri, kas ve sinir hastalıklarında kullanılır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Naftalan_ya%C4%9F%C4%B1?oldid=36803844",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:54:38Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Naftalan yağı](https://tr.wikipedia.org/wiki/Naftalan_ya%C4%9F%C4%B1?oldid=36803844) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Naftalan yağı",
+    "oldid": 36803844,
+    "revision_timestamp": "2026-02-14T17:33:12Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Naftalan_ya%C4%9F%C4%B1?oldid=36803844",
+    "redirected_from": "Naftalan yağı",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Naftalan yağı",
+        "oldid": 36803844,
+        "permalink": "https://tr.wikipedia.org/wiki/Naftalan_ya%C4%9F%C4%B1?oldid=36803844"
+      }
+    ],
+    "record_id": "naftalan-yagi"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "record_id": "johannes-r-becher",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "albert-schweitzer",
+      "title": "Albert Schweitzer",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "guy-debord",
+      "title": "Guy Debord",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "henri-lefebvre",
+      "title": "Henri Lefebvre",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "jean-baudrillard",
+      "title": "Jean Baudrillard",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "michel-foucault",
+      "title": "Michel Foucault",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "sembolizm",
+      "title": "Sembolizm",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "william-james",
+      "title": "William James",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

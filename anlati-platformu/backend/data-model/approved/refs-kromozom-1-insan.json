@@ -1,0 +1,50 @@
+{
+  "record_id": "kromozom-1-insan",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "bilim-insangenomu-2003",
+      "title": "İnsan Genomu Projesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: insan"
+    },
+    {
+      "id": "dna-1953",
+      "title": "DNA yapısının keşfi",
+      "score": 0.99,
+      "reason": "Ortak kavram: yapısı"
+    },
+    {
+      "id": "insan-proteom-projesi",
+      "title": "İnsan Proteom Projesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: insan"
+    },
+    {
+      "id": "kromozom-22-insan",
+      "title": "Kromozom 22 (insan)",
+      "score": 0.99,
+      "reason": "Ortak kavram: insan"
+    },
+    {
+      "id": "bilim-dna-1953",
+      "title": "DNA Yapısı: Watson ve Crick",
+      "score": 0.99,
+      "reason": "Ortak kavram: yapısı"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "genom-projesi",
+      "title": "Genom projesi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "servet-i-funun-edebiyati",
+      "title": "Servet-i Fünûn edebiyatı",
+      "score": 0.92,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

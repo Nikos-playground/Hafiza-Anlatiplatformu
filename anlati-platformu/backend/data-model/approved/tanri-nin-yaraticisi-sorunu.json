@@ -1,0 +1,52 @@
+{
+  "id": "tanri-nin-yaraticisi-sorunu",
+  "type": "E5_Event",
+  "title": "Tanrı'nın yaratıcısı sorunu",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "din",
+  "core_sentence": "Felsefede, Tanrı'nın yaratıcısı sorunu, Tanrı'nın var olduğu varsayımına dayanarak, Tanrı'nın varlığından sorumlu olan varsayımsal nedene ilişkin tartışmadır.",
+  "detail_sentences": [
+    "Felsefede, Tanrı'nın yaratıcısı sorunu, Tanrı'nın var olduğu varsayımına dayanarak, Tanrı'nın varlığından sorumlu olan varsayımsal nedene ilişkin tartışmadır.",
+    "Evrenin yaratıcısının da aynı kısıtlamalara sahip olması gerektiğini ileri sürerek, evrenin bir yaratıcı olmadan var olamayacağı önermesine karşı çıkar.",
+    "Bu da, bir yaratıcının varsayılan her yeni yaratıcısının kendi yaratıcısına sahip olduğunun varsayıldığı sonsuz bir gerileme sorununa yol açabilir.",
+    "Evren için gerekli bir ilk-neden açıklaması olarak bir yaratıcı tanrının teistik önermelerine yönelik ortak bir meydan okuma şu sorudur: \"Tanrı'yı kim yarattı?\" Bazı inanç gelenekleri, doktrinlerinin bir parçası olarak böyle bir unsura sahiptir.",
+    "Jainizm, evrenin ebedi olduğunu ve her zaman var olduğunu varsayar.",
+    "İsmaililik, Tanrı'nın karşılaştırılamazlığı ve soyut nesneler de dahil olmak üzere herhangi bir varlığın kaynağı olduğu doktrini nedeniyle, Tanrı fikrini ilk neden olarak reddeder.",
+    "Osho'nun bakış açısı: John Humphreys bakış açısı: Deist Michael Arnheim, The God Book'ta şöyle yazar: Alan Lurie şöyle yazıyor: Bakış Açılarına Cevaplar.",
+    "Dinin savunucuları, tanım gereği Tanrı'nın ilk neden olduğunu ve bu nedenle sorunun uygunsuz olduğunu söyleyerek karşı çıkarlar: Ateistler, evrenin yaratılmış olduğunu varsaymak için hiçbir neden olmadığını söyleyerek karşı çıkarlar.",
+    "Evrenin lineer zaman yerine dairesel zamana sahip olduğu, kendi başına sonsuz bir dizi büyük patlama ve büyük kırılma geçirdiği varsayılırsa, soru anlamsız hale gelir.",
+    "Bununla birlikte, bu görüşün kendisi, evrenin neden böyle bir yapıya sahip olduğu ve bu özelliklerin içindeki nesnelere uygulanacak şekilde genişletilip genişletilemeyeceği gibi soruları gündeme getirir.",
+    "Şu da gözlemlenebilir ki, eğer Tanrı zamanda yolculuk yapabiliyorsa veya kendi zaman döngüsünde var ise, ayrı bir yaratıcıya ihtiyacı yoktur, varlığının kaynağına gidip kendi kendini yaratabilir, böylece her zaman var olacaktır.",
+    "Oxford'da Matematik profesörü John Lennox şöyle yazıyor: Kendi paylarına, Neoplatonik ve Aristotelesçi-Thomist metafizik geleneğin desteklediği inananlar, bu varsayımsal senaryonun olasılığından etkilenmezler, çünkü onlar için Var Olan Varlık olarak Tanrı, varlığın sürekli (dakik değil) nedeni olacaktır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Tanr%C4%B1%27n%C4%B1n_yarat%C4%B1c%C4%B1s%C4%B1_sorunu?oldid=32928323",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:53:49Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Tanrı'nın yaratıcısı sorunu](https://tr.wikipedia.org/wiki/Tanr%C4%B1%27n%C4%B1n_yarat%C4%B1c%C4%B1s%C4%B1_sorunu?oldid=32928323) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Tanrı'nın yaratıcısı sorunu",
+    "oldid": 32928323,
+    "revision_timestamp": "2024-05-27T11:41:36Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Tanr%C4%B1%27n%C4%B1n_yarat%C4%B1c%C4%B1s%C4%B1_sorunu?oldid=32928323",
+    "redirected_from": "Tanrı'nın yaratıcısı sorunu",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Tanrı'nın yaratıcısı sorunu",
+        "oldid": 32928323,
+        "permalink": "https://tr.wikipedia.org/wiki/Tanr%C4%B1%27n%C4%B1n_yarat%C4%B1c%C4%B1s%C4%B1_sorunu?oldid=32928323"
+      }
+    ],
+    "record_id": "tanri-nin-yaraticisi-sorunu"
+  }
+}

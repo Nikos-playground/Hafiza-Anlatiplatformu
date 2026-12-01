@@ -1,0 +1,50 @@
+{
+  "record_id": "friedrich-engels",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "komunist-1848",
+      "title": "Komünist Manifesto",
+      "score": 0.99,
+      "reason": "Ortak kavram: londra"
+    },
+    {
+      "id": "marksist-ekonomi",
+      "title": "Marksist ekonomi",
+      "score": 0.99,
+      "reason": "Ortak kavram: friedrich"
+    },
+    {
+      "id": "karl-marx",
+      "title": "Karl Marx",
+      "score": 0.99,
+      "reason": "Ortak kavram: londra"
+    },
+    {
+      "id": "dunya-savasi",
+      "title": "Dünya savaşı",
+      "score": 0.99,
+      "reason": "Ortak kavram: alman"
+    },
+    {
+      "id": "oyun-teorisi",
+      "title": "Oyun teorisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: siyaset"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "mogol-1206",
+      "title": "Moğol İmparatorluğu'nun kuruluşu",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "e-e-evans-pritchard",
+      "title": "E. E. Evans-Pritchard",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

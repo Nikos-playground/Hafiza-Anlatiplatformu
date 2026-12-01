@@ -1,0 +1,50 @@
+{
+  "record_id": "tefsir",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "sunnilik",
+      "title": "Sünnilik",
+      "score": 0.99,
+      "reason": "Ortak kavram: slam"
+    },
+    {
+      "id": "islam-ms610",
+      "title": "İslam'ın ortaya çıkışı",
+      "score": 0.99,
+      "reason": "Ortak kavram: slam"
+    },
+    {
+      "id": "islam-da-kurban",
+      "title": "İslam'da kurban",
+      "score": 0.99,
+      "reason": "Ortak kavram: slam"
+    },
+    {
+      "id": "arapca",
+      "title": "Arapça",
+      "score": 0.99,
+      "reason": "Ortak kavram: slam"
+    },
+    {
+      "id": "cami",
+      "title": "Cami",
+      "score": 0.99,
+      "reason": "Ortak kavram: arapça"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "ikinci-veba-salgini",
+      "title": "İkinci veba salgını",
+      "score": 0.84,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "peripatetik-ekol",
+      "title": "Peripatetik ekol",
+      "score": 0.83,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

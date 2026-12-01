@@ -1,0 +1,31 @@
+{
+  "record_id": "kazan-tatarlari",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "bodo-kafatasi",
+      "title": "Bodo kafatası",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "el-yanlilik-ve-cinsel-yonelim",
+      "title": "El yanlılık ve cinsel yönelim",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "siena-universitesi",
+      "title": "Siena Üniversitesi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "tsutinalar",
+      "title": "Tsutinalar",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

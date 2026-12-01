@@ -1,0 +1,49 @@
+{
+  "record_id": "kutlenin-korunumu-yasasi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "bilim-tarihi-sosyolojisi",
+      "title": "Bilim tarihi sosyolojisi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "boyle-yasasi",
+      "title": "Boyle yasası",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "doga-felsefesi",
+      "title": "Doğa felsefesi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "en-az-eylem-ilkesi",
+      "title": "En az eylem ilkesi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "entomoloji",
+      "title": "Entomoloji",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "fizigin-altin-cagi",
+      "title": "Fiziğin altın çağı",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "madencilik",
+      "title": "Madencilik",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

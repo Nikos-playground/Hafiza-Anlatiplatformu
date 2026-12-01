@@ -1,0 +1,63 @@
+{
+  "id": "palinoloji",
+  "type": "E5_Event",
+  "title": "Palinoloji",
+  "time_span": {
+    "begin": "1944",
+    "end": "1944"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "bilim",
+  "core_sentence": "Palinoloji, Botanik'in polen ve sporları araştıran alt bilim dalıdır.",
+  "detail_sentences": [
+    "Palinoloji, Botanik'in polen ve sporları araştıran alt bilim dalıdır.",
+    "Palinoloji terimi ilk kez Hyde ve Williams tarafından 1944'te kullanılmıştır.",
+    "Etimolojik olarak, Hyde ve Williams \"palinoloji\"yi, Yunanca \"paluno\" (serpmek) ve \"pale\" (toz) kelimelerinden türetmiştir.",
+    "Özellikle son yıllarda yapılan önemli araştırmalar ve bulgularla palinoloji çok gelişmiştir.",
+    "Birçok alt dalının (adli palinoloji, polen fizyolojisi, polen morfolojisi vb.) çıkmasının yanı sıra, palinoloji tıbbi araştırmalar açısından da fazla ilerleme kaydetmiştir.",
+    "Tıbbi açıdan kaydedilen gelişmenin en büyük nedeni polenlerin alerjik reaksiyonlar oluşturup neden olduğu hastalıklar (astım vs.) üzerine yapılan yeni araştırmalardır.",
+    "Aynı zamanda, polenleri yiyecek olarak toplayan hayvanlar (bal arısı vb.) üzerinde yapılan araştırmalarda palinolojinin gelişmesinde ve yeni palinoloji alt dallarının oluşmasında büyük bir role sahiptir.",
+    "Bunların dışında, palinoloji aynı zamanda fosilleşmiş polenleri de incelediğinden, jeoloji ile yakından ilgili yeni palinoloji alt dalları oluşmuştur.",
+    "Palinoloji dört alt dala ayrılmaktadır: Polen morfolojisi Polen fizyolojisi Polen kimyası Polen analizleri Polen bilimi olan palinolojiden, coğrafya, arkeoloji, iklim değişimi, jeoloji, bal analizi ve tıp alanlarından yararlanılır.",
+    "Kendi içinde stratigrafik (tabakabilimsel) palinoloji ve güncel palinoloji olarak ikiye ayrılır.",
+    "Güncel bitki spor ve polenlerini güncel palinoloji inceler.",
+    "Kendi içinde, bal polenlerini inceleyen melissopalinoloji ve atmosfer polenlerini inceleyen aeropalinoloji olarak ikiye ayrılır.",
+    "Tortul tabakalar ve kömür tabakaları içindeki polenleri ise stratigrafik palinoloji inceler.",
+    "Bu çalışmalar jeolojide katmanların diziliminin anlaşılmasında, eski zamanların iklim ve bitki örtüsünün belirlenmesi ile petrol ve kömür aramalarında önemlidir.",
+    "Taksonomi Bal çalışmaları Evrim ve genetik çalışmaları Alerji çalışmaları Adli bilimler (Adli palinoloji) Eczacılık Vejetasyon tarihi araştırmaları İklim değişimi İnsanın tarihi evrelerinin araştırılması Korelasyon yöntemi ile tarihleme Paleocoğrafya.",
+    "Polenlerin dayanıklı ve sert kabukları (exine) uzun yıllar bozulmadan kalmalarını sağlamaktadır.",
+    "Bitki yaşamına uygun olmaya koşullarda bile milyonlarca yıl varlıklarını korurlar.",
+    "Bir diğer özellikleri polenlerin şekillerinin bitkiye özgü olmasıdır.",
+    "Polen ve sporlardan son zamanlara kadar sadece familyaları belirlene biliyorken günümüzde tür ve cinsi tespit edilmektedir.",
+    "Hava akımları ile taşınan polenler göl, bataklık, toprak, buzullar, kömür, bal içinde birikmektedir.",
+    "Bataklı ve göl tabanları hareketsiz oluşları ve havasız ortam nedeniyle araştırmalar açısından daha değerlidir.",
+    "Haliçler, sığ denizler, deltalarda korunmuş polenlere rastlanılmaktadır.",
+    "Polenler ve Palinoloji üzerine Arizona Üniversitesi - Palinoloji bilim dalı üzerine Polenler ve Alerji- Palinoloji bilim dalı üzerine bilgiler"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Palinoloji?oldid=35628156",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:00:11Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Palinoloji](https://tr.wikipedia.org/wiki/Palinoloji?oldid=35628156) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Palinoloji",
+    "oldid": 35628156,
+    "revision_timestamp": "2025-07-08T19:08:11Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Palinoloji?oldid=35628156",
+    "redirected_from": "Palinoloji",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Palinoloji",
+        "oldid": 35628156,
+        "permalink": "https://tr.wikipedia.org/wiki/Palinoloji?oldid=35628156"
+      }
+    ],
+    "record_id": "palinoloji"
+  }
+}

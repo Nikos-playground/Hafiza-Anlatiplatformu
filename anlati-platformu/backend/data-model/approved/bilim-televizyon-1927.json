@@ -1,0 +1,101 @@
+{
+  "id": "bilim-televizyon-1927",
+  "type": "E5_Event",
+  "title": "Televizyon: Baird ve Farnsworth",
+  "time_span": {
+    "begin": "1927",
+    "end": "1939"
+  },
+  "actors": [
+    "John Logie Baird",
+    "Philo Farnsworth"
+  ],
+  "place": "İngiltere/ABD",
+  "discipline": "bilim",
+  "core_sentence": "Baird ve Farnsworth, televizyonun temel teknolojilerini geliştirdi.",
+  "detail_sentences": [
+    "Televizyon veya kısaca TV, bir vericiden elektromanyetik dalga hâlinde yayımlanan görüntü ve seslerin, ekranlı ve hoparlörlü elektronik alıcılar sayesinde yeniden görüntü ve sese çevrilmesini sağlayan haberleşme sistemidir.",
+    "Aynı zamanda kitle iletişim aracı da olan televizyon, yayımlanan görüntü ve sesleri alıcıya ulaştıran elektronik bir cihazdır.",
+    "Sonradan Türk Dil Kurumu tarafından televizyon sözcüğüne karşılık olarak uzgöreç ve uzgörüm kelimeleri önerilmiştir ama bu kelimeler benimsenmemiştir. Türk Dili Dergisi'nde Kırgızcada televizyon anlamında kullanılan sınalgı sözcüğünün kullanılması da gündeme getirilmiştir.",
+    "Televizyon 1923 yılında, John Logie Baird tarafından Birleşik Krallık'ın Hastings kasabasında icat edilmiştir.",
+    "İlk televizyon görüntüsü ise yine Baird tarafından 1926 yılında yayımlanmıştır.",
+    "Başlangıçta noktalar hâlinde ve titrek olan görüntülerin kalitesi Baird tarafından geliştirilmiştir.",
+    "Baird'in televizyon sisteminde mekanik olarak döndürülen diskler kullanmasına karşın aynı dönemde Marconi - emi sistemi gibi elektronik olarak işleyen rakip sistemler de üretildi.",
+    "Baird'in mekanik sistemi 1936'da BBC yayınlarında 240 satırlık bir çözünürlüğe ulaştı",
+    "1930'ların başında televizyon elektronik eşya olarak satılmaya ve geniş kitlelere hitap etmeye başladı.",
+    "Örneğin 1936 Berlin Yaz Olimpiyatları, Almanya'da evlerdeki televizyonlardan izlendi.",
+    "1950'lerde ABD'de ilk renkli televizyon satışa çıktı ve renkli televizyon ABD'de 1960'larda geniş kitlelerce kullanılmaya başlandı.",
+    "Televizyon yayını, elektromanyetik yoluyla halkın doğrudan doğruya alması maksadıyla yapılan hareketli veya sabit resimlerin, sesli veya sessiz kalıcı olmayan görüntülerinin renkli ya da siyah beyaz yayınıdır.",
+    "Televizyonlar Betamax ve VHS bantları, LaserDisc'ler, yüksek kapasiteli sabit disk sürücüleri, CD'ler, DVD'ler, flash sürücüler, yüksek çözünürlüklü HD DVD'ler, Blu-ray diskler ve bulut tabanlı dijital video kaydediciler gibi çeşitli arşiv depolama ortamı türlerinin kullanılabilirliği, izleyicilerin filmler gibi önceden kaydedilmiş materyalleri izlemesine olanak tanımıştır.",
+    "2010'dan beri akıllı televizyonun icadıyla birlikte, İnternet televizyonu, Pay-TV, Netflix, Amazon Prime Video, iPlayer ve Hulu gibi akışlı video hizmetleri aracılığıyla televizyon programlarının ve filmlerin İnternet üzerinden erişilebilirliğini artırdı.",
+    "2000'lerde satılan televizyonların çoğu hala CRT idi, düz ekran televizyonlar CRT'yi ancak 2010'ların başında kesin bir şekilde geçti.",
+    "Entegre İnternet ve Web 2.0 işlevlerine sahip akıllı TV'ler 2010'ların sonlarında televizyonun baskın biçimi haline geldi.",
+    "Alternatif olarak, televizyon sinyalleri koaksiyel kablo veya optik fiber, uydu sistemleri ve 2000'lerden beri İnternet üzerinden dağıtılıyor.",
+    "NTSC: İlk olarak 1954 yılında ABD'de NTSC (National Television Svstems Committe - Ulusal Televizyon Sistemleri Komitesi) sistemi geliştirilmiş olup ABD'nin yanı sıra Kanada, Meksika ve Japonya'da hâlâ kullanılmaktadır.",
+    "İzleyicilerin sürekli alıcı olması, televizyonun kolay ulaşılabilir bir kaynak olması, kullanılan etkili görsel ve işitsel ögelerle etkisinin yüksek olması, birçok aydının televizyona soğuk bakmasına neden oldu.",
+    "John Logie Baird (14 Ağustos 1888 – 14 Haziran 1946), İskoç mucit.",
+    "yüzyılın vazgeçilmez aletlerinden biri olan televizyonun tarihi, 75 yıl önce, İskoç mucit John Logie Baird'in keşfiyle başladı.",
+    "Keşif merakı çocuk yaşlarda başlayan Baird, 12 yaşında, evine bir elektrik sistemi döşedi ardından yoldayken arkadaşlarıyla konuşmasını mümkün kılacak ilk telefon santralini geliştirdi.",
+    "Clyde Valley'den sonra aralarında Trinidad'da bir reçel fabrikasında işçiliğin de bulunduğu çeşitli işlerde çalışan Baird, nihayet 1922'de memleketi Sussex'e geri döndü ve burada tamirciliğe başladı.",
+    "Nakkaş mucit Baird'in Sussex'deki mütevazı hayatı, 50 yıldır düşlediği televizyon icadı üzerinde yoğunlaşma fırsatı verdi.",
+    "Parası olmadığı için ilk televizyonunu bir lavabo ve bir çay tenekesiyle yapan Baird, bir sonraki denemesinde projeksiyon lambasını bisküvi kutusuyla kaplayıp basit bir düzenek geliştirdi ve düzeneğe kullanılmış lenslerle devrelerden tarama diskler ekledi.",
+    "Çalışmalarını bundan sonra da sürdüren mucit, 1925'te hayal ettiği gibi, “Stok ey Bill” adını verdiği ilk ilkel televizyonda görüntü transmisyonunu da gerçekleştirmeyi başardı.",
+    "Logie Baird'in icadı parlak bulundu ama pek ciddiye alınmadı.",
+    "Baird televizyondan sonra infrared ışınlar üzerinde de çalışmalar yaptı.",
+    "Philo Taylor Farnsworth (19 Ağustos 1906 - 11 Mart 1971), Amerikalı mucittir.",
+    "Televizyonu John Logie Baird'den habersiz olarak icat etmiştir.",
+    "Daha önceki katot ışını tüpü (CRT) ekranların yerini, LCD'ler (hem soğuk katot arkadan aydınlatmalı hem de LED), OLED ekranlar ve plazma ekranlar gibi kompakt, enerji tasarruflu, düz panel alternatif teknolojilerin alması, 1990'ların sonlarında başlayan bir donanım devrimiydi.",
+    "Büyük üreticiler 2010'ların ortalarında CRT, dijital ışık işleme (DLP), plazma ve hatta floresan arka aydınlatmalı LCD'lerin üretiminin durdurulacağını duyurdu.",
+    "Ayrıca, büyük üreticiler 2010'ların ortalarında giderek daha fazla akıllı TV üretmeye başladı.",
+    "Televizyon sinyalleri başlangıçta yalnızca sinyali ayrı televizyon alıcılarına yayınlamak için yüksek güçlü radyo frekanslı televizyon vericileri kullanan karasal televizyon olarak dağıtıldı.",
+    "Standart bir televizyon seti, yayın sinyallerini almak ve kodunu çözmek için bir tuner dahil olmak üzere birden fazla dahili elektronik devreden oluşur.",
+    "Tuner'ı olmayan bir görsel görüntü aygıtına televizyon yerine doğru bir şekilde video monitörü denir.",
+    "Verici Anten: Vericinin radyo dalgalarını televizyon alıcısının antenine taşıma işini görmektedir.",
+    "Alıcı Anten: Vericiden gelen radyo dalgalarını televizyon alıcısına taşıma işini görmektedir.",
+    "Televizyon Alıcısı: Vericiden gelen radyo dalgalarını elektrik yardımıyla tekrar ses ve görüntü formuna çeviren alettir.",
+    "Sayısal yayınların başlamasına kadar televizyon izleyicisi sadece alıcı durumunda idi.",
+    "Günümüzde televizyon yayıncılığının ilk amacı, reklam ve ticaret üzerine kuruludur.",
+    "Ancak toplumda psikolojik etkisi de oluşmuş ve televizyon bağımlılığı olarak tabir edilen bir rahatsızlık ortaya çıkmıştır.",
+    "Bir diğer gelişme ise standart tanımlı televizyondan (SDTV) (576i, 576 satırlık iç içe geçmiş çözünürlük ve 480i) yüksek çözünürlüklü televizyona (HDTV) geçiş oldu.",
+    "HDTV farklı formatlarda yayınlanabilir: 1080p, 1080i ve 720p.",
+    "Resim kaynağı: Canlı görüntüler için profesyonel bir video kamera ya da banttan görüntüler için bir video cihazı.",
+    "Ses kaynağı: Bir mikrofondan alınan elektrik sinyalini herhangi ses çıkışından iletilmesiyle oluşturulur.",
+    "PAL (Phase Alternation Line - Satır Atlamalı Faz) Almanya'da geliştirilmiş olup Avrupa ülkeleri (Türkiye) ve Avustralya'da kullanılmaktadır.",
+    "SECAM (Séquentiel Couleur À Mémoire - Bellekli Elektronik Renk Sistemi) Fransa, Rusya, Macaristan ve Cezayir'de kullanılmaktadır.",
+    "Verici: Radyo sinyalleriyle ses ve görüntünün taşındığı sistem.",
+    "Tuner: Uydu almak için kablonun bağlandığı noktadır (opsiyonel özelliktir)."
+  ],
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Televizyon?oldid=38212951",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-23T18:53:14Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Televizyon](https://tr.wikipedia.org/wiki/Televizyon?oldid=38212951), [Vikipedi - John Logie Baird](https://tr.wikipedia.org/wiki/John_Logie_Baird?oldid=37204871) ve [Vikipedi - Philo Farnsworth](https://tr.wikipedia.org/wiki/Philo_Farnsworth?oldid=37989539) sayfalarından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Televizyon",
+    "oldid": 38212951,
+    "revision_timestamp": "2026-11-23T18:53:14Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Televizyon?oldid=38212951",
+    "redirected_from": "Televizyon",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Televizyon",
+        "oldid": 38212951,
+        "permalink": "https://tr.wikipedia.org/wiki/Televizyon?oldid=38212951"
+      },
+      {
+        "article": "John Logie Baird",
+        "oldid": 37204871,
+        "permalink": "https://tr.wikipedia.org/wiki/John_Logie_Baird?oldid=37204871"
+      },
+      {
+        "article": "Philo Farnsworth",
+        "oldid": 37989539,
+        "permalink": "https://tr.wikipedia.org/wiki/Philo_Farnsworth?oldid=37989539"
+      }
+    ]
+  }
+}

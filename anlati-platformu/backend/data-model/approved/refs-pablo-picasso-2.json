@@ -1,0 +1,50 @@
+{
+  "record_id": "pablo-picasso-2",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "birinci-mesrutiyet-2",
+      "title": "Birinci Meşrutiyet",
+      "score": 0.99,
+      "reason": "Ortak kavram: kaynak"
+    },
+    {
+      "id": "kristof-kolomb",
+      "title": "Kristof Kolomb",
+      "score": 0.99,
+      "reason": "Ortak kavram: kaynak"
+    },
+    {
+      "id": "matbaacilik-2",
+      "title": "Matbaacılık",
+      "score": 0.99,
+      "reason": "Ortak kavram: kaynak"
+    },
+    {
+      "id": "matbaacilik",
+      "title": "Matbaacılık",
+      "score": 0.99,
+      "reason": "Ortak kavram: kaynak"
+    },
+    {
+      "id": "wright-kardesler-2",
+      "title": "Wright Kardeşler",
+      "score": 0.99,
+      "reason": "Ortak kavram: kaynak"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "picasso-1937",
+      "title": "Picasso: Guernica",
+      "score": 0.82,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "1965-turkiye-genel-secimleri",
+      "title": "1965 Türkiye genel seçimleri",
+      "score": 0.32,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

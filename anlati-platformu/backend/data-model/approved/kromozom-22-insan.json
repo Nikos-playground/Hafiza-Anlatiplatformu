@@ -1,0 +1,51 @@
+{
+  "id": "kromozom-22-insan",
+  "type": "E5_Event",
+  "title": "Kromozom 22 (insan)",
+  "time_span": {
+    "begin": "1999",
+    "end": "1999"
+  },
+  "actors": [],
+  "place": "Çin",
+  "discipline": "bilim",
+  "core_sentence": "Kromozom 22, insan genomunda toplamda 23, otozom olaraksa 22 adet bulunan kromozom çiftlerinden biridir.",
+  "detail_sentences": [
+    "Kromozom 22, insan genomunda toplamda 23, otozom olaraksa 22 adet bulunan kromozom çiftlerinden biridir.",
+    "Normal insan genomundaki tüm otozomlar için geçerli olduğu gibi, kromozom 22 de iki kopya halinde bulunur.",
+    "İkinci en küçük insan kromozomu olan kromozom 22, yaklaşık 49 milyon baz çiftiyle, toplam hücre DNA'sının %1,5 - 2'sini kapsar.",
+    "Bu haliyle kromozom 22, dizi çözümlemesi tamamen yapılan ilk insan kromozomu olmuştur.",
+    "İnsan Genomu Projesi'nde çalışan araştırmacılar, bu kromozomu oluşturan baz çiftlerinin dizisini belirlediklerini 1999'da açıklamışlardır.",
+    "Kromozom 22, olasılıkla 500 - 800 kadar gen içermektedir.",
+    "kromozom delesyonuna bağlı olduğu Nowell ve Hungerford tarafından bulunmuştur.",
+    "Bu kromozom Philadelphia Kromozomu \"(Ph)\" olarak bilinir.",
+    "Kromozomlar üzerindeki genlerin tanımlanması, genetik araştırmaların etkin bir alanıdır ve aratırmacıların farklı farklı yöntemler kullanabiliyor olması nedeniyle, öne sürülen gen sayıları değişkenlik göstermektedir.",
+    "kromozomun uzun kolunun özellikle 9.kromozomla olan translokasyonuna bağlı bir delesyonun neden olduğu bilinmektedir.",
+    "WNT7B|| Wingless-type MMTV integration site family, member 7B",
+    "22q13 delesyon sendromu ya da Phelan-McDermid sendromu"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Kromozom_22_(insan)?oldid=38382356",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Kromozom 22 (insan)](https://tr.wikipedia.org/wiki/Kromozom_22_(insan)?oldid=38382356) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Kromozom 22 (insan)",
+    "oldid": 38382356,
+    "revision_timestamp": "2026-10-31T16:37:40Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Kromozom_22_(insan)?oldid=38382356",
+    "redirected_from": "Kromozom 22 (insan)",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Kromozom 22 (insan)",
+        "oldid": 38382356,
+        "permalink": "https://tr.wikipedia.org/wiki/Kromozom_22_(insan)?oldid=38382356"
+      }
+    ]
+  }
+}

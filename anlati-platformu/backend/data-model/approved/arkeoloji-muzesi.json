@@ -1,0 +1,59 @@
+{
+  "id": "arkeoloji-muzesi",
+  "type": "E5_Event",
+  "title": "Arkeoloji müzesi",
+  "time_span": {
+    "begin": "2000",
+    "end": "2000"
+  },
+  "actors": [],
+  "place": "Dünya",
+  "discipline": "antropoloji",
+  "core_sentence": "Arkeoloji müzesi, arkeolojik yöntemlerle ortaya çıkarılan tarihî yapıtların sergilendiği müze türü.",
+  "detail_sentences": [
+    "Arkeoloji müzesi, arkeolojik yöntemlerle ortaya çıkarılan tarihî yapıtların sergilendiği müze türü.",
+    "Bu bağlamda; antropoloji, epigrafi, fosil, medeniyet, mozaik, tarih ve zooloji müzeleri de esasen birer arkeoloji müzesi olarak kabul edilebilir.",
+    "Arkeoloji müzelerinde sergilenen eşya çoğunluklar kap, çömlek, testi gibi pişmiş toprak malzemeler, tunç ve çeşitli madenlerden elde edilen eşyadan oluşmaktadır.",
+    "Halka açık ilk müze ise 1683 yılında İngiltere'de kurulmuştur.",
+    "Belirli bir estetik değer taşıyan tarihî eserlerin toplanarak bir yerde sergilenmesi fikri Antik Yunan'a kadar dayanır.",
+    "Bu dönemde insanlar, keşfettikleri eserleri tapınaklara yerleştirerek tarihin ilk müzecilik hareketini başlatmışlardır.",
+    "İlk başlarda özel mülklerde korunan eserler, zamanla tiyatrolara ve saraylara yerleştirilerek daha geniş kitlelere teşhir edilmiştir.",
+    "Bu bilinçli toplama eylemi, Roma İmparatorluğu devrinde devlet adamları ve soylular tarafından devam ettirilmiş; Orta Çağ'da ise bu misyonu kiliseler üstlenmiştir.",
+    "Modern anlamda müzecilik fikrinin gelişmesi ve kurumsallaşmasına kadar geçen süreçte her ne kadar bu eserler için ayrı bir müze binası oluşturulmamışsa da özellikle manastır ve kiliselerin zengin koleksiyonlara sahip olduğu bilinmektedir. Rönesans ile birlikte artık sadece bu eserleri sergilemek için inşa edilen yapılar ortaya çıkmaya başlar.",
+    "Çoğunlukla küçük stüdyo tarzında olan bu mekanlar, ilerleyen yıllarda sirkülasyonun ve güvenliğin daha rahat sağlanabilmesi adına daha büyük boyutlu galerilere evrilmiştir.",
+    "Galeriler, özel yerleşim planının uygulandığı ve eserin algılanabilmesi adına ışığın etkisinin kullanıldığı mekanlardır.",
+    "yüzyılda daha çok tarih öncesi uygarlıklara ait eserlere ilgi gösterilirken, 16.",
+    "yüzyıla doğru daha çok sanatsal mimari ögelere ve heykellere önem verildiği bilinmektedir.",
+    "Asırlar boyunca özel mülk olarak kabul edilen bu eserlerin topluma açılması fikri ise ilk defa 17.",
+    "Bu yıllarda yaşamış olan İtalyan hekim Ulisse Aldrovandi, sahip olduğu koleksiyondan çeşitli örneklerle bir müze kurma girişiminde bulunmuştur.",
+    "Fakat müzecilik faaliyetlerinin kurumsallaşması ve sistematik bir şekilde yürütülmesi ancak 18.",
+    "Önceleri nesne odaklı olan müzecilik anlayışı, insanların sergilenen eseri tam olarak kavrayabilmesi için mekanın da oldukça önemli olduğunun keşfedilmesiyle birlikte daha kapsamlı bir alana yayılmıştır.",
+    "Bu bağlamda, müzeler artık birer devlet kurumuna dönüşmeye başlamış ve özellikle de Avrupa'da ulus devletlerin ortaya çıkması ile birlikte ülkeler için önemli bir simge haline gelmiştir.",
+    "Müzecilik faaliyetlerinin ilerlemesi, arkeolojik çalışmaların artması ve kültür bilincinin gelişmesi sonucunda müze kavramı da çeşitlenmiştir.",
+    "Zaman zaman, ören yeri olarak tabir edilen arkeolojik sit alanları bütünüyle bir açık hava müzesine dönüştürüldüğü gibi; bazen de içeriklerine göre farklı müze türleri ortaya çıkmıştır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Arkeoloji_m%C3%BCzesi?oldid=37054086",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Arkeoloji müzesi](https://tr.wikipedia.org/wiki/Arkeoloji_m%C3%BCzesi?oldid=37054086) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Arkeoloji müzesi",
+    "oldid": 37054086,
+    "revision_timestamp": "2026-04-20T18:10:11Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Arkeoloji_m%C3%BCzesi?oldid=37054086",
+    "redirected_from": "Arkeoloji müzesi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Arkeoloji müzesi",
+        "oldid": 37054086,
+        "permalink": "https://tr.wikipedia.org/wiki/Arkeoloji_m%C3%BCzesi?oldid=37054086"
+      }
+    ]
+  }
+}

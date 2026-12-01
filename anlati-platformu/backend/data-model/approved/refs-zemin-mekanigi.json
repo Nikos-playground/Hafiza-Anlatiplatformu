@@ -1,0 +1,49 @@
+{
+  "record_id": "zemin-mekanigi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "alpha-21064",
+      "title": "Alpha 21064",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "alpha-21264",
+      "title": "Alpha 21264",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "degil-kapisi",
+      "title": "DEĞİL kapısı",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "gelmis-gecmis-en-zor-mantik-bulmacasi",
+      "title": "Gelmiş geçmiş en zor mantık bulmacası",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "hey-mama-the-black-eyed-peas-sarkisi",
+      "title": "Hey Mama (The Black Eyed Peas şarkısı)",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ikilem",
+      "title": "İkilem",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "isagoci",
+      "title": "İsagoci",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

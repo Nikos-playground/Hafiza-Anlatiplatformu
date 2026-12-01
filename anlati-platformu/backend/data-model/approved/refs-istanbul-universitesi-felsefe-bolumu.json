@@ -1,0 +1,50 @@
+{
+  "record_id": "istanbul-universitesi-felsefe-bolumu",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "chicago-ekonomi-okulu",
+      "title": "Chicago ekonomi okulu",
+      "score": 0.99,
+      "reason": "Ortak kavram: üniversitesi"
+    },
+    {
+      "id": "tobb-ekonomi-ve-teknoloji-universitesi",
+      "title": "TOBB Ekonomi ve Teknoloji Üniversitesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: üniversitesi"
+    },
+    {
+      "id": "kita-felsefesi",
+      "title": "Kıta felsefesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: felsefe"
+    },
+    {
+      "id": "istanbul-universitesi-ridvan-celikel-arkeoloji-muzesi",
+      "title": "İstanbul Üniversitesi Rıdvan Çelikel Arkeoloji Müzesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: stanbul"
+    },
+    {
+      "id": "hacettepe-universitesi-sosyoloji-bolumu",
+      "title": "Hacettepe Üniversitesi Sosyoloji Bölümü",
+      "score": 0.99,
+      "reason": "Ortak kavram: felsefe"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "istanbul-universitesi-edebiyat-fakultesi",
+      "title": "İstanbul Üniversitesi Edebiyat Fakültesi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "turkiye-de-arkeoloji",
+      "title": "Türkiye'de arkeoloji",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

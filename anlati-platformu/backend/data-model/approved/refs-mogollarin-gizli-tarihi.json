@@ -1,0 +1,43 @@
+{
+  "record_id": "mogollarin-gizli-tarihi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "atletizmde-dunya-rekorlari-listesi",
+      "title": "Atletizmde dünya rekorları listesi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "cin-halk-cumhuriyeti-tarihi",
+      "title": "Çin Halk Cumhuriyeti tarihi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "cin-komunist-partisi-tarihi",
+      "title": "Çin Komünist Partisi tarihi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "dunya-savasi",
+      "title": "Dünya savaşı",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "fifa-dunya-kupasi-tarihi",
+      "title": "FIFA Dünya Kupası tarihi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "hong-kong-daki-yahudilerin-tarihi",
+      "title": "Hong Kong'daki Yahudilerin tarihi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

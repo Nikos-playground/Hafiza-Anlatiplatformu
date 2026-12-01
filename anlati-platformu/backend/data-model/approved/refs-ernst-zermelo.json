@@ -1,0 +1,50 @@
+{
+  "record_id": "ernst-zermelo",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "kumeler-teorisi",
+      "title": "Kümeler teorisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: alman"
+    },
+    {
+      "id": "richard-dedekind",
+      "title": "Richard Dedekind",
+      "score": 0.99,
+      "reason": "Ortak kavram: alman"
+    },
+    {
+      "id": "wac-aw-sierpi-ski",
+      "title": "Wacław Sierpiński",
+      "score": 0.99,
+      "reason": "Ortak kavram: üniversitesi"
+    },
+    {
+      "id": "sira-teorisi",
+      "title": "Sıra teorisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: üzerinde"
+    },
+    {
+      "id": "ernst-boris-chain",
+      "title": "Ernst Boris Chain",
+      "score": 0.99,
+      "reason": "Ortak kavram: üniversitesi"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "ampirik-sosyoloji",
+      "title": "Ampirik sosyoloji",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "marvin-minsky",
+      "title": "Marvin Minsky",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

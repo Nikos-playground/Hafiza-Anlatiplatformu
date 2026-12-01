@@ -1,0 +1,50 @@
+{
+  "record_id": "bilim-cocuk",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "bilim-ve-teknik",
+      "title": "Bilim ve Teknik",
+      "score": 0.99,
+      "reason": "Ortak kavram: verilen"
+    },
+    {
+      "id": "populer-bilim",
+      "title": "Popüler bilim",
+      "score": 0.99,
+      "reason": "Ortak kavram: den"
+    },
+    {
+      "id": "turkish-journal-of-mathematics",
+      "title": "Turkish Journal of Mathematics",
+      "score": 0.99,
+      "reason": "Ortak kavram: itibaren"
+    },
+    {
+      "id": "bilim-ve-utopya",
+      "title": "Bilim ve Ütopya",
+      "score": 0.99,
+      "reason": "Ortak kavram: itibaren"
+    },
+    {
+      "id": "tubitak-bilim-odulu",
+      "title": "TÜBİTAK Bilim Ödülü",
+      "score": 0.99,
+      "reason": "Ortak kavram: verilen"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "turkiye-felsefe-kurumu",
+      "title": "Türkiye Felsefe Kurumu",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "felsefe-arkivi",
+      "title": "Felsefe Arkivi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

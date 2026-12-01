@@ -1,0 +1,63 @@
+{
+  "id": "cevresel-determinizm",
+  "type": "E5_Event",
+  "title": "Çevresel determinizm",
+  "time_span": {
+    "begin": "1900",
+    "end": "1997"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "tarih",
+  "core_sentence": "Çevresel determinizm, insan faaliyetleri ile kültürün doğal çevre tarafından önemli ölçüde kısıtlandığına ya da etkilendiğine dair inanıştır.",
+  "detail_sentences": [
+    "Çevresel determinizm, insan faaliyetleri ile kültürün doğal çevre tarafından önemli ölçüde kısıtlandığına ya da etkilendiğine dair inanıştır.",
+    "Çevresel deterministler; fiziki coğrafyanın insanlar üzerinde derin izler taşıdıklarını belirtmişlerdir.",
+    "İnsanların psikolojik durumlarını etkileyen fiziki çevrenin, toplumun kültür yapısını oluşturdukları ve gelişimini etkilediklerini öne sürerler.",
+    "Örneğin; tropikal iklimde yaşayan insanların oluşturdukları toplum gelişmiş değildir çünkü sıcak iklimde hayatta kalmak kolaydır.",
+    "Yüksek enlemlerde yaşayan insanların hayatta kalma mücadelesi daha fazladır ve o toplumun gelişmesini zorunlu kılmıştır.",
+    "Çevresel determinizmin bir diğer örneği de, ada toplumlarıdır.",
+    "Ada toplumları kıta toplumlarından soyutlandığı için başka hiçbir topluma benzemeyen bir kültür yapısı oluşturmuşlardı.",
+    "Erken coğrafya ve çevresel determinizm.",
+    "Her ne kadar çevresel determinizm konusuna 19.yy'da odaklanılmaya başlasa da erken dönem coğrafya da determinizme dair görüşler bulunmaktadır.",
+    "İklim faktörü Aristoteles, Platon ve Strabon gibi düşünürler tarafından, Yunan toplumunun neden sıcak veya soğuk iklimlerde yaşayan toplumlara göre gelişmiş olduğunu açıklamaya çalışmaktadır.",
+    "Afrikalı ve Arap düşünürler de çevresel determinizmi kültürün yanında, insan fiziki özelliklerini de ele alıp, ten renginin neden ayrıştığı konusunda fikir yürütmüşlerdir.",
+    "Bu dönemde yaşayan meşhur sosyolog İbn Haldun ilk çevresel deterministlerden sayılmaktadır.",
+    "Mukaddime eserinde yedi iklim bölgeleri belirlenmiş burada yaşayan insan topluluklarının karakteri ve davranışlarını doğa, coğrafya ve iklimle ilişkilendirmiştir.",
+    "Çevresel determinizmin bu dönemde Friedrich Ratzel tarafından tekrar canlandırılmıştır.",
+    "Political Geography adlı eserinde çevresel determinist görüşler belirgin bir şekilde görülmektedir.",
+    "Eserde devletlerin kuruluşu bir tür evrimsel zorunluluk olarak görülmüştür.",
+    "Bu görüşler daha sonra \"jeopolitik\" kavramının fikir babası olan Rudolf Kjelleni de etkilemiştir.",
+    "Kjellen, devletlerin hem \"en güçlünün hayatta kalması\" ilkesine hem de bütün vatandaşlarından bağımsız ve onların üzerinde bir varoluşa sahip olduğunu vurgulamış, Ratzel'in düşüncelerini popülerleştirmiştir.",
+    "1900'lü yıllara kadar çevresel determinizm etkisini sürdürse de bu yılların ilk çeyreğinden itibaren etkisini kaybetmeye başladı.",
+    "Çevresel determinizm eleştirisinde ilk izler Carl Sauer'de görülmektedir.",
+    "O çevresel determinizmin insan kültürlerinin incelenmesinde olasılıkları düşürdüğünü iddia ederek, yeni bir görüş çerçevesinde çevresel olasılık teorisini geliştirmiştir.",
+    "1950'lerde tamamen etkisini kaybeden çevresel determinizm ilk kez 1997'de yayınlanan Jared Diamond'ın Tüfek, Mikrop ve Çelik kitabında belirgin bir çevresel determinist izlere rastlanılmıştır.",
+    "Bunun sonuncunda yazar bazı çevrelerce yoğun eleştiriler almıştır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/%C3%87evresel_determinizm?oldid=36893023",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:54:17Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Çevresel determinizm](https://tr.wikipedia.org/wiki/%C3%87evresel_determinizm?oldid=36893023) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Çevresel determinizm",
+    "oldid": 36893023,
+    "revision_timestamp": "2026-03-11T17:45:44Z",
+    "permalink": "https://tr.wikipedia.org/wiki/%C3%87evresel_determinizm?oldid=36893023",
+    "redirected_from": "Çevresel determinizm",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Çevresel determinizm",
+        "oldid": 36893023,
+        "permalink": "https://tr.wikipedia.org/wiki/%C3%87evresel_determinizm?oldid=36893023"
+      }
+    ],
+    "record_id": "cevresel-determinizm"
+  }
+}

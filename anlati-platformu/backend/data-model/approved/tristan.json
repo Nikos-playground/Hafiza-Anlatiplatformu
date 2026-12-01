@@ -1,0 +1,52 @@
+{
+  "id": "tristan",
+  "type": "E5_Event",
+  "title": "Tristan",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "Roma",
+  "discipline": "edebiyat",
+  "core_sentence": "Tristan (Latince/Britonca: Drustanus; Galce:Trystan; İtalyanca:Tristano), Sarmayalı Yuvarlak Masa Şövalyeleri'nden biri olarak Antonie Fuqua'nın Kral Arthur filmine göre tasvir edilmiş bir karakterdir.",
+  "detail_sentences": [
+    "Tristan (Latince/Britonca: Drustanus; Galce:Trystan; İtalyanca:Tristano), Sarmayalı Yuvarlak Masa Şövalyeleri'nden biri olarak Antonie Fuqua'nın Kral Arthur filmine göre tasvir edilmiş bir karakterdir.",
+    "Anavatanı, Karadeniz'in kuzeyinde yer alan ve o dönemde \"Sarmaya\" olarak bilinen bir ülkedir.",
+    "Sarmaya'da yaşayan çocuklar, Roma İmparatorluğu ile yapılan savaşların kaybedilmesi sonucu, anlaşma gereği küçük yaşlarda Roma Ordusu'na alınmış ve 15 sene boyunca zorunlu şövalyelik yapmışlardır.",
+    "Tristan, kıyafetleri ve kullandığı silahları ile oldukça ihtişamlı bir görüntüye sahipti.",
+    "Ok atma ve nişancılık alanlarında oldukça ustaydı.",
+    "Diğer şövalyelerden farklı olarak daha asosyal bir yaşantısı vardı ve genellikle ekibin dışında çalışır, gözetleme gibi bireysel faaliyetlerle ekibine destek verirdi.",
+    "Hayatı fazla sorgulamayan Tristan, görevini, görevinin getirdiği riskleri, ölmeyi ve öldürmeyi normal karşılardı.",
+    "Diğer şövalyeler, görevlerini ve risklerini düşünüp tartışırken Tristan, ölüme ve görevine hem ciddi hem de mizahi bir tutum sergilerdi.",
+    "Tristan, asosyal yapısı ve bazen de doğaüstü yetenekleriden dolayı diğer şövalyeler tarafından anlaşılmaz ve farklı olarak nitelendirilirdi.",
+    "Ancak, ölümle dalga geçmesi ve öldürme işini sorgulamadan yapması, onun insancıl biri olmadığını göstermektedir.",
+    "Tristan, diğer şövalyelerin ona karşı olan soğuk tutumlarına rağmen, arkadaşlarına bağlı, duygusal ve cesur biriydi.",
+    "Bir kuşla bile iletişim kurabilecek kadar duygusal ama aynı zamanda ağır yaralıyken bile pes etmeyip savaşacak kadar cesur biriydi."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Tristan?oldid=38654419",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:59:05Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Tristan](https://tr.wikipedia.org/wiki/Tristan?oldid=38654419) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Tristan",
+    "oldid": 38654419,
+    "revision_timestamp": "2026-11-22T05:32:38Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Tristan?oldid=38654419",
+    "redirected_from": "Tristan",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Tristan",
+        "oldid": 38654419,
+        "permalink": "https://tr.wikipedia.org/wiki/Tristan?oldid=38654419"
+      }
+    ],
+    "record_id": "tristan"
+  }
+}

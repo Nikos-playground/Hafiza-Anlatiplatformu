@@ -1,0 +1,63 @@
+{
+  "id": "berber-paradoksu",
+  "type": "E5_Event",
+  "title": "Berber paradoksu",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "mantik",
+  "core_sentence": "Berber paradoksu, Russel paradoksundan türetilmiş bir bulmacadır.",
+  "detail_sentences": [
+    "Berber paradoksu, Russel paradoksundan türetilmiş bir bulmacadır.",
+    "Bizzat Bertrand Russell tarafından paradoksu örneklemek için kullanılmıştır.",
+    "Fakat bu örneği kendisine öneren isimsiz bir kişiye atfetmiştir.",
+    "Sadece bir erkek berberin olduğu bir kasaba düşünün.",
+    "Bu kasabada, her erkek şunlardan birisini yaparak daima tıraşlı gezmektedir: Kendini tıraş ederek ya da berbere giderek.",
+    "Farklı şekilde ifade edersek: Berber, sadece kasabadaki kendini tıraş etmeyen erkekleri tıraş eder.",
+    "Bunlar aşağıdaki paradoksal soru haricinde mantıklı görünmektedir: Berberi kim tıraş ediyor?",
+    "Bu soru bir paradoks yaratmaktadır.",
+    "Berber sadece aşağıdaki kişilerden biri tarafından tıraş edilebilir: kendisi, berber (yine kendisi).",
+    "Fakat, bu seçeneklerden hiçbiri geçerli değildir.",
+    "Çünkü; Eğer bu kişi kendini tıraş ederse, berber (kendisi) tarafından tıraş edilmemeli.",
+    "Eğer bu kişi kendini tıraş etmezse, berber (kendisi) tarafından tıraş edilmeli.",
+    "Birinci derece mantıkta ifadesi. (\\exists x ) (berber(x) \\wedge (\\forall y) (\\neg tiras(y, y) \\Leftrightarrow tiras(x, y))) Bu mantıksal cümle, evrensel niceleyici yüzünden doğrulanamaz (çelişkidir).",
+    "Evrensel niceleyici y, berber de dahil tanım kümesindeki bütün elemanları içerecektir.",
+    "Sonuçta, y'ye x değeri verildiğinde cümle şu şekilde yeniden yazılabilir: \\neg tiras(x,x) \\Leftrightarrow tiras(x,x) , bu da şu şekilde sadeleştirilir: tiras(x, x) \\wedge \\neg tiras(x,x) ki bu da bir çelişkidir.",
+    "Berber paradoksunun, değiştirilmiş bir versiyonu zaman zaman zeka sorusu olarak kullanılmaktadır.",
+    "Bu versiyonda berber hakkında bilgi verilmemektedir.",
+    "Çözümse; berberin kadın (ya da çocuk, goril, başka bir kasabadan bir erkek veya \"kasabadan bir erkek\" dışından herhangi bir şey) oluşudur.",
+    "Bu durum bir paradoks yaratmamaktadır; Berber paradoksunun oluşması için berberin \"kendini tıraş etmeyen herkesi tıraş etme\" iddiasının kendisini de kapsaması gerekmektedir.",
+    "Berberin sakal bıraktığı ya da köse olduğu durumlardaysa sorudaki paradoks sürmektedir.",
+    "Çünkü başta verilen şartlara göre, berber kendini tıraş etmeyen herkesi tıraş etmek zorundadır.",
+    "Proposition of the Barber's Paradox Joyce, Helen.",
+    "Edsger Dijkstra'nın problemi ele alışı"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında. Artık cümleler denetimde kaldırıldı.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Berber_paradoksu?oldid=34407766",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:36:55Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Berber paradoksu](https://tr.wikipedia.org/wiki/Berber_paradoksu?oldid=34407766) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Berber paradoksu",
+    "oldid": 34407766,
+    "revision_timestamp": "2024-11-27T07:57:39Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Berber_paradoksu?oldid=34407766",
+    "redirected_from": "Berber paradoksu",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Berber paradoksu",
+        "oldid": 34407766,
+        "permalink": "https://tr.wikipedia.org/wiki/Berber_paradoksu?oldid=34407766"
+      }
+    ],
+    "record_id": "berber-paradoksu"
+  }
+}

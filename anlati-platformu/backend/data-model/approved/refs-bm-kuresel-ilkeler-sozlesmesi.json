@@ -1,0 +1,49 @@
+{
+  "record_id": "bm-kuresel-ilkeler-sozlesmesi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "acil-telefon-numarasi",
+      "title": "Acil telefon numarası",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ag-toplumu",
+      "title": "Ağ toplumu",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "akademik-disiplin",
+      "title": "Akademik disiplin",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "algi-yonetimi",
+      "title": "Algı yönetimi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "antisosyal-kisilik-bozuklugu",
+      "title": "Antisosyal kişilik bozukluğu",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "aromantizm",
+      "title": "Aromantizm",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "artvin-coruh-universitesi",
+      "title": "Artvin Çoruh Üniversitesi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

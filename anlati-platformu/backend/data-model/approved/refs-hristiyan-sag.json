@@ -1,0 +1,49 @@
+{
+  "record_id": "hristiyan-sag",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "aczmendi",
+      "title": "Aczmendi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "allahsukur-pasazade",
+      "title": "Allahşükür Paşazade",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bengi-donus",
+      "title": "Bengi dönüş",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "devlet-ateizmi",
+      "title": "Devlet ateizmi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "humanistik-yahudilik",
+      "title": "Hümanistik Yahudilik",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "islam-milleti",
+      "title": "İslam Milleti",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "islamofobi",
+      "title": "İslamofobi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

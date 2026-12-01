@@ -1,0 +1,66 @@
+{
+  "id": "ekonometri",
+  "type": "E5_Event",
+  "title": "Ekonometri",
+  "time_span": {
+    "begin": "1965",
+    "end": "2010"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "mantik",
+  "core_sentence": "Ekonometri, iki veya daha fazla verinin, birbirleri arasındaki ilişkiyi ve bu ilişkiden yola çıkarak, matematik, istatistik ve bilgisayar bilimi aracılığıyla ekonomik ilişkilerin ampirik bir biçimde değerlendirilerek, bu veriler arasındaki ilişkiyi inceleyen bilim dalıdır.",
+  "detail_sentences": [
+    "Ekonometri, iki veya daha fazla verinin, birbirleri arasındaki ilişkiyi ve bu ilişkiden yola çıkarak, matematik, istatistik ve bilgisayar bilimi aracılığıyla ekonomik ilişkilerin ampirik bir biçimde değerlendirilerek, bu veriler arasındaki ilişkiyi inceleyen bilim dalıdır.",
+    "Günümüzde daha güçlü bilgisayar yazılımların varlığıyla ekonometrik analizlerin gücü artmıştır.",
+    "Etimolojik olarak \"ekonomik ölçüm\" anlamına gelmektedir.",
+    "Matematiksel İktisat, İstatistik ve Ekonomi Teorisi'nin bir birleşiminden oluşur.",
+    "Ekonomik teorinin, ampirik analizle sınanmasını mümkün kılar.",
+    "Örneğin, talep eğrisinin Ekonomi Teorisinin öngördüğü gibi aşağı doğru eğimli (negatif eğimli) olup olmadığı ekonometrik yöntemlerle test edilir.",
+    "Ekonomi Teorisi eğim katsayısının kesin değeri hakkında bir yorumda bulunmazken, Ekonometri ile eğim katsayısının değeri kestirilmeye çalışılır.",
+    "Talep eğrisi örneğinde bir malın fiyatında meydana gelen bir birimlik artışın, talep miktarında herhangi bir azalmaya yol açıp açmadığı, azalma oluyorsa belli bir aralıkta yaklaşık olarak ne kadar bir azalmayı beraberinde getirdiği ekonometri ile ölçülür.",
+    "Ekonometrinin en çok kullanılan yöntemi Regresyon analizidir.",
+    "Ekonometrik çözümlemeler iki ana dalda incelenebilir.",
+    "Birincisi zaman serisi analizi, bir diğeri ise yatay kesit analizidir.",
+    "Zaman serisi analizi değişkenlerin bir zaman aralığı üzerindeki değerlerini ve bu değerlerin farklı değişkenler için birbirleriyle karşılaştırılmasına dayanır.",
+    "Yatay kesit analizi ise tek bir zaman noktasında farklı değişkenlerin incelenmesine dayanır.",
+    "Örneğin 1990-2000 yılları arasında ekonomik büyüme ve istihdam arasındaki ilişki tek bir ülke için incelendiğinde zaman serisi analizi, 1990 yılı üzerinde farklı ülkelerin istihdam ve ekonomik büyüme rakamları incelendiğinde yatay kesit analizi yapılmış olur.",
+    "Zaman serileri ve yatay kesit verileri bir arada kullanıldığında ise panel veri analizi denen yöntem uygulanır.",
+    "Örneğe göre bu analiz 1990 ile 2000 yılları arasında 20 farklı ülkenin istihdam ve ekonomik büyüme rakamları analiz edildiğinde panel veri teknikleri kullanılır.",
+    "İki değişkenli tek denklemli doğrusal ekonometrik model.",
+    "Bu katsayı kestirimleri kullanılması ile her bir gelir miktarı için yaklaşık ne kadar harcama yapılacağı hakkında tahminler elde edilebilir.",
+    "Bu iki değişkenli doğrusal modelin sağlıklı tahmin vermesi için bu doğrusal modelin özellikle hata teriminin istenen temel varsayımlara sahip olması gerekir.",
+    "Aksi takdirde yanıltıcı sonuçlar elde edilebilir.",
+    "Çok değişkenli tek denklemli doğrusal ekonometrik model.",
+    "Y t : Bağımlı (açıklanan) değişken X i, t : Bağımsız (açıklayıcı) değişken(ler), i = 1 ...",
+    "Temurlenk, Sinan (2010) EKONOMETRİ 1-2 (3.Baskı) Erzurum Atatürk Ü.",
+    "İİBF Kılıçbay, Ahmet (1965), Ekonometri, (Birinci baskı),İstanbul: İ.Ü.",
+    "Kılıçbay, Ahmet (1975), Ekonometrik Metotlar ve Araştırma,İstanbul: İ.Ü.",
+    "Kılıçbay, Ahmet (1980), Ekonometrinin Temelleri,,İstanbul: İ.Ü."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Ekonometri?oldid=38618005",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T21:10:37Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Ekonometri](https://tr.wikipedia.org/wiki/Ekonometri?oldid=38618005) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Ekonometri",
+    "oldid": 38618005,
+    "revision_timestamp": "2026-11-17T22:49:56Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Ekonometri?oldid=38618005",
+    "redirected_from": "Ekonometri",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Ekonometri",
+        "oldid": 38618005,
+        "permalink": "https://tr.wikipedia.org/wiki/Ekonometri?oldid=38618005"
+      }
+    ],
+    "record_id": "ekonometri"
+  }
+}

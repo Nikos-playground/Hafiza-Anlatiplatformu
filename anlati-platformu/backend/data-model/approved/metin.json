@@ -1,0 +1,65 @@
+{
+  "id": "metin",
+  "type": "E5_Event",
+  "title": "Metin",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "mantik",
+  "core_sentence": "Metin, çeşitli amaçlarla dilin belli kurallarına göre bir araya getirilen cümleler topluluğu, dil bütüncesidir.",
+  "detail_sentences": [
+    "Metin, çeşitli amaçlarla dilin belli kurallarına göre bir araya getirilen cümleler topluluğu, dil bütüncesidir.",
+    "Metindeki cümleler belli bir mantık sırasına ve dilbilgisi kurallarına göre dizilerek, bir ana düşünce veya tema etrafında şekillenir.",
+    "Ayrıca Türk Dil Kurumu'na göre \"metin\" sözcüğü; Bir yazıyı biçim, anlatım ve noktalama özellikleriyle oluşturan kelimelerin bütünü, tekst.",
+    "Bir metnin metinsel olabilmesi için taşıması gereken yedi ölçüt vardır; bağlaşıklık, bağdaşıklık, amaçlılık, benimsenirlik, bilgisellik, durumsallık ve metindeşlik.",
+    "Bağdaşıklık ve bağlaşıklık, bir yazıyı metne dönüştüren iki temel ilişki ağıdır.",
+    "Bağlaşıklık, metindeki sözcük ve tümcelerin dilbilgisi kurallarına uygun olarak bir araya getirilmesidir.",
+    "Bağdaşıklık, metindeki tümce ve sözcüklerin arasında anlam bakımından tutarlılık olmasıdır.",
+    "Bilgi ve belge yönetimine göre metin tanımlaması.",
+    "Bilgiye ulaşmanın hem çok kolay hem de çok zor olduğu şu son zamanlarda, insanların bilgi ihtiyacını karşılamak için basılı kaynaklara yönelmelerini beklemek oldukça yanlış bir düşünce biçimidir.",
+    "Bilgi patlaması teriminin tam anlamıyla karşıladığı bu bilgi çokluğu içerisindeki karmaşa, bilgiye olan talebin büyüklüğünü anlatmakla beraber; doğru bilgiye ulaşmanın zorluğunu da belirtmiş olur.",
+    "Günlük hayatta yapılan gazete, kitap, magazin okuma; radyo dinleme, televizyon ya da film izleme, bilgisayar kullanma gibi hareketler bilgiye ulaşmak için kullanılan yollardır.",
+    "Her şeyin bu kadar çok ve çabuk değiştiği bir zaman diliminde, bilgiye ulaşmak için en önemli araçlardan birisi olarak tanımlanan, bilgiye dayalı belgenin ham maddesi metnin ulaşım ve kullanım yollarının değişmemesini beklemek eksik bir düşüncedir.",
+    "İnternet üzerindeki bilginin kolay ulaşımlı ve esnek bir bağlantı paylaşımını sağlamak olarak tanımlanabilecek hypertext kelimesi yazılı metnin eski lineer kısıtlarının aşılması anlamına gelir.",
+    "Hipertekst belgeler birer iletişim araçlarıdır.",
+    "Bu iletişim aracı kullanım ve karakter özelliği olarak iki bölümde incelenebilir: Dinamik İletişim ve Statik İletişim.",
+    "Dinamik İletişim'e ait belgeler kısa ömürlüdür ve tekrar edilebilirliği olmayan enstantane bir özellik taşır.",
+    "Web sayfaları, telefon, televizyon, radyo bu tanımlama için bazı örneklerdir.",
+    "İkinci çeşidi ise Statik İletişimdir.",
+    "Statik İletişim'e ait belgeler ise kalıcı, tekrar edilebilir ve süreklilik arz eder.",
+    "Yazılı, basılı, kayıt altına alınmış her türlü bilginin yer aldığı iletişim araçları bu grup içinde düşünülür.",
+    "Haberin ya da bilginin anlaşılmaması durumunda geriye dönülebilindiği gibi, alıcının yorulması halinde dinlenmesi ve bıraktığı yerden devam etmesi mümkündür.",
+    "Hipertekst'in kullanım amacı, statik belgelere dayalı hipertekstlerin içindeki bilgilerin çapraz bağlantı koleksiyonlarıyla kullanılabilir olmasıdır.",
+    "Bu terimi ilk kullanan kişi olan Ted Nelson hipertekst için 'yazmanın en genel biçimi' ifadesini kullanmıştır.",
+    "Doğal yollar dışında çeşitli işlemlerden geçirerek bilgisayar tabanlı dijital çerçevede bilginin sunulması işine denir.",
+    "Multimedia and Hypertext: The Internet and Beyond Forming the Text, Performing the Work Digital Literature: From Text to Hypertext and Beyond Participatory knowledge-management design:A semiotic approach-Stefano Valtolina, BarbaraRitaBarricelli, YvonneDittrich"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Metin?oldid=35988800",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:41:24Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Metin](https://tr.wikipedia.org/wiki/Metin?oldid=35988800) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Metin",
+    "oldid": 35988800,
+    "revision_timestamp": "2025-09-06T20:06:03Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Metin?oldid=35988800",
+    "redirected_from": "Metin",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Metin",
+        "oldid": 35988800,
+        "permalink": "https://tr.wikipedia.org/wiki/Metin?oldid=35988800"
+      }
+    ],
+    "record_id": "metin"
+  }
+}

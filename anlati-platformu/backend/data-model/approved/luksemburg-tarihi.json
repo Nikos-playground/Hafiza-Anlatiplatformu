@@ -1,0 +1,55 @@
+{
+  "id": "luksemburg-tarihi",
+  "type": "E5_Event",
+  "title": "Lüksemburg tarihi",
+  "time_span": {
+    "begin": "1354",
+    "end": "2007"
+  },
+  "actors": [],
+  "place": "Roma",
+  "discipline": "tarih",
+  "core_sentence": "Lüksemburg tarihi günümüzdeki Lüksemburg Büyük Dükalığı'nın sınırları içinde kalan bölgelerin tarih öncesi zamanlardan günümüze kadar süregelen tarihidir.",
+  "detail_sentences": [
+    "Lüksemburg tarihi günümüzdeki Lüksemburg Büyük Dükalığı'nın sınırları içinde kalan bölgelerin tarih öncesi zamanlardan günümüze kadar süregelen tarihidir.",
+    "Bu küçük ülkenin tarihi 963'te kont Siegfried'in Lütteburg kalesini kurdurmasıyla başlar.",
+    "15. yüzyılda 4 Kutsal Roma Cermen İmparatoru Lüksemburg'dan seçilmiştir.",
+    "Karl, Lüksemburg'u 1354'te dükalığa dönüştürmüştür.",
+    "1443'te Bourgogne Hanedanının eline geçen ve yüzyıllarca yabancı ülkelerin egemenliğinde yaşayan dükalık Bourgogne Hanedanından Marie'nin Avusturya imparatoru I.",
+    "Maximilian ile evlenmesi sonucu Habsburglara geçmiştir.",
+    "Habsburgların bölünmesi ile Lüksemburg ailenin İspanyol koluna geçti.",
+    "1697'de Habsburgların geri aldığı ülke 1794'te yine Fransız işgaline uğradı.",
+    "1815'e kadar Fransız egemenliği altında kalan ülke Viyana Kongresi'nde bağımsız bir Büyük Dükalık olarak Hollanda'ya geçmiştir.",
+    "1830 ayaklanmasından sonra Belçika'nın bir parçası haline gelmiştir.",
+    "Napoléon'un ele geçirme girişiminin başarısızlığa uğramasından sonra 1827'de bağımsızlığa kavuşan Lüksemburg Büyük Dükalığı büyük devletlerin himayesi altına alınmış ve 1868'de üstünde birçok değişiklikler yapılmasına rağmen günümüzde de aynen geçerli olan anayasa kullanılmaktadır.",
+    "1868 yılından bu yana yansızlık politikası uygulamasına karşın her iki dünya savaşında da Alman işgalinde kalan Lüksemburg, 1947 Mart'ında Belçika ve Hollanda'yla iktisat ve gümrük birliği Benelüks'ü oluşturdu.",
+    "1949'da NATO'ya, 1957'de Avrupa Ekonomik Topluluğuna üye oldu.",
+    "Lüksemburg'un başkenti Lüksemburg 2007 yılında Avrupa kültür başkenti seçildi.",
+    "19. yüzyılda Lüxemburg'dan göç edenler Lüksemburg Tarihi: Özgün belgeler Lüksemburg tarihi Lüksemburg'un tarihsel haritası 1789 Lüksemburg Ulusal Askeri Tarih Müzesi"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/L%C3%BCksemburg_tarihi?oldid=30490916",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:17:49Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Lüksemburg tarihi](https://tr.wikipedia.org/wiki/L%C3%BCksemburg_tarihi?oldid=30490916) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Lüksemburg tarihi",
+    "oldid": 30490916,
+    "revision_timestamp": "2023-10-31T14:11:35Z",
+    "permalink": "https://tr.wikipedia.org/wiki/L%C3%BCksemburg_tarihi?oldid=30490916",
+    "redirected_from": "Lüksemburg tarihi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Lüksemburg tarihi",
+        "oldid": 30490916,
+        "permalink": "https://tr.wikipedia.org/wiki/L%C3%BCksemburg_tarihi?oldid=30490916"
+      }
+    ],
+    "record_id": "luksemburg-tarihi"
+  }
+}

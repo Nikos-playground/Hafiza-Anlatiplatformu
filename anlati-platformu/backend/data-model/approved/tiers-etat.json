@@ -1,0 +1,52 @@
+{
+  "id": "tiers-etat",
+  "type": "E5_Event",
+  "title": "Tiers état",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "Fransa",
+  "discipline": "sosyoloji",
+  "core_sentence": "Tiers état (diğer bir deyişle üçüncü toplumsal tabaka), sınıf kavramından önce Fransa'da var olan üç toplumsal tabaka dan biriydi.",
+  "detail_sentences": [
+    "Tiers état (diğer bir deyişle üçüncü toplumsal tabaka), sınıf kavramından önce Fransa'da var olan üç toplumsal tabaka dan biriydi.",
+    "Bu tabakada burjuvalar, zanaatkarlar, köylüler ve işçiler bulunuyordu.",
+    "Diğer iki tabaka ise asiller (kılıçlılar) ve din adamlarıydı (cübbeliler).",
+    "Asiller/soylular ve din adamlarının karşısında sayıca toplumda çok daha fazla olmalarına rağmen siyasal etkisi çok düşük olan bu grup, Fransız Devrimi'nin oluşumunu etkilemiştir.",
+    "Fiziksel emek ve gıda kıtlığıyla geçen zor bir hayatları olan bu insanların başka bir sınıfa geçmesi son derece nadirdi; geçenler genellikle savaşta gösterdikleri olağanüstü cesaret nedeniyle ödüllendiriliyor veya dini hayata giriyorlardı.",
+    "Kentlerde yaşayan kesim ücretli işçilerden oluşuyordu.",
+    "Kırsal kesimde ise kendi topraklarına sahip olan ve refah içinde yaşayabilen özgür köylüler ve soylunun topraklarında çalışan köylüler/serflerle birlikte, Fransız Devrimi başladığında Üçüncü Katman'da tahminen 27 milyon köylü vardı.",
+    "Özgür köylüler, diğer sınıflara kıyasla daha yüksek vergiler ödüyorlardı.",
+    "Ayrıca, Birinci ve İkinci Katmanlar Üçüncü Katman'ın emeğine bağımlıydı, bu da onların aşağı statüsünü daha da belirgin hale getiriyordu.",
+    "Emmanuel-Joseph Sieyes'in \"Üçüncü Sınıf Nedir?\" kitabı , bu tarihsel ve toplumsal sürecin felsefi ve hukuki boyutlarını anlatır.",
+    "Sieyes'e göre Üçüncü Katman'dan oluşan yeni bir ulus ve onun yapacağı yeni bir Anayasa gerekliydi.",
+    "Üçüncü Katman'ın her şey olmak istediğini söyleyen Sieyes ve kitabı, Devrimcileri oldukça etkilemiştir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Tiers_%C3%A9tat?oldid=38416561",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:57:41Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Tiers état](https://tr.wikipedia.org/wiki/Tiers_%C3%A9tat?oldid=38416561) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Tiers état",
+    "oldid": 38416561,
+    "revision_timestamp": "2026-11-01T23:55:36Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Tiers_%C3%A9tat?oldid=38416561",
+    "redirected_from": "Tiers état",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Tiers état",
+        "oldid": 38416561,
+        "permalink": "https://tr.wikipedia.org/wiki/Tiers_%C3%A9tat?oldid=38416561"
+      }
+    ],
+    "record_id": "tiers-etat"
+  }
+}

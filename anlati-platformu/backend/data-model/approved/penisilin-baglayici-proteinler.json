@@ -1,0 +1,66 @@
+{
+  "id": "penisilin-baglayici-proteinler",
+  "type": "E5_Event",
+  "title": "Penisilin bağlayıcı proteinler",
+  "time_span": {
+    "begin": "2000",
+    "end": "2000"
+  },
+  "actors": [],
+  "place": "Çin",
+  "discipline": "edebiyat",
+  "core_sentence": "Penisilin bağlayıcı proteinler (PBP 'ler), penisiline olan yakınlıkları ve bağlanmaları ile karakterize edilen bir grup proteindir.",
+  "detail_sentences": [
+    "Penisilin bağlayıcı proteinler (PBP 'ler), penisiline olan yakınlıkları ve bağlanmaları ile karakterize edilen bir grup proteindir.",
+    "Penisilin bağlayıcı protein 2A (PBP2A) proteininin varlığı, metisiline dirençli Staphylococcus aureusta (MRSA) görülen antibiyotik direncinden sorumludur.",
+    "Her organizmada genellikle birkaç tane olmak üzere çok sayıda PBP vardır ve bunlar hem membrana bağlı hem de sitoplazmik proteinler olarak bulunur.",
+    "Farklı PBP'ler hücre başına farklı sayılarda bulunur ve penisilin için farklı afinitelere sahiptir.",
+    "PBP'lerden evrimleşen proteinler birçok yüksek organizmada görülür ve memeli LACTB proteinini içerir.",
+    "PBP'ler üzerinde yapılan araştırmalar, yeni yarı sentetik β-laktamların keşfedilmesine yol açmıştır; burada orijinal penisilin molekülü üzerindeki yan zincirlerin değiştirilmesi, PBP'lerin penisiline olan afinitesini artırmış ve böylece direnç geliştiren bakterilerde etkinliği artırmıştır.",
+    "Birçok bakterinin normal bir bileşenidirler; bu isim sadece proteinin keşfedilme şeklini yansıtmaktadır.",
+    "Tüm β-laktam antibiyotikler (glutamin sentetazı inhibe eden tabtoksinin-β-lactam hariç) bakteri hücre duvarı sentezi için gerekli olan PBP'lere bağlanır.",
+    "PBP'ler genellikle yüksek molekül ağırlıklı (YMA) ve düşük molekül ağırlıklı (DMA) kategoriler olarak sınıflandırılır.",
+    "PBP'lerin tümü, bakteri hücre duvarlarının ana bileşeni olan peptidoglikan sentezinin son aşamalarında yer alır.",
+    "Bakteriyel hücre duvarı sentezi, bakterilerde büyüme, hücre bölünmesi (dolayısıyla üreme) ve hücresel yapının korunması için gereklidir.",
+    "PBP'lerin inhibisyonu, hücre duvarı yapısında kusurlara ve hücre şeklinde düzensizliklere, örneğin filamentasyona, psödomultisellüler formlara, sferoplast oluşumuna yol açan lezyonlara ve nihai hücre ölümü ve lizise yol açar.",
+    "PBP'lerin lipid ara ürünlerinden çapraz bağlı peptidoglikan sentezleme sürecinde yer alan bir dizi reaksiyonu katalize ettiği ve D -alaninin peptidoglikan öncülünden uzaklaştırılmasına aracılık ettiği gösterilmiştir.",
+    "Saflaştırılmış enzimlerin aşağıdaki reaksiyonları katalize ettiği gösterilmiştir: D -alanin karboksipeptidaz, peptidoglikan transpeptidaz ve peptidoglikan endopeptidaz.",
+    "Üzerinde çalışılan tüm bakterilerde, enzimlerin yukarıdaki reaksiyonlardan birden fazlasını katalize ettiği gösterilmiştir.",
+    "Enzimin penisiline duyarsız bir transglikozilaz N-terminal alanı (lineer glikan iplikçiklerinin oluşumunda rol oynar) ve penisiline duyarlı bir transpeptidaz C-terminal alanı (peptit alt birimlerinin çapraz bağlanmasında rol oynar) vardır ve aktif bölgedeki serin, PBP ailesinin tüm üyelerinde korunur.",
+    "Bazı düşük molekül ağırlıklı PBP'ler MreB hücre iskeleti ile ilişkilidir ve hücre büyümesi sırasında petipdoglikanı yönlendirilmiş bir şekilde yerleştirerek hücre etrafındaki dönüşünü takip eder.",
+    "Buna karşılık, yüksek molekül ağırlıklı PBP'ler MreB'den bağımsızdır ve peptidoglikandaki kusurları tespit edip onararak hücre duvarı bütünlüğünü korur.",
+    "PBP'ler β-laktam antibiyotiklere bağlanırlar çünkü kimyasal yapı olarak peptidoglikanı oluşturan modüler parçalara benzerler.",
+    "Penisiline bağlandıklarında, β-laktam amid bağı koparak PBP'lerin aktif bölgesindeki katalitik serin kalıntısı ile kovalent bir bağ oluşturur.",
+    "PBP'ler transpeptidazlar olarak adlandırılan bir enzim alt grubunun üyeleridir.",
+    "Bu geri dönüşü olmayan bir reaksiyondur ve enzimi inaktive eder.",
+    "Antibiyotikler ve direnç üzerindeki rolleri nedeniyle PBP'ler üzerine çok sayıda araştırma yapılmıştır.",
+    "Bakteriyel hücre duvarı sentezi ve sentezinde PBP'lerin rolü, seçici toksisite ilaçları için çok iyi bir hedeftir çünkü metabolik yollar ve enzimler bakterilere özgüdür.",
+    "Antibiyotiklere karşı direnç, PBP'lerin aşırı üretimi ve penisilinler için düşük afiniteye sahip PBP'lerin oluşumu (laktamaz üretimi gibi diğer mekanizmaların yanı sıra) yoluyla ortaya çıkmıştır.",
+    "Bu deneyler, proteine farklı amino asitler ekleyerek PBP'nin yapısını değiştirmekte ve ilacın proteinle nasıl etkileşime girdiğine dair yeni keşiflere olanak sağlamaktadır.",
+    "β-laktam halkası, tüm β-laktam antibiyotiklerde ortak olan bir yapıdır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Penisilin_ba%C4%9Flay%C4%B1c%C4%B1_proteinler?oldid=35977042",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Penisilin bağlayıcı proteinler](https://tr.wikipedia.org/wiki/Penisilin_ba%C4%9Flay%C4%B1c%C4%B1_proteinler?oldid=35977042) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Penisilin bağlayıcı proteinler",
+    "oldid": 35977042,
+    "revision_timestamp": "2025-09-03T22:21:14Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Penisilin_ba%C4%9Flay%C4%B1c%C4%B1_proteinler?oldid=35977042",
+    "redirected_from": "Penisilin bağlayıcı proteinler",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Penisilin bağlayıcı proteinler",
+        "oldid": 35977042,
+        "permalink": "https://tr.wikipedia.org/wiki/Penisilin_ba%C4%9Flay%C4%B1c%C4%B1_proteinler?oldid=35977042"
+      }
+    ]
+  }
+}

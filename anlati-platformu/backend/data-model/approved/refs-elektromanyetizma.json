@@ -1,0 +1,50 @@
+{
+  "record_id": "elektromanyetizma",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "bilim-elektromanyetizma-1865",
+      "title": "Elektromanyetizma: Maxwell",
+      "score": 0.99,
+      "reason": "Ortak kavram: elektromanyetizma"
+    },
+    {
+      "id": "kutlecekimsel-elektromanyetizma",
+      "title": "Kütleçekimsel elektromanyetizma",
+      "score": 0.99,
+      "reason": "Ortak kavram: elektromanyetizma"
+    },
+    {
+      "id": "termodinamik-tarihi",
+      "title": "Termodinamik tarihi",
+      "score": 0.99,
+      "reason": "Ortak kavram: clerk"
+    },
+    {
+      "id": "philosophi-naturalis-principia-mathematica",
+      "title": "Philosophiæ Naturalis Principia Mathematica",
+      "score": 0.99,
+      "reason": "Ortak kavram: tek"
+    },
+    {
+      "id": "henri-becquerel",
+      "title": "Henri Becquerel",
+      "score": 0.99,
+      "reason": "Ortak kavram: onun"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "ekonomi-bilim-dali",
+      "title": "Ekonomi (bilim dalı)",
+      "score": 0.81,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "elektromanyetizma-teorisinin-zaman-cizelgesi",
+      "title": "Elektromanyetizma teorisinin zaman çizelgesi",
+      "score": 0.74,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

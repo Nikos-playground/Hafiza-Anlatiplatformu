@@ -1,0 +1,50 @@
+{
+  "record_id": "deksippos-filozof",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "sirianos",
+      "title": "Sirianos",
+      "score": 0.99,
+      "reason": "Ortak kavram: antik"
+    },
+    {
+      "id": "arhelaos-filozof",
+      "title": "Arhelaos (filozof)",
+      "score": 0.99,
+      "reason": "Ortak kavram: antik"
+    },
+    {
+      "id": "onatas-filozof",
+      "title": "Onatas (filozof)",
+      "score": 0.99,
+      "reason": "Ortak kavram: birçok"
+    },
+    {
+      "id": "bizans-imparatorlugu-nda-felsefe",
+      "title": "Bizans İmparatorluğu'nda felsefe",
+      "score": 0.99,
+      "reason": "Ortak kavram: ancak"
+    },
+    {
+      "id": "diogenis-laertios",
+      "title": "Diogenis Laertios",
+      "score": 0.99,
+      "reason": "Ortak kavram: antik"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "annus-mirabilis-makaleleri",
+      "title": "Annus Mirabilis makaleleri",
+      "score": 0.93,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "hammurabi",
+      "title": "Hammurabi",
+      "score": 0.91,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

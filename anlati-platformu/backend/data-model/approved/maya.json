@@ -1,0 +1,56 @@
+{
+  "id": "maya",
+  "type": "E5_Event",
+  "title": "Maya",
+  "time_span": {
+    "begin": "1931",
+    "end": "1999"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "mantik",
+  "core_sentence": "Maya ile şu maddeler kastedilmiş olabilir: Biyoloji.",
+  "detail_sentences": [
+    "Maya ile şu maddeler kastedilmiş olabilir: Biyoloji.",
+    "Maya (biyoloji), genellikle tek hücreli, bazı türleri ise çok hücreli ökaryot yapılı mantarlar Peynir mayası, peynir üretimi için kullanılan bir dizi enzim Ekmek mayası, ekmek üretimi için kullanılan birkaç organizma türünün genel adı Bira mayası, bira üretimi için kullanılan organizma Halk ve diller.",
+    "Mayalar, Güney Amerika'da yaşamış bir uygarlık Maya dili, Mayaların kullandığı dil Maya el yazmaları Maya sit alanları listesi Mayalar (Avustralya), Maya dili (Avustralya), Badimaya language, Maya dili (Brezilya), Din ve mitoloji.",
+    "Maya (din), Hinduizm'de fiziksel alemin bir aldanma ve illüzyondan ibaret olduğunu kabul eden kavram Tarihteki kişi veya olaylar.",
+    "Maya Savaşı, Maya (Mısırlı) Maya (Koreli şarkıcı) (d.",
+    "1979), K-Pop şarkıcı Maya Angelou (d.",
+    "1931), Kanadalı aktris Maya Bouskilla (d.",
+    "1974), Meksikalı aktris Maya Plisetskaya (d.",
+    "1993), Kanadalı aktris Maya Rudolph (d.",
+    "1972), Amerikalı aktris Coğrafya yerleri.",
+    "Maya, Batı Avustralya, Batı Avustralya Maya Biosphere Reserve, Kuzey Guatemala Maya Karimata, Maya Dağları (Maya Mountains), Maya Nehri, Maya Dağı Maya Dağı (Balkan Dağları) Maya Dağı (Japonya) (Mount Maya), Teknoloji.",
+    "Autodesk Maya, 3 boyutlu tasarım ve animasyon yazılımı Kültür ve sanat.",
+    "Maya (Space: 1999), Maya the Bee, Maya of Mirinoi, Maya Chinn, Maya Do'Urden, Maya Gallo, Maya (Battlestar Galactica), Maya Fey, Maya Herrera, Maya Santos, Maya (Killer Instinct), Sanat, film, edebiyat, müzik, TV.",
+    "Maya, Jostein Gaarder romanı (1999).",
+    "Maya (film), Maya (1966 film), Maya (TV dizisi), Maya Memsaab, Maya with Doll, Tamperer featuring Maya, Veil of Maya, Maya (dergi) Maya, Türk Halk Müziği'nde bir usul Francisco Goya'nın tabloları Çıplak Maya, Francisco Goya'nın bir tablosu Giyinik Maya, Francisco Goya'nın bir tablosu Diğer.",
+    "Club Deportivo Maya, Maya Gold (candy),"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Maya?oldid=35139686",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:13:39Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Maya](https://tr.wikipedia.org/wiki/Maya?oldid=35139686) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Maya",
+    "oldid": 35139686,
+    "revision_timestamp": "2025-03-23T03:05:29Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Maya?oldid=35139686",
+    "redirected_from": "Maya",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Maya",
+        "oldid": 35139686,
+        "permalink": "https://tr.wikipedia.org/wiki/Maya?oldid=35139686"
+      }
+    ],
+    "record_id": "maya"
+  }
+}

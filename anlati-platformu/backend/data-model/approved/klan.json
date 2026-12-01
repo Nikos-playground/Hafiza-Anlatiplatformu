@@ -1,0 +1,57 @@
+{
+  "id": "klan",
+  "type": "E5_Event",
+  "title": "Klan",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "antropoloji",
+  "core_sentence": "Klan (İngilizce: Clan), gerçek ya da varsayılan ortak bir atadan geldiklerine inanılan bireylerden oluşan, akrabalık ve soy bağına dayalı toplumsal bir gruptur.",
+  "detail_sentences": [
+    "Klan (İngilizce: Clan), gerçek ya da varsayılan ortak bir atadan geldiklerine inanılan bireylerden oluşan, akrabalık ve soy bağına dayalı toplumsal bir gruptur.",
+    "Antropoloji de klan, soy temelli toplumsal örgütlenmenin temel biçimlerinden biri olarak kabul edilir.",
+    "Klan üyeleri ortak bir ataya, totem e veya tarihsel kökene dayandıklarına inanabilir; ancak bu bağın her zaman soy kayıtlarıyla kanıtlanması gerekmez.",
+    "Birçok toplumda klanlar evlilik kuralları, toplumsal dayanışma, miras ilişkileri ve siyasal örgütlenme gibi alanlarda önemli işlevler üstlenmiştir.",
+    "Klanlar, üyelerinin ortak bir atadan geldiklerine inandıkları akrabalık gruplarıdır.",
+    "Bu ortak köken gerçek soy bağına dayanabileceği gibi, geleneksel anlatılar veya mitolojik bir ata etrafında da şekillenebilir.",
+    "Klan üyeliği birçok toplumda doğum yoluyla kazanılır ve bireyin toplumsal kimliğinin önemli bir parçasını oluşturur.",
+    "Birçok toplumda klanlar, evlilik kurallarının düzenlenmesinde önemli rol oynar.",
+    "Aynı klan üyeleri arasında evliliğin yasaklanması veya sınırlandırılması (eksogami) birçok geleneksel toplumda görülen uygulamalardan biridir.",
+    "Bununla birlikte bu kurallar toplumdan topluma farklılık gösterebilir.",
+    "Klanlar, birçok geleneksel toplumda yalnızca akrabalık ilişkilerini tanımlamakla kalmaz; aynı zamanda toplumsal dayanışmanın sağlanması, karşılıklı yardımlaşmanın örgütlenmesi ve ortak kimliğin sürdürülmesinde de önemli rol oynar.",
+    "Bazı toplumlarda klanlar, siyasal otorite nin oluşumu, anlaşmazlıkların çözümü ve ortak mülkiyetin yönetimi gibi işlevler de üstlenebilir.",
+    "Klan temelli toplumsal örgütlenmeler, yazılı tarihten önce birçok avcı-toplayıcı ve erken tarım toplumunda ortaya çıkmıştır.",
+    "Antropologlara göre klanlar, ortak köken inancı etrafında şekillenen akrabalık grupları olarak toplumsal dayanışmanın sağlanması ve kaynakların paylaşılmasında önemli rol oynamıştır.",
+    "Klan sistemi tarih boyunca Afrika, Asya, Amerika ve Okyanusya'daki birçok toplumun yanı sıra İskoçya ve İrlanda gibi bölgelerde de farklı biçimlerde gelişmiştir.",
+    "Özellikle İskoç klanları, Orta Çağ'dan itibaren ortak soy, toprak ve bağlılık esasına dayanan toplumsal ve siyasal örgütlenmeleriyle tanınmıştır.",
+    "Modern devlet yapılarının yaygınlaşmasıyla birlikte klanların siyasal ve hukuki işlevleri birçok ülkede azalmış olsa da, bazı toplumlarda sosyal kimlik, kültürel miras ve geleneksel dayanışma unsuru olarak varlıklarını sürdürmektedir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Klan?oldid=37762860",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:14:49Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Klan](https://tr.wikipedia.org/wiki/Klan?oldid=37762860) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Klan",
+    "oldid": 37762860,
+    "revision_timestamp": "2026-08-14T19:05:21Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Klan?oldid=37762860",
+    "redirected_from": "Klan",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Klan",
+        "oldid": 37762860,
+        "permalink": "https://tr.wikipedia.org/wiki/Klan?oldid=37762860"
+      }
+    ],
+    "record_id": "klan"
+  }
+}

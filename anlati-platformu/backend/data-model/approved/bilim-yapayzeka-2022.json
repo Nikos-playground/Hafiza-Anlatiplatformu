@@ -1,0 +1,100 @@
+{
+  "id": "bilim-yapayzeka-2022",
+  "type": "E5_Event",
+  "title": "Yapay Zekâ: ChatGPT ve LLM'ler",
+  "time_span": {
+    "begin": "2022",
+    "end": "2022"
+  },
+  "actors": [
+    "OpenAI"
+  ],
+  "place": "ABD",
+  "discipline": "bilim",
+  "core_sentence": "ChatGPT, yapay zekâyı kitlelere ulaştırdı.",
+  "detail_sentences": [
+    "ChatGPT, OpenAI tarafından geliştirilen ve diyalog konusunda uzmanlaşmış bir üretken yapay zekâ sohbet botudur.",
+    "Bu sohbet botu, denetimli ve takviyeli öğrenme teknikleriyle ince ayar yapılmış büyük bir dil modeline dayanır. Yapay zeka patlamasını hızlandırdığı kabul edilmektedir. Yapay zekâ (YZ) alanına yönelik sürekli hızlı yatırımların yapılmasına ve kamuoyunun bu alana dikkatinin çekilmesine yol açmıştır.",
+    "ChatGPT, OpenAI'nin tescilli önceden eğitilmiş üretken dönüştürücü (GPT) modelleri serisine dayanmaktadır ve gözetimli öğrenme ile insan geri bildirimlerinden gelen takviyeli öğrenmenin bir kombinasyonunu kullanarak konuşma uygulamaları için ince ayarlanmıştır.",
+    "ChatGPT'nin ilk versiyonu GPT-3 temelliydi; daha sonra gelişmiş sürümleri olan GPT-3.5, GPT-4 ve GPT-4o 7 Ağustos 2025 tarihinde GPT-5 ile güncellenmiştir.",
+    "Ocak 2023'e gelindiğinde ChatGPT, iki ayda 100 milyondan fazla kullanıcı kazanarak tarihin en hızlı büyüyen tüketici yazılım uygulaması haline geldi.",
+    "ChatGPT'nin piyasaya sürülmesi, Gemini, Claude, Llama, Ernie Bot ve Grok gibi rakip ürünlerin piyasaya sürülmesini teşvik etti. Microsoft, başlangıçta OpenAI'nin GPT-4'üne dayanan Microsoft Copilot'u piyasaya sürdü.",
+    "Mayıs 2024'te, Apple Inc. ile OpenAI arasında ChatGPT'nin Apple işletim sistemlerinin Apple Intelligence özelliğine entegre edildiği bir ortaklık duyuruldu.",
+    "Temmuz 2024 itibarıyla ChatGPT'nin web sitesi, dünya çapında en çok ziyaret edilen 10 web sitesi arasında yer almaktadır.",
+    "13 Mayıs 2024 itibarıyla OpenAI, ChatGPT'nin yeni dil modeli GPT-4o'yu Plus abonesi olmayan kullanıcıların da kısıtlı olarak kullanabileceğini açıkladı.",
+    "Açıklamaya göre ChatGPT Plus abonesi olmayan kullanıcılar da yeni GPT-4o modelini bir günlük kota ile kullanabilecek.",
+    "OpenAI, ChatGPT'yi Kasım 2022'de kullanıma sundu ve Ocak 2023 itibarıyla 100 milyondan fazla kullanıcıya ulaştığı bildirildi.",
+    "24 Kasım 2025 tarihinde GPT-5.1, 11 Aralık 2025'te GPT-5.2 sürümleri yayınlanmıştır.",
+    "3 Mart 2026'da ise GPT-5.3 Instant sürümü yayımlanmıştır.",
+    "ChatGPT, denetimli öğrenme ve pekiştirmeli öğrenme kullanılarak GPT-3.5'e ek olarak ayarlandı.",
+    "Ayrıca OpenAI, ChatGPT'yi daha fazla eğitmek ve ince ayar yapmak için kullanılabilecek ChatGPT kullanıcılarından veri toplamaya devam ediyor.",
+    "Ayrıca, ChatGPT 2021'den sonra meydana gelen olaylar hakkında sınırlı bilgiye sahiptir ve siyasi görüşlerini ifade etmesine veya siyasi aktivizmde bulunmasına izin verilmez.",
+    "Microsoft, OpenAI ile ortaklık kurdu ve 7 Şubat 2023'te Microsoft Bing'in \"yeni Bing\" adlı bir önizleme sürümünü piyasaya sürdü.",
+    "ChatGPT'den daha güçlü ve özellikle arama için özelleştirilmiş yeni nesil bir OpenAI büyük dil modeli olarak tanıtıldı.",
+    "Şubat 2023'te OpenAI, aylık ücreti 20 dolar olan ChatGPT Plus adlı premium bir hizmet başlattı.",
+    "14 Mart 2023'te yayınlanan GPT-4, API aracılığıyla ve premium ChatGPT kullanıcıları için kullanılabilir.",
+    "Mart 2023'te, ChatGPT Plus kullanıcıları üçüncü taraf pluginlere ve bir web tarama moduna (internet erişimi ile) erişebildi.",
+    "Mayıs 2023'te OpenAI, ChatGPT için bir iOS uygulaması yayınladı.",
+    "Temmuz 2023'te OpenAI, ilk olarak Bangladeş, Brezilya, Hindistan ve ABD'de kullanıma sunulan bir Android uygulamasını tanıttı.",
+    "OpenAI, macOS için ChatGPT uygulamasını Plus ve Team kullanıcılarına sunmuş ve geniş kullanıma açmayı planlamaktadır.",
+    "Ayrıca site yönetimi ChatGPT ve üretken yapay zeka araçlarının eksik veya hatalı platformları öne sürerek de kodları yanlış oluşturduğunu belirtti.",
+    "Yapay zekâ (İngilizce: Artificial intelligence, AI); hesaplama sistemlerinin öğrenme, akıl, problem çözme, algılama ve karar verme gibi tipik olarak insan zekâsıyla ilişkilendirilen görevleri yerine getirme yeteneğidir.",
+    "Bu düş, 1920'li yıllarda yazılan ve sonraları Isaac Asimov'u etkileyen modern bilimkurgu edebiyatının öncü yazarlarından Karel Čapek'in eserlerinde dışa vurmuştur.",
+    "adlı tiyatro oyununda yapay zekâya sahip robotlar ile insanlığın ortak toplumsal sorunlarını ele alarak 1920 yılında yapay zekânın insan aklından bağımsız gelişebileceğini öngörmüştür.",
+    "Microsoft 2019 yılında OpenAI LP'ye 1 milyar dolarlık bir yatırım sağlamış ve Ocak 2023'te ikinci birçok yıllık yatırım sağlamıştır; bu ikinci yatırımın 10 milyar dolar olduğu bildirilmektedir.",
+    "ChatGPT yazılı cevap veren botun yapımı da OpenAI'a aittir.",
+    "Bu geniş kullanıcı tabanı, ChatGPT'nin dil modeli alanında önemli bir yenilik olduğunu göstermektedir.",
+    "Kullanıcıların, ChatGPT'den aldıkları yanıtlara olumlu veya olumsuz oy vermelerine izin veriliyor; olumlu veya olumsuz oylama üzerine, ek geri bildirim içeren bir metin alanını da doldurabiliyorlar.",
+    "ChatGPT, insan konuşmalarını taklit etmenin ötesinde görevleri yerine getirebilen çok yönlü bir sohbet botudur.",
+    "Öncülü InstructGPT'den farklı olarak ChatGPT, karşı olgusal istemleri kabul ederek ve potansiyel olarak rahatsız edici çıktıları filtreleyerek zararlı ve aldatıcı yanıtları azaltmaya çalışır.",
+    "Buna rağmen, araştırmalar ChatGPT'nin oylama tavsiyesi uygulamalarından gelen siyasi ifadeler konusunda bir duruş sergilemesi istendiğinde çevre yanlısı, sol-özgürlükçü bir yönelim sergilediğini göstermektedir.",
+    "Ayrıca, ChatGPT'nin eğitim verileri, insan tanımlayıcılarını içeren istemlere verdiği yanıtlarda ortaya çıkabilecek algoritmik önyargıdan muzdariptir.",
+    "Bir örnekte ChatGPT, kadınların ve beyaz olmayan bilim insanlarının beyaz ve erkek bilim insanlarından daha aşağı olduğunu öne süren bir rap üreterek algoritmik önyargı sorununu vurgulamıştır.",
+    "Şirket, ChatGPT'nin güncellenmiş, ancak hala \"deneysel\" sürümünün yoğun dönemlerde erişim sağlayacağını, kesinti olmayacağını, yeni özelliklere öncelikli erişim ve daha yüksek yanıt hızları sağlayacağını vaat etti.",
+    "ChatGPT'nin gelişimiyle geniş bir halka açılması bu alandaki ilgi ve rekabeti artırdı.",
+    "ChatGPT, her ne kadar birçok sınırlama ve gelişim alanına sahip olsa da, doğal dil işleme teknolojisi sayesinde eriştiği anlama ve metin üretme düzeyi ile iş dünyasında bir dönüşüm potansiyeli sunduğunu gösterdi.",
+    "Doğal dil işleme yetkinlikleri ile ChatGPT'nin, müşteri hizmetleri, içerik oluşturma, satış ve pazarlama, insan kaynakları, eğitim, veri analizi, ürün geliştirme, yenilikçilik gibi birçok alanda mevcut iş yapış şekillerinde farklılaşma getireceği tartışılıyor.",
+    "New York Eğitim Departmanı, okul cihazları ve okul internet ağları içerisinde ChatGPT kullanımını yasakladı.",
+    "Öğrencileri tembelleştirdiği ve yazma ödevleri gibi eğitim süreci içerisindeki değerlendirme uygulamaları sekteye uğratacağı gerekçeleri öne sürülerek ChatGPT kullanımın New York eyaleti içerisinde bulunan lise, ortaokul, ilkokul gibi devlete bağlı kurumlarda yasaklanmış oldu.",
+    "2023 Şubat'ta Google, LaMDA AI programına dayalı Google Bard (Yeni ismiyle Google Gemini) adlı chatbotunu hizmete sundu.",
+    "Her iki yaklaşım da modelin performansını iyileştirmek için insan eğitmenleri kullandı.",
+    "Denetimli öğrenme durumunda modele, eğitmenlerin her iki tarafı da oynadığı konuşmalar sağlandı.",
+    "Pekiştirme adımında, insan eğitmenleri önce modelin önceki bir konuşmada oluşturduğu yanıtları sıraladı.",
+    "Bu sıralamalar, Yakın Politika Optimizasyonunun (PPO) birkaç yinelemesi kullanılarak modelin daha da ince ayarlandığı 'ödül modelleri' oluşturmak için kullanıldı.",
+    "Yakın Politika Optimizasyonu algoritmaları, bölge politikası optimizasyonu algoritmalarına güvenmek için uygun maliyetli bir fayda sunar ve hesaplama açısından pahalı işlemlerin çoğunu daha hızlı performansla ortadan kaldırırlar.",
+    "Modeller, Azure süper bilgi işlem altyapılarında Microsoft ile iş birliği içinde eğitilmiş olabilir."
+  ],
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/ChatGPT?oldid=38655289",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-23T18:51:48Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - ChatGPT](https://tr.wikipedia.org/wiki/ChatGPT?oldid=38655289), [Vikipedi - Yapay zekâ](https://tr.wikipedia.org/wiki/Yapay_zek%C3%A2?oldid=38231134) ve [Vikipedi - OpenAI](https://tr.wikipedia.org/wiki/OpenAI?oldid=38310990) sayfalarından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "ChatGPT",
+    "oldid": 38655289,
+    "revision_timestamp": "2026-11-23T18:51:48Z",
+    "permalink": "https://tr.wikipedia.org/wiki/ChatGPT?oldid=38655289",
+    "redirected_from": "ChatGPT",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "ChatGPT",
+        "oldid": 38655289,
+        "permalink": "https://tr.wikipedia.org/wiki/ChatGPT?oldid=38655289"
+      },
+      {
+        "article": "Yapay zekâ",
+        "oldid": 38231134,
+        "permalink": "https://tr.wikipedia.org/wiki/Yapay_zek%C3%A2?oldid=38231134"
+      },
+      {
+        "article": "OpenAI",
+        "oldid": 38310990,
+        "permalink": "https://tr.wikipedia.org/wiki/OpenAI?oldid=38310990"
+      }
+    ]
+  }
+}

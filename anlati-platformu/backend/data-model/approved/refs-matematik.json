@@ -1,0 +1,50 @@
+{
+  "record_id": "matematik",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "oklid-mo300",
+      "title": "Öklid: Geometrinin temelleri",
+      "score": 0.99,
+      "reason": "Ortak kavram: ifade"
+    },
+    {
+      "id": "matematigin-dallari",
+      "title": "Matematiğin dalları",
+      "score": 0.99,
+      "reason": "Ortak kavram: konu"
+    },
+    {
+      "id": "matematigin-ana-hatlari",
+      "title": "Matematiğin ana hatları",
+      "score": 0.99,
+      "reason": "Ortak kavram: hiçbir"
+    },
+    {
+      "id": "annus-mirabilis-makaleleri",
+      "title": "Annus Mirabilis makaleleri",
+      "score": 0.99,
+      "reason": "Ortak kavram: der"
+    },
+    {
+      "id": "platon-mo387",
+      "title": "Platon'un Akademia'sı",
+      "score": 0.99,
+      "reason": "Ortak kavram: felsefe"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "heterodoks-ekonomi",
+      "title": "Heterodoks ekonomi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "felsefe",
+      "title": "Felsefe",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

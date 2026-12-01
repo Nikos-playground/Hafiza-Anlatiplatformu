@@ -1,0 +1,50 @@
+{
+  "record_id": "turk-edebiyatinda-siir",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "pastoral-siir",
+      "title": "Pastoral şiir",
+      "score": 0.99,
+      "reason": "Ortak kavram: adlı"
+    },
+    {
+      "id": "ara-nesil-edebiyat",
+      "title": "Ara nesil (edebiyat)",
+      "score": 0.99,
+      "reason": "Ortak kavram: nda"
+    },
+    {
+      "id": "servet-i-funun-edebiyati",
+      "title": "Servet-i Fünûn edebiyatı",
+      "score": 0.99,
+      "reason": "Ortak kavram: şiiri"
+    },
+    {
+      "id": "cumhuriyet-donemi-turk-edebiyati",
+      "title": "Cumhuriyet dönemi Türk edebiyatı",
+      "score": 0.99,
+      "reason": "Ortak kavram: karşı"
+    },
+    {
+      "id": "erdal-oz-edebiyat-odulu",
+      "title": "Erdal Öz Edebiyat Ödülü",
+      "score": 0.99,
+      "reason": "Ortak kavram: şiiri"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "turkiye-de-mimarlik",
+      "title": "Türkiye'de mimarlık",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "onatas-filozof",
+      "title": "Onatas (filozof)",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

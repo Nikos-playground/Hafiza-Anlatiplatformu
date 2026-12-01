@@ -1,0 +1,65 @@
+{
+  "id": "yaratilis-destani-altay",
+  "type": "E5_Event",
+  "title": "Yaratılış Destanı (Altay)",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "edebiyat",
+  "core_sentence": "Yaratılış destanı, Türklerin Altaylara ait kozmogonik (evrenin yaratılışı üzerine) destanıdır.",
+  "detail_sentences": [
+    "Yaratılış destanı, Türklerin Altaylara ait kozmogonik (evrenin yaratılışı üzerine) destanıdır.",
+    "Ayrıca ilk Türk destanlarından olma özelliğine de sahiptir.",
+    "Asya kıtasının çeşitli bölgelerinde yaşayan Türk boyları ve Altay Türkleri arasında söylenmektedir.",
+    "Türk destanları arasında en eskisidir.",
+    "Radloff tarafından saptanıp yazıya geçirilmiştir.",
+    "Kahramanlarının olağanüstü eylemlerini coşkulu, törensel bir üslupla anlatan ve genellikle birkaç bölümden oluşan manzum yapıtlardır.",
+    "Bilinen en eski edebiyat türlerinden biridir.",
+    "Altay Dağları'nda söylenen yaratılış ve türeyiş destanları, değil yalnız Türklerin; bütün Orta Asya ile Sibirya'nın bile, en gelişmiş ve üzerinde ilgi ile durulan Türk mitolojisi verileridir.",
+    "Altay yaratılış destanında başlangıçta her yerin sularla kaplı olduğu anlatılmaktadır.",
+    "Tanrı Ülgen, kuşa dönüşerek suların üzerinde uçar ancak konacak bir yer bulamaz.",
+    "Bunun üzerine gökten gelen bir ses tanrı Ülgen'e denizin içinden çıkan bir taşa konmasını söyler.",
+    "Ülgen bu taşa konduğunda yerin ve göğün yaratılması gerektiğini düşünür ancak bunu nasıl yapacağını bilemez.",
+    "Suların içinde yaşayan dişi ruh Ak Ana, Ülgen'e yaratılışı nasıl gerçekleştireceğini anlatır.",
+    "Onun yardımıyla işe başlayan tanrı önce yeri, ardından göğü yaratmıştır.",
+    "Ardından da dünyanın dengesini sağlaması için üç balık yaratmış.",
+    "Balıklar dünyayı alttan destekleyerek başıboş gezmesine engel olmuşlar.",
+    "Altay efsanelerinde, büyük bir okyanusun ve suyun esas olmasına rağmen, onlara göre insanoğlu, sudan yaratılmamıştı: İnsanoğlu aslı yine topraktı.",
+    "Tanrı Ülgen deniz üstünde gezerken yüzen bir kara parçası görür.",
+    "Yaklaştığında toprağın üstünde balçığı fark eder.",
+    "Düşünür ki bu insan olsun o düşündükçe çamur insan suretine bürünür.",
+    "Hikâyenin devamında bu ilk insan olan Erlik Ülgen'e ihanet edecektir.",
+    "İran mitolojisinde de ilk insan, kil dediğimiz yapışkan topraktan yapılmıştı.",
+    "Onun için İranlılar ilk insana Kil Şah adını veriyorlardı.",
+    "Türkler ise daha çok, balçık üzerinde durmuşlardı.",
+    "Altay Şamanlığına Ait Materyaller (Çeviren: Zekeriya Karadavut, and Jannet Meyermanova)."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Yarat%C4%B1l%C4%B1%C5%9F_Destan%C4%B1_%28Altay%29?oldid=37573474",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:52:51Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Yaratılış Destanı (Altay)](https://tr.wikipedia.org/wiki/Yarat%C4%B1l%C4%B1%C5%9F_Destan%C4%B1_%28Altay%29?oldid=37573474) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Yaratılış Destanı (Altay)",
+    "oldid": 37573474,
+    "revision_timestamp": "2026-07-26T19:59:20Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Yarat%C4%B1l%C4%B1%C5%9F_Destan%C4%B1_%28Altay%29?oldid=37573474",
+    "redirected_from": "Yaratılış Destanı (Altay)",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Yaratılış Destanı (Altay)",
+        "oldid": 37573474,
+        "permalink": "https://tr.wikipedia.org/wiki/Yarat%C4%B1l%C4%B1%C5%9F_Destan%C4%B1_%28Altay%29?oldid=37573474"
+      }
+    ],
+    "record_id": "yaratilis-destani-altay"
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "id": "sudoku",
+  "type": "E5_Event",
+  "title": "Sudoku",
+  "time_span": {
+    "begin": "1892",
+    "end": "2010"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "mantik",
+  "core_sentence": "Sudoku (, (Sayı Yerleştirme olarak da bilinir) mantık tabanlı, kombinasyonel sayı yerleştirme bulmacasıdır.",
+  "detail_sentences": [
+    "Sudoku (, (Sayı Yerleştirme olarak da bilinir) mantık tabanlı, kombinasyonel sayı yerleştirme bulmacasıdır.",
+    "Klasik Sudoku, 9×9 boyutlarında bir diyagramda (kutu, blok veya bölge olarak da adlandırılabilen) çözülen ve her satır, her sütun ve her 3×3'lük karede 1'den 9'a kadar rakamların birer kez yer almasını gerektiren sayı tabanlı bir zekâ oyunudur.",
+    "Bulmaca hazırlayıcısı tek çözümü olması için iyi tasarlanmış belirli sayıları önceden kutucuklara yerleştirir.",
+    "Fransız gazeteleri 19. yüzyılda Sudoku bulmacalarının çeşitlerini yayınladı ve o zamandan sonra 1979'dan itibaren bulmaca kitaplarında Sayı Yerleştirmece olarak yerini aldı.",
+    "Modern Sudokunun geniş çapta yayılması ise 1986 yılınca Japon bulmaca firması Nikoli'nin Sudoku yani \"tekil sayı\" adı altında yayınlamasıyla başladı.",
+    "İlk olarak Amerikan gazetelerinde, sonrasında 2004'te The Timesda yayınlandı.",
+    "Wayne Gould'un bilgisayar programlaması sayesinde ise hızlı ve benzersiz bulmacalar ortaya çıkmış oldu.",
+    "Sayı bulmacaları, 19. yüzyılın sonlarına doğru Fransız bulmaca hazırlayıcısının sihirli karelerdeki sayıları kaldırarak denemeler yapmasıyla gazetelerde yerini almaya başladı.",
+    "Le Siècle, Paris günlük gazetesi, 19 Kasım 1892'de 3×3'lük sihirli karelerden oluşan 9×9'luk bulmacanın bazı kısımları doldurulmuş olarak yayınladı.",
+    "Yayınlanan bulmaca Sudoku değildi çünkü iki haneli sayılar barındırıyordu ve çözülmesi için mantıktan çok aritmetik gerekiyordu.",
+    "Ancak, her sıra, kolon ve alt kare grubuna aynı sayı eklenmesinden dolayı benzer karakteristikler gösteriyordu.",
+    "Kare sayıları ve bölge şekillerine göre çeşitler.",
+    "Her ne kadar 9×9 kare ve 3×3 gruplardan oluşsa da, birçok çeşidi mevcuttur.",
+    "Örnek bulmacalar 4×4 kare ve 2×2 gruptan oluşabilir; 5×5 kareden oluşanı Logi-5 adı altında pentomino; 6×6 kare ve 2×3 gruptan ve 7×7 kare ve altı gruptan oluşanı heptomino gibi.",
+    "Daha büyük karelerden veya farklı şekillerden (Suguru, Tectonic, Jigsaw Sudoku v.b.) oluşanları da mevcuttur.",
+    "The Times 12×12 kare \"Dodeka Sudoku\" yayınlarken, Dell Dergisi düzenli olarak 16×16 (içinde 1-16 arası sayı veya A-P arası harf kullanılanı) yayınlar.",
+    "Nikoli ise 25×25 \"Dev Sudoku\" sunmaktadır.",
+    "2010'da 100×100'lük kare Sudoku-zilla yayınlanmıştır.",
+    "Killer Sudoku, Sudoku ve Kakuro karışımlarından çeşitlenir.",
+    "İki Sudokunun bir grubu birleştirilmiş olarak paylaşmasıyla oluşur.",
+    "Gattai Sudoku Samurai Sudoku Sudoku küpü veya Rubik küp Zamanla birçok farklı çeşitleri de geliştirildi.",
+    "Bazıları üst üste geçmiş olarak kelebek, yel değirmeni veya çiçek gibi şekillere göre düzenlendi.",
+    "Bazıları mantıksal çözümlere göre karelendi.",
+    "Sayıların nereye konacağının bulunabilmesi için büyüktür (>) küçüktür (<) işaretlerinin ortak alanlara konduğu bulmacadır.",
+    "İlk Sudoku Dünya Şampiyonası İtalya'nın Lucca şehrinde 10-12 Mart 2006'da düzenlendi.",
+    "İkinci Sudoku Dünya Şampiyonası Çekya'nın Prag şehrinde 28 Mart-1 Nisan 2007'de düzenlendi.",
+    "Tekillerde kazanan Amerikalı Thomas Snyder, takım şampiyonu ise Japonya oldu.",
+    "Japonca \"Sayılar TEK olmalı\" anlamına gelen \"Suuji wa dokishin ni kagiru\" kelimelerinin kısaltması olan Sudoku, günümüzde Asya'dan, Avrupa ve Kuzey Amerika'ya da yayılan oldukça popüler bir oyundur.",
+    "Oyunun amacı verilen hücrelerde, her satır, sütun ve alt grupta sayıların veya harflerin (çeşidine göre) bir kez kullanılarak dizilmesidir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Sudoku?oldid=37417579",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:12:44Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Sudoku](https://tr.wikipedia.org/wiki/Sudoku?oldid=37417579) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Sudoku",
+    "oldid": 37417579,
+    "revision_timestamp": "2026-07-01T18:09:03Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Sudoku?oldid=37417579",
+    "redirected_from": "Sudoku",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Sudoku",
+        "oldid": 37417579,
+        "permalink": "https://tr.wikipedia.org/wiki/Sudoku?oldid=37417579"
+      }
+    ],
+    "record_id": "sudoku"
+  }
+}

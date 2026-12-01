@@ -1,0 +1,14 @@
+{
+  "record_id": "einstein-1905",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "wittgenstein-1921",
+      "type": "E5_Event",
+      "title": "Wittgenstein: Tractatus",
+      "score": 0.6,
+      "reason": "Bilim ve dil"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

@@ -1,0 +1,49 @@
+{
+  "record_id": "istanbul-beykent-universitesi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "2024-turkiye-sokak-kopekleri-protestolari",
+      "title": "2024 Türkiye sokak köpekleri protestoları",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "2025-2026-turkiye-protestolari",
+      "title": "2025-2026 Türkiye protestoları",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ailenin-karanlik-yuzu-ensest",
+      "title": "Ailenin Karanlık Yüzü: Ensest",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "altinci-filo-protestolari",
+      "title": "Altıncı Filo protestoları",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "apaci-altkultur",
+      "title": "Apaçi (altkültür)",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "arada",
+      "title": "Arada",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "baskiya-karsi-direnme-hakki",
+      "title": "Baskıya karşı direnme hakkı",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

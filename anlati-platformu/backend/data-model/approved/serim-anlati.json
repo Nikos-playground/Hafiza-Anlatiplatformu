@@ -1,0 +1,52 @@
+{
+  "id": "serim-anlati",
+  "type": "E5_Event",
+  "title": "Serim (anlatı)",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "edebiyat",
+  "core_sentence": "Serim (); Oyun, roman, hikâye, masal, senaryo vb. anlatı türlerinde kişilerin ve çevrenin tanıtıldığı, konunun, olayın anlatılmaya başlandığı bölümdür.",
+  "detail_sentences": [
+    "Serim (); Oyun, roman, hikâye, masal, senaryo vb. anlatı türlerinde kişilerin ve çevrenin tanıtıldığı, konunun, olayın anlatılmaya başlandığı bölümdür.",
+    "Mevcut Anlatı türünde; kim, nerede ve nasıl bir ortamda bulunuyor sorularına yanıt verilen bölümdür.",
+    "Bu bölüm mutlaka bir beklenti içerir.",
+    "Bu bölümde mekan, zaman, kahramanlar ve onların durumları sergilenir.",
+    "Bu bölümde olaylar ve kahramanlıklar henüz bir dramatik anlaşmazlık oluşturacak seviyeye gelmez.",
+    "Lakin izleyici söz konusu anlatı türünün trajik, dramatik ya da komik mi olduğunu anlayabilir.",
+    "Serim kısmı anlatı türünün izleyici ya da okuyu tarafından devam edilip edilmeyeceğini belirler.",
+    "Bu yüzden serim bölümü uzatılmamalı ve içinde çeşitli açılardan gelişmeye açık birçok olayın tohumlarını içermelidir.",
+    "Serim bölümü olayın gelişimini hazırlayacak belirtiler veya tasvirlerle başlamalıdır.",
+    "Ve izleyicinin merakını uyandırıcak birçok \"bilinmeyen\" ile dolu olmalıdır.",
+    "Sergilemenin en karakteristik özelliklerinden biri dramatik anlaşmazlıkları oluşturacak güçler arasındaki çözümün birçok çeşidini içermesidir.",
+    "Ama serim bölümünün bu sorunlardan herhangi birinin çözümünü içermesi yapıttaki önemli bir bozukluğu haber verir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Serim_%28anlat%C4%B1%29?oldid=32639728",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:23:41Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Serim (anlatı)](https://tr.wikipedia.org/wiki/Serim_%28anlat%C4%B1%29?oldid=32639728) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Serim (anlatı)",
+    "oldid": 32639728,
+    "revision_timestamp": "2024-05-01T03:30:26Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Serim_%28anlat%C4%B1%29?oldid=32639728",
+    "redirected_from": "Serim (anlatı)",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Serim (anlatı)",
+        "oldid": 32639728,
+        "permalink": "https://tr.wikipedia.org/wiki/Serim_%28anlat%C4%B1%29?oldid=32639728"
+      }
+    ],
+    "record_id": "serim-anlati"
+  }
+}

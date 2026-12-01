@@ -1,0 +1,50 @@
+{
+  "record_id": "internetin-tarihi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "tim-berners-lee",
+      "title": "Tim Berners-Lee",
+      "score": 0.99,
+      "reason": "Ortak kavram: web"
+    },
+    {
+      "id": "bilim-internet-1991",
+      "title": "World Wide Web: Berners-Lee",
+      "score": 0.99,
+      "reason": "Ortak kavram: bilgi"
+    },
+    {
+      "id": "bilim-web-1991",
+      "title": "World Wide Web: Tim Berners-Lee",
+      "score": 0.99,
+      "reason": "Ortak kavram: bilgi"
+    },
+    {
+      "id": "internet-1991",
+      "title": "World Wide Web'in doğuşu",
+      "score": 0.99,
+      "reason": "Ortak kavram: bilgi"
+    },
+    {
+      "id": "bilim-internet-1969",
+      "title": "İnternet: ARPANET",
+      "score": 0.99,
+      "reason": "Ortak kavram: abd"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "world-wide-web-konferansi",
+      "title": "World Wide Web Konferansı",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "keynesyen-ekonomi",
+      "title": "Keynesyen ekonomi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

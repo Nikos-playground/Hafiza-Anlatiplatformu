@@ -1,0 +1,50 @@
+{
+  "record_id": "turk-kurtulus-savasi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "ataturk-1919",
+      "title": "Mustafa Kemal ve Kurtuluş Savaşı",
+      "score": 0.99,
+      "reason": "Ortak kavram: savaşı"
+    },
+    {
+      "id": "kurtulus-1919",
+      "title": "Kurtuluş Savaşı",
+      "score": 0.99,
+      "reason": "Ortak kavram: savaşı"
+    },
+    {
+      "id": "osmanli-imparatorlugu",
+      "title": "Osmanlı İmparatorluğu",
+      "score": 0.99,
+      "reason": "Ortak kavram: karşı"
+    },
+    {
+      "id": "malazgirt-1071",
+      "title": "Malazgirt Savaşı",
+      "score": 0.99,
+      "reason": "Ortak kavram: muharebesi"
+    },
+    {
+      "id": "turkiye-de-anayasal-surec",
+      "title": "Türkiye'de anayasal süreç",
+      "score": 0.99,
+      "reason": "Ortak kavram: karşı"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "malazgirt-meydan-muharebesi",
+      "title": "Malazgirt Meydan Muharebesi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kastamonu-arkeoloji-muzesi",
+      "title": "Kastamonu Arkeoloji Müzesi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

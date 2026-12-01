@@ -1,0 +1,25 @@
+{
+  "record_id": "insan-yamyamligi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "homo-rudolfensis",
+      "title": "Homo rudolfensis",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kanada-kizilderilileri",
+      "title": "Kanada Kızılderilileri",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "miguel-corte-real",
+      "title": "Miguel Corte-Real",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

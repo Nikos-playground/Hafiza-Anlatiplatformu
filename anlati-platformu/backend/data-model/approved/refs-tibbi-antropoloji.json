@@ -1,0 +1,50 @@
+{
+  "record_id": "tibbi-antropoloji",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "insan-biyolojisi",
+      "title": "İnsan biyolojisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: farklı"
+    },
+    {
+      "id": "tip-sosyolojisi",
+      "title": "Tıp sosyolojisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: tıp"
+    },
+    {
+      "id": "sanat-sosyolojisi",
+      "title": "Sanat sosyolojisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: bugün"
+    },
+    {
+      "id": "biyolojik-antropoloji",
+      "title": "Biyolojik antropoloji",
+      "score": 0.99,
+      "reason": "Ortak kavram: içinde"
+    },
+    {
+      "id": "kamu-sosyolojisi",
+      "title": "Kamu sosyolojisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: ele"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "askeri-sosyoloji",
+      "title": "Askerî sosyoloji",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "egitim-sosyolojisi",
+      "title": "Eğitim sosyolojisi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

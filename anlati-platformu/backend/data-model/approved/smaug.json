@@ -1,0 +1,53 @@
+{
+  "id": "smaug",
+  "type": "E5_Event",
+  "title": "Smaug",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "edebiyat",
+  "core_sentence": "Tolkien'in kurgusal Orta Dünya evreninde bir karakter.",
+  "detail_sentences": [
+    "Tolkien'in kurgusal Orta Dünya evreninde bir karakter.",
+    "Morgoth'un yarattığı ejderhaların Orta Dünya'daki son temsilcisi, Altın Glaurung'un son varisidir.",
+    "3. çağda kuzeyden Erebor'a (Yalnız Dağ) gelerek oradaki büyük cüce krallığına ve yakınındaki Vadi'de bulunan insan şehrine saldırarak Erebor'a yerleşmiştir.",
+    "Her ejderha gibi hazineye büyük bir tutkusu vardır.",
+    "Erebor'daki cücelerin çoğunu öldürüp geri kalanını da oradan sürdükten sonra dağdaki hazineyi toplayıp üzerinde yatmaktadır.",
+    "Erebor tahtının varisi ve Smaug'dan kaçabilenlerin lideri olan Meşekalkan Thorin ve kafilesi tarafından büyücü Gandalf'ın da yardımıyla Shire'lı hobbit Bilbo Baggins'e büyük cüce hazinesini Smaug'dan çalma görevi verilmiştir.",
+    "Bilbo ve 13 cüce uzun bir yolculuk ve birçok maceranın sonunda Yalnız Dağ(Erebor)'a ulaşır.",
+    "Dağa ulaşmak için Yalnız Dağ'ın eteklerinde bulunan Uzun Göl üzerindeki insan yerleşkesi Gölkent'te bulunan insanlardan yardım alırlar.",
+    "Dağın içine gizlice girdikten sonra Bilbo, Smaug ile konuşur ve onun göğsündeki zayıf noktayı keşfeder.",
+    "Smaug'un hazinesini bulduğunu kanıtlamak için ejderha uyurken hazineden altın bir kupa alır.",
+    "Uyandığında hazinesindeki bu küçük ama önemli eksiği hisseden Smaug çok öfkelenir ve cücelerle Bilbo'ya yardım ettikleri için Gölkent'e saldırır.",
+    "Şehri yakıp yıkarken Smaug'un göğsündeki zayıf noktayı duyan bir ardıç kuşu şehri savunmakta olan onurlu okçu Ozan (Bard)'a bunu söyler ve okçu Ozan Smaug'u Kara Ok ile zayıf noktasından vurarak öldürür.",
+    "Smaug'un ölümünden sonra Erebor'daki büyük hazine üzerine elfler, cüceler, insanlar, goblinler ve vargların katıldığı (sonradan kartallar da gelecektir) Beş Ordular Savaşı gerçekleşmiş ve sonunda goblinler yenilgiye uğratılarak Erebor'a tekrar cüceler yerleşmiştir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Smaug?oldid=32621786",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:03:26Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Smaug](https://tr.wikipedia.org/wiki/Smaug?oldid=32621786) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Smaug",
+    "oldid": 32621786,
+    "revision_timestamp": "2024-04-28T14:33:50Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Smaug?oldid=32621786",
+    "redirected_from": "Smaug",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Smaug",
+        "oldid": 32621786,
+        "permalink": "https://tr.wikipedia.org/wiki/Smaug?oldid=32621786"
+      }
+    ],
+    "record_id": "smaug"
+  }
+}

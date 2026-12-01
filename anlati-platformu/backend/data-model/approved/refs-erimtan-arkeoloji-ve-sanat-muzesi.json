@@ -1,0 +1,50 @@
+{
+  "record_id": "erimtan-arkeoloji-ve-sanat-muzesi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "alanya-arkeoloji-muzesi",
+      "title": "Alanya Arkeoloji Müzesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: bulunan"
+    },
+    {
+      "id": "usak-arkeoloji-muzesi",
+      "title": "Uşak Arkeoloji Müzesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: bulunan"
+    },
+    {
+      "id": "istanbul-universitesi-ridvan-celikel-arkeoloji-muzesi",
+      "title": "İstanbul Üniversitesi Rıdvan Çelikel Arkeoloji Müzesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: bulunan"
+    },
+    {
+      "id": "aydin-arkeoloji-muzesi",
+      "title": "Aydın Arkeoloji Müzesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: bünyesinde"
+    },
+    {
+      "id": "odtu-arkeoloji-muzesi",
+      "title": "ODTÜ Arkeoloji Müzesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: bulunan"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "mta-sehit-cuma-dag-tabiat-tarihi-muzesi",
+      "title": "MTA Şehit Cuma Dağ Tabiat Tarihi Müzesi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bilim-muzesi",
+      "title": "Bilim müzesi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

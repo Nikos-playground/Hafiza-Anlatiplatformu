@@ -1,0 +1,50 @@
+{
+  "record_id": "alan-etkili-transistor",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "ince-film-transistor",
+      "title": "İnce film transistör",
+      "score": 0.99,
+      "reason": "Ortak kavram: etkili"
+    },
+    {
+      "id": "bilim-transistor-1947",
+      "title": "Transistör: Bell Labs",
+      "score": 0.99,
+      "reason": "Ortak kavram: yarı"
+    },
+    {
+      "id": "john-bardeen",
+      "title": "John Bardeen",
+      "score": 0.92,
+      "reason": "Ortak kavram: yarı"
+    },
+    {
+      "id": "ninova-muharebesi-mo-612",
+      "title": "Ninova Muharebesi (MÖ 612)",
+      "score": 0.9,
+      "reason": "Ortak kavram: oluşan"
+    },
+    {
+      "id": "felsefe-sosyolojisi",
+      "title": "Felsefe sosyolojisi",
+      "score": 0.8,
+      "reason": "Ortak kavram: lere"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "turbofan",
+      "title": "Turbofan",
+      "score": 0.75,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "optik-mikroskop",
+      "title": "Optik mikroskop",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

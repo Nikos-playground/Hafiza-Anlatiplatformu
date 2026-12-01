@@ -1,0 +1,56 @@
+{
+  "id": "kolektif-davranis",
+  "type": "E5_Event",
+  "title": "Kolektif davranış",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "sosyoloji",
+  "core_sentence": "Kolektif davranış, (İngilizce: Collective behavior) belirli durumlarda ortaya çıkan ve süreli olarak kolektif bir bilinç ile yönlendirilen topluluk davranışı.",
+  "detail_sentences": [
+    "Kolektif davranış, (İngilizce: Collective behavior) belirli durumlarda ortaya çıkan ve süreli olarak kolektif bir bilinç ile yönlendirilen topluluk davranışı.",
+    "Kolektif davranış belirli bir süre devam edebilir.",
+    "Toplulukları bir araya getiren ortak bilinç ortadan kalkınca kolektif davranış da yok olur.",
+    "Kolektif davranış kuramını ilk ortaya atan kişi Gustave Le Bon'dur.",
+    "Ona göre 3 çeşit kolektif davranış vardır: kalabalık, kitle, halk.",
+    "Kolektif davranışı ortaya çıkartan birtakım ön koşullar vardır.",
+    "Bu ön koşullar meydana gelince topluluk ortak bir kitle ruhunda birleşir.",
+    "Bu durumlar çoğu zaman kriz dönemleridir.",
+    "Le Bon'a göre bireyler kriz dönemlerinde normalde yapmaktan çekinecekleri davranışları kitle ruhu ile yapabilir duruma gelirler.",
+    "Kitle konumuna gelmiş topluluklar mantıklı düşünme yetilerini kaybederler ve olaylara daha çok duygusal olarak tepki verirler.",
+    "Herbert George Blumer'e göre kolektif davranışları ortaya çıkartan şey sosyal hoşnutsuzluktur.",
+    "Bireyler, rutin aktivitelerinin kesilmesiyle yeni dürtü ve eğilimler geliştirirler.",
+    "Bunun sonucunda Blumer'ın \"huzursuzluk\" dediği durum ortaya çıkar ve bu etki bireyler arasında yayılır.",
+    "Bireyler arasında bu etkinin yayılmasına \"dairesel döngü\" denir.",
+    "Bu dairesel döngü ile huzursuzluğun birleşimi sosyal hoşnutsuzluğu ortaya çıkartır.",
+    "Sosyal hoşnutsuzluk durumu kolektif davranış formlarının gelişeceği bir bağlam sağlar."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Kolektif_davran%C4%B1%C5%9F?oldid=36832936",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:32:08Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Kolektif davranış](https://tr.wikipedia.org/wiki/Kolektif_davran%C4%B1%C5%9F?oldid=36832936) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Kolektif davranış",
+    "oldid": 36832936,
+    "revision_timestamp": "2026-02-23T06:31:24Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Kolektif_davran%C4%B1%C5%9F?oldid=36832936",
+    "redirected_from": "Kolektif davranış",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Kolektif davranış",
+        "oldid": 36832936,
+        "permalink": "https://tr.wikipedia.org/wiki/Kolektif_davran%C4%B1%C5%9F?oldid=36832936"
+      }
+    ],
+    "record_id": "kolektif-davranis"
+  }
+}

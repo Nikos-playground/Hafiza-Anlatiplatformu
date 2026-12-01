@@ -1,0 +1,50 @@
+{
+  "record_id": "postanalitik-felsefe",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "kita-felsefesi",
+      "title": "Kıta felsefesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: felsefe"
+    },
+    {
+      "id": "feminist-felsefe",
+      "title": "Feminist felsefe",
+      "score": 0.99,
+      "reason": "Ortak kavram: felsefe"
+    },
+    {
+      "id": "postyapisalci-felsefe",
+      "title": "Postyapısalcı felsefe",
+      "score": 0.99,
+      "reason": "Ortak kavram: felsefe"
+    },
+    {
+      "id": "budist-felsefe",
+      "title": "Budist felsefe",
+      "score": 0.99,
+      "reason": "Ortak kavram: felsefe"
+    },
+    {
+      "id": "hippo-filozof",
+      "title": "Hippo (filozof)",
+      "score": 0.99,
+      "reason": "Ortak kavram: eder"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "bilim-insani",
+      "title": "Bilim insanı",
+      "score": 0.89,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "mana",
+      "title": "Mana",
+      "score": 0.87,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

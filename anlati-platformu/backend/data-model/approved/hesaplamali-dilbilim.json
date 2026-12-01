@@ -1,0 +1,62 @@
+{
+  "id": "hesaplamali-dilbilim",
+  "type": "E5_Event",
+  "title": "Hesaplamalı dilbilim",
+  "time_span": {
+    "begin": "1950",
+    "end": "1960"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "antropoloji",
+  "core_sentence": "Bilgisayarlı dilbilim veya hesaplamalı dilbilim, doğal dilin istatistiksel veya kural tabanlı modelleme yöntemleriyle ve hesaplamalı bir perspektif ile inceleyen disiplinler arası bir bilgisayar bilimi alanıdır.",
+  "detail_sentences": [
+    "Bilgisayarlı dilbilim veya hesaplamalı dilbilim, doğal dilin istatistiksel veya kural tabanlı modelleme yöntemleriyle ve hesaplamalı bir perspektif ile inceleyen disiplinler arası bir bilgisayar bilimi alanıdır.",
+    "Geleneksel olarak bilgisayarlı dilbilim, bilgisayarların bilimsel olarak doğal dilin işlenmesine uygulanmasında uzmanlaşmış bilgisayar bilimcileri tarafından gerçekleştirildi.",
+    "Bilgisayarlı dilbilimciler, genellikle düzenli dillerle ilgilenen bilim insanları, hedef dilde uzmanları ve bilgisayar bilimcilerini de içerebilen disiplinler arası ekip üyeleri olarak çalışırlar.",
+    "Bilgisayarlı dilbilim çalışmaları genel olarak; dilbilimciler, bilgisayar bilimcileri, yapay zeka uzmanları, matematikçiler, mantıkçılar, filozoflar, bilişsel bilim insanları, bilişsel psikologlar, psikologlar, antropologlar ve nörologların birlikte görevleri paylaşmalarına dayanır.",
+    "Bilgisayarlı dilbilimin teorik ve uygulamalı bileşenleri vardır.",
+    "Teorik bilgisayarlı dilbilim, dil bilimlerinde ve bilişsel bilimde yer alan teorik konulara yoğunlaşır.",
+    "Uygulamalı ve bilgisayarlı dilbilim ise, insan dilinin kullanımının modellemesine ve pratik çıktısına odaklanır.",
+    "Bilgisayarlı dilbilim birliği (Association for Computational Linguistics), bilgisayarlı dilbilimi şu şekilde tanımlamaktadır: \"Bilgisayarlı dilbilimciler, çeşitli dilsel fenomenlerin hesaplama modellemelerinin ifadesiyle ilgilenmektedirler.\" Kökeni.",
+    "Bilgisayarlı dilbilim genellikle yapay zeka sınıfında gruplandırılır, ancak aslında yapay zekanın geliştirilmesinin öncesinde de, bu doğrultuda çalışmalar mevcuttur.",
+    "Bilgisayarlı dilbilim, 1950'lerde Birleşik Devletler'de, yabancı dildeki metinleri, özellikle Rus bilimsel dergilerinden İngilizceye otomatik olarak çevirmek için bilgisayarı kullanmak suretiyle ortaya konan çabalardan doğmuştur.",
+    "Bilgisayarlar, aritmetik hesaplamaları, insanlara göre çok daha hızlı ve daha doğru yapabildikleri için, dilin işlenmesine başlanmasından ziyade kısa zamanda hesaplama yeteneği ön plana çıkmış ve salt hesaplama işlevi düşünülmüştür.",
+    "Daha sonraları hesaplamalı ve niceliksel yöntemler, daha önceki modern dil formlarının yeniden yapılandırılması ve modern dillerin, geleneksel dil ailelerinin altında gruplandırılması için kullanılmaktadır.",
+    "Bununla birlikte, biyolojik araştırmalardan, özellikle de gen haritalandırmasından alınan kavramları ödünç alan son zamanlardaki disiplinlerarası çalışmalar, daha karmaşık analitik araçlar sayesinde daha güvenilir sonuçlar üretmektedir.",
+    "Makine çevirimi (mekanik çevirim olarak da bilinir) yaklaşık ve doğru tercümeler üretemediğinde, insan dillerinin otomatik olarak işlenmesi, başlangıçta varsayıldığından çok daha karmaşık biçimde kabul edildi.",
+    "Bilgisayarlı dilbilim, dil verilerini akıllıca işlemek için algoritma ve yazılım geliştirmeye ayrılan yeni alanın adı olarak doğmuştur.",
+    "Yapay zeka 1960'larda ortaya çıktığında, bilgisayarlı dilbilim alanı, insan seviyesinde anlama ve doğal dillerin üretimi ile uğraşan yapay zekanın alt bölümü haline geldi.",
+    "Bir dili diğer bir dile çevirmek için, her iki morfolojiyi (sözcük formlarının grameri) ve söz dizimini (cümle yapısının grameri) içeren her iki dilin gramerinin iyice anlaşılması gerektiği gözlemlendi.",
+    "Sözdizimi anlamak için anlambilim ve sözlüğü yani kelime hazinesi ve hatta dil kullanımının pratikleri hakkında izah gerekliydi.",
+    "Bu nedenle, diller arasında çeviri yapmak için bir çaba olarak başlayan dürtü, bilgisayarları kullanarak doğal dillerin nasıl temsil edileceğini ve nasıl işleneceğini anlamaya yönelik bütüncül bir disipline dönüşmüştür.",
+    "Günümüzde bilgisayarlı dilbilim kapsamındaki araştırmalar; sayısal dilbilim bölümlerinde, bilgisayarlı dilbilim laboratuvarlarında, bilgisayar bilimleri bölümlerinde ve dilbilim bölümlerinde yapılmaktadır.",
+    "Bilgisayarlı dilbilim alanında yapılan bazı araştırmalar, çalışma konuşması veya metin işleme sistemleri yaratmayı amaçlarken diğerleri insan-makine etkileşimine izin veren bir sistem yaratmayı amaçlamaktadır.",
+    "İnsan-makine iletişimi için kullanılan programlara \"konuşmanın aracıları\" denilir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Hesaplamal%C4%B1_dilbilim?oldid=38659968",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:52:47Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Hesaplamalı dilbilim](https://tr.wikipedia.org/wiki/Hesaplamal%C4%B1_dilbilim?oldid=38659968) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Hesaplamalı dilbilim",
+    "oldid": 38659968,
+    "revision_timestamp": "2026-11-22T12:57:41Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Hesaplamal%C4%B1_dilbilim?oldid=38659968",
+    "redirected_from": "Hesaplamalı dilbilim",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Hesaplamalı dilbilim",
+        "oldid": 38659968,
+        "permalink": "https://tr.wikipedia.org/wiki/Hesaplamal%C4%B1_dilbilim?oldid=38659968"
+      }
+    ],
+    "record_id": "hesaplamali-dilbilim"
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "maruniler",
+  "type": "E5_Event",
+  "title": "Maruniler",
+  "time_span": {
+    "begin": "1517",
+    "end": "1982"
+  },
+  "actors": [],
+  "place": "Türkiye",
+  "discipline": "din",
+  "core_sentence": "Maruniler veya Maronitler (; ), Lübnan'daki en büyük nüfuslu Maruni Kilisesi'ne bağlı Hristiyan grup.",
+  "detail_sentences": [
+    "Maruniler veya Maronitler (; ), Lübnan'daki en büyük nüfuslu Maruni Kilisesi'ne bağlı Hristiyan grup.",
+    "Maruniler, Maruni Kilisesi'ne bağlı olan ve günümüzde Orta Doğu'da başta anayasal olarak cumhurbaşkanının Maruni olmasının zorunlu olduğu Lübnan olmak üzere Suriye, Kıbrıs ve Filistin-İsrail topraklarında yaşayan dinî topluluktur.",
+    "Ayrıca Avrupa, Kuzey Amerika ve Güney Amerika ülkelerinde de göçmen kökenli önemli bir Maruni nüfus yaşamaktadır.",
+    "Türkiye'de ise varlıkları bilinmekte ama kesin bir sayı tahmini yoktur.",
+    "Maruni, adı M.S. 4-5. yüzyıllarda yaşamış Süryani kökenli Hristiyan din adamı Aziz Marun (ya da Maron)'a dayanır.",
+    "Bizans döneminde Katoliklikten Ortodoksluğa geçmişlerdir.",
+    "Bizans'ın sindirme politikaları üzerine tekrar Katolik olmuşlardır.",
+    "İslam devletinde varlıklarını koruyup geliştirmişlerdir.",
+    "1517 yılında başlayan Osmanlı egemenliği ile ek haklar kazandılar.",
+    "1800 lü yıllara doğru Çarlık Rusyası'nın sürekli olarak Osmanlılara karşı kullanacağı bir koz oldular.",
+    "19. yüzyıl boyunca birçok isyan çıkardılar.",
+    "Dünya Savaşı ile biten Osmanlı egemenliğinden sonra 20 yıl kadar Fransa yönetiminde kalan Lübnan ve Suriye'de eski haklarında yoksun bırakıldılar.",
+    "Fransa çekildikten sonra yönetim Müslümanlara kalınca düşmanlıkları arttı.",
+    "Yer yer şehir içinde çatışmalar çıktı ve iç savaş başladı bunun bir nedeni de Filistin'den gelen Müslüman Araplar, bundan 7 yıl sonra da 1982'de İsrail'in Lübnan'ı işgali ile Maruniler İsrail ordusunun gözetiminde Filistinlilere karşı katliamlarda bulundular.",
+    "Lübnan'ın etnik yapısının değiştirilmesini önleme savıyla Filistinlileri ülkenin kuzeyindeki ve güneyindeki mülteci kamplarına yolladılar.",
+    "Günümüzde Lübnan nüfusunun %22'si Marunilerden oluşmaktadır.",
+    "Maruniler, adanın üçüncü büyük dini ve etnik grubunu oluştururlar.",
+    "Nüfusları, farklı kaynaklarda 4.940 (%0.6) ile 10.000 arasında gösterilir.",
+    "Bu nüfusun büyük bölümü günümüzde Kıbrıs'ın güneyinde yaşar.",
+    "1940 yılına kadar genellikle dağlarda yaşayan Maruniler bu zamandan sonra Anti-Lübnan dağlarında inerek başkent Beyrut'a yerleştiler.",
+    "Bu nedenle kültürlerinde büyük bir yozlaşma oldu.",
+    "Bir kısmı ise Beyrut'a geldikten sonra ABD' ye göç etti, bazıları da iç savaşta çoğu Latin Amerika ülkelerine göç etti.",
+    "Genellikle avcılıkla, toplayıcılıkla ve nehir balıkçılığı ile geçinen bu topluluk şehre inince ticareti büyük oranda ele geçirdiler.",
+    "Bazı konularda ticareti tekellerinde tutuyorlar."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Maruniler?oldid=37830166",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:47:48Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Maruniler](https://tr.wikipedia.org/wiki/Maruniler?oldid=37830166) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Maruniler",
+    "oldid": 37830166,
+    "revision_timestamp": "2026-08-25T18:24:10Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Maruniler?oldid=37830166",
+    "redirected_from": "Maruniler",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Maruniler",
+        "oldid": 37830166,
+        "permalink": "https://tr.wikipedia.org/wiki/Maruniler?oldid=37830166"
+      }
+    ],
+    "record_id": "maruniler"
+  }
+}

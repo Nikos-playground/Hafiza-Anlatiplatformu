@@ -1,0 +1,50 @@
+{
+  "record_id": "kudus-arkeoloji-parki",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "pamukkale-arkeoloji-muzesi",
+      "title": "Pamukkale Arkeoloji Müzesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: antik"
+    },
+    {
+      "id": "tekkekoy-magaralari-arkeoloji-vadisi-muze-evi",
+      "title": "Tekkeköy Mağaraları Arkeoloji Vadisi Müze Evi",
+      "score": 0.99,
+      "reason": "Ortak kavram: çağı"
+    },
+    {
+      "id": "ms-79-vezuv-yanardagi-patlamasi",
+      "title": "MS 79 Vezüv Yanardağı patlaması",
+      "score": 0.99,
+      "reason": "Ortak kavram: birinci"
+    },
+    {
+      "id": "makedonya-ulusal-arkeoloji-muzesi",
+      "title": "Makedonya Ulusal Arkeoloji Müzesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: ait"
+    },
+    {
+      "id": "sovyetler-birligi",
+      "title": "Sovyetler Birliği",
+      "score": 0.99,
+      "reason": "Ortak kavram: birinci"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "amerika-1492",
+      "title": "Amerika'nın keşfi ve Kolomb",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "imhotep",
+      "title": "İmhotep",
+      "score": 0.97,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

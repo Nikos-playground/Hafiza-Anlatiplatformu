@@ -1,0 +1,58 @@
+{
+  "id": "verner-von-heidenstam",
+  "type": "E5_Event",
+  "title": "Verner von Heidenstam",
+  "time_span": {
+    "begin": "1859",
+    "end": "1940"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "edebiyat",
+  "core_sentence": "Carl Gustaf Verner von Heidenstam (6 Temmuz 1859 - 20 Mayıs 1940) İsveçli şair, romancı ve 1916 Nobel Edebiyat Ödülü sahibidir.",
+  "detail_sentences": [
+    "Carl Gustaf Verner von Heidenstam (6 Temmuz 1859 - 20 Mayıs 1940) İsveçli şair, romancı ve 1916 Nobel Edebiyat Ödülü sahibidir.",
+    "1912'den itibaren İsveç Akademisi üyesiydi.",
+    "Şiirleri ve düzyazı çalışmaları büyük bir yaşam sevinciyle doludur, bazen İsveç tarihi ve manzarası, özellikle de fiziksel yönleri sevgisiyle doludur.",
+    "Verner von Heidenstam 6 Temmuz 1859'da Olshammar, Örebro'da asil bir ailenin çocuğu olarak dünyaya geldi.",
+    "Mühendis olan Gustaf von Heidenstam ile Magdalena Charlotta von Heidenstam'ın (doğumdaki soyadı Rütterskiöld) oğluydu.",
+    "Stockholm'deki Beskowska skolan 'da eğitim gördü.",
+    "Stockholm Akademisi'nde resim eğitimi aldı ancak kısa süre sonra sağlık sorunları nedeniyle okuldan ayrıldı.",
+    "Daha sonra Avrupa, Afrika ve Doğu'da kapsamlı seyahatler yaptı.",
+    "İlk şiir derlemesi Vallfart och vandringsår (Hac: Gezinti Yılları, 1888) yayımlandığında hemen gelecek vadeden bir şair olarak karşılandı.",
+    "Doğu'daki deneyimlerinden esinlenen bir şiir koleksiyonudur ve o zamanlar İsveç edebiyatında baskın olan natüralizmin terk edildiğine işaret eder.",
+    "Güzelliğe olan sevgisi Hans Alienus (1892) adlı uzun anlatı şiirinde de kendini gösterir.",
+    "Dikter (“Şiirler”, 1895) ve Kral XII.",
+    "Karl ve süvarilerinin tarihi portrelerinden oluşan Karolinerna (Charles'ın Adamları, 2 cilt, 1897-1898) güçlü bir milliyetçi tutkunun göstergesidir.",
+    "Karolinerna'daki kısa öykülerin İngilizce çevirileri American-Scandinavian Review (New York), Mayıs 1914, Kasım 1915 ve Temmuz 1916'da bulunabilir.",
+    "Folkunga Trädet 'in (Folkungların Ağacı, 1905-07) iki cildi, Orta Çağ'da İsveçli reislerden oluşan bir klanın ilham verici, epik hikâyesidir.",
+    "1910 yılında İsveç gazetelerinde, İsveçli edebiyatçılar arasında edebiyatın proleter “bozulması” konusunda bir tartışma yaşandı; iki karşıt kampın kahramanları August Strindberg ve von Heidenstam'dı.",
+    "Profesör Lidforss ve Böök de bu tartışmaya katıldı.",
+    "Övralid'deki evinde 20 Mayıs 1940 tarihinde vefat etmiştir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Verner_von_Heidenstam?oldid=38049275",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:35:46Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Verner von Heidenstam](https://tr.wikipedia.org/wiki/Verner_von_Heidenstam?oldid=38049275) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Verner von Heidenstam",
+    "oldid": 38049275,
+    "revision_timestamp": "2026-09-23T19:15:15Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Verner_von_Heidenstam?oldid=38049275",
+    "redirected_from": "Verner von Heidenstam",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Verner von Heidenstam",
+        "oldid": 38049275,
+        "permalink": "https://tr.wikipedia.org/wiki/Verner_von_Heidenstam?oldid=38049275"
+      }
+    ],
+    "record_id": "verner-von-heidenstam"
+  }
+}

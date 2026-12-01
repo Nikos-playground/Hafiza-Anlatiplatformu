@@ -1,0 +1,61 @@
+{
+  "id": "indeterminizm",
+  "type": "E5_Event",
+  "title": "İndeterminizm",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "bilim",
+  "core_sentence": "İndeterminizm, ya da belirsizlik veya belirlenimsizlik, olayların nedenli olmadığını savunan bilim felsefesi kavramıdır.",
+  "detail_sentences": [
+    "İndeterminizm, ya da belirsizlik veya belirlenimsizlik, olayların nedenli olmadığını savunan bilim felsefesi kavramıdır.",
+    "Evrendeki olayların kesin neden-sonuç ilişkileriyle belirlenmediğini savunur.",
+    "Buna göre, olaylar veya belirli türdeki olaylar deterministik bir şekilde nedenlenmez.",
+    "Dolayısıyla, determinizmin zıttıdır ve şansla ilişkilidir.",
+    "Özellikle metafiziksel özgürlükçülük biçiminde, özgür irade felsefi problemiyle ilgilidir.",
+    "Bilimde, özellikle fizikteki kuantum teorisinde, belirsizlik, hiçbir olayın kesin olmadığı ve her şeyin sonucunun tamamen olasılıksal olduğu inancıdır.",
+    "İndeterminizm tarihsel olarak, özellikle 17. yüzyıldan itibaren felsefi düşüncede önemli bir yer edinmiştir.",
+    "19. yüzyıl boyunca hakimeyetini koruyan determinizmin önermeleri, Einstein’ın “Genel Görelilik Kuramı” ve Heisenberg’in “Belirsizlik İlkesi” tarafından belirli noktalarda eleştirilip çürütülünce, indeterminizm olgusu güçlenmiştir.",
+    "Özellikle kuantum fiziği alanındaki gelişmeler, indeterminizmin bilimsel temellerini güçlendirmiştir.",
+    "Kuantum mekaniği, atomaltı düzeydeki olayların belirli bir kesinlikle tahmin edilemeyeceğini ve yalnızca olasılıksal olarak ifade edilebileceğini göstermiştir.",
+    "Bu durum, determinizmin mutlak geçerliliğini sorgulamaya açmıştır.",
+    "Sir Arthur Eddington, Murray Gell-Mann, Jacques Monod, Ilya Prigogine, indeterminizme özel önem vererek çalışmalarında çeşitli düzeylerde kavramı savunan bilim insanları arasındadır.",
+    "Kavram gelen olarak özgür irade ve ahlaki sorumluluk gibi kavramlarla yakından ilişkilidir.",
+    "Konunun tarih felsefesinden teolojiye kadar farklı bağlamlarda ele alındığı görülmektedir.",
+    "Çeşitli görüşler kavramın özgür irade ile uyumlu olduğunu savunurken diğerleri bunun tersini söylemektedir.",
+    "Örneğin, bazı görüşlere göre, eğer olaylar tamamen rastlantısalsa, bu durum bireyin özgür iradesini zayıflatabilir.",
+    "Bu nedenle, indeterminizm ve özgür irade arasındaki ilişki karmaşık ve tartışmalı bir haldedir.",
+    "Süreç teizm inin önde gelen isimlerinden biri olan Charles Hartshorne, mutlak determinizmi reddetmiş ve evrende göreceli bir indeterminizm olduğunu savunmuştur.",
+    "Hartshorne, doğanın ve insanın dünyasının hem teorik hem de pratik açıdan tutarlı ve anlamlı bir şekilde açıklanabilmesi için indeterminizmi önemli bir unsur olarak görmüştür.",
+    "Peter van Inwagen ise özgür iradenin ne determinizm ne de indeterminizm ile uyumlu olduğunu öne sürmüştür.",
+    "Bu görüş, özgür irade ile determinizm ve indeterminizm arasındaki ilişkiyi sorgulayan bir perspektif sunmuştur."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/%C4%B0ndeterminizm?oldid=38504215",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:26:49Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - İndeterminizm](https://tr.wikipedia.org/wiki/%C4%B0ndeterminizm?oldid=38504215) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "İndeterminizm",
+    "oldid": 38504215,
+    "revision_timestamp": "2026-11-07T05:07:58Z",
+    "permalink": "https://tr.wikipedia.org/wiki/%C4%B0ndeterminizm?oldid=38504215",
+    "redirected_from": "İndeterminizm",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "İndeterminizm",
+        "oldid": 38504215,
+        "permalink": "https://tr.wikipedia.org/wiki/%C4%B0ndeterminizm?oldid=38504215"
+      }
+    ],
+    "record_id": "indeterminizm"
+  }
+}

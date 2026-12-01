@@ -1,0 +1,50 @@
+{
+  "record_id": "kuantum-kutlecekimi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "sicim-teorisi",
+      "title": "Sicim teorisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: genel"
+    },
+    {
+      "id": "efektif-alan-teorisi",
+      "title": "Efektif alan teorisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: kuramı"
+    },
+    {
+      "id": "kuantum-termodinamigi",
+      "title": "Kuantum termodinamiği",
+      "score": 0.99,
+      "reason": "Ortak kavram: bağımsız"
+    },
+    {
+      "id": "gorelilik-teorisi",
+      "title": "Görelilik teorisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: genel"
+    },
+    {
+      "id": "annus-mirabilis-makaleleri",
+      "title": "Annus Mirabilis makaleleri",
+      "score": 0.95,
+      "reason": "Ortak kavram: rağmen"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "babil-in-dususu",
+      "title": "Babil'in Düşüşü",
+      "score": 0.95,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "newton-1687",
+      "title": "Newton'un Principia'sı",
+      "score": 0.89,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

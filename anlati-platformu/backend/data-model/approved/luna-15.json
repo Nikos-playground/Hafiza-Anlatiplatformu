@@ -1,0 +1,60 @@
+{
+  "id": "luna-15",
+  "type": "E5_Event",
+  "title": "Luna 15",
+  "time_span": {
+    "begin": "1960",
+    "end": "2009"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "bilim",
+  "core_sentence": "Luna 15, 21 Temmuz 1969'da Ay'a düşen Sovyet Luna programının robotik uzay göreviydi.",
+  "detail_sentences": [
+    "Luna 15, 21 Temmuz 1969'da Ay'a düşen Sovyet Luna programının robotik uzay göreviydi.",
+    "21 Temmuz 1969'da Apollo 11 astronotları ilk insanlı Ay yürüyüşünü tamamlarken, o sırada Ay yörüngesinde bulunan Luna 15 Sovyet robotik uzay aracı, Ay yüzeyine doğru inişe başladı.",
+    "Apollo 11 görevinden üç gün önce fırlatılan bu uzay aracı, ABD'yi Ay yarışında geride bırakarak Ay yüzeyinden örnek toplayıp Dünya'ya getirmeyi amaçlayan ikinci Sovyet girişimiydi.",
+    "14 Haziran 1969'da başlatılan E-8-5-402 olarak adlandırılan önceki görev, fırlatma aracının üçüncü kademesi ateşlenemediği için Dünya yörüngesine ulaşmayı başaramamıştı.",
+    "Luna 15 iniş aracı, planlanan Amerikan Ay kalkışından saatler önce, UTC ile 15: 50'de Ay'a çakıldı.",
+    "Luna 15, Ay çevresindeki uzayı, Ay'daki yerçekimi alanını ve Ay kayalarının kimyasal bileşimini inceleme yeteneğine sahipti.",
+    "Ayrıca Ay yüzeyi fotoğrafları sağlama yeteneğine de sahipti.",
+    "Luna 15 fırlatıldıktan sonra bir ara Dünya yörüngesine yerleştirildi ve ardından Ay'a gönderildi.",
+    "Fırlatmadan sonraki gün bir rota ortası düzeltmesinden sonra, Luna 15, 17 Temmuz 1969'da UTC ile 10:00'da Ay yörüngesine girdi.",
+    "Kontrolörler tüm yerleşik sistemleri kontrol ederken ve iki yörünge manevrası gerçekleştirirken, uzay aracı iki gün boyunca Ay yörüngesinde kaldı.",
+    "86 iletişim seansını ve 52 Ay yörüngesini çeşitli meyil ve irtifalarda tamamladıktan sonra inişine başladı.",
+    "Astronotlar Neil Armstrong ve Edwin Aldrin, Luna 15, 21 Temmuz 1969'da UTC ile 15:47'de yüzeye inişi başlatmak için ana retroroket motorunu ateşlediğinde Ay'a ayak basmışlardı.",
+    "İletimler, yörüngeden çıktıktan dört dakika sonra, hesaplanan 3 kilometre (1,9 mil) yükseklikte durdu.",
+    "Luna uzay aracı muhtemelen bir dağın yamacına çarpmıştı.",
+    "Etki koordinatları Mare Crisium'da 17° kuzey enlemi ve 60° doğu boylamıydı.",
+    "Bu (Luna 15'in çarpışma alanı), Apollo 11 LZ'nin 328 derecelik bir yönde yaklaşık 344 mil KNW'sidir.",
+    "Jodrell Bank Gözlemevi'ndeki radyo teleskop tesisindeki İngiliz teknisyenlerin Luna 15'in inişini gözlemlediği tutanakların ses kaydı ilk olarak 3 Temmuz 2009'da halka sunuldu.",
+    "Ay'a ulaşma ve Dünya'ya dönme yarışında, Luna 15 ve Apollo 11'in paralel görevleri, birçok yönden 1960'larda Amerika Birleşik Devletleri ve Sovyetler Birliği'nin uzay programları arasındaki Uzay Yarışı'nın doruk noktasını temsil ediyordu.",
+    "Bu eşzamanlı görevler, Sovyet-Amerikan uzay iletişiminin ilk örneklerinden biri haline geldi: Sovyetler Birliği, Luna 15'in uçuş planı ve kesin görevini kamuya açıklanmamasına rağmen, Apollo 11 ile çarpışmamasını sağlamak için yayınladı.",
+    "Zarya - Luna programı kronolojisi NASA NSSDC Ana Kataloğu"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Luna_15?oldid=38547372",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:07:35Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Luna 15](https://tr.wikipedia.org/wiki/Luna_15?oldid=38547372) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Luna 15",
+    "oldid": 38547372,
+    "revision_timestamp": "2026-11-10T08:25:00Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Luna_15?oldid=38547372",
+    "redirected_from": "Luna 15",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Luna 15",
+        "oldid": 38547372,
+        "permalink": "https://tr.wikipedia.org/wiki/Luna_15?oldid=38547372"
+      }
+    ],
+    "record_id": "luna-15"
+  }
+}

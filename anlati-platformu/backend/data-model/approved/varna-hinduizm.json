@@ -1,0 +1,58 @@
+{
+  "id": "varna-hinduizm",
+  "type": "E5_Event",
+  "title": "Varna (Hinduizm)",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "sosyoloji",
+  "core_sentence": "Varṇa (Sanskritçe: वर्ण), Hinduizm bağlamında, hiyerarşik kast sistemi içindeki herhangi bir sosyal sınıfı ifade eder.",
+  "detail_sentences": [
+    "Varṇa (Sanskritçe: वर्ण), Hinduizm bağlamında, hiyerarşik kast sistemi içindeki herhangi bir sosyal sınıfı ifade eder.",
+    "İdeoloji, dört varnayı tanımlayan ve sıralayan, mesleklerini, gerekliliklerini ve görevlerini veya Dharma'yı belirleyen Manusmriti gibi metinlerde özetlenmiştir.",
+    "Brahmin : Vedik alimler, rahipler veya öğretmenler.",
+    "Kşatriya: Hükümdarlar, idareciler veya savaşçılar.",
+    "Vaişya: Ziraatçılar, çiftçiler veya tüccarlar.",
+    "Şudra : Zanaatkarlar, işçiler veya hizmetliler.",
+    "Dört varnadan veya sınıftan birine ait olan topluluklara savarna Hindular denir.",
+    "Herhangi bir varnaya ait olmayan Dalitler ve kabilelere avarna denir.",
+    "This quadruple division is a form of social stratification, quite different from the more nuanced system Jātis which correspond to the European term \"caste\".",
+    "Varna sistemi Hindu metinlerinde tartışılır ve idealize edilmiş insan çağrıları olarak anlaşılır.",
+    "Konsept genellikle Rig Veda'nın Purusha Sukta ayetine kadar izlenir.",
+    "Manusmriti'deki Varna sistemiyle ilgili yorumlara sıklıkla atıfta bulunulur.",
+    "Bu metinsel sınıflandırmalara karşı, birçok Hindu metni ve doktrini, Varna sosyal sınıflandırma sistemini sorgular ve aynı fikirde değildir.",
+    "Sanskritçe varna terimi, \"örtmek, sarmak, saymak, sınıflandırmak, düşünmek, tanımlamak veya seçmek\" anlamına gelen ' kökünden türetilmiştir.",
+    "Kelime, \"renk, dış görünüş, biçim, figür veya şekil\" anlamına gelen Rigveda'da görünür.",
+    "Mahabharata'da kelime \"renk, renk tonu, boya veya pigment\" anlamına gelir.",
+    "Varna bağlamsal olarak bazı Vedik ve Orta Çağ metinlerinde bir nesnenin veya insanların \"rengi, ırkı, kabilesi, türü, doğası, karakteri, niteliği, özelliği\" anlamına gelir.",
+    "Varna, Manusmriti'de dört sosyal sınıfı ifade eder."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Varna_%28Hinduizm%29?oldid=37432661",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:16:35Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Varna (Hinduizm)](https://tr.wikipedia.org/wiki/Varna_%28Hinduizm%29?oldid=37432661) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Varna (Hinduizm)",
+    "oldid": 37432661,
+    "revision_timestamp": "2026-07-04T16:27:15Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Varna_%28Hinduizm%29?oldid=37432661",
+    "redirected_from": "Varna (Hinduizm)",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Varna (Hinduizm)",
+        "oldid": 37432661,
+        "permalink": "https://tr.wikipedia.org/wiki/Varna_%28Hinduizm%29?oldid=37432661"
+      }
+    ],
+    "record_id": "varna-hinduizm"
+  }
+}

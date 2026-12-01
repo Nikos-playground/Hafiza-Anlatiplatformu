@@ -1,0 +1,53 @@
+{
+  "id": "ray-kurzweil",
+  "type": "E5_Event",
+  "title": "Ray Kurzweil",
+  "time_span": {
+    "begin": "1948",
+    "end": "2012"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "bilim",
+  "core_sentence": "12 Şubat 1948), Amerikalı yazar, bilim insanı, mucit ve fütürist.",
+  "detail_sentences": [
+    "12 Şubat 1948), Amerikalı yazar, bilim insanı, mucit ve fütürist.",
+    "Optik karakter tanıma, metinden konuşma sentezi, konuşma tanıma teknolojisi ve elektronik klavyeli enstrümanlarla ilgilenmektedir.",
+    "Kendisinin sağlık, yapay zekâ, transhümanizm, teknolojik tekillik ve fütürizm hakkında kitapları vardır.",
+    "Kurzweil, 1970'lerden itibaren her yazı tipini okuyabilen OCR sistemleri, görme engelliler için metni sese dönüştüren okuma makinesi, metinden konuşmaya dönüştürme teknolojileri ve geniş kelime dağarcıklı ticari konuşma tanıma sistemleri gibi alanlarda öncü çalışmalar yürüttü.",
+    "Müzik teknolojilerinde geliştirdiği Kurzweil K250 sentezleyicisi de gerçek piyano ve orkestral sesleri başarıyla taklit etmesiyle dikkat çekti.",
+    "Bu çalışmaları nedeniyle ABD'nin en prestijli teknoloji ödüllerinden National Medal of Technology dahil birçok ödüle layık görüldü.",
+    "Kurzweil'in en bilinen görüşü, \"Hızlanan Getiriler Yasası\" (Law of Accelerating Returns) olarak adlandırdığı teknolojik ilerleme modelidir.",
+    "Buna göre bilgi işlem kapasitesi üstel biçimde artar ve bu durum, yapay zekânın insan düzeyine ulaşmasını ve sonunda insan ile makinenin daha sıkı bütünleşmesini mümkün kılabilir.",
+    "En çok tartışılan öngörülerinden biri, yaklaşık 2045 civarında bir teknolojik tekillik yaşanacağı yönündedir.",
+    "Bu fikirler hem teknoloji sektöründe büyük ilgi görmüş hem de bilim insanları arasında yoğun tartışmalara konu olmuştur.",
+    "Kurzweil, 2012'den bu yana Google'da yapay zekâ ve doğal dil teknolojileri üzerine araştırmalar yürütmektedir.",
+    "Çalışmaları yalnızca geleceğe ilişkin tahminleriyle değil, aynı zamanda günümüzde yaygın kullanılan OCR, ses sentezi ve konuşma tanıma teknolojilerinin gelişimine yaptığı somut katkılarla da kalıcı bir etki bırakmıştır.",
+    "The Age of Intelligent Machines The Age of Spiritual Machines The Singularity Is Near Fantastic Voyage: Live Long Enough to Live Forever Transcend: Nine Steps to Living Well Forever"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Ray_Kurzweil?oldid=38203695",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:35:32Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Ray Kurzweil](https://tr.wikipedia.org/wiki/Ray_Kurzweil?oldid=38203695) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Ray Kurzweil",
+    "oldid": 38203695,
+    "revision_timestamp": "2026-10-07T08:35:36Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Ray_Kurzweil?oldid=38203695",
+    "redirected_from": "Ray Kurzweil",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Ray Kurzweil",
+        "oldid": 38203695,
+        "permalink": "https://tr.wikipedia.org/wiki/Ray_Kurzweil?oldid=38203695"
+      }
+    ],
+    "record_id": "ray-kurzweil"
+  }
+}

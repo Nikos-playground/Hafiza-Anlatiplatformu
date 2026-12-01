@@ -1,0 +1,50 @@
+{
+  "record_id": "birinci-mesrutiyet",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "mesrutiyet-1876",
+      "title": "I. Meşrutiyet",
+      "score": 0.99,
+      "reason": "Ortak kavram: kanun"
+    },
+    {
+      "id": "turkiye-de-anayasal-surec",
+      "title": "Türkiye'de anayasal süreç",
+      "score": 0.99,
+      "reason": "Ortak kavram: kanun"
+    },
+    {
+      "id": "tanzimat-1839",
+      "title": "Tanzimat Fermanı'nın okunması (1839)",
+      "score": 0.99,
+      "reason": "Ortak kavram: osmanlı"
+    },
+    {
+      "id": "balkan-1912",
+      "title": "Balkan Savaşları",
+      "score": 0.99,
+      "reason": "Ortak kavram: avrupa"
+    },
+    {
+      "id": "tanzimat-edebiyati",
+      "title": "Tanzimat edebiyatı",
+      "score": 0.99,
+      "reason": "Ortak kavram: kemal"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "turkiye-cumhurbaskani",
+      "title": "Türkiye cumhurbaşkanı",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "turkiye-de-mimarlik",
+      "title": "Türkiye'de mimarlık",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

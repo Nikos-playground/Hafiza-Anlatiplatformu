@@ -1,0 +1,49 @@
+{
+  "record_id": "bibsys",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "aeronomi",
+      "title": "Aeronomi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "agir-silah",
+      "title": "Ağır silah",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "asi-karsitligi",
+      "title": "Aşı karşıtlığı",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "astral-seyahat",
+      "title": "Astral seyahat",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "astroloji",
+      "title": "Astroloji",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "astronot",
+      "title": "Astronot",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "azerbaycan-da-bilim-ve-teknoloji",
+      "title": "Azerbaycan'da bilim ve teknoloji",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

@@ -1,0 +1,50 @@
+{
+  "record_id": "turkiye-yugoslavya-iliskileri",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "liberya-turkiye-iliskileri",
+      "title": "Liberya-Türkiye ilişkileri",
+      "score": 0.99,
+      "reason": "Ortak kavram: etti"
+    },
+    {
+      "id": "almanya-turkiye-iliskileri",
+      "title": "Almanya-Türkiye ilişkileri",
+      "score": 0.99,
+      "reason": "Ortak kavram: arasındaki"
+    },
+    {
+      "id": "birlesmis-milletler",
+      "title": "Birleşmiş Milletler",
+      "score": 0.99,
+      "reason": "Ortak kavram: ülke"
+    },
+    {
+      "id": "rus-1917",
+      "title": "Rus Devrimi",
+      "score": 0.99,
+      "reason": "Ortak kavram: arasındaki"
+    },
+    {
+      "id": "guney-afrika-cumhuriyeti-nde-covid-19-pandemisi",
+      "title": "Güney Afrika Cumhuriyeti'nde COVID-19 pandemisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: etti"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "sovyetler-birligi-2",
+      "title": "Sovyetler Birliği",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "islam-cumhuriyeti",
+      "title": "İslam cumhuriyeti",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "nefes-edebiyat",
+  "type": "E5_Event",
+  "title": "Nefes (edebiyat)",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "edebiyat",
+  "core_sentence": "Nefes, Türk edebiyatında âşık halk edebiyatı nazım şekillerinden, Alevi-Bektaşi aşıklarınca yazılanlarına denir.",
+  "detail_sentences": [
+    "Nefes, Türk edebiyatında âşık halk edebiyatı nazım şekillerinden, Alevi-Bektaşi aşıklarınca yazılanlarına denir.",
+    "Konusu genellikle tasavvuftaki vahdet-i vücud, Alevi-Bektaşi ilkeleri, yol ilkeleri üzerine kuruludur.",
+    "Dili sade bir Türkçe olan nefesler biçim olarak koşmaya benzer.",
+    "Dörtlükler halinde hece ölçüsünün 7, 8, 11'li kalıpları ile ya da az da olsa aruz ölçüsü ile de yazılanlara rastlanılmaktadır.",
+    "Dörtlük sayısı 3-7 arasında değişir.",
+    "Güzel âşık cevrimizi, Çekemezsin demedim mi?",
+    "Bu bir rıza lokmasıdır, Yiyemezsin demedim mi?",
+    "Yemeyenler kalır naçar, Gözlerinden kanlar saçar.",
+    "Bu bir demdir, gelir geçer, Duyamazsın demedim mi?",
+    "Bak şu aşıkın haline, Ne gelse söyler diline.",
+    "Can ü başı Hakk yoluna, Koyamazsın demedim mi?",
+    "Aşıklar harabat olur, Hakk yanında hürmet bulur.",
+    "Muhabbet baldan tatlı olur, Doyamazsın demedim mi?",
+    "Girelim Ali serine, Çıkalım meydan yerine.",
+    "Küfrümüz iman yerine, Sayamazsın demedim mi?",
+    "Dervişlik ulu dernektir, Görene büyük örnektir.",
+    "Yensiz yakasız gömlektir, Giyemezsin demedim mi?",
+    "Pir Sultan, Ali şahımız, Hakk'a ulaşır ahımız.",
+    "On iki imam katarımız, Uyamazsın demedim mi? (Pir Sultan Abdal) ---- Balım Sultan'dan."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Nefes_%28edebiyat%29?oldid=36228130",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:20:58Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Nefes (edebiyat)](https://tr.wikipedia.org/wiki/Nefes_%28edebiyat%29?oldid=36228130) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Nefes (edebiyat)",
+    "oldid": 36228130,
+    "revision_timestamp": "2025-10-20T19:12:33Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Nefes_%28edebiyat%29?oldid=36228130",
+    "redirected_from": "Nefes (edebiyat)",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Nefes (edebiyat)",
+        "oldid": 36228130,
+        "permalink": "https://tr.wikipedia.org/wiki/Nefes_%28edebiyat%29?oldid=36228130"
+      }
+    ],
+    "record_id": "nefes-edebiyat"
+  }
+}

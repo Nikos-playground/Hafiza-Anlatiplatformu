@@ -1,0 +1,4 @@
+﻿# frontend\pages
+
+Sayfa tanımları.
+

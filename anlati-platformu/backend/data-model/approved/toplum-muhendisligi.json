@@ -1,0 +1,59 @@
+{
+  "id": "toplum-muhendisligi",
+  "type": "E5_Event",
+  "title": "Toplum mühendisliği",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "sosyoloji",
+  "core_sentence": "Toplum mühendisliği ya da toplumsal psikolojik bilinç mimarlığı denilen faaliyet.",
+  "detail_sentences": [
+    "Toplum mühendisliği ya da toplumsal psikolojik bilinç mimarlığı denilen faaliyet.",
+    "Uygulama toplum geneline, dar topluluklara veya kişilere karşı yürütülebilir.",
+    "Stratejik, pazarlama, eğitim veya dini amaçlar bu faaliyetlerin harekât noktası olabilir.",
+    "Pazarlama, sürekli tekrar, çocuklar, gençler, fakirler ya da kadınlar gibi daha savunmasız gruplara yönelik propaganda ve organizasyonlar, alternatif veya rakip düşünceyi düşmanlaştıran zihinsel örgü ve bu bilincin şartlandırma yöntemleri ile yayılması söz konusu olabilir.",
+    "Kişisel hayatta; uzun süreli beyin yıkamanın dışsal faktörler olarak kişiler üzerinde algı, antisosyal kişilik bozuklukları ve dissosiyatif bozukluklara yol açması mümkündür.",
+    "Toplumsal hayatta; bilinçli veya bilinçsiz bir şekilde ortaya çıkarılan bir düşüncenin gerçekleştirilmesi için yarı gerçek yarı senaryo bir hikâyenin psikolojik savunma mekanizmalarını harekete geçirmesi sonucu toplumsal hareket olarak isyan hareketleri ortaya çıkartılabilir.",
+    "Aslında bu yöntem insanlık tarihi boyunca insanların toplu yaşama geçiş süreçleri içinde tarihler boyunca defalarca defa kullanılmış bir yöntemdir.",
+    "Yakın tarihsel olaylar: 6-7 Eylül Olayları Medya haberi.",
+    "Toplum mühendisliği, çeşitli meslek dallarından oluşan bir ekip tarafından, finansal destek, koruma, iletişim ve başka araçlar yardımı ile gerçekleştirilebilir.",
+    "Daha çok askeri ve istihbari alanlarda kullanılan bir terimdir.",
+    "Tarihte özellikle 19. yüzyılda kitlenin doğuşu ve gelişmesi, kitle iletişiminin yaygınlaşması ile birlikte kitle hareketlerinin ve dolayısıyla da kitleyi yönlendirici politik ve ideolojik söylemlerin geliştiğini görmekteyiz.",
+    "Soğuk savaş döneminde ABD ve SSCB'nin başını çektiği iki kutuplu dünyada toplum mühendisliği çeşitli şekillerde söz konusu olmuş ancak her iki kutup da birbirlerini toplumlarını yanlış yönlendirmekle suçlamışlardır.",
+    "Sovyetler Birliğinde, Çarlık Rusyasının toplumsal yapısı yerine yeni Sovyet kültürünü getirmek ve ideal Sovyet vatandaşı adına kampanyalar düzenlenmiş ve bunun için gazeteler, kitaplar, filmler vs. kullanılmıştır.",
+    "Benzeri uygulamalar Çin'de Kültür Devrimi programında ve Kamboçya'da da uygulanmıştır.",
+    "Aynı dönemde ABD'de de kitle \"özgür dünya\" idealiyle ve demokrasi adına hükûmetlerinin savaştığına inandırılmış ve aydın çevrelerde komünist avı başlatılmış, kızıllarla işbirliği yaptığına inanılan kişilerin faaliyetleri engellenmiştir.",
+    "Nazi yönetimi altındaki Almanya'da da Joseph Göbbels yönetimi altında kamuoyu oluşturan sofistike yöntemler geliştirilmiştir.",
+    "Bu yöntemler daha sonraki yıllardaki propaganda yöntemleri için de model oluşturmuştur.",
+    "En ünlü temsilcilerinden birinin Theodor W.",
+    "Adorno olduğu Frankfurt Okulu gibi sosyoloji kuramcıları kitle kültürü gibi bir yeni fenomenin ve bu fenomen çerçevesinde de Nazizm gibi örnekleriyle yeni manipülatif bir gücün doğuşunu gözlemlemiş ve üzerinde yorumlarda bulunmuşlardır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında. Artık cümleler denetimde kaldırıldı.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Toplum_m%C3%BChendisli%C4%9Fi?oldid=34611614",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:21:23Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Toplum mühendisliği](https://tr.wikipedia.org/wiki/Toplum_m%C3%BChendisli%C4%9Fi?oldid=34611614) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Toplum mühendisliği",
+    "oldid": 34611614,
+    "revision_timestamp": "2025-01-10T21:08:59Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Toplum_m%C3%BChendisli%C4%9Fi?oldid=34611614",
+    "redirected_from": "Toplum mühendisliği",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Toplum mühendisliği",
+        "oldid": 34611614,
+        "permalink": "https://tr.wikipedia.org/wiki/Toplum_m%C3%BChendisli%C4%9Fi?oldid=34611614"
+      }
+    ],
+    "record_id": "toplum-muhendisligi"
+  }
+}

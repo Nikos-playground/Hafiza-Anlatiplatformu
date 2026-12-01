@@ -1,0 +1,53 @@
+{
+  "id": "grendel",
+  "type": "E5_Event",
+  "title": "Grendel",
+  "time_span": {
+    "begin": "1895",
+    "end": "1998"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "edebiyat",
+  "core_sentence": "Grendel Anglo-Sakson destanı Beowulf'da, Grendel'in annesi ve ejderha ile birlikte üç düşman karakterden biridir.",
+  "detail_sentences": [
+    "Grendel Anglo-Sakson destanı Beowulf'da, Grendel'in annesi ve ejderha ile birlikte üç düşman karakterden biridir.",
+    "Bu bilimsel tartışma konusu olmasına rağmen Grendel, genellikle bir canavar, Troll ya da bir dev olarak tasvir edilir.",
+    "Destanda Grendel, Beowulf hariç herkes tarafından korkulan bir karakterdir.",
+    "Oxford University Press: New York, 1997.",
+    "ARRC: Sydney, corrected edition, 1998.",
+    "Beowulf and the Battle-beasts of Yore.",
+    "Beowulf and the Fight at Finnsburg.",
+    "Kuhn, Sherman M. \"Old English Aglaeca-Middle Irish Olach\".",
+    "Linguistic Method : Essays in Honor of Herbert Penzl.",
+    "The Hague, New York: Mouton Publishers, 1979.",
+    "Beowulf, the Monsters and the Critics. (Sir Israel Gollancz Memorial Lecture, British Academy, 1936).",
+    "The Anglo-Saxon Poems of Beowulf: The Scôp or Gleeman's Tale and the Fight at Finnesburg Oxford University Press.",
+    "Beowulf: An Anglo-Saxon Poem, and The Fight at Finnsburg: a Fragment Boston, Massachusetts: Ginn & Company, 1895."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Grendel?oldid=37128433",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:54:48Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Grendel](https://tr.wikipedia.org/wiki/Grendel?oldid=37128433) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Grendel",
+    "oldid": 37128433,
+    "revision_timestamp": "2026-05-06T12:58:19Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Grendel?oldid=37128433",
+    "redirected_from": "Grendel",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Grendel",
+        "oldid": 37128433,
+        "permalink": "https://tr.wikipedia.org/wiki/Grendel?oldid=37128433"
+      }
+    ],
+    "record_id": "grendel"
+  }
+}

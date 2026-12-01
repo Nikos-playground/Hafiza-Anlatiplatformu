@@ -1,0 +1,54 @@
+{
+  "id": "jevons-paradoksu",
+  "type": "E5_Event",
+  "title": "Jevons paradoksu",
+  "time_span": {
+    "begin": "1865",
+    "end": "1865"
+  },
+  "actors": [],
+  "place": "İngiltere",
+  "discipline": "mantik",
+  "core_sentence": "Jevons paradoksu, teknolojik ilerlemenin bir kaynağın kullanım verimliliğini artırarak (her bir kullanım için gerekli miktarı azaltarak) maliyetin düşmesine neden olması ancak bu düşüşün talepte o kadar büyük bir artışa yol açması sonucunda kaynak kullanımının arttığı, dolayısıyla azalacağı yerde arttığı bir durumu ifade eder.",
+  "detail_sentences": [
+    "Jevons paradoksu, teknolojik ilerlemenin bir kaynağın kullanım verimliliğini artırarak (her bir kullanım için gerekli miktarı azaltarak) maliyetin düşmesine neden olması ancak bu düşüşün talepte o kadar büyük bir artışa yol açması sonucunda kaynak kullanımının arttığı, dolayısıyla azalacağı yerde arttığı bir durumu ifade eder.",
+    "Hükûmetler genellikle verimlilik kazanımlarının kaynak tüketimini azaltacağını varsayarlar, ancak paradoksun ortaya çıkma olasılığını göz ardı ederler.",
+    "Örneğin, 19. yüzyılda Manchester, İngiltere'deki kömürle çalışan fabrikalar, kömürün Endüstri Devrimi'ni beslemesi için gerekli teknoloji sayesinde kömür tüketiminde büyük bir artışa neden oldu.",
+    "1865'te İngiliz ekonomist William Stanley Jevons, kömür kullanım verimliliğini artıran teknolojik iyileştirmelerin, bir dizi endüstride kömür tüketimini artırdığını gözlemledi.",
+    "Jevons, teknolojik ilerlemenin yakıt tüketimini azaltmak için güvenilemeyeceğini savundu.",
+    "Modern ekonomistler, enerji verimliliğindeki iyileştirmelerden kaynaklanan tüketim geri tepme etkilerini incelemiştir.",
+    "Verimliliğin artması, verilen bir kullanım için gerekli miktarı azaltmanın yanı sıra, bir kaynağın nispi kullanım maliyetini düşürerek talep edilen miktarı artırabilir.",
+    "Bu, verimlilik iyileştirmelerinden kaynaklanan kullanım azalmasını bazı ölçülerde dengeleyebilir.",
+    "Ek olarak, artan verimlilik gerçek gelirleri artırır ve ekonomik büyümeyi hızlandırır, bu da kaynaklar için talebi daha da artırır.",
+    "Jevons paradoksu, artan talebin baskın çıktığı ve iyileştirilmiş verimliliğin kaynak kullanımında daha hızlı bir artışa yol açtığı durumlarda ortaya çıkar.",
+    "Enerji verimliliği ve geri tepme etkisi üzerine önemli bir tartışma bulunmaktadır.",
+    "Bazıları etkiyi küçümserken diğerleri enerji verimliliğini artırarak sürdürülebilirliğe ulaşmanın kendi başına yetersiz olabileceğinden endişe duyarlar.",
+    "Bazı çevre ekonomistleri, Jevons paradoksunu önlemek için verimlilik kazanımlarının koruma politikalarıyla birleştirilmesi gerektiğini öne sürerler.",
+    "Koruma politikaları, kullanım maliyetini artırarak (örneğin, kapsam ve ticaret veya yeşil vergiler yoluyla) geri tepme etkisini kontrol etmek için kullanılabilir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Jevons_paradoksu?oldid=36350213",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T21:05:41Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Jevons paradoksu](https://tr.wikipedia.org/wiki/Jevons_paradoksu?oldid=36350213) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Jevons paradoksu",
+    "oldid": 36350213,
+    "revision_timestamp": "2025-11-06T20:06:09Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Jevons_paradoksu?oldid=36350213",
+    "redirected_from": "Jevons paradoksu",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Jevons paradoksu",
+        "oldid": 36350213,
+        "permalink": "https://tr.wikipedia.org/wiki/Jevons_paradoksu?oldid=36350213"
+      }
+    ],
+    "record_id": "jevons-paradoksu"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "sitya-arkeoloji-muzesi",
+  "type": "E5_Event",
+  "title": "Sitya Arkeoloji Müzesi",
+  "time_span": {
+    "begin": "2000",
+    "end": "2000"
+  },
+  "actors": [],
+  "place": "Çin",
+  "discipline": "antropoloji",
+  "core_sentence": "Sitya Arkeoloji Müzesi, nesne odaklı bir sergileme programı kullanan Girit'in doğusunda Sitya şehrinde bir arkeoloji müzesi.",
+  "detail_sentences": [
+    "Sitya Arkeoloji Müzesi, nesne odaklı bir sergileme programı kullanan Girit'in doğusunda Sitya şehrinde bir arkeoloji müzesi.",
+    "Müze'nin temel konsepti, kazılan kalıntılar aracılığıyla Sitya'nın tarih öncesi dönemden Roma dönemine kadar olan yolculuğunu ziyaretçilere sunmaktır.",
+    "Her sergi bölümü, daha geniş bölgedeki uygarlığın kronolojik ve gelişimsel ilerleyişini de takip etmekte ve bireysel tematik bölümler ve alt bölümler içinde zaman dilimlerine entegre edilerek sunmaktadır.",
+    "Girit'teki diğer müzeler ve koleksiyonlar"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Sitya_Arkeoloji_M%C3%BCzesi?oldid=37185673",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Sitya Arkeoloji Müzesi](https://tr.wikipedia.org/wiki/Sitya_Arkeoloji_M%C3%BCzesi?oldid=37185673) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Sitya Arkeoloji Müzesi",
+    "oldid": 37185673,
+    "revision_timestamp": "2026-05-18T08:49:24Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Sitya_Arkeoloji_M%C3%BCzesi?oldid=37185673",
+    "redirected_from": "Sitya Arkeoloji Müzesi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Sitya Arkeoloji Müzesi",
+        "oldid": 37185673,
+        "permalink": "https://tr.wikipedia.org/wiki/Sitya_Arkeoloji_M%C3%BCzesi?oldid=37185673"
+      }
+    ]
+  }
+}

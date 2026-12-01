@@ -1,0 +1,50 @@
+{
+  "record_id": "kayit-disi-ekonomi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "ekonomi-bilim-dali",
+      "title": "Ekonomi (bilim dalı)",
+      "score": 0.99,
+      "reason": "Ortak kavram: ekonomi"
+    },
+    {
+      "id": "arkeoloji-felsefesi",
+      "title": "Arkeoloji felsefesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: genel"
+    },
+    {
+      "id": "makroekonomi",
+      "title": "Makroekonomi",
+      "score": 0.96,
+      "reason": "Ortak kavram: genel"
+    },
+    {
+      "id": "uluslararasi-politik-ekonomi",
+      "title": "Uluslararası politik ekonomi",
+      "score": 0.93,
+      "reason": "Ortak kavram: genel"
+    },
+    {
+      "id": "dunya-ekonomisi",
+      "title": "Dünya ekonomisi",
+      "score": 0.92,
+      "reason": "Ortak kavram: hizmet"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "kulturel-antropoloji",
+      "title": "Kültürel antropoloji",
+      "score": 0.91,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "internet",
+      "title": "İnternet",
+      "score": 0.84,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

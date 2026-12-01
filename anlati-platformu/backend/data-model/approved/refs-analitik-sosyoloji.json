@@ -1,0 +1,50 @@
+{
+  "record_id": "analitik-sosyoloji",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "ekonomik-sosyoloji",
+      "title": "Ekonomik sosyoloji",
+      "score": 0.99,
+      "reason": "Ortak kavram: sosyal"
+    },
+    {
+      "id": "makro-sosyoloji",
+      "title": "Makro sosyoloji",
+      "score": 0.99,
+      "reason": "Ortak kavram: sosyal"
+    },
+    {
+      "id": "sosyoloji",
+      "title": "Sosyoloji",
+      "score": 0.99,
+      "reason": "Ortak kavram: sosyal"
+    },
+    {
+      "id": "sosyal-hareket-teorisi",
+      "title": "Sosyal hareket teorisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: kültürel"
+    },
+    {
+      "id": "islevselcilik-sosyoloji",
+      "title": "İşlevselcilik (sosyoloji)",
+      "score": 0.99,
+      "reason": "Ortak kavram: sosyal"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "felsefe-sosyolojisi",
+      "title": "Felsefe sosyolojisi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "siyaset-bilimi",
+      "title": "Siyaset bilimi",
+      "score": 0.92,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

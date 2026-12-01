@@ -1,0 +1,70 @@
+{
+  "id": "turkiye-de-din-dersi",
+  "type": "E5_Event",
+  "title": "Türkiye'de din dersi",
+  "time_span": {
+    "begin": "1928",
+    "end": "2012"
+  },
+  "actors": [],
+  "place": "Türkiye",
+  "discipline": "din",
+  "core_sentence": "Türkiye'de din dersleri, ilkokul 4'ten lise son sınıfa kadar her yıl okul müfredatında Anayasa'nın 24. maddesinin 4. fıkrası gereği olarak zorunlu olarak yer alan ve çoğunlukla İslam dininin Sünni mezhebi anlatılan Din Kültürü ve Ahlak Bilgisi (DKAB) dersini ve lise müfredatında yer alan çeşitli ilişkili seçmeli dersleri kapsar.",
+  "detail_sentences": [
+    "Türkiye'de din dersleri, ilkokul 4'ten lise son sınıfa kadar her yıl okul müfredatında Anayasa'nın 24. maddesinin 4. fıkrası gereği olarak zorunlu olarak yer alan ve çoğunlukla İslam dininin Sünni mezhebi anlatılan Din Kültürü ve Ahlak Bilgisi (DKAB) dersini ve lise müfredatında yer alan çeşitli ilişkili seçmeli dersleri kapsar.",
+    "Türkiye'de okullarda din dersi, 1928'den 1940'ların sonuna kadar müfredata dahil edilmemiş, sonrasında ise seçmeli bir ders olarak okullara konulmuştur.",
+    "12 Eylül Darbesi'nden sonra ise din dersleri Din Kültürü ve Ahlak Bilgisi adıyla ilkokul 4'ten lise sona kadar yeni Anayasa'nın 24. maddesinin 4. fıkrası gereği zorunlu hale getirilmiştir.",
+    "DKAB dersine ek olarak, 2012'den itibaren liselerde seçmeli olarak \"Kur’an-ı Kerim\", \"Hz.",
+    "Muhammed’in Hayatı\" ve \"Temel Dini Bilgiler” dersleri de ilave edilmiştir.",
+    "DKAB, içeriğinin çoğunluğunun İslam dininin Sünni mezhebi üzerine olması, bu dinin bakış açısından ifadeler içermesi ve Hristiyan ya da Yahudi olduğunu belgelendirmeyen her öğrenciye zorunlu olarak öğretilmesi yönlerinden eleştirilmiş, yerel ve uluslararası mahkemelerce yasalara aykırı bulunmuştur.",
+    "Türkiye Cumhuriyeti Millî Eğitim Bakanlığı ise bu dersin tek bir dini vaaz eden bir ders olmadığını savunmaktadır.",
+    "Türkiye Cumhuriyeti'nin tek partili döneminde, 1928'den 1948'e kadar din dersi müfredatta bulunmamıştır.",
+    "Tevhîd-i Tedrîsât Kanunu çerçevesinde “Türkiye'de sadece Müslüman vatandaşların olmadığı, Müslüman olmayan Türk vatandaşlarının da dinsel gereksinmeleri ve vicdan özgürlüğü olduğu” neden gösterilerek ilkokul programından Kur’an dersleri, ortaokul ve lise programından da din, Arapça ve Farsça dersleri çıkarılmıştır.",
+    "1948'den sonra \"Din Bilgisi\" adı altında okullarda seçmeli din dersi dönemi başlamıştır.",
+    "1961 yılında yürürlüğe giren yeni TC Anayasası'nın 19. maddesi gereği Türkiye'de okullarda velilerin çocuklarına isteğe bağlı olarak din dersi aldırabileceği yer almış ve din eğitimi seçmeli olmuştur.",
+    "1970'li yıllarda MC hükûmetleri tarafından \"Ahlak Bilgisi\" dersi de müfredata konmuş, bu dönemde ilkokul, ortaokul ve lisede din dersi seçmeli, ahlak dersi ise zorunlu tutulmuştur.",
+    "12 Eylül döneminin ardından kabul edilen 1982 Anayasası kapsamında din dersi okullarda zorunlu hale getirilmiştir.",
+    "Darbe sonrası getirilmiş Anayasa'nın 24. maddesi zorunlu din dersi konusunda şu hükmü vermiştir: 1982'de getirilen Din Kültürü ve Ahlak Bilgisi dersleri ilköğretim 4. sınıftan itibaren ortaöğretimin son sınıfına kadar her yıl okullarda zorunlu olarak okutulmuştur.",
+    "2012 yılında, 12 yıllık zorunlu eğitim uygulamasına geçilmesi ile birlikte, lise müfredatına ek seçmeli din dersleri eklenmiştir.",
+    "Muhammed’in Hayatı\" ve \"Temel Dini Bilgiler”dir.",
+    "Türkiye Cumhuriyeti Millî Eğitim Bakanlığı, yapılan eleştirilere karşın, bu dersin tek bir dinin tek bir mezhebini vaaz eden bir ders olmadığını savunmaktadır, ancak ders büyük oranda Sünni İslam'a ve bu mezhebin bakış açısına yer vermektedir.",
+    "Bazı kesimlere göre Türkiye'de yaşayan diğer din ve mezheplerden olan TC vatandaşlarına inanmadıkları bir dinin bir mezhebi üzerinden dayatma yapılmaktadır.",
+    "Alevilik gibi diğer mezheplerin yanı sıra diğer dinlerden hemen hemen hiç bahsedilmemesi ve dinler konusunda evrensel ve dengeli bir bakış açısı yerine taraflı bir bakış açısı sunduğu için eleştirilmiştir.",
+    "Kitaplarda \"İslamiyet’e, Kuran’a göre\" ifadesi kullanılması yerine \"Dinimize göre.., Peygamberimize göre...\" diye kullanımların yer alması da eleştirilmiştir.",
+    "Ayrıca Ateizm anlatılırken, \"Sanki Tanrı yokmuş gibi davranırlar\" gibi ifadelerin varlığı kitapların tarafsız olmadığı iddiasına destek olarak gösterilmiştir.",
+    "Alevilik ve Bektaşîlik'ten 12. sınıfa kadar çok az bahsedilmesi de eleştiri konusudur.",
+    "Ki bu mezhepler hakkında verilen bilgiler, Sünni İslam perspektifinden anlatılır ve taraflı olduğu iddia edilen ifadeler içermektedir.",
+    "Müfredatın ahlak ile ilgili çeşitli kısımları \"engellilere yönelik acıma\" oluşturduğu gerekçesiyle eleştiriye tabi tutulmuştur.",
+    "Kitaplardaki aile yapısı da \"Adalet ve Kalkınma Partisi'nin istediği aile modeli\" olarak tanımlanmıştır.",
+    "Bazı Türk ilahiyatçı akademisyenler, Sağ partiler, Muhafazakâr Sağ eğilimli STK'lar, din dersinin zorunlu olmasını desteklemiştir.",
+    "Ayrıca, din eğitiminin toplumsal bir ihtiyaç olduğunu, dinler hakkında bilgi veren bir dersin devlet kontrolü altında ve laiklik ilkesine uygun bir şekilde zorunlu olarak verilmesinde bir sakıncası olmadığını destekleyen görüşler de mevcuttur.",
+    "Avrupa İnsan Hakları Mahkemesi, 2014 yılında Cem Vakfı, Mansur Yalçın, Diğerleri - Türkiye davasında aldığı kararda, Türkiye Cumhuriyeti Hükûmeti'nden \"zaman geçirmeden öğrencilerin zorunlu din ve ahlak kültürü derslerinden muaf tutulmalarını da sağlayacak yeni bir sisteme geçmesini\" istemiştir.",
+    "AİHM, din eğitimine karşı olmamakla birlikte, din dersinin zorunlu tutulmasını, seçmeli olmamasını, DKAB dersinin içeriğini göz önünde bulundurarak zorunlu bir biçimde verilemeyeceğine hükmetmiştir.",
+    "Yerel mahkemelerce de pek çok kez DKAB dersi muafiyeti sağlanmıştır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında. Artık cümleler denetimde kaldırıldı.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27de_din_dersi?oldid=38219420",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:12:59Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Türkiye'de din dersi](https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27de_din_dersi?oldid=38219420) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Türkiye'de din dersi",
+    "oldid": 38219420,
+    "revision_timestamp": "2026-10-10T15:57:45Z",
+    "permalink": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27de_din_dersi?oldid=38219420",
+    "redirected_from": "Türkiye'de din dersi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Türkiye'de din dersi",
+        "oldid": 38219420,
+        "permalink": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27de_din_dersi?oldid=38219420"
+      }
+    ],
+    "record_id": "turkiye-de-din-dersi"
+  }
+}

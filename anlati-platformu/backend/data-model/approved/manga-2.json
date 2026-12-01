@@ -1,0 +1,51 @@
+{
+  "id": "manga-2",
+  "type": "E5_Event",
+  "title": "MaNga+",
+  "time_span": {
+    "begin": "2004",
+    "end": "2006"
+  },
+  "actors": [],
+  "place": "Dünya",
+  "discipline": "mantik",
+  "core_sentence": "maNga+, maNga adlı müzik grubunun 20 Haziran 2006 tarihinde çıkarmış olduğu albümdür.",
+  "detail_sentences": [
+    "maNga+, maNga adlı müzik grubunun 20 Haziran 2006 tarihinde çıkarmış olduğu albümdür.",
+    "Bu albüm, 2004 yılında çıkan maNga adlı albümün yeniden düzenlenmiş halidir.",
+    "Bu eklemeler Cem Karaca'dan Raptiye Rap Rap ve maNga'nın gitaristi Yağmur Sarıgül'ün yazdığı Kandırma Kendini şarkılarıdır.",
+    "Hayalet Şarkı: \"Kapanış\"ın ardından birkaç dakikalık bir sessizlik ve \"Kal Yanımda 2\".",
+    "İlk albümden farkı albüme 2 şarkı eklenmiş olmasıdır.",
+    "Plak Şirketi: Sony Music Türkiye, GRGDN",
+    "Menajerlik: Hadi Elazzi, Selim Serezli",
+    "Düzenleme, Mix, Mastering: Haluk Kurosman",
+    "Yazar ve Besteciler: Haluk Kurosman, Ferman Akgül, Yağmur Sarıgül + cover şarkı",
+    "Klavye, Elektronik altyapı: Haluk Kurosman",
+    "Viyola: Tülay Karşın, Kerem Berkalp, Göknil Özkök Genç",
+    "Grafik: Emrah Gündüz, Gümrah Oymak, Atalay Açık"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/MaNga%2B?oldid=38463750",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - MaNga+](https://tr.wikipedia.org/wiki/MaNga%2B?oldid=38463750) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "MaNga+",
+    "oldid": 38463750,
+    "revision_timestamp": "2026-11-04T16:18:38Z",
+    "permalink": "https://tr.wikipedia.org/wiki/MaNga%2B?oldid=38463750",
+    "redirected_from": "MaNga+",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "MaNga+",
+        "oldid": 38463750,
+        "permalink": "https://tr.wikipedia.org/wiki/MaNga%2B?oldid=38463750"
+      }
+    ]
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "bilim-ve-egitim-bakanligi",
+  "type": "E5_Event",
+  "title": "Bilim ve Eğitim Bakanlığı",
+  "time_span": {
+    "begin": "2000",
+    "end": "2000"
+  },
+  "actors": [],
+  "place": "Dünya",
+  "discipline": "bilim",
+  "core_sentence": "Azerbaycan Cumhuriyeti Bilim ve Eğitim Bakanlığı , Azerbaycan Cumhuriyeti'nin bilim ve eğitimden sorumlu bakanlığıdır.",
+  "detail_sentences": [
+    "Azerbaycan Cumhuriyeti Bilim ve Eğitim Bakanlığı , Azerbaycan Cumhuriyeti'nin bilim ve eğitimden sorumlu bakanlığıdır.",
+    "Azerbaycan Cumhuriyeti Eğitim Bakanlığı, 3 Eylül 1993 tarihinde kuruldu.",
+    "Azerbaycan Cumhuriyeti Eğitim Bakanlığının yetkileri, amaçları ve görevleri şunlardır;",
+    "Vatandaşların anayasal eğitim alma haklarını korumak, bu amaçla eğitimde fırsat eşitliğini sağlamak",
+    "Azerbaycan'ın eğitim kurumları, UNESCO, UNICEF, UNEVOC, ICESCO, Avrupa Eğitim Vakfı, Avrupa Konseyi ve Avrupa Birliği gibi uluslararası kuruluşların eğitim alanındaki çalışmalarına aktif olarak katılmaktadır.",
+    "Eğitim alanında birleşik bir devlet politikası oluşturmak ve uygulamak.",
+    "Uluslararası kuruluşlarla yürütülen iş birliğinin somut sonuçlarından biri, Avrupa Birliği tarafından finanse edilen TEMPUS/TACIS programına Azerbaycan üniversitelerinin dâhil edilmesidir.",
+    "Program kapsamında sağlanan mali ve teknik destekle Bakü Devlet Üniversitesi, Azerbaycan Devlet Ekonomi Üniversitesi, Azerbaycan Kamu Yönetimi Akademisi, Azerbaycan Devlet Petrol ve Sanayi Üniversitesi, Azerbaycan Diller Üniversitesi ve Azerbaycan Mimarlık ve İnşaat Üniversitesi ile birlikte Batı Üniversitesi ve Hazar Üniversitesi gibi özel yükseköğretim kurumlarında çeşitli çalışmalar gerçekleştirildi."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Bilim_ve_E%C4%9Fitim_Bakanl%C4%B1%C4%9F%C4%B1?oldid=36621250",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Bilim ve Eğitim Bakanlığı](https://tr.wikipedia.org/wiki/Bilim_ve_E%C4%9Fitim_Bakanl%C4%B1%C4%9F%C4%B1?oldid=36621250) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Bilim ve Eğitim Bakanlığı",
+    "oldid": 36621250,
+    "revision_timestamp": "2026-01-08T15:38:38Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Bilim_ve_E%C4%9Fitim_Bakanl%C4%B1%C4%9F%C4%B1?oldid=36621250",
+    "redirected_from": "Bilim ve Eğitim Bakanlığı",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Bilim ve Eğitim Bakanlığı",
+        "oldid": 36621250,
+        "permalink": "https://tr.wikipedia.org/wiki/Bilim_ve_E%C4%9Fitim_Bakanl%C4%B1%C4%9F%C4%B1?oldid=36621250"
+      }
+    ]
+  }
+}

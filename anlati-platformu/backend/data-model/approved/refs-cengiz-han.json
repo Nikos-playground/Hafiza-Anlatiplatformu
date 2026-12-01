@@ -1,0 +1,50 @@
+{
+  "record_id": "cengiz-han",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "altin-orda-devleti",
+      "title": "Altın Orda Devleti",
+      "score": 0.99,
+      "reason": "Ortak kavram: kurdu"
+    },
+    {
+      "id": "mogol-1206",
+      "title": "Moğol İmparatorluğu'nun kuruluşu",
+      "score": 0.99,
+      "reason": "Ortak kavram: ilan"
+    },
+    {
+      "id": "buhara",
+      "title": "Buhara",
+      "score": 0.99,
+      "reason": "Ortak kavram: bulunan"
+    },
+    {
+      "id": "mata-hari",
+      "title": "Mata Hari",
+      "score": 0.99,
+      "reason": "Ortak kavram: edilmiştir"
+    },
+    {
+      "id": "hilafet",
+      "title": "Hilâfet",
+      "score": 0.99,
+      "reason": "Ortak kavram: han"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "copernicus-1543",
+      "title": "Kopernik: heliosentrik model",
+      "score": 0.85,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ara-nesil-edebiyat",
+      "title": "Ara nesil (edebiyat)",
+      "score": 0.83,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

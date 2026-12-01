@@ -1,0 +1,50 @@
+{
+  "record_id": "diyalektik-mantik",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "diyalektik-materyalizm",
+      "title": "Diyalektik materyalizm",
+      "score": 0.99,
+      "reason": "Ortak kavram: anlamda"
+    },
+    {
+      "id": "skolastik-felsefe",
+      "title": "Skolastik felsefe",
+      "score": 0.99,
+      "reason": "Ortak kavram: anlamda"
+    },
+    {
+      "id": "analitik-felsefe",
+      "title": "Analitik felsefe",
+      "score": 0.99,
+      "reason": "Ortak kavram: mantık"
+    },
+    {
+      "id": "bicimsel-mantik",
+      "title": "Biçimsel mantık",
+      "score": 0.99,
+      "reason": "Ortak kavram: mantık"
+    },
+    {
+      "id": "postyapisalci-felsefe",
+      "title": "Postyapısalcı felsefe",
+      "score": 0.99,
+      "reason": "Ortak kavram: genel"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "sosyoloji-teorileri",
+      "title": "Sosyoloji teorileri",
+      "score": 0.97,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "makroekonomi",
+      "title": "Makroekonomi",
+      "score": 0.95,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

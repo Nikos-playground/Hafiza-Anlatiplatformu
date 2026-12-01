@@ -1,0 +1,50 @@
+{
+  "record_id": "arkeoloji-muzesi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "alanya-arkeoloji-muzesi",
+      "title": "Alanya Arkeoloji Müzesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: toprak"
+    },
+    {
+      "id": "gaziantep-arkeoloji-muzesi",
+      "title": "Gaziantep Arkeoloji Müzesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: çıkarılan"
+    },
+    {
+      "id": "pamukkale-arkeoloji-muzesi",
+      "title": "Pamukkale Arkeoloji Müzesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: arkeolojik"
+    },
+    {
+      "id": "izmir-arkeoloji-muzesi",
+      "title": "İzmir Arkeoloji Müzesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: edilen"
+    },
+    {
+      "id": "tekkekoy-magaralari-arkeoloji-vadisi",
+      "title": "Tekkeköy Mağaraları Arkeoloji Vadisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: edilen"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "insanlik-tarihi",
+      "title": "İnsanlık tarihi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "islami-arastirmalar",
+      "title": "İslami araştırmalar",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

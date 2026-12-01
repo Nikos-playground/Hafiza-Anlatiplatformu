@@ -1,0 +1,65 @@
+{
+  "id": "bhutan-tarihi",
+  "type": "E5_Event",
+  "title": "Bhutan tarihi",
+  "time_span": {
+    "begin": "1772",
+    "end": "2008"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "tarih",
+  "core_sentence": "Bhutan tarihi, Bhutan coğrafyasında geçen olaylardır.",
+  "detail_sentences": [
+    "Bhutan tarihi, Bhutan coğrafyasında geçen olaylardır.",
+    "Bhutan, Tibet kökenli bir devlettir.",
+    "Bhutan tarihi boyunca Budizm etkili olmuştur.",
+    "Bhuntan'daki insan varlığı bilimsel olarak 11.000 yıl öncesine kadar gitmektedir.",
+    "Bhutan'nın eski halkı genel anlamda Şamanisti.",
+    "Hindu kabileler, dağlık Bhutan'a gelerek yerleşim birimleri kurmaya başlamıştır.",
+    "Yüzyıl civarında ülkeye Budizm ülkeye girdi.",
+    "Aynı yüzyılda Kral Srongtsen Gampo tarafından ülkedeki ilk Budist tapınakları açıldı.",
+    "Bhutanlılar 809 yılında Hindulara karşı bağımsızlık ayaklanması başlattılar.",
+    "Bhutan'da 9, yüzyıldan itibaren Bhutan merkezli krallıklar kuruldu.",
+    "Yüzyılda Bhutan, Tibet ve Moğol halkları tarafından işgal edildi.",
+    "Ülke Yuan vassalı olan Tibet'in kontrolünde kaldı.",
+    "Phagmopdura hanedanlığı tarafından da kontrol edildi.",
+    "Ringpunpa devleti tarafından da kontrol edildi.",
+    "Bhutan defalarca Tibet tarafından işgal edilmeye çalışılsa da başarısız oldular.",
+    "1772 yılında Bhutan ile anlaşan İngiltere, bölgeye askeri garnizon inşa etti.",
+    "Bhutan Birleşik Krallık mandasına girdi.1838 Yılında İngiltere tarafından Bhutan toprakları satın alınmak istenmiş ve bu teklif Bhutan tarafından reddedilmiştir.",
+    "Duar savaşı sonucunda Bhutan'nın bir kısmı Birleşik Krallık toprağı oldu.",
+    "1947 yılında Britanya'nın, Hindistan'ı terk etmesi ile birlikte Bhutan tam bağımsızlık kazandı.",
+    "Daha sonraları Hindistan ile yakınlaşmaya başlayan Bhutan Çin'in toprak talebi ile iyice yakınlaştı.",
+    "Hindistan tarafından Birleşik Krallık tarafından işgal edilen topraklar yeniden Bhutan'a geri verildi.",
+    "Çin'in Tibet'i işgal ile birlikte Tibet'ten göçmenler Bhutan'a göçmeye başladı.",
+    "Çin'in, Tibet'i işgalinin ardından Bhutan'dan toprak talep etmeye başladı.",
+    "Bhutan 1971 yılında BM'ye üye oldu.",
+    "2008'de ülke Anayasa değişikliğine gitti."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Bhutan_tarihi?oldid=34224651",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:31:41Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Bhutan tarihi](https://tr.wikipedia.org/wiki/Bhutan_tarihi?oldid=34224651) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Bhutan tarihi",
+    "oldid": 34224651,
+    "revision_timestamp": "2024-11-17T09:03:58Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Bhutan_tarihi?oldid=34224651",
+    "redirected_from": "Bhutan tarihi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Bhutan tarihi",
+        "oldid": 34224651,
+        "permalink": "https://tr.wikipedia.org/wiki/Bhutan_tarihi?oldid=34224651"
+      }
+    ],
+    "record_id": "bhutan-tarihi"
+  }
+}

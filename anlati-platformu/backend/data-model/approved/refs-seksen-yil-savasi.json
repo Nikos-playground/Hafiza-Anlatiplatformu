@@ -1,0 +1,50 @@
+{
+  "record_id": "seksen-yil-savasi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "ren-descartes",
+      "title": "René Descartes",
+      "score": 0.99,
+      "reason": "Ortak kavram: olmaya"
+    },
+    {
+      "id": "amerika-birlesik-devletleri",
+      "title": "Amerika Birleşik Devletleri",
+      "score": 0.99,
+      "reason": "Ortak kavram: yedi"
+    },
+    {
+      "id": "berlin-duvari-nin-yikilisi",
+      "title": "Berlin Duvarı'nın Yıkılışı",
+      "score": 0.99,
+      "reason": "Ortak kavram: kısa"
+    },
+    {
+      "id": "i-dunya-savasi",
+      "title": "I. Dünya Savaşı",
+      "score": 0.99,
+      "reason": "Ortak kavram: mparatorluğu"
+    },
+    {
+      "id": "ataturk-1919",
+      "title": "Mustafa Kemal ve Kurtuluş Savaşı",
+      "score": 0.99,
+      "reason": "Ortak kavram: savaşı"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "truva-savasi",
+      "title": "Truva Savaşı",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "john-locke",
+      "title": "John Locke",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "record_id": "antik-cag-felsefesi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "bati-felsefesi",
+      "title": "Batı felsefesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: felsefe"
+    },
+    {
+      "id": "orta-cag-felsefesi",
+      "title": "Orta Çağ felsefesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: felsefe"
+    },
+    {
+      "id": "helenistik-felsefe",
+      "title": "Helenistik felsefe",
+      "score": 0.99,
+      "reason": "Ortak kavram: felsefe"
+    },
+    {
+      "id": "filozof",
+      "title": "Filozof",
+      "score": 0.99,
+      "reason": "Ortak kavram: antik"
+    },
+    {
+      "id": "hippo-filozof",
+      "title": "Hippo (filozof)",
+      "score": 0.99,
+      "reason": "Ortak kavram: antik"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "kur-an",
+      "title": "Kur'an",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "arap-dunyasi",
+      "title": "Arap dünyası",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

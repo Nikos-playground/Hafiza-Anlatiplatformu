@@ -1,0 +1,21 @@
+{
+  "record_id": "kriz-2008",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "buhran-1929",
+      "type": "E5_Event",
+      "title": "Büyük Buhran",
+      "score": 0.6,
+      "reason": "Ekonomik krizler"
+    },
+    {
+      "id": "covid-2019",
+      "type": "E5_Event",
+      "title": "COVID-19 pandemisi",
+      "score": 0.6,
+      "reason": "Küresel kriz"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

@@ -1,0 +1,50 @@
+{
+  "record_id": "sik-halk-edebiyati",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "turk-halk-edebiyati",
+      "title": "Türk halk edebiyatı",
+      "score": 0.99,
+      "reason": "Ortak kavram: türk"
+    },
+    {
+      "id": "edebiyat",
+      "title": "Edebiyat",
+      "score": 0.99,
+      "reason": "Ortak kavram: sözlü"
+    },
+    {
+      "id": "cocuk-siirleri",
+      "title": "Çocuk Şiirleri",
+      "score": 0.99,
+      "reason": "Ortak kavram: türk"
+    },
+    {
+      "id": "islamiyet-oncesi-turk-edebiyati",
+      "title": "İslamiyet öncesi Türk edebiyatı",
+      "score": 0.99,
+      "reason": "Ortak kavram: verilen"
+    },
+    {
+      "id": "dunya-mirasi",
+      "title": "Dünya Mirası",
+      "score": 0.99,
+      "reason": "Ortak kavram: verilen"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "dunya-siyasi-tarihi",
+      "title": "Dünya siyasi tarihi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "turk-askeri-tarihi",
+      "title": "Türk askerî tarihi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

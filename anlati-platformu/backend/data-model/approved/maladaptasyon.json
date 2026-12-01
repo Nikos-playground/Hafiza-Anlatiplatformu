@@ -1,0 +1,57 @@
+{
+  "id": "maladaptasyon",
+  "type": "E5_Event",
+  "title": "Maladaptasyon",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "antropoloji",
+  "core_sentence": "Evrimde, maladaptasyon veya uyumsuzluk, özellik olarak faydadan çok zarara neden olan bir adaptasyondur.",
+  "detail_sentences": [
+    "Evrimde, maladaptasyon veya uyumsuzluk, özellik olarak faydadan çok zarara neden olan bir adaptasyondur.",
+    "Bakterilerden insanlara kadar tüm organizmalar, uyumsuz ve uyumlu özellikler sergiler.",
+    "Hayvanlarda (insanlar dahil), uyumlu davranışlar uyumsuz davranışlarla tezat oluşturur.",
+    "Tıpkı adaptasyon gibi, uyumsuzluk da jeolojik zaman boyunca veya birey ya da grup yaşam süresi içinde ortaya çıkabilir.",
+    "Uyumsuzluk, başlangıçta uygun olan bir uyumun zamanla daha az uygun hale gelmesi ve kendi başına bir sorun veya engel haline gelmesi anlamına da gelebilir.",
+    "Bunun nedeni, bir adaptasyonun zamanla yetersiz hale gelebilmesi veya işlevsizlik (İng.",
+    "Uyumsuzluk kavramı, ilk olarak 19. yüzyılın sonlarında tartışıldığında, evrim teorisinin hatalı bir görüşüne dayanmaktaydı.",
+    "Organizmaların uyumlarının bozulacağı ve \"ayıklanmazsa\" kısa sürede engelleyici hale geleceği düşünülüyordu (ayrıca bkz. öjeni).",
+    "Gerçekte ise, tek bir adaptasyonun sağladığı avantajlar nadiren hayatta kalmak için belirleyicidir, aksine diğer sinerjik ve karşıt adaptasyonlarla dengelenir, bu nedenle bir özellik değişmeden diğerlerini etkileyemez.",
+    "Diğer bir deyişle, avantaj sağlayan bir adaptasyon elde etmek genellikle \"uyumsuzluklara\" yol açar.",
+    "Görünüşte önemsiz bir örneği ele alalım: bir hayvanın hem karada hem suda iyi nefes alabilme yeteneği geliştirmesi son derece zordur.",
+    "Birine daha iyi uyum sağlamak, diğerinde daha az yetkin olmayı gerektirir.",
+    "Nöroplastisite, \"beynin yaşam boyu yeni nöral bağlantılar oluşturarak kendini yeniden organize etme yeteneği\" olarak tanımlanır.",
+    "Nöroplastisite, özellikle müzikle ilgilenen kişilerde motor işlevler aracılığıyla ve birkaç diğer el-göz koordinasyon etkinlikleriyle yeni uyaranlara uyum sağlamaya yardımcı olan bir adaptasyon olarak kabul edilir.",
+    "Beyin evriminde nöroplastisitede bir uyumsuzluk örneği, uzuvlarını kaybeden bireylerde görülen hayalet ağrıdır (İng.",
+    "Beyin uyaranlara tepki verme ve kendini yeniden düzenleme konusunda son derece başarılı olsa da, bazen kaybedilen bir uzuvla başa çıkamaz; oysa nörolojik bağlantılar kaybolmuştur.",
+    "Bu durumda, bir uzvun kaybıyla, beyin ağrı algılayabilir, ancak artık kayıp uzuvdan sinyal veya sinir bulunmamaktadır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Maladaptasyon?oldid=37696011",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:07:45Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Maladaptasyon](https://tr.wikipedia.org/wiki/Maladaptasyon?oldid=37696011) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Maladaptasyon",
+    "oldid": 37696011,
+    "revision_timestamp": "2026-08-05T19:10:16Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Maladaptasyon?oldid=37696011",
+    "redirected_from": "Maladaptasyon",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Maladaptasyon",
+        "oldid": 37696011,
+        "permalink": "https://tr.wikipedia.org/wiki/Maladaptasyon?oldid=37696011"
+      }
+    ],
+    "record_id": "maladaptasyon"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "arap-dunyasi",
+  "type": "E5_Event",
+  "title": "Arap dünyası",
+  "time_span": {
+    "begin": "2000",
+    "end": "2000"
+  },
+  "actors": [],
+  "place": "Dünya",
+  "discipline": "sosyoloji",
+  "core_sentence": "Tüm bunların sonucunda, yakın geçmişte meydana gelen 2010-2011 Arap dünyası protestolarıyla halk, otoriter devletlerine karşı gelmiş ve demokrasi yanlısı hareketlere girişmiştir.",
+  "detail_sentences": [
+    "Tüm bunların sonucunda, yakın geçmişte meydana gelen 2010-2011 Arap dünyası protestolarıyla halk, otoriter devletlerine karşı gelmiş ve demokrasi yanlısı hareketlere girişmiştir.",
+    "Arap dünyası veya Arap devletleri, çoğunlukla Batı Asya ve Kuzey Afrika'da bulunan geniş bir ülke grubundan oluşur.",
+    "Arap dünyası batıda Atlantik Okyanusundan doğuda Umman Denizine, kuzeyinde Akdenizden, güneydoğusunda Afrika Boynuzu ve Hint Okyanusuna kadar uzanan ve Arapça konuşulan büyük bir coğrafyayı kapsar.",
+    "Günümüzde bütün Arap ülkeleri 1945'te kurulan bu örgütün üyesi olmuştur.",
+    "Arap ülkelerinin oluşturduğu en büyük siyasal, kültürel, sosyal ve ekonomik organizasyon Arap Birliği teşkilatıdır.",
+    "Günümüzde Arap devletleri otokratik yöneticileri ve anti-demokrat tavırlarıyla tanınmaktadırlar.",
+    "\"Arap devletleri\" terimi yaklaşık 360 milyon kişinin yaşadığı toplamda 22 devlet ve bu devletlerin bölgelerini içine alır.",
+    "Aşağıda Arap ülkeleri nüfus ve yüzölçümleriyle birlikte listelenmiştir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Arap_d%C3%BCnyas%C4%B1?oldid=37845864",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Arap dünyası](https://tr.wikipedia.org/wiki/Arap_d%C3%BCnyas%C4%B1?oldid=37845864) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Arap dünyası",
+    "oldid": 37845864,
+    "revision_timestamp": "2026-08-29T14:37:05Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Arap_d%C3%BCnyas%C4%B1?oldid=37845864",
+    "redirected_from": "Arap dünyası",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Arap dünyası",
+        "oldid": 37845864,
+        "permalink": "https://tr.wikipedia.org/wiki/Arap_d%C3%BCnyas%C4%B1?oldid=37845864"
+      }
+    ]
+  }
+}

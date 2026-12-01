@@ -1,0 +1,52 @@
+{
+  "id": "avdala",
+  "type": "E5_Event",
+  "title": "Avdala",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "din",
+  "core_sentence": "Avdala (İbranice: הבדלה) yeni haftaya girerken Şabat'ın ve bayramın bittiğini sembolize eden bir Yahudi seremonisidir.",
+  "detail_sentences": [
+    "Avdala (İbranice: הבדלה) yeni haftaya girerken Şabat'ın ve bayramın bittiğini sembolize eden bir Yahudi seremonisidir.",
+    "Şabat Cumartesi günleri hava karardığında sona erer.",
+    "Cumartesi akşamı gökte 3 yıldız göründüğünde Avdala okunur.",
+    "Avdala genellikle kaşer şarap veya kaşer üzüm suyu eşliğinde okunur.",
+    "Şarap veya üzüm suyu bulunamaması durumunda ise su hariç herhangi bir içecekle de bu tören gerçekleştirilebilir.",
+    "Şabat'ın bitiminde birden fazla fitilli, örgü şeklinde mum yakılır, dua okunur ve adet gereği eller muma yakın tutularak ışığın tırnaklardan yansıması sağlanır.",
+    "Bir baharat kutusu elden ele geçirilerek koklanır, Sefarad cemaatlerinde ise aromatik bitkiler de kullanılır.",
+    "Yom Kippur bitiminde ise mum yakılmasına rağmen baharat kullanılmaz.",
+    "Avdala, beş duyusunu kullanabilen kişiler için makbuldur: şarap tadılır, baharat koklanır, mumun ateşi görülür ve sıcağı hissedilir, dua duyulur.",
+    "Bazı cemaatlerde Avdala bitişinde arta kalan şarap bir kâseye boşaltılır ve mum içinde söndürülür.",
+    "Bunu sebebi ise şarabın bir sevap için kullanıldığı ve başka bir amaçla kullanılmamasıdır.",
+    "Şabat bitişinde eğer yeni bir bayram başlıyorsa Avdala için gereken dua okunur fakat baharat kullanılmaz ve örgülü mum yerine bayram mumları kullanılır, böylece bayramın bitmediği simgelenir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Avdala?oldid=38614483",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:53:55Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Avdala](https://tr.wikipedia.org/wiki/Avdala?oldid=38614483) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Avdala",
+    "oldid": 38614483,
+    "revision_timestamp": "2026-11-17T07:48:51Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Avdala?oldid=38614483",
+    "redirected_from": "Avdala",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Avdala",
+        "oldid": 38614483,
+        "permalink": "https://tr.wikipedia.org/wiki/Avdala?oldid=38614483"
+      }
+    ],
+    "record_id": "avdala"
+  }
+}

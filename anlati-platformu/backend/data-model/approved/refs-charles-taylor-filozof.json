@@ -1,0 +1,50 @@
+{
+  "record_id": "charles-taylor-filozof",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "jennifer-doudna",
+      "title": "Jennifer Doudna",
+      "score": 0.99,
+      "reason": "Ortak kavram: üniversitesi"
+    },
+    {
+      "id": "nancy-cartwright-filozof",
+      "title": "Nancy Cartwright (filozof)",
+      "score": 0.97,
+      "reason": "Ortak kavram: felsefe"
+    },
+    {
+      "id": "sadi-carnot",
+      "title": "Sadi Carnot",
+      "score": 0.94,
+      "reason": "Ortak kavram: kasım"
+    },
+    {
+      "id": "john-stuart-mill",
+      "title": "John Stuart Mill",
+      "score": 0.93,
+      "reason": "Ortak kavram: sosyal"
+    },
+    {
+      "id": "john-cornforth",
+      "title": "John Cornforth",
+      "score": 0.85,
+      "reason": "Ortak kavram: üniversitesi"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "dorothy-e-smith",
+      "title": "Dorothy E. Smith",
+      "score": 0.77,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "turkiye-milli-futbol-takimi",
+      "title": "Türkiye millî futbol takımı",
+      "score": 0.76,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "record_id": "en-necat",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "abimael-guzman",
+      "title": "Abimael Guzmán",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ibn-cebirol",
+      "title": "İbn Cebirol",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "mihail-psellos",
+      "title": "Mihail Psellos",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

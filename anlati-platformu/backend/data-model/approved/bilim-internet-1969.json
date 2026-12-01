@@ -1,0 +1,102 @@
+{
+  "id": "bilim-internet-1969",
+  "type": "E5_Event",
+  "title": "İnternet: ARPANET",
+  "time_span": {
+    "begin": "1969",
+    "end": "1969"
+  },
+  "actors": [
+    "ARPA",
+    "UCLA",
+    "Stanford"
+  ],
+  "place": "ABD",
+  "discipline": "bilim",
+  "core_sentence": "ARPANET, internetin öncüsü olarak kuruldu.",
+  "detail_sentences": [
+    "ARPANET (İngilizce: Advanced Research Projects Agency Network 'ün kısaltması), bir bilgisayar ağıdır ve ilk olarak 1968'den itibaren Amerika Birleşik Devletleri Hava Kuvvetleri adına Massachusetts Teknoloji Enstitüsü ve ABD Savunma Bakanlığı liderliğindeki küçük bir araştırmacı grubu tarafından geliştirilmiştir.",
+    "Günümüz internetinin öncüsüdür. Paul Baran (RAND Corporation) ve Donald Watts Davies (merkezsiz ağ yapısı ve paket şifreleme), ARPANET'in geliştirilmesinde iletişim için temel olarak kullanılan kısmî ağ düzeni ve paket şifreleme ağlar alanında önemli bulgular sağlamıştır.",
+    "Lincoln Laboratuvarı bilim insanlarından Larry Roberts tarafından geliştirilen bir paket dağıtım yöntemi ARPANET'in tasarımının temelini oluşturmuştur.",
+    "Çok sayıda bilgisayar kullanıcısının birbirleriyle haberleşebilmelerini öngören bir bilgisayar ağı hakkındaki ilk düşünceler Ağustos 1962'de Bolt, Beranek ve Newman (BBN)'den J.C.R.",
+    "Ekim 1963'te Licklider, ABD Savunma Bakanlığı'nın Gelişmiş Araştırma Projeleri Dairesi (o tarihteki adıyla ARPA) bünyesindeki Davranış Bilimleri ve Denetim ve Komuta Programları başkanlığına atandı.",
+    "Bu nedenle, ARPANET'in asıl tarihi tüm bu farklı kaynaklara dayanmaktadır.",
+    "İlk kesin ARPANET hattı Kaliforniya Üniversitesi ile SAE'deki işlemciler arasında 21 Kasım 1969 tarihinde kurulmuştur.",
+    "ARPANET üzerinden ilk ileti gönderimi 29 Ekim 1969 tarihinde saat 22:30'da iki sunucu arasında gerçekleşmiştir.",
+    "Böylece ARPANET üzerindeki ilk başarılı ileti \"lo\" oldu.",
+    "İki sunucunun ARPANET üzerindeki iletişiminin başlangıç noktası sunucuların ARPANET işlemcilerine hangi yolla ileti gönderebileceklerini tanımlayan 1822 protokolüdür.",
+    "Çağdaş internet datagramlarının aksine ARPANET, tüm 1822 iletilerinin başarılı bir biçimde karşı tarafa iletilmesini amaçlıyordu.",
+    "1983'te TCP/IP protokolleri ARPANET'in ana kısmı haline gelirken ARPANET, yeni doğmakta olan internetin birçok bileşeninden yalnızca biri olmak üzereydi.",
+    "ARPANET'in İnternet protokollerine geçtiği 1983 yılında kayda değer uygulama protokolleri de aynı yolu izledi.",
+    "1973 yılı itibarıyla e-posta, ARPANET trafiğinin %75'ini oluşturmaktaydı.",
+    "Mart 1970'te BBN'nin Doğu Yakası'ndaki bir işlemciyle birleşen ARPANET'in etkinlik alanı genişledi.",
+    "1983 yılında ARPANET'in ordu ile ilintili kısmı MILNET adı altında başka bir ağa ayrıldı.",
+    "1981'de kurgulanmış olmasına karşın 2003'te yazılan Blue Box, ARPANET'in 2000 yılı itibarıyla dört yüz makineye ulaşacağı iddiasında bulunan bir karaktere sahip.",
+    "Şarkıcının 2002 albümü Wireless Internet, İnternet'in kablosuz iletişime olan yayılışına dair ipuçları içerir.",
+    "Bu prototipe daha fazla güç gerektiği için ilk internet prototiplerinden biri olan ARPANET'e sızar ve sızma ile bilgiyi halkın kullanımına açık hale getirir.",
+    "ARPANET'in Tarihi: Birinci On Yıl (Bolt, Beranek ve Newman, 1981)",
+    "Salus, Ağı Fırlatmak: ARPANET'ten İnternet ve ötesine (Addison-Wesley, 1995)",
+    "ARPANET Protokolü Elkitabı, NIC 7104 (Ağ Bilgi Sistemi (NIC), SRI International, Menlo Park, Ocak, 1978)",
+    "Larry Roberts, ARPANET & Bilgisayar Ağları (Eylül 1986 ACM)",
+    "Bilgisayar Tarihi Müzesi ARPANET'in 1964 ve sonrasına ait resimleri.",
+    "İnternetin kökeni, hataya dayanıklı, sağlam ve özel bir bilgisayar ağı kurmak isteyen Amerika Birleşik Devletleri hükûmeti tarafından 1960 yılındaki araştırmalara dayanır.",
+    "1990'larda uluslararası bir ağın yaygınlaşması ile internet, modern insan hayatının temelinde yer almıştır.",
+    "UCLA'nın sporcuları, 2 Ağustos 2024'ten itibaren Big Ten Konferansı'nda Bruins adıyla yarışacaklardır.",
+    "UCLA, üniversitenin kuruluşundan bu yana (1924 yılı hariç) her Olimpiyat'ta temsil edilmiş ve 1932'den itibaren ABD'nin katıldığı her Olimpiyat'ta bir altın madalya sahibi çıkarmıştır.",
+    "Mart 2024 itibarıyla, UCLA'ya bağlı olarak 16 Nobel Ödülü sahibi, 11 Rhodes bursiyeri, iki Turing Ödülü sahibi, iki ABD Hava Kuvvetleri Baş Bilimcisi, bir Pritzker ödülü sahibi, 7 Pulitzer ödülü sahibi, iki ABD Şairi, bir Gauss ödülü sahibi ve bir Fields Madalyası sahibi fakülte, araştırmacı ve mezun bulunmaktadır.",
+    "Mart 2024 itibarıyla, 59 UCLA'ya bağlı fakülte üyesi Ulusal Bilimler Akademisi'ne, 17'si Amerikan Felsefe Topluluğu'na, 32'si Ulusal Mühendislik Akademisi'ne, 42'si Ulusal Tıp Akademisi'ne, 10'u Ulusal Mucitler Akademisi'ne ve 167'si Amerikan Sanat ve Bilimler Akademisi'ne seçilmiştir.",
+    "Ne var ki, ARPANET üzerinden yapılan konferans görüşmeleri teknik nedenlerle sürekli başarısızlığa uğradı.",
+    "ARPANET'in birkaç yıl boyunca sorunsuz çalışması ARPA'yı ağı yönetecek başka bir birim aramaya yöneltti.",
+    "Ayrılmadan önce 113 terminalden oluşan ARPANET'te, MILNET'in kurulmasının ardından 68 terminal kaldı.",
+    "NSFNet'in kurulmasını izleyen süreçte ARPANET bünyesindeki çoğu işlemci devre dışı bırakıldı.",
+    "\"ARPANET'in bir nükleer saldırıya karşı korunma amacıyla ortaya çıktığı iddiası RAND çalışması sonucunda ortaya çıkmıştır.",
+    "ARPANET'in asıl amacı herhangi bir nükleer saldırıya maruz kalınmadığında bile ortaya çıkabilecek düğüm ve hat işlev bozukluklarını engellemekti.",
+    "\"ARPANET, günümüzde iddia edilenin aksine nükleer bir saldırıya karşı koymak amacıyla tasarlanmamıştır.",
+    "ARPANET'in asıl ortaya çıkış amacı yurt çapındaki birçok araştırmacının coğrafik bakımdan birbirlerinden kopuk bulunması ve bu durumun üzerimizde yarattığı hayal kırıklığıydı.\"",
+    "ARPA tarafından sunulan destek ve bakım hizmetinin ARPANET'in başarısında büyük etkisi vardı.",
+    "Metal Gear Solid 3: Snake Eater oyunundaki Sigint karakteri ARPANET'in kurulumunda görev alıyor.",
+    "The X-Files televizyon dizisinin çoğu bölümünde ARPANET'e atıfta bulunulmakta ve ağ Lone Gunmen tarafından işlevsiz hale getirilmektedir.",
+    "Kahn'la tarih üzerine sözlü bir röportaj] - Minnesota Üniversitesi Charles Babbage Enstitüsü Gelişmiş Savunma Araştırmaları Projesi Dairesi bünyesindeki Bilgi İşlem Teknikleri Ofisi ve ARPANET'i anlatır.",
+    "Baran, RAND'deki görevini ve ARPANET'in gelişiminde sorumlu ARPA grubuyla olan ilişkisini anlatıyor.",
+    "Lukasik, Gelişmiş Araştırma Projeleri Birimi (ARPA), bilgisayar ağları ve ARPANET'le ilgili açıklamalarda bulunuyor.",
+    "Yıl sonu itibarıyla katılımcı sayısı ikiye kadar düşen ihale, sonuç müzakerelerinin ardından 7 Nisan 1969 tarihinde BBN'e verildi.",
+    "Bir sunucudan diğerine ileti göndermek için gönderici sunucunun alıcı sunucunun sunucu adresini içeren bir iletiyi biçimleyip onu 1822 donanım arayüzü yardımıyla karşıya iletmesi gerekiyordu.",
+    "Ne var ki, 1822 protokolünün aynı sunucu üzerinde çalışan farklı uygulamalar arasındaki bağlantılarda karışıklığa yol açtığı gözlenmiştir.",
+    "Bu protokol, ARPANET üzerinden dosya aktarımına izin veriyordu.",
+    "Ağ, bundan sonra çabucak büyüdü: Haziran 1970'te 9, Aralık 1970'te 13, Eylül 1971'de 18 işlemciye ulaştı (bu sırada üniversite ve devlet araştırma merkezlerinde toplam 23 sunucu ağa bağlıydı).",
+    "230,4 kbit/s hızları destekleyen işlemci devreleri 1970 yılında ağ bünyesine katıldı ancak bu kapasite çok kullanılmadı."
+  ],
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/ARPANET?oldid=38652289",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-23T18:53:55Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - ARPANET](https://tr.wikipedia.org/wiki/ARPANET?oldid=38652289), [Vikipedi - İnternet](https://tr.wikipedia.org/wiki/%C4%B0nternet?oldid=37908314) ve [Vikipedi - Kaliforniya Üniversitesi (Los Angeles)](https://tr.wikipedia.org/wiki/Kaliforniya_%C3%9Cniversitesi_(Los_Angeles)?oldid=38685974) sayfalarından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "ARPANET",
+    "oldid": 38652289,
+    "revision_timestamp": "2026-11-23T18:53:55Z",
+    "permalink": "https://tr.wikipedia.org/wiki/ARPANET?oldid=38652289",
+    "redirected_from": "ARPANET",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "ARPANET",
+        "oldid": 38652289,
+        "permalink": "https://tr.wikipedia.org/wiki/ARPANET?oldid=38652289"
+      },
+      {
+        "article": "İnternet",
+        "oldid": 37908314,
+        "permalink": "https://tr.wikipedia.org/wiki/%C4%B0nternet?oldid=37908314"
+      },
+      {
+        "article": "Kaliforniya Üniversitesi (Los Angeles)",
+        "oldid": 38685974,
+        "permalink": "https://tr.wikipedia.org/wiki/Kaliforniya_%C3%9Cniversitesi_(Los_Angeles)?oldid=38685974"
+      }
+    ]
+  }
+}

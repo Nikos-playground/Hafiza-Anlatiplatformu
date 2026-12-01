@@ -1,0 +1,57 @@
+{
+  "id": "kelvin",
+  "type": "E5_Event",
+  "title": "Kelvin",
+  "time_span": {
+    "begin": "1967",
+    "end": "1967"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "bilim",
+  "core_sentence": "Kelvin, Uluslararası Birimler Sistemi'ne göre temel sıcaklık ölçüsü birimi.",
+  "detail_sentences": [
+    "Kelvin, Uluslararası Birimler Sistemi'ne göre temel sıcaklık ölçüsü birimi.",
+    "İsmini, termodinamikteki mutlak sıfır kavramını ilk defa gazlardan tüm maddelere uygulayan İskoç asıllı bilim insanı Lord Kelvin'den alır.",
+    "Kelvin, sıcaklığın ölçüsü birimidir ve Uluslararası Birimler Sistemi (SI) tarafından tanımlanmıştır.",
+    "Kelvin, mutlak sıfır sıcaklığına dayanan bir sıcaklık ölçeği olarak bilinir ve diğer sıcaklık ölçeklerine göre farklı bir ölçüm yöntemi kullanır.",
+    "Kelvin'in tanımı, belirli bir moleküler hareketliği ifade eden mutlak sıfır noktasından başlayan sıcaklık ölçeğine dayanır.",
+    "Kelvin, Celsius ölçeği ile benzerdir ancak farklı bir sıfır noktası kullanır.",
+    "Celsius ölçeği, suyun donma noktasının 0&nbsp;°C ve kaynama noktasının 100&nbsp;°C olduğu bir ölçekken, Kelvin ölçeği mutlak sıfır noktasını 0 Kelvin (K) olarak tanımlar ve sıcaklık arttıkça Kelvin cinsinden ölçülür.",
+    "Kelvin ölçeği, diğer sıcaklık ölçeklerine göre daha doğru ve ölçülebilir bir ölçek olarak kabul edilir.",
+    "Ayrıca, Kelvin'in diğer sıcaklık ölçekleri ile ilişkisi sabit bir orana sahiptir, bu da Kelvin'in özellikle bilimsel ve endüstriyel uygulamalarda sıkça kullanılmasına neden olur.",
+    "Kelvin, termodinamik sistemin sıcaklığını ölçmek için kullanılır ve özellikle endüstriyel uygulamalarda, kimya, fizik, astronomi, mühendislik ve meteoroloji gibi birçok alanda yaygın olarak kullanılır.",
+    "Birim aralığı santigrat (Celsius) derecesiyle aynı olan kelvin, sıfır noktası olarak mutlak sıfırı (–273,15&nbsp;°C) alır.",
+    "Ağırlık ve Ölçüler Genel Konferansı'nda (Fr. ') suyun üçlü noktasının termodinamik sıcaklığının (mutlak sıfırla olan farkının) 273,16'da biri olarak tanımlanmıştır.",
+    "Santigrat derecesi sıfır noktasını suyun donma noktası olarak aldığından, 0&nbsp;°C 273,15 K'e eşit olur.",
+    "Benzer şekilde santigrat derece olarak ifade edilen herhangi bir sıcaklığı kelvine çevirmek için söz konusu değere 273,15 eklenir.",
+    "Kelvin sıcaklık birimi, 1967'deki 13.",
+    "Ağırlık ve Ölçüler Genel Konferansı'ndan beri \"derece\" sözcüğü kullanılmadan tanımlanmakta ve dolayısıyla derece işareti (°) olmadan yazılmaktadır.",
+    "10 −12 düzeyinde, 1 kelvinin trilyonda biri kadar olan sıcaklığa ise pikokelvin denir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Kelvin?oldid=37859526",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:44:50Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Kelvin](https://tr.wikipedia.org/wiki/Kelvin?oldid=37859526) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Kelvin",
+    "oldid": 37859526,
+    "revision_timestamp": "2026-08-31T12:18:27Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Kelvin?oldid=37859526",
+    "redirected_from": "Kelvin",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Kelvin",
+        "oldid": 37859526,
+        "permalink": "https://tr.wikipedia.org/wiki/Kelvin?oldid=37859526"
+      }
+    ],
+    "record_id": "kelvin"
+  }
+}

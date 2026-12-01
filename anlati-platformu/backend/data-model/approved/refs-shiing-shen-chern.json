@@ -1,0 +1,49 @@
+{
+  "record_id": "shiing-shen-chern",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "aritmetik-mantik-birimi",
+      "title": "Aritmetik mantık birimi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "dogu-turkistan-islam-cumhuriyeti",
+      "title": "Doğu Türkistan İslâm Cumhuriyeti",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ernst-zermelo",
+      "title": "Ernst Zermelo",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "felix-hausdorff",
+      "title": "Felix Hausdorff",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "matematigin-temelleri",
+      "title": "Matematiğin temelleri",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "oyun-teorisi",
+      "title": "Oyun teorisi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "varsova-matematik-okulu",
+      "title": "Varşova Matematik Okulu",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

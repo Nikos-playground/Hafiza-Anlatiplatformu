@@ -1,0 +1,57 @@
+{
+  "id": "yeni-hristiyan",
+  "type": "E5_Event",
+  "title": "Yeni Hristiyan",
+  "time_span": {
+    "begin": "1391",
+    "end": "1772"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "din",
+  "core_sentence": "Yeni Hristiyan (; Galiçyaca: cristián novo; ; ), İber Yarımadası'nda Katolikliğe geçen Sefaradlar ile Müslümanları veya onların soyundan vaftiz olanları ifade eden bir terimdir.",
+  "detail_sentences": [
+    "Yeni Hristiyan (; Galiçyaca: cristián novo; ; ), İber Yarımadası'nda Katolikliğe geçen Sefaradlar ile Müslümanları veya onların soyundan vaftiz olanları ifade eden bir terimdir.",
+    "Bu kelime, İberya'daki \"Eski Hristiyanlar\" tarafından, kendilerini konversolardan ayırmak için kullanmaya başladıkları bir kelimedir.",
+    "Bazen Yeni Hristiyanlar için aşağılayıcı terimler olan Müslümanlara Morisko ve Yahudilere Marrano sıfatları kullanıldı.",
+    "Orta Çağ boyunca, gerek fiziksel, gerek ekonomik ve gerekse sosyal baskılar veya zorlamalar nedeniyle Yahudi ve Müslümanlar Hristiyanlığa geçti.",
+    "1391'de Sevilla ve diğer şehirlerde başlayan ayaklanmalarla 14. yüzyılda Yahudiler üzerindeki baskı arttı.",
+    "Bu ayaklanmalar, Yahudi mahkemelerinin kapanmasına ve din değiştirmelere neden oldu; bu durum 15. yüzyılda da devam etti.",
+    "Diğer İberya ülkelerinin aksine Portekiz, ayaklanmalardan fazla etkilenmedi.",
+    "Bu ülkede Yeni Hristiyanların nüfusundaki ani artış zorunlu din değiştirmeyle gerçekleşti.",
+    "1492'de İspanya'dan ve 1497'de Portekiz'den Yahudiler kovulduktan sonra İberya'da kalan Yahudiler resmen Hristiyan oldu.",
+    "Yeni Hristiyanların din değiştirmelerindeki samimiyete her zaman şüpheyle yaklaşıldı.",
+    "Kafirliğe karşı mücadele kisvesi altında hükûmetler 1478'de İspanyol Engizisyonu'nu ve 1536'da Portekiz Engizisyonu'nu yarattı.",
+    "Halkın inancına göre Yeni Hristiyanların çoğu eski dinlerini gizlice icra etmeye devam ediyordu dolayısıyla bu kişiler kripto Yahudi veya kripto Müslümanlardı.",
+    "Yeni Hristanların din değiştirmedeki samimiyeti ne olursa olsun, İspanyolların \"safkan\" ideaolojisi Yeni Hristyanları toplumdan dışladı.",
+    "Portekiz'de Sebastião José de Carvalho e Melo, 1772'de bir fetva yayınlayıp Yeni Hristiyanlar ile Eski Hristiyanlar arasındaki ayrımı yasal olarak kaldırdı.",
+    "Din değiştermeden sonra Yeni Hristiyanlar kendilerine Hristiyan isimleri edindiler.",
+    "En nihayetinde bütün Eski Hristiyan isimleri Yeni Hristiyanlarca kullanılmaya başlandı.",
+    "Morrano Morisko Konverso Kripto Yahudilik İspanyol Engizisyonu Elhamra Kararnamesi Bibliyografi."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Yeni_Hristiyan?oldid=34448844",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:28:20Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Yeni Hristiyan](https://tr.wikipedia.org/wiki/Yeni_Hristiyan?oldid=34448844) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Yeni Hristiyan",
+    "oldid": 34448844,
+    "revision_timestamp": "2024-12-06T13:05:06Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Yeni_Hristiyan?oldid=34448844",
+    "redirected_from": "Yeni Hristiyan",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Yeni Hristiyan",
+        "oldid": 34448844,
+        "permalink": "https://tr.wikipedia.org/wiki/Yeni_Hristiyan?oldid=34448844"
+      }
+    ],
+    "record_id": "yeni-hristiyan"
+  }
+}

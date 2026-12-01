@@ -1,0 +1,49 @@
+{
+  "id": "optik-mikroskop",
+  "type": "E5_Event",
+  "title": "Optik mikroskop",
+  "time_span": {
+    "begin": "2000",
+    "end": "2000"
+  },
+  "actors": [],
+  "place": "Çin",
+  "discipline": "edebiyat",
+  "core_sentence": "Optik mikroskop ya da ışık mikroskobu küçük nesneleri büyütmek için merceklerden oluşan bir sistem ile görünür ışığı kullanan bir mikroskop türüdür.",
+  "detail_sentences": [
+    "Optik mikroskop ya da ışık mikroskobu küçük nesneleri büyütmek için merceklerden oluşan bir sistem ile görünür ışığı kullanan bir mikroskop türüdür.",
+    "Bileşik mikroskop, iki merceğin birleştirilmesi ile meydana gelmiş bir optik mikroskop türüdür.",
+    "Optik mikroskoplar en eski mikroskop tasarımıdır ve muhtemelen 17.",
+    "Temel optik mikroskoplar oldukça basit olabildiği gibi çözünürlüğü ve kontrastı iyileştirmek için çok sayıda karmaşık tasarımı da bulunmaktadır. Elektron mikroskobunun aksine genellikle sınıflarda ve evde kullanılır.",
+    "Bir cismi gözlemlerken kullanılan optik mikroskobun özellikleri, kullanılan ışığın dalga boyu ve cismin boyutuna bağlı olur.",
+    "Bu yüzden, atomun boyutu (≈0,1 nm) ışığın dalga boyuna (≈500 nm) göre küçük olduğundan optik bir mikroskopla görülemez.",
+    "yüzyılda günümüzde kullanılan bileşik mikroskop türü şeklinde keşfedilmiştir.",
+    "Mikroskobun sistemi, 1 cm den daha küçük odak uzaklığı, bir mercek ve birkaç santimetrelik bir odak uzaklığına sahip başka bir mercekten oluşmaktadır.",
+    "İki mercek birbirinden L kadar uzaklıktadır ve L diğer iki merceğin odak uzaklığından daha büyüktür.",
+    "Cisim, objektifin odak noktası dışında iken görüntü gerçek ve ters oluşmaktadır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Optik_mikroskop?oldid=38359391",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Optik mikroskop](https://tr.wikipedia.org/wiki/Optik_mikroskop?oldid=38359391) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Optik mikroskop",
+    "oldid": 38359391,
+    "revision_timestamp": "2026-10-29T14:31:21Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Optik_mikroskop?oldid=38359391",
+    "redirected_from": "Optik mikroskop",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Optik mikroskop",
+        "oldid": 38359391,
+        "permalink": "https://tr.wikipedia.org/wiki/Optik_mikroskop?oldid=38359391"
+      }
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "takintili-ask",
+  "type": "E5_Event",
+  "title": "Takıntılı aşk",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "antropoloji",
+  "core_sentence": "Takıntılı aşk veya obsesif sevgi, Psikiyatri tanımında yanlış olduğunun fark edilmesi durumunda bile kaldırılamayan, mantık ve muhakeme ile uzaklaştırılamayan, arzu edilmeyen saplantı halindeki aşk duygusudur.",
+  "detail_sentences": [
+    "Takıntılı aşk veya obsesif sevgi, Psikiyatri tanımında yanlış olduğunun fark edilmesi durumunda bile kaldırılamayan, mantık ve muhakeme ile uzaklaştırılamayan, arzu edilmeyen saplantı halindeki aşk duygusudur.",
+    "Mükemmelleştirme veya idealleştirme ile takıntı durumu daha da artabilir.",
+    "Aşık olunan kişi hakkında aşırı miktarda zaman harcama eylemlerinde bulunmayı içerir.",
+    "Sevginin Yunan mitolojisinde önemli bir yeri vardır.",
+    "Birçok tanrı sevgi duygusuyla ilgilenir.",
+    "Mersal (μεράλ)'in Bayram (αργία)'a olan saplantılı aşkı ise yunan mitolojisiyle bağlantıldır.",
+    "Agape (ἀγάπη): Etimolojik anlamı \"kardeşçe sevgi\" olan bu tanrının görevi, ideal aşkı sağlamak fiziksel çekiciliği artırmaktır.",
+    "Eros (ἔρως): Cinsel sevgi anlamındaki bu sözcük, okçu tanrı Eros'a dayanır.",
+    "Philia (φιλία): Bozulan aşkları düzeltir.",
+    "Storge (στοργή): Anaç sevgiyle ilgilenir.",
+    "Xenia (ξενία): İnsanlar arasındaki kini ve düşmanlığı aşka dönüştürür.",
+    "Afrodit (Αφροδίτες): Aşk ve güzellik tanrıçasıdır.",
+    "Sigmund Freud obsesif sevginin, aşırı telafi ettiği bilinçsiz bir nefret duygusuyla desteklenebileceği ve böylece acı çeken kişinin sevgi nesnesini koruma ihtiyacı hissini açıklayabileceğini düşünmektedir.",
+    "Daha sonraki analistler, saplantılı sevginin daha çok narsisistikihtiyaçtan kaynaklandığını, endişelere ve depresif duygulara karşı savunmalar sunan aşk nesnesiyle meşgul olduğunu gördüler; Jungians bunu içsel benliğin başka bir kişiye izdüşümüne dayandığını görüşündedir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Tak%C4%B1nt%C4%B1l%C4%B1_a%C5%9Fk?oldid=38037448",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:55:17Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Takıntılı aşk](https://tr.wikipedia.org/wiki/Tak%C4%B1nt%C4%B1l%C4%B1_a%C5%9Fk?oldid=38037448) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Takıntılı aşk",
+    "oldid": 38037448,
+    "revision_timestamp": "2026-09-21T17:12:17Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Tak%C4%B1nt%C4%B1l%C4%B1_a%C5%9Fk?oldid=38037448",
+    "redirected_from": "Takıntılı aşk",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Takıntılı aşk",
+        "oldid": 38037448,
+        "permalink": "https://tr.wikipedia.org/wiki/Tak%C4%B1nt%C4%B1l%C4%B1_a%C5%9Fk?oldid=38037448"
+      }
+    ],
+    "record_id": "takintili-ask"
+  }
+}

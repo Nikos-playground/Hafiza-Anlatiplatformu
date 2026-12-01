@@ -1,0 +1,56 @@
+{
+  "id": "duran-leblebici",
+  "type": "E5_Event",
+  "title": "Duran Leblebici",
+  "time_span": {
+    "begin": "1935",
+    "end": "1992"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "bilim",
+  "core_sentence": "14 Mart 1935, Çorum ), Türk mühendis ve bilim insanı.",
+  "detail_sentences": [
+    "14 Mart 1935, Çorum ), Türk mühendis ve bilim insanı.",
+    "İTÜ Elektrik Fakültesi Zayıf Akım Kolu'ndan mezun olarak Yüksek Mühendis oldu.",
+    "Yüksek Frekans Tekniği Kürsüsü'ne asistan olarak girdi.",
+    "1962-63'te \"Philips International Institute of Technological Studies\" adlı lisansüstü öğretim kurumuna devam ederek diploma aldı.",
+    "1966'da İTÜ'de doktora çalışmasını tamamladı.",
+    "1971'de doçent, 1977'de profesör oldu.",
+    "1982'de Elektronik Anabilim Dalı Başkanlığı görevine getirildi.",
+    "1984-85 yıllarında Elektronik ve Haberleşme Bölümü Başkanlığı, 1985-87 yılları arasında Fakülte Dekanlığı yaptı.",
+    "1987-1992 yılları arasında da İTÜ'de rektör yardımcısı oldu.",
+    "Üniversitedeki görevlerine ek olarak 1977-81 yıllarında TÜBİTAK Mühendislik Araştırma Grubu üyesi, 1981-85 yıllarında TESTAŞ Yönetim Kurulu üyesi olarak görev yaptı.",
+    "1980-88 yıllarında TÜBİTAK-MAE'de yarı zamanlı danışman olarak Yarı İletken Teknolojisi Araştırma Laboratuvarı (YİTAL)'in kuruluşunda proje yürütücüsü olarak çalıştı ve 1988-91 arasında TÜBİTAK MAM'da yürütülen CMOS VLSI teknolojisinin kazanılmasını amaçlayan TU-MICROFAB kodlu NATO-SfS projesinin proje direktörlüğünü yaptı.",
+    "1992'de Mikroelektronik Teknolojisinin Türkiye'ye kazandırılması yolunda yapmakta olduğu çalışmalar nedeni ile TÜBİTAK Hizmet Ödülü ile ödüllendirildi.",
+    "Eşi Yıldız Leblebici ve oğlu Yusuf Leblebici de İTÜ elektrik-elektronik fakültesi mezunudur.",
+    "Yusuf Sabancı Üniversitesi'nde rektörlük yapmaktadır.",
+    "Prof. Dr. Duran Leblebici, bilim ve teknoloji çevrelerince Türkiye'de mikroelektroniğin babası olarak adlandırılmaktadır.",
+    "İTÜ VLSI laboratuvarına Duran Leblebici ismi verilmiştir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Duran_Leblebici?oldid=37157247",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T21:07:58Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Duran Leblebici](https://tr.wikipedia.org/wiki/Duran_Leblebici?oldid=37157247) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Duran Leblebici",
+    "oldid": 37157247,
+    "revision_timestamp": "2026-05-13T18:03:11Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Duran_Leblebici?oldid=37157247",
+    "redirected_from": "Duran Leblebici",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Duran Leblebici",
+        "oldid": 37157247,
+        "permalink": "https://tr.wikipedia.org/wiki/Duran_Leblebici?oldid=37157247"
+      }
+    ],
+    "record_id": "duran-leblebici"
+  }
+}

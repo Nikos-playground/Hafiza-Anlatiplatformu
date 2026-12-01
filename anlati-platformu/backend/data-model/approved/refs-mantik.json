@@ -1,0 +1,50 @@
+{
+  "record_id": "mantik",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "bulanik-mantik",
+      "title": "Bulanık mantık",
+      "score": 0.99,
+      "reason": "Ortak kavram: mantık"
+    },
+    {
+      "id": "klasik-mantik",
+      "title": "Klasik mantık",
+      "score": 0.99,
+      "reason": "Ortak kavram: doğru"
+    },
+    {
+      "id": "mantik-felsefesi",
+      "title": "Mantık felsefesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: arasındaki"
+    },
+    {
+      "id": "tumleme-mantik",
+      "title": "Tümleme (mantık)",
+      "score": 0.99,
+      "reason": "Ortak kavram: doğru"
+    },
+    {
+      "id": "matematiksel-mantik",
+      "title": "Matematiksel mantık",
+      "score": 0.98,
+      "reason": "Ortak kavram: temel"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "aristoteles",
+      "title": "Aristoteles",
+      "score": 0.9,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "helenistik-felsefe",
+      "title": "Helenistik felsefe",
+      "score": 0.84,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

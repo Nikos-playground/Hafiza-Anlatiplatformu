@@ -1,0 +1,50 @@
+{
+  "record_id": "matematik-konularinin-listesi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "matematigin-ana-hatlari",
+      "title": "Matematiğin ana hatları",
+      "score": 0.99,
+      "reason": "Ortak kavram: genel"
+    },
+    {
+      "id": "fundamenta-mathematicae",
+      "title": "Fundamenta Mathematicae",
+      "score": 0.99,
+      "reason": "Ortak kavram: matematik"
+    },
+    {
+      "id": "turkish-journal-of-mathematics",
+      "title": "Turkish Journal of Mathematics",
+      "score": 0.99,
+      "reason": "Ortak kavram: araştırma"
+    },
+    {
+      "id": "matematigin-temelleri",
+      "title": "Matematiğin temelleri",
+      "score": 0.99,
+      "reason": "Ortak kavram: temel"
+    },
+    {
+      "id": "matematiksel-mantik",
+      "title": "Matematiksel mantık",
+      "score": 0.99,
+      "reason": "Ortak kavram: temel"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "siyaset-bilimi",
+      "title": "Siyaset bilimi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "sosyoloji-bibliyografyasi",
+      "title": "Sosyoloji bibliyografyası",
+      "score": 0.94,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

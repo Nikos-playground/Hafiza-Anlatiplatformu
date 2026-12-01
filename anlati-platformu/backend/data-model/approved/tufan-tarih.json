@@ -1,0 +1,65 @@
+{
+  "id": "tufan-tarih",
+  "type": "E5_Event",
+  "title": "Tufan (tarih)",
+  "time_span": {
+    "begin": "1629",
+    "end": "1661"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "tarih",
+  "core_sentence": "Tufan, başka bir deyişle İsveç Tufanı , (, ) terimi, Lehistan-Litvanya Birliği'nde 17. yüzyıl ortalarında gerçekleşen bir dizi sefer için kullanılmaktadır.",
+  "detail_sentences": [
+    "Tufan, başka bir deyişle İsveç Tufanı , (, ) terimi, Lehistan-Litvanya Birliği'nde 17. yüzyıl ortalarında gerçekleşen bir dizi sefer için kullanılmaktadır.",
+    "Bu savaşlar sırasında Lehistan-Litvanya Birliği nüfusunun üçte birini ve büyük güç statüsünü kaybetmiştir.",
+    "Önceki Olaylar, İstilanın Başlaması ve Rus Çarlığı'nın Stratejisi.",
+    "1648'de Bogdan Hmelnitski Lehistan-Litvanya Birliği'nin yöneticilerinden hoşnutsuz olan Zaporojya Kazakları'yla ve Ukraynalı köylülerden oluşan birlikleriyle büyük bir ayaklanmaya liderlik etti.",
+    "İsyanın ilk safhası büyük bir yıkımla Berestechko Savaşı sonrasında etkisiz hale gelmesiyle Rus Çarlığı ve Lehistan arasında Ukrayna'yı da kapsayan doğu Slav toprakları üzerinde hakimiyet kurma çekişmesini yoğunlaştırdı.",
+    "Bu sebeple 1653'ün Ekim ayında Rus komutan Zemsky Sobor Lehistan'a savaş ilan etti.",
+    "Aleksey,Doğu Lehistanı işgal ederek 13 yıl boyunca sürecek olan 1654-67 Rus-Leh Savaşlarını başlatmış oldu.",
+    "Ruslar 1654 yazında bugünkü Belarus civarlarında kurulan önemli birçok şehir ve kaleyi zapt etmeyi başardılar.",
+    "3 Ekim 1654'te Smolensk bir kuşatma sonrası ele geçirildi.",
+    "Teknik bakımdan Lehistan ile savaş halinde olan İsveç İmparatorluğu, – 1629'da imzalanan ateşkesi 1635 yılından 1661 yılına kadar uzatmışlardı – Temmuz 1655'te Lehistan'ın kalan yarısını işgal etti.",
+    "Otuz Yıl Savaşları sonrasında kendini kıtadaki en güçlü devletlerden olduğunu kanıtlayan İsveç Krallığı, kalabalık bir orduya sahipti fakat onlara verecek parası az miktardaydı.",
+    "Lehistan, Kazak Hetmanlığı ve Rus Çarlığı ile girdiği savaşlardan sonra, özellikle Batih Muharebesinda en iyi askerlerini kaybetmiş ve zayıflamıştı.",
+    "İsveç Krallığı Lehistan'ı zayıf bir av olarak görüyordu.",
+    "Dahası, İsveçliler Lehistan tahtındaki haklarını hatırladılar.",
+    "Jan Kazimierz Waza, Vasa Hanedanı'ndan gelmiş soylulardı.",
+    "Karl Gustav'ın öncelikli amacı Lehistan Krallığı ve Litvanya Büyük Dükalığı arasındaki birliği bozmaktı.",
+    "İsveç için kolay geçen Ujście Muharebesi'nden sonra Kėdainiai Antlaşması imzalandı ve Yukarı Polonya (Poznań civarı) Kėdainiai Birliği'ne verildi.",
+    "Böylece Lehistan-Litvanya Birliği'ni parçalamış oldular.",
+    "Lehistan nüfusunun üçte birini kaybetti.",
+    "Eski gücünü kaybettiği için asla toparlanamadı.",
+    "200 yıldır civardaki hiçbir savaştan etkilenmemiş zengin yerleşkeler büyük zarar gördü. (Yukarı Polonya, Aşağı Polonya, Mazovia, Pomerelia, Kujawy, Podlasie).",
+    "Ayrıca kiliseler, kaleler, kütüphaneler ve arşivler yağmalanıp, yerle bir edildiler.",
+    "Sanat eserleri, tablolar, el yazmaları, silahlar, Çin porselenleri, gelinlikler, Türk işi çadırlar ve kilimler ele geçirildi.",
+    "Savaşın sıçradığı tüm yerleşkeler, kaleler, köyler, şehirler İsveç orduları tarafından yağmalandı.",
+    "Kapı çerçeveleri bile sökülüp götürüldü."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Tufan_%28tarih%29?oldid=38717088",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:17:49Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Tufan (tarih)](https://tr.wikipedia.org/wiki/Tufan_%28tarih%29?oldid=38717088) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Tufan (tarih)",
+    "oldid": 38717088,
+    "revision_timestamp": "2026-11-28T06:17:13Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Tufan_%28tarih%29?oldid=38717088",
+    "redirected_from": "Tufan (tarih)",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Tufan (tarih)",
+        "oldid": 38717088,
+        "permalink": "https://tr.wikipedia.org/wiki/Tufan_%28tarih%29?oldid=38717088"
+      }
+    ],
+    "record_id": "tufan-tarih"
+  }
+}

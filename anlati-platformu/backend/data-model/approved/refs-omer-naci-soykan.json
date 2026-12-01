@@ -1,0 +1,49 @@
+{
+  "record_id": "omer-naci-soykan",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "derek-parfit",
+      "title": "Derek Parfit",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "felsefe-arkivi",
+      "title": "Felsefe Arkivi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "hilmi-ziya-ulken",
+      "title": "Hilmi Ziya Ülken",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "mehmet-aydin-1943-dogumlu-siyasetci",
+      "title": "Mehmet Aydın (1943 doğumlu siyasetçi)",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "turkiye-felsefe-kurumu",
+      "title": "Türkiye Felsefe Kurumu",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "uluslararasi-felsefe-olimpiyati",
+      "title": "Uluslararası Felsefe Olimpiyatı",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "yazko-felsefe-yazilari",
+      "title": "Yazko Felsefe Yazıları",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

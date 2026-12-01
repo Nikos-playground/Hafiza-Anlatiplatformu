@@ -1,0 +1,26 @@
+{
+  "record_id": "bilim-gorelilik-1905",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "einstein-1905",
+      "title": "Einstein'ın mucize yılı",
+      "score": 0.8
+    },
+    {
+      "id": "bilim-kuantum-1925",
+      "type": "E5_Event",
+      "title": "Kuantum Mekaniği: Heisenberg ve Schrödinger",
+      "score": 0.6,
+      "reason": "Kuantum ve görelilik"
+    },
+    {
+      "id": "newton-1687",
+      "type": "E5_Event",
+      "title": "Newton'un Principia'sı",
+      "score": 0.6,
+      "reason": "Görelilik ve Newton mekaniği"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

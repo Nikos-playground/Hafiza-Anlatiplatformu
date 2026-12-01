@@ -1,0 +1,49 @@
+{
+  "record_id": "zebra-bulmacasi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "bulanik-kume",
+      "title": "Bulanık küme",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "gelmis-gecmis-en-zor-mantik-bulmacasi",
+      "title": "Gelmiş geçmiş en zor mantık bulmacası",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "georg-henrik-von-wright",
+      "title": "Georg Henrik von Wright",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "gettier-problemi",
+      "title": "Gettier Problemi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "godel-in-eksiklik-teoremi",
+      "title": "Gödel'in eksiklik teoremi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ikilem",
+      "title": "İkilem",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "rubik-kupu",
+      "title": "Rubik Küpü",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

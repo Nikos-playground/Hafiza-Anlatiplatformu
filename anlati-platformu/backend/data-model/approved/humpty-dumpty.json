@@ -1,0 +1,55 @@
+{
+  "id": "humpty-dumpty",
+  "type": "E5_Event",
+  "title": "Humpty Dumpty",
+  "time_span": {
+    "begin": "1797",
+    "end": "1797"
+  },
+  "actors": [],
+  "place": "İngiltere",
+  "discipline": "edebiyat",
+  "core_sentence": "Humpty Dumpty, İngiltere'ye ait bir Ninnidir.",
+  "detail_sentences": [
+    "Humpty Dumpty, İngiltere'ye ait bir Ninnidir.",
+    "Humpty Dumpty sat on a wall, Humpty Dumpty had a great fall.",
+    "All the king's horses and all the king's men Couldn't put Humpty together again.",
+    "Hampti Dampti duvarın üzerine oturdu, Hampti Dampti büyük bir düşüş geçirdi.",
+    "Tüm kral'ın adamları ve Kral'ın atları Hampti'yi bir araya koyamadı Şimdi kullanılan hikâyesi.",
+    "İngilizlere göre, Hampti bir yumurtadır.",
+    "Ardından yaramazlığından veya rüzgardan dolayı yere düşmüştür.",
+    "Onu gören Kral'ın adamları onu tekrar birleştir (eme)miş.",
+    "Belgelenmiş En eski versiyonu böyledir.",
+    "Samuel Arnold'un Juvenile Amusements denen 1797 yılına ait kitabında da geçer.",
+    "Four-score Men and Four-score more, Could not make Humpty Dumpty where he was before Türkçesi: Hampti Dampti duvarın üzerine oturdu, Hampti Dampti büyük bir düşüş geçirdi.",
+    "Onlarca adam ve daha da onlarca adam Hampti'yi önceden olduğu gibi yapamadı Yazılma sebebi.",
+    "Bazı tarihçilere göre Hampti Dampti bir yumurta değil, bir bulmacaydı .",
+    "Bazı tarihçilere göre Hampti Dampti Colchester Kuşatması'nda Kraliyetçilerin (Royalist) Meclisçilere (Parliementary) karşı savunmada kullandığı bir top idi fakat duvarın üzerine oturtulduktan sonra yere çakılıp parçalanmıştı.",
+    "Alice harikalar diyarında'nın devamı sayılacak türde kitap olan Aynanın İçinden kitabında, Hampti Dampti duvarın üzerinde oturur ve Alice ile Anlambilim ve Pragmatizm tartışmaktadır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Humpty_Dumpty?oldid=38670984",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:54:51Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Humpty Dumpty](https://tr.wikipedia.org/wiki/Humpty_Dumpty?oldid=38670984) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Humpty Dumpty",
+    "oldid": 38670984,
+    "revision_timestamp": "2026-11-23T00:29:34Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Humpty_Dumpty?oldid=38670984",
+    "redirected_from": "Humpty Dumpty",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Humpty Dumpty",
+        "oldid": 38670984,
+        "permalink": "https://tr.wikipedia.org/wiki/Humpty_Dumpty?oldid=38670984"
+      }
+    ],
+    "record_id": "humpty-dumpty"
+  }
+}

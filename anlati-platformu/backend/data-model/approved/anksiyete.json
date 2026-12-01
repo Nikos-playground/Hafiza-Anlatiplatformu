@@ -1,0 +1,67 @@
+{
+  "id": "anksiyete",
+  "type": "E5_Event",
+  "title": "Anksiyete",
+  "time_span": {
+    "begin": "2001",
+    "end": "2001"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "felsefe",
+  "core_sentence": "Kaygı, endişe, gam ya da anksiyete, hoş olmayan bir iç çatışma durumu ile karakterize olan, sıklıkla ileri geri ilerleme gibi sinirsel davranışların eşlik ettiği bir duygudur.",
+  "detail_sentences": [
+    "Kaygı, endişe, gam ya da anksiyete, hoş olmayan bir iç çatışma durumu ile karakterize olan, sıklıkla ileri geri ilerleme gibi sinirsel davranışların eşlik ettiği bir duygudur.",
+    "Bu durum, beklenen olaylar karşısında öznel olarak hoş olmayan dehşet duygularıdır.",
+    "Kaygı, genellikle öznel olarak tehditkar görülen bir duruma aşırı tepki olarak genelleştirilmiş ve odaklanmamış bir huzursuzluk ve endişe hissidir.",
+    "Anksiyeteye genellikle kas gerginliği, huzursuzluk, yorgunluk ve yoğunlaşma sorunları eşlik eder.",
+    "Kaygı, algılanan bir ani tehdit cevabı olan korku ile yakından ilişkilidir.",
+    "Anksiyeteyse gelecekteki tehdit beklentisini içerir.",
+    "Kaygıyla karşılaşan insanlar onlara karşı geçmişte kaygı uyandıran durumlardan kaçınabilir.",
+    "Anksiyete, bireylerin günlük yaşamlarını olumsuz yönde etkileyen yaygın bir ruh sağlığı sorunudur.",
+    "Bu durum, kişinin gelecekle ilgili kaygı duyması, huzursuzluk hissetmesi ve belirli durumlarla başa çıkma yeteneğinin azalmasıyla kendini gösterir.",
+    "Anksiyete yaşayan bireyler, genellikle stresli durumlarda aşırı düşünce ve endişe ile boğuşurlar.",
+    "Bu süreç, uyku problemleri, konsantrasyon güçlüğü ve sosyal etkileşimlerde zorlanma gibi belirtilerle sonuçlanabilir.",
+    "Anksiyete, uygun tedavi yöntemleriyle yönetilebilir; terapi, ilaçlar ve yaşam tarzı değişiklikleri bu alanda etkili çözümler sunar.",
+    "Kaygı, canlıların dış ortama uyum çabasında koruyucu bir tepkidir.",
+    "Denetim dışına çıkıp bireyin işlevselliğini aksattığında kaygı bozuklukları adı altında incelenirler.",
+    "Terleme, titreme, çarpıntı gibi bedensel belirtileri görülebilir.",
+    "Başına kötü bir şey geleceğini düşünme, rezil olmaktan veya komik duruma düşmekten korkma gibi bilişsel (düşünsel), fakat çoğu kez nedeni belirsiz, tanımlanamayan bir gerginlik durumudur.",
+    "Kaygı, genelde kavramsal, bedensel, duygusal ve davranışsal bileşenlere sahip olmak biçiminde tanımlanır (Seligman, Walker & Rosenhan, 2001).",
+    "Kan basıncı ve kalp atışının artması, terleme, ana kas gruplarına ani kan akışının hücum etmesi nedeniyle kaslarda gerginlik, bağışıklık ve sindirim sistemi işlevlerinin yavaşlaması gibi fiziksel etkileri vardır.",
+    "Bunlara ek olarak mide bulantısı, el ve ayaklarda soğukluk, titreme, üşüme hissedilir.",
+    "Ayrıca ağız kuruluğu, yutkunma zorluğu, mide bulantısı, ani tansiyon düşüşü, bayılma, ölecekmiş hissi gibi fiziksel belirtiler de görülmektedir.",
+    "Duygusal açıdan ise korku ve panik hissine neden olur.",
+    "Kişi her şeyi olabilecek en olumsuz yönüyle ele alır, moral seviyesi en alt düzeydedir.",
+    "Davranışsal olarak ise birey, anksiyetenin kaynağından kaçma eğilimi gösterir.",
+    "Yine de kaygıdan sadece hastalıklı bir durummuş gibi bahsetmek yanlış olur.",
+    "Bu his, korku, kızgınlık, üzüntü ve mutluluk gibi duygularla beraber gelen, insanların hayatta kalmasıyla bağlantılı temel duygulanımlardan birisidir.",
+    "Her insan zaman zaman herhangi bir hastalık belirtisi olmaksızın yaşamın olağan bir parçası olarak anksiyete yaşayabilir.",
+    "Ancak yaşanan anksiyete bazen bedensel ya da psikiyatrik bir hastalığın belirtisi olarak da ortaya çıkabilmektedir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Anksiyete?oldid=36453832",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:08:56Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Anksiyete](https://tr.wikipedia.org/wiki/Anksiyete?oldid=36453832) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Anksiyete",
+    "oldid": 36453832,
+    "revision_timestamp": "2025-11-28T16:52:14Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Anksiyete?oldid=36453832",
+    "redirected_from": "Anksiyete",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Anksiyete",
+        "oldid": 36453832,
+        "permalink": "https://tr.wikipedia.org/wiki/Anksiyete?oldid=36453832"
+      }
+    ],
+    "record_id": "anksiyete"
+  }
+}

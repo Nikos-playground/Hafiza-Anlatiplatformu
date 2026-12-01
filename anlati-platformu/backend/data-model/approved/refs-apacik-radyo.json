@@ -1,0 +1,50 @@
+{
+  "record_id": "apacik-radyo",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "ntv-radyo",
+      "title": "NTV Radyo",
+      "score": 0.99,
+      "reason": "Ortak kavram: kasım"
+    },
+    {
+      "id": "openai",
+      "title": "OpenAI",
+      "score": 0.99,
+      "reason": "Ortak kavram: amacı"
+    },
+    {
+      "id": "ankara-universitesi-dil-ve-tarih-cografya-fakultesi",
+      "title": "Ankara Üniversitesi Dil ve Tarih-Coğrafya Fakültesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: devam"
+    },
+    {
+      "id": "internetin-tarihi",
+      "title": "İnternetin tarihi",
+      "score": 0.99,
+      "reason": "Ortak kavram: süren"
+    },
+    {
+      "id": "1515-1577-osmanli-ispanya-savasi",
+      "title": "1515-1577 Osmanlı-İspanya Savaşı",
+      "score": 0.99,
+      "reason": "Ortak kavram: devam"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "turkiye-de-medya",
+      "title": "Türkiye'de medya",
+      "score": 0.92,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "turkish-journal-of-mathematics",
+      "title": "Turkish Journal of Mathematics",
+      "score": 0.91,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

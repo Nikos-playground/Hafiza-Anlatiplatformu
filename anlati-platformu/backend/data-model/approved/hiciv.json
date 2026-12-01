@@ -1,0 +1,62 @@
+{
+  "id": "hiciv",
+  "type": "E5_Event",
+  "title": "Hiciv",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "edebiyat",
+  "core_sentence": "Hiciv, hicviye ya da yergi, edebiyat ve sanatta, bir kişi, bir olay ya da durumun, iğneleyici sözlerle, alaylı ifadelerle eleştirildiği bir türdür.",
+  "detail_sentences": [
+    "Hiciv, hicviye ya da yergi, edebiyat ve sanatta, bir kişi, bir olay ya da durumun, iğneleyici sözlerle, alaylı ifadelerle eleştirildiği bir türdür.",
+    "Hiciv (Arapça: هجو) terimi, Türkçeye Arapça üzerinden geçmiştir.",
+    "Buna karşın Arap dilinde daha çok hicâ (هجاء) terimiyle karşılık bulmaktadır.",
+    "Hicâ' \"sözcüğü ise sözlükte \"şiirle sövmek\" anlamına gelmektedir.",
+    "Söz konusu terimin edebiyattaki terminolojik anlamını İslam öncesinde kazandığı anlaşılmaktadır.",
+    "Bu ıstılahın türediği h-c-v kökü, Sami dillerinde köklü bir geçmişe sahiptir.",
+    "Örneğin; İbranicede h-g-v (הגה) kökü Arapçadakiyle eşasıllıdır ve \"kısık sesle bir şeyler söylemek, mırıldanmak\" anlamına gelmektedir.",
+    "Bu anlam, hiciv ile büyücülük aralarındaki kadim ilişkiye işaret etmektedir.",
+    "Hiciv sanatı, muhtemelen ilk önce eski Mezopotamya'da yahut Eski Mısır'da ortaya çıkmıştır.",
+    "Eski Mısırda, yergicilikle iştigal edildiği bilinmektedir.",
+    "Belirli meslekleri yeren \"Meslekler Hicvi\" (Dua-Kheti Öğretisi) adında bir metin bulunmuştur.",
+    "Klasik Arap şiirinde hiciv teması, oldukça geniş şekilde işlenmiştir.",
+    "Arap hicvinin tarihi seyrine bakıldığında, Sümer, Eski Mısır, Babil ve Yahudi geleneklerinden etkilenildiğine dair bazı önemli ipuçlarına rastlanmaktadır.",
+    "Ayrıca eski Arap hicvinin başlangıcı büyücülükle yakından ilişkilendirilmektedir.",
+    "Nitekim bu dönemde kahinler, düşmanlarını lanetlemek için bir takım secili sözler söylemişlerdir.",
+    "Bu secili sözlerin zamanla standartlaştırılmış hiciv dizelerine ilham verdiği düşünülmektedir.",
+    "Hiciv sanatı, muhtemelen ilk önce eski Mezopotamya'da ortaya çıkmıştır.",
+    "Türk edebiyatında hicvin ortaya çıkışı, daha geçtir.",
+    "Eleştirici bir anlatımı olan şiirler Divan edebiyatında hiciv, Halk edebiyatında taşlama, yeni edebiyatımızda ise yergi olarak anılmaktadır.",
+    "Bu tür şiirler didaktik özellikler içerdiğinden didaktik şiir içinde değerlendirilmesi mümkündür.",
+    "Ancak açık bir eleştiri söz konusu olduğundan ayrı bir sınıfta ele alınması tercih edilir.",
+    "Divan edebiyatında Bağdatlı Ruhi ve Nef'î, Tanzimat edebiyatında Ziya Paşa, Abdülhamit devrinde Eşref, Millî Edebiyat döneminde ise Neyzen Tevfik, Halit Nihat Boztepe, İhsan Hamami hiciv dalında önemli eserler vermişlerdir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Hiciv?oldid=37647273",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:16:29Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Hiciv](https://tr.wikipedia.org/wiki/Hiciv?oldid=37647273) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Hiciv",
+    "oldid": 37647273,
+    "revision_timestamp": "2026-07-31T16:28:25Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Hiciv?oldid=37647273",
+    "redirected_from": "Hiciv",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Hiciv",
+        "oldid": 37647273,
+        "permalink": "https://tr.wikipedia.org/wiki/Hiciv?oldid=37647273"
+      }
+    ],
+    "record_id": "hiciv"
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": "gundelik-bilgi",
+  "type": "E5_Event",
+  "title": "Gündelik bilgi",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "felsefe",
+  "core_sentence": "Gündelik bilgi, yaşantılardan elde edilen pratik bilgilerdir.",
+  "detail_sentences": [
+    "Gündelik bilgi, yaşantılardan elde edilen pratik bilgilerdir.",
+    "Bu bilgi belli bir yönteme dayanarak, neden-sonuç ilişkisi sonunda elde edilen genelgeçer bilgi değildir.",
+    "Gündelik bilgilerin her zaman işe yarar bilgiler olduğu söylenemez.",
+    "İnsan yaşamını kolaylaştıran ve sürdüren bu bilgi türü, sahip olduğumuz en eski bilgi çeşididir.",
+    "Yaşamı kolaylaştırmanın ötesinde; onu olanaklı da kılan gündelik bilginin kaynağı yaşantının kendisidir.",
+    "Deneyimlerden, yaşantılardan doğar ve genellikle de duyum sürecine dayanır.",
+    "Yaşadığımız fiziksel çevreden olduğu kadar toplumsal çevreden de etkilenen gündelik bilgi, bu açıdan kültürel farklılıklar taşır.",
+    "Hatta giderek herkese göre farklılıklar taşır; çünkü herkesin deyimleri, yaşantıları ve bunun ötesinde de hayattan beklentileri, faydası, çıkarı birbirinden ayrıdır.",
+    "Herkesin üzerinde anlaşabileceği tek bir doğru bulmak olanaksızdır.",
+    "Bu nedenle de gündelik bilgiler felsefenin ana konusunu oluşturmazlar.",
+    "Gündelik bilginin elde edilmesinde izlenen yol, yani yöntem, de daha çok andırım (analoji) türü olmasına karşın; kültüre, hatta bireylere göre ayrılıklar gösterir.",
+    "Gündelik bilgiye ulaşmamıza yarayan genelgeçer tek bir yöntem yoktur.",
+    "Çok ve farklı yöntemlerle elde edilen gündelik bilgi için; bu yöntem çokluğu nedeni ile bazı düşünürler; yöntemsiz bilgidir diye söz ederler.",
+    "Oysa gündelik bilgiye ulaşmak için çok farklı yöntemler vardır ve bu yöntemlerden her biri kendine göre doğrudur.",
+    "Gündelik bilgilerin konuları, yaşamın her alanına ait ve genellikle de rastlantısal olmanın yanı sıra, birbiriyle uyumlu olmak zorunda da değildirler.",
+    "Hatta derin çelişkiler dahi taşıyabilirler.",
+    "Bu nedenle de düzensiz bilgiler olarak da adlandırılırlar.",
+    "Tüm bu olanaksızlıklarına karşın gündelik bilgiler, binlerce yıl, teknik bilgiye kaynaklık etmişlerdir.",
+    "Hatta hem geçmişte hem de günümüzde gündelik bilgilerin diğer bilgi türlerini etkilediklerini veya onlara kaynaklık ettiklerini de gözlemleyebiliriz.",
+    "Yaşamı kolaylaştırır, hatta olanaklı kılar.",
+    "Görevlidir; kültürden kültüre, hatta bireyden bireye değişiklik gösterir.",
+    "Analojiktir. (Andırımsal) Farklı yöntemlerle elde edilir, genel bir yöntem yoktur.",
+    "Az ya da çok nedensellik taşır, zorunluluk yoktur.",
+    "Sistematik değildir, konu bütünlüğü ve mantıksal tutarlılık olmayabilir.",
+    "Kendinden farklı bilgi türlerine kaynaklık edebilirler.",
+    "Bilgi Dinsel bilgi Teknik bilgi Sanat bilgisi Bilimsel bilgi Felsefi bilgi"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/G%C3%BCndelik_bilgi?oldid=32549739",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:49:58Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Gündelik bilgi](https://tr.wikipedia.org/wiki/G%C3%BCndelik_bilgi?oldid=32549739) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Gündelik bilgi",
+    "oldid": 32549739,
+    "revision_timestamp": "2024-04-22T20:03:51Z",
+    "permalink": "https://tr.wikipedia.org/wiki/G%C3%BCndelik_bilgi?oldid=32549739",
+    "redirected_from": "Gündelik bilgi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Gündelik bilgi",
+        "oldid": 32549739,
+        "permalink": "https://tr.wikipedia.org/wiki/G%C3%BCndelik_bilgi?oldid=32549739"
+      }
+    ],
+    "record_id": "gundelik-bilgi"
+  }
+}

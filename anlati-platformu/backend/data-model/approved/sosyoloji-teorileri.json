@@ -1,0 +1,59 @@
+{
+  "id": "sosyoloji-teorileri",
+  "type": "E5_Event",
+  "title": "Sosyoloji teorileri",
+  "time_span": {
+    "begin": "2000",
+    "end": "2000"
+  },
+  "actors": [],
+  "place": "Dünya",
+  "discipline": "sosyoloji",
+  "core_sentence": "Sosyoloji teorileri, ya da sosyolojik kuram, topluma dair bilgileri ele alan kavram lar ve yöntem ler bütünüdür.",
+  "detail_sentences": [
+    "Sosyoloji teorileri, ya da sosyolojik kuram, topluma dair bilgileri ele alan kavram lar ve yöntem ler bütünüdür.",
+    "Sosyoloji Kuramları, George Ritzer, Jeffrey Stepnisky, Bilge Kültür Sanat Yayıncılık.",
+    "Her sosyolojik teori, kendi kavramsal çerçevesini yaratır ve toplumsal gerçekliğin nesnelerini sosyolojik perspektiften ele almayı, analiz etmeyi ve açıklamayı hedefler.",
+    "Çoğunlukla belli (klasik) düşünürlerin çalışmaları çerçevesinde gelişmişlerdir ve bu kurucu düşünürlerin takipçileri tarafından detaylandırılmışlardır.",
+    "Çatışmacı kuram: Bir toplumsal grubun diğer toplumsal gruplar üzerindeki hakimiyet kurma veya tahakküme karşı direnme yetileri üzerine odaklanır.",
+    "Eşitsizlik ve değişim üzerinde çalışmalar yapılmıştır. Marksizm den etkilenmiştir.",
+    "Etnometodoloji: Toplumu, üyelerinin pratik uslamlamada kullandıkları sağduyusal yöntemlerce sergilenen kırılgan düzen olarak görür.",
+    "Feminizm: Toplumdaki kadın (cinsiyet olarak) hakimiyetinin toplumsal yaşamı nasıl biçimlendirdiği üzerine odaklanır.",
+    "İşlevselcilik: Tamamıyla bütünün işlevselliğini, toplumsal birimlerin birlikte çalışarak nasıl gerçekleştirdiği üzerine odaklanan ana kuramsal yaklaşımdır.",
+    "Yorumsamacılık: Max Weber'in çalışmasında şekillenen bu kuramsal yaklaşım, toplumsal olan süreçlerde, iktisadi ve tarihsel araştırmalar kavramsal araçları öne çıkarır; sosyolojik çalışmalar bu nedenle tamamıyla tarif edici ve deneysel olamaz.",
+    "Fenomenoloji: Alfred Schütz'ün sosyal fenomenolojisi, sosyal inşacılığı ve etnometodolojinin gelişimini etkilemiştir.",
+    "Pozitivizm: Toplumu, gözlemlenebilir (genellikle ölçülebilir) toplumsal görüngüler arasındaki ilişkilerin yapısı olarak görür. Auguste Comte öncüsüdür.",
+    "Yapısal işlevselcilik: Tüm sistem üzerinde geçerli olan sosyal sisteme ait çeşitli parçaların işlevlerine yönelik düşünüşün paradigmasıdır.",
+    "Sembolik etkileşimcilik: Sosyal etkileşim kademelerindeki gelişim bazında, anlamların ve sosyal davranışların nasıl paylaşıldığını sınar.",
+    "Dramaturjik model: Yaşamı bir uygulama (performans) olarak gören özele indirgenmiş sembolik etkileşimci paradigmadır. Erving Goffman tarafından geliştirilmiştir.",
+    "Rasyonel seçimler kuramı: Bireylerin, yararlarını çoğaltma amaçlı etkileşimlerindeki sosyal davranışlarını inceler.",
+    "Bu teoriler, sosyolojik bilgiyi kendi bağlam larında organize eder.",
+    "Bu amaçla, kendi araştırma yöntemlerini geliştirir.",
+    "Toplumsal inşacılık: Bilginin sosyolojik teorisidir.",
+    "Belli ve özel bir bağlamda sosyal fenomenin nasıl geliştiği üzerine düşünür."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Sosyoloji_teorileri?oldid=38628491",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Sosyoloji teorileri](https://tr.wikipedia.org/wiki/Sosyoloji_teorileri?oldid=38628491) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Sosyoloji teorileri",
+    "oldid": 38628491,
+    "revision_timestamp": "2026-11-19T10:06:13Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Sosyoloji_teorileri?oldid=38628491",
+    "redirected_from": "Sosyoloji teorileri",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Sosyoloji teorileri",
+        "oldid": 38628491,
+        "permalink": "https://tr.wikipedia.org/wiki/Sosyoloji_teorileri?oldid=38628491"
+      }
+    ]
+  }
+}

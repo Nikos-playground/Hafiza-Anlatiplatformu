@@ -1,0 +1,64 @@
+{
+  "id": "yer-bilimleri",
+  "type": "E5_Event",
+  "title": "Yer bilimleri",
+  "time_span": {
+    "begin": "1998",
+    "end": "1998"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "bilim",
+  "core_sentence": "Yer bilimleri, Dünya'nın ve atmosferinin fiziksel ve kimyasal yapısıyla uğraşan bir bilim dalı olup, Dünya gezegenine ait bütün doğa bilimi alanlarını kapsar.",
+  "detail_sentences": [
+    "Yer bilimleri, Dünya'nın ve atmosferinin fiziksel ve kimyasal yapısıyla uğraşan bir bilim dalı olup, Dünya gezegenine ait bütün doğa bilimi alanlarını kapsar.",
+    "Yer bilimleri gezegen biliminin bir dalı olarak düşünülebilir ancak tarihi daha eskiye dayanır.",
+    "Yer bilimleri, her biri kendi içinde daha özelleşmiş alanlara ayrılabilen dört ana çalışma alanından oluşur; bunlar sırasıyla litosfer, hidrosfer, atmosfer ve biyosferdir.",
+    "Yer bilimlerine hem indirgemeci hem de bütüncül yaklaşımlar bulunmaktadır.",
+    "Yer bilimleri aynı zamanda Dünya ve Dünya'ya komşu gökcisimlerinin incelenmesidir.",
+    "Yer bilimcilerin bir kısmı enerji ve maden kaynaklarının yerlerini tespit etmek için üzerinde çalıştıkları gezegen hakkındaki bilgilerini kullanırken, bir kısmı da beşeri faaliyetlerin Dünya'nın çevresine olan etkilerini araştırır ve gezegenimizi korumak için yöntemler tasarlar.",
+    "Bazısı da volkanlar, depremler ve kasırgalar gibi doğa olayları hakkındaki bilgilerini kullanarak insanların bu tehlikeli doğa olaylarına karşı savunmasız kalmaması için yerleşim ve topluluk planlarının oluşturulmasına katkıda bulunur.",
+    "Yer bilimleri, jeoloji, litosfer ve büyük ölçekli Dünya iç yapısının yanı sıra atmosfer, hidrosfer ve biyosferin incelenmesini kapsayabilir.",
+    "Yer bilimciler Dünya'nın nasıl işlediği ve evrimleştiği hakkında nicel bir anlayış oluşturmak için genellikle jeoloji, kronoloji, fizik, kimya, coğrafya, biyoloji ve matematik bilimlerini kullanır.",
+    "Örneğin, meteorologlar hava durumunu inceler ve tehlikeli fırtınaları araştırırlar.",
+    "Hidrologlar suyu inceler ve gözlemleri sonucunda sel uyarısında bulunurlar.",
+    "Sismologlar depremleri inceler ve nerede gerçekleşeceğini anlamaya çalışırlar.",
+    "Jeologlar kayaları inceler ve faydalı minerallerin bulunmasına yardımcı olurlar.",
+    "Yer bilimciler çoğunlukla sahada çalıştıkları için dağlara tırmanmak, deniz dibini araştırmak, mağaralar boyunca sürünmek, bataklıklarda bata çıka yürümek genellikle işlerinin birer parçasıdır.",
+    "Ölçümler yapar ve numune (bunlara taşlar ve nehir suyu örnek verilebilir) toplarlar ve bulgularını çizelge ve haritalara kaydederler.",
+    "Yer bilimleri genellikle dört küre olduğunu var sayar.",
+    "Bunlar litosfer, hidrosfer, atmosfer ve biyosferdir.",
+    "Her biri sırasıyla taşlar, su, hava ve yaşama karşılık gelmektedir.",
+    "Bazıları tarafından hidrosferin ayrı bir bölümü olarak kriyosfer (buzlara karşılık gelir) ile aktif ve karışık bir küre olan pedosfer (toprağa karşılık gelir) bu dört ana küreye dahil edilmektedir.",
+    "Özel Genel Konuyla ilgili yayınlar.",
+    "Dictionary of Earth Sciences, Oxford University Press, Korvin G., 1998.",
+    "Fractal Models in the Earth Sciences, Elsvier, Tarbuck E.",
+    "Earth Science Picture of the Day , NASA Goddard Uzay Uçuş Merkezi sponsorluğunda yapılan bir hizmetidir.",
+    "Geoethics in Planetary and Space Exploration ."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Yer_bilimleri?oldid=35858494",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:14:36Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Yer bilimleri](https://tr.wikipedia.org/wiki/Yer_bilimleri?oldid=35858494) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Yer bilimleri",
+    "oldid": 35858494,
+    "revision_timestamp": "2025-08-18T14:48:10Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Yer_bilimleri?oldid=35858494",
+    "redirected_from": "Yer bilimleri",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Yer bilimleri",
+        "oldid": 35858494,
+        "permalink": "https://tr.wikipedia.org/wiki/Yer_bilimleri?oldid=35858494"
+      }
+    ],
+    "record_id": "yer-bilimleri"
+  }
+}

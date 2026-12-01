@@ -1,0 +1,50 @@
+{
+  "record_id": "kutsal-roma-imparatorlugu",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "i-dunya-savasi",
+      "title": "I. Dünya Savaşı",
+      "score": 0.99,
+      "reason": "Ortak kavram: bilinen"
+    },
+    {
+      "id": "istanbul-fetih-1453",
+      "title": "İstanbul'un Fethi (1453)",
+      "score": 0.99,
+      "reason": "Ortak kavram: orta"
+    },
+    {
+      "id": "napolyon-1804",
+      "title": "Napolyon'un imparatorluğu",
+      "score": 0.99,
+      "reason": "Ortak kavram: avrupa"
+    },
+    {
+      "id": "dunya",
+      "title": "Dünya",
+      "score": 0.99,
+      "reason": "Ortak kavram: bilinen"
+    },
+    {
+      "id": "karolenj-imparatorlugu",
+      "title": "Karolenj İmparatorluğu",
+      "score": 0.99,
+      "reason": "Ortak kavram: avrupa"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "islam-fetih-636",
+      "title": "Yermük Savaşı",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "hacims-seferleri-1095",
+      "title": "Haçlı Seferleri'nin ilanı",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

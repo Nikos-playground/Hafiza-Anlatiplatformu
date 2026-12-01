@@ -1,0 +1,50 @@
+{
+  "record_id": "sosyolojinin-dallari",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "sosyoloji-sosyolojisi",
+      "title": "Sosyoloji sosyolojisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: sosyal"
+    },
+    {
+      "id": "bilim-tarihi",
+      "title": "Bilim tarihi",
+      "score": 0.99,
+      "reason": "Ortak kavram: sosyal"
+    },
+    {
+      "id": "sosyoloji",
+      "title": "Sosyoloji",
+      "score": 0.99,
+      "reason": "Ortak kavram: sosyal"
+    },
+    {
+      "id": "karsilastirmali-sosyoloji",
+      "title": "Karşılaştırmalı sosyoloji",
+      "score": 0.93,
+      "reason": "Ortak kavram: evrensel"
+    },
+    {
+      "id": "egitim-sosyolojisi",
+      "title": "Eğitim sosyolojisi",
+      "score": 0.92,
+      "reason": "Ortak kavram: bilimi"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "programlama-dili-teorisi",
+      "title": "Programlama dili teorisi",
+      "score": 0.77,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "analitik-felsefe",
+      "title": "Analitik felsefe",
+      "score": 0.74,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

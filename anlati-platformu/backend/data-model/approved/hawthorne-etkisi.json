@@ -1,0 +1,57 @@
+{
+  "id": "hawthorne-etkisi",
+  "type": "E5_Event",
+  "title": "Hawthorne etkisi",
+  "time_span": {
+    "begin": "1927",
+    "end": "1932"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "sosyoloji",
+  "core_sentence": "Hawthorne etkisi, Elton Mayo, ve adlı endüstri psikologları tarafından 1927 ile 1932 yılları arasında, Hawthorne'da (ABD) bulunan Western Electric Şirketi'nde yapılan ve grup dinamiklerinde \"gözlenmenin\", \"birey olarak algılanıp, sayılmanın\" önemine dikkat çeken ünlü bir çalışma ile keşfedilen grup psikolojisi kavramıdır.",
+  "detail_sentences": [
+    "Hawthorne etkisi, Elton Mayo, ve adlı endüstri psikologları tarafından 1927 ile 1932 yılları arasında, Hawthorne'da (ABD) bulunan Western Electric Şirketi'nde yapılan ve grup dinamiklerinde \"gözlenmenin\", \"birey olarak algılanıp, sayılmanın\" önemine dikkat çeken ünlü bir çalışma ile keşfedilen grup psikolojisi kavramıdır.",
+    "Çalışmanın planlanmasının nedeni Western Elektrik Şirketi'ndeki aydınlanma düzeyi ile verimlilik ilişkisini araştırmaktı.",
+    "Deneyler sırasında, önce, hem aydınlanmanın arttırıldığı alanda çalışan işçi grubunun, hem de aydınlanma düzeyinin sabit kaldığı alanda çalışan işçi grubunun verimliliğinin arttığı gözlemlenmiş, daha sonra aydınlanma düzeyinin azaltılmasına karşın hem aydınlanmanın azaltıldığı grupta hem de kontrol grubunda verimlilik gene artmıştır.",
+    "Aydınlanma düzeyinin arttırılmasının ve azaltılmasının hem deney grubunda hem de kontrol grubunda verimliliği arttırmasının nedenini bulmak isteyen psikologlar, işçilerle görüşmüş ve işçilere durumun nedenini sormuşlar, işçiler de araştırmacılara, bilim insanlarının kendileriyle ilgilenmesinden memnuniyet duyduklarını anlatmışlardır.",
+    "Araştırmacıların, görüşmeler sırasında keşfettikleri bu duruma, iş idaresi psikolojisinin önemli kavramlarından biri haline gelecek olan \"Hawthorne Etkisi\" adı verilmiştir.",
+    "Bu etki, işçilerin salt \"ekonomik insan\" (homo oeconomicus) olmadıklarını, sadece iyi maaş ve uygun maddi çalışma koşullarına değil, insan olarak fark edilmeye, ilgi gösterilmeye, organizasyona fayda sağlayan bir insan olduklarının düşünülmesine de önem verdiklerini ve \"ilgi gösterildikleri\" zaman daha verimli çalışacaklarını göstermiştir.",
+    "Bu çerçevede işçilerle yapılan görüşmelerle ortaya çıkarılan bir diğer önemli tespit, her organizasyonda formel yapının ötesinde bir de informel yapının olduğu ve verimlilik açısından informel yapının, en az formel yapı kadar önemli olduğudur.",
+    "Öyle ki, işyerindeki resmi hiyerarşinin dışında bir de gayri resmî hiyerarşi olduğu saptanmış ve işle, işyeriyle, hatta yöneticilerle ilgili sorunlarda bazı işçilerin gayri resmî başvuru mercii sayıldığı; bazı işçilerin, diğerlerinin görüşlerini önemli ölçüde etkilediği; işyerindeki çalışma temposu ile ilgili olarak dahi gizli bir uzlaşma zemini bulunduğu saptanmıştır.",
+    "Sonuç olarak, işin teknik organizasyonunun yanı sıra \"insani\" organizasyonun da verimlilik açısından son derece önemli bir faktör olduğu anlaşılmıştır.",
+    "Bu doğrultuda, verimlilik açısından insani dayanışma ve işbirliğine, ayrıca insani iletişimin geliştirilmesine odaklanan insani ilişkiler modeli (human relations model) ortaya çıkmıştır.",
+    "Bu model, işyerindeki verimliliği artırmak amacıyla, işçilere tepeden emir vermek ve disiplinle kontrol sağlamak yerine, alt katmanlarda yatay iletişim ve işbirliği mekanizmalarını geliştirmeyi öngören bir yaklaşımı benimsemiştir.",
+    "Bilimsel araştırmalarda dış geçerliği etkileyen faktörlerden biri olarak ele alınan \"deneme etkisi\" Hawthorne etkisi olarak da adlandırılır.",
+    "Dış geçerlik örnek bir grup üzerinde ve araştırma(deney) koşulları içinde varılan sonucun evrene doğru genellenebilme derecesidir.",
+    "Deneme modeli araştırmalarında deneme ortamının yarattığı fiziksel ve psikolojik etkiler sonucunda deneklerin normal koşullarda göstermeyecekleri bazı tepkiler vardır ki bunlara denenme tepkisi denir.",
+    "Bu tepki ile denenmek istenen bağımsız değişkene gösterilen tepki arasında bir ilişki yoktur.",
+    "Hawthorne Elektrik Fabrikası'nda yapılan araştırmada sadece deney grubuna seçildikleri için üretimi artıran işçiler bu duruma klasik bir örnektir.",
+    "Hawthorne etkisi olarak da bilinen bu olay, deneysel bulguların genellenebilirliğini zedeleyen bir etmendir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Hawthorne_etkisi?oldid=36014281",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:14:55Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Hawthorne etkisi](https://tr.wikipedia.org/wiki/Hawthorne_etkisi?oldid=36014281) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Hawthorne etkisi",
+    "oldid": 36014281,
+    "revision_timestamp": "2025-09-11T18:23:06Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Hawthorne_etkisi?oldid=36014281",
+    "redirected_from": "Hawthorne etkisi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Hawthorne etkisi",
+        "oldid": 36014281,
+        "permalink": "https://tr.wikipedia.org/wiki/Hawthorne_etkisi?oldid=36014281"
+      }
+    ],
+    "record_id": "hawthorne-etkisi"
+  }
+}

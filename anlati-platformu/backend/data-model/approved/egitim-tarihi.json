@@ -1,0 +1,58 @@
+{
+  "id": "egitim-tarihi",
+  "type": "E5_Event",
+  "title": "Eğitim tarihi",
+  "time_span": {
+    "begin": "MÖ 3200",
+    "end": "MÖ 3200"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "bilim",
+  "core_sentence": "Eğitim tarihi, eğitimin dünyada zaman içinde izlediği yolu inceleyen bir bilim dalıdır.",
+  "detail_sentences": [
+    "Eğitim tarihi, eğitimin dünyada zaman içinde izlediği yolu inceleyen bir bilim dalıdır.",
+    "Ancak tüm bilim dalları da kendi akademik geçmişlerini belgelemektedir.",
+    "Sonuçta her bilim dalının katkıda bulunduğu bir paradigma olarak varlığını sürdürmektedir.",
+    "Sümerler, şüphesiz, MÖ 3200 yılında tüm insan toplulukları içinde yazıyı ilk geliştiren toplum olarak kurumsal ve sistemli eğitim geleneğini ilk oluşturan ulusturlar.",
+    "Öyle ki onların oluşturdukları kurumsal yapılar ve süreçler bölgede sonra ortaya çıkan uygarlıklar tarafından miras alınmıştır.",
+    "İlk kez yazıyı geliştirmenin yanında, takvim, ölçüm, matematik, geometri, edebiyat gibi dallarda ilk olarak tarihte yerlerini alırken bu entelektüel bilgi ve becerileri sistemli eğitim kurumları ile nesilden nesile taşımışlardır.",
+    "Bölgede daha sonra varlık göstermeye başlayan Akadlar, Yahudiler, Asurlular ve Fenikeliler Sümerler'in kurdukları sistemleri devam ettirmişler, Fenikeliler'den öğrendikleriyle Yunanlar batı eğitim tarihi'ni başlatırken Antik Mısır ve Persler de dünyanın diğer bölgelerine Mezopotamya geleneğini taşımışlardır.",
+    "Elbette Mezopotamya'dan bağımsız gelişen gelenekler de olmuştur.",
+    "Bunlara yazıyı Sümerler'den bağımsız olarak keşfeden Amerika ve Çin toplumları örnek gösterilebilir.",
+    "Sümerler'in dışında Yahudiler de eğitim tarihinde anlamlı fark yaratmışlardır.",
+    "Kutsal kitapları olan Tevrat'ta geçen öğrenmek, öğretmek, eğitmek gibi eğitim bilimlerince incelenen fenomenlerin isimleri eğitimin kültürün bir parçası olmasında kaydettiği gelişmeyi göstermektedir.",
+    "Bununla birlikte Ezra'nın tarihin ilk halka açık kurumsal okullardan birisini Kudüs'te açtığı bilinmektedir.",
+    "Hindistan bilinen en eski okul sistemlerinden birisi olan Gurukul sistemiyle eğitim tarihinde önemli bir yere sahiptir.",
+    "Gurukul'lar zengin kastlardan gelen çocukların ücretsiz devam ettiği okullardı.",
+    "Bu okullarda edebiyat, tarih, tıp, astronomi, felsefe ve kamu yönetimi alanlarında eğitim veriliyordu.",
+    "Daha sonra ortaya çıkan Budizm ve Janizm dinleri ile birlikte eğitim hızla gelişmiş ve bugün dünyanın en eski üniversiteleri arasında değerlendirilen Nalanda, Takshashila, Ujjain ve Vikramshila üniversiteleri milattan önce 7. yüzyıldan itibaren kurulmuştur.",
+    "Hindistan eğitim geleneği daha sonra İslam dünyasında da büyük etki bırakmıştır.",
+    "Selçuklu veziri Nizam ül Mülk, Nizamiye Medreseleri'ni Hint geleneğinden esinlenerek kurmuştur."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/E%C4%9Fitim_tarihi?oldid=34168838",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:31:52Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Eğitim tarihi](https://tr.wikipedia.org/wiki/E%C4%9Fitim_tarihi?oldid=34168838) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Eğitim tarihi",
+    "oldid": 34168838,
+    "revision_timestamp": "2024-11-03T23:05:47Z",
+    "permalink": "https://tr.wikipedia.org/wiki/E%C4%9Fitim_tarihi?oldid=34168838",
+    "redirected_from": "Eğitim tarihi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Eğitim tarihi",
+        "oldid": 34168838,
+        "permalink": "https://tr.wikipedia.org/wiki/E%C4%9Fitim_tarihi?oldid=34168838"
+      }
+    ],
+    "record_id": "egitim-tarihi"
+  }
+}

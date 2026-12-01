@@ -1,0 +1,31 @@
+{
+  "record_id": "nasiruddin-tusi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "ibrahim-zahid-i-geylani",
+      "title": "İbrahim Zahid-i Geylanî",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "iii-muhammed-hashasi",
+      "title": "III. Muhammed (Haşhaşi)",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "residuddin-fazlullah-i-hemedani",
+      "title": "Reşîdüddîn Fazlullah-ı Hemedânî",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "rukneddin-hursah",
+      "title": "Rükneddin Hürşah",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

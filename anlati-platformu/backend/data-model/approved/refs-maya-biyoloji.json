@@ -1,0 +1,50 @@
+{
+  "record_id": "maya-biyoloji",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "maya-uygarligi",
+      "title": "Maya uygarlığı",
+      "score": 0.99,
+      "reason": "Ortak kavram: yıl"
+    },
+    {
+      "id": "radyo",
+      "title": "Radyo",
+      "score": 0.84,
+      "reason": "Ortak kavram: kullanılan"
+    },
+    {
+      "id": "oyun-teorisi",
+      "title": "Oyun teorisi",
+      "score": 0.75,
+      "reason": "Ortak kavram: kullanılan"
+    },
+    {
+      "id": "endustri-ekonomi",
+      "title": "Endüstri (ekonomi)",
+      "score": 0.74,
+      "reason": "Ortak kavram: genellikle"
+    },
+    {
+      "id": "babil-krallari-listesi",
+      "title": "Babil kralları listesi",
+      "score": 0.69,
+      "reason": "Ortak kavram: kullanılan"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "bilim-transistor-1947",
+      "title": "Transistör: Bell Labs",
+      "score": 0.62,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bilgisayar",
+      "title": "Bilgisayar",
+      "score": 0.61,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

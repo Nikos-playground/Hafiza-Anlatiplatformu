@@ -1,0 +1,61 @@
+{
+  "id": "suleyman-husnu-pasa",
+  "type": "E5_Event",
+  "title": "Süleyman Hüsnü Paşa",
+  "time_span": {
+    "begin": "1838",
+    "end": "1892"
+  },
+  "actors": [],
+  "place": "İstanbul",
+  "discipline": "tarih",
+  "core_sentence": "Süleyman Hüsnü Paşa (1838, İstanbul - 8 Ağustos 1892, Bağdat), Osmanlı müşiri, eğitmen ve yazardır.",
+  "detail_sentences": [
+    "Süleyman Hüsnü Paşa (1838, İstanbul - 8 Ağustos 1892, Bağdat), Osmanlı müşiri, eğitmen ve yazardır.",
+    "Askerî okullarda okutulan yabancı dilden çeviri tarih kitaplarının algı ürünü olduğunu, ayrıca İslam'dan ve millîlikten uzak olduğunu düşündüğü için Tarih-i Âlem (Dünya Tarihi) adlı eseri yazdı.",
+    "Süleyman Hüsnü Paşa, 1838 yılında İstanbul'da günümüzde Fatih ilçesi sınırları içinde yer alan Molla Gürani Mahalllesi'nde doğdu.",
+    "Babası Yeniçeri Ağası Mehmed Hâlet Efendi'ydi.",
+    "Öğrenimini İstanbul'daki Mekteb-i Fünun-ı İdadiye'de yaparak 1863 yılında Mekteb-i Harbiye'den mezun oldu.",
+    "Edebiyat öğretmenliği, kaymakamlık, din bilginliği ve yazarlık yaptı.",
+    "1876 yılında padişah Abdülaziz'in tahttan indirildiği hükûmet darbesinde rol oynadı.",
+    "Abdülhamid bu sebeple ona duyduğu güvensizlikten dolayı İstanbul'dan uzaklaştırmak amacıyla Bosna-Hersek komutanlığına tayin etti.",
+    "1877-1878 Osmanlı-Rus Savaşı başladığı zaman Balkanlardaki en yüksek kıdemli komutanlardan biriydi.",
+    "2 Ekim 1877'de Tuna cephesi başkomutanlığını Mehmet Ali Paşa'dan devraldı.",
+    "Komuta ettiği ordular Şıpka Geçidi Muharebeleri'nde önce Rusları yendiler.",
+    "Ancak daha sonra orduları yenik düştü.",
+    "Savunmada gösterdiği cesaretten dolayı Süleyman Hüsnü Paşa önce halk tarafından Şıpka Geçidi Kahramanı olarak görüldü ve büyük bir ün kazandı.",
+    "Ancak sonradan esen rüzgarların yönü değişti.",
+    "Yenilgiden sorumlu tutularak Taşkışla'da hapsedildi.",
+    "1 yıl süren uzun bir yargılamadan sonra idama mahkûm edildi, tüm rütbe ve madalyaları geri alındı.",
+    "14 yıl Bağdat'ta sürgün hayatı yaşayan Süleyman Hüsnü Paşa 8 Ağustos 1892 tarihinde orada öldü.",
+    "İmam Ebu Yusuf Camii'nin bahçesine gömüldü.",
+    "Eğitimci ve Servet-i Fünûn şairi Süleyman Nesib'in babasıdır.",
+    "Süleyman Hüsnü Paşa, Avrupa kitaplarındaki Hunlar ile Çin kitaplarındaki Hiyong-Nular'ın aynı Türk topluluğu olduğunu ilk gören kişidir.",
+    "Yazar olarak ürettiği eserlerinde devlet adı olarak Osmanlı, millet adı olarak ise Türk adını kullanmış Türkçü bir yazardı."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/S%C3%BCleyman_H%C3%BCsn%C3%BC_Pa%C5%9Fa?oldid=36535850",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:39:09Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Süleyman Hüsnü Paşa](https://tr.wikipedia.org/wiki/S%C3%BCleyman_H%C3%BCsn%C3%BC_Pa%C5%9Fa?oldid=36535850) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Süleyman Hüsnü Paşa",
+    "oldid": 36535850,
+    "revision_timestamp": "2025-12-17T19:28:21Z",
+    "permalink": "https://tr.wikipedia.org/wiki/S%C3%BCleyman_H%C3%BCsn%C3%BC_Pa%C5%9Fa?oldid=36535850",
+    "redirected_from": "Süleyman Hüsnü Paşa",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Süleyman Hüsnü Paşa",
+        "oldid": 36535850,
+        "permalink": "https://tr.wikipedia.org/wiki/S%C3%BCleyman_H%C3%BCsn%C3%BC_Pa%C5%9Fa?oldid=36535850"
+      }
+    ],
+    "record_id": "suleyman-husnu-pasa"
+  }
+}

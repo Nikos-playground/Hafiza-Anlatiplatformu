@@ -1,0 +1,54 @@
+{
+  "id": "stanford-felsefe-ansiklopedisi",
+  "type": "E5_Event",
+  "title": "Stanford Felsefe Ansiklopedisi",
+  "time_span": {
+    "begin": "1995",
+    "end": "1995"
+  },
+  "actors": [],
+  "place": "Dünya",
+  "discipline": "felsefe",
+  "core_sentence": "Amsterdam Üniversitesi Mantık, Dil ve Hesaplama Enstitüsü'nden Stanford Felsefe Ansiklopedisi yansısı",
+  "detail_sentences": [
+    "Amsterdam Üniversitesi Mantık, Dil ve Hesaplama Enstitüsü'nden Stanford Felsefe Ansiklopedisi yansısı",
+    "Ansiklopediye katkıda bulunan yazarlar, Stanford Üniversitesi'ne makaleleri yayınlama izni verir, ancak bu makalelerin telif hakkını saklı tutar.",
+    "Her giriş, dünya çapındaki birçok akademik kurumdan profesörler de dahil olmak üzere bu alandaki bir uzman tarafından yazılır ve geliştirilir.",
+    "Ansiklopedi, politikası gereği tartışmalı konularda birbiriyle zıt düşünen akademisyenlere söz hakkı tanıdı.",
+    "Ansiklopedi, çevrimiçi durumunun yanı sıra çoğu ansiklopedi ve akademik dergi'nin geleneksel akademik yaklaşımını kullanır ansiklopedi kapsamındaki alanda yetkin (uzman olarak kabul edilmese de) bir editör veya editör komitesi tarafından seçilen uzman yazarlar ve akran denetimi aracılığıyla yüksek kaliteye ulaşmayı hedefler.",
+    "Ansiklopedi tüzüğü, tek bir konudaki rakip makalelerin akademisyenler arasındaki gerekçeli anlaşmazlıkları yansıtmasına izin veriyor.",
+    "Başlangıçta SEP, Ulusal Beşeri Bilimler Vakfı ve Ulusal Bilim Vakfı'ndan ABD kamu finansmanı ile geliştirildi.",
+    "Ansiklopediye açık erişimi korumaya yönelik uzun vadeli bir kaynak geliştirme planı, birçok üniversite kütüphanesi ve kütüphane konsorsiyumu tarafından desteklenmektedir.",
+    "Bu kurumlar, SEP Bilimsel Yayıncılık ve Akademik Kaynaklar Koalisyonu tarafından, Uluslararası Kütüphane Konsorsiyumu Koalisyonu ve Güneydoğu Kütüphane Ağı ile işbirliği içinde tasarlanan bir plan kapsamında, Beşeri Bilimler için Ulusal Bağış'tan gelen uygun fonla katkıda bulunur.",
+    "Zalta'nın amacı sürekli güncellenen dinamik bir ansiklopedi oluşturmaktı.",
+    "Bu nedenle, geleneksel ansiklopediler gibi eskimeyeceği düşünüldü.",
+    "Başlangıçta SEP, ABD'den kamu fonuyla desteklendi.",
+    "Daha sonra üniversiteye gelen bağışlarla açık erişimini sürdürdü.",
+    ", SEP yaklaşık 1.600 yayınlanmış giriş içeriyor.",
+    "Nelson's Perpetual Loose Leaf Encyclopaedia"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Stanford_Felsefe_Ansiklopedisi?oldid=37489317",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Stanford Felsefe Ansiklopedisi](https://tr.wikipedia.org/wiki/Stanford_Felsefe_Ansiklopedisi?oldid=37489317) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Stanford Felsefe Ansiklopedisi",
+    "oldid": 37489317,
+    "revision_timestamp": "2026-07-20T10:44:40Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Stanford_Felsefe_Ansiklopedisi?oldid=37489317",
+    "redirected_from": "Stanford Felsefe Ansiklopedisi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Stanford Felsefe Ansiklopedisi",
+        "oldid": 37489317,
+        "permalink": "https://tr.wikipedia.org/wiki/Stanford_Felsefe_Ansiklopedisi?oldid=37489317"
+      }
+    ]
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "id": "navarin-deniz-muharebesi",
+  "type": "E5_Event",
+  "title": "Navarin Deniz Muharebesi",
+  "time_span": {
+    "begin": "1827",
+    "end": "1827"
+  },
+  "actors": [],
+  "place": "Osmanlı",
+  "discipline": "tarih",
+  "core_sentence": "Navarin Deniz Muharebesi, Osmanlı ve Mısır donanmalarıyla, birlikte hareket eden Britanyalı, Fransız ve Rus donanmaları arasında, 20 Ekim 1827 tarihinde geçmiş olan bir deniz muharebesidir.",
+  "detail_sentences": [
+    "Navarin Deniz Muharebesi, Osmanlı ve Mısır donanmalarıyla, birlikte hareket eden Britanyalı, Fransız ve Rus donanmaları arasında, 20 Ekim 1827 tarihinde geçmiş olan bir deniz muharebesidir.",
+    "Bu muharebe Osmanlı tarihinde Navarin Olayı, Navarin Baskını veya Navarin Faciası adlarıyla da geçmektedir.",
+    "Müttefik kuvvetler, Yunanlıları bastırmaya çalışan Osmanlı ve Mısır kuvvetlerini yenilgiye uğratarak Yunan bağımsızlığını çok daha olası hale getirmiştir.",
+    "İmparatorluk savaş gemilerinin yanı sıra Mısır ve Cezayir eyaletlerinden gelen filoları da içeren bir Osmanlı donanması yok edilmiştir.",
+    "Büyük Britanya, Rusya ve Fransa aralarında bir antlaşma yaparak Yunanistan'a bağımsızlık verilmesini istediler.",
+    "Mahmut'un bu isteği reddetmesi üzerine Baltık Denizi'ne açılan Rus donanmasından bir filo, İngilizlerle birleşip, Akdeniz'e girdi.",
+    "Rus-İngiliz gemilerine Fransız filosu da katıldı.",
+    "İngiliz amirali Codrington kumandasındaki Fransa, İngiltere, Rusya müttefik donanması, Mısır'daki Kavalalı İbrahim Paşa kuvvetlerine karşı deniz harekâtı başlattı.",
+    "Mora İsyanında, Osmanlı ve Mısır gemileri Navarin limanında bulunuyordu.",
+    "Müttefik donanması, Navarin Limanını kuşattı.",
+    "Amiral Codrington, müttefikler adına, Osmanlı ve Mısır askerlerinin Yunanistan'dan çekilmesini istedi.",
+    "Navarin'in açıklarındaki müttefik donanması, gayelerinin savaş olmadığını ileri sürerek, limana girmek istediler.",
+    "Müttefiklerin toplam 22 savaş gemisi vardı fakat bunların çoğu büyük savaş gemisiydi (müttefik donanmasında büyük kalibre toplu 10 tane zırhlı ve 10 fırkateyn buna karşı Osmanlı'nın küçük kalibre toplu 3 zırhlısı ve 17 fırkateyni vardı ve Osmanlı donanmasının geri kalanı küçük gemilerden (korvet ve yelkenli) oluşuyordu).",
+    "Ayrıca müttefik gemilerinin kaptanları ve mürettebatları Napolyon Savaşları'nda muharebe alanında önemli tecrübeler edinmişlerdi.",
+    "Osmanlı-Mısır kuvvetleri ise 78 savaş gemisi (nakliye gemileri sayılmazsa) başka kaynaklara göre 60 gemi veya 36 gemi olarak veriliyor.",
+    "20 Ekim'de dostane bir havayla Navarin Limanı'na girdiler.",
+    "Osmanlı ve Mısır gemileri hilal şeklinde birbirine rampa etmiş, üç sıra halindeydiler.",
+    "Limana giren müttefik gemileri, savaş için bahane aramaya başladılar.",
+    "Ateş gemisinin başka yere alınmasını istediler.",
+    "Kabul edilmeyince, Mısır gemilerinden kendilerine ateş açıldığını ileri sürerek, savaşı başlattılar.",
+    "Müttefik gemilerinin ani ateşi üç saat devam etti."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Navarin_Deniz_Muharebesi?oldid=38521080",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T21:07:47Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Navarin Deniz Muharebesi](https://tr.wikipedia.org/wiki/Navarin_Deniz_Muharebesi?oldid=38521080) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Navarin Deniz Muharebesi",
+    "oldid": 38521080,
+    "revision_timestamp": "2026-11-08T12:31:51Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Navarin_Deniz_Muharebesi?oldid=38521080",
+    "redirected_from": "Navarin Deniz Muharebesi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Navarin Deniz Muharebesi",
+        "oldid": 38521080,
+        "permalink": "https://tr.wikipedia.org/wiki/Navarin_Deniz_Muharebesi?oldid=38521080"
+      }
+    ],
+    "record_id": "navarin-deniz-muharebesi"
+  }
+}

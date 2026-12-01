@@ -1,0 +1,50 @@
+{
+  "record_id": "dirac-arkeoloji-muzesi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "ulusal-arkeoloji-muzesi-tiran",
+      "title": "Ulusal Arkeoloji Müzesi (Tiran)",
+      "score": 0.99,
+      "reason": "Ortak kavram: bulunan"
+    },
+    {
+      "id": "bursa-arkeoloji-muzesi",
+      "title": "Bursa Arkeoloji Müzesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: inşa"
+    },
+    {
+      "id": "adana-arkeoloji-muzesi",
+      "title": "Adana Arkeoloji Müzesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: kurulmuş"
+    },
+    {
+      "id": "konya-arkeoloji-muzesi",
+      "title": "Konya Arkeoloji Müzesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: bulunan"
+    },
+    {
+      "id": "sinop-arkeoloji-muzesi",
+      "title": "Sinop Arkeoloji Müzesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: bulunan"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "mta-sehit-cuma-dag-tabiat-tarihi-muzesi",
+      "title": "MTA Şehit Cuma Dağ Tabiat Tarihi Müzesi",
+      "score": 0.87,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kaliforniya-universitesi-los-angeles",
+      "title": "Kaliforniya Üniversitesi (Los Angeles)",
+      "score": 0.82,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "record_id": "ernst-boris-chain",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "bilim-penisilin-1928",
+      "title": "Penisilin: Fleming'in Keşfi",
+      "score": 0.99,
+      "reason": "Ortak kavram: ernst"
+    },
+    {
+      "id": "jennifer-doudna",
+      "title": "Jennifer Doudna",
+      "score": 0.99,
+      "reason": "Ortak kavram: tıp"
+    },
+    {
+      "id": "ernst-zermelo",
+      "title": "Ernst Zermelo",
+      "score": 0.99,
+      "reason": "Ortak kavram: üniversitesi"
+    },
+    {
+      "id": "dunya-savasi",
+      "title": "Dünya savaşı",
+      "score": 0.99,
+      "reason": "Ortak kavram: ngiltere"
+    },
+    {
+      "id": "john-bardeen",
+      "title": "John Bardeen",
+      "score": 0.99,
+      "reason": "Ortak kavram: nobel"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "nobel-edebiyat-odulu-sahipleri-listesi",
+      "title": "Nobel Edebiyat Ödülü sahipleri listesi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "nobel-ekonomi-odulu-sahipleri-listesi",
+      "title": "Nobel Ekonomi Ödülü sahipleri listesi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

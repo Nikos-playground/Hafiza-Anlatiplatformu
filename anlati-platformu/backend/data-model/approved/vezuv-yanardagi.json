@@ -1,0 +1,44 @@
+{
+  "id": "vezuv-yanardagi",
+  "type": "E5_Event",
+  "title": "Vezüv Yanardağı",
+  "time_span": {
+    "begin": "1281",
+    "end": "1281"
+  },
+  "actors": [],
+  "place": "Çin",
+  "discipline": "sosyoloji",
+  "core_sentence": "Vezüv yanardağı (İtalyanca: Monte Vesuvio, Latince Mons Vesuvius), Napoli'nin doğusunda bulunan, 1281 m yüksekliğindeki aktif bir yanardağdır.",
+  "detail_sentences": [
+    "Vezüv yanardağı (İtalyanca: Monte Vesuvio, Latince Mons Vesuvius), Napoli'nin doğusunda bulunan, 1281 m yüksekliğindeki aktif bir yanardağdır.",
+    "Vezüv yanardağı aynı zamanda Spartaküs'ün başlattığı isyana ilk ev sahipliği yapan yerdir. Spartaküs MÖ 73'te kendisiyle birlikte Capua'daki gladyatör okulundan kaçan 77 arkadaşıyla Vezüv Yanardağı'na sığınmıştır.",
+    "Vezüv'ün MS 79 yılındaki püskürmesiyle Pompei, Herculaneum ve Stabia kentleri haritadan silinmiştir.",
+    "Avrupa ana karasındaki son yüz yılı içinde aktivite gösteren tek yanardağdır.",
+    "Diğer iki benzer yanardağ olan Etna ve Stromboli adalarda yer almaktadır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Vez%C3%BCv_Yanarda%C4%9F%C4%B1?oldid=38328769",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Vezüv Yanardağı](https://tr.wikipedia.org/wiki/Vez%C3%BCv_Yanarda%C4%9F%C4%B1?oldid=38328769) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Vezüv Yanardağı",
+    "oldid": 38328769,
+    "revision_timestamp": "2026-10-25T20:18:22Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Vez%C3%BCv_Yanarda%C4%9F%C4%B1?oldid=38328769",
+    "redirected_from": "Vezüv Yanardağı",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Vezüv Yanardağı",
+        "oldid": 38328769,
+        "permalink": "https://tr.wikipedia.org/wiki/Vez%C3%BCv_Yanarda%C4%9F%C4%B1?oldid=38328769"
+      }
+    ]
+  }
+}

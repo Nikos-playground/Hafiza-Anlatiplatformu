@@ -1,0 +1,50 @@
+{
+  "record_id": "alain-filozof",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "ibn-rusd",
+      "title": "İbn Rüşd",
+      "score": 0.99,
+      "reason": "Ortak kavram: öğretim"
+    },
+    {
+      "id": "hacettepe-universitesi-sosyoloji-bolumu",
+      "title": "Hacettepe Üniversitesi Sosyoloji Bölümü",
+      "score": 0.99,
+      "reason": "Ortak kavram: felsefe"
+    },
+    {
+      "id": "nancy-cartwright-filozof",
+      "title": "Nancy Cartwright (filozof)",
+      "score": 0.99,
+      "reason": "Ortak kavram: felsefe"
+    },
+    {
+      "id": "derek-parfit",
+      "title": "Derek Parfit",
+      "score": 0.99,
+      "reason": "Ortak kavram: felsefe"
+    },
+    {
+      "id": "istanbul-universitesi-felsefe-bolumu",
+      "title": "İstanbul Üniversitesi Felsefe Bölümü",
+      "score": 0.99,
+      "reason": "Ortak kavram: felsefe"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "irawati-karve",
+      "title": "Irawati Karve",
+      "score": 0.98,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "sophie-freud",
+      "title": "Sophie Freud",
+      "score": 0.96,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

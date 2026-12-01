@@ -1,0 +1,50 @@
+{
+  "record_id": "dava-kafka-romani",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "franz-kafka",
+      "title": "Franz Kafka",
+      "score": 0.99,
+      "reason": "Ortak kavram: ölümünden"
+    },
+    {
+      "id": "dunya-savasi",
+      "title": "Dünya savaşı",
+      "score": 0.99,
+      "reason": "Ortak kavram: adlı"
+    },
+    {
+      "id": "franz-kafka-toplulugu",
+      "title": "Franz Kafka Topluluğu",
+      "score": 0.99,
+      "reason": "Ortak kavram: yıl"
+    },
+    {
+      "id": "kafka-1915",
+      "title": "Kafka: Dönüşüm",
+      "score": 0.92,
+      "reason": "Ortak kavram: kafka"
+    },
+    {
+      "id": "bir-bilim-adaminin-romani",
+      "title": "Bir Bilim Adamının Romanı",
+      "score": 0.9,
+      "reason": "Ortak kavram: romanı"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "bodrum-kalesi",
+      "title": "Bodrum Kalesi",
+      "score": 0.72,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "troya-tarihi-milli-parki",
+      "title": "Troya Tarihî Millî Parkı",
+      "score": 0.72,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

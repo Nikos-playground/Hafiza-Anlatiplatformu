@@ -1,0 +1,50 @@
+{
+  "record_id": "roma-imparatoru",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "istanbul-fetih-1453",
+      "title": "İstanbul'un Fethi (1453)",
+      "score": 0.99,
+      "reason": "Ortak kavram: mparatorluğu"
+    },
+    {
+      "id": "augustus-mo30",
+      "title": "Augustus ve Pax Romana",
+      "score": 0.99,
+      "reason": "Ortak kavram: mparatorluğu"
+    },
+    {
+      "id": "turkiye-tarihi",
+      "title": "Türkiye tarihi",
+      "score": 0.99,
+      "reason": "Ortak kavram: mparatorluğu"
+    },
+    {
+      "id": "avrupa-tarihi",
+      "title": "Avrupa tarihi",
+      "score": 0.99,
+      "reason": "Ortak kavram: kutsal"
+    },
+    {
+      "id": "karolenj-imparatorlugu",
+      "title": "Karolenj İmparatorluğu",
+      "score": 0.99,
+      "reason": "Ortak kavram: kutsal"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "sezar-mo44",
+      "title": "Sezar'ın öldürülmesi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "cin-turkiye-iliskileri",
+      "title": "Çin-Türkiye ilişkileri",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

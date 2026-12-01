@@ -1,0 +1,66 @@
+{
+  "id": "dogu-timor-tarihi",
+  "type": "E5_Event",
+  "title": "Doğu Timor tarihi",
+  "time_span": {
+    "begin": "MÖ 3000",
+    "end": "1975"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "tarih",
+  "core_sentence": "Doğu Timor tarihi Doğu Timor coğrafyasında geçen olayları kapsar.",
+  "detail_sentences": [
+    "Doğu Timor tarihi Doğu Timor coğrafyasında geçen olayları kapsar.",
+    "Timor halkı Avusturonezya dili konuşmaktadır.",
+    "Avusturonezya halkları Doğu Timor coğrafyasına 30.000 yıl önce göçtü.",
+    "Portekiz kolonizasyonuna ve Endonezya işgaline uğradı.",
+    "Timor adası, Avustralasya'yı daha genel olarak şekillendiren insan göçlerinin bir parçası olarak dolduruldu.",
+    "İnsan yerleşiminin bilinen en eski izleri 43.000 ya da 44.000 yıl öncesine tarihlenir.",
+    "Bu ilk yerleşimciler, mükemmel düzeyde denizcilik becerilerine sahipti ve dolayısıyla, çok sayıda büyük derin deniz balıklarını yakalayıp tükettiklerinden, teknolojinin Avustralya ve diğer adalara ulaşmak için okyanus geçişleri yapması gerekiyordu.",
+    "Ülkede üç göç dalgasından kurtulanların hâlâ yaşadığı tahmin ediliyor.",
+    "İlki, antropologlar tarafından Veddo-Australoid tipi insanlar olarak tanımlanmıştır.",
+    "MÖ 3000 civarında, ikinci bir göç dalgasına ise Melanezyalıları gelmesini sağladı. &nbsp;Daha önceki Veddo-Australoid halkları bu sırada dağlık iç kesimlerine gittiler. &nbsp;Sonrasında, Ön Malaylar güney Çin'den ve Çinhindi'nin kuzeyinden geldi.",
+    "Timor mitleri, Timor'un doğu ucunda yelken açan ataların güneyde karaya varmasından bahseder .",
+    "Daha sonraki Timorlular denizcilik çok fazla yapmıyordu, aksine diğer adalarla nadiren giden odaklı insanlardı.",
+    "Erken Avrupalı kâşifler, adanın 16. yüzyılın başlarında bir dizi küçük beylik veya prensliğe sahip olduğunu bildirdiler.&nbsp;En önemlilerinden biri, Tetum, Bunaq ve Kemak etnik gruplarının hizalandığı Orta Timor'daki Wehali Krallığı'dır.",
+    "Portekizliler, Avrupa'nın ilk kolonilerini 16. yüzyılda Güneydoğu Asya'da kurdu.",
+    "Bölgeye ilk defa gelende Portekizlilerdi.",
+    "1556 yılı civarında Hristiyanlık misyonerlik çalışmaları başladı.",
+    "17. yüzyılda Lifau köyünde Portekizliler faaliyet göstermeye başladı.",
+    "Yüzyıldan itibaren Timorlu kralların gücü Portekizlilerce zayıflatılmaya yönelik askerî seferler başladı.",
+    "1702'de bölge Portekiz kolonisi oldu.19. yüzyıla kadar Timor kolonisi Portekiz tarafından pek de önemsenmeyip asgarî düzeyde yatırım yapıldı.",
+    "1910-1912 yılları arasında Timorlula isyan etti.",
+    "Portekiz bastırmaya çalışsa da bastıramadı ve Portekiz ve Timor sınırı çizildi.",
+    "Dünya Savaşı sırasında tarafsız olsa da Avustralya ve Hollanda tarafından işgal edildi.",
+    "Daha sonrasında ise Japonya işgaline uğradı.",
+    "Dünya savaşından sonra yeniden Portekiz kolonisi oldu 1955'te eyalet haline geldi.",
+    "1975 yılında Endonezya işgaline uğradı.",
+    "1999 yılındaki referandumun ardından 2002'de bağımsızlığını ilan etti."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Do%C4%9Fu_Timor_tarihi?oldid=33877725",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:00:10Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Doğu Timor tarihi](https://tr.wikipedia.org/wiki/Do%C4%9Fu_Timor_tarihi?oldid=33877725) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Doğu Timor tarihi",
+    "oldid": 33877725,
+    "revision_timestamp": "2024-09-24T18:30:42Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Do%C4%9Fu_Timor_tarihi?oldid=33877725",
+    "redirected_from": "Doğu Timor tarihi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Doğu Timor tarihi",
+        "oldid": 33877725,
+        "permalink": "https://tr.wikipedia.org/wiki/Do%C4%9Fu_Timor_tarihi?oldid=33877725"
+      }
+    ],
+    "record_id": "dogu-timor-tarihi"
+  }
+}

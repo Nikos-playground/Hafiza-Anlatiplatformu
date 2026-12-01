@@ -1,0 +1,50 @@
+{
+  "record_id": "ramazan",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "selahaddin-eyyubi",
+      "title": "Selahaddin Eyyûbî",
+      "score": 0.99,
+      "reason": "Ortak kavram: müslüman"
+    },
+    {
+      "id": "islam-dunyasi",
+      "title": "İslam dünyası",
+      "score": 0.99,
+      "reason": "Ortak kavram: müslüman"
+    },
+    {
+      "id": "sanat-sosyolojisi",
+      "title": "Sanat sosyolojisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: gün"
+    },
+    {
+      "id": "eurovision-sarki-yarismasi-nda-turkiye",
+      "title": "Eurovision Şarkı Yarışması'nda Türkiye",
+      "score": 0.99,
+      "reason": "Ortak kavram: devam"
+    },
+    {
+      "id": "liberya-turkiye-iliskileri",
+      "title": "Liberya-Türkiye ilişkileri",
+      "score": 0.99,
+      "reason": "Ortak kavram: haziran"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "nikola-tesla",
+      "title": "Nikola Tesla",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "felsefe",
+      "title": "Felsefe",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

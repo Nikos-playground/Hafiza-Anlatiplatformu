@@ -1,0 +1,50 @@
+{
+  "record_id": "meiji-imparator",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "meiji-donemi",
+      "title": "Meiji Dönemi",
+      "score": 0.99,
+      "reason": "Ortak kavram: babası"
+    },
+    {
+      "id": "nikola-tesla",
+      "title": "Nikola Tesla",
+      "score": 0.99,
+      "reason": "Ortak kavram: dünyaya"
+    },
+    {
+      "id": "sophie-piccard",
+      "title": "Sophie Piccard",
+      "score": 0.99,
+      "reason": "Ortak kavram: dünyaya"
+    },
+    {
+      "id": "japonya",
+      "title": "Japonya",
+      "score": 0.99,
+      "reason": "Ortak kavram: japonya"
+    },
+    {
+      "id": "meiji-1868",
+      "title": "Meiji Restorasyonu",
+      "score": 0.99,
+      "reason": "Ortak kavram: japonya"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "james-watt",
+      "title": "James Watt",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ismail-pasa",
+      "title": "İsmail Paşa",
+      "score": 0.98,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

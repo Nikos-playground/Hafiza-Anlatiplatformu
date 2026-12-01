@@ -1,0 +1,62 @@
+{
+  "id": "romanya-muzigi",
+  "type": "E5_Event",
+  "title": "Romanya müziği",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "tarih",
+  "core_sentence": "Romanya müzik alanında, aktif etnik müzik ögeleri de içeren çok kültürlü bir müzik ortamına sahip bir Avrupa ülkesidir.",
+  "detail_sentences": [
+    "Romanya müzik alanında, aktif etnik müzik ögeleri de içeren çok kültürlü bir müzik ortamına sahip bir Avrupa ülkesidir.",
+    "Romanya ayrıca pop müzik, hip hop, heavy metal ve rock and roll alanlarında da gelişen tarzlara sahiptir.",
+    "21. yüzyılın ilk on yılında Tom Boxer, Morandi, Akcent, Edward Maya, Alexandra Stan ve Inna gibi bazı Pop ve Europop grupları da sanatçıları da yurtdışında başarı elde edebildi.",
+    "Geleneksel Rumen halk müziği, ilgi görmeye devam ediyor ve halk müzisyenlerinin bazıları ulusal (ve bazen de uluslararası) ün kazandı.",
+    "Rumen halk müziği, yöresinde büyük bir canlılık ile karakterize edilen, Rumen müzikal yaratımının en eski biçimi olarak bilinir; hem dinsel hem de laik kültürlü müzikal yaratımın tanımlayıcı kaynağı olagelmiştir.",
+    "Rumen halk müziğinin korunmasına, geniş ve kalıcı bir dinleyici kitlesi ve ayrıca bu türü yaymaya ve daha da geliştirmeye yardımcı olan çok sayıda sanatçı, yardım etti.",
+    "Bunlardan biri, Gheorghe Zamfir, bugün dünya çapında ün sahibidir ve geleneksel bir Rumen halk enstrümanı olarak kabul gören panpipenin popülerleşmesine de yardımcı olmuştur.",
+    "Yerel müziğin tonlamaları esasına göre ayarlanmış Bizans müziğinin etkisi altında beliren dini müzik yaratımı, Rumen manastırlarında ünlü ayin müziği okullarının geliştiği 15. ve 17. yüzyıllar arasında bir 'ihtişam dönemi' gördü.",
+    "18. yüzyıldaki Rus ve Batı etkileri, 19. ve 20. yüzyıllarda bir dizi Rumen besteci tarafından geliştirilen bir tür olarak (dini müzikte) çok sesliliğin ve dolayısıyla çokparçalı bir biçimin ortaya çıkmasına neden oldu.",
+    "Romanya'da Geleneksel müzik, Orta Avrupa'nın (özellikle de Macaristan) ve Balkan bölgelerinin geleneksel müziğine benzer seslerin bir karışımını yansıtmakta.",
+    "Rumen halk müziğinde vurguda, melodi için kemanın sık kullanımı ön planda olmak üzere ve de perküsyon olarak vurmalı çalgılardan ziyade genellikle sadece cimbalom göze çarpar.",
+    "Melodinin kendisi ve özellikle bu anlamdaki süslemeler, Balkanlar'ın daha güneyindeki müziği ve hatta uzak bir Türk etkisini andırdığı söylenebilir.",
+    "Bu yörede keman, en yaygın halk çalgısı olarak kullanılır ve artık ithal edilen nefesli çalgılarla birlikte çalınmaktadır.",
+    "Diğer enstrümanlar arasında taragot çeşitleri bulunur.",
+    "Efta Botoca, Banat'ın en ünlü kemancıları arasındadır.",
+    "Bukovina uzak bir bölge niteliğindedir ve gelenekleri, ţilincă ve kobza dahil olmak üzere en eski Rumen enstrümanlarından bazılarını içerir.",
+    "Kavallar (fluieraş (bir küçük kaval) veya fluier mare (bir büyük kaval)) da genellikle bir kobza eşliğinde kullanılır.",
+    "Kemanlar ve üflemeliler de modern dönemlerde ithal edilmiştir.",
+    "Crişana, kemanları genellikle ikili olarak kullanma konusunda antik döneme kadar uzanan, eskiye dayanan bir geleneğe sahiptir.",
+    "Bu kullanımın mevcut olduğu yerler arasında Transilvanya da vardır, ancak daha eskiye dayanır.",
+    "Petrică Paşca, son zamanlarda bölgede taragotun yaygınlaşmasında önde gelen bir sanatçı oldu.",
+    "Ayrıca, Roşia köyünde iyi bilinen iki yerel çalgı vardır: Hidede adıyla bilinen, tınısal bir kutunun yerini alan trompetli bir keman cinsi ve doba adı verilen bir davul cinsi."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Romanya_m%C3%BCzi%C4%9Fi?oldid=38593821",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:49:18Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Romanya müziği](https://tr.wikipedia.org/wiki/Romanya_m%C3%BCzi%C4%9Fi?oldid=38593821) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Romanya müziği",
+    "oldid": 38593821,
+    "revision_timestamp": "2026-11-14T07:58:40Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Romanya_m%C3%BCzi%C4%9Fi?oldid=38593821",
+    "redirected_from": "Romanya müziği",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Romanya müziği",
+        "oldid": 38593821,
+        "permalink": "https://tr.wikipedia.org/wiki/Romanya_m%C3%BCzi%C4%9Fi?oldid=38593821"
+      }
+    ],
+    "record_id": "romanya-muzigi"
+  }
+}

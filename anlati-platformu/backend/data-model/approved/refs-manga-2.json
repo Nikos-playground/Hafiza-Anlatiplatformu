@@ -1,0 +1,50 @@
+{
+  "record_id": "manga-2",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "manga",
+      "title": "MaNga",
+      "score": 0.99,
+      "reason": "Ortak kavram: adlı"
+    },
+    {
+      "id": "magna-carta-holy-grail",
+      "title": "Magna Carta... Holy Grail",
+      "score": 0.99,
+      "reason": "Ortak kavram: rap"
+    },
+    {
+      "id": "heterodoks-ekonomi",
+      "title": "Heterodoks ekonomi",
+      "score": 0.89,
+      "reason": "Ortak kavram: birkaç"
+    },
+    {
+      "id": "anadolu-tarihi-kronolojisi",
+      "title": "Anadolu tarihi kronolojisi",
+      "score": 0.75,
+      "reason": "Ortak kavram: ardından"
+    },
+    {
+      "id": "cami",
+      "title": "Cami",
+      "score": 0.58,
+      "reason": "Ortak kavram: cem"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "apacik-radyo",
+      "title": "Apaçık Radyo",
+      "score": 0.57,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "vladimir-lenin",
+      "title": "Vladimir Lenin",
+      "score": 0.53,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

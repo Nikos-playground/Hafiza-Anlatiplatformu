@@ -1,0 +1,70 @@
+{
+  "id": "ibn-kesir",
+  "type": "E5_Event",
+  "title": "İbn Kesir",
+  "time_span": {
+    "begin": "1301",
+    "end": "1373"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "tarih",
+  "core_sentence": "İbn Kesîr (1301 - 1373), Suriyeli muhaddis, müfessir ve tarihçi.",
+  "detail_sentences": [
+    "İbn Kesîr (1301 - 1373), Suriyeli muhaddis, müfessir ve tarihçi.",
+    "İslam dünyasında kaynak bir tarih kitabı olan El Bidaye ve'n Nihayeyi yazmıştır.",
+    "İbn Kesir, Şam yakınlarındaki Busra'ya bağlı Micdel veya Mecdel köyünde 1301 (Hicri 701) yılında doğdu.",
+    "Doğum adı Ebu'l-Fida İsmail İmadu'd-Din bin Ömer bin Kesîr İbn Davud bin Kesîr el-Dımaşkî el-Kureyşî'dir.",
+    "Babası 1303'te vefat ettiği zaman kendisi üç veya dört yaşlarındaydı.",
+    "Ailesi ile birlikte yedi yaşlarında Şam'a yerleşmiş, yetişmesinde ağabe&shy;yinin etkisi büyük olmuştur.",
+    "İlk dini bilgileri aile yuvasında almış olan İbn Kesir, daha sonra Burhaneddin el-Fezari, Kemaleddin İbn Kadı Şihne, Kasım İbn Asakir, İshak İbn Amidî, Muhammed İbn Zinad, İbn er-Rabi ve İbn Teymiyye gibi devrinin ünlü bilginlerinden İslam dininin temel bilimleri olan fıkıh, tefsir ve hadis öğrenmiştir.",
+    "Genç yaşta eserler yazmaya başlayan İbn Kesir, Tehzîbü'l-Kemal adlı eserin müellifi Mizzî'nin derslerine devam etmiş ve onun kızıyla evlenerek damadı olmuştur.",
+    "Daha sonra Karafi, Debbusi, Urani ve Huteni gibi bilginlerden icazet almıştır.",
+    "Uzun yıllar Şam'ın ünlü medreselerinde dersler vermiş daha sonra Hecibiye Medresesi müderrisliğine tayin edilmiştir.",
+    "Sübki'nin ölümünden sonra da meşhur Eşrefiyye Dâru'l-Hadis'i hocalığına geçmiştir.",
+    "Yetiştirdiği sayısız öğrenciler arasında; İbn Hacer gibi büyük hadis bilginleri, Şihâbüddin îbn Hiccî, Hafız Ebu'l-Mehâsin el-Hüseynî gibi o devrin meşhur âlimleri de bulunmaktadır.",
+    "El Bidaye ve'n-Nihaye adlı eseri \"Büyük İslam Tarihi\" adıyla çevrilmiş olup, İslam tarihindeki önemli şahsiyetlerin biyografilerini barındırması ve Muhammed Peygamber'in sîreti ve Dört Halife devrine ait kısımlar ile devrindeki olaylardan bahsetmesi açısından önemli eseri olarak kabul edilir.",
+    "Ömrünün sonlarına doğru gözlerini kaybetmiş olan İbn Kesir, 1373 (h.",
+    "26 Şaban 774) yılında 72 yaşında iken Şam'da ölmüştür.",
+    "İbn Kesir, yalnızca bir tarihçi değil, aynı zamanda büyük bir fıkıh ve hadis bilginidir.",
+    "Bu bakımdan İslam düşüncesinin tarih, fıkıh, hadis ve tabakat konularında çok değerli ve orijinal eserler yazmıştır.",
+    "Başlıca eserleri şunlardır: el Bidaye ve'n-Nihaye fi't-Tarih: Genel tarih niteliğinde olan bu eser, kainatın yaratılışından başlayarak İbn Kesir'in hayatının son günlerine kadar geçen olayları anlatır.",
+    "Ehadisu't-Tevhid ve'r Redd Ala'ş-Şirk: Tevhîd ve şirk konusundaki hadisleri inceler.",
+    "Tabakatu'ş-Şafiîye: Şafiî fakihlerin hayatlarından bahseder.",
+    "Edilletü't-Tenbih fi Fıkhi'ş-Şafiîyye: Şafiî fıkhına dair konuları ele alır.",
+    "Menakıb-u İmam eş Şafiî: İmam Şafiî'nin menakibinden bahseder.",
+    "Sadece hac bahsine kadar olan kısmı incelemiştir.",
+    "Tefsîrinde bu eserine pek çok atıflar yapmaktadır.",
+    "Müsnedu'ş-Şeyhayn: Halifeler Ebu Bekir ve Ömer'in müsnedlerini ele alır.",
+    "Muhtasar İbnu'l-Hacib: İbn Hacib'in bir eserinin muhtasarı&shy;dır.",
+    "Şerhu'l-Buhari: Tamamlanamamış olan bu eser, İmam Buharî'nin Sahîh'inin şerhidir.",
+    "Fedailu'l-Kur'an: Kur'ân'ın faziletlerine dair olan bu eser, tef&shy;sirinin sonunda yer almakta olup, Kur'ân'm faziletlerini anlatmaktadır.",
+    "Tefsiru'l-Kur'ani'l-Azim: Rivayet tefsirlerinin en muteberlerin&shy;den birisidir.",
+    "İbn Kesîr, gerçek anlamda bir rivayet tefsiri olan bu eseri&shy;ne, zaman zaman dirayet tefsirlerinden alıntılar yapmış ve bazen kendi görüşlerini de eklemiştir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/%C4%B0bn_Kesir?oldid=37274313",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:00:10Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - İbn Kesir](https://tr.wikipedia.org/wiki/%C4%B0bn_Kesir?oldid=37274313) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "İbn Kesir",
+    "oldid": 37274313,
+    "revision_timestamp": "2026-06-06T07:43:38Z",
+    "permalink": "https://tr.wikipedia.org/wiki/%C4%B0bn_Kesir?oldid=37274313",
+    "redirected_from": "İbn Kesir",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "İbn Kesir",
+        "oldid": 37274313,
+        "permalink": "https://tr.wikipedia.org/wiki/%C4%B0bn_Kesir?oldid=37274313"
+      }
+    ],
+    "record_id": "ibn-kesir"
+  }
+}

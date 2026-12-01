@@ -1,0 +1,68 @@
+{
+  "id": "lamda-kalkulus",
+  "type": "E5_Event",
+  "title": "Lamda kalkülüs",
+  "time_span": {
+    "begin": "1930",
+    "end": "1936"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "mantik",
+  "core_sentence": "Matematiksel mantıkta lamda kalkülüs (λ-kalkülüs ya da λ-calculus), fonksiyonların uygulanmasına dayanan, berimin (hesaplama) kendisini ifade etmek için kullanılan biçimsel bir sistemdir.",
+  "detail_sentences": [
+    "Matematiksel mantıkta lamda kalkülüs (λ-kalkülüs ya da λ-calculus), fonksiyonların uygulanmasına dayanan, berimin (hesaplama) kendisini ifade etmek için kullanılan biçimsel bir sistemdir.",
+    "Herhangi bir Turing makinesini çalıştırabilecek kapasiteye sahiptir.",
+    "Matematikçi Alonzo Church tarafından 1930'larda matematiğin temelleri üzerine bir araştırma olarak ortaya koyulmuştur.",
+    "Lamda kalkülüs, lamda terimlerinden oluşur ve kendine has bir söz dizimi vardır.",
+    "Belli dönüşüm kuralları sonucunda karmaşık değerler daha basit gösterimlere sadeleştirilebilir.",
+    "BNF sözdizimi e ::= x \\mid \\lambda x\\text{.}e \\mid e \\, e şeklindedir.",
+    "M, N, t, s, e, f terimleri ise diğer tüm lamda terimlerinin setini ifade eder.",
+    "Bunun sonucunda aşağıdaki özyinelemeli tanıma varılabilir: x değişkeni geçerli bir lamda terimidir Soyutlama, t 'nin lamda terimi olduğu, x 'in ise soyutlama gövdesi olduğu, (\\lambda x.t) şeklinde gösterilen bir lamda terimidir.",
+    "Uygulama, t ve s 'nin diğer lamda terimleri olduğu, (t s) şeklinde gösterilen bir lamda terimidir.",
+    "Bir lamda terimi, bu üç kuralın tekrarlı şekilde uygulanması ile elde edilebiliyorsa söz dizimsel olarak geçerlidir.",
+    "Kolaylık açısından bir lamda terimi yazılırken parantezler çoğu zaman atlanabilir.",
+    "Lamda terimleri içinde kendisini çevreleyen herhangi bir λ'nın parametresi olmayan bir değişkenin her geçtiği yer serbest olarak adlandırılır.",
+    "M teriminde x'in her serbest geçtiği yer \\lambda x.M içinde bağlıdır.",
+    "M içindeki diğer herhangi bir değişkenin serbest geçtiği yerler ise \\lambda x.M içinde serbest kalmaya devam eder.",
+    "Lamda kalkülüs Turing geçerlidir; yani herhangi bir Turing makinesini simüle etmek için kullanılabilen evrensel bir hesaplama modelidir.",
+    "Adını aldığı Yunan harfi lamda (λ), lamda ifadelerinde ve lamda terimlerinde fir fonksiyondaki bir değişkenin bağlanmasını belirtmek için kullanılır.",
+    "Lamda kalkülüs tipsiz veya tipli olabilir.",
+    "Tipli lamda kalkülüste fonksiyonlar yalnızca verilen girdinin \"tipini\" kabul edebiliyorlarsa uygulanabilirler.",
+    "Lamda kalkülüs matematik, felsefe , dilbilim ve bilgisayar bilimi gibi birçok farklı alanda uygulamaları vardır.",
+    "Lamda kalkülüs programlama dili teorisinin gelişiminde önemli bir rol oynamıştır.",
+    "Fonksiyonel programlama dilleri lamda kalkülüs uygular.",
+    "Lamda hesabı 1930'larda matematikçi Alonzo Church tarafından matematiğin temelleri üzerine yapılan bir araştırmanın parçası olarak ortaya atılmıştır.",
+    "Orijinal sistemin, Stephen Kleene ve J.B.",
+    "Rosser'ın 1935'te Kleene-Rosser paradoksunu geliştirmesiyle mantıksal olarak tutarsız olduğu gösterilmiştir.",
+    "Bunun ardından Church 1936'da yalnızca hesaplamayla ilgili kısmı ayırarak yayımlamıştır, bu kısım günümüzde tipsiz lamda kalkülüs olarak adlandırılmaktadır.",
+    "1940'ta ise hesaplama gücü daha zayıf ancak mantıksal olarak tutarlı bir sistem olan basit tipli lamda kalkülüsü de ortaya koymuştur.",
+    "Programlama dilleriyle ilişkisinin netleştiği 1960'lara kadar lamda kalkülüs yalnızca biçimsel bir sistem olarak kalmıştır.",
+    "Richard Montague ve diğer dilbilimcilerin doğal dilin anlambilimdeki uygulamaları sayesinde, lamda kalkülüs hem dilbilimde hem de bilgisayar biliminde saygın bir yer edinmeye başlamıştır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Lamda_kalk%C3%BCl%C3%BCs?oldid=38323089",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T21:05:44Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Lamda kalkülüs](https://tr.wikipedia.org/wiki/Lamda_kalk%C3%BCl%C3%BCs?oldid=38323089) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Lamda kalkülüs",
+    "oldid": 38323089,
+    "revision_timestamp": "2026-10-25T04:33:38Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Lamda_kalk%C3%BCl%C3%BCs?oldid=38323089",
+    "redirected_from": "Lamda kalkülüs",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Lamda kalkülüs",
+        "oldid": 38323089,
+        "permalink": "https://tr.wikipedia.org/wiki/Lamda_kalk%C3%BCl%C3%BCs?oldid=38323089"
+      }
+    ],
+    "record_id": "lamda-kalkulus"
+  }
+}

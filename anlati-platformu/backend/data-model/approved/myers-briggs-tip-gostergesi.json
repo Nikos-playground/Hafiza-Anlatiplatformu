@@ -1,0 +1,58 @@
+{
+  "id": "myers-briggs-tip-gostergesi",
+  "type": "E5_Event",
+  "title": "Myers-Briggs Tip Göstergesi",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "bilim",
+  "core_sentence": "Myers–Briggs Tip Göstergesi (MBTI), insanların dünyayı nasıl algıladıkları nasıl kararlar verdikleri konusunda farklı psikolojik tercihleri ortaya koyan içgözlemsel bir öz bildirim anketidir.",
+  "detail_sentences": [
+    "Myers–Briggs Tip Göstergesi (MBTI), insanların dünyayı nasıl algıladıkları nasıl kararlar verdikleri konusunda farklı psikolojik tercihleri ortaya koyan içgözlemsel bir öz bildirim anketidir.",
+    "MBTI normal popülasyonlar için oluşturulmuştur ve doğal olarak oluşan kişilik farklılıkların değerini vurgular.",
+    "MBTI, Katharine Cook Briggs ve kızı Isabel Briggs Myers tarafından, İsviçreli psikiyatrist Carl Jung'ın ortaya attığı kavramsal bir teori ile oluşturulmuştur.",
+    "Jung, insanların dünyayı dört temel psikolojik işlev olan (duyu, sezgi, duygu ve mantık) kullanarak deneyimlediklerini ve bu dört işlevden birinin çoğu zaman bir kişi için baskın olduğunu düşünmüştü.",
+    "MBTI'nın geçerliliğini destekleyen araştırmaların çoğu, Myers-Briggs Vakfı tarafından yürütülen bir kuruluş olan Psikolojik Tip Uygulama Merkezi tarafından yapılmakta ve Merkezin kendi dergisi olan Psikolojik Tip Dergisi'nde yayınlanmaktadır.",
+    "Temel fonksiyonlar tiplerin yapıtaşlarıdır ve sembol harfleriyle tip isminde yer alırlar.",
+    "Bütün fonksiyonların yerine konulmadığı durumlarda boş bırakılan harfin yerine \"X\" yazılır.",
+    "Gösterge, kişiye göre seçilmiş dört harfi yerleştirerek ortaya kişilik tipini çıkartır.",
+    "Akademik camiada güvenilirlik problemleri olduğu tartışması sürmektedir.",
+    "Bunun yanı sıra kişilik tipini belirlemek için kullanılan testlerde metotsal ve bilgisel hatalara yaygın rastlanılmaktadır.",
+    "İçe Dönüklük. (İngilizce: Introverted) \"I\" harfi ile ifade edilir (IXXX).",
+    "Dışa Dönüklük. (İngilizce: Extraverted) \"E\" harfi ile ifade edilir (EXXX).",
+    "Sezgisel. (İngilizce: Intuitive) \"N\" harfi ile ifade edilir (XNXX).",
+    "Gözlemci. (İngilizce: Sensor) \"S\" harfi ile ifade edilir (XSXX).",
+    "Düşünür. (İngilizce: Thinker) \"T\" harfi ile ifade edilir (XXTX).",
+    "Hisseder. (İngilizce: Feeler) \"F\" harfi ile ifade edilir (XXFX).",
+    "Yargılayıcı. (İngilizce: Judging) \"J\" harfi ile ifade edilir (XXXJ).",
+    "Algılayıcı. (İngilizce: Perceiving) \"P\" harfi ile ifade edilir (XXXP)."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Myers-Briggs_Tip_G%C3%B6stergesi?oldid=36256251",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:54:38Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Myers-Briggs Tip Göstergesi](https://tr.wikipedia.org/wiki/Myers-Briggs_Tip_G%C3%B6stergesi?oldid=36256251) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Myers-Briggs Tip Göstergesi",
+    "oldid": 36256251,
+    "revision_timestamp": "2025-10-25T00:53:00Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Myers-Briggs_Tip_G%C3%B6stergesi?oldid=36256251",
+    "redirected_from": "Myers-Briggs Tip Göstergesi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Myers-Briggs Tip Göstergesi",
+        "oldid": 36256251,
+        "permalink": "https://tr.wikipedia.org/wiki/Myers-Briggs_Tip_G%C3%B6stergesi?oldid=36256251"
+      }
+    ],
+    "record_id": "myers-briggs-tip-gostergesi"
+  }
+}

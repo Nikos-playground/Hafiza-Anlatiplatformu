@@ -1,0 +1,50 @@
+{
+  "record_id": "dunya-ekonomisi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "fasizm-ekonomisi",
+      "title": "Faşizm ekonomisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: ekonomik"
+    },
+    {
+      "id": "teknoloji-acigi-teoremi",
+      "title": "Teknoloji açığı teoremi",
+      "score": 0.99,
+      "reason": "Ortak kavram: arasındaki"
+    },
+    {
+      "id": "kriz-2008",
+      "title": "2008 Küresel Finans Krizi",
+      "score": 0.99,
+      "reason": "Ortak kavram: ekonomik"
+    },
+    {
+      "id": "karma-ekonomi",
+      "title": "Karma ekonomi",
+      "score": 0.99,
+      "reason": "Ortak kavram: ekonomik"
+    },
+    {
+      "id": "ekonomi-egitimi",
+      "title": "Ekonomi eğitimi",
+      "score": 0.99,
+      "reason": "Ortak kavram: edilen"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "mana",
+      "title": "Mana",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "islam-dunyasi",
+      "title": "İslam dünyası",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "record_id": "dunya-cerkes-birligi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "abidin-dino",
+      "title": "Abidin Dino",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ali-haydar-taner",
+      "title": "Ali Haydar Taner",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kafkas-dernekleri-federasyonu",
+      "title": "Kafkas Dernekleri Federasyonu",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "mimar-sinan-guzel-sanatlar-universitesi",
+      "title": "Mimar Sinan Güzel Sanatlar Üniversitesi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "mubeccel-kiray",
+      "title": "Mübeccel Kıray",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "nezihe-muhiddin",
+      "title": "Nezihe Muhiddin",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "osman-nebioglu",
+      "title": "Osman Nebioğlu",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

@@ -1,0 +1,49 @@
+{
+  "record_id": "biyomedikal-bilimler",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "asi-karsitligi",
+      "title": "Aşı karşıtlığı",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "astral-seyahat",
+      "title": "Astral seyahat",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "astroloji",
+      "title": "Astroloji",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bilim-arastirma-vakfi",
+      "title": "Bilim Araştırma Vakfı",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "chemtrail-komplo-teorisi",
+      "title": "Chemtrail komplo teorisi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "cors-aglari",
+      "title": "CORS Ağları",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "dictionary-of-scientific-biography",
+      "title": "Dictionary of Scientific Biography",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

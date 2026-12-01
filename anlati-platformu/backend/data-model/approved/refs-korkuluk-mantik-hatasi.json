@@ -1,0 +1,50 @@
+{
+  "record_id": "korkuluk-mantik-hatasi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "bin-dokuz-yuz-seksen-dort",
+      "title": "Bin Dokuz Yüz Seksen Dört",
+      "score": 0.99,
+      "reason": "Ortak kavram: kez"
+    },
+    {
+      "id": "cumle-mantik",
+      "title": "Cümle (mantık)",
+      "score": 0.99,
+      "reason": "Ortak kavram: kullanılan"
+    },
+    {
+      "id": "dogruluk-felsefe",
+      "title": "Doğruluk (felsefe)",
+      "score": 0.99,
+      "reason": "Ortak kavram: kullanılan"
+    },
+    {
+      "id": "george-orwell",
+      "title": "George Orwell",
+      "score": 0.99,
+      "reason": "Ortak kavram: karşı"
+    },
+    {
+      "id": "gyula-k-nig",
+      "title": "Gyula Kőnig",
+      "score": 0.98,
+      "reason": "Ortak kavram: mantık"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "escinsel-edebiyati",
+      "title": "Eşcinsel edebiyatı",
+      "score": 0.98,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kuzgun-siir",
+      "title": "Kuzgun (şiir)",
+      "score": 0.86,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "id": "yersinia-pestis",
+  "type": "E5_Event",
+  "title": "Yersinia pestis",
+  "time_span": {
+    "begin": "1347",
+    "end": "1353"
+  },
+  "actors": [],
+  "place": "Dünya",
+  "discipline": "tarih",
+  "core_sentence": "Bakteri orijinal olarak Pasteurella pestis olarak adlandırılmış, ismi 1967'de Yersinia pestis olarak değiştirilmiştir.",
+  "detail_sentences": [
+    "Bakteri orijinal olarak Pasteurella pestis olarak adlandırılmış, ismi 1967'de Yersinia pestis olarak değiştirilmiştir.",
+    "Yersinia pestis, Enterobacteriaceae ailesine mensup bir Gram negatif bakteri türüdür. Veba hastılığının üç türüne de (bubonik, pnömonik, septisemik) yol açar.",
+    "pestis tarih boyunca birçok pandemilere (1347-1353 arasındaki Kara Ölüm gibi) sebep olmuştur.",
+    "pestis, 1894 yılında Pasteur Enstitüsü'nden bakteriyolog Alexandre Yersin tarafından, Hong Kong'daki bir veba epidemisi sırasında keşfedilmiştir.",
+    "Fakat veba ile Yersinia pestis arasındaki ilişkiyi kuran ve bulan Yersin'dir.",
+    "Yersinia cinsine mensup bakteriler, Gram negatif çubuk şekilli kokobasillerden oluşmuştur ve diğer Enterobakteri cinslerinde olduğu gibi, seçmeli anaerobik bir metabolizmaya sahiptir. Pireler tarafından taşınır.",
+    "pestis'in patojenitesi fagosite edilmesini engelleyen iki farklı antijene bağlıdır: Hastalığın oluşması için mutlaka bulunması gereken faktörler olan F1 ve V (ya da LcrV) antijenleri bakteri tarafından 37 °C sıcaklıkta üretilirler.",
+    "Y.pestis kanda bulunan monositlerin içinde yaşayabilir ve antijenlerini üretebilir.",
+    "pestis'de buna ilave olarak pPCP1 ve pMT1 plazmidleri de vardır.",
+    "pestis birkaç antibiyotiğe, özellikle de streptomisin ve kloramfenikol'e ileri derecede duyarlıdır. Tetrasiklinler de bazen sinerjistik çalıştıkları streptomisinle beraber verilebilir.",
+    "Organizma izole halde hareketliyken (motil), memeli konağa geçtiğinde hareketsiz (non-motil) hale geçmektedir.",
+    "Aynı dönemlerde Koch metodolojisini kullanan Japon bakteriyolog Şibasaburo Kitasato da epidemiye neden olan ajanı aramaktaydı.",
+    "İnsanlarda ve özellikle fare ve sincap olmak üzere kemirgenlerde hastalık yapar.",
+    "Doğal ya da edinilmiş bağışıklık antijenlerine karşı üretilen opsonize edici antikorlar yoluyladır.",
+    "Hastalık bulaşma riski yüksek yerlerdeki yetişkinler için formaldehitle öldürülmüş bakterileri içeren bir aşı mevcuttur.",
+    "Ancak sınırlı etkisi ve ileri derecedeki yangısal yanıtlar sebebiyle tercih edilmez.",
+    "Antijenlere bağlı olarak genetik teknoloji yöntemleriyle üretilecek bir aşı için çalışmalar sürmekte ve umut vadetmektedir.",
+    "Amerika Birleşik Devletleri'nde bir klinikte elde edilmiş örnekte bulunan CO92 suşunun genomu yakın zamanda çözülmüştür. Kromozomu 4.653.728 baz çifti uzunluktadır.",
+    "Bu plazmidler bir araya geldiklerinde HPI denen bir patojenlik adası oluştururlar.",
+    "Bu faktörler, pek çok fonksiyonun yanında bakterinin konağa bağlanmasını, içsel proteinlerini konağa aktarmasını, bakterinin konağı istila etmesini ve eritrositlerden almasını sağlarlar.",
+    "Vektörün ısırığıyla, hastalık yapmaya yetecek miktarda bakteri geçişi olabilir.",
+    "Ancak bu antibiyotiklerden birine, hatta ikisine birden dirençli suşlar da izole edilmiştir.",
+    "In: Barron's Medical Microbiology (Barron S et al, eds.), 4th ed., Univ of Texas Medical Branch.",
+    "İki türün arasında sadece bazı plazmid farkları vardır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Yersinia_pestis?oldid=37205098",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Yersinia pestis](https://tr.wikipedia.org/wiki/Yersinia_pestis?oldid=37205098) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Yersinia pestis",
+    "oldid": 37205098,
+    "revision_timestamp": "2026-05-23T08:48:55Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Yersinia_pestis?oldid=37205098",
+    "redirected_from": "Yersinia pestis",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Yersinia pestis",
+        "oldid": 37205098,
+        "permalink": "https://tr.wikipedia.org/wiki/Yersinia_pestis?oldid=37205098"
+      }
+    ]
+  }
+}

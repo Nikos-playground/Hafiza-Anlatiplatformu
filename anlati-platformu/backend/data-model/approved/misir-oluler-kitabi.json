@@ -1,0 +1,57 @@
+{
+  "id": "misir-oluler-kitabi",
+  "type": "E5_Event",
+  "title": "Mısır Ölüler Kitabı",
+  "time_span": {
+    "begin": "1842",
+    "end": "1842"
+  },
+  "actors": [],
+  "place": "Mısır",
+  "discipline": "bilim",
+  "core_sentence": "Mısır Ölüler Kitabı, Antik Mısır cenazelerinde okunan metinleri içeren ve asıl adı Günden Dışarı Gidenler anlamına gelen Ra nu pert em hru olan kitabın, Alman bilim insanı Richard Lepsius tarafından 1842'de bu metinlerin bazı kısımlarının bir araya getirilerek oluşturulduğu kitaptır.",
+  "detail_sentences": [
+    "Mısır Ölüler Kitabı, Antik Mısır cenazelerinde okunan metinleri içeren ve asıl adı Günden Dışarı Gidenler anlamına gelen Ra nu pert em hru olan kitabın, Alman bilim insanı Richard Lepsius tarafından 1842'de bu metinlerin bazı kısımlarının bir araya getirilerek oluşturulduğu kitaptır.",
+    "Kitabın orijinali Geç Dönem hanedanları döneminde yazılmıştır.",
+    "Ölüm-ötesi yaşamında kendisine yardımcı olması için ölmekte olan kişinin huzurunda okunan metinlerin ve gömülme yöntemleriyle ilgili metinlerin derlenmesinden oluşmuş bir kitaptır.",
+    "Kitabın; Heliopolis uyarlaması, Teb uyarlaması ve Sais uyarlaması olmak üzere üç ayrı kaynaktan uyarlanmış biçimleri bulunmaktadır.",
+    "Mısır Ölüler Kitabı, Işığa Çıkarma Kitabı olarak da bilinir.",
+    "Yer yer sembolik ifadelere yer verilen kitapta özetle, ölüm olayından sonra fiziksel bedenini terk eden ruhun ka'sıyla öte-aleme (amenti, amentet) göçtüğü, burada kendisini bir hesaplaşma, bir yargılanma (psikostazi) beklediği, bu yargılanmada vicdanın rolünün çok önemli olduğu, yargılanma işleminden sonra bazı ruhların tekrar yeryüzünde doğduğu, bazı yükselmiş ruhların ise İsis ve Osiris'in hükümranlığındaki organizasyonlarda görevler aldığı anlatılır.",
+    "Bilim insanlarına göre, Antik Mısır halkı tarafından kullanılan Mısır Ölüler Kitabı, ölümden sonraki yaşamda gerekli olacak bazı talimat ve yönlendirmeleri içermekteydi.",
+    "Tüm tılsım ve dualar her cenaze için her seferinde okunmaz, sosyal statü ve zenginliğe göre farklılık gösterirdi.",
+    "Bazı tılsım ve dualar Tanrılara hediye sunmak amacı ile kullanılırken, bazılarıysa diğer tarafta yürüyebilmeyi veya ölümden sonraki hayatta tekrar ölmemeyi sağlayan düzenleyici yönlendirmeleri içerirdi.",
+    "Sanılanın aksine, Mısır Ölüler Kitabı ölen insanları diriltmek için değil, ölümden sonraki yaşamda ölen kişiye yol göstermek ve hayatını düzenlemek amacı ile oluşturulmuş metinlerden oluşmaktaydı.",
+    "Antik Mısır'da ölümden sonraki yaşamın cenneti olarak düşünülebilecek sazlık tarlalarına ulaşmayı isteyen her Mısırlı için, bu kitap onlara yol gösteren bir kaynak olarak 18. hanedanlıktan başlayarak kullanılmaya başlanmıştır.",
+    "Tılsım, Mısır Ölüler Kitabı'nın en çok tanınmış tılsımlarından biri olup, özet olarak ölen kişinin Osiris ve 42 yargıcı tarafından hayatında yaptıkları ile ilgili yargılanmasını içermektedir.",
+    "Ölen kişinin kalbi ile iyilik oranı Osiris, İsis, Neftis ve Anubis karşısında tartılır.",
+    "Tanrı Osiris kararı verir ve tanrıça Ma'at taşıdığı doğruluk tüyü ile karşılaştırılır.",
+    "Tüy hafif gelir ise bu kişinin kötülüklerinin daha ağır geldiğine delalettir ve o kişi Ammut adı verilen canlı tarafından yenilir.",
+    "Eğer ölen kişinin yüreği hafif gelir ise bu da kişinin kötülüklerinin daha hafif (iyiliklerinin daha fazla) geldiğine delalettir ve kişi İsis ile birlikte cennete gider.",
+    "Bazı bilim insanlarınca Tılsım 125'te bahsedilen 42 günah ve bu günahlara ait suçsuzluk açıklamalarının (Hırsızlık yapmadım, cinayet işlemedim vs.), Musevilikteki On Emir için temel oluşturduğu öne sürülmektedir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/M%C4%B1s%C4%B1r_%C3%96l%C3%BCler_Kitab%C4%B1?oldid=37444441",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:10:48Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Mısır Ölüler Kitabı](https://tr.wikipedia.org/wiki/M%C4%B1s%C4%B1r_%C3%96l%C3%BCler_Kitab%C4%B1?oldid=37444441) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Mısır Ölüler Kitabı",
+    "oldid": 37444441,
+    "revision_timestamp": "2026-07-08T06:50:10Z",
+    "permalink": "https://tr.wikipedia.org/wiki/M%C4%B1s%C4%B1r_%C3%96l%C3%BCler_Kitab%C4%B1?oldid=37444441",
+    "redirected_from": "Mısır Ölüler Kitabı",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Mısır Ölüler Kitabı",
+        "oldid": 37444441,
+        "permalink": "https://tr.wikipedia.org/wiki/M%C4%B1s%C4%B1r_%C3%96l%C3%BCler_Kitab%C4%B1?oldid=37444441"
+      }
+    ],
+    "record_id": "misir-oluler-kitabi"
+  }
+}

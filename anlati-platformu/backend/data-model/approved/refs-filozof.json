@@ -1,0 +1,50 @@
+{
+  "record_id": "filozof",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "norm-felsefe",
+      "title": "Norm (felsefe)",
+      "score": 0.99,
+      "reason": "Ortak kavram: gelen"
+    },
+    {
+      "id": "melissa-filozof",
+      "title": "Melissa (filozof)",
+      "score": 0.99,
+      "reason": "Ortak kavram: anlamına"
+    },
+    {
+      "id": "edebiyat",
+      "title": "Edebiyat",
+      "score": 0.99,
+      "reason": "Ortak kavram: şekilde"
+    },
+    {
+      "id": "antik-cag-felsefesi",
+      "title": "Antik Çağ felsefesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: antik"
+    },
+    {
+      "id": "platon-mo387",
+      "title": "Platon'un Akademia'sı",
+      "score": 0.99,
+      "reason": "Ortak kavram: bugün"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "pisagor-mo530",
+      "title": "Pisagor ve sayıların felsefesi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "teknoloji-tarihi",
+      "title": "Teknoloji tarihi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

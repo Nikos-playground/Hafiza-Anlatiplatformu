@@ -1,0 +1,50 @@
+{
+  "record_id": "fars-edebiyati",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "fihi-ma-fih",
+      "title": "Fîhi Mâ Fîh",
+      "score": 0.99,
+      "reason": "Ortak kavram: farsça"
+    },
+    {
+      "id": "mevlana-celaleddin-i-rumi",
+      "title": "Mevlânâ Celâleddîn-i Rûmî",
+      "score": 0.99,
+      "reason": "Ortak kavram: farsça"
+    },
+    {
+      "id": "turk-edebiyati",
+      "title": "Türk edebiyatı",
+      "score": 0.99,
+      "reason": "Ortak kavram: fars"
+    },
+    {
+      "id": "islamiyet-oncesi-turk-edebiyati",
+      "title": "İslamiyet öncesi Türk edebiyatı",
+      "score": 0.99,
+      "reason": "Ortak kavram: ait"
+    },
+    {
+      "id": "perennial-felsefe",
+      "title": "Perennial felsefe",
+      "score": 0.99,
+      "reason": "Ortak kavram: farsça"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "islam-kulturu",
+      "title": "İslam kültürü",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "istanbul-1453",
+      "title": "İstanbul'un Fethi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

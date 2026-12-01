@@ -1,0 +1,63 @@
+{
+  "id": "imam",
+  "type": "E5_Event",
+  "title": "İmam",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "din",
+  "core_sentence": "İmam (), İslâm dinine ait bir terimdir.",
+  "detail_sentences": [
+    "İmam (), İslâm dinine ait bir terimdir.",
+    "Genel anlamda önder, lider, devlet başkanı anlamlarına gelir.",
+    "İslami bir terim olarak ise cemaate namaz kıldıran ve diğer dinî görevleri yerine getiren kişileri ifade eder.",
+    "İmamlık görevini yerine getirmeye ise 'imamet' denmektedir.",
+    "Arapça E-M-M kökünden gelen ve 'öne geçmek', 'yönetmek' anlamına gelen imam terimi zamanla mescidlerde cemaate namaz kıldıran kişilere veya bir topluluğa liderlik eden kişileri ifade etmek için kullanılmıştır.",
+    "İmamlık ilk olarak İslam'ın ortaya çıkışıyla birlikte Muhammed tarafından uygulanmaya başlanmıştır.",
+    "İslam Akabe Biatlarından sonra Medine'de yayılmaya başlayınca peygamber tarafından gönderilen sahabeler buradaki müslümanlara namaz kıldırmışlardır.",
+    "Muhammed hayatı boyunca namazları kendisi kıldırmış, dört halife de bir zorunluluk olmadıkça buna uymuşlardır.",
+    "Herhangi bir mescide imam atanması ise Emevî zamanında ortaya çıkmıştır.",
+    "Emevi halifeleri şehirlere gönderdiği valilere halka namaz kıldırması için mescidlere imam atama yetkisini de vermiştir.",
+    "Abbâsîler zamanında ise imamlık bir devlet memurluğu haline getirildi.",
+    "İmamların ataması ve azledilmesini devlet başkanı bizzat yapıyordu.",
+    "Alevîlik ile Ca'feriyye'de ve diğer Şiâ mezheplerinde din adamı olarak imam yoktur.",
+    "Bu mezheplerde imam kelimesi sadece On iki İmam için kullanılır.",
+    "Şîa mezhebinde On iki İmamın keramet gücü olduğuna inanılır.",
+    "Alevîlikte din adamlarına pîr veya dede, Şiîlikte ise molla denir.",
+    "İslâm dünyasında yüzyıllarca erkekler imam olmuştur.",
+    "Bugün Fas ve birkaç diğer Müslüman ülkede kadın imam da bulunur.",
+    "Tanınmış kadın imamlardan birisi de Emine Vedud'dur.",
+    "Ayrıca Muhammed döneminde ev halkına imamlık yapmış Ümmü Varaka da bir diğer önemli kadın imamdır.",
+    "Kadın imamlar sadece kadın cemaatin namazını yönetip onlara vaaz verebilirler.",
+    "Güney Arabistan'da 19. yüzyıldan önce imamlar, hem din liderleri hem de yönetici olarak görev yapıyordu.",
+    "Türkiye imam yetiştirmek için kurulmuş İmam-hatip liseleri vardır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/%C4%B0mam?oldid=36781109",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:19:10Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - İmam](https://tr.wikipedia.org/wiki/%C4%B0mam?oldid=36781109) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "İmam",
+    "oldid": 36781109,
+    "revision_timestamp": "2026-02-08T14:09:13Z",
+    "permalink": "https://tr.wikipedia.org/wiki/%C4%B0mam?oldid=36781109",
+    "redirected_from": "İmam",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "İmam",
+        "oldid": 36781109,
+        "permalink": "https://tr.wikipedia.org/wiki/%C4%B0mam?oldid=36781109"
+      }
+    ],
+    "record_id": "imam"
+  }
+}

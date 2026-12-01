@@ -1,0 +1,52 @@
+{
+  "id": "ekonomik-sosyoloji",
+  "type": "E5_Event",
+  "title": "Ekonomik sosyoloji",
+  "time_span": {
+    "begin": "2000",
+    "end": "2000"
+  },
+  "actors": [],
+  "place": "Çin",
+  "discipline": "sosyoloji",
+  "core_sentence": "Amerikan Sosyoloji Derneği'nin Ekonomik Sosyoloji bölümü Ocak 2001'de kalıcı bir Bölüm haline geldi.",
+  "detail_sentences": [
+    "Amerikan Sosyoloji Derneği'nin Ekonomik Sosyoloji bölümü Ocak 2001'de kalıcı bir Bölüm haline geldi.",
+    "2011 yılında kurulan Ekonomik Sosyoloji ve Politik Ekonomi (ES/PE), ekonomik sosyoloji ve ilgili konularla ilgilenen araştırmacıları bir araya getiren çevrimiçi bir bilimsel topluluktur.",
+    "Ekonomik sosyoloji veya ekonomi sosyolojisi; ekonomik olay, olgu ve ekonomik çıkarları, tek&shy;nolojiye dayalı sosyal ilişkiler ağı içinde ele alan bir bi&shy;lim dalıdır.",
+    "Modern Marksist düşünce, Kapitalizm'in toplumsal etkilerine ve onları üreten ekonomik ilişkiler sistemi içindeki ekonomik gelişmeye odaklanmıştır.",
+    "Sosyo-Ekonomiyi Geliştirme Derneği (SASE), üyeleri ekonomi ve ekonomik süreçlerin sosyal çalışmalarıyla ilgilenen uluslararası bir akademik dernektir.",
+    "Ekonomik faaliyetin tanım ve içeriği farklıdır.",
+    "İki bilim dalının ekonomik faaliyetlere ilişkin kısıt ve kriterleri farklıdır.",
+    "Konusu, sosyolojinin model, bakış açısı, değişken ve tercihlerinin; kıt mal ve hizmetlerin üretim, alışveriş, piyasa, bölüşüm ve tüketim faaliyetlerinin açıklamasında kullanılmasıdır.",
+    "Bilim dalının kurucuları Weber ve Durkheimdir.",
+    "Bu iki bilim dalının karar birimleri (aktörleri) farklıdır.",
+    "Her iki bilim dalında ekonominin toplum bütünü içindeki algılanışı farklıdır.",
+    "İki bilim dalında analiz amaçları farklıdır.",
+    "Web sitesine göre yaklaşık 800 üyesi var."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Ekonomik_sosyoloji?oldid=36722640",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Ekonomik sosyoloji](https://tr.wikipedia.org/wiki/Ekonomik_sosyoloji?oldid=36722640) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Ekonomik sosyoloji",
+    "oldid": 36722640,
+    "revision_timestamp": "2026-01-28T22:00:39Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Ekonomik_sosyoloji?oldid=36722640",
+    "redirected_from": "Ekonomik sosyoloji",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Ekonomik sosyoloji",
+        "oldid": 36722640,
+        "permalink": "https://tr.wikipedia.org/wiki/Ekonomik_sosyoloji?oldid=36722640"
+      }
+    ]
+  }
+}

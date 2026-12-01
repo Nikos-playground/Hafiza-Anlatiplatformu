@@ -1,0 +1,61 @@
+{
+  "id": "william-thomson",
+  "type": "E5_Event",
+  "title": "William Thomson",
+  "time_span": {
+    "begin": "1824",
+    "end": "1907"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "bilim",
+  "core_sentence": "Baron Kelvin (26 Haziran 1824, Belfast, İrlanda - 17 Aralık 1907, Netherhall, Largs, İskoçya), İskoçyalı mühendis ve fizikçidir.",
+  "detail_sentences": [
+    "Baron Kelvin (26 Haziran 1824, Belfast, İrlanda - 17 Aralık 1907, Netherhall, Largs, İskoçya), İskoçyalı mühendis ve fizikçidir.",
+    "William Thomson, daha on bir yaşındayken babasının matematik profesörü olduğu Glasgow Üniversitesi'nde öğrenime başladı; sonra Cambridge Üniversitesi'ne devam etti.",
+    "Fourier'den etkilenen Kelvin, 16 ve 17 yaşında iken yayımladığı ilk bilimsel makalelerinde, İngiliz bilim adamlarının genellikle karşı çıktığı Fourier'in görüşlerinin savunusunu üstlendi ve Fourier'in geliştirdiği bilimsel yöntemlerin yalnızca ısı akışına değil, başka enerji biçimlerine de uygulanabileceğini öne süren ilk bilim insanı oldu.",
+    "21 yaşında Glasgow Üniversitesi'nde fizik profesörü oldu ve aralıksız elli üç yıl bu görevi sürdürdü.",
+    "William Thomson, özellikle ısı ve elektrikle ilgili incelemeler yaptı.",
+    "Basınç altında buzun erime noktasındaki değişimleri belirledi ve 1852'de gazların genleşmesinin soğumaya yol açtığını ortaya koydu.",
+    "Joule ile görüştükten sonra, Kelvin ölçeği olarak adlandırılan ve günümüzde bütün bilimsel sıcaklık ölçümlerinin temelini oluşturan mutlak termodinamik sıcaklık ölçeği düşüncesini ortaya atmıştır.",
+    "Elektriksel Görüntüler Metodu'nu bularak, elekrostatiğin matematik teorisine katkıda bulundu.",
+    "1854'ten başlayarak denizaltı telgrafı ile ilgilendi.",
+    "George Gabriel Stokes ile birlikte, elektrik sinyal iletimine ilişkin matematiği geliştirdi.",
+    "Denizcilikte pek çok teknik probleme çözümlemeler getiren bir takım çalışmalarda da bulundu.",
+    "Elektrik standartlarını kurmada öncülük yapan Kelvin, Leiden şişesinden boşalan elektriğin titreşimsel niteliğini belirlemiş olması, Hertz'in elektromanyetik dalgalarını, dolayısıyla Marconi'nin radyoyu bulmasına yol açmıştır.",
+    "Ayrıca yerin, ayın ve güneşin kasılması üstünde çalışmalar yaptı.",
+    "1876'da diferansiyel denklemlerin mekanik çözümüne imkân veren ilk integral alma düzeneğini ortaya koydu.",
+    "Aynı zamanda benzetmeli hesap makinelerinin yaratıcısı olarak da kabul edilen Kelvin, 1866'da Lordluk payesi aldı.",
+    "1904'te Glasgow Üniversitesi rektörlüğüne getirildi.",
+    "Yaşamının son üç yılında, ışığın dalga teorisi üzerindeki ders notlarını gözden geçirerek yayımladı.",
+    "Ayrıca ısı transferi ile ilgili çalışmaları da olmuştur.",
+    "Bugün ısı transferi hesaplamalarında kullanılan çizgi kaynak metodunu geliştirmiştir.",
+    "Silindirik katı bir cisim ekseninden geçen sonsuz varsayılan bir çizgi boyunca sabit bir değerde ısı verilmesi durumunda silindir içerisinde radyal mesafe ve zamana bağlı olarak sıcaklık değişimini veren denklemi kullanılarak ısıl iletkenlik değerinin bulunabileceğini göstermiştir.",
+    "Helmholtz'la birlikte Kelvin, klasik fiziği geliştirerek çağdaş bir bilim dalına dönüştüren iki bilim insanından biri olarak kabul edilir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/William_Thomson?oldid=38098910",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:03:13Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - William Thomson](https://tr.wikipedia.org/wiki/William_Thomson?oldid=38098910) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "William Thomson",
+    "oldid": 38098910,
+    "revision_timestamp": "2026-10-01T08:09:10Z",
+    "permalink": "https://tr.wikipedia.org/wiki/William_Thomson?oldid=38098910",
+    "redirected_from": "William Thomson",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "William Thomson",
+        "oldid": 38098910,
+        "permalink": "https://tr.wikipedia.org/wiki/William_Thomson?oldid=38098910"
+      }
+    ],
+    "record_id": "william-thomson"
+  }
+}

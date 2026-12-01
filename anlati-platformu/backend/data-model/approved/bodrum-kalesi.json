@@ -1,0 +1,64 @@
+{
+  "id": "bodrum-kalesi",
+  "type": "E5_Event",
+  "title": "Bodrum Kalesi",
+  "time_span": {
+    "begin": "1402",
+    "end": "1960"
+  },
+  "actors": [],
+  "place": "Türkiye",
+  "discipline": "antropoloji",
+  "core_sentence": "Bodrum Kalesi, Türkiye'nin en önemli turizm merkezlerinden bir olan Muğla'nın Bodrum ilçesinde bulunan bir kaledir.",
+  "detail_sentences": [
+    "Bodrum Kalesi, Türkiye'nin en önemli turizm merkezlerinden bir olan Muğla'nın Bodrum ilçesinde bulunan bir kaledir.",
+    "Bodrum'un simgesi haline gelmiş kale, 1960 yılından beri Sualtı Arkeoloji Müzesi olarak da kullanılmaktadır.",
+    "Bodrum kalesi iki liman arasında kayalık bir alan üzerinde kurulmuştur.",
+    "Zaten bir kale inşa edilmiş olan Kos' a yakın olan Bodrum, kalenin inşa yeri olarak seçilmiştir.",
+    "Kale, 1523 yılında Rodos Kuşatması sonucunda Kos ve Rodos ile birlikte Osmanlı egemenliği altına girmiştir.",
+    "Kısa süre İtalyan hakimiyetine girmiş olmasına rağmen, İtalyan kuvvetleri 1921 yılında kaleden geri çekilmiştir.",
+    "Şapel 1406, İngiliz Kulesi 1413, ilk duvarlar ise 1437 yılında tamamlanmıştır.",
+    "Müze, 1995 yılında Avrupa'da Yılın Müzesi Yarışması'nda \"Özel Övgü\" ödülünü almıştır.",
+    "Kalenin yaptırılma nedeni, güçlenmekte olan Osmanlı Devleti tehdidine karşı Şövalyeler'in anakarada güvenli bir bölge ihtiyaçları olmuştur.",
+    "Bunun sonucunda kaleye bir minare eklenmiş ve kale içinde yer alan şapel \"Süleymaniye Camii\" ismi altında camiye dönüştürülmüştür.",
+    "400 yıl boyunca Osmanlı kontrolü altında bulunan kale, bu süre zarfında eski önemini yitirmiş ve zaman zaman askeri üs ve hapishane olarak kullanılmıştır.",
+    "Birinci Dünya Savaşı'nda bir Fransız savaş gemisinin açtığı ateş sonucunda kalenin minaresi yıkılmış ve bazı kuleleri zarar görmüştür.",
+    "Savaştan sonra yaklaşık 40 yıl boyunca boş kalan kale daha sonra Sualtı Arkeoloji Müzesi'ne dönüştürülmüştür.",
+    "Antik çağda önce ada olan bu alan sonraları kente bağlanarak yarımada durumuna gelmiştir.",
+    "Kalenin doğu duvarı dışında kalan bölümleri çift beden duvarları olarak takviye edilmiştir.",
+    "Armalar üzerinde haçlar, düz veya yatay bantlar, ejder ve aslan figürleri bulunmaktadır.",
+    "Kalenin yapıldığı bölgede Dorlar zamanından kalma savunma temelleri ile 11.",
+    "yüzyılda Osmanlı izni ile İngiltere'deki British Museum'a götürülmüştür.",
+    "İç kale içinde değişik ülke adları verilmiş kuleler bulunmaktadır.",
+    "En yüksek kule deniz seviyesinden 47,50 m yükseklikte olan Fransız Kulesi'dir.",
+    "Diğer kuleler İtalyan Kulesi, Alman Kulesi, Yılanlı Kule ve İngiliz Kulesidir.",
+    "yüzyıl sonunda kalenin hapishane olarak kullanıldığı dönemde bir hamam yapısı ile Osmanlı niteliği kazanmıştır.",
+    "Müze koleksiyonlarında bulunan eserler Türk hamamı, Amphora sergilemesi, Doğu Roma Gemisi, Cam Salonu, Cam Batığı, Uluburun batığı, Sikke ve Mücevherat Salonu, Karyalı Prenses Salonu, İngiliz Kulesi, İşkence ve Katliam Odaları ve Alman Kulesi'nde sergilenmektedir.",
+    "Ayrıca, 33.5 dönüm genişliğindeki bir arazi üzerine kurulmuş olan kalede açık mekanlarda da eser sergilenmektedir.",
+    "İç kalede Şapelin altı dahil olmak üzere 14 sarnıç vardır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Bodrum_Kalesi?oldid=36878736",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Bodrum Kalesi](https://tr.wikipedia.org/wiki/Bodrum_Kalesi?oldid=36878736) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Bodrum Kalesi",
+    "oldid": 36878736,
+    "revision_timestamp": "2026-03-07T23:48:28Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Bodrum_Kalesi?oldid=36878736",
+    "redirected_from": "Bodrum Kalesi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Bodrum Kalesi",
+        "oldid": 36878736,
+        "permalink": "https://tr.wikipedia.org/wiki/Bodrum_Kalesi?oldid=36878736"
+      }
+    ]
+  }
+}

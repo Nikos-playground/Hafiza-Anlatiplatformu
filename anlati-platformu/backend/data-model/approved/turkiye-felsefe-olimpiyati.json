@@ -1,0 +1,65 @@
+{
+  "id": "turkiye-felsefe-olimpiyati",
+  "type": "E5_Event",
+  "title": "Türkiye Felsefe Olimpiyatı",
+  "time_span": {
+    "begin": "1996",
+    "end": "1996"
+  },
+  "actors": [],
+  "place": "Türkiye",
+  "discipline": "felsefe",
+  "core_sentence": "Türkiye Felsefe Olimpiyatı, TFK tarafından organize edilen liseli öğrencilere özel bir ulusal felsefe yarışmasıdır.",
+  "detail_sentences": [
+    "Türkiye Felsefe Olimpiyatı, TFK tarafından organize edilen liseli öğrencilere özel bir ulusal felsefe yarışmasıdır.",
+    "Uluslararası Felsefe Olimpiyatı'nda Türkiye'yi temsil edecek öğrenciler Ulusal Felsefe Olimpiyatı'nda belirlenir.",
+    "Sorular Türkiye Felsefe Kurumu Derneği tarafından hazırlanır ve yarışma günü sabahı merkezlere fakslanır.",
+    "Ulusal Olimpiyatların değerlendirilmesi Türkiye Felsefe Kurumu Derneğinin Merkezinde ya da Başkanlığının uygun göreceği başka bir yerde yapılır.",
+    "1996'dan beri her yıl Mart ayının ilk pazar günü on bir farklı merkezde Türkiye çapındaki özel ve devlet liselerinden seçilmiş öğrencilerin katılımıyla gerçekleştirilmektedir.",
+    "Jüri Başkanı, Türkiye Felsefe Kurumu Çocuklar için Felsefe Birimi Başkanıdır.",
+    "Bu öğrencilerin Uluslararası Olimpiyatların dilleri olan Almanca, Fransızca ya da İngilizce dillerinden birini yeterince bilip bilmedikleri, Türkiye Felsefe Kurumu tarafından oluşturulan bir jüri tarafından yapılacak olan bir dil sınavıyla değerlendirilir.",
+    "ve 2.si olan öğrenciler, yabancı dilde bir deneme yazacak kadar dil bilmediği durumlarda, sırasıyla yeterince dil bilen öğrenciler Uluslararası Felsefe Olimpiyatlarında Türkiye'yi temsil etmeye hak kazanırlar.",
+    "Türkiye Felsefe Kurumu Derneği birinci, ikinci ve üçüncü olan öğrencileri madalyayla; ilk on dereceye girenleri Türkiye Felsefe Kurumu yayınlarından kitaplarla, tüm katılımcıları da Türkiye Felsefe Kurumunun teşekkür belgesiyle ödüllendirir.",
+    "Bir okulda adaylar çok ise, o okulun felsefe öğretmenleri bir ön eleme yaparlar.",
+    "Başvuru, öğrencinin yarışmaya katılmak istediği merkeze, felsefe öğretmeninin ve okul müdürünün onayıyla, faksla yapılabilir.",
+    "Felsefe tarihinin temel problemleri ve kavramları hakkında bilgi (30 puan).",
+    "Olimpiyatta yarışan öğrencilere, TFK tarafından her yıl belirlenen üç ayrı felsefi alıntıdan biri üzerine felsefi bir makale yazmak için dört saat süre verilir.",
+    "Yaratıcı düşünme ve araştırma ruhunu geliştirmek, düşünme uğraşısının kendi başına değerini göstermek.",
+    "Bilginin antropolojik temelleri üstünde düşünmeye teşvik ederek, bilimsel çalışmaların etik gereklerle bütünleşmesine yardımcı olmak.",
+    "Çağdaş dünyanın düşünsel ve etik problemleri üzerinde düşünme yeteneğini geliştirmeye ortam hazırlamak.",
+    "Her okul 1 aday gösterebilir (Olimpiyat merkezi olan okullar ile bir önceki sene ilk üç dereceye giren okullar 2 adayla katılabilirler).",
+    "Yarışmaya katılmak için, belirtilen tarihe kadar başvuruda bulunmuş olmak ve yanında bir kimlik bulundurmak yeterlidir.",
+    "Olimpiyat on iki ayrı merkezde —Ankara, Antalya, Bursa, Erzincan, Gaziantep, Fethiye, İstanbul, İzmir, Samsun, Mersin, Urfa ve Antakya'da— aynı anda başlar.",
+    "Yarışmacılardan, verilen alıntılardan biri üzerine felsefî bir deneme yazmaları istenir.",
+    "Okullarda insancıl düşüncenin ve eğitimin geliştirilmesine katkıda bulunmak.",
+    "Başvuruda okulun açık adresi, telefon ve faks numaraları yer almalıdır.",
+    "Yarışmada öğrencilere farklı filozoflardan seçilmiş üç alıntı verilir.",
+    "Yarışma bütün merkezlerde aynı gün ve saatte yapılır.",
+    "İleri sürülen tezleri destekleyen ya da çürüten kanıtlar ileri sürebilme (30 puan).",
+    "dereceyi alan öğrenciler, yeterli yabancı dil bildikleri takdirde, Uluslararası Olimpiyada katılmaya hak kazanırlar."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye_Felsefe_Olimpiyat%C4%B1?oldid=36175875",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Türkiye Felsefe Olimpiyatı](https://tr.wikipedia.org/wiki/T%C3%BCrkiye_Felsefe_Olimpiyat%C4%B1?oldid=36175875) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Türkiye Felsefe Olimpiyatı",
+    "oldid": 36175875,
+    "revision_timestamp": "2025-10-13T17:56:58Z",
+    "permalink": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye_Felsefe_Olimpiyat%C4%B1?oldid=36175875",
+    "redirected_from": "Türkiye Felsefe Olimpiyatı",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Türkiye Felsefe Olimpiyatı",
+        "oldid": 36175875,
+        "permalink": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye_Felsefe_Olimpiyat%C4%B1?oldid=36175875"
+      }
+    ]
+  }
+}

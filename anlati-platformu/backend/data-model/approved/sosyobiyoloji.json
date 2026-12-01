@@ -1,0 +1,73 @@
+{
+  "id": "sosyobiyoloji",
+  "type": "E5_Event",
+  "title": "Sosyobiyoloji",
+  "time_span": {
+    "begin": "1651",
+    "end": "1956"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "antropoloji",
+  "core_sentence": "Sosyobiyoloji, davranışların sahip olmuş olabileceği evrimsel avantajları göz önüne alarak türlerin sosyal davranışlarını açıklamaya çalışan bilimsel disiplinlerin neo-Darwinci bir sentezidir.",
+  "detail_sentences": [
+    "Sosyobiyoloji, davranışların sahip olmuş olabileceği evrimsel avantajları göz önüne alarak türlerin sosyal davranışlarını açıklamaya çalışan bilimsel disiplinlerin neo-Darwinci bir sentezidir.",
+    "Başka bir ifadeyle, sosyal davranışın biyoloji, daha spesifik olarak evrimsel biyoloji temelli olarak ele alındığı disiplinlerarası bir çalışmadır.",
+    "Sosyobiyolojinin konuları etoloji, antropoloji, evrim, zooloji, arkeoloji, popülasyon genetiği, davranışsal ekoloji, evrimsel psikoloji, felsefe gibi birçok disiplinin konuları arasındadır.",
+    "Özellikle insan davranışı konusu sosyobiyolojinin en tartışmalı konusudur.",
+    "Richard Lewontin ve Stephen Jay Gould öne çıkan sosyobiyoloji eleştirmenleri arasındadır ve bu eleştiriler, genlerin insan davranışını oluşturmada merkezi bir rol oynadığı kabulünün yeterli olmadığı üzerine kuruludur.",
+    "Buna cevap olarak antropolog John Tooby ve psikolog Leda Cosmides, sosyobiyolojinin bir dalı olarak evrimsel psikoloji kavramını önermişler ve böylece konuyu biyolojik çeşitlilik sorunlarından uzak durarak ele almışlardır.",
+    "Sosyobiyoloji şu iki ön kabule dayanır: Bazı davranışsal karakterler kalıtsaldır.",
+    "Davranışsal karakterler doğal seçilim ile gelişmiştir.",
+    "Bu sebeple, bu davranışlar muhtemelen türlerin doğal ortamlarında adaptasyona uğramıştır.",
+    "Dolayısıyla, davranışları doğal seçilim ile değişmiştir.",
+    "Yani, insan davranışlarının kökeni kalıtsaldır.",
+    "Bu, en çok tartışmaya neden olan kısımdır.",
+    "Tarih. , sosyobiyolojinin en önemli isimlerinden.",
+    "Biyoloji filozofu Daniel Dennett, Thomas Hobbes'ın 1651'deki Leviathan kitabına dayanarak ilk sosyobiyolog olduğunu iddia etti.",
+    "Hoobes, insan topluluğunda manevi değerleri sosyobiyolojik perspektifte inceledi.",
+    "Hayvan davranışları genetikçisi John Paul Scott, 1948'deki bir genetik ve sosyal davranışlar konferansında bilimsel bir alanın gelişimi ve hayvan davranışları araştırmalarında laboratuvar çalışmalarında kullandı.",
+    "John Paul Scott'un yoğun çabaları sonucu, ESA'nın \"Hayvan Davranışları ve Sosyobiyoloji Bölümü\" 1956'da kuruldu.",
+    "Wilson, 700 sayfalık kitabını bütünüyle hayvanların sosyal davranışlarına adamıştı.",
+    "İnsan davranışlarının evrimi hakkındaki görüşlerine, kitabın sonundaki 30 sayfalık kısa bir bölümde yer verdi.",
+    "Yine de bu bölüm, biyolojinin yeni sosyobiyoloji alanını çok tartışmalı hâle getirdi.",
+    "Eleştirilerden günün siyasi etkinliklerinden bahsedildi.",
+    "Marksist felsefe, ideolojik yöntemlerle insan kurumlarının mükemmelleştirilebileceği öncülüne dayanır.",
+    "Dolayısıyla Marksist görüşlü kişiler, Evrimleşmiş bir insan doğası fikrine kapalılardır.\" Richard Lewontin ve Stephen Jay Gould tarafından yapılan eleştiriler ve Sosyobiyolojik Çalışma Grubu, bu tarz.fikirlerle tarihteki kötü olayların ilişkisine parmak bastılar.",
+    "Eleştirilerin temel kaygısı, sosyobiyolojinin adaletsizlik ve eşitsizliğe neden olabileceği fikriydi.",
+    "Aslında, Wilson'un kitabından bölümünde siyasi bir içerik yoktu ve Wilson liberal görüşlü birisiydi.",
+    "Kitabının 25. baskısında tartışmalar hakkında kendi açıklamasını yaptı.",
+    "Bazı tartışmalardan kaçınmak için, fikirleri Wilson ile oldukça benzer olmasına rağmen, birtakım psikolog ve antropolog evrimsel psikoloji adında yeni bir alan kurdu.",
+    "Sosyobiyoloji ve evrimsel psikoloji, düşünce kalıplarının evrimsel kökeni düşüncesini paylaşıyorlar.",
+    "Bununla birlikte, sosyobiyoloji hayvan davranışları ve etoloji etrafında şekillenirken davranışsal psikoloji daha çok insan davranışlarını amaç edinir.",
+    "Human Nature After Darwin: A Philosophical Introduction.",
+    "Sociobiology (Stanford Encyclopedia for Philosophy) Harmon Holcomb & Jason Byron The Sociobiology of Sociopathy, Mealey, 1995 Speak, Darwinists!",
+    "Race and Creation - Richard Dawkins Genetic Similarity and Ethnic Nationalism Scientist at Work | Edward O.",
+    "Wilson | Taking a Cue From Ants on Evolution of Humans by Nicholas Wade"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Sosyobiyoloji?oldid=37692374",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:16:45Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Sosyobiyoloji](https://tr.wikipedia.org/wiki/Sosyobiyoloji?oldid=37692374) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Sosyobiyoloji",
+    "oldid": 37692374,
+    "revision_timestamp": "2026-08-05T14:10:30Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Sosyobiyoloji?oldid=37692374",
+    "redirected_from": "Sosyobiyoloji",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Sosyobiyoloji",
+        "oldid": 37692374,
+        "permalink": "https://tr.wikipedia.org/wiki/Sosyobiyoloji?oldid=37692374"
+      }
+    ],
+    "record_id": "sosyobiyoloji"
+  }
+}

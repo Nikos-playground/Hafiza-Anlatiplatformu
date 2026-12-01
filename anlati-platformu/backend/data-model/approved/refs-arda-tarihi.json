@@ -1,0 +1,50 @@
+{
+  "record_id": "arda-tarihi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "cuce-orta-dunya",
+      "title": "Cüce (Orta Dünya)",
+      "score": 0.99,
+      "reason": "Ortak kavram: orta"
+    },
+    {
+      "id": "orta-cag-felsefesi",
+      "title": "Orta Çağ felsefesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: orta"
+    },
+    {
+      "id": "orta-cag-islam-dunyasinda-bilim",
+      "title": "Orta Çağ İslam dünyasında bilim",
+      "score": 0.99,
+      "reason": "Ortak kavram: boyunca"
+    },
+    {
+      "id": "istanbul-tarihi",
+      "title": "İstanbul tarihi",
+      "score": 0.99,
+      "reason": "Ortak kavram: boyunca"
+    },
+    {
+      "id": "turkiye-tarihi",
+      "title": "Türkiye tarihi",
+      "score": 0.99,
+      "reason": "Ortak kavram: orta"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "hacims-seferleri-1095",
+      "title": "Haçlı Seferleri'nin ilanı",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "mekke",
+      "title": "Mekke",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

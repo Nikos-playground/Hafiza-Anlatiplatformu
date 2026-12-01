@@ -1,0 +1,50 @@
+{
+  "record_id": "makroekonomi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "keynesyen-ekonomi",
+      "title": "Keynesyen ekonomi",
+      "score": 0.99,
+      "reason": "Ortak kavram: adlı"
+    },
+    {
+      "id": "ekonomi-bilim-dali",
+      "title": "Ekonomi (bilim dalı)",
+      "score": 0.99,
+      "reason": "Ortak kavram: temel"
+    },
+    {
+      "id": "genel-denge-teorisi",
+      "title": "Genel denge teorisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: genel"
+    },
+    {
+      "id": "tip-sosyolojisi",
+      "title": "Tıp sosyolojisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: adlı"
+    },
+    {
+      "id": "ekonomi",
+      "title": "Ekonomi",
+      "score": 0.99,
+      "reason": "Ortak kavram: kavramı"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "tibbi-antropoloji",
+      "title": "Tıbbi antropoloji",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "john-stuart-mill",
+      "title": "John Stuart Mill",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

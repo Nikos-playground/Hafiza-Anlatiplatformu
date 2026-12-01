@@ -1,0 +1,53 @@
+{
+  "id": "roger-bacon",
+  "type": "E5_Event",
+  "title": "Roger Bacon",
+  "time_span": {
+    "begin": "1219",
+    "end": "1292"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "bilim",
+  "core_sentence": "Roger Bacon (1219/1220 - 1292), İngiliz bilim insanı, filozof ve Fransisken rahibidir.",
+  "detail_sentences": [
+    "Roger Bacon (1219/1220 - 1292), İngiliz bilim insanı, filozof ve Fransisken rahibidir.",
+    "İnsanın bilgisizliğinin nedenleri üzerinde duran Bacon, otoriteye dayanmanın, geleneğin etkisinin, önyargıların ve kişinin cehaletini saklayan sözde bilgeliğin, insanı hakikate ulaşmaktan alıkoyduğunu söylemiştir.",
+    "Özgür fikirleri yüzünden otorite ve din adamlarıyla sürekli tartışmalar yaşadığı için 14 yıl hapis yattı.",
+    "Hristiyan olmayanlardan (özellikle Araplardan) birçok şey öğrenilebileceğini söyledi.",
+    "Ona göre İbn-i Sina, Aristoteles'den sonraki en büyük filozoftu.",
+    "Empirik fikrinin ilk savunucusu olduğu kabul edilir.",
+    "Felsefenin görevinin insanı Tanrı'nın bilgisine götürmek ve O'nun hizmetine koşmak olduğunu dile getiren Bacon, matematiğe özel bir önem vermiş ve matematiği tüm bilimlerin anahtarı olarak kabul etmiştir.",
+    "Zamanının bilimiyle ahlakına yoğun eleştiriler yöneltmiş olan Bacon, tümevarım ve tümdengelimden meydana geldiğini söylediği bilimsel yöntem konusunda önemli katkılar yapmıştır.",
+    "Roger Bacon'un anlayışına göre gerçeğin önünde engeller bulunmaktadır.",
+    "Bu engellerin cehaletin nedenleri olduğunu savundu.",
+    "Opus Majus adlı eserinde bunu dile getirdi.",
+    "Bu engeller aşağıdaki şekilde sıralanabilir: Otoriteye bağlılık Skolastik gelenek Eğitim yetersizliği İnsanların cahilliklerini gizleme tutumları.",
+    "Bacon, aynı zamanda otoriteye bağlılık ve aşırı güvenin bilimsel bilgi için büyük tehlike olduğunu savunur."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Roger_Bacon?oldid=38216734",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:31:47Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Roger Bacon](https://tr.wikipedia.org/wiki/Roger_Bacon?oldid=38216734) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Roger Bacon",
+    "oldid": 38216734,
+    "revision_timestamp": "2026-10-09T20:46:11Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Roger_Bacon?oldid=38216734",
+    "redirected_from": "Roger Bacon",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Roger Bacon",
+        "oldid": 38216734,
+        "permalink": "https://tr.wikipedia.org/wiki/Roger_Bacon?oldid=38216734"
+      }
+    ],
+    "record_id": "roger-bacon"
+  }
+}

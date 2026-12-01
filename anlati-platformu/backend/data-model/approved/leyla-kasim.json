@@ -1,0 +1,54 @@
+{
+  "id": "leyla-kasim",
+  "type": "E5_Event",
+  "title": "Leyla Kasım",
+  "time_span": {
+    "begin": "1952",
+    "end": "1974"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "sosyoloji",
+  "core_sentence": "Leyla Kasım, Kürtçe:,لەیلا قاسم‎‎ - Leyla Qasim, 1952 yılında Hanekin' de doğdu.",
+  "detail_sentences": [
+    "Leyla Kasım, Kürtçe:,لەیلا قاسم‎‎ - Leyla Qasim, 1952 yılında Hanekin' de doğdu.",
+    "Kürt siyasi hareketinin sembollerinden biridir.",
+    "Kürt bir çiftçinin beş çocuğundan biriydi.",
+    "1971'de Bağdat'ta üniversitede sosyoloji eğitimi görmeye başladı.",
+    "Kısa zaman içinde Kürt öğrenci birliğinin aktif üyelerinden biri oldu.",
+    "Bağdat Üniversitesi'ndeki Kürt öğrenciler üzerinde belirgin bir etkisi vardı.",
+    "Leyla, toplumsal eşitlik, kadın hakları ve Kürt sorunu üzerinde yoğunlaşıyordu.",
+    "Leyla Kasım'ın KDP'ye üye olduğu dönemde, 11 Mart 1970'te Saddam Hüseyin ile Mustafa Barzani arasında özerklik anlaşması yapılmıştı.",
+    "Anlaşmasına göre Güney Kürdistan'ın 3 vilayeti olacaktı.",
+    "Erbil başkent olacak ve parlamento kurulacaktı.",
+    "Merkezi Irak Hükûmeti'nde 5 bakan ve başbakan vekili Kürtler'den atanacaktı.",
+    "Kürtçe, ikinci resmi dil kabul edilecekti.",
+    "Saddam Hüseyin'in kararıyla Leyla Kasım ve arkadaşları Cevad Hemevendi, Neriman Fuad Mesti, Hesen Heme Reşid ve Azad Süleyman Miran, 12 Mayıs 1974' te, sabah saat 07.00'de idam edildi.",
+    "Mezarı Necef şehrindeki Şiilerce kutsal sayılan Vadi's-Selam Mezarlığı'nda bulunmaktadır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Leyla_Kas%C4%B1m?oldid=37204614",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:11:23Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Leyla Kasım](https://tr.wikipedia.org/wiki/Leyla_Kas%C4%B1m?oldid=37204614) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Leyla Kasım",
+    "oldid": 37204614,
+    "revision_timestamp": "2026-05-23T07:25:04Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Leyla_Kas%C4%B1m?oldid=37204614",
+    "redirected_from": "Leyla Kasım",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Leyla Kasım",
+        "oldid": 37204614,
+        "permalink": "https://tr.wikipedia.org/wiki/Leyla_Kas%C4%B1m?oldid=37204614"
+      }
+    ],
+    "record_id": "leyla-kasim"
+  }
+}

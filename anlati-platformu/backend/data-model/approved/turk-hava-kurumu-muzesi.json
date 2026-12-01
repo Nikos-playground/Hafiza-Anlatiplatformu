@@ -1,0 +1,57 @@
+{
+  "id": "turk-hava-kurumu-muzesi",
+  "type": "E5_Event",
+  "title": "Türk Hava Kurumu Müzesi",
+  "time_span": {
+    "begin": "1920",
+    "end": "2002"
+  },
+  "actors": [],
+  "place": "Ankara",
+  "discipline": "tarih",
+  "core_sentence": "Ankara Türk Hava Kurumu Müzesi ya da kısaca THK Müzesi, Ankara'nın Altındağ ilçesinde bulunan müzedir.",
+  "detail_sentences": [
+    "Ankara Türk Hava Kurumu Müzesi ya da kısaca THK Müzesi, Ankara'nın Altındağ ilçesinde bulunan müzedir.",
+    "Ankara'da tarihi Paraşüt Kulesi'nin yanında havacılık tarihine, Türk Hava Kurumu'nun çalışmalarına ilişkin belge, fotoğraf ve maketlerin sergilendiği müze 19 Mayıs 2002'de ziyarete açılmıştır.",
+    "2, Ulus, Altındağ adresinde yer alır.",
+    "Müze, pazartesi hariç olmak üzere haftanın her günü açıktır.",
+    "Kış aylarında 9.00-18.00 ve yaz aylarında 10.00-19.00 saatleri arasında hizmet vermektedir.",
+    "Müzeyi yılda yaklaşık 15.000 kişi ziyaret etmektedir.",
+    "19 Mayıs 2002 tarihinde kurulan müze, açık ve kapalı alana sahiptir.",
+    "Tarihi paraşüt kulesi, orijinal ve kopya uçakların sergilendiği müzenin bahçesinde bulunmaktadır.",
+    "Müze binası, Türkiye'de ve dünyada sivil havacılık tarihine ilişkin çeşitli belgeler, fotoğraflar ve nesneler barındırmaktadır.",
+    "Türkiye'nin ilk uçak fabrikası olan Kayseri TOMTAŞ Fabrikası'nın (1920'lerde aktif üretimdeydi) görüntüleri, THK'nın (Türk Hava Kurumu) kullandığı çeşitli üniforma, madalya ve süslemeler, THK için basılmış pullar ve THK'nın diğer tesislerinin maketleri sergilenmektedir.",
+    "Ayrıca müze, Osmanlı figürleri Lagâri Hasan Çelebi ve Hezârfen Ahmed Çelebi tarafından uçmak için kullanılan, 17. yüzyıla ait araçların maketlerini içermektedir.",
+    "Ankara Paraşüt Kulesi, 1937'de Türk ve Rus mühendisler tarafından inşa edildi.",
+    "1 Mayıs-31 Ekim tarihleri arasında paraşüt atlayışlarına müsaittir.",
+    "Atlama güvertesi, yüksekliğe sahip üçüncü katta yer alır ve merdiven veya asansörle ulaşmak mümkündür.",
+    "Atlayıcının paraşütünü tutmak için iki vinç mevcuttur.",
+    "Müsait hava şartlarında, on altı yaşından büyük, ağırlığındaki sağlıklı insanların, eğitmenlerin rehberliğinde paraşütle atlamasına izin verilmektedir.",
+    "Kulenin bir benzeri de İzmir şehrinde yer almaktadır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/T%C3%BCrk_Hava_Kurumu_M%C3%BCzesi?oldid=38207658",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:10:35Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Türk Hava Kurumu Müzesi](https://tr.wikipedia.org/wiki/T%C3%BCrk_Hava_Kurumu_M%C3%BCzesi?oldid=38207658) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Türk Hava Kurumu Müzesi",
+    "oldid": 38207658,
+    "revision_timestamp": "2026-10-08T05:58:58Z",
+    "permalink": "https://tr.wikipedia.org/wiki/T%C3%BCrk_Hava_Kurumu_M%C3%BCzesi?oldid=38207658",
+    "redirected_from": "Türk Hava Kurumu Müzesi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Türk Hava Kurumu Müzesi",
+        "oldid": 38207658,
+        "permalink": "https://tr.wikipedia.org/wiki/T%C3%BCrk_Hava_Kurumu_M%C3%BCzesi?oldid=38207658"
+      }
+    ],
+    "record_id": "turk-hava-kurumu-muzesi"
+  }
+}

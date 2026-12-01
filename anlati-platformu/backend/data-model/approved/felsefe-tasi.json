@@ -1,0 +1,70 @@
+{
+  "id": "felsefe-tasi",
+  "type": "E5_Event",
+  "title": "Felsefe taşı",
+  "time_span": {
+    "begin": "2000",
+    "end": "2000"
+  },
+  "actors": [],
+  "place": "Çin",
+  "discipline": "felsefe",
+  "core_sentence": "Felsefe taşı, Simya ilmine göre dokunduğu her nesneyi altına dönüştüreceğine inanılan taştır. Kimya bilimine göre herhangi bir maddeyi altına dönüştürmek mümkün değildir.",
+  "detail_sentences": [
+    "Felsefe taşı, Simya ilmine göre dokunduğu her nesneyi altına dönüştüreceğine inanılan taştır. Kimya bilimine göre herhangi bir maddeyi altına dönüştürmek mümkün değildir.",
+    "Paracelsus bu unsurun aslında felsefe taşı olduğunu düşünüyordu.",
+    "Felsefe taşından yazılı olarak bahsedildiği bilinen en eski eser Panopolisli Zosimos'un Cheirokmeta adlı eseridir .",
+    "Prima materia aynı zamanda simyacıların felsefe taşının yaratılması için başlangıç maddesine verdikleri isimdir.",
+    "Bu taşı elde edebilmek için birçok formül ve deneme yapılmıştır.",
+    "Simya alanında yazanlar ise daha köklü bir geçmişe sahiptir. Elias Ashmole ve Gloria Mundi 'nin (1620) isimsiz yazarı, simya tarihinin taşın bilgisini doğrudan Tanrı'dan alan Adem'e kadar uzandığını iddia etmektedir.",
+    "yüzyıl bilim adamı ve filozofu Albertus Magnus'un felsefe taşını keşfettiği söylenmektedir.",
+    "Magnus yazılarında taşı keşfettiğini doğrulamaz, ancak \"transmutasyon\" yoluyla altının yaratılışına tanık olduğunu kaydetmiştir.",
+    "17'nci yüzyılda yayınlanan Mutus Liber adlı mistik bir metin, felsefe taşının yapımı için sembolik bir kullanım kılavuzu gibi görünmektedir.",
+    "Kitaba göre, Simyacı Nicolas Flamel taşı bulmuş ve 665 yaşındadır. Lord Voldemort bu taşın peşine düştüğünden ötürü eşi Perenelle Flamel ile ölümü seçer.",
+    "Bu çalışmalar altın elde etmekte başarısız olmuşlardır ama bu çalışmalar modern kimyanın temellerinin atılmasına vesile olmuştur.",
+    "Simyacıların iki büyük hedefinin anahtarı olarak görülmüştür: Maddeyi altına çevirmek ve ölümsüzlüğü bulmak.",
+    "Bu taşın her dokunduğu maddeyi altına çevirmesinin yanında bu taştan elde edilecek iksirin ölümsüzlüğü sağladığı düşünülür ama bu taş icat edilememiştir.",
+    "Bu bilginin İncil'deki patrikler aracılığıyla aktarıldığı ve onlara uzun ömür verdiği söylenir.",
+    "Taşın efsanesi İncil'deki Süleyman Tapınağı'nın tarihi ve Mezmurlar 118'de anlatılan reddedilmiş köşe taşıyla da karşılaştırılmıştır.",
+    "Taşın yaratılışını özetleyen teorik köklerin izini Yunan felsefesine kadar sürmek mümkündür.",
+    "Simyacılar daha sonra klasik elementleri, anima mundi kavramını ve Platon'un Timaeus'u gibi metinlerde sunulan Yaratılış hikâyelerini kendi yöntemleri için birer analoji olarak kullanmışlardır.",
+    "Platon'a göre dört element, kaosla ilişkilendirilen ortak bir kaynaktan ya da prima materia'dan (ilk madde) elde edilir.",
+    "On yedinci yüzyılda Thomas Vaughan şöyle yazar: \"Taşın ilk maddesi her şeyin ilk maddesiyle aynıdır.\"",
+    "Bizans İmparatorluğu ve İslam imparatorluklarında, erken Orta Çağ simyacıları Zosimos'un çalışmaları üzerine inşa etmişlerdir.",
+    "Bizanslı ve Müslüman simyacılar metal transmutasyonu kavramından etkilenmiş ve bu süreci gerçekleştirmeye çalışmışlardır.",
+    "Sekizinci yüzyılda yaşamış Müslüman simyager Cabir bin Hayyan her bir klasik elementi dört temel nitelik açısından analiz etmiştir.",
+    "Ateş hem sıcak hem de kuru, toprak soğuk ve kuru, su soğuk ve nemli, hava ise sıcak ve nemlidir.",
+    "Her metalin, ikisi içte ikisi dışta olmak üzere bu dört ilkenin bir bileşimi olduğu teorisini ortaya atmıştır.",
+    "Bu felsefi ilk maddenin önemi simya tarihi boyunca devam etmiştir.",
+    "Bu önermeden yola çıkarak, bir metalin diğerine dönüşümünün, temel niteliklerinin yeniden düzenlenmesiyle gerçekleştirilebileceği sonucuna varmıştır.",
+    "Bu değişime, Yunancada xerion ve Arapçada el-iksir (iksir kelimesi buradan türetilmiştir) olarak adlandırılan bir madde aracılık edecekti.",
+    "yüzyılda Müslüman dünyasındaki kimyacılar arasında maddelerin dönüşümünün mümkün olup olmadığı konusunda bir tartışma yaşanmıştır.",
+    "Önde gelen itirazlardan biri, maddelerin transmutasyonu teorisine itibar etmeyen Fars bilgin İbn Sina'ya aitti: \"Kimya zanaatından olanlar iyi bilirler ki, maddelerin farklı türlerinde hiçbir değişiklik yapılamaz, ancak böyle bir değişiklik görüntüsü yaratabilirler.\"",
+    "yüzyıl İsviçreli simyacı Paracelsus, diğer tüm elementlerin (toprak, ateş, su, hava) basitçe türev formları olduğunu düşündüğü keşfedilmemiş bir unsur olduğunu düşündüğü alkahest'in varlığına inanmaktaydı.",
+    "\"Sözsüz kitap\" olarak adlandırılan bu kitap, 15 illüstrasyondan oluşan bir derlemeydi."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Felsefe_ta%C5%9F%C4%B1?oldid=38627757",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Felsefe taşı](https://tr.wikipedia.org/wiki/Felsefe_ta%C5%9F%C4%B1?oldid=38627757) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Felsefe taşı",
+    "oldid": 38627757,
+    "revision_timestamp": "2026-11-19T05:49:34Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Felsefe_ta%C5%9F%C4%B1?oldid=38627757",
+    "redirected_from": "Felsefe taşı",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Felsefe taşı",
+        "oldid": 38627757,
+        "permalink": "https://tr.wikipedia.org/wiki/Felsefe_ta%C5%9F%C4%B1?oldid=38627757"
+      }
+    ]
+  }
+}

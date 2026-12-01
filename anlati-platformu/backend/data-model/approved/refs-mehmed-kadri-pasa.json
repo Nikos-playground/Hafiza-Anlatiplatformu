@@ -1,0 +1,37 @@
+{
+  "record_id": "mehmed-kadri-pasa",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "abdurrahman-seref",
+      "title": "Abdurrahman Şeref",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "mesrutiyet-1876",
+      "title": "I. Meşrutiyet",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ortakoy-camii-silivri",
+      "title": "Ortaköy Camii (Silivri)",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "sabit-noyan",
+      "title": "Sabit Noyan",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "suleyman-husnu-pasa",
+      "title": "Süleyman Hüsnü Paşa",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

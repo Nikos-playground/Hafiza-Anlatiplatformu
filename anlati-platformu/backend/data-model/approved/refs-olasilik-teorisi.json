@@ -1,0 +1,50 @@
+{
+  "record_id": "olasilik-teorisi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "matematiksel-mantik",
+      "title": "Matematiksel mantık",
+      "score": 0.99,
+      "reason": "Ortak kavram: temel"
+    },
+    {
+      "id": "analiz-matematik",
+      "title": "Analiz (matematik)",
+      "score": 0.99,
+      "reason": "Ortak kavram: temel"
+    },
+    {
+      "id": "programlama-dili-teorisi",
+      "title": "Programlama dili teorisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: ilgilenen"
+    },
+    {
+      "id": "sozde-arkeoloji",
+      "title": "Sözde arkeoloji",
+      "score": 0.99,
+      "reason": "Ortak kavram: birçok"
+    },
+    {
+      "id": "oyun-teorisi",
+      "title": "Oyun teorisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: temel"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "askeri-sosyoloji",
+      "title": "Askerî sosyoloji",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "tarih",
+      "title": "Tarih",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "record_id": "beyteci-edebiyati",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "cocuk-edebiyati",
+      "title": "Çocuk edebiyatı",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "karakter-sanat",
+      "title": "Karakter (sanat)",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "korku-kurgu",
+      "title": "Korku kurgu",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "natty-bumppo",
+      "title": "Natty Bumppo",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

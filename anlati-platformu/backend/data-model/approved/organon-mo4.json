@@ -1,0 +1,94 @@
+{
+  "id": "organon-mo4",
+  "type": "E5_Event",
+  "title": "Organon: Aristoteles'in altı kitaplık mantık dizisi",
+  "time_span": {
+    "begin": "MÖ 4. yüzyıl",
+    "end": "MÖ 4. yüzyıl"
+  },
+  "actors": [
+    "Aristoteles",
+    "Peripatetikler"
+  ],
+  "place": "Antik Yunan",
+  "discipline": "mantik",
+  "core_sentence": "Aristoteles'in altı metinden oluşan mantık dizisi Organon, adını daha sonraki Peripatetiklerden aldı ve akıl yürütmeyi ayrı bir inceleme alanı olarak kurdu.",
+  "detail_sentences": [
+    "Organon (Yunanca: Ὄργανον, anlamı: alet, araç, organ) Aristoteles'in 6 ciltlik klasik mantık üzerine olan kitap serisi.",
+    "Organon ismi daha sonraları Aristo'nun izleyicileri olan Peripatetikler tarafından verilmiştir.",
+    "Ne eserlerin sırası Aristo tarafından belirlenmiştir, ne de Aristo eserlerinin tümüne Organon adını vermiştir.",
+    "Aristo'nun Metafizik adlı ünlü eseri ile Organonu oluşturan metinlerin kimi bölümleri kesişse de onun bir parçası sayılmaz.",
+    "Kategoriler: (Latince: Categoriae) Mantıksal bir metin olmaktan çok metafizikseldir.",
+    "15 ana başlıktan oluşan metin bugün var olan kavramların hiyerarşik bir kategorilemesini yapar.",
+    "Önermeler: (Latince:De Interpretatione, Yunanca Perihermenias) Aristo burada 14 başlıkta önermeleri açıklamaya çalışır.",
+    "Önermelerin doğru veya yanlış sonucu veren ifade biçimleri olduğunu ve önermelerin hiçbir sonuç vermeyen (istekler gibi) ifade biçimlerinden nasıl ayrılacağını açıklar.",
+    "Necati Öner'e göre Klâsik mantığın asıl gayesi kıyası incelemektir",
+    "Farabi'ye göre bu eserde ele alınan Burhan (kanıtlama) mantık felsefesindeki en üst ve önemli yeri oluşturur.",
+    "Topikler: (Latince: Topica) Bu eser diyalektik akıl yürütme ile ilgilidir.",
+    "Buradaki akıl yürütmeler genel kabul görmüş fikirlerden yol çıkarak yapılan akıl yürütmelerdir.",
+    "Sofistik Deliller: (Latince: De Sophisticis Elenchis) Mantıksal safsataları içerir ve Aristo'nun diğer bir eseri olan Retorik'e bir geçiş yapma olanağı sağlar.",
+    "İkinci Analitiklerde işlenen kanıtlama Sofistik Deliller ve Retorik için bir uygulama alanı tespit eder.",
+    "Aristoteles (Grekçe: Ἀριστοτέλης, Aristotélēs, y. MÖ 384 – y. MÖ 322) veya kısaca Aristo, Antik Yunanistan'da klasik dönem aralığında yaşamını sürdürmüş olan Yunan filozof, polimat ve bilgedir.",
+    "Platon ile birlikte düşünce tarihinin en önemli filozoflarından olan Aristoteles, mantık, fizik, biyoloji, zooloji, astronomi, metafizik, etik, estetik, ruh, psikoloji, dilbilim, ekonomi, siyaset ve retorik gibi pek çok disiplinde çoğu o disiplinin kurucusu olan eserler vermiş, eserleri 16.",
+    "Günümüzde kullanılan pek çok bilimsel terim ve araştırma metodu kendine dayanan Aristoteles, tarih boyunca özgün felsefi düşüncelerin ve tartışmaların, bilimsel görüşlerin ve araştırmaların kaynağı olmuş ve olmaya da devam etmektedir.",
+    "Kuzey Yunanistan'daki antik Stagira şehrinde doğmuş, Makedon kralı II.",
+    "Filip'in doktoru olan babası Nicomachus, Aristoteles çocukken ölmüş ve Makedonya sarayında hocalar tarafından büyütülmüştür.",
+    "17-18 yaşlarında Atina‘daki Platon'un Akademi'sine katılmış ve yirmi yıl kadar orada kalmıştır (c. MÖ 347).",
+    "Daha sonra Atina'ya dönüp Lyceum'da Platon'unki gibi bir okul kuran Aristoteles, burada pek çok takipçi edinmiştir ve bugün kendine atfedilen düşüncelerin çoğunu bu dönemde ürettiği düşünülmektedir.",
+    "Aristoteles ismiyle günümüze kalan eserlerin nasıl üretildiği veya toplandığı tam olarak bilinmese de, günümüze kalan metinlerin basılmak için hazırlanmış yazılardan çok, ders anlatımı için oluşturulmuş taslaklar ya da ders notları olduğu düşünülmektedir.",
+    "Buna rağmen bu metinler Geç Antik Çağ, Orta Çağ ve Rönesans boyunca bilim pratiğini belirlemiş, örneğin astronomi hakkındaki iddiaları Kopernik'in fizik hakkındaki düşünceleri Galileo ve Newton'un çalışmalarıyla aşılabilmiş, klasik mekanik, modern kimya ve biyoloji sistematik bilimler haline gelene kadar doğa ve hayvanlar hakkındaki görüşleri etkisini baskın biçimde sürdürmeye devam etmiştir.",
+    "Mantıkla ilgili ilk biçimsel incelemeleri sunan Aristoteles, Frege'ye kadar mantıkla ilgili çalışmaların temelini oluşturmuştur.",
+    "Ancak asıl etkisini erken Hristiyanlığın neo-Platonizmi'nde, Orta Çağ'ın Hristiyanlık teolojisinde, İslam felsefesinde ve skolastik düşüncede gösteren Aristoteles, İslam düşünürleri tarafından \"muallim-i evvel\" yani \"ilk öğretmen\" olarak anılmış, Thomas Aquinas biricik örneğini teşkil ettiğini düşündüğü için ona sadece \"filozof\" demiş, Heidegger felsefede kavramın ancak Aristoteles ile kendini bulduğunu iddia etmiştir.",
+    "Felsefe tarihi boyunca neredeyse hiç gündemden düşmeyen Aristoteles, günümüzde özellikle metafizik ve etik alanlarında güncel tartışmalara katkıda bulunmaya devam etmektedir.",
+    "Peripatetik Ekol ya da Peripatetik Okul (Yunanca: Περιπατητική Σχολή), Antik Yunanda kurulmuş felsefe ekolüdür.",
+    "Yunanca, 'yürüyen, gezgin' anlamındaki peripatetikos (περιπατητικός) kelimesinden türetilmiştir.",
+    "Antik Yunan'da Aristoteles'in yorumcularına, İslam-Doğu Felsefesi içerisinde ağırlıklı olarak Aristoteles felsefesi üzerinde yoğunlaşanlara, Orta Çağ Avrupasında 13.",
+    "yüzyıl sonrası oluşan Aristoteles etkisiyle felsefe yapanlara da \"peripatetik\" denilir.",
+    "Aristo sonrasında gelişen felsefi kavramların ortaya çıkardığı bir anlayış ile bu sınıflandırmalar yapılmıştır.",
+    "Bu kategoriler öz, nicelik, nitelik, izafet, mekan, zaman, durum, aidiyet, eylem ve infial dır.",
+    "Birinci Analitikler: (Latince: Analytica Priora) Aristo'nun kıyas yöntemi bu eserde açıklanır.",
+    "İki gözlem ya da bilgiden nasıl bir tümevarımsal sonuç çıkarılabileceği açıklanır ve geçerli kıyas biçimlerinin neler olduğu açıklanır.",
+    "İkinci Analitikler (Latince: Analytica Posteriora) Aristo, birinci analitiklerde temellendirmenin salt formel yanını, yani kıyası incelerken, önermelerin gerçeklik konusundaki bilgisel değerleri ile ilgilenmez.",
+    "Olumlu, olumsuz, genel ve özel önermeler arasındaki ilişkileri açıklar.",
+    "Bu metin Aristo'nun dil felsefesine en önemli katkılarından biridir.",
+    "İkinci Analitikler bilginin temel öğelerine değinerek bu yanlara da girer.",
+    "Tanımlama, bilimsel bilgi ve kanıtlama gibi konularla bu eserinde uğraşır.",
+    "Geçerli argümanlar oluşturma, mutlak olandan çok olası sonuç çıkarmalar gibi konularla ilgilenir.",
+    "Bu 5 topik şunlardır: horos(tanım), genos(cins), diaphora(fark), idion(özellik), sumbebekos.",
+    "Bunları Kategorilerde işlenen 10 kategori ile karıştırmamak gerekir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Organon?oldid=35656940",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-23T00:35:00Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Organon](https://tr.wikipedia.org/wiki/Organon?oldid=35656940), [Vikipedi - Aristoteles](https://tr.wikipedia.org/wiki/Aristoteles?oldid=37999346) ve [Vikipedi - Peripatetik ekol](https://tr.wikipedia.org/wiki/Peripatetik_ekol?oldid=37889216) sayfalarından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Organon",
+    "oldid": 35656940,
+    "revision_timestamp": "2025-07-10T18:06:18Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Organon?oldid=35656940",
+    "redirected_from": "Organon",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Organon",
+        "oldid": 35656940,
+        "permalink": "https://tr.wikipedia.org/wiki/Organon?oldid=35656940"
+      },
+      {
+        "article": "Aristoteles",
+        "oldid": 37999346,
+        "permalink": "https://tr.wikipedia.org/wiki/Aristoteles?oldid=37999346"
+      },
+      {
+        "article": "Peripatetik ekol",
+        "oldid": 37889216,
+        "permalink": "https://tr.wikipedia.org/wiki/Peripatetik_ekol?oldid=37889216"
+      }
+    ]
+  }
+}

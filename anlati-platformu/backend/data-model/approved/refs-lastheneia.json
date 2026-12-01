@@ -1,0 +1,50 @@
+{
+  "record_id": "lastheneia",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "ntv-radyo",
+      "title": "NTV Radyo",
+      "score": 0.87,
+      "reason": "Ortak kavram: veriyor"
+    },
+    {
+      "id": "huseyin",
+      "title": "Hüseyin",
+      "score": 0.84,
+      "reason": "Ortak kavram: diye"
+    },
+    {
+      "id": "kadin-haklari",
+      "title": "Kadın hakları",
+      "score": 0.83,
+      "reason": "Ortak kavram: kadın"
+    },
+    {
+      "id": "speusippos",
+      "title": "Speusippos",
+      "score": 0.83,
+      "reason": "Ortak kavram: platon"
+    },
+    {
+      "id": "endulus-711",
+      "title": "Endülüs'ün fethi",
+      "score": 0.77,
+      "reason": "Ortak kavram: yarımadası"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "arhelaos-filozof",
+      "title": "Arhelaos (filozof)",
+      "score": 0.76,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "deksippos-filozof",
+      "title": "Deksippos (filozof)",
+      "score": 0.76,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

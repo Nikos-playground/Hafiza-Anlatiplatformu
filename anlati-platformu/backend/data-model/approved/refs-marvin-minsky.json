@@ -1,0 +1,50 @@
+{
+  "record_id": "marvin-minsky",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "james-dewey-watson",
+      "title": "James Dewey Watson",
+      "score": 0.99,
+      "reason": "Ortak kavram: the"
+    },
+    {
+      "id": "ernst-zermelo",
+      "title": "Ernst Zermelo",
+      "score": 0.99,
+      "reason": "Ortak kavram: and"
+    },
+    {
+      "id": "john-cornforth",
+      "title": "John Cornforth",
+      "score": 0.99,
+      "reason": "Ortak kavram: the"
+    },
+    {
+      "id": "bilim-yapayzekaderin-1956",
+      "title": "Yapay Zekâ: Dartmouth Konferansı",
+      "score": 0.99,
+      "reason": "Ortak kavram: minsky"
+    },
+    {
+      "id": "massachusetts-teknoloji-enstitusu",
+      "title": "Massachusetts Teknoloji Enstitüsü",
+      "score": 0.86,
+      "reason": "Ortak kavram: massachusetts"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "emmanuelle-charpentier",
+      "title": "Emmanuelle Charpentier",
+      "score": 0.79,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bilim-bilgisayar-1945",
+      "title": "Bilgisayar: ENIAC",
+      "score": 0.79,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "record_id": "bicimbilim",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "atmosfer-kimyasi",
+      "title": "Atmosfer kimyası",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bates-yontemi",
+      "title": "Bates yöntemi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bilimde-romantizm",
+      "title": "Bilimde Romantizm",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bilimsel-yontem",
+      "title": "Bilimsel yöntem",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "biyoenerji-parapsikoloji",
+      "title": "Biyoenerji (parapsikoloji)",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ernest-rutherford",
+      "title": "Ernest Rutherford",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "evrimsel-biyoloji",
+      "title": "Evrimsel biyoloji",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

@@ -1,0 +1,50 @@
+{
+  "record_id": "bati-berlin",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "soguk-1947",
+      "title": "Soğuk Savaş",
+      "score": 0.99,
+      "reason": "Ortak kavram: siyasi"
+    },
+    {
+      "id": "berlin-1961",
+      "title": "Berlin Duvarı",
+      "score": 0.99,
+      "reason": "Ortak kavram: doğu"
+    },
+    {
+      "id": "hammurabi",
+      "title": "Hammurabi",
+      "score": 0.99,
+      "reason": "Ortak kavram: ocak"
+    },
+    {
+      "id": "herakleia-pontiki",
+      "title": "Herakleia Pontiki",
+      "score": 0.99,
+      "reason": "Ortak kavram: doğu"
+    },
+    {
+      "id": "protest-1968",
+      "title": "1968 protestoları",
+      "score": 0.99,
+      "reason": "Ortak kavram: yüzünden"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "berlin",
+      "title": "Berlin",
+      "score": 0.98,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "berlin-duvari-nin-yikilisi",
+      "title": "Berlin Duvarı'nın Yıkılışı",
+      "score": 0.98,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

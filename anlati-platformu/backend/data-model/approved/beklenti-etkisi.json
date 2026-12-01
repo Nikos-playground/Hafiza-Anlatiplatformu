@@ -1,0 +1,62 @@
+{
+  "id": "beklenti-etkisi",
+  "type": "E5_Event",
+  "title": "Beklenti etkisi",
+  "time_span": {
+    "begin": "1911",
+    "end": "2007"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "sosyoloji",
+  "core_sentence": "Beklenti etkisi, edebiyat ve psikolojide bir olgudur.",
+  "detail_sentences": [
+    "Beklenti etkisi, edebiyat ve psikolojide bir olgudur.",
+    "Beklenti etkisi bilimde, mitolojide ve sanatta değişik boyutlarıyla işlenmiştir.",
+    "Sosyal psikolojide başlangıçta gerçekliği olmayan bir durum hakkındaki beklentilerin gerçekleşmesine yol açma süreciyle beklenen davranışın sergilenmesi sonucu, olmayan bu halin gerçeğe dönüşmesi biçiminde \"self fulfilling prophecy\" teorisi olarak tanımlanır.",
+    "Yani kişi kendi kehanetini kendi yerine getirir.",
+    "Bu teori 1911 yılında iki Alman araştırmacının bir at üzerindeki deneyleriyle bilimsel platforma oturtulmuştur.",
+    "İnsandaki bilinçaltının beklenti etkisini açıklamaktaki rolü büyüktür.",
+    "Self fulfilling prophecy 'de Illusion of Transparency yani şeffaflık yanılsaması olarak da söylenen tabire göre kronik anksiyete yaşayan insanların, diğerlerinin düşüncelerini ne ölçüde fark ettiklerini abartması daha olasıdır.",
+    "Örneğin insanların sizin heyecanınızı fark ettiğini düşünüyorsunuz ve bunu düşündüğünüz için anksiyeteniz, heyecanınız artıyor ve özgüveniniz daha da azalıyor.",
+    "Rosenthal ve Jacobson (1968 aktaran: REYNOLDS, 2007, 476) yüzlerce denemeden sonra öğretmen beklentilerinin öğrenci performansı üzerinde önemli etkileri olduğunu buldular.",
+    "Yansız atama ile oluşturulan gruplara rağmen öğretmenleri yüksek beklenti içinde olan gruptaki öğrenciler daha başarılı olmuşlardır.",
+    "Çeşitli araştırmalarda pygmalion etkisinin etki büyüklüğü hesaplanmış ve d=.81, d=1.13 gibi Cohen'e göre (1988; aktaran: REYNOLDS, 2007, 476) büyük etki büyüklükleri elde edilmiştir.",
+    "Sosyolog Prof. Robert Merton, beklenti etkisini; \"Bir durumun yanlış tanımlanması, yanlışı doğru hale getiren yeni bir davranışa yol açar\" saptamasıyla değerlendirmiştir.",
+    "Harvard Üniversitesi profesörlerinden Robert Rosenthal, 1971 yılında, bu konuda önce farelerle, sonra da bir okulda 18 öğretmen ve 650 çocuğu kapsayan araştırmalar yapmıştır.",
+    "Pygmalion etkisi Plasebo etkisi Akıllı Hans etkisi Hawthorne etkisi Mitolojide beklenti etkisi.",
+    "Mitolojik Yunan kralı Oidipus'un en büyük korkusu kehanette olduğu gibi babasını öldürmek ve annesiyle evlenmektir.",
+    "Bir heykeltıraş olan Kıbrıs prensi Pygmalion, ideal kadını temsil eden fildişinden bir heykel yapar ve Galatea adını verir.",
+    "Galatea o kadar güzeldir ki, Pygmalion ona aşık olur, tanrıça Venüs'e ona hayat vermesi için yalvarır.",
+    "Venüs onun isteğini kabul ederek Galatea'yı canlandırır; Pygmalion ile insan olan heykeli mutlu bir aşk yaşarlar.",
+    "Roma mitolojisinde Romulus ve Remus beklenti etkisini örnekleyen bir anlatım içerir.",
+    "Bernard Shaw'un 1916 yılında yazdığı ve sonradan müzikalleştirilen My Fair Lady\" adlı oyunu bu olguya bir örnektir.",
+    "Azınlık Raporu Star Wars Episode III filmi ve Matrix filmlerinde beklenti etkisi örnekleri görülmektedir.",
+    "REYNOLDS, D. (2007) Restraining Golem and Harnessing Pygmalion in the Classroom: A Laboratory Study of Managerial Expectations and Task Design, Academy of Management Learning & Education, 2007, Vol."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında. Artık cümleler denetimde kaldırıldı.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Beklenti_etkisi?oldid=36171017",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:13:03Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Beklenti etkisi](https://tr.wikipedia.org/wiki/Beklenti_etkisi?oldid=36171017) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Beklenti etkisi",
+    "oldid": 36171017,
+    "revision_timestamp": "2025-10-12T20:58:32Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Beklenti_etkisi?oldid=36171017",
+    "redirected_from": "Beklenti etkisi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Beklenti etkisi",
+        "oldid": 36171017,
+        "permalink": "https://tr.wikipedia.org/wiki/Beklenti_etkisi?oldid=36171017"
+      }
+    ],
+    "record_id": "beklenti-etkisi"
+  }
+}

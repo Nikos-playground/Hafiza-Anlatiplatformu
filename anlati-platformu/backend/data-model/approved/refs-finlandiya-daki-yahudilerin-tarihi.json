@@ -1,0 +1,37 @@
+{
+  "record_id": "finlandiya-daki-yahudilerin-tarihi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "aztekler",
+      "title": "Aztekler",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "belarus-tarihi",
+      "title": "Belarus tarihi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "belcika-daki-yahudilerin-tarihi",
+      "title": "Belçika'daki Yahudilerin tarihi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "buyuk-patlama",
+      "title": "Büyük Patlama",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "resuliler",
+      "title": "Resûlîler",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

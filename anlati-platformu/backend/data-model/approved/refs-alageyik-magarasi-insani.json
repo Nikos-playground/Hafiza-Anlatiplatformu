@@ -1,0 +1,49 @@
+{
+  "record_id": "alageyik-magarasi-insani",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "adli-antropoloji",
+      "title": "Adli antropoloji",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "antropoloji",
+      "title": "Antropoloji",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "arkeoloji-felsefesi",
+      "title": "Arkeoloji felsefesi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bagui-okulu",
+      "title": "Bagui Okulu",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "birlesmis-milletler-anit-mezarligi",
+      "title": "Birleşmiş Milletler Anıt Mezarlığı",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "cin-ay-kesif-programi",
+      "title": "Çin Ay Keşif Programı",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "dijital-antropoloji",
+      "title": "Dijital antropoloji",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

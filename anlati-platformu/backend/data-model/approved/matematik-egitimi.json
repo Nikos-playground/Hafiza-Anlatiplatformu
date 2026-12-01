@@ -1,0 +1,69 @@
+{
+  "id": "matematik-egitimi",
+  "type": "E5_Event",
+  "title": "Matematik eğitimi",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "sosyoloji",
+  "core_sentence": "Matematik, bilimde olduğu kadar günlük hayatımızda karşılaştığımız sorunların çözümünde kullandığımız önemli bir araçtır.",
+  "detail_sentences": [
+    "Matematik, bilimde olduğu kadar günlük hayatımızda karşılaştığımız sorunların çözümünde kullandığımız önemli bir araçtır.",
+    "Bundan dolayı matematikle ilgili davranışlar ilköğretimden yükseköğretim programına kadar her alanda yer alır.",
+    "İlköğretimde ortaöğretime hazırlık olarak, ortaöğretimde yükseköğretime hazırlık olarak matematik öğretimi yapılır.",
+    "Matematik öğretiminin temel amacı; kişiye günlük hayatın gerektirdiği matematik bilgi ve becerileri kazandırmak, problem çözmeyi öğretmektir.",
+    "Matematik insan tarafından yaratılan zihinsel bir sistemdir.",
+    "Görece, zor öğrenilmesinin sebebi budur.",
+    "Öğretim sırasında somut araçlar kullanılarak kolaylaştırılabilir.",
+    "Matematiğin yapısında tanımlı veya tanımsız elemanlar ve önermeler vardır.",
+    "Örneğin üçgen tanımlı bir eleman, nokta ise tanımsız bir elemandır.",
+    "Tanımsız elemanlar öğretilirken tanımlanmaya çalışınılmaz, ne işe yaradıkları açıklanabilir.",
+    "Önermelerin ise ifade ettiği hükümler doğru ya da yanlış olabilir.",
+    "Matematik doğru hükümler veren önermelerle uğraşır.",
+    "Matematiğin soyutluluğu, elemanları, önermeleri öğretimin başından beri sezdirilerek matematik davranışları geliştirilebilir.",
+    "Doğal sayılar Tam sayılar Rasyonel sayılar Problemler Düzlem geometri Oran orantı Cebir Dönüşüm geometrisi Üslü sayılar Kareköklü ifadeler Eşitsizlikler İstatistik Temel kavramlar.",
+    "Her sayı bir rakam olmayabilir; fakat her rakam bir sayıdır.",
+    "Hem rasyonel hem de irrasyonel olan bir sayı yoktur.",
+    "Çarpımları sabit olan iki doğal sayı; birbirine en uzak seçildiğinde toplamları en büyük değerini alır, birbirine en yakın seçildiğinde toplamları en küçük değerini alır.",
+    "Toplamları sabit olan iki doğal sayı birbirine en uzak seçildiğinde çarpımları en küçük değerini alırken birbirine en yakın seçildiğinde çarpımları en büyük değerini alır.",
+    "İki tek sayının toplamı ve farkı çift sayı, çarpımı tek sayıdır.",
+    "İki çift sayının toplamı farkı ve çarpımı çift sayıdır.",
+    "Tek sayı ile çift sayının toplamı ve farkı tek sayı, çarpımı çift sayıdır.",
+    "Çift sayıların tüm pozitif tam kuvvetleri yine bir çift sayıdır.",
+    "Tek sayıların tüm pozitif tam kuvvetleri yine bir tek sayıdır.",
+    "Pozitif sayıların bütün kuvvetleri pozitiftir.",
+    "Negatif sayılarda çift kuvvetler pozitif, tek kuvvetler negatiftir.",
+    "Aynı işaretli iki sayının çarpım veya bölümleri pozitiftir.",
+    "Zıt işaretli iki sayının çarpım veya bölümü negatiftir.",
+    "Negatif sayının negatif sayıya bölümü pozitiftir İki ardışık sayı, aralarında asaldır.",
+    "Bir'in sonsuz kuvveti sonsuz değildir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Matematik_e%C4%9Fitimi?oldid=36433979",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:41:25Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Matematik eğitimi](https://tr.wikipedia.org/wiki/Matematik_e%C4%9Fitimi?oldid=36433979) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Matematik eğitimi",
+    "oldid": 36433979,
+    "revision_timestamp": "2025-11-23T01:49:09Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Matematik_e%C4%9Fitimi?oldid=36433979",
+    "redirected_from": "Matematik eğitimi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Matematik eğitimi",
+        "oldid": 36433979,
+        "permalink": "https://tr.wikipedia.org/wiki/Matematik_e%C4%9Fitimi?oldid=36433979"
+      }
+    ],
+    "record_id": "matematik-egitimi"
+  }
+}

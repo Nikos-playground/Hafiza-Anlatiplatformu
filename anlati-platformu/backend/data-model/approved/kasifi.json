@@ -1,0 +1,56 @@
+{
+  "id": "kasifi",
+  "type": "E5_Event",
+  "title": "Kâşifî",
+  "time_span": {
+    "begin": "1388",
+    "end": "2005"
+  },
+  "actors": [],
+  "place": "Osmanlı",
+  "discipline": "edebiyat",
+  "core_sentence": "Kaşifi, hayatı hakkında herhangi bir bilgi bulunmayan, Osmanlı padişahı II.",
+  "detail_sentences": [
+    "Kaşifi, hayatı hakkında herhangi bir bilgi bulunmayan, Osmanlı padişahı II.",
+    "Yazmış olduğu \"Gaza-name'-i Rum\" adlı eser Osmanlı tarihi konusunda yazılmış en eski gazavat-name örneklerindendir.",
+    "Farsça ve manzum olarak kaleme alınan eser, Sultan II.",
+    "Murad'ın tahttan çekilerek yerine oğlu II.",
+    "Eserin en önemli özelliği; diğer tarih kaynaklarında Sultan II.",
+    "Murad'ın ikinci kez tahta geçişi müstakil bir padişahlık gibi ele alınırken, Kaşifi'nin diğer kaynaklarda rastlanmadık bir biçimde II.",
+    "Mehmed'in saltanatını hala devam eder gibi göstermesidir.",
+    "Mehmed'e duyduğu özel yakınlığın büyük rolü olmalıdır.",
+    "Eserin günümüze ulaşan yegane nüshası, İstanbul Üniversitesi Kütüphanesi, Farsça Yazmalar, nr.: 1388'de kayıtlıdır.",
+    "2005 yılında Mohammad Ebrahim M. ESMAİL'in Y.",
+    "Lisans tezine konu olan eser, dönemin diğer kaynaklarında yer almayan ciddi bilgiler içerdiği için, II.",
+    "Murad döneminde yazılmış en eski ve en önemli vekayinameler arasında yer alır.",
+    "Eserde Fatih'in asla tahttan inmediği, II.",
+    "Murad'ın başkumandan olarak çağrıldığı ima olunmaktadır.",
+    "Kâşifî, bazen sözlü kaynaklarından isim vererek bahsederken, bazen de \"faziletli bir zat\" şeklinde nakilde bulunur.",
+    "Eser, Veliyüddinoğlu Ahmed Paşa'nın (Bursalı) teşvikiyle 1456'da kaleme alınmıştır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında. Artık cümleler denetimde kaldırıldı.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/K%C3%A2%C5%9Fif%C3%AE?oldid=37748491",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:20:42Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Kâşifî](https://tr.wikipedia.org/wiki/K%C3%A2%C5%9Fif%C3%AE?oldid=37748491) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Kâşifî",
+    "oldid": 37748491,
+    "revision_timestamp": "2026-08-13T15:49:42Z",
+    "permalink": "https://tr.wikipedia.org/wiki/K%C3%A2%C5%9Fif%C3%AE?oldid=37748491",
+    "redirected_from": "Kâşifî",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Kâşifî",
+        "oldid": 37748491,
+        "permalink": "https://tr.wikipedia.org/wiki/K%C3%A2%C5%9Fif%C3%AE?oldid=37748491"
+      }
+    ],
+    "record_id": "kasifi"
+  }
+}

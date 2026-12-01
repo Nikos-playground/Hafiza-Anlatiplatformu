@@ -1,0 +1,50 @@
+{
+  "record_id": "sovyetler-birligi-2",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "soguk-1947",
+      "title": "Soğuk Savaş",
+      "score": 0.99,
+      "reason": "Ortak kavram: savaş"
+    },
+    {
+      "id": "amerika-birlesik-devletleri",
+      "title": "Amerika Birleşik Devletleri",
+      "score": 0.99,
+      "reason": "Ortak kavram: karşı"
+    },
+    {
+      "id": "turkiye-yugoslavya-iliskileri",
+      "title": "Türkiye-Yugoslavya ilişkileri",
+      "score": 0.99,
+      "reason": "Ortak kavram: durum"
+    },
+    {
+      "id": "izmir-ekonomi-universitesi",
+      "title": "İzmir Ekonomi Üniversitesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: kısaca"
+    },
+    {
+      "id": "bilim-uzay-1969",
+      "title": "Ay'a İniş: Apollo 11",
+      "score": 0.98,
+      "reason": "Ortak kavram: savaş"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "vietnam-1955",
+      "title": "Vietnam Savaşı",
+      "score": 0.97,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bilim-radyoaktivite-1896",
+      "title": "Radyoaktivite: Curie ve Becquerel",
+      "score": 0.92,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

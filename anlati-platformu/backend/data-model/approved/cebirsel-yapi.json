@@ -1,0 +1,55 @@
+{
+  "id": "cebirsel-yapi",
+  "type": "E5_Event",
+  "title": "Cebirsel yapı",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "mantik",
+  "core_sentence": "Matematikte cebirsel yapı; boş olmayan bir A kümesi (taşıyıcı küme veya tanım kümesi), bu küme üzerinde tanımlanmış bir veya daha fazla işlem (genellikle toplama ve çarpma gibi ikili işlemler) ve bu işlemlerin sağlaması gereken sonlu sayıda özdeşlikten (aksiyom) oluşan bir yapıdır.",
+  "detail_sentences": [
+    "Matematikte cebirsel yapı; boş olmayan bir A kümesi (taşıyıcı küme veya tanım kümesi), bu küme üzerinde tanımlanmış bir veya daha fazla işlem (genellikle toplama ve çarpma gibi ikili işlemler) ve bu işlemlerin sağlaması gereken sonlu sayıda özdeşlikten (aksiyom) oluşan bir yapıdır.",
+    "Cebirsel yapıların incelenmesi genellikle soyut cebirin konusudur.",
+    "Bu yapıların genel teorisi ise evrensel cebir ve kategori teorisi kapsamında biçimselleştirilmiştir.",
+    "Cebirsel yapılar içerdikleri küme ve işlem sayısına, ayrıca sağladıkları aksiyomlara göre sınıflandırılır: Grup benzeri yapılar (tek ikili işlem): Yarı grup: Birleşmeli bir ikili işleme sahip yapı.",
+    "Monoid: Birim (etkisiz) elemanı olan bir yarı grup.",
+    "Grup: Her elemanının bir tersi bulunan bir monoid.",
+    "Abel grubu: İşlemi değişmeli olan bir grup.",
+    "Halka benzeri yapılar (iki ikili işlem): Halka: Toplama altında bir Abel grubu, çarpma altında bir monoid (veya yarı grup) oluşturan ve çarpmanın toplama üzerine dağıldığı yapı.",
+    "Değişmeli halka: Çarpma işlemi değişmeli olan halka.",
+    "Cisim: Aşikar olmayan ( 1 \\neq 0 ) ve sıfırdan farklı her elemanının çarpımsal tersi bulunan bir değişmeli halka (örneğin rasyonel, gerçel veya karmaşık sayılar).",
+    "İki kümeli yapılar: Modül: Bir halkanın elemanlarıyla skaler çarpma işlemi ile donatılmış bir Abel grubu.",
+    "Vektör uzayı: Skalerleri bir cisimden gelen ve skaler çarpma işlemi ile donatılmış bir Abel grubu (cisim üzerindeki modül).",
+    "Cebirsel yapıların işlemlerinin sağlaması gereken en yaygın aksiyomlar şunlardır: Değişme özelliği (Komütatiflik): x * y = y * x Birleşme özelliği (Asosiyatiflik): (x * y) * z = x * (y * z) Dağılma özelliği (Distribütiflik): Hem soldan ( x * (y + z) = (x * y) + (x * z) ) hem de sağdan ( (y + z) * x = (y * x) + (z * x) ) dağılma özelliği.",
+    "Etkisiz eleman: Bir * işlemi için her x elemanına uygulandığında x * e = x ve e * x = x eşitliğini sağlayan bir e elemanının varlığı.",
+    "Ters eleman: Birim elemanı e olan bir işlemde, her x elemanı için x * x^{-1} = e ve x^{-1} * x = e eşitliğini sağlayan bir x^{-1} elemanının varlığı."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Cebirsel_yap%C4%B1?oldid=37963138",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T21:06:50Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Cebirsel yapı](https://tr.wikipedia.org/wiki/Cebirsel_yap%C4%B1?oldid=37963138) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Cebirsel yapı",
+    "oldid": 37963138,
+    "revision_timestamp": "2026-09-15T10:12:55Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Cebirsel_yap%C4%B1?oldid=37963138",
+    "redirected_from": "Cebirsel yapı",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Cebirsel yapı",
+        "oldid": 37963138,
+        "permalink": "https://tr.wikipedia.org/wiki/Cebirsel_yap%C4%B1?oldid=37963138"
+      }
+    ],
+    "record_id": "cebirsel-yapi"
+  }
+}

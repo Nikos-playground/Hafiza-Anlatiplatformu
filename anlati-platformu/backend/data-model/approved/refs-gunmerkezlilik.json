@@ -1,0 +1,50 @@
+{
+  "record_id": "gunmerkezlilik",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "copernicus-1543",
+      "title": "Kopernik: heliosentrik model",
+      "score": 0.99,
+      "reason": "Ortak kavram: merkezli"
+    },
+    {
+      "id": "kopernik-gunmerkezliligi",
+      "title": "Kopernik günmerkezliliği",
+      "score": 0.99,
+      "reason": "Ortak kavram: merkezli"
+    },
+    {
+      "id": "galileo-uzay-araci",
+      "title": "Galileo (uzay aracı)",
+      "score": 0.99,
+      "reason": "Ortak kavram: jüpiter"
+    },
+    {
+      "id": "bilim-evrim-1859",
+      "title": "Evrim Kuramı: Darwin ve doğal seçilim",
+      "score": 0.99,
+      "reason": "Ortak kavram: temel"
+    },
+    {
+      "id": "darwin-1859",
+      "title": "Darwin'in Türlerin Kökeni",
+      "score": 0.99,
+      "reason": "Ortak kavram: temel"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "astronom-kopernik-veya-tanri-ile-sohbetler",
+      "title": "Astronom Kopernik veya Tanrı ile Sohbetler",
+      "score": 0.95,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "arda-tarihi",
+      "title": "Arda tarihi",
+      "score": 0.93,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

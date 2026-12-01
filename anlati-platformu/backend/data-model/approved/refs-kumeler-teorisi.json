@@ -1,0 +1,50 @@
+{
+  "record_id": "kumeler-teorisi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "zermelo-fraenkel-kume-teorisi",
+      "title": "Zermelo-Fraenkel küme teorisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: sadece"
+    },
+    {
+      "id": "kume",
+      "title": "Küme",
+      "score": 0.99,
+      "reason": "Ortak kavram: kavramının"
+    },
+    {
+      "id": "ernst-zermelo",
+      "title": "Ernst Zermelo",
+      "score": 0.99,
+      "reason": "Ortak kavram: alman"
+    },
+    {
+      "id": "saf-kume",
+      "title": "Saf küme",
+      "score": 0.99,
+      "reason": "Ortak kavram: ifade"
+    },
+    {
+      "id": "sira-teorisi",
+      "title": "Sıra teorisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: dalıdır"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "evrim",
+      "title": "Evrim",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "tibbi-antropoloji",
+      "title": "Tıbbi antropoloji",
+      "score": 0.84,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

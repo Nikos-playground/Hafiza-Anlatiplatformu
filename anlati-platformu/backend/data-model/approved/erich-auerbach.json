@@ -1,0 +1,55 @@
+{
+  "id": "erich-auerbach",
+  "type": "E5_Event",
+  "title": "Erich Auerbach",
+  "time_span": {
+    "begin": "1892",
+    "end": "1957"
+  },
+  "actors": [],
+  "place": "Almanya",
+  "discipline": "edebiyat",
+  "core_sentence": "Erich Auerbach (9 Kasım 1892 Berlin, Almanya İmparatorluğu - 13 Ekim 1957 Wallingford, Connecticut, ABD) Alman filolog, akademisyen ve edebiyat eleştirmeni.",
+  "detail_sentences": [
+    "Erich Auerbach (9 Kasım 1892 Berlin, Almanya İmparatorluğu - 13 Ekim 1957 Wallingford, Connecticut, ABD) Alman filolog, akademisyen ve edebiyat eleştirmeni.",
+    "Mimesis: Batı Edebiyatında Gerçekliğin Tasviri adlı eseriyle tanınmaktadır.",
+    "Berlin doğumlu bir Yahudi olan Auerbach geleneksel Alman filoloji eğitimi almış ve Leo Spitzer ile beraber en yetkin dil bilimcilerden birisi haline gelmiştir.",
+    "Dünya Savaşında görev yaptıktan sonra Weimar Cumhuriyeti'nde 1921 yılında Greifswald Üniversitesinde doktorasını vermiş, Prusya Devlet Kütüphanesinde çalışmaya başlamıştır.",
+    "1929 yılında Marburg Üniversitesinde çalışmaya başlamış ve Spitzer ile beraber kaleme aldıkları Dante hakkında oldukça iyi eleştiriler alan Dante als Dichter der irdischen Welt makalesini yayınlamıştır.",
+    "Weimar Cumhuriyeti'nde Nazilerin iktidara gelmesiyle beraber zor durumda kalmış, 1935 yılında görevinden ayrılmak durumunda bırakılmıştır.",
+    "Nazi Almanyası'ndan ayrılarak sürgüne giden Auerbach Türkiye'ye gelmiş ve başyapıtı olarak nitelenen Mimesis: Batı Edebiyatında Gerçekliğin Tasvirini kaleme aldığı İstanbul'a yerleşmiştir.",
+    "1936 yılından 1947 yılına kadar İstanbul Üniversitesi'nde akademisyenlik yapmış, \"Karşılaştırmalı Edebiyat\" alanında bu kurumda ders veren ilk akademisyen olmuştur.",
+    "Auerbach'ın Türkiye'de bulunduğu döneme dair akademik faaliyetleri Türk araştırmacılar tarafından kayda geçirilmiştir.",
+    "Dünya Savaşı'nın bitmesinin ardından ABD'ye göçen Auerbach Pennsylvania State Üniversitesi ve Institute for Advanced Study bünyesinde çalışmıştır.",
+    "1950 yılından 1957 yılında ölünceye kadar Yale Üniversitesinde Profesör olarak görev yapmıştır.",
+    "Roman Filolojisine Giriş Istanbul Universitesi Edebiyat Fakultesi: Horoz Yayinevi, 1944.",
+    "Mimesis: Dargestellte Wirklichkeit in der abendländischen Literatur.",
+    "Scenes from the Drama of European Literature.",
+    "Dante: Poet of the Secular World Trans."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Erich_Auerbach?oldid=38213025",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:07:18Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Erich Auerbach](https://tr.wikipedia.org/wiki/Erich_Auerbach?oldid=38213025) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Erich Auerbach",
+    "oldid": 38213025,
+    "revision_timestamp": "2026-10-09T04:12:58Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Erich_Auerbach?oldid=38213025",
+    "redirected_from": "Erich Auerbach",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Erich Auerbach",
+        "oldid": 38213025,
+        "permalink": "https://tr.wikipedia.org/wiki/Erich_Auerbach?oldid=38213025"
+      }
+    ],
+    "record_id": "erich-auerbach"
+  }
+}

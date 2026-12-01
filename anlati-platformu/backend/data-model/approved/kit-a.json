@@ -1,0 +1,56 @@
+{
+  "id": "kit-a",
+  "type": "E5_Event",
+  "title": "Kıt'a",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "edebiyat",
+  "core_sentence": "Sözlük anlamıyla “parça” demek olan kıt'a, nazım terimi olarak iki ya da daha çok, 9-10 beyte kadar olan, matla ve mahlas beyti bulunmayan, gazelde olduğu gibi, yani xa xa xa kafiyeli bir nazım şeklinin adıdır.",
+  "detail_sentences": [
+    "Sözlük anlamıyla “parça” demek olan kıt'a, nazım terimi olarak iki ya da daha çok, 9-10 beyte kadar olan, matla ve mahlas beyti bulunmayan, gazelde olduğu gibi, yani xa xa xa kafiyeli bir nazım şeklinin adıdır.",
+    "Matla ve mahlas beytinin yokluğu dışında da kıt'a ile gazel arasında şekil ve konu bakımlarından ayrılıklar vardır.",
+    "İki beyitli kıt'a yazıldığı halde bu kadar kısa ga&shy;zel yoktur.",
+    "Ayrıca gazelin beyit sayısı sınırlı olduğu halde 15 beyitten de uzun 30-40 beyte kadar uzayan kıt'alar yazılmıştır.",
+    "Böyle uzun kıt'alara Kıt'a-i ke&shy;bîre denir.",
+    "Gazeller genellikle aşk ve sevgili konularını işledikleri halde kıt'anın konusu daha geniştir: Felsefî, tasavvufî bir fikir, bir hayat görü&shy;şü, bir nükte, bir kişiyi övme ya da yerme, bir olayın tarihi kıt'anın konusu olabilir.",
+    "Kıt'alarda mahlas bulunmayışı genel bir kaide olmakla birlikte uzun kıt'alarda şairler çoğunlukla mahlaslarını söylemişlerdir.",
+    "Kısa, hatta iki beyitli kıt'alarda az da olsa mahlas söylendiği olmuştur.",
+    "Kıt'a, özellikle iki beyitli kıt'alar, edebiyatımızda çok kullanılmış, kıt'a sö&shy;züyle de daha çok bunlar anlatılmıştır.",
+    "İki beyitli kıt'aların öteki kıt'alar gibi xa xa şeklinde kafiyeli olanları yanında ab ab şeklinde kafiyeli olanları da vardır.",
+    "Bu arada aslında nazm olan ve aa xa şeklinde kafiyelenen na&shy;zım şekillerine de yanlış olarak kıt'a denmiştir.",
+    "Örnek: Tecelli ber urur yer yer sevâd-ı dağ-ı cânumdan Cihanda Tür-ı aşkum nûr akar her gülsitânumdan Nola bağ-ı cihanda olsa mihr ü mahdan meşhûr Bu kıt’am tâze bir güldür gülsitân-ı beyanumdan Leskofçalı Gâlib Özellikler: Genelde 2-12 beyitten oluşur.",
+    "Beyit sayısı ikiden fazla olan kıt'alara kıt'a-ı kebir (büyük kıt'a) denir.",
+    "Matla beyti olmayan bir nazım şeklidir.",
+    "Mısralar arasında anlam bütünlüğü bulunur.",
+    "Konuları önemli bir düşünce, hikmet, nükte, yergi, övgü, hayat görüşü vs. olabilir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/K%C4%B1t%27a?oldid=35540366",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:07:50Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Kıt'a](https://tr.wikipedia.org/wiki/K%C4%B1t%27a?oldid=35540366) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Kıt'a",
+    "oldid": 35540366,
+    "revision_timestamp": "2025-06-19T11:41:28Z",
+    "permalink": "https://tr.wikipedia.org/wiki/K%C4%B1t%27a?oldid=35540366",
+    "redirected_from": "Kıt'a",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Kıt'a",
+        "oldid": 35540366,
+        "permalink": "https://tr.wikipedia.org/wiki/K%C4%B1t%27a?oldid=35540366"
+      }
+    ],
+    "record_id": "kit-a"
+  }
+}

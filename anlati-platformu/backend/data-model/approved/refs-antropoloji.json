@@ -1,0 +1,50 @@
+{
+  "record_id": "antropoloji",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "kulturel-antropoloji",
+      "title": "Kültürel antropoloji",
+      "score": 0.99,
+      "reason": "Ortak kavram: kültürel"
+    },
+    {
+      "id": "evrimsel-antropoloji",
+      "title": "Evrimsel antropoloji",
+      "score": 0.99,
+      "reason": "Ortak kavram: kültürel"
+    },
+    {
+      "id": "biyolojik-antropoloji",
+      "title": "Biyolojik antropoloji",
+      "score": 0.99,
+      "reason": "Ortak kavram: insan"
+    },
+    {
+      "id": "sosyal-bilimler",
+      "title": "Sosyal bilimler",
+      "score": 0.99,
+      "reason": "Ortak kavram: sosyal"
+    },
+    {
+      "id": "sozde-arkeoloji",
+      "title": "Sözde arkeoloji",
+      "score": 0.99,
+      "reason": "Ortak kavram: bilimi"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "osmanli-imparatorlugu-nda-bilim-ve-teknoloji",
+      "title": "Osmanlı İmparatorluğu'nda bilim ve teknoloji",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "polonya-sosyolojisi",
+      "title": "Polonya sosyolojisi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

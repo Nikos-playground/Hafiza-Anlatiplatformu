@@ -1,0 +1,54 @@
+{
+  "id": "francisco-mojica",
+  "type": "E5_Event",
+  "title": "Francisco Mojica",
+  "time_span": {
+    "begin": "1963",
+    "end": "1963"
+  },
+  "actors": [],
+  "place": "Dünya",
+  "discipline": "mantik",
+  "core_sentence": "Francisco Juan Martínez Mojica (5 Ekim 1963), moleküler biyolog ve mikrobiyologdur.",
+  "detail_sentences": [
+    "Francisco Juan Martínez Mojica (5 Ekim 1963), moleküler biyolog ve mikrobiyologdur.",
+    "Mojica 1994 yılından beri Alicante Üniversitesi'nde moleküler biyoloji alanında çalışmaktadır.",
+    "1990'lı yıllardan itibaren bu alanda çalışan Mojica CRISPR ismini Ruud Jansen ile birlikte bilimsel terminolojiye katan kişidir.",
+    "2003 yılında Mojica CRISPR'ın mikrobiyal bağışıklık sisteminde görev aldığına dair ilk makaleyi yazmıştır.",
+    "Mojica 5 Ekim 1963 Elche İspanya doğumludur.",
+    "Mojica CRISPR bölgesini 1993 yılında ilk tarif eden kişilerdendir.",
+    "Murcia Üniversitesi'nde biyoloji eğitimine başladıktan sonra Valensiya Üniversitesi'ne geçerek lisans eğitimini 1986 yılında tamamlamıştır.",
+    "Alicante Üniversitesi'nden 1993 yılında doktora derecesi almıştır.",
+    "1987 yılında bir kısmı Yoshizumi Ishino tarafından tarif edilmiştir.",
+    "Makele Şubat 2005'te Journal of Molecular Evolution tarafından yayınlanmıştır.",
+    "Bakterilerdeki tekrarlı DNA dizileri olan CRISPR (Düzenli aralıklarla bölünmüş palindromik tekrar kümeleri) bölgelerinin keşfine olan katkılarıyla tanınmaktadır.",
+    "Bu keşif daha sonrasında genom düzenleme aracı olarak kullanılan CRISPR-Cas9 ‘un geliştirilmesine öncülük etmiştir.",
+    "Doktora sonrası eğitimi için Utah Üniversitesi ve Oxford Üniversitesi'ne gitmiştir.",
+    "Makele Nature, Proceedings of the National Academy of Sciences, Molecular Microbiology ve Nucleic Acid Research dahil birçok önemli bilimsel dergi tarafından reddedilmiştir.",
+    "Doktora eğitimi sırasında Paris-Sud Üniversitesi'nde de bulunmuştur."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Francisco_Mojica?oldid=38073691",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Francisco Mojica](https://tr.wikipedia.org/wiki/Francisco_Mojica?oldid=38073691) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Francisco Mojica",
+    "oldid": 38073691,
+    "revision_timestamp": "2026-09-27T10:33:32Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Francisco_Mojica?oldid=38073691",
+    "redirected_from": "Francisco Mojica",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Francisco Mojica",
+        "oldid": 38073691,
+        "permalink": "https://tr.wikipedia.org/wiki/Francisco_Mojica?oldid=38073691"
+      }
+    ]
+  }
+}

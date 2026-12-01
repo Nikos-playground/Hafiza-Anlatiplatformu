@@ -1,0 +1,21 @@
+{
+  "record_id": "orwell-1949",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "kafka-1915",
+      "type": "E5_Event",
+      "title": "Kafka: Dönüşüm",
+      "score": 0.6,
+      "reason": "Modern edebiyat"
+    },
+    {
+      "id": "picasso-1937",
+      "type": "E5_Event",
+      "title": "Picasso: Guernica",
+      "score": 0.6,
+      "reason": "Sanat ve toplum"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

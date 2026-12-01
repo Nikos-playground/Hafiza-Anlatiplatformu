@@ -1,0 +1,49 @@
+{
+  "record_id": "nordik-noir",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "acik-metin",
+      "title": "Açık metin",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "az-sekerli",
+      "title": "Az Şekerli",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "behzat-c-karakter",
+      "title": "Behzat Ç. (karakter)",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bernie-rhodenbarr",
+      "title": "Bernie Rhodenbarr",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ceatl",
+      "title": "CEATL",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "chp-sanat-mukafati",
+      "title": "CHP Sanat Mükafatı",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "dodo-alice-harikalar-diyarinda",
+      "title": "Dodo (Alice Harikalar Diyarında)",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

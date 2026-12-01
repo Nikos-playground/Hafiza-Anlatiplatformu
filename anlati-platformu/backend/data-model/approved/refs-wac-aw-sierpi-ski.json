@@ -1,0 +1,50 @@
+{
+  "record_id": "wac-aw-sierpi-ski",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "varsova-matematik-okulu",
+      "title": "Varşova Matematik Okulu",
+      "score": 0.99,
+      "reason": "Ortak kavram: yıl"
+    },
+    {
+      "id": "fundamenta-mathematicae",
+      "title": "Fundamenta Mathematicae",
+      "score": 0.99,
+      "reason": "Ortak kavram: matematik"
+    },
+    {
+      "id": "einstein-1905",
+      "title": "Einstein'ın mucize yılı",
+      "score": 0.99,
+      "reason": "Ortak kavram: yaptığı"
+    },
+    {
+      "id": "kume",
+      "title": "Küme",
+      "score": 0.99,
+      "reason": "Ortak kavram: olduğunu"
+    },
+    {
+      "id": "ernst-zermelo",
+      "title": "Ernst Zermelo",
+      "score": 0.99,
+      "reason": "Ortak kavram: üniversitesi"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "nermin-erdentug",
+      "title": "Nermin Erdentuğ",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kamu-sosyolojisi",
+      "title": "Kamu sosyolojisi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "arthur-rosenthal",
+  "type": "E5_Event",
+  "title": "Arthur Rosenthal",
+  "time_span": {
+    "begin": "1887",
+    "end": "1959"
+  },
+  "actors": [],
+  "place": "Almanya",
+  "discipline": "mantik",
+  "core_sentence": "Arthur Rosenthal (24 Şubat 1887, Fürth, Almanya - 15 Eylül 1959, Lafayette, Indiana) Alman matematikçi.",
+  "detail_sentences": [
+    "Arthur Rosenthal (24 Şubat 1887, Fürth, Almanya - 15 Eylül 1959, Lafayette, Indiana) Alman matematikçi.",
+    "Rosenthal'ın matematiksel çalışmaları 1905'te Münih'te, Münih Üniversitesi'nde Ferdinand Lindemann ve Arnold Sommerfeld öğrencisi olarak başladı.",
+    "Aynı zamanda Münih Ludwig Maximilian Üniversitesi'nde, Münih Teknik Üniversitesi'nde ve Göttingen Üniversitesi'nde de çalışmalar yaptı.",
+    "1909'da düzgün çokyüzlüler üzerine tezini yaptıktan sonra, 1911'de Teknik Üniversite'de asistanlığa, ardından 1920'de Münih Üniversitesi'nde doçentliğe terfi etti.",
+    "Ertesi yıl Heidelberg Üniversitesi'ne doçent olarak atandı ve 1930'da profesörlüğe terfi etti.",
+    "1932 ve 1933 yılları arasında matematik ve doğa bilimleri fakültesinde dekan olarak görev yaptı.",
+    "Ancak Nazilerin Alman Yahudilerine karşı politikaları sonucunda üniversitedeki görevinden ayrılmak zorunda kaldı.",
+    "1936'da Hollanda'ya taşındı ve oradan da 1939'da Amerika Birleşik Devletleri'ne göç etti.",
+    "1940'ta Michigan Üniversitesi'nde öğretim görevlisi ve araştırma görevlisi olarak çalışmaya başladı ve 1943'te yardımcı doçentliğe terfi etti.",
+    "1946'da New Mexico Üniversitesi'nde doçent oldu ve ertesi yıl tam profesör olarak Purdue Üniversitesi'ne geçti ve 1957'de emekli olana dek burada kaldı.",
+    "1954'te resmen Heidelberg Üniversitesi'ndeki unvanı yeniden verildi.",
+    "Purdue Üniversitesi'nde bir bursa onurlandırmak adına ismi verilmiştir.",
+    "Doktora öğrencileri arasında Theodore Chihara bulunmaktadır.",
+    "Rosenthal'ın matematiksel araştırmaları geometri alanındaydı, özellikle düzgün çokyüzlülerin ve Hilbert aksiyomlarının sınıflandırılması üzerineydi.",
+    "Ayrıca Carathéodory'nin ölçü teorisi de dahil olmak üzere analiz alanına katkılarda bulundu.",
+    "İsviçreli matematikçi Michel Plancherel ile birlikte ergodik teori ve dinamik sistemler alanlarına katkılarda bulundu."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Arthur_Rosenthal?oldid=35502905",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T21:14:14Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Arthur Rosenthal](https://tr.wikipedia.org/wiki/Arthur_Rosenthal?oldid=35502905) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Arthur Rosenthal",
+    "oldid": 35502905,
+    "revision_timestamp": "2025-06-18T15:34:38Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Arthur_Rosenthal?oldid=35502905",
+    "redirected_from": "Arthur Rosenthal",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Arthur Rosenthal",
+        "oldid": 35502905,
+        "permalink": "https://tr.wikipedia.org/wiki/Arthur_Rosenthal?oldid=35502905"
+      }
+    ],
+    "record_id": "arthur-rosenthal"
+  }
+}

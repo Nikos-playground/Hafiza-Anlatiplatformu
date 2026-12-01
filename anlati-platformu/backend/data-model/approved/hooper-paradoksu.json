@@ -1,0 +1,56 @@
+{
+  "id": "hooper-paradoksu",
+  "type": "E5_Event",
+  "title": "Hooper paradoksu",
+  "time_span": {
+    "begin": "1769",
+    "end": "2004"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "mantik",
+  "core_sentence": "Hooper paradoksu, optik illüzyona dayanan sahte bir paradokstur.",
+  "detail_sentences": [
+    "Hooper paradoksu, optik illüzyona dayanan sahte bir paradokstur.",
+    "Alanı 32 birim olan geometrik bir şekil dört parçaya ayrılır ve bu parçalar daha sonra birleştirilerek alanı sadece 30 birim olan bir dikdörtgen oluşturulur.",
+    "Yakından incelendiğinde, parçalara ayrılan şeklin üçgenlerinin, dikdörtgen içindeki üçgenlerle özdeş olmadığı fark edilebilir.",
+    "Dik açıdaki kısa kenarın uzunluğu orijinal şekilde 2 birim iken, dikdörtgende sadece 1,8 birimdir.",
+    "Bu durum, orijinal şeklin gerçek üçgenlerinin dikdörtgen içinde örtüştüğü anlamına gelir.",
+    "Örtüşen alan bir paralelkenardır ve bunun köşegenleri ile kenarları Pisagor teoremi kullanılarak hesaplanabilir: d_1=\\sqrt{2^2+1^2}=\\sqrt{5} d_2=\\sqrt{3^2+10^2}=\\sqrt{109} s_1=\\sqrt{2^2+6^2}=\\sqrt{40} s_2=\\sqrt{1^2+4^2}=\\sqrt{17} Bu paralelkenarın alanı, üçgenler için kullanılan Heron formülü yardımıyla belirlenebilir.",
+    "William Hooper, bu paradoksu 1774 yılında Rational Recreations (Mantıksal Eğlenceler) adlı kitabında \"the geometric money\" (geometrik para) olarak adlandırarak yayımladı.",
+    "Kitabının 1774 baskısı hala hatalı bir çizim içeriyordu, ancak bu çizim 1782 baskısında düzeltildi.",
+    "Ancak Hooper bu geometrik yanılgıyı yayımlayan ilk kişi değildi; çünkü Hooper'ın kitabı büyük ölçüde Edmé-Gilles Guyot'nun 1769'da Fransa'da yayımlanan Nouvelles récréations physiques et mathématiques adlı eserinin bir uyarlamasıydı.",
+    "Bu kitaptaki açıklama, Hooper'ın kitabındakiyle aynı hatalı çizimi içeriyordu ancak daha sonraki bir baskıda o da düzeltildi.",
+    "Martin Gardner: Mathematics, Magic and Mystery.",
+    "Frederickson: Dissections: Plane and Fancy.",
+    "Cambridge University Press, 2003, , bölüm 23, s. 268–277, özellikle s. 271–274 (bölüm 23 için çevrimiçi güncelleme) Simon During: Modern Enchantments: The Cultural Power of Secular Magic.",
+    "Harvard University Press, 2004, , s. 87 William Hooper: Rational Recreations.",
+    "London, 1774, s. 286–287 (hatalı 1. baskı) William Hooper: Rational Recreations.",
+    "Mariano Tomatis: Curse of the crystal skulls and other vanishing area puzzles (Kristal kafataslarının laneti ve diğer kayıp alan bulmacaları) W."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Hooper_paradoksu?oldid=36751815",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T21:05:33Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Hooper paradoksu](https://tr.wikipedia.org/wiki/Hooper_paradoksu?oldid=36751815) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Hooper paradoksu",
+    "oldid": 36751815,
+    "revision_timestamp": "2026-02-04T01:15:45Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Hooper_paradoksu?oldid=36751815",
+    "redirected_from": "Hooper paradoksu",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Hooper paradoksu",
+        "oldid": 36751815,
+        "permalink": "https://tr.wikipedia.org/wiki/Hooper_paradoksu?oldid=36751815"
+      }
+    ],
+    "record_id": "hooper-paradoksu"
+  }
+}

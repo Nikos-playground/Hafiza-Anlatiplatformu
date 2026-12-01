@@ -1,0 +1,50 @@
+{
+  "record_id": "yenibutuncu-siir",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "ikinci-yeni",
+      "title": "İkinci Yeni",
+      "score": 0.99,
+      "reason": "Ortak kavram: türk"
+    },
+    {
+      "id": "turk-edebiyatinda-siir",
+      "title": "Türk edebiyatında şiir",
+      "score": 0.99,
+      "reason": "Ortak kavram: türk"
+    },
+    {
+      "id": "arkadas-z-ozger-siir-odulu",
+      "title": "Arkadaş Z. Özger Şiir Ödülü",
+      "score": 0.99,
+      "reason": "Ortak kavram: hikmet"
+    },
+    {
+      "id": "cumhuriyet-donemi-turk-edebiyati",
+      "title": "Cumhuriyet dönemi Türk edebiyatı",
+      "score": 0.99,
+      "reason": "Ortak kavram: türk"
+    },
+    {
+      "id": "husun-ve-siir",
+      "title": "Hüsün ve Şiir",
+      "score": 0.99,
+      "reason": "Ortak kavram: açısından"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "web-sunucusu",
+      "title": "Web sunucusu",
+      "score": 0.92,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "komunist-1848",
+      "title": "Komünist Manifesto",
+      "score": 0.86,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

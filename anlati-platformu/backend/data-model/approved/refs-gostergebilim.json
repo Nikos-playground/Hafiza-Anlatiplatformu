@@ -1,0 +1,43 @@
+{
+  "record_id": "gostergebilim",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "bernoulli-ilkesi",
+      "title": "Bernoulli ilkesi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "dovsing",
+      "title": "Dovsing",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "elektromanyetik-alan",
+      "title": "Elektromanyetik alan",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kozmoloji",
+      "title": "Kozmoloji",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "sozlukbilim",
+      "title": "Sözlükbilim",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "svalbard-kuresel-tohum-deposu",
+      "title": "Svalbard Küresel Tohum Deposu",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

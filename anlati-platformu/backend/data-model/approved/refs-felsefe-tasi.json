@@ -1,0 +1,50 @@
+{
+  "record_id": "felsefe-tasi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "tarih",
+      "title": "Tarih",
+      "score": 0.99,
+      "reason": "Ortak kavram: herhangi"
+    },
+    {
+      "id": "harry-potter-ve-felsefe-tasi-film",
+      "title": "Harry Potter ve Felsefe Taşı (film)",
+      "score": 0.95,
+      "reason": "Ortak kavram: felsefe"
+    },
+    {
+      "id": "harry-potter-ve-felsefe-tasi",
+      "title": "Harry Potter ve Felsefe Taşı",
+      "score": 0.95,
+      "reason": "Ortak kavram: felsefe"
+    },
+    {
+      "id": "francis-crick",
+      "title": "Francis Crick",
+      "score": 0.93,
+      "reason": "Ortak kavram: olduğunu"
+    },
+    {
+      "id": "monizm",
+      "title": "Monizm",
+      "score": 0.93,
+      "reason": "Ortak kavram: felsefe"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "viking-ms793",
+      "title": "Viking çağı: Lindisfarne baskını",
+      "score": 0.9,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "edebiyat",
+      "title": "Edebiyat",
+      "score": 0.82,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

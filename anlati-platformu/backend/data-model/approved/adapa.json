@@ -1,0 +1,67 @@
+{
+  "id": "adapa",
+  "type": "E5_Event",
+  "title": "Adapa",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "Mezopotamya",
+  "discipline": "din",
+  "core_sentence": "Adapa ya da Adaba, Mezopotamya mitolojisinde yaratılmış ilk insandır.",
+  "detail_sentences": [
+    "Adapa ya da Adaba, Mezopotamya mitolojisinde yaratılmış ilk insandır.",
+    "Adapa Sümer kralları listesi'nde ulusun ilk lideri olarak geçer.",
+    "Farklı biçimlerinde Oanes ve Alulim olarak da anıldığı olmuştur.",
+    "Akadca'da ismi adamu, erkek insan anlamına gelir.",
+    "Öykü tevrat anlatılarında yer alan yasak meyveden yiyen Âdem ile Havva'nın cennetten atılması öyküsü ile ilişkilendirilmektedir.",
+    "Adapa antik Eidug şehrinin kralıydı.",
+    "Enki tarafından yaratıldığına inanılırdı, bir bakıma Enki'nin oğlu olarak düşünülmüştür.",
+    "Yarı faniydi ama ölümsüzlerin kuvvetine sahipti.",
+    "Evrenin tüm bilgisinin üçte birine sahip olduğu, bu bilginin ona Enki tarafından öğretildiğine inanılırdı.",
+    "İnsanlığa dili öğretenin Adapa olduğuna inanılır.",
+    "Kral olarak görevlerinin yanı sıra bir rahip ve üfürükçüydü.",
+    "Öldükten sonra yarı tanrılar sınıfı olarak değerlendirilen yedi büyük bilge (apkallu)'dan biri olmuştur.",
+    "Mite göre Adapa tanrısal soydan gelen bir fanidir.",
+    "Balıkçı teknesini devirdiği gerekçesiyle Güney Rüzgârının kanatlarını kırınca cennetin ve tanrıların tanrısı olan Anu'nun önünde hesaba çekilmesi gerekir.",
+    "Adapanın koruyucu tanrısı olan Ea/Enki, cennetteyken yiyip içmemesi gerektiği konusunda onu uyarır.",
+    "Bu aslında bir aldatmadır, böylece Adapa'nın ölümsüz olma şansını elinden almıştır.",
+    "Bu mite göre ise insanların ölümlü oluşu Adapa'nın aptallığından kaynaklıdır.",
+    "Enki (Ea), oğluna bilgelik vermiş, ama ölümsüz yaşamı vermemiştir.",
+    "Bir gün Adapa'nın önüne ölümsüzlüğü elde etme şansı çıkar, ancak Adapa reddeder.",
+    "Ea, önceden ona orada ölüm için yiyecek ve içecek verileceğini, onlardan tatmamasını haber verir.",
+    "Hüküm verileceği gün, öteki tanrılar onu tutarlar ve yumuşayan Anum, ölümsüzlük yiyecek ve içeceğini getirtir.",
+    "Adapa şöyle yanıtlar: \"Bir başkası yemeyeceksin, içmeyeceksin, dedi\".",
+    "Anum, buna bakıp Adapa'nın yeryüzüne atılmasını emreder.",
+    "Yahudilerin Babil sürgünü sırasında Yahudi bilginleri tarafından diğer mitolojik unsurlarla birlikte kültürel hafızaya alınan Adapa öyküsü ilk insan ve insanlığın atası olarak Tevrat'ın yazımı sırasında Tevrat anlatımlarına (genesis) konu edilmiş, kültürel miras olarak Ortadoğu din ve inanışlarına aktarılmıştır.",
+    "Adapa ve diğer sümer mitolojilerine ait çok sayıda imgenin Adem ve tufan hikâyeleri gibi Tevrat anlatılarına aktarıldığı düşünülmektedir.",
+    "Bunlardan bazıları Adem (Adam) ismi, sonsuz yaşam sürülen cennette yaşamaktayken yasak meyvelerden yeme ile bağlantılı bir şekilde tanrı tarafından hesaba çekilme ve cennetten atılma, her şeyin isminin (bilgisinin) kendisine öğretilmiş olması, kendisinin ilk insan olmakla birlikte ilk rahip (ibrahimi dinlerde ilk peygamber) oluşu, cennetten medeniyete ait sanat veya bilgileri getirmesi, Ea ile Eva (Havva) isim ve rollerine ait benzeşmelerdir.",
+    "1 : Üfürükçü, yani kötü ruhları kovan kimse."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Adapa?oldid=37054399",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:14:07Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Adapa](https://tr.wikipedia.org/wiki/Adapa?oldid=37054399) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Adapa",
+    "oldid": 37054399,
+    "revision_timestamp": "2026-04-20T19:58:34Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Adapa?oldid=37054399",
+    "redirected_from": "Adapa",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Adapa",
+        "oldid": 37054399,
+        "permalink": "https://tr.wikipedia.org/wiki/Adapa?oldid=37054399"
+      }
+    ],
+    "record_id": "adapa"
+  }
+}

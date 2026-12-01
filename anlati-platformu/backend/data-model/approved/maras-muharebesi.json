@@ -1,0 +1,65 @@
+{
+  "id": "maras-muharebesi",
+  "type": "E5_Event",
+  "title": "Maraş Muharebesi",
+  "time_span": {
+    "begin": "1918",
+    "end": "1973"
+  },
+  "actors": [],
+  "place": "Anadolu",
+  "discipline": "tarih",
+  "core_sentence": "Maraş Muharebesi, 21 Ocak - 12 Şubat 1920 tarihleri arasında gerçekleşen, Maraş'ın kurtuluşu ile sonuçlanan muhaberedir.",
+  "detail_sentences": [
+    "Maraş Muharebesi, 21 Ocak - 12 Şubat 1920 tarihleri arasında gerçekleşen, Maraş'ın kurtuluşu ile sonuçlanan muhaberedir.",
+    "Dünya Savaşı'nda yenilmesi üzerine, 30 Ekim 1918'de imzalanan Mondros Mütarekesi çerçevesinde Anadolu'nun birçok yeri gibi Maraş' da işgal altına alınmış ve işgal güçlerine karşı 21 Ocak 1920'de başlayan direniş, 12 Şubat 1920 tarihinde işgalin ortadan kalkması ile sonuçlanmıştır.",
+    "Savaş çıkacağının ilk kıvılcımı 31 Ekim 1919'da Sütçü İmam Olayı ile yaşanmıştır.",
+    "Ermeni-Fransız Lejyon askerlerin Uzunoluk Hamamı'ndan çıkan peçeli Türk kadınlarına el uzatmaları sonucunda ayaklanan Türkler Ermeni-Fransızlara saldırmaya çalışsa da Ermeni-Fransız askerler, olaya müdahale etmek isteyen Çakmakçı Sait'i yaraladı.",
+    "Sütçü İmam'ın da karşılık vererek Ermeni-Fransız lejyonerlere kurşun atmasından sonra kısa süreli bir arbede yaşandı.",
+    "27 Kasım 1919'da Agop Hırlakyan Ağa'ın evinde Fransız komutanı için bir dans tertiplenir.",
+    "Komutanın dansa davet ettiği Ermeni kızı \"Sizinle dans etmekten mazurum.",
+    "Kalede Türk Bayrağı dalgalandığı sürece, sizinle dans edemem\" diyerek teklifini kabul etmez.",
+    "Bunun üzerine kaledeki Türk Bayrağı indirilir.",
+    "Fransızların şehrin kalesindeki Türk Bayrağı'nı indirmeleri, suçsuz kişileri öldürmeleri, Maraş ileri gelenlerinin tutuklamaları tepkileri artırdı.",
+    "Ulu Cami İmamı Rıdvan Hoca'nın \"Kalesinde bayrağı dalgalanmayan ülkede cuma namazı kılınmaz!\" sözü, halkı Fransızlara karşı harekete geçirdi.",
+    "Kaleye saldıran Maraş halkı, içerideki Fransız askerlerini etkisiz hâle getirip yeniden Türk bayrağını dikti.",
+    "Bunun üzerine 72 gün boyunca şehrin her yanında çatışma çıktı.",
+    "Muharebe sırasında yaşanan en büyük çarpışma Türkoğlu Savunması idi.",
+    "Ayrıca Pazarcık'ta da bir savunma yapılmıştır.",
+    "Afşin ve Elbistan çevresinden de önemli derecede yardım gönderilmiştir.",
+    "Daha sonra Fransızlar şehri 11 Şubat 1920'de boşalttı.",
+    "Fransızlar İslahiye yolunda Kuvâ-yi Milliye saldırılarına uğradı.",
+    "Fransızların Maraş'ta yenilmesi haberi, muharebe hakkında olan az bilgilerinden dolayı dünyayı şoke etmişti.",
+    "Savaşın bitmesinden 10 gün önce, yani 2 Şubat'ta, Adana'daki Amerikalı diplomatlar Maraş hakkında haberler duysa da Maraş'ta yalnızca \"birtakım olaylar\" döndüğünü bilmekteydi.",
+    "Fransız askerler, Islahiye tarafına geri çekildi.",
+    "Hemen ardından Mustafa Kemal ve Kâzım Karabekir birer telgraf çekerek Millî Kuvvetler'in galibiyetini kutladı.",
+    "Maraş'taki birlikler Urfa'ya yardım olarak gönderildi.",
+    "Güney Cephesi'nde Kuvâ-yi Milliye'nin kendine güveni arttı.",
+    "Türk Kurtuluş Savaşı'ndan sonra Maraş'a 5 Nisan 1925'te İstiklal Madalyası ve 7 Şubat 1973'te Kahraman unvanı verildi."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Mara%C5%9F_Muharebesi?oldid=38396111",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:22:50Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Maraş Muharebesi](https://tr.wikipedia.org/wiki/Mara%C5%9F_Muharebesi?oldid=38396111) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Maraş Muharebesi",
+    "oldid": 38396111,
+    "revision_timestamp": "2026-11-01T12:08:18Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Mara%C5%9F_Muharebesi?oldid=38396111",
+    "redirected_from": "Maraş Muharebesi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Maraş Muharebesi",
+        "oldid": 38396111,
+        "permalink": "https://tr.wikipedia.org/wiki/Mara%C5%9F_Muharebesi?oldid=38396111"
+      }
+    ],
+    "record_id": "maras-muharebesi"
+  }
+}

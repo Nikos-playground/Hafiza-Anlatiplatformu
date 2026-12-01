@@ -1,0 +1,50 @@
+{
+  "record_id": "picasso-muzesi-paris",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "sitya-arkeoloji-muzesi",
+      "title": "Sitya Arkeoloji Müzesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: müzesi"
+    },
+    {
+      "id": "pablo-picasso",
+      "title": "Pablo Picasso",
+      "score": 0.92,
+      "reason": "Ortak kavram: paris"
+    },
+    {
+      "id": "diyarbakir-arkeoloji-muzesi",
+      "title": "Diyarbakır Arkeoloji Müzesi",
+      "score": 0.78,
+      "reason": "Ortak kavram: sıra"
+    },
+    {
+      "id": "felsefe-sosyolojisi",
+      "title": "Felsefe sosyolojisi",
+      "score": 0.62,
+      "reason": "Ortak kavram: sıra"
+    },
+    {
+      "id": "latin-edebiyati",
+      "title": "Latin edebiyatı",
+      "score": 0.62,
+      "reason": "Ortak kavram: döneme"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "istanbul-universitesi-ridvan-celikel-arkeoloji-muzesi",
+      "title": "İstanbul Üniversitesi Rıdvan Çelikel Arkeoloji Müzesi",
+      "score": 0.6,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kastamonu-arkeoloji-muzesi",
+      "title": "Kastamonu Arkeoloji Müzesi",
+      "score": 0.6,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

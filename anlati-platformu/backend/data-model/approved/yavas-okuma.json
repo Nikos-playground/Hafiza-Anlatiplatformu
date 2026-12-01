@@ -1,0 +1,61 @@
+{
+  "id": "yavas-okuma",
+  "type": "E5_Event",
+  "title": "Yavaş okuma",
+  "time_span": {
+    "begin": "1990",
+    "end": "2007"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "edebiyat",
+  "core_sentence": "Yavaş okuma, küresel çapta etkili olan popüler Hızlı okumaya karşı kavrayış ve okuma zevkini artırmak amacıyla bilinçi olarak okuma hızını düşürmekten yana olan anlayış.",
+  "detail_sentences": [
+    "Yavaş okuma, küresel çapta etkili olan popüler Hızlı okumaya karşı kavrayış ve okuma zevkini artırmak amacıyla bilinçi olarak okuma hızını düşürmekten yana olan anlayış.",
+    "Edebiyat eleştirisinde \"yavaş okumak\" ile eşdeğerli olarak yakın okuma ve daha az kullanılan \"derin okuma\" kavramları kullanılmaktadır.",
+    "Okumak Hızlı okuma Konuyla ilgili yayınlar.",
+    "The Gutenberg Elegies: The Fate of Reading in an Electronic Age. Boston: Faber and Faber.",
+    "Selected passages, Open Book Systems Carver, Ronald, P. (1990).",
+    "Reading Rate: A Review of Research and Theory.",
+    "In Praise of Slow: How a Worldwide Movement is Changing the Cult of Speed.",
+    "About the book In Praise Of Slow , Carl Honoré Jennings, Lane (2005).",
+    "Slow Is Beautiful: Living as If Life Really Mattered.",
+    "The Psychology of Reading for Pleasure: Needs and Gratifications.",
+    "Daybreak: Thoughts on the Prejudices of Morality.",
+    "Amusing Ourselves to Death: Public Discourse in the Age of Show Business.",
+    "A Role for Poetry in Consumer Research.",
+    "Journal of Consumer Research, 29(2), 218-234.",
+    "Downers Grove, IL: InterVarsity Press.",
+    "Waters, Lindsay (2007), Time for Reading, Chronicle of Higher Education, 53(23).",
+    "On-line (subscription required) * Wimmer, Heinz (1996).",
+    "The Early Manifestation of Developmental Dyslexia: Evidence from German children.",
+    "Deep Thinking and Deep Reading in an Age of Info-Glut, Info-Garbage, Info-Glitz and Info-Glimmer.",
+    "From Now On: The Educational Technology Journal The Free Lance Academy: Home of Slow Reading Slow Reading.",
+    "Writings on the subject by John Miedema Cortexit Text Dispersant: Chrome Browser extension for reading slowly"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Yava%C5%9F_okuma?oldid=33760708",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:04:39Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Yavaş okuma](https://tr.wikipedia.org/wiki/Yava%C5%9F_okuma?oldid=33760708) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Yavaş okuma",
+    "oldid": 33760708,
+    "revision_timestamp": "2024-09-06T17:04:24Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Yava%C5%9F_okuma?oldid=33760708",
+    "redirected_from": "Yavaş okuma",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Yavaş okuma",
+        "oldid": 33760708,
+        "permalink": "https://tr.wikipedia.org/wiki/Yava%C5%9F_okuma?oldid=33760708"
+      }
+    ],
+    "record_id": "yavas-okuma"
+  }
+}

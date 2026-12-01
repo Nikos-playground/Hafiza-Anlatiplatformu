@@ -1,0 +1,24 @@
+{
+  "record_id": "harf-1928",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "medeni-1926",
+      "title": "Medeni Kanun (1926)",
+      "score": 1.0
+    },
+    {
+      "id": "kadin-1934",
+      "title": "Kadınlara seçme hakkı (Türkiye)",
+      "score": 0.7
+    },
+    {
+      "id": "cumhuriyet-1923",
+      "type": "E5_Event",
+      "title": "Türkiye Cumhuriyeti'nin ilanı",
+      "score": 0.6,
+      "reason": "Cumhuriyet reformları"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

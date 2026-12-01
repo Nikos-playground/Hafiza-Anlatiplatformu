@@ -1,0 +1,50 @@
+{
+  "record_id": "kudus",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "mescid-i-aksa",
+      "title": "Mescid-i Aksa",
+      "score": 0.99,
+      "reason": "Ortak kavram: kudüs"
+    },
+    {
+      "id": "arap-2010",
+      "title": "Arap Baharı",
+      "score": 0.99,
+      "reason": "Ortak kavram: biri"
+    },
+    {
+      "id": "selahaddin-eyyubi",
+      "title": "Selahaddin Eyyûbî",
+      "score": 0.99,
+      "reason": "Ortak kavram: kudüs"
+    },
+    {
+      "id": "eyyubiler",
+      "title": "Eyyûbîler",
+      "score": 0.99,
+      "reason": "Ortak kavram: ele"
+    },
+    {
+      "id": "holokost-1941",
+      "title": "Holokost",
+      "score": 0.99,
+      "reason": "Ortak kavram: olmuştur"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "izmir-arkeoloji-muzesi",
+      "title": "İzmir Arkeoloji Müzesi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "truva-savasi",
+      "title": "Truva Savaşı",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "record_id": "senetli-kolelik",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "rus-edebiyati",
+      "title": "Rus edebiyatı",
+      "score": 0.99,
+      "reason": "Ortak kavram: göç"
+    },
+    {
+      "id": "sanayi-1760",
+      "title": "Sanayi Devrimi: makine çağı",
+      "score": 0.99,
+      "reason": "Ortak kavram: arasındaki"
+    },
+    {
+      "id": "irlanda-da-islam",
+      "title": "İrlanda'da İslam",
+      "score": 0.99,
+      "reason": "Ortak kavram: göç"
+    },
+    {
+      "id": "amerika-birlesik-devletleri",
+      "title": "Amerika Birleşik Devletleri",
+      "score": 0.99,
+      "reason": "Ortak kavram: daki"
+    },
+    {
+      "id": "iran-tarihi",
+      "title": "İran tarihi",
+      "score": 0.99,
+      "reason": "Ortak kavram: arasındaki"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "turkiye-de-medya",
+      "title": "Türkiye'de medya",
+      "score": 0.96,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "almanya-turkiye-iliskileri",
+      "title": "Almanya-Türkiye ilişkileri",
+      "score": 0.96,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

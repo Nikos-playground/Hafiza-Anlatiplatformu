@@ -1,0 +1,52 @@
+{
+  "id": "hizir-adnan",
+  "type": "E5_Event",
+  "title": "Hızır Adnan",
+  "time_span": {
+    "begin": "1978",
+    "end": "2023"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "sosyoloji",
+  "core_sentence": "Hızır Adnan Muhammed Musa (Arapça: Hızır Adnan Muhammed Musa, 24 Mart 1978 - 2 Mayıs 2023), Filistinli bir aktivist.",
+  "detail_sentences": [
+    "Hızır Adnan Muhammed Musa (Arapça: Hızır Adnan Muhammed Musa, 24 Mart 1978 - 2 Mayıs 2023), Filistinli bir aktivist.",
+    "İsrail'in hapishanesinde tutsak olan bu öğrenci 86 gün açlık grevi yaptıktan sonra öldü.",
+    "Hızır 12 kez cezaevinde yargısız gözaltı altındaydı.",
+    "Yargısız gözaltında İsrail, herhangi bir yasal suçlama olmadan insanları 6 aylık sürelerle gözaltına tutabilir.",
+    "15 Haziran 2015'e kadar, İsrail makamları Hızır Adnan'ı resmi olarak suçlamadı, ancak onu \"bölgenin emniyetini tehdit eden faaliyetler\" gibi nedenlerle defalarca gözaltına aldı.",
+    "2000'lerin başında Hızır, Filistin İslami Cihat Örgütü'nün sözcüsüydü.",
+    "Geçmişte söz konusu grubun bir üyesi olduğu için mahkûm edilmiş olmasına rağmen, eşi 2012'de Hızır'ın dört yıldır PIJ ile ilişkisi olmadığını ve militan faaliyetlerde hiçbir zaman rol oynamadığını iddia etti.",
+    "Hızır, 2011 yılının Aralık ayında tutuklandı ve idari gözetim altındaydı.",
+    "Ertesi gün gözaltı koşullarını, İsrail'in idari gözaltı politikasını ve İsrail işgali altındaki Filistinlilere yönelik davranışı protesto etmek için açlık grevini başladı.",
+    "Hızır Adnan diğer Filistinli tutsaklar tarafından sürdürülen uzun süreli açlık grevinin kurucusuydu.",
+    "87 günlük açlık grevinin ardından 2 Mayıs 2023'te cezaevinde öldü.",
+    "Karısının söylediklerine göre, İsrail Hızır'ın bir sivil hastaneye nakledilmesine karşı çıktı."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/H%C4%B1z%C4%B1r_Adnan?oldid=35482743",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:19:50Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Hızır Adnan](https://tr.wikipedia.org/wiki/H%C4%B1z%C4%B1r_Adnan?oldid=35482743) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Hızır Adnan",
+    "oldid": 35482743,
+    "revision_timestamp": "2025-06-16T18:13:42Z",
+    "permalink": "https://tr.wikipedia.org/wiki/H%C4%B1z%C4%B1r_Adnan?oldid=35482743",
+    "redirected_from": "Hızır Adnan",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Hızır Adnan",
+        "oldid": 35482743,
+        "permalink": "https://tr.wikipedia.org/wiki/H%C4%B1z%C4%B1r_Adnan?oldid=35482743"
+      }
+    ],
+    "record_id": "hizir-adnan"
+  }
+}

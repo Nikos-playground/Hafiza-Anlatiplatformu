@@ -1,0 +1,50 @@
+{
+  "record_id": "berlin",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "berlin-duvari-nin-yikilisi",
+      "title": "Berlin Duvarı'nın Yıkılışı",
+      "score": 0.99,
+      "reason": "Ortak kavram: doğu"
+    },
+    {
+      "id": "almanya-tarihi",
+      "title": "Almanya tarihi",
+      "score": 0.99,
+      "reason": "Ortak kavram: krallığı"
+    },
+    {
+      "id": "kant-1781",
+      "title": "Kant'ın Eleştiri'si",
+      "score": 0.99,
+      "reason": "Ortak kavram: çağı"
+    },
+    {
+      "id": "berlin-1961",
+      "title": "Berlin Duvarı",
+      "score": 0.99,
+      "reason": "Ortak kavram: doğu"
+    },
+    {
+      "id": "nazi-almanyasi",
+      "title": "Nazi Almanyası",
+      "score": 0.99,
+      "reason": "Ortak kavram: ardından"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "holokost-1941",
+      "title": "Holokost",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "renesans-1400",
+      "title": "Rönesans: insan merkezli dönüşüm",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

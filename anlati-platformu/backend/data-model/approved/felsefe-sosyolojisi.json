@@ -1,0 +1,45 @@
+{
+  "id": "felsefe-sosyolojisi",
+  "type": "E5_Event",
+  "title": "Felsefe sosyolojisi",
+  "time_span": {
+    "begin": "2000",
+    "end": "2000"
+  },
+  "actors": [],
+  "place": "Dünya",
+  "discipline": "felsefe",
+  "core_sentence": "Felsefe sosyolojisi veya felsefi sosyoloji, felsefe üzerindeki toplumsal etkinin yanı sıra felsefi düşüncenin toplum üzerindeki etkisini anlamaya çalışan hem sosyoloji hem de felsefenin akademik bir disiplinidir.",
+  "detail_sentences": [
+    "Felsefe sosyolojisi veya felsefi sosyoloji, felsefe üzerindeki toplumsal etkinin yanı sıra felsefi düşüncenin toplum üzerindeki etkisini anlamaya çalışan hem sosyoloji hem de felsefenin akademik bir disiplinidir.",
+    "Felsefe sosyolojisinin teoriye dayalı empirik bir sosyoloji dalı haline gelmesi ise 1980'lere dayanır.",
+    "Sosyolojinin geçmişi, toplum ve toplumsal konularda felsefe ile iç içedir. Karl Marx ve Émile Durkheim gibi önde gelen sosyologlar, felsefi geçmişe sahiptirler.",
+    "Sosyoloji ve felsefe birbirlerinden net bir şekilde ayrılmazlar.Aydınlanma Çağında empirizmin yükselişiyle pekiştirilen doğal dünya iddialarından geri çekilen felsefe, bunun yerine hem onun bilgiyi \"bilme\" yolunun eleştirisine hem de diğer disiplinlerin bilgi ya da epistemolojiye ilişkin iddialarına odaklandı.",
+    "Bu nedenle, sosyoloji ve felsefe birbirlerinin ortak keşiflerini inceleyen iki disiplin örneğidir.",
+    "Felsefenin etkilerinin yer aldığı sosyal koşulları, gerçeği ve bilgiyi sosyal keşfetme anlayışımızı çerçevelemeye çalışır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Felsefe_sosyolojisi?oldid=32808518",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Felsefe sosyolojisi](https://tr.wikipedia.org/wiki/Felsefe_sosyolojisi?oldid=32808518) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Felsefe sosyolojisi",
+    "oldid": 32808518,
+    "revision_timestamp": "2024-05-19T12:57:00Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Felsefe_sosyolojisi?oldid=32808518",
+    "redirected_from": "Felsefe sosyolojisi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Felsefe sosyolojisi",
+        "oldid": 32808518,
+        "permalink": "https://tr.wikipedia.org/wiki/Felsefe_sosyolojisi?oldid=32808518"
+      }
+    ]
+  }
+}

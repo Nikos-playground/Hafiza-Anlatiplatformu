@@ -1,0 +1,53 @@
+{
+  "id": "sosyoloji-tarihi",
+  "type": "E5_Event",
+  "title": "Sosyoloji tarihi",
+  "time_span": {
+    "begin": "2000",
+    "end": "2000"
+  },
+  "actors": [],
+  "place": "Çin",
+  "discipline": "sosyoloji",
+  "core_sentence": "Sosyoloji; bilimsel bir disiplin olarak öncelikle, aydınlanma düşüncesinin yanı sıra, Fransız Devrimi'nden kısa bir süre sonra pozitivist bir toplum bilimi olarak ortaya çıktı.",
+  "detail_sentences": [
+    "Sosyoloji; bilimsel bir disiplin olarak öncelikle, aydınlanma düşüncesinin yanı sıra, Fransız Devrimi'nden kısa bir süre sonra pozitivist bir toplum bilimi olarak ortaya çıktı.",
+    "Sosyoloji oluşumu, modernite, kapitalizm, kentleşme, rasyonalizasyon, sekülerleşme, sömürgeleştirme ve emperyalizm gibi konulara tepki olarak ortaya çıkan bilim felsefesi ve bilgi felsefesindeki çeşitli kilit hareketlere borçludur.",
+    "Bu; sosyal dinamiklerin teorik açıklamalarından ayrılan, sosyal araştırmaya sosyoloji disiplininden bir dereceye kadar özerklik verdi.",
+    "Sosyoloji etrafında şimdiki zamanın fikirlerini geçmişe sokmak için şimdiciliğe dikkat etmek önemlidir.",
+    "Aşağıda, bugün sosyolojinin ne olduğunu bildiğimizi yansıtan ve onları sosyoloji etrafında bilgi geliştirmede önemli figürler olarak konumlandıran güçlü yöntemler ve eleştiriler geliştiren figürleri görüyoruz.",
+    "Ancak, \"sosyoloji\" terimi bu dönemde mevcut değildi ve bu daha önceki çabaları sosyolojinin daha geniş tarihine dahil etmek için dikkatli bir dil gerektiriyordu.",
+    "Kullanılacak daha uygun bir terim, sosyolojinin kaba bileşenlerinin mevcut olduğunu, ancak bugün onu kavramsallaştırdığımız şekliyle sosyoloji olarak anlamak için tanımlanmış bir şekli veya etiketi olmadığını ana hatlarıyla belirten proto-sosyoloji olarak tanımlar.",
+    "yüzyılın sonlarında, ortaya çıkan aşamaları sırasında, sosyolojik tartışmalar, kurumları, toplumsallaşma birimleri ve gözetim araçları dahil olmak üzere modern ulus devlet'in ortaya çıkışına özel ilgi gösterdi.",
+    "Bu itibarla, Aydınlanma'dan ziyade modernite kavramına yapılan vurgu, sosyolojik söylemi klasik siyaset felsefesinden sıklıkla ayırır.",
+    "Aynı şekilde, daha geniş anlamda toplumsal analiz, felsefenin ortak stoğunda kökenlere sahiptir, bu nedenle sosyolojik alandan önce gelir.",
+    "Çeşitli nicel sosyal araştırma teknikleri, hükûmetler, işletmeler ve kuruluşlar için ortak araçlar haline geldi ve diğer sosyal bilimlerde de kullanım buldu.",
+    "Benzer şekilde, \"sosyal bilim\", insanları, etkileşimi, toplumu veya kültürü inceleyen çeşitli disiplinlere atıfta bulunmak için bir şemsiye terim olarak kullanılmaya başlandı.",
+    "Sosyolojinin bir kelime, kavram ve popüler terminoloji olarak kodlanması, Emmanuel Joseph Sieyès ve bu noktadan sonraki rakamlarla tanımlanır.",
+    "yüzyıl: sosyal çatışma ve değişim üzerine erken çalışmalar"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Sosyoloji_tarihi?oldid=34475656",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Sosyoloji tarihi](https://tr.wikipedia.org/wiki/Sosyoloji_tarihi?oldid=34475656) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Sosyoloji tarihi",
+    "oldid": 34475656,
+    "revision_timestamp": "2024-12-12T13:59:34Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Sosyoloji_tarihi?oldid=34475656",
+    "redirected_from": "Sosyoloji tarihi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Sosyoloji tarihi",
+        "oldid": 34475656,
+        "permalink": "https://tr.wikipedia.org/wiki/Sosyoloji_tarihi?oldid=34475656"
+      }
+    ]
+  }
+}

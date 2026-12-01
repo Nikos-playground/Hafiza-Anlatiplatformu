@@ -1,0 +1,50 @@
+{
+  "record_id": "islam-cumhuriyeti",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "timur-imparatorlugu",
+      "title": "Timur İmparatorluğu",
+      "score": 0.99,
+      "reason": "Ortak kavram: slam"
+    },
+    {
+      "id": "kazakistan-da-bilim-ve-teknoloji",
+      "title": "Kazakistan'da bilim ve teknoloji",
+      "score": 0.99,
+      "reason": "Ortak kavram: yılları"
+    },
+    {
+      "id": "turkiye-cumhurbaskani",
+      "title": "Türkiye cumhurbaşkanı",
+      "score": 0.99,
+      "reason": "Ortak kavram: devlet"
+    },
+    {
+      "id": "arap-2010",
+      "title": "Arap Baharı",
+      "score": 0.99,
+      "reason": "Ortak kavram: hük"
+    },
+    {
+      "id": "bilim-akademisi",
+      "title": "Bilim Akademisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: kasım"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "turkiye-tarihi",
+      "title": "Türkiye tarihi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "turkiye-yugoslavya-iliskileri",
+      "title": "Türkiye-Yugoslavya ilişkileri",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "record_id": "kuzey-amerika-nin-kesfi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "kuzey-hacli-seferleri",
+      "title": "Kuzey Haçlı Seferleri",
+      "score": 0.99,
+      "reason": "Ortak kavram: avrupa"
+    },
+    {
+      "id": "amerika-1492",
+      "title": "Amerika'nın keşfi ve Kolomb",
+      "score": 0.99,
+      "reason": "Ortak kavram: orta"
+    },
+    {
+      "id": "hacims-seferleri-1095",
+      "title": "Haçlı Seferleri'nin ilanı",
+      "score": 0.99,
+      "reason": "Ortak kavram: avrupa"
+    },
+    {
+      "id": "karolenj-imparatorlugu",
+      "title": "Karolenj İmparatorluğu",
+      "score": 0.99,
+      "reason": "Ortak kavram: avrupa"
+    },
+    {
+      "id": "amerika-birlesik-devletleri",
+      "title": "Amerika Birleşik Devletleri",
+      "score": 0.99,
+      "reason": "Ortak kavram: avrupalı"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "arap-birligi",
+      "title": "Arap Birliği",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "baktriya-margiyana-arkeoloji-bolgesi",
+      "title": "Baktriya-Margiyana Arkeoloji Bölgesi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

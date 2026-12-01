@@ -1,0 +1,50 @@
+{
+  "record_id": "chapultepec",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "diyarbakir-arkeoloji-muzesi",
+      "title": "Diyarbakır Arkeoloji Müzesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: kalesi"
+    },
+    {
+      "id": "ulusal-arkeoloji-muzesi-tiran",
+      "title": "Ulusal Arkeoloji Müzesi (Tiran)",
+      "score": 0.99,
+      "reason": "Ortak kavram: modern"
+    },
+    {
+      "id": "makedonya-ulusal-arkeoloji-muzesi",
+      "title": "Makedonya Ulusal Arkeoloji Müzesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: başkenti"
+    },
+    {
+      "id": "bodrum-kalesi",
+      "title": "Bodrum Kalesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: üzerinde"
+    },
+    {
+      "id": "kudus-arkeoloji-parki",
+      "title": "Kudüs Arkeoloji Parkı",
+      "score": 0.99,
+      "reason": "Ortak kavram: sıra"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "postmodern-felsefe",
+      "title": "Postmodern felsefe",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "dunya-siyasi-tarihi",
+      "title": "Dünya siyasi tarihi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

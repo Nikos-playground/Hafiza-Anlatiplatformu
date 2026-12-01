@@ -1,0 +1,86 @@
+{
+  "title": "CIDOC CRM Eşleme Tablosu",
+  "version": "0.1.0",
+  "status": "taslak — onay bekliyor",
+  "note": "Bu dosya bir şema önerisidir. Uygulamaya geçirilmeden önce kullanıcı onayı gerekir; onaysız değişiklik yapılmaz.",
+  "classes": {
+    "E5_Event": {
+      "cidoc": "E5 Event",
+      "label": "Olay",
+      "mapped_fields": ["id", "title", "time_span", "actors", "place", "discipline"]
+    },
+    "E39_Actor": {
+      "cidoc": "E39 Actor",
+      "label": "Aktör",
+      "mapped_fields": ["id", "title"]
+    },
+    "E53_Place": {
+      "cidoc": "E53 Place",
+      "label": "Yer",
+      "mapped_fields": ["id", "title", "place"]
+    },
+    "E55_Type": {
+      "cidoc": "E55 Type",
+      "label": "Tür / disiplin",
+      "mapped_fields": ["id", "title", "discipline"]
+    },
+    "NarrativeUnit": {
+      "cidoc": null,
+      "label": "Anlatı Birimi",
+      "mapped_fields": ["core_sentence", "detail_sentences"],
+      "note": "CIDOC CRM'de doğrudan karşılığı yoktur. Yerel sınıftır; E73 Information Object ile ilişkilendirilebilir."
+    }
+  },
+  "properties": {
+    "title": {
+      "cidoc": "P102 has title",
+      "range": "E35 Title",
+      "domain": "E1 CRM Entity"
+    },
+    "time_span": {
+      "cidoc": "P4 has time-span",
+      "range": "E52 Time-Span",
+      "domain": "E5 Event"
+    },
+    "actors": {
+      "cidoc": "P11 had participant",
+      "range": "E39 Actor",
+      "domain": "E5 Event"
+    },
+    "place": {
+      "cidoc": "P7 took place at",
+      "range": "E53 Place",
+      "domain": "E5 Event"
+    },
+    "discipline": {
+      "cidoc": "P2 has type",
+      "range": "E55 Type",
+      "domain": "E1 CRM Entity"
+    },
+    "references": {
+      "cidoc": "P67 refers to",
+      "range": "E1 CRM Entity",
+      "domain": "E1 CRM Entity"
+    },
+    "core_sentence": {
+      "cidoc": null,
+      "range": "E73 Information Object",
+      "note": "Yerel anlatı alanı; kademeli erişimin ilk katmanı. CIDOC CRM karşılığı yoruma açıktır."
+    },
+    "detail_sentences": {
+      "cidoc": "P129 is about",
+      "range": "E1 CRM Entity",
+      "domain": "E73 Information Object",
+      "note": "Tam metin katmanı; metin lisansı ayrı doğrulanır."
+    }
+  },
+  "project_specific_metadata": {
+    "source_url": "Kaynak adresi (CIDOC CRM dışı proje alanı).",
+    "license": "Lisans kodu (CIDOC CRM dışı proje alanı).",
+    "license_verified": "Lisans doğrulama durumu (CIDOC CRM dışı proje alanı).",
+    "anonymized": "Anonim koruma durumu (CIDOC CRM dışı proje alanı).",
+    "collected_at": "Toplama zamanı (CIDOC CRM dışı proje alanı).",
+    "language": "Dil kodu (CIDOC CRM dışı proje alanı).",
+    "attribution_text": "Atıf metni (CIDOC CRM dışı proje alanı)."
+  }
+}

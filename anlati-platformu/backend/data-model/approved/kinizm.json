@@ -1,0 +1,57 @@
+{
+  "id": "kinizm",
+  "type": "E5_Event",
+  "title": "Kinizm",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "felsefe",
+  "core_sentence": "Kinizm ya da sinizm, Sofist Gorgias'ın ve daha sonra da Sokrates'in öğrencisi olan Antisthenes'in öğretisidir.",
+  "detail_sentences": [
+    "Kinizm ya da sinizm, Sofist Gorgias'ın ve daha sonra da Sokrates'in öğrencisi olan Antisthenes'in öğretisidir.",
+    "Antisthenes, Kynosarges Gymnasionda okulunu kurmuştur.",
+    "Kinik okulun, kyon kelimesinden türediği söylenmektedir; kyon ise köpek ya da köpeksi anlamındadır.",
+    "Kinik okul, Sokratesçi okullardan biri kabul edilir.",
+    "Anthisthenes mutluluğa ancak erdemle ulaşılacağını ve bu erdemin de dünyevi hazları yadsımakla mümkün olabileceğini (mülkiyet, aile, din vb. değer ve yargıları reddederek) savunmuştur.",
+    "Kinizme ün kazandıran, dolayısıyla kinizmin yayılmasını sağlayan Diogenes'tir.",
+    "Diogenes bu öğretiyi eyleme dönüştürmüştür ve gerçek erdeme ancak bu şekilde ulaşılacağını savunmuştur.",
+    "Rivayete göre Diogenes yaşamını bir fıçının içinde devam ettirmeye vardırarak, toplumsal gereksinmelerden kendisini tamamen yalıtmaya yönelmiştir.",
+    "Kiniklerin temel felsefi konumları, zamanın uygarlık değerlerine yönelik aldırmaz tavırları ve eleştirel yaklaşımları tarafından şekillenir.",
+    "Onların temel etik ilkesi erdemdir ve bundan anladıkları da, insanın özgürlüğü ve kendi iç bağımsızlığı ile yaşamını sürdürmesidir.",
+    "İnsan, her tür gereksinmeye olan bağımlılığından kurtulmalıdır.",
+    "Dolayısıyla böyle bir erdem anlayışı, bilgi ile temellendirilir; yani, insan ancak bilgilenme aracılığıyla kendisini kuşatmış olan gereksemelerden sıyrılabilir.",
+    "Onlar açısından bilgi ve ahlaki ilkeler bu nedenle salt soyut bir bilme meselesi değil, somut yaşamda yaşanması gereken şeylerdir.",
+    "Kinik filozoflar, bütün bu yaklaşımlarına uygun bir kişilik örneği olarak Sokrates'e işaret ederler.",
+    "Kinizme göre, insan kendi kendisine dayanmalıdır ki erdemli, yani kendine yetebilen bir kişi olabilsin.",
+    "İnsanın doğaya karşı geliştirdiği toplumsallık, büyük ölçüde gereksiz ve yozlaştırıcı nitelikler arz eder; kinikler buna karşı doğal ve sade yaşamı öne çıkarırlar.",
+    "Sofistler Sokratesçi okullar Babailik Melamilik Stoacılık Bilinen kinik filozoflar."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Kinizm?oldid=37913002",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:20:06Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Kinizm](https://tr.wikipedia.org/wiki/Kinizm?oldid=37913002) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Kinizm",
+    "oldid": 37913002,
+    "revision_timestamp": "2026-09-07T23:55:13Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Kinizm?oldid=37913002",
+    "redirected_from": "Kinizm",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Kinizm",
+        "oldid": 37913002,
+        "permalink": "https://tr.wikipedia.org/wiki/Kinizm?oldid=37913002"
+      }
+    ],
+    "record_id": "kinizm"
+  }
+}

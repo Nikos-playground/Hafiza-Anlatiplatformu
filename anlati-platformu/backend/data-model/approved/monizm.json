@@ -1,0 +1,52 @@
+{
+  "id": "monizm",
+  "type": "E5_Event",
+  "title": "Monizm",
+  "time_span": {
+    "begin": "2000",
+    "end": "2000"
+  },
+  "actors": [],
+  "place": "Çin",
+  "discipline": "felsefe",
+  "core_sentence": "Monizm ya da bircilik, her şeyin bir tek zorunluluğun, ilkenin, madde ve enerjiden olduğunu iddia eden veya tek bir tözden kaynaklandığını savunan felsefi görüş.",
+  "detail_sentences": [
+    "Monizm ya da bircilik, her şeyin bir tek zorunluluğun, ilkenin, madde ve enerjiden olduğunu iddia eden veya tek bir tözden kaynaklandığını savunan felsefi görüş.",
+    "Monizm, mutlak olarak iki tür madde (veya zorunluluk, ilke) olduğunu ileri süren dualizmden ve mutlak olarak birçok türde madde (veya zorunluluk, ilke) olduğunu ileri süren pluralizmden ayrılmaktadır.",
+    "\"Monizm\" terimi ilk olarak Alman düşünürü Christian von Wolff tarafından kullanılmıştır.",
+    "Felsefe alanında temel sorulardan biri olan teklik-çokluk sorununa çokluğun da aslında tek olabileceği görüşünü getirmektedir.",
+    "Ruhsal olanın maddeden kaynaklandığını savlayan maddecilik ve tinsel olan ilk kaynak olarak gören düşüncecilik birci felsefi akımlardır.",
+    "Genellikle monizmin panteizm, panenteizm ve içkin bir Tanrı inanışı ile ilişkili olduğu düşünülür.",
+    "Monismus, Yunanca yalnız demek olan monos sözcüğünden türetilmiş olan bir terimdir.",
+    "Orhan Hançerlioğlu tarafından yazılan Felsefe Ansiklopedisi - Kavramlar ve Akımlar adlı yapıtın Cilt I, s.179'da tekçilik ve bircilik sözcükleri monismus teriminin Türkçe karşılığı olarak kullanılmıştır.",
+    "Ayrıca, saltçılık (absolutizm) ve monad da monizmle yakından ilgilidir.",
+    "İlk temsilcisinin Parmenides olduğu bilinmektedir.",
+    "Pisagor da monist olarak bilinmektedir.",
+    "\"Bir\" sayısı Pisagor'a göre mutlak ve kutsaldır.",
+    "Aynı zamanda Çok'u da içinde barındırmaktadır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Monizm?oldid=35263810",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Monizm](https://tr.wikipedia.org/wiki/Monizm?oldid=35263810) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Monizm",
+    "oldid": 35263810,
+    "revision_timestamp": "2025-04-25T00:57:23Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Monizm?oldid=35263810",
+    "redirected_from": "Monizm",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Monizm",
+        "oldid": 35263810,
+        "permalink": "https://tr.wikipedia.org/wiki/Monizm?oldid=35263810"
+      }
+    ]
+  }
+}

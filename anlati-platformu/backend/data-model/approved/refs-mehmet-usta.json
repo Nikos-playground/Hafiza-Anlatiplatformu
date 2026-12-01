@@ -1,0 +1,31 @@
+{
+  "record_id": "mehmet-usta",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "ayhan-aktar",
+      "title": "Ayhan Aktar",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "istanbul-sehir-universitesi",
+      "title": "İstanbul Şehir Üniversitesi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kuresel-sehir",
+      "title": "Küresel şehir",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "mehmet-karakas",
+      "title": "Mehmet Karakaş",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

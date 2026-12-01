@@ -1,0 +1,53 @@
+{
+  "id": "biyografi",
+  "type": "E5_Event",
+  "title": "Biyografi",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "edebiyat",
+  "core_sentence": "Biyografi ya da yaşam öyküsü, bir kişinin yaşamını ayrıntılı bir biçimde açıklayan bir edebiyat türüdür.",
+  "detail_sentences": [
+    "Biyografi ya da yaşam öyküsü, bir kişinin yaşamını ayrıntılı bir biçimde açıklayan bir edebiyat türüdür.",
+    "Kişi kendi hayatını anlatıyorsa buna otobiyografi, şairlerin yaşam hikâyesi anlatılıyorsa da buna tezkire denir.",
+    "Biyografiler eğitim, iş, ilişkiler ve ölüm gibi temel olaylardan daha fazlasını içerir.",
+    "Bir biyografi, bir konunun yaşam öyküsünü sunar, deneyimle ilgili samimi ayrıntılar da dahil olmak üzere yaşamlarının çeşitli yönlerini vurgular ve öznenin kişiliğinin bir analizini içerir.",
+    "Biyografik eserler genellikle kurgusal değildir, ancak kurgu bir kişinin hayatını betimlemek için de kullanılabilir.",
+    "Biyografik kapsamın derinlemesine bir biçimine eski yazı denir.",
+    "Edebiyattan filme kadar çeşitli mecralarda yapılan çalışmalar biyografi olarak bilinen edebiyat türünü oluşturur.",
+    "Plutarkhos'un Paralel Yaşamları klasik biyografi yazımını etkileyen bir eserdi.",
+    "Biyografi sözcüğü biyo+grafi sözcüklerinin birleştirilmesi ile oluşturulmuştur.",
+    "Bilimsel biyografi(Monografi): bireyin hayatının eleştirisel bir tutumla, araştırma ve incelemelere dayalı olarak anlatıldığı biyografi türüdür.",
+    "Biyografik roman: Kişinin yaşıyormuş gibi ve roman kurgusuyla anlatılıp kişisel özellikleri ve hayatının tanıtıldığı biyografi türüdür.",
+    "Nekroloji: Yakın zamanda ölmüş kişilerin iyi özelliklerinin anıldığı, genellikle gazete ve dergilerde yayımlanan biyografi türüdür.",
+    "Portre: Ele alınan kişinin kronolojik olarak hayatını aktarmak yerine, kişiliğinin nitelikleri tasvirlenerek anlatılır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Biyografi?oldid=37877116",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:27:00Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Biyografi](https://tr.wikipedia.org/wiki/Biyografi?oldid=37877116) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Biyografi",
+    "oldid": 37877116,
+    "revision_timestamp": "2026-09-04T07:36:24Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Biyografi?oldid=37877116",
+    "redirected_from": "Biyografi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Biyografi",
+        "oldid": 37877116,
+        "permalink": "https://tr.wikipedia.org/wiki/Biyografi?oldid=37877116"
+      }
+    ],
+    "record_id": "biyografi"
+  }
+}

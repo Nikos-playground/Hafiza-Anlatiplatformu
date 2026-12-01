@@ -1,0 +1,46 @@
+{
+  "id": "canakkale-arkeoloji-muzesi",
+  "type": "E5_Event",
+  "title": "Çanakkale Arkeoloji Müzesi",
+  "time_span": {
+    "begin": "1960",
+    "end": "2020"
+  },
+  "actors": [],
+  "place": "Dünya",
+  "discipline": "antropoloji",
+  "core_sentence": "Çanakkale Arkeoloji Müzesi, 1984 yılı ile 2018 yılları arasında Çanakkale ve çevresindeki arkeolojik buluntuların sergilendiği müze.",
+  "detail_sentences": [
+    "Çanakkale Arkeoloji Müzesi, 1984 yılı ile 2018 yılları arasında Çanakkale ve çevresindeki arkeolojik buluntuların sergilendiği müze.",
+    "Çanakkale Arkeoloji Müzesi'ne ev sahipliği yapan bina müzenin taşınmasından sonra gerçekleşen tadilatlar sonrasında 2020 yılı Ocak ayında Mehmet Akif Ersoy İl Halk Kütüphanesi olarak hizmet vermeye başlamıştır.",
+    "Müze içeriği, 2018 yılında kurulan Troya Müzesi (veya Truva Müzesi)'ne taşınmıştır.",
+    "Bina, Çanakkale Boğazı'nın Anadolu yakasında yer almaktadır. Truva harabelerine yakındır.",
+    "Sergi salonlarındaki ana öğeler, Troia, Assos, Apollon Smintheion, Tenedos ve Alexandria Troas gibi Çanakkale çevresindeki çeşitli kalıntılardan elde edilen eserlerdi. Eşyalardan bazıları mermer heykeller, steller, aydınlatma aletleri, pişmiş toprak ve bronz mutfak eşyaları, cam eşyalar ve süs eşyalarıydı. Ahameniş İmparatorluğu'na ait renkli bir lahit ve Polyxena lahdi dikkat çeken eserler arasında.",
+    "2020 yılı Ocak ayından itibaren Mehmet Akif Ersoy İl Halk Kütüphanesi olarak hizmet veren bina.",
+    "1960 yılında terk edilmiş bir kilise müze olarak açıldı."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/%C3%87anakkale_Arkeoloji_M%C3%BCzesi?oldid=36597388",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Çanakkale Arkeoloji Müzesi](https://tr.wikipedia.org/wiki/%C3%87anakkale_Arkeoloji_M%C3%BCzesi?oldid=36597388) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Çanakkale Arkeoloji Müzesi",
+    "oldid": 36597388,
+    "revision_timestamp": "2026-01-02T17:32:51Z",
+    "permalink": "https://tr.wikipedia.org/wiki/%C3%87anakkale_Arkeoloji_M%C3%BCzesi?oldid=36597388",
+    "redirected_from": "Çanakkale Arkeoloji Müzesi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Çanakkale Arkeoloji Müzesi",
+        "oldid": 36597388,
+        "permalink": "https://tr.wikipedia.org/wiki/%C3%87anakkale_Arkeoloji_M%C3%BCzesi?oldid=36597388"
+      }
+    ]
+  }
+}

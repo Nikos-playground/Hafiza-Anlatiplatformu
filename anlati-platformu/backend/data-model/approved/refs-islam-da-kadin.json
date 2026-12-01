@@ -1,0 +1,50 @@
+{
+  "record_id": "islam-da-kadin",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "kahire",
+      "title": "Kahire",
+      "score": 0.99,
+      "reason": "Ortak kavram: devam"
+    },
+    {
+      "id": "arap-birligi",
+      "title": "Arap Birliği",
+      "score": 0.99,
+      "reason": "Ortak kavram: genel"
+    },
+    {
+      "id": "seriat",
+      "title": "Şeriat",
+      "score": 0.99,
+      "reason": "Ortak kavram: ancak"
+    },
+    {
+      "id": "kur-an",
+      "title": "Kur'an",
+      "score": 0.99,
+      "reason": "Ortak kavram: ait"
+    },
+    {
+      "id": "ekonomi-egitimi",
+      "title": "Ekonomi eğitimi",
+      "score": 0.99,
+      "reason": "Ortak kavram: edilen"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "turkiye",
+      "title": "Türkiye",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bilim-transistor-1947",
+      "title": "Transistör: Bell Labs",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

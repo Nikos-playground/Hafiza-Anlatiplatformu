@@ -1,0 +1,50 @@
+{
+  "record_id": "bilim-ve-teknoloji-tarihi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "teknoloji-tarihi",
+      "title": "Teknoloji tarihi",
+      "score": 0.99,
+      "reason": "Ortak kavram: tarihi"
+    },
+    {
+      "id": "arkeoloji",
+      "title": "Arkeoloji",
+      "score": 0.99,
+      "reason": "Ortak kavram: antik"
+    },
+    {
+      "id": "bilim-ve-utopya",
+      "title": "Bilim ve Ütopya",
+      "score": 0.99,
+      "reason": "Ortak kavram: tarihi"
+    },
+    {
+      "id": "teknoloji",
+      "title": "Teknoloji",
+      "score": 0.99,
+      "reason": "Ortak kavram: teknoloji"
+    },
+    {
+      "id": "bilim-yapayzeka-2022",
+      "title": "Yapay Zekâ: ChatGPT ve LLM'ler",
+      "score": 0.99,
+      "reason": "Ortak kavram: insan"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "sosyoloji",
+      "title": "Sosyoloji",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "filozof",
+      "title": "Filozof",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

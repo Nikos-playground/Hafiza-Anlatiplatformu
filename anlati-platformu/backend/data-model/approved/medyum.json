@@ -1,0 +1,58 @@
+{
+  "id": "medyum",
+  "type": "E5_Event",
+  "title": "Medyum",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "bilim",
+  "core_sentence": "Medyum, ruhlar alemi ile iletişime geçebildiğini ve ölülerle canlılar arasında iletişim kurabildiğini iddia eden kişi.",
+  "detail_sentences": [
+    "Medyum, ruhlar alemi ile iletişime geçebildiğini ve ölülerle canlılar arasında iletişim kurabildiğini iddia eden kişi.",
+    "Türkçeye Fransızcadan geçen sözcüğün kökeni Latince medium (aracı) sözcüğüne dayanır.",
+    "Spiritüalizm sözlüklerinde \"dünyadaki bedenini terk etmiş ruhlarla irtibat kurarak onlardan aldıkları tesirleri çeşitli tezahürler halinde dünyaya yansıtan, psişik bakımdan duyarlı (hassas) kimselere (zihinsel medyumlar) veya herhangi bir ruhsal irtibat söz konusu olmaksızın paranormal fenomenler ortaya koyabilen özel yeteneklere sahip kimselere (fiziksel medyumlar) verilen ad\" olarak tanımlanır.",
+    "Bu tanımdan da anlaşılabileceği gibi bir medyumun paranormal bir fenomen ortaya koymasında medyumun ruhundan başka bir ruhun var olması şart değildir.",
+    "Yani medyumun ruhundan başka bir ruhun söz konusu olmadığı medyumnik tezahürlerin de olduğuna inanılır.",
+    "Spiritüalist anlayışa göre, medyumluk yeteneğine sahip olmak bir hüner değildir ve spiritüalist etik anlayışına göre, kişinin bu yeteneğini asla yanlış yollarda veya çıkâr amacıyla kullanmaması gerekir.",
+    "Neo-spiritüalist terminolojide medyumluk yalnızca psişik duyarlı olmaktan ibaret değildir; medyum, medyumluk hakkında yeterince, görgü, bilgi ve deneyime sahip olmasının yanı sıra, medyumluğun gereklerini, vazifelerini, sorumluluklarını yeterince bilen ve uygulayan kimseye denir.",
+    "Üstelik, medyumun gereken niteliklere sahip olması da yeterli değildir; o niteliklere medyumu transa sokan ve yönlendiren operatörün de sahip olması gerekir.",
+    "Medyumluk medyumda dünyasal idrak ve iradenin görünüp görünmemesi bakımından üç grupta ele alınır: Medyum yaptığı işleri idrak ettiği gibi, bunların kendi iradesi dahilinde meydana geldiğini bilir.",
+    "Sezgisel (entüvitif) medyumluk bu gruba girer.",
+    "Medyum idraksiz gibi ve kendi iradesiyle hareket etmiyor gibi görünür.",
+    "Medyumun hareketleri hakkında idraki olmasına karşılık iradesi görünmez.",
+    "Medyumluk, medyumun ortaya koyduğu belirtilere göre ise fiziksel medyumluk ve zihinsel medyumluk olarak iki grupta ele alınır: Fiziksel medyumluk materyalizasyon, demateryalizasyon, levitasyon, telekinezi gibi fiziksel oluşumların söz konusu olduğu paranormal fenomenleri kapsar.",
+    "Zihinsel medyumluk ise, bilgi alışverişinin söz konusu olduğu medyumluğu, yani medyumun söz veya yazıyla bilgi aktarımını kapsar.",
+    "Zihinsel medyumluk da kendi içinde çeşitli gruplara ayrılır ki, bunlardan biri sezgisel medyumluktur.",
+    "Medyumlar sıklıkla modern falcılar olmakla itham edilirler ve eleştirilirler.",
+    "Ruhçuluğa göre, medyumluk gelecek hakkında bilgi almak değildir; aksine, bu gibi soruların sorulduğu ruhsal irtibat seansları genellikle beraberinde obsesyon tehlikesini getirdiğinden, ruhçular seanslarda bu tip sorular sorulmasından kaçınılması gerektiğini bildirirler.",
+    "Ruhçular, maddi çıkar sağlamak, eğlenmek, vakit geçirmek, gelecekten bilgi almak amacıyla kalitesiz soruların sorulduğu ve obsesyonla sonuçlanan bu gibi ruhsal irtibatlara “abes irtibat” adını verirler."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Medyum?oldid=37216326",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:54:38Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Medyum](https://tr.wikipedia.org/wiki/Medyum?oldid=37216326) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Medyum",
+    "oldid": 37216326,
+    "revision_timestamp": "2026-05-25T17:44:44Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Medyum?oldid=37216326",
+    "redirected_from": "Medyum",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Medyum",
+        "oldid": 37216326,
+        "permalink": "https://tr.wikipedia.org/wiki/Medyum?oldid=37216326"
+      }
+    ],
+    "record_id": "medyum"
+  }
+}

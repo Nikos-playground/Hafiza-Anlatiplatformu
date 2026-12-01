@@ -1,0 +1,50 @@
+{
+  "record_id": "tumevarimli-mantik-programlama",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "programlama-dili-teorisi",
+      "title": "Programlama dili teorisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: stephen"
+    },
+    {
+      "id": "kur-an",
+      "title": "Kur'an",
+      "score": 0.87,
+      "reason": "Ortak kavram: ifade"
+    },
+    {
+      "id": "matematiksel-mantik",
+      "title": "Matematiksel mantık",
+      "score": 0.83,
+      "reason": "Ortak kavram: mantık"
+    },
+    {
+      "id": "bicimsel-mantik",
+      "title": "Biçimsel mantık",
+      "score": 0.82,
+      "reason": "Ortak kavram: mantık"
+    },
+    {
+      "id": "bilim-climate-2023",
+      "title": "İklim Krizi: Küresel Isınma",
+      "score": 0.8,
+      "reason": "Ortak kavram: ifade"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "emeviler-2",
+      "title": "Emevîler",
+      "score": 0.79,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "edebiyat",
+      "title": "Edebiyat",
+      "score": 0.78,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

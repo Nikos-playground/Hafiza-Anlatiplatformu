@@ -1,0 +1,50 @@
+{
+  "record_id": "divan-edebiyati",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "turk-edebiyati",
+      "title": "Türk edebiyatı",
+      "score": 0.99,
+      "reason": "Ortak kavram: modern"
+    },
+    {
+      "id": "tasavvuf-edebiyati",
+      "title": "Tasavvuf edebiyatı",
+      "score": 0.99,
+      "reason": "Ortak kavram: osmanlı"
+    },
+    {
+      "id": "turk-halk-edebiyati",
+      "title": "Türk halk edebiyatı",
+      "score": 0.99,
+      "reason": "Ortak kavram: anadolu"
+    },
+    {
+      "id": "islamiyet-oncesi-turk-edebiyati",
+      "title": "İslamiyet öncesi Türk edebiyatı",
+      "score": 0.99,
+      "reason": "Ortak kavram: türk"
+    },
+    {
+      "id": "erdal-oz-edebiyat-odulu",
+      "title": "Erdal Öz Edebiyat Ödülü",
+      "score": 0.99,
+      "reason": "Ortak kavram: türk"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "halk",
+      "title": "Halk",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "osmanli-imparatorlugu",
+      "title": "Osmanlı İmparatorluğu",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

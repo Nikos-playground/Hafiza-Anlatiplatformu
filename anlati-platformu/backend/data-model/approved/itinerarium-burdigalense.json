@@ -1,0 +1,58 @@
+{
+  "id": "itinerarium-burdigalense",
+  "type": "E5_Event",
+  "title": "Itinerarium Burdigalense",
+  "time_span": {
+    "begin": "1996",
+    "end": "1996"
+  },
+  "actors": [],
+  "place": "Roma",
+  "discipline": "tarih",
+  "core_sentence": "Itinerarium Burdigalense (yahut Itinerarium Hierosolymitanum) günümüze ulaşan en eski Kutsal Topraklara seyahat (hac) el kitabıdır.",
+  "detail_sentences": [
+    "Itinerarium Burdigalense (yahut Itinerarium Hierosolymitanum) günümüze ulaşan en eski Kutsal Topraklara seyahat (hac) el kitabıdır.",
+    "Burdigalalı (Bordeaux) adı bilinmeyen bir hacı tarafından MS 333-334 yıllarında kaleme alınmıştır.",
+    "Hacının rotası Kuzey İtalya, Tuna deltası, Konstantinopolis, Küçük Asya, Suriye üzerinden kara yoluyla Kutsal Topraklara gitmekteydi.",
+    "Kutsal Topraklarda Kudüs, Eriha, Lut Gölü, Beytüllahim ve El-Halil gibi mevkiileri ziyaret eden anonim hacı, dönüş yolunda Makedonya, Otranto ve Roma üzerinden Milano'ya gelmiştir.",
+    "Hacı'nın Bordeaux'ya geri dönüp dönmediği yazılmamıştır.",
+    "Yazma içerisinde mutationes olarak adlandırılan at değiştirme ve dinlenme istasyonları ve mansiones adı verilen hanlar ve bunların birbirleri arasındaki mesafeler verilmiştir.",
+    "Tüm verilen bu sayılardan hacının 10.000 kilometre seyahat edip, 20 farklı roma eyaletinden geçtiği anlaşılmaktadır.",
+    "Sadece Konstantinopolis ve Kudüs arasındaki seyahati iki ay sürmüştür.",
+    "Yazarın genellikle bir erkek olduğu düşünülse de, Egeria gibi kadın hacıların da bu tarihlerde böylesi hac seyahatleri yaptıkları bilindiğinden, bu ihtimal göz ardı edilmemelidir.",
+    "Manfred Fuhrmann: Das Itinerarium Burdigalense, auch Itinerarium Hierosolymitanum.",
+    "In: Reinhart Herzog (Hrsg.): Restauration und Erneuerung.",
+    "Die lateinische Literatur von 284 bis 374 n.",
+    "Chr. (= Handbuch der lateinischen Literatur der Antike, Band 5).",
+    "Laurie Douglass: A New Look at the Itinerarium Burdigalense.",
+    "In: Journal of Early Christian Studies Band 4, 1996, S. 313–333.",
+    "In: Lexikon der antiken christlichen Literatur.",
+    "Jaś Elsner: The Itinerarium burdigalense.",
+    "Politics and salvation in the geography of Constantine's empire."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Itinerarium_Burdigalense?oldid=36320045",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:51:34Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Itinerarium Burdigalense](https://tr.wikipedia.org/wiki/Itinerarium_Burdigalense?oldid=36320045) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Itinerarium Burdigalense",
+    "oldid": 36320045,
+    "revision_timestamp": "2025-10-31T18:17:10Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Itinerarium_Burdigalense?oldid=36320045",
+    "redirected_from": "Itinerarium Burdigalense",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Itinerarium Burdigalense",
+        "oldid": 36320045,
+        "permalink": "https://tr.wikipedia.org/wiki/Itinerarium_Burdigalense?oldid=36320045"
+      }
+    ],
+    "record_id": "itinerarium-burdigalense"
+  }
+}

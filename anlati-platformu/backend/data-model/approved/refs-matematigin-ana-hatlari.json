@@ -1,0 +1,50 @@
+{
+  "record_id": "matematigin-ana-hatlari",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "matematiksel-mantik",
+      "title": "Matematiksel mantık",
+      "score": 0.99,
+      "reason": "Ortak kavram: mantık"
+    },
+    {
+      "id": "matematigin-dallari",
+      "title": "Matematiğin dalları",
+      "score": 0.99,
+      "reason": "Ortak kavram: genel"
+    },
+    {
+      "id": "matematik-konularinin-listesi",
+      "title": "Matematik konularının listesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: genel"
+    },
+    {
+      "id": "zermelo-fraenkel-kume-teorisi",
+      "title": "Zermelo-Fraenkel küme teorisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: bunların"
+    },
+    {
+      "id": "analiz-matematik",
+      "title": "Analiz (matematik)",
+      "score": 0.99,
+      "reason": "Ortak kavram: ana"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "arkeoloji-felsefesi",
+      "title": "Arkeoloji felsefesi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "sozde-arkeoloji",
+      "title": "Sözde arkeoloji",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

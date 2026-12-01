@@ -1,0 +1,43 @@
+{
+  "record_id": "sinasi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "ahmet-hamdi-tanpinar-edebiyat-muze-kutuphanesi",
+      "title": "Ahmet Hamdi Tanpınar Edebiyat Müze Kütüphanesi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "cenap-sahabettin",
+      "title": "Cenap Şahabettin",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "halid-ziya-usakligil",
+      "title": "Halid Ziya Uşaklıgil",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "huseyin-siret-ozsever",
+      "title": "Hüseyin Siret Özsever",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "recaizade-mahmud-ekrem",
+      "title": "Recaizade Mahmud Ekrem",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "samipasazade-sezai",
+      "title": "Samipaşazade Sezai",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

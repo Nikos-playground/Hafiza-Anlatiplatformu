@@ -1,0 +1,69 @@
+{
+  "id": "holizm",
+  "type": "E5_Event",
+  "title": "Holizm",
+  "time_span": {
+    "begin": "1992",
+    "end": "1999"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "felsefe",
+  "core_sentence": "Holizm; bütünün, kendisini oluşturan parçaların toplamından daha fazla olduğunu savunan felsefe görüşüdür.",
+  "detail_sentences": [
+    "Holizm; bütünün, kendisini oluşturan parçaların toplamından daha fazla olduğunu savunan felsefe görüşüdür.",
+    "Ayrıca Sistem Kuramı içerisinde de değerlendirilen bir yaklaşımdır.",
+    "Holizm (Holism) kavramı Eski Yunanca bütün, tamam, tüm anlamlarına gelen “Holos” sözcüğünden türemiş olup İngilizce “Whole” (bütün) kelimesi ile aynı kökenden gelmektedir.",
+    "Bu yaklaşıma göre herhangi bir alanda (fizik, biyoloji, kimya, sosyoloji, ekonomi, dilbilim, felsefe) bir doğal sistemin bütünü kendisini oluşturan parçalardan ve alt sistemlerden farklı bir yapı oluşturur.",
+    "Örneğin insan bağışıklık sistemi ve solunum sisteminden oluşsa da bunlarla belirlenemez.",
+    "Kendisini oluşturan sistemlerden bambaşka bir varlıktır.",
+    "Dolayısıyla alt sistem aslında çoğu zaman üst sistemin bir işlevini (fonksiyonunu) yerine getirir.",
+    "Bu yaklaşımın temel düşüncesi, sistemi bir bütün olarak ele almasıdır.",
+    "Bütünsel yaklaşım, sistemi oluşturan parçaların, parçalar arası ilişkilerin ve çıkacak sorunların birbirinden ayrılamayacağını kabul eder.",
+    "Öğeler ve ilişkiler arasında meydana gelen sorunların (entropi) da birbirine bağlı olduğunu, bu yüzden de sorunların birisine çözüm bulunduğunda diğer sorunların da çözüleceğini ortaya koyar.",
+    "Bütünsel yaklaşım, sistem kavramını “birbirleriyle etkileşimli bütünlüklerden oluşmuş, çevresiyle etkileşimli bir bütün olarak görür”.",
+    "Bu anlayışa göre sistem çoğu zaman sinerji meydana getirir.",
+    "Bütün parçaların toplamından daha büyük bir etki yaratır.",
+    "Bu anlayış Aristo’nun “bütün, parçaların toplamından daha fazladır” sözü ile özetlenebilir.",
+    "Kişi tek başına 5 birim üretirken, 2.",
+    "Kişi tek başına 4 birim üretmektedir.",
+    "Bu iki kişi ortak bir çalışma yaptığında 4+5=9 birim üretmeleri beklenirken 11 birim ürettikleri görülmektedir.",
+    "Bu etkinin nedenleri ise çok farklı olabilir.",
+    "Bazen de sinerji negatif yönde işler.",
+    "Verilen örnekte üretkenliğin düşerek 8 birim üretim yapılması gibi olabilir.",
+    "Sociology and Modern Systems Theory, New Jersey: Englewood Cliffs.",
+    "Özalp, İnan (1992), Yönetim ve Organizasyon, 1.",
+    "Descombes, Vincent, The Institutions of Meaning: A Defense of Anthropological Holism.",
+    "Cambridge, MA: Harvard University Press.",
+    "Dusek, Val, The Holistic Inspirations of Physics: An Underground History of Electromagnetic Theory Rutgers University Press, Brunswick NJ, 1999.",
+    "Fodor, Jerry, and Ernst Lepore, Holism: A Shopper's Guide Wiley.",
+    "1992 Phillips, D.C. Holistic Thought in Social Science.",
+    "Holism and Hermeneutics in The Review of Metaphysics.",
+    "Reenchanted Science: Holism in German Culture from Wilhelm II to Hitler."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Holizm?oldid=34596316",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:25:15Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Holizm](https://tr.wikipedia.org/wiki/Holizm?oldid=34596316) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Holizm",
+    "oldid": 34596316,
+    "revision_timestamp": "2025-01-07T14:59:30Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Holizm?oldid=34596316",
+    "redirected_from": "Holizm",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Holizm",
+        "oldid": 34596316,
+        "permalink": "https://tr.wikipedia.org/wiki/Holizm?oldid=34596316"
+      }
+    ],
+    "record_id": "holizm"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "record_id": "alman-sosyoloji-toplulugu",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "viyana-ekonomi-universitesi",
+      "title": "Viyana Ekonomi Üniversitesi",
+      "score": 0.94,
+      "reason": "Ortak kavram: ikinci"
+    },
+    {
+      "id": "avrasya-ekonomi-toplulugu",
+      "title": "Avrasya Ekonomi Topluluğu",
+      "score": 0.88,
+      "reason": "Ortak kavram: kurulmuştur"
+    },
+    {
+      "id": "fraumunster",
+      "title": "Fraumünster",
+      "score": 0.82,
+      "reason": "Ortak kavram: üzerinde"
+    },
+    {
+      "id": "bati-berlin",
+      "title": "Batı Berlin",
+      "score": 0.72,
+      "reason": "Ortak kavram: ocak"
+    },
+    {
+      "id": "kaiser-wilhelm-antropoloji-enstitusu",
+      "title": "Kaiser Wilhelm Antropoloji Enstitüsü",
+      "score": 0.7,
+      "reason": "Ortak kavram: üzerinde"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "sinop-arkeoloji-muzesi",
+      "title": "Sinop Arkeoloji Müzesi",
+      "score": 0.67,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ikinci-mesrutiyet",
+      "title": "İkinci Meşrutiyet",
+      "score": 0.64,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

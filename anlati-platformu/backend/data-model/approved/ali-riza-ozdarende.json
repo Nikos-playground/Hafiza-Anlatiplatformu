@@ -1,0 +1,60 @@
+{
+  "id": "ali-riza-ozdarende",
+  "type": "E5_Event",
+  "title": "Ali Rıza Özdarende",
+  "time_span": {
+    "begin": "1876",
+    "end": "1952"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "din",
+  "core_sentence": "Ali Rıza Özdarende (1876, Gümüşhacıköy, Amasya - 17 Mart 1952), Türk din adamı ve siyasetçidir.",
+  "detail_sentences": [
+    "Ali Rıza Özdarende (1876, Gümüşhacıköy, Amasya - 17 Mart 1952), Türk din adamı ve siyasetçidir.",
+    "1876'da Amasya'nın Gümüşhacıköy ilçesinin Hacı Yahya Mahallesi'nde doğdu.",
+    "Darendeli Müftüzade Muzaffer Tevfik Efendi'nin oğluydu.",
+    "İlköğrenimini Gümüşhacıköy Hacı Yahya Mahallesi Sıbyan Mektebi'nde yaptı.",
+    "Ortaöğrenimini ise aynı ilçenin Rüştiye Mektebi'nde tamamladı.",
+    "9 Temmuz 1893'te Rüştiye'den mezun olduktan sonra, Amasya'ya gitti.",
+    "Oradaki Sultan Veli Beyazıt Medresesi'ne kaydoldu.",
+    "Bu medresede Müderris Muharrem Efendi'nin derslerine devam ederek 28 Nisan 1905'te müderrislik icazeti aldı.",
+    "Sonra İstanbul'a gitti ve tanınmış din alimlerinden Muğlalı Rıza Efendi'nin derslerine devam ederek bilgisini genişletti.",
+    "Orada müderrislik yaparken 1910'da Sivas İl Genel Meclisi'ne Amasya Sancağı üyesi olarak seçildi.",
+    "Bu görevini 1912 yılına kadar sürdürdü.",
+    "3 Ağustos 1912'de Gümüşhacıköy Müftülüğü'ne atandı.",
+    "1919'da Milli Mücadele'nin başlamasıyla, Gümüşhacıköy Müdafaa-i Hukuk Cemiyeti'nde görev aldı.",
+    "Dönemi'ne Amasya Milletvekili seçilerek 23 Nisan 1920'de Meclis'in açılışında hazır bulundu.",
+    "Meclis'te Anayasa, Şeriye ve Evkaf komisyonlarında çalıştı.",
+    "3. toplantı yılında Şeriye ve Evkaf Komisyonu'nun başkanlığını yaptı.",
+    "Belediye Başkanlarının seçimi hakkındaki 30 Ekim 1922 tarih ve 278 sayılı Kanun, Dahiliye Vekaleti'nin tasarısı ile birleştirerek önerisi üzerine kabul edildi.",
+    "Dönem'inde tekrar Amasya Milletvekili seçildi.",
+    "Şeriye, Diyanet ve Evkaf, Tapu Komisyonlarında çalıştı.",
+    "Milletvekilliği sona erince İstanbul'a yerleşti."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Ali_R%C4%B1za_%C3%96zdarende?oldid=35500545",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:22:39Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Ali Rıza Özdarende](https://tr.wikipedia.org/wiki/Ali_R%C4%B1za_%C3%96zdarende?oldid=35500545) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Ali Rıza Özdarende",
+    "oldid": 35500545,
+    "revision_timestamp": "2025-06-18T15:00:17Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Ali_R%C4%B1za_%C3%96zdarende?oldid=35500545",
+    "redirected_from": "Ali Rıza Özdarende",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Ali Rıza Özdarende",
+        "oldid": 35500545,
+        "permalink": "https://tr.wikipedia.org/wiki/Ali_R%C4%B1za_%C3%96zdarende?oldid=35500545"
+      }
+    ],
+    "record_id": "ali-riza-ozdarende"
+  }
+}

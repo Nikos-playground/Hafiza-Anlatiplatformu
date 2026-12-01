@@ -1,0 +1,61 @@
+{
+  "id": "edirneli-nazmi",
+  "type": "E5_Event",
+  "title": "Edirneli Nazmi",
+  "time_span": {
+    "begin": "1514",
+    "end": "1934"
+  },
+  "actors": [],
+  "place": "Mısır",
+  "discipline": "edebiyat",
+  "core_sentence": "1555), Türki-i basit akımı temsilcisi divan şairi.",
+  "detail_sentences": [
+    "1555), Türki-i basit akımı temsilcisi divan şairi.",
+    "Asıl adı bazı kaynaklarda Mehmet, bazı kaynaklarda Muhammed olarak geçer.",
+    "Yavuz Sultan Selim'in İran (1514) ve Mısır (1517) seferleri ile Kanuni Sultan Süleyman'ın bazı seferlerine katılmıştır.",
+    "Ahkam Katipliği yapmış, silahtar bölükbaşısı olmuştur.",
+    "Kendi zamanına kadar yetişmiş şairlerin birbirlerine yazdıkları nezireleri topladığı Mecmaün Nezair (Nezireler Topluluğu) adında 3356 şiirden meydana gelen bir antolojisi vardır.",
+    "Yapıtın Viyana'da, Manisa'da Çeşnegir Kütüphanesinde ve İstanbul'da Nuruosmaniye Kütüphanesinde olmak üzere üç yazma nüshası vardır.",
+    "Bir diğer eseri Divan-ı Türk-i Basit adında 48.000 beyitlik bir divandır.",
+    "Şiir gücü bakımından kuvvetli olmayan bu yapıtındaki kasideler ve tarihlerden, yaşadığı dönemin olayları, önemli kişileri, sanatçıların resmî ve özel yaşamları hakkında bilgi edinilebilmektedir.",
+    "Birçoğu sevgi ve rintlik konularını işleyen şiirlerinde özellikle Rumeli'deki mahalli yaşama ait sahneler canlandırılmıştır.",
+    "Şiirleri arasında kukla oyunundan bahseden bir parçadan da kukla sanat dalının tarihi aydınlatılmaktadır.",
+    "14. ve 15. yüzyıllarda Arap ve Fars edebiyatına özenen divan şairleri zaman geçtikçe, Türkçe sözcükleri daha az kullanır oldular, Türk şiirini yabancı -Arapça ve Farsça- sözcüklerle doldurmaya başladılar.",
+    "İşte bu durum, o dönemde pek kuvvetli olmayan, hatta zayıf denilebilecek bir tepkiyle karşılandı.",
+    "Bu, şiir dilinde Türkçülük anlayışının ilk örnekleridir.",
+    "Bu tepkiden Türkî-i Basit (Yalın Türkçe) akımı doğdu.",
+    "Diğer Türki-i Basit şairleri Tatavlalı Mahremi ve Aydınlı Visali'dir.",
+    "Türkî-i Basitçiler aruz veznini ve Divan Edebiyatının nazım şekillerini kullanmakla beraber Arapça ve Farsça tamlama kullanılmadan aruz vezniyle hemen hemen Öz Türkçe şiirler yazdılar.",
+    "Yabancı sözcük ve tamlamaları şiire sokmadılar, Türkçe sözcüklerle halk dilindeki mecazları, deyimleri ve atasözlerini kullanmaya çalıştılar.",
+    "Bu akım uzun ömürlü ve kalıcı olmamıştır.",
+    "Çünkü diğer büyük şairler bu olumlu teşebbüse katılmadığı gibi sonraki yüzyıllarda da bu akımı izleyenler görülmemiştir.",
+    "Edirneli Nazmi'nin yalın Türkçeyle yazdığı şiirler Mehmet Fuad Köprülü tarafından Milli Edebiyat Cereyanının İlk Mübeşşirleri ve Türk-i Basit adıyla yayımlandı (1928).",
+    "Nihal Atsız da şair üzerine geniş bir inceleme yapmıştır (1934)."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Edirneli_Nazmi?oldid=35537701",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:52:54Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Edirneli Nazmi](https://tr.wikipedia.org/wiki/Edirneli_Nazmi?oldid=35537701) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Edirneli Nazmi",
+    "oldid": 35537701,
+    "revision_timestamp": "2025-06-18T20:28:40Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Edirneli_Nazmi?oldid=35537701",
+    "redirected_from": "Edirneli Nazmi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Edirneli Nazmi",
+        "oldid": 35537701,
+        "permalink": "https://tr.wikipedia.org/wiki/Edirneli_Nazmi?oldid=35537701"
+      }
+    ],
+    "record_id": "edirneli-nazmi"
+  }
+}

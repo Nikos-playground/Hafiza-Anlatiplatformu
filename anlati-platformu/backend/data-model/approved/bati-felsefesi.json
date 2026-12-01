@@ -1,0 +1,59 @@
+{
+  "id": "bati-felsefesi",
+  "type": "E5_Event",
+  "title": "Batı felsefesi",
+  "time_span": {
+    "begin": "2000",
+    "end": "2000"
+  },
+  "actors": [],
+  "place": "Mısır",
+  "discipline": "felsefe",
+  "core_sentence": "Batı felsefesi, Antik Yunan'dan başlayıp günümüze kadar gelen Batılı felsefe tarihi anlayışı.",
+  "detail_sentences": [
+    "Batı felsefesi, Antik Yunan'dan başlayıp günümüze kadar gelen Batılı felsefe tarihi anlayışı.",
+    "Felsefe tarihi kitapları, genel bir eğilim olarak, MÖ 500'lerden başlayarak bugüne kadar, batı olarak addedilen bölgelerde ve batılı düşünürlerce ortaya konulan felsefe yapma geleneği Batı felsefesi olarak görülür.",
+    "Meta-felsefe: Felsefe yönteminin doğası ve felsefe kuramlarının niteliği üzerine disiplin. Felsefenin felsefesi olarak görülür.",
+    "Fizik felsefesi: Fiziğin temel kavramları (uzay, zaman vb.) üzerinde felsefi çalışma.",
+    "Psikoloji felsefesi: Psikoloji ve psikanalizin temel kavramları ve yöntemleri üzerine çalışma.",
+    "Din felsefesi: Tanrı kavramının anlamı ve tanrının varoluşunun kanıtlanmasının rasyonel olan ya da olmayan yolları üzerine çalışma.",
+    "Bilim felsefesi: Bilimsel yöntem, bilimsel bilgi ve bilimsel kuramların anlamı üzerinden felsefi çalışma.",
+    "Siyaset felsefesi: İktidar, devlet, politik özgürlük, politik adalet, hukukun doğası gibi alanlar üzerine felsefi çalışma.",
+    "Bazı noktalarda Sanat Felsefesi olarak değerlendirilir.",
+    "Tarih felsefesi: Tarih incelemesinin yöntem ve kuramları üzerine çalışma.",
+    "Dil felsefesi: Dil yapısı içinde hakikat ve anlam üzerine çalışma.",
+    "Değer felsefesi: Değer kavramı üzerine felsefi çalışma.",
+    "Etik: Özel olarak ahlaki problemleri ve bunların temellendirilebileceği kuramsal ilkeleri inceler",
+    "Felsefe tarihi: Felsefenin belirli bir başlangıç tarihinden itibaren gelişimini ele alan felsefe bölümü.",
+    "Metafizik: Şeylere dair Varoluş, Gerçek, Nedensellik gibi temel kategoriler üzerine çalışma.",
+    "Etik, estetik ve politik alanlarda değer konusu üzerine felsefi soruşturmayı yürütür.",
+    "Estetik: Sanatın ve güzelin ne olduğunu inceler.",
+    "Epistemoloji: Bilginin doğası, kaynağı ve geçerliliği ile ilgili felsefe alanı.",
+    "Mantık: mantıksal argümanların yapısının incelenmesi ve ortaya konulması.",
+    "Felsefe Tarihi, Macit Gökberk, Remzi Kitabevi."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Bat%C4%B1_felsefesi?oldid=35106295",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Batı felsefesi](https://tr.wikipedia.org/wiki/Bat%C4%B1_felsefesi?oldid=35106295) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Batı felsefesi",
+    "oldid": 35106295,
+    "revision_timestamp": "2025-03-13T06:52:03Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Bat%C4%B1_felsefesi?oldid=35106295",
+    "redirected_from": "Batı felsefesi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Batı felsefesi",
+        "oldid": 35106295,
+        "permalink": "https://tr.wikipedia.org/wiki/Bat%C4%B1_felsefesi?oldid=35106295"
+      }
+    ]
+  }
+}

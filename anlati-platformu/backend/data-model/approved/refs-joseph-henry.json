@@ -1,0 +1,49 @@
+{
+  "record_id": "joseph-henry",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "astronom",
+      "title": "Astronom",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "atmosfer-kimyasi",
+      "title": "Atmosfer kimyası",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "avogadro-sayisi",
+      "title": "Avogadro sayısı",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bilimde-romantizm",
+      "title": "Bilimde Romantizm",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bilimsel-yontem",
+      "title": "Bilimsel yöntem",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bireysel-silahlanma-hakki",
+      "title": "Bireysel silahlanma hakkı",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bitki-bilim-kutuphanesi",
+      "title": "Bitki bilim kütüphanesi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

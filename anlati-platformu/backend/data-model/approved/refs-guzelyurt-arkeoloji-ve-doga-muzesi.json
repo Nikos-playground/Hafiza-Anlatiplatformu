@@ -1,0 +1,50 @@
+{
+  "record_id": "guzelyurt-arkeoloji-ve-doga-muzesi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "ulusal-arkeoloji-muzesi-madrid",
+      "title": "Ulusal Arkeoloji Müzesi (Madrid)",
+      "score": 0.86,
+      "reason": "Ortak kavram: arkeoloji"
+    },
+    {
+      "id": "antonie-van-leeuwenhoek",
+      "title": "Antonie van Leeuwenhoek",
+      "score": 0.82,
+      "reason": "Ortak kavram: jpg"
+    },
+    {
+      "id": "istanbul-arkeoloji-muzeleri",
+      "title": "İstanbul Arkeoloji Müzeleri",
+      "score": 0.78,
+      "reason": "Ortak kavram: arkeoloji"
+    },
+    {
+      "id": "evrimsel-antropoloji",
+      "title": "Evrimsel antropoloji",
+      "score": 0.59,
+      "reason": "Ortak kavram: arkeoloji"
+    },
+    {
+      "id": "surecsel-arkeoloji",
+      "title": "Süreçsel arkeoloji",
+      "score": 0.59,
+      "reason": "Ortak kavram: arkeoloji"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "johannes-gutenberg",
+      "title": "Johannes Gutenberg",
+      "score": 0.49,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bilim-muzesi",
+      "title": "Bilim müzesi",
+      "score": 0.47,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

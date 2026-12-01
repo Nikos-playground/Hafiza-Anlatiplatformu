@@ -1,0 +1,52 @@
+{
+  "id": "muzakere",
+  "type": "E5_Event",
+  "title": "Müzakere",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "sosyoloji",
+  "core_sentence": "Müzakere, birbirinden birtakım şeyler elde etmek isteyen kişilerin, kurumların, devletlerin, diğer tarafı ikna etmek ve etkilemek suretiyle, kendi istekleri gibi düşünmelerini ve taleplerini kabul etmelerini sağlamaya odaklanan bilgi ve hüner sergiledikleri bir iletişim ve karar verme sürecidir.",
+  "detail_sentences": [
+    "Müzakere, birbirinden birtakım şeyler elde etmek isteyen kişilerin, kurumların, devletlerin, diğer tarafı ikna etmek ve etkilemek suretiyle, kendi istekleri gibi düşünmelerini ve taleplerini kabul etmelerini sağlamaya odaklanan bilgi ve hüner sergiledikleri bir iletişim ve karar verme sürecidir.",
+    "Müzakere bütün alternatif uyuşmazlık çözümü yollarının temelini oluşturur.",
+    "Müzakerelere katılan hakem, arabulucu ya da tarafsız ön değerlendirmeci çözüm yolunun niteliğini belirler.",
+    "Müzakere edebilmek için en az iki taraf gerekir.",
+    "Müzakerenin tarafları gerçek ve tüzel kişiler, gruplar, devletler olabilir.",
+    "Müzakerenin esaslı unsurları ise diğer tarafı etkilemek ve ikna etmektir.",
+    "Bunun için bilinçli ya da bilinçsiz duygusal veya hesaplanmış birçok iletişim yöntemi kullanılır.",
+    "Tarafların birbirlerini etkileyen menfaatleri ve ihtiyaçları vardır.",
+    "Tarafların menfaat ve ihtiyaçlarının kesişmesinin yarattığı sorunları çözüme kavuşturmak için müzakere etmeye ihtiyaçları vardır.",
+    "Müzakere karşılıklı etkileşim ve bilgi alışverişi nedeniyle, dinamik bir süreçtir.",
+    "Müzakere tarafları, ikna çabalarının sonunda kendi isteklerine en yakın uzlaşmaya varmayı amaçlarlar.",
+    "Müzakere, tarafların gönüllü olarak katıldığı bir süreçtir ve başarılı olması için gerçek bir çaba gerektirir ."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/M%C3%BCzakere?oldid=37056670",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:21:08Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Müzakere](https://tr.wikipedia.org/wiki/M%C3%BCzakere?oldid=37056670) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Müzakere",
+    "oldid": 37056670,
+    "revision_timestamp": "2026-04-21T17:46:59Z",
+    "permalink": "https://tr.wikipedia.org/wiki/M%C3%BCzakere?oldid=37056670",
+    "redirected_from": "Müzakere",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Müzakere",
+        "oldid": 37056670,
+        "permalink": "https://tr.wikipedia.org/wiki/M%C3%BCzakere?oldid=37056670"
+      }
+    ],
+    "record_id": "muzakere"
+  }
+}

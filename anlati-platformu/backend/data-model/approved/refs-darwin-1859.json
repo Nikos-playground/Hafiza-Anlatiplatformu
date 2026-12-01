@@ -1,0 +1,21 @@
+{
+  "record_id": "darwin-1859",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "freud-1899",
+      "type": "E5_Event",
+      "title": "Freud: Rüyaların Yorumu",
+      "score": 0.6,
+      "reason": "Bilim ve insan"
+    },
+    {
+      "id": "bilim-evrim-1859",
+      "type": "E5_Event",
+      "title": "Evrim Kuramı: Darwin ve doğal seçilim",
+      "score": 0.6,
+      "reason": "Evrim ve doğal seçilim"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

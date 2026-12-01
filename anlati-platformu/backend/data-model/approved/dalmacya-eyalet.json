@@ -1,0 +1,55 @@
+{
+  "id": "dalmacya-eyalet",
+  "type": "E5_Event",
+  "title": "Dalmaçya (eyalet)",
+  "time_span": {
+    "begin": "MÖ 220",
+    "end": "2009"
+  },
+  "actors": [],
+  "place": "Roma",
+  "discipline": "antropoloji",
+  "core_sentence": "Bölge adını bir ihtimale göre MÖ 1. binyıl'da Adriyatik kıyılarında yaşamış bir İlliryalı kabile olan Dalmataelerden almıştır.",
+  "detail_sentences": [
+    "Bölge adını bir ihtimale göre MÖ 1. binyıl'da Adriyatik kıyılarında yaşamış bir İlliryalı kabile olan Dalmataelerden almıştır.",
+    "Bölge, MÖ 4. yüzyıldan MÖ 220 ve MÖ 168 yılları arasındaki İllirya Savaşlarına kadar geçen sürede İllirya Krallığının kuzey toprakları olarak varlığını sürdürür.",
+    "Bu tarihten sonra Roma Cumhuriyeti Neretva nehrinin güneyinde kalan toprakları kendi himayesine almıştır.",
+    "Neretva'nın kuzeyinde kalan topraklar MÖ 37-32 yılları arasında Illyricum eyaleti kurulanan kadar geçen sürede yavaş yavaş Roma topraklarına katılmıştır.",
+    "Dalmaçya bir süre Roma Cumhuriyeti olan Illyricum eyaletinin sınırlarına dahil edilmiştir.",
+    "6 ve 9 yıllarında Dalmaçyalıların Pannonianyalılarla beraber Romaya karşı giriştikleri isyan hareketi 10 yılında bastırılmış ve Illyricum eyaletinin toprakları Pannonia ve Dalmaçya adlarıyla iki farklı eyalet olarak yeniden düzenlenmiştir.",
+    "Dalmaçya eyaletinin sınırları tüm Dinar Alplerini ve Adriyatiğin doğu kıyılarını içine alacak şekilde genişletilmiştir.",
+    "Dalmaçya, Roma İmparatoru Diocletianus'un doğum yeridir.",
+    "Tarihçi Theodor Mommsen, (Roma İmparatorluğunun eyaletleri adlı kitabında) Dalmaçyalıların tam olarak Romanize olduğunu ve dördüncü yüzyıldan itibaren Latince konuşmaya başladıklarını yazar.",
+    "Ancak bu dönemden ele geçirilen tarihi buluntuların analizi bu Romanizasyon işleminin daha seçici olduğunu ortaya koyar.",
+    "Kıyı ve iç bölgelerdeki kent merkezlerinin tamamı Romanize olmuşken taşrada durum tamamıyla farklıdır.",
+    "İlliryalılar benzer bir Romanizasyon baskısı ile karşı karşıya kaldıkları halde kendi yerel dillerini konuşmaya ve kendi tanrılarına tapınmaya devam etmişlerdir.",
+    "Batı Roma İmparatorluğunun 476 yılında yıkılması ve kavimler göçünün başlamasıyla bölge 535 yılına kadar Gotlar tarafından yönetilmiş ve bu tarihten itibaren de I.",
+    "Justinianus tarafından Bizans İmparatorluğu topraklarına katılmıştır.",
+    "Harita, (İng), 03-02-2009 tarihinde erişildi."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Dalma%C3%A7ya_%28eyalet%29?oldid=35653186",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:31:57Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Dalmaçya (eyalet)](https://tr.wikipedia.org/wiki/Dalma%C3%A7ya_%28eyalet%29?oldid=35653186) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Dalmaçya (eyalet)",
+    "oldid": 35653186,
+    "revision_timestamp": "2025-07-10T05:34:06Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Dalma%C3%A7ya_%28eyalet%29?oldid=35653186",
+    "redirected_from": "Dalmaçya (eyalet)",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Dalmaçya (eyalet)",
+        "oldid": 35653186,
+        "permalink": "https://tr.wikipedia.org/wiki/Dalma%C3%A7ya_%28eyalet%29?oldid=35653186"
+      }
+    ],
+    "record_id": "dalmacya-eyalet"
+  }
+}

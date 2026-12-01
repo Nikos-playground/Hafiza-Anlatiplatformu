@@ -1,0 +1,76 @@
+{
+  "id": "bilim-ucak-jet-1939",
+  "type": "E5_Event",
+  "title": "Jet Motoru: Whittle",
+  "time_span": {
+    "begin": "1939",
+    "end": "1939"
+  },
+  "actors": [
+    "Frank Whittle"
+  ],
+  "place": "İngiltere",
+  "discipline": "bilim",
+  "core_sentence": "Whittle, jet motorunu geliştirdi ve havacılıkta devrim yarattı.",
+  "detail_sentences": [
+    "ve F-16 için geliştirilen Pratt & Whitney F100 turbofan motoru ABD Corcia Robins Hava Kuvvetleri Üssü'nün bremzesinde test edilmiştir.",
+    "Jet motoru veya diğer adıyla tepkili motor, atmosferden aldığı havayı sıkıştırıp jet yakıtıyla yakarak ısıtan havacılık motorudur.",
+    "Bu ısıtma sonucunda ortaya çıkan gazları, hızla dışarı püskürterek, ters yönde bir itiş gücü oluşturur ve bu güçle, motorun bağlı olduğu aracın hareket etmesi sağlanır.",
+    "Bu motorlar, Newton'ın hareket yasalarına bağlı olarak geliştirilmiştir.",
+    "Bu yasaya göre; her etki eşit büyüklükte ve ters yönde bir tepki doğurur.",
+    "1903'ten 1935'e kadar olan dönemde, uçakların itme sistemlerinde alternatif piston hareketli içten yanmalı motor ve pervane düzenekleri kullanılıyordu.",
+    "1935'te Hans von Ohain tarafından ilk jet motorlu uçak (jet uçağı) yapıldı.",
+    "Jet motorlu uçaklar, diğer uçaklara göre çok daha hızlı ve çok daha yükseğe çıkabiliyor.",
+    "Bunlardan bazıları; turbojet, turbofan, turboprop, turboşaft ve ramjettir.",
+    "Günümüzde birçok jet motoru çeşidi geliştirilmiştir.",
+    "Gaz tepkimesiyle çalışan ilk makine M.S. 250 yılında İskenderiyeli Heron tarafından buhar tepkisinden faydalanılarak gerçekleştirildi.",
+    "Bu, içine gönderilen buharı iki tarafında bulunan kıvrık borulardan fışkırtarak dönen bir küresel kap şeklindeydi.",
+    "Gaz tepkisiyle çalışan roketler, M.S. 1232'de Kaifeng Kuşatması'nda Çinliler tarafından silah olarak kullanıldı.",
+    "Çinlilerin aynı prensibe göre çalışan havaî fişekleri kullanmaları M.Ö. 3000 yılına kadar dayanır.",
+    "İnsan tarafından idâre edilen ilk taşıt aracının gaz tepkisiyle tahriki, İngiliz fizikçi Newton tarafından gerçekleştirildi.",
+    "1687'de Newton “Hareket Miktarı Teoremi” ile jet tepkisini fiziki olarak açıkladı.",
+    "Bunun uygulaması olarak da buhar tepkisi kullanarak bir arabanın hareketini sağladı.",
+    "Günümüzün jet motorlarının esası olan gaz türbini ilk defa 1791 yılında John Baber tarafından tasarlandı.",
+    "İlk başarılı uygulama ise 1911'de Alfred Büchi tarafından tasarlanan türboşarjörlerin Brown-boveri firması tarafından üretimi ve 1916'da uçaklarda kullanılmaya başlanmasıyla gerçekleştirildi.",
+    "Gaz türbininin bir uygulaması olan turboşarjör motordan çıkan sıcak egzoz gazlarının bir türbini, türbinin de motorun yanma odasına sıkıştırılmış basınçlı hava gönderen kompresörü tahrik etmesiyle çalışır. Basınçlı havanın içine yakıt püskürtülmesi ile yanma sonucu ısınarak âniden genişleyen hava egzoztan hızla çıkarken türbini de döndürür.",
+    "Bu şekilde motorun gücü çok artar. Egzoz gazlarının jet tepkisinden uçakların tahrikinde faydalanmayı tasarlayarak ilk olarak gerçekleştiren kişi İngiliz Krallık Hava kuvvetleri pilotlarından Frank Whittle'dir.",
+    "Whittle, 1930 yılında, bir gaz türbini ile bir difüzörü birleştirerek yaptığı jet motorunun patentini aldı.",
+    "1936 yılında turbojet adıyla da bilinen bu motorun geliştirilmesi ve îmâli için Power Jets Ltd. adlı bir şirket kurdu.",
+    "1939'da İngilizlerden önce Almanlar, 1937'de Hans von Ohain tarafından geliştirilen Hes 3B adlı jet motorunu ilk defa bir uçakta kullanarak Heinkel He 178 ile bir deneme uçuşu yaptılar.",
+    "Fakat ilk başarılı uygulama Whittle tarafından geliştirilen Power Jet W.1 adlı jet motorunu kullanan Gloster G.49 uçağı ile 15 Mayıs 1941'de İngilizler tarafından gerçekleştirildi.",
+    "Jet uçakları İkinci Dünya Savaşı'nın sonlarına doğru yaygın olarak kullanılmaya başlanmış ancak savaşın gidişatına bir etkileri olmamıştır.",
+    "Savaş sırasında en başarılı uygulama ise Messerschmitt Me 262 uçaklarıyla Almanlar tarafından gerçekleştirilmiştir.",
+    "Bu uçaklarda Almanlar günümüzde kullanılan eksenel akışlı kompresörleri başarıyla uygulamışlardır.",
+    "İngilizlerin gerçekleştirdikleri jet motorlarında ise merkezkaç kompresörler kullanılıyordu.",
+    "Sir Frank Whittle (1 Haziran 1907 – 9 Ağustos 1996), İngiliz mucit, mühendis, Kraliyet Hava Kuvvetleri subayı."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Jet_motoru?oldid=37125230",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-23T18:53:55Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Jet motoru](https://tr.wikipedia.org/wiki/Jet_motoru?oldid=37125230) ve [Vikipedi - Frank Whittle](https://tr.wikipedia.org/wiki/Frank_Whittle?oldid=37002289) sayfalarından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Jet motoru",
+    "oldid": 37125230,
+    "revision_timestamp": "2026-11-23T18:53:55Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Jet_motoru?oldid=37125230",
+    "redirected_from": "Jet motoru",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Jet motoru",
+        "oldid": 37125230,
+        "permalink": "https://tr.wikipedia.org/wiki/Jet_motoru?oldid=37125230"
+      },
+      {
+        "article": "Frank Whittle",
+        "oldid": 37002289,
+        "permalink": "https://tr.wikipedia.org/wiki/Frank_Whittle?oldid=37002289"
+      }
+    ]
+  }
+}

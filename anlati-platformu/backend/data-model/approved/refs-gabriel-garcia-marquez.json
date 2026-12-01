@@ -1,0 +1,49 @@
+{
+  "record_id": "gabriel-garcia-marquez",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "alaaddin-in-lambasi",
+      "title": "Alâaddin'in Lambası",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "amerikan-kitap-odulleri",
+      "title": "Amerikan Kitap Ödülleri",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "arzi-kiz-efsanesi",
+      "title": "Arzı Kız Efsanesi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "az-sekerli",
+      "title": "Az Şekerli",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bilbo-baggins",
+      "title": "Bilbo Baggins",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "biyografik-roman",
+      "title": "Biyografik roman",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bogazici-universitesi-fen-edebiyat-fakultesi",
+      "title": "Boğaziçi Üniversitesi Fen Edebiyat Fakültesi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

@@ -1,0 +1,73 @@
+{
+  "id": "en-necat",
+  "type": "E5_Event",
+  "title": "En-Necât",
+  "time_span": {
+    "begin": "1037",
+    "end": "1037"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "felsefe",
+  "core_sentence": "Al-Nijat min al-Qarq fi Bahr al-Zalalaat (), ayrıca En-Necât olarak da bilinir, Fars filozof İbn Sina'nın (980-1037) en ünlü felsefi eserlerinden biridir.",
+  "detail_sentences": [
+    "Al-Nijat min al-Qarq fi Bahr al-Zalalaat (), ayrıca En-Necât olarak da bilinir, Fars filozof İbn Sina'nın (980-1037) en ünlü felsefi eserlerinden biridir.",
+    "Felsefe alanında Farsça olarak yazılmış ilk ansiklopedik eserdir.",
+    "Kitabın genel teması felsefedir ve mantık, fizik, matematik ve ilahiyat alanlarındaki konuları içerir.",
+    "Arapça yazılmış ve teorik felsefe (mantık, fizik, matematik ve ilahiyat) derslerini içeren \"Al-Nijat min al-Qarq fi Bahr al-Zalalaat\" kitabı.",
+    "Bazı araştırmacılara göre, \"en-Necât\" Kitabü'ş-Şifa eserinden bir seçmedir.",
+    "Bu görüş hakkında bazı noktalar ele alınabilir: İbn Sina'nın \"en-Necât\" kitabının başındaki giriş bölümünde amacının özet yazmak değil, bilinmesi gereken asgari bilgileri yazmak olduğu vurgulanmaktadır.",
+    "İbn Sina'nın \"en-Necât\" kitabındaki tanımları ve ifadeleri, Şifa Kitabı'ndaki tanımlarına ve ifadelerine yakındır.",
+    "Elbette bazı durumlarda bir kayma olmuş ve konular \"Şifa Kitabı\"ndakinden daha doğru hale gelmiştir.",
+    "Başlıklar şu şekilde düzenlenmiştir: \"Al-Nijat min al-Qarq fi Bahr al-Zalalaat\" Mantık 149 bölüm Fizik 6 makale (toplam 46 bölüm) Matematik 29 başlık ve bölüm İlahiyat 2 makale (toplam 62 bölüm) İçerik.",
+    "Some of the topics in the logic section of the book are: Algı ve onaylama Mantığın faydası Parçacık türleri İçsel ve çapraz Teorem ve türleri Teoremlerin içeriği Yönler, ters çevirme, analoji ve türleri Üçleme formları Tümevarım, alegori, argüman ve türleri ile ön hazırlıkları Fizik.",
+    "İbn Sina'nın fizik bölümlerini yazmadaki amacı, gelecek nesiller için bilimsel bir üslup oluşturmaktı, ancak en yeni bilimsel malzemeleri dahil etmeyi zorunlu görmemiştir.",
+    "İbn Sina, meteorolojide Aristoteles'in takipçisi olmasına ve bunu kendisi de kabul etmesine rağmen, kendisine yeni ve uygun bir teori göründüğü veya kendisinin farklı bir sonuca vardığı durumlarda Aristoteles'in görüşlerini takip etmemiştir.",
+    "İbn Sina, dağların oluşumu, yeraltı suyu, depremler, madencilik, bulutlar, yağmur, su buharı, çiğ, kar, dolu, hale, güneş gökkuşağı, rüzgar (kökeni, türleri, miktarı, sıcaklığı, gücü, yağışı, etkileri, süresi, yönü vb.), gök gürültüsü, şimşek, kuyruklu yıldız ve meteor dahil olmak üzere jeofizik, meteoroloji ve atmosferik etkilerin çeşitli yönleri üzerine yazmıştır.",
+    "Fizik bölümünün bazı konuları şunlardır: Hareket ve ilgili konular Zaman, mekan, sonlu ve sonsuz ve bunlarla ilgili konular Evrenin birliği ve çokluğunun imkansızlığı Isı ve soğuğun nesneler üzerindeki etkileri Ego ve ilgili sorunlar Matematik.",
+    "Matematikte İbn Sina, Öklid'in ilkelerini incelemiş ve analiz etmiş, ancak ayrıntılara girmemiş ve sadece teoremleri anlamak ve ispatlamak için gerekli olanları belirterek, öğrenciyi geometrinin temelleriyle mümkün olan en kısa sürede tanıştırmıştır.",
+    "İbn Sina ayrıca \"en-Necât\" kitabının 7. bölümünü geometriye ayırmıştır.",
+    "İbn Sina açıkça müziği matematik olarak görmüştür.",
+    "Ayrıca şekiller, özellikleri ve performanslarıyla da ilgilenmiştir.",
+    "İbn Sina'nın matematik teorileri henüz tam olarak araştırılmamıştır, ancak Karl Lukuc, \"Bir Matematikçi Olarak İbn Sina\" adlı kitabında matematiğinin bir bölümünü (düz geometri) incelemiştir.",
+    "Üçgenlerin kenarları, açıları ve üçgenlerle ilgili kurallar Yüzeylerin oranına ilişkin kurallar İlişkiler, loncalar ve bunların özellikleri Dünya, Ay ve Güneş'in kütlelerinin birbirlerine göre oranının çıkarılma kalitesi Gözlem algısı ve gözlemin kalitesi Melodiler, sesler, malzemeler, aletler, geliştirmeler vb. İlahiyat.",
+    "İbn Sina, varlığı bilme meselesine “varlık” ve “varoluş” kavramlarından hareketle yaklaşır.",
+    "Ona göre varlık ve var olan, insan zihninde en açık ve en temel kavramlardır; bu nedenle bunlar, kendi adlarının ötesinde başka bir tanımla açıklanamaz.",
+    "Nitekim “varoluş, adından başka bir şekilde tanımlanamaz; çünkü her türlü açıklamanın ilk kaynağıdır.",
+    "Bu yüzden onun için ayrıca bir açıklama yapılamaz; onun biçimi doğrudan zihinde kavranır” der.",
+    "Bununla birlikte İbn Sina’nın ontolojisinde tüm varlıkların varoluşa aynı düzeyde sahip olmadığı görülür; bazı varlıklar varlık bakımından diğerlerine göre daha üstün, daha yetkin ve bu anlamda varoluşa daha layık kabul edilir.",
+    "İbn Sina bu konuda şöyle der: Mevcut olanla birlikte yaşamanın uyuşması İçsel ve egzotik göstergeler Varoluşun kendiliğinden gerçekleşmesi için mümkün olana duyulan ihtiyacın nedeni, onun gerçekleşme olasılığıdır, gerçekleşme olasılığı değildir.",
+    "Kendiliğinden var olanın enginliği ve onun eksiksiz olması, içinde hiçbir beklenen durumun bulunmaması gerçeği.",
+    "Kendiliğinden varoluşun kanıtı Diriliş İlhamlar Dualara cevap İlahi cezalar Kehanet İbadetin ve onun bu dünyadaki ve ahiretteki faydaları Açıklamalar.",
+    "İlk olarak 1913'te Kahire'de Mohyeddin Sabori al-Kordi tarafından ve ikinci olarak 1938'de yayımlanan Al-Nijat min al-Qarq fi Bahr al-Zalalaat kitabı.",
+    "Ayrıca en-Necât, 1985'te İran'daki Tahran Üniversitesi Yayınları tarafından yayımlanan Mohammad Taqi Danesh Pajouh tarafından da düzenlenmiştir.",
+    "Bu versiyonda, Danesh Pajouh tarafından yazılmış ve konuları ayrıntılı olarak açıklayan Farsça bir giriş bulunmaktadır.",
+    "Ardından kitabın Arapça el yazmasının resimleri ve daha sonra kitabın Arapça metni yer almaktadır.",
+    "Avicenna--a great physician and thinker - PubMed The Necessity of Reviving Samarqandi`s Sharh-al-Qestas A Critical Analysis of Avicenna's Argument from Contingency and Mulla Sadra's Objection to It"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/En-Nec%C3%A2t?oldid=38619482",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:56:43Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - En-Necât](https://tr.wikipedia.org/wiki/En-Nec%C3%A2t?oldid=38619482) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "En-Necât",
+    "oldid": 38619482,
+    "revision_timestamp": "2026-11-18T06:43:27Z",
+    "permalink": "https://tr.wikipedia.org/wiki/En-Nec%C3%A2t?oldid=38619482",
+    "redirected_from": "En-Necât",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "En-Necât",
+        "oldid": 38619482,
+        "permalink": "https://tr.wikipedia.org/wiki/En-Nec%C3%A2t?oldid=38619482"
+      }
+    ],
+    "record_id": "en-necat"
+  }
+}

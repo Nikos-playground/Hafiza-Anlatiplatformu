@@ -1,0 +1,58 @@
+{
+  "id": "kiz-cocugu-siir",
+  "type": "E5_Event",
+  "title": "Kız Çocuğu (şiir)",
+  "time_span": {
+    "begin": "1000",
+    "end": "1000"
+  },
+  "actors": [],
+  "place": "Çin",
+  "discipline": "edebiyat",
+  "core_sentence": "Kız Çocuğu, Nâzım Hikmet tarafından Sadako Sasaki adına yazılmış bir şiirdir. Hiroşima'da atom bombasıyla yedi yaşındayken öldürülen bir kız çocuğunun on yıl sonraki barışa çağrısını anlatmaktadır. Savaş karşıtı bir mesaj olarak büyük başarı kazanmış ve birçok sanatçı tarafından bestelenmiştir.",
+  "detail_sentences": [
+    "Kız Çocuğu, Nâzım Hikmet tarafından Sadako Sasaki adına yazılmış bir şiirdir. Hiroşima'da atom bombasıyla yedi yaşındayken öldürülen bir kız çocuğunun on yıl sonraki barışa çağrısını anlatmaktadır. Savaş karşıtı bir mesaj olarak büyük başarı kazanmış ve birçok sanatçı tarafından bestelenmiştir.",
+    "Kız Çocuğu'nun I Come And Stand At Every Door olarak bilinen bir çevirisi The Byrds tarafından albümünde Pete Seeger tarafından albümünde ve This Mortal Coil tarafından albümünde seslendirildi.",
+    "\"Bir insan hastalanınca kâğıttan 1000 turna yaparsa, bunu gören tanrılar o kişiyi sağlığına kavuşturacaktır\" diye bilinen turna kuşu efsanesinden dolayı bin turna yapmaya başlar.",
+    "Zülfü Livaneli Nâzım Türküsü'nde bu şiir üzerine yaptığı besteyi seslendirdi.",
+    "Japonya'da 1960'lı yıllarda işçi ve savaş karşıtı hareketleri için çeşitli şekilde Japoncaya çevrildi ve bestelendi.",
+    "Daha sonra 2006'da Chitose Hajime'nin piyasaya sunduğu Hanadairo albümünün ilk ve özel baskısına ilave edildi.",
+    "2006'da piyanist Fazıl Say 'Nâzım' Oratoryosu için bir parça besteledi.",
+    "Hiroşima'da Sasaki için bir anıt yapılır ve ABD'deki Seattle Barış Parkı'na bir heykeli dikilir.",
+    "yıldönümü arifesinde Hiroşima Barış Anıtı'nın önünde Shima-Uta şarkıcısı Chitose Hajime, Ryuichi Sakamoto'nun piyano eşliğiyle 'Shinda Onna no Ko' [死んだ女の子] başlığı altında yorumlandı.",
+    "Nâzım'ın Hiroşima'ya olan hassasiyeti dikkat çekicidir. Hiroşima'da atom bombasıyla öldürülen tek Rus göçmeni Albay Pol Borjenski (Lehçe yazılışı: Borzęcki)'nin Nâzım Hikmet ile uzaktan akrabası olup olmadığı bilinmemektedir.",
+    "Chitose Hajime'nin yorumladığı parça Toyama Yuzo'nun bestesi ve Ryuichi Sakamoto'nun düzenlemesi olup Nobuyuki Nakamoto'nun Japonca çevrisini temeline alarak biraz değişiklik yapıldı.",
+    "Atom bombası, Sadako Sasaki 1 yaşındayken Hiroşima'ya atılmıştı.",
+    "10 yıl sonra Sasaki lösemiye yakalanır.",
+    "Yaptığı kuşlara \"Kanatlarınıza huzur yazacağım.",
+    "Böylece tüm dünyada uçabileceksiniz.\" diye seslenir.",
+    "Şiirde uyumlu olması için 7 yaşında olduğu yazılmıştır.",
+    "Sasaki öldüğünde aslında 11 yaşındaydı.",
+    "(İkinci baskısından sonra yer almıyor).",
+    "Jasrac'in telifle ilgili açıklaması (Japonca)"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/K%C4%B1z_%C3%87ocu%C4%9Fu_(%C5%9Fiir)?oldid=35914431",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Kız Çocuğu (şiir)](https://tr.wikipedia.org/wiki/K%C4%B1z_%C3%87ocu%C4%9Fu_(%C5%9Fiir)?oldid=35914431) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Kız Çocuğu (şiir)",
+    "oldid": 35914431,
+    "revision_timestamp": "2025-08-25T15:32:44Z",
+    "permalink": "https://tr.wikipedia.org/wiki/K%C4%B1z_%C3%87ocu%C4%9Fu_(%C5%9Fiir)?oldid=35914431",
+    "redirected_from": "Kız Çocuğu (şiir)",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Kız Çocuğu (şiir)",
+        "oldid": 35914431,
+        "permalink": "https://tr.wikipedia.org/wiki/K%C4%B1z_%C3%87ocu%C4%9Fu_(%C5%9Fiir)?oldid=35914431"
+      }
+    ]
+  }
+}

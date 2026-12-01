@@ -1,0 +1,50 @@
+{
+  "record_id": "mevlana-celaleddin-i-rumi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "fihi-ma-fih",
+      "title": "Fîhi Mâ Fîh",
+      "score": 0.99,
+      "reason": "Ortak kavram: farsça"
+    },
+    {
+      "id": "fars-edebiyati",
+      "title": "Fars edebiyatı",
+      "score": 0.99,
+      "reason": "Ortak kavram: farsça"
+    },
+    {
+      "id": "rekin-teksoy",
+      "title": "Rekin Teksoy",
+      "score": 0.99,
+      "reason": "Ortak kavram: adlı"
+    },
+    {
+      "id": "thomas-edison",
+      "title": "Thomas Edison",
+      "score": 0.99,
+      "reason": "Ortak kavram: öldü"
+    },
+    {
+      "id": "huseyin",
+      "title": "Hüseyin",
+      "score": 0.99,
+      "reason": "Ortak kavram: ali"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "senfonik-siir",
+      "title": "Senfonik şiir",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "halk",
+      "title": "Halk",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "record_id": "ana-tanrica",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "ahnenerbe",
+      "title": "Ahnenerbe",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "aktor-ag-teorisi",
+      "title": "Aktör-ağ teorisi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "aliaga-memmedli",
+      "title": "Aliağa Memmedli",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ann-fienup-riordan",
+      "title": "Ann Fienup-Riordan",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "baskinlik-etoloji",
+      "title": "Baskınlık (etoloji)",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "batadombalena",
+      "title": "Batadombalena",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bekar",
+      "title": "Bekâr",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

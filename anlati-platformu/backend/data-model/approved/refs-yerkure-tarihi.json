@@ -1,0 +1,49 @@
+{
+  "record_id": "yerkure-tarihi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "arnavutluk-demokratik-hukumeti",
+      "title": "Arnavutluk Demokratik Hükûmeti",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "asagi-dunya-obrugu",
+      "title": "Aşağı Dünya Obruğu",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "balikesir-hutbesi",
+      "title": "Balıkesir Hutbesi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "colonia-dignidad",
+      "title": "Colonia Dignidad",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "darulkurra",
+      "title": "Darülkurra",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "dogu-pakistan",
+      "title": "Doğu Pakistan",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "guney-osetya-tarihi",
+      "title": "Güney Osetya tarihi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

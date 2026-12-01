@@ -1,0 +1,40 @@
+{
+  "record_id": "ww2-1939",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "soguk-1947",
+      "title": "Soğuk Savaş",
+      "score": 0.7
+    },
+    {
+      "id": "ww1-1914",
+      "type": "E5_Event",
+      "title": "Birinci Dünya Savaşı",
+      "score": 0.6,
+      "reason": "Dünya savaşları"
+    },
+    {
+      "id": "holokost-1941",
+      "type": "E5_Event",
+      "title": "Holokost",
+      "score": 0.6,
+      "reason": "Savaş ve soykırım"
+    },
+    {
+      "id": "atom-1945",
+      "type": "E5_Event",
+      "title": "Hiroşima ve Nagasaki",
+      "score": 0.6,
+      "reason": "Savaş ve atom"
+    },
+    {
+      "id": "dokuzeylul-2001",
+      "type": "E5_Event",
+      "title": "11 Eylül saldırıları",
+      "score": 0.6,
+      "reason": "Güvenlik ve savaş"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

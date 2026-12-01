@@ -1,0 +1,50 @@
+{
+  "record_id": "mantik-tarihi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "matematiksel-mantik",
+      "title": "Matematiksel mantık",
+      "score": 0.99,
+      "reason": "Ortak kavram: mantık"
+    },
+    {
+      "id": "matematigin-dallari",
+      "title": "Matematiğin dalları",
+      "score": 0.99,
+      "reason": "Ortak kavram: birçok"
+    },
+    {
+      "id": "onermeler-mantigi",
+      "title": "Önermeler mantığı",
+      "score": 0.99,
+      "reason": "Ortak kavram: mantık"
+    },
+    {
+      "id": "formal-bilim",
+      "title": "Formal bilim",
+      "score": 0.99,
+      "reason": "Ortak kavram: mantık"
+    },
+    {
+      "id": "peripatetik-ekol",
+      "title": "Peripatetik ekol",
+      "score": 0.99,
+      "reason": "Ortak kavram: orta"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "kahire",
+      "title": "Kahire",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "aristoteles",
+      "title": "Aristoteles",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

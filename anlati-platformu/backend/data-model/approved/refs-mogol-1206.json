@@ -1,0 +1,28 @@
+{
+  "record_id": "mogol-1206",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "karlomayn-ms800",
+      "type": "E5_Event",
+      "title": "Şarlman'ın taç giymesi",
+      "score": 0.6,
+      "reason": "İmparatorluk ve Avrasya"
+    },
+    {
+      "id": "viking-ms793",
+      "type": "E5_Event",
+      "title": "Viking çağı: Lindisfarne baskını",
+      "score": 0.6,
+      "reason": "Genişleme ve fetih"
+    },
+    {
+      "id": "mogol-bagdat-1258",
+      "type": "E5_Event",
+      "title": "Bağdat'ın Moğollarca alınması",
+      "score": 0.6,
+      "reason": "Moğol fetihleri"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

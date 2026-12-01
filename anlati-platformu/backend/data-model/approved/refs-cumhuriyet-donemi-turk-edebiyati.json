@@ -1,0 +1,50 @@
+{
+  "record_id": "cumhuriyet-donemi-turk-edebiyati",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "turk-edebiyatinda-siir",
+      "title": "Türk edebiyatında şiir",
+      "score": 0.99,
+      "reason": "Ortak kavram: karşı"
+    },
+    {
+      "id": "han-duvarlari-siir",
+      "title": "Han Duvarları (şiir)",
+      "score": 0.99,
+      "reason": "Ortak kavram: türk"
+    },
+    {
+      "id": "ikinci-yeni",
+      "title": "İkinci Yeni",
+      "score": 0.99,
+      "reason": "Ortak kavram: türk"
+    },
+    {
+      "id": "ara-nesil-edebiyat",
+      "title": "Ara nesil (edebiyat)",
+      "score": 0.99,
+      "reason": "Ortak kavram: türk"
+    },
+    {
+      "id": "servet-i-funun-edebiyati",
+      "title": "Servet-i Fünûn edebiyatı",
+      "score": 0.99,
+      "reason": "Ortak kavram: kesin"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "turkiye-de-mimarlik",
+      "title": "Türkiye'de mimarlık",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "turkiye-de-lgbti-tarihi",
+      "title": "Türkiye'de LGBTİ+ tarihi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

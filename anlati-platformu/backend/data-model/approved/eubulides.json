@@ -1,0 +1,68 @@
+{
+  "id": "eubulides",
+  "type": "E5_Event",
+  "title": "Eubulides",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "mantik",
+  "core_sentence": "Miletli Eubulides (; ), Megara okulunun bir filozofu olup paradoksları ile ünlüdür.",
+  "detail_sentences": [
+    "Miletli Eubulides (; ), Megara okulunun bir filozofu olup paradoksları ile ünlüdür.",
+    "Diogenes Laërtius'a göre, Eubulides, Megara okulunun kurucusu Megaralı Öklid'in öğrencisiydi.",
+    "Aristoteles'in çağdaşıydı ve ona karşı büyük bir sertlikle yazdı.",
+    "Demosthenes'e mantık dersi verdi, ve ayrıca Diodorus Cronus'un öğretmeni olan Apollonius Cronus'a ve tarihçi Euphantus'a da ders verdiği söylenir.",
+    "Eubulides, en çok yedi ünlü paradoksun farklı biçimlerini icat etmesiyle bilinir ancak bunlardan bazıları Diodorus Cronus'a da atfedilir: Yalancı (pseudomenos) paradoksu: Bir adam şöyle der: \"Şu anda söylediğim şey bir yalandır.\" Eğer bu ifade doğruysa, ifade doğru olmasına rağmen o yalan söylüyor demektir.",
+    "Eğer ifade bir yalansa, ifade bir yalan olmasına rağmen o aslında yalan söylemiyor demektir.",
+    "Dolayısıyla, konuşan kişi yalan söylüyorsa doğruyu söylüyor demektir ve bunun tersi de geçerlidir.",
+    "Maskeli Adam (enkekalymmenos) paradoksu: \"Bu maskeli adamı tanıyor musun?\" \"Hayır.\" \"Ama o senin baban.",
+    "Öyleyse – kendi babanı tanımıyor musun?\" Electra (Elektra) paradoksu: Elektra, kendisine yaklaşan adamın kardeşi Orestes olduğunu bilmiyor.",
+    "Gözden Kaçan Adam (dialanthanôn) paradoksu: Alpha kendisine yaklaşan adamı görmezden geldi ve ona bir yabancıymış gibi davrandı.",
+    "Alpha kendi babasını görmezden geldi ve ona bir yabancıymış gibi mi davrandı?",
+    "Yığın (sôritês) paradoksu: Tek bir kum tanesi kesinlikle bir yığın değildir.",
+    "Tek bir kum tanesinin eklenmesi de yığın olmayan bir şeyi yığına dönüştürmek için yeterli değildir: yığın olmayan bir kum tanesi koleksiyonumuz olduğunda, tek bir tanenin eklenmesi bir yığın oluşturmaz.",
+    "Yine de bir noktada bunun bir yığın olacağını biliyoruz.",
+    "Kel Adam (phalakros) paradoksu: Saçları gür olan bir adam elbette kel değildir.",
+    "Şimdi, tek bir saç telinin koparılması, kel olmayan bir adamı kel yapmaz.",
+    "Yine de bu sürecin devam etmesinin, sonunda kellikle sonuçlanacağı açıktır.",
+    "Boynuzlar (keratinês) paradoksu: Kaybetmediğin şey, sende olan şeydir.",
+    "İlk paradoks (yalancı) muhtemelen en ünlüsüdür ve Giritli Epimenides'in meşhur paradoksuna benzemektedir.",
+    "İkinci, üçüncü ve dördüncü paradokslar tek bir paradoksun farklı versiyonlarıdır ve bir şeyi \"bilmek\" ne anlama geldiği sorunuyla ve bir onaylamada yer alan nesnelerin kimliğiyle ilgilidir (maskeli adam yanılgısıyla karşılaştırınız).",
+    "Beşinci ve altıncı paradokslar da tek bir paradoksun varyantlarıdır ve genellikle dilin belirsizliğiyle ilgili olduğu düşünülür.",
+    "Son paradoks olan boynuzlar paradoksu ise önvarsayımla ilgili bir paradokstur.",
+    "Bu paradokslar, antik çağda oldukça iyi biliniyordu; bunlardan bazılarına Eubulides'in çağdaşı Aristoteles ve hatta kısmen Platon da değinmiştir.",
+    "Stoacı filozof Chrysippus, Eubulides'in geliştirdiği paradokslar hakkında yazmış ve \"Boynuzlar paradoksu\"nu çözümsüz bir sorun (aporoi logoi) olarak nitelendirmiştir.",
+    "Aulus Gellius, bu tür paradoksların tartışılmasının (kendisi için) Saturnalia'da yemek sonrası eğlencesi olarak nasıl görüldüğünden bahseder, ancak Seneca ise bunları zaman kaybı olarak değerlendirir: \"Onları bilmemek bir zararı yoktur, onları bilmek de bir faydası yoktur.\" Notlar.",
+    "Rescher, N. (2001) Paradoxes: Their Roots, Range, and Resolution.",
+    "M. (2005) Eubulides as a 20th-century semanticist.",
+    "Wheeler, S. C. (1983) Megarian Paradoxes as Eleatic Arguments, American Philosophical Quarterly, 20 (3), 287–295."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Eubulides?oldid=37794356",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T21:10:11Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Eubulides](https://tr.wikipedia.org/wiki/Eubulides?oldid=37794356) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Eubulides",
+    "oldid": 37794356,
+    "revision_timestamp": "2026-08-19T17:33:37Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Eubulides?oldid=37794356",
+    "redirected_from": "Eubulides",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Eubulides",
+        "oldid": 37794356,
+        "permalink": "https://tr.wikipedia.org/wiki/Eubulides?oldid=37794356"
+      }
+    ],
+    "record_id": "eubulides"
+  }
+}

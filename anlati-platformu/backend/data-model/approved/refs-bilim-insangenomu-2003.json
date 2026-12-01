@@ -1,0 +1,26 @@
+{
+  "record_id": "bilim-insangenomu-2003",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "bilim-climate-2023",
+      "title": "İklim Krizi: Küresel Isınma",
+      "score": 0.7
+    },
+    {
+      "id": "bilim-dna-1953",
+      "type": "E5_Event",
+      "title": "DNA Yapısı: Watson ve Crick",
+      "score": 0.6,
+      "reason": "İnsan genomu ve genetik"
+    },
+    {
+      "id": "bilim-crispr-2012",
+      "type": "E5_Event",
+      "title": "CRISPR-Cas9: Gen Düzenleme",
+      "score": 0.6,
+      "reason": "Genom ve gen düzenleme"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

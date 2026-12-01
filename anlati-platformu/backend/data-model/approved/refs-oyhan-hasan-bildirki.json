@@ -1,0 +1,49 @@
+{
+  "record_id": "oyhan-hasan-bildirki",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "ankara-fen-lisesi",
+      "title": "Ankara Fen Lisesi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ankara-universitesi-tip-fakultesi",
+      "title": "Ankara Üniversitesi Tıp Fakültesi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "aydin-sayili",
+      "title": "Aydın Sayılı",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bilim-cocuk",
+      "title": "Bilim Çocuk",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bilim-ve-teknik",
+      "title": "Bilim ve Teknik",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bilim-ve-utopya",
+      "title": "Bilim ve Ütopya",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "cavid-erginsoy",
+      "title": "Cavid Erginsoy",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

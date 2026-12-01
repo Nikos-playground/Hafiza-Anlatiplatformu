@@ -1,0 +1,67 @@
+{
+  "id": "ankara-fen-lisesi",
+  "type": "E5_Event",
+  "title": "Ankara Fen Lisesi",
+  "time_span": {
+    "begin": "1962",
+    "end": "2000"
+  },
+  "actors": [],
+  "place": "Türkiye",
+  "discipline": "bilim",
+  "core_sentence": "Ankara Fen Lisesi veya eski adıyla Fen Lisesi 1964 yılında kurulan, Türkiye'nin ilk fen lisesidir.",
+  "detail_sentences": [
+    "Ankara Fen Lisesi veya eski adıyla Fen Lisesi 1964 yılında kurulan, Türkiye'nin ilk fen lisesidir.",
+    "Dünya Savaşı sonrasında ülkelerin içine girdiği büyük teknoloji yarışında, \"Âlim yetiştirecek bir okul\" şiarıyla Türkiye'nin ortaöğretimini geliştirme girişiminin sonucu olarak kuruldu.",
+    "Fen Lisesi projesi Millî Eğitim Bakanlığı, Ford Vakfı, ODTÜ ve AID (Milletler Arası Kalkınma Teşkilatı) tarafınca gerçekleştirilmiştir.",
+    "Türkiye'nin bilimsel ve teknolojik kalkınmasına yönelik girişimler kapsamında bir bilim lisesinin kurulması konusu 5-15 Şubat 1962 tarihlerinde toplanan VII.",
+    "Millî Eğitim Şûrasında gündeme getirildi.",
+    "Millî Eğitim Bakanı Mehmet Hilmi İncesulu üstün yetenekli öğrenciler için parasız yatılı bir bilim lisesi açılmasının gerekliliğini belirterek “...Üstün istidatlı öğrencileri kabul edecek parasız yatılı yeni bir İlim Lisesi açılmasını yahut mevcut liselerden birinin ilim lisesi haline getirilmesini uygun bulurum” şeklinde görüşünü aktardı.",
+    "Şûra kararları doğrultusunda bir ilim lisesi açılması için çalışmalara başlayan Bakanlığın 3 Nisan 1962 gün ve 675 sayılı yazısı ile bir fen lisesi açılması konusunu inceleyecek komisyon kuruldu.",
+    "Komisyonda iki Bakanlık yetkilisi, iki bilim insanı ve yöneticilik tecrübesi olan bir öğretmen yer aldı.",
+    "MEB Ortaöğretim Genel Müdürü Osman Ülkümen başkanlığında; MEB Talim ve Terbiye Kurulu Üyesi Remzi Öncül, Ord.",
+    "Prof. Dr. Cahit Arf, Prof. Dr. Erdal İnönü ve kimya öğretmeni Nurettin Baç'tan oluşan komisyonun danışmanları olarak Prof. Dr. Eugene Northrop ve Prof. Dr. M. Pella görev yaptı.",
+    "Okulun ilk öğretmenlerini ODTÜ'den ve Ankara Üniversitesinden danışmanlar sınavla seçmiştir.",
+    "Seçilen fen dersleri öğretmenleri özel eğitimlere tabi tutulmuş, Amerika'ya gönderilerek branşlarındaki gelişmeleri takip etmişler, ders programları hazırlamışlardır.",
+    "Okul, ilk binaların yapımının ardından 12 Ekim 1964'te eğitime açılmıştır.",
+    "İlk mezunlarını 1967 yılında veren okul, 1982'de İstanbul Atatürk Fen Lisesi kuruluncaya kadar Türkiye'nin tek fen lisesi olma unvanını korumuştur.",
+    "Mezunları yaptıkları başarılı çalışmalar sonucunda, bilim ve teknoloji alanlarında ulusal ve uluslararası ödüller almışlar, yurt içinde ve dışında önemli görevler üstlenmişlerdir.",
+    "FL mezunlarının birikimlerini ülkenin ve FL'nin sosyal, bilimsel ve kültürel gelişimine katkıda bulunacak şekilde yönlendirmek; bilimsel düşünmenin ülkede yaygınlaştırılması için çaba sarf etmek amaçlarını da içeren Ankara Fen Liseliler Derneği (AFLD) 1989'da, Ankara Fen Liseliler Vakfı (AFLİVA) ise 2000 yılında kurulmuştur.",
+    "Okul, ODTÜ arazisi içerisinde, Çiğdem Mahallesi'nin içinde, ormanlık bir alanda yer almaktadır.",
+    "Şehir merkezine çok yakın (Kızılay'a 6&nbsp;km) bir konuma sahiptir.",
+    "Okul bahçesi ve etrafı oldukça yeşil bir alandır.",
+    "Okul bahçesinde okul binasının yanı sıra konferans salonu, kantin, erkek öğrenci yurdu, kız öğrenci yurdu, yemekhane, spor salonu, koşu pisti, futbol ve basketbol sahası ile lojmanlar bulunmaktadır.",
+    "Yurt odaları dört kişilik olup yurtlarda etüt odaları, TV salonu ve belletmen odaları da vardır.",
+    "Son yıllarda TYT/YKS ortalamalarında Türkiye genelinde ilk 3'te yer almaktadır.",
+    "Ayrıca okul proje yarışmalarında da çeşitli dereceler kazanmıştır.",
+    "Öğrenciler arasından aşamalı sınavlarla seçilen olimpiyat takımları ile birçok başarı elde etmektedir.",
+    "Yine Ankara Fen Lisesi ODTÜ Matematik Topluluğu tarafından düzenlenen liseler arası matematik yarışmasında 3 aşama ve final yarışmalarının dördünde birden birincilik alarak Ankara birincisi olmuştur.",
+    "Okul öğrencilerinin son yıllarda kazandığı birçok madalya mevcuttur.",
+    "Ankara Fen Lisesi Resmî Web Sitesi Ankara Fen Liseliler Derneği AFLD ve Ankara Fen Liseliler Vakfı AFLİVA"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Ankara_Fen_Lisesi?oldid=37845701",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:48:16Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Ankara Fen Lisesi](https://tr.wikipedia.org/wiki/Ankara_Fen_Lisesi?oldid=37845701) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Ankara Fen Lisesi",
+    "oldid": 37845701,
+    "revision_timestamp": "2026-08-29T14:09:49Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Ankara_Fen_Lisesi?oldid=37845701",
+    "redirected_from": "Ankara Fen Lisesi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Ankara Fen Lisesi",
+        "oldid": 37845701,
+        "permalink": "https://tr.wikipedia.org/wiki/Ankara_Fen_Lisesi?oldid=37845701"
+      }
+    ],
+    "record_id": "ankara-fen-lisesi"
+  }
+}

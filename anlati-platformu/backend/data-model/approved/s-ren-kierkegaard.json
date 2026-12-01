@@ -1,0 +1,62 @@
+{
+  "id": "s-ren-kierkegaard",
+  "type": "E5_Event",
+  "title": "Søren Kierkegaard",
+  "time_span": {
+    "begin": "1813",
+    "end": "1855"
+  },
+  "actors": [],
+  "place": "Dünya",
+  "discipline": "felsefe",
+  "core_sentence": "Soren Aabye Kierkegaard ( ; 5 Mayıs 1813 - 11 Kasım 1855), Danimarkalı filozof ve teolog.",
+  "detail_sentences": [
+    "Soren Aabye Kierkegaard ( ; 5 Mayıs 1813 - 11 Kasım 1855), Danimarkalı filozof ve teolog.",
+    "Kierkegaard, dindar babasının etkisiyle din eğitimi alarak katı bir dini atmosfer içinde yetişti.",
+    "Kierkegaard, varoluşçuluğun öncülerinden sayılır. Varoluşçu felsefe bir bakıma her varoluşçu filozofta kendine özgü bir nitelik kazanarak ayrıca tanımlanır, ancak bilinen genel nitelikleri ve felsefi özgürlüğü açısından varoluşçuluğun kurucu isimlerinin başında Kierkegaard sayılmaktadır.",
+    "Kierkegaard'ın belli bir felsefî sistematik geliştirmediği doğru olmakla birlikte (Kierkegaard bu anlamda Nietzsche gibi bağımsız ve dizgesiz filozoflardandır), kullandığı kavramlar ve felsefe yapma tarzı sonradan varoluşçu felsefelerde görülen nitelikleri barındırır.",
+    "Hegel'in rasyonalist ve sistematik felsefesi Kierkegaard için kabul edilemezdir.",
+    "Varoluşçu felsefelerde görülen kavramların çoğunluğu öncül olarak Kierkegaard'da görülür: saçma, bunaltı, korku ve kaygı.",
+    "Kierkegaard'ın felsefî sorunsalı bir bakıma mevcut Hristiyanlık içinde ve hatta karşısında nasıl iyi bir Hristiyan olunacağı noktasına da bağlıdır.",
+    "Kierkegaard, felsefe tarihinin soyut mantıksal kurgularla geliştiğini ve bu nedenle bireyi, bireyin gerçek yaşamını gözden kaçırdığını düşünür.",
+    "Kierkegaard, din ve Tanrı'yı tamamen bireysel bir konu olarak değerlendirdi.",
+    "Kierkegaard'ın itiraz ettiği ve sürekli eleştirdiği filozof Hegel'dir.",
+    "(1841) Om Begrebet Ironi med stadigt Hensyn til Socrates",
+    "(1845) Tre Taler ved tænkte Leiligheder",
+    "(1847) Opbyggelige Taler i forskjellig Aand",
+    "(1848, yayım 1859) Synspunktet for min Forfatter-Virksomhed.",
+    "(1849) \"Ypperstepræsten\" – \"Tolderen\" – \"Synderinden\", tre Taler ved Altergangen om Fredagen",
+    "Kierkegaard, Olivier Cauly, çeviren: Işık Ergüden, Dost Kitabevi.",
+    "Kendisi de dinsel düşünceleri olan birisi olmakla birlikte sürekli din adamlarıyla, kurumlarıyla ve düşünceleriyle çatışma halinde oldu.",
+    "Mevcut Hristiyanlığın yozlaşmış olduğunu ileri sürdü ve Hristiyan inancının tamamen yenilenmesine yönelik eleştiriler geliştirdi.",
+    "Bu yönde giderek sistematik felsefenin bireyi göz ardı eden bütüncüllüğünü de reddetti .",
+    "Tüm yaşamında bu çocukluğun etkisi görülür.",
+    "Ona göre varoluş, somut ve öznel insanın yaşamıdır.",
+    "Bu nedenle felsefe somut düşünmeye, yani varoluşa yönelmelidir.",
+    "En ligefrem Meddelelse, Rapport til Historien"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/S%C3%B8ren_Kierkegaard?oldid=36998568",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Søren Kierkegaard](https://tr.wikipedia.org/wiki/S%C3%B8ren_Kierkegaard?oldid=36998568) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Søren Kierkegaard",
+    "oldid": 36998568,
+    "revision_timestamp": "2026-04-03T10:21:44Z",
+    "permalink": "https://tr.wikipedia.org/wiki/S%C3%B8ren_Kierkegaard?oldid=36998568",
+    "redirected_from": "Søren Kierkegaard",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Søren Kierkegaard",
+        "oldid": 36998568,
+        "permalink": "https://tr.wikipedia.org/wiki/S%C3%B8ren_Kierkegaard?oldid=36998568"
+      }
+    ]
+  }
+}

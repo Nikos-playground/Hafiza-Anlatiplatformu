@@ -1,0 +1,55 @@
+{
+  "id": "sevim-tekeli",
+  "type": "E5_Event",
+  "title": "Sevim Tekeli",
+  "time_span": {
+    "begin": "1924",
+    "end": "2019"
+  },
+  "actors": [],
+  "place": "Ankara",
+  "discipline": "bilim",
+  "core_sentence": "Prof. Dr. Sevim Tekeli (22 Aralık 1924, İzmir - 16 Aralık 2019 ) Türk bilim tarihi profesörü.",
+  "detail_sentences": [
+    "Prof. Dr. Sevim Tekeli (22 Aralık 1924, İzmir - 16 Aralık 2019 ) Türk bilim tarihi profesörü.",
+    "1924 yılında doğan Sevim Tekeli, lise eğitimini İzmir Kız Lisesi'nde tamamlamıştır.",
+    "1951 yılında Ankara Üniversitesi Dil ve Tarih-Coğrafya Fakültesi'nin Felsefe Bölümü'nü bitiren Tekeli, bir yıl sonra da aynı bölümün Bilim Tarihi Kürsüsü'ne asistan olarak atandı.",
+    "Dil ve Tarih-Coğrafya Fakültesi'nde 1982-1993 yılları arasında Felsefe Bölümü Başkanlığını yürütmüştür.",
+    "16'ncı Yüzyılda Osmanlılarda Saat ve Takiyüddin'in Mekanik Saat Konstrüksüyonuna Dair En Parlak Yıldızlar Adlı Eseri, Ankara 1966.",
+    "Modern Bilimin Doğuşunda Bizans'ın Etkisi, Ankara 1975.",
+    "Felsefeye Giriş, (Liseler İçin Ders Kitabı, Mübahat Türker Küyel, Esin Kâhya, Kenan Gürsoy, Alev Öner ve Nurten Baykurt ile birlikte), Ankara 1985.",
+    "Bilim Tarihi, (Liseler İçin Ders Kitabı, Esin Kâhya, Melek Dosay, Remzi Demir, Hüseyin Gazi Topdemir ile birlikte), Ankara 1993.",
+    "Bilim Tarihi, (Esin Kâhya, Melek Dosay, Remzi Demir, Hüseyin Gazi Topdemir ve Yavuz Unat ile birlikte), Ankara 1997.",
+    "Bilim Tarihine Giriş, (Esin Kâhya, Melek Dosay, Remzi Demir, Hüseyin Gazi Topdemir, Yavuz Unat ve Ayten Koç Aydın ile birlikte), Geliştirilmiş İkinci Baskı, Ankara 1999.",
+    "Bilim Tarihine Giriş, (Esin Kâhya, Melek Dosay, Remzi Demir, Hüseyin Gazi Topdemir, Yavuz Unat ve Ayten Koç Aydın ile birlikte), Geliştirilmiş Üçüncü Baskı, Ankara 2001.",
+    "Cezerî, el-Câmi‘ beyne'l-‘İlm ve’l-‘Amel en-Nâfi‘ Fî Sınâ‘ati'l-Hiyel, (Melek Dosay ve Yavuz Unat ile birlikte), Ankara 2002.",
+    "Muhammed al-Vefâ’î’nin ‘Ekvator Halkası Adlı Makalesi’ ve Torquetum”, Ankara Üniversitesi, Dil ve Tarih-Coğrafya Fakültesi Dergisi, Cilt 18, Sayı 3-4, 1960, s. 224-259.",
+    "Yüzyılda Osmanlılar’ın Astronomi Alanında Yapmış Oldukları Bazı Katkılar”, Ulusal Astronomi Kongresi 1986, Ankara Üniversitesi Fen Fakültesi, 24-26 Eylül 1986.",
+    "Felsefe, Mantık ve Bilim Tarihi Sempozyumu Bildirileri, 1991, s. 284-293."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Sevim_Tekeli?oldid=36624174",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:19:12Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Sevim Tekeli](https://tr.wikipedia.org/wiki/Sevim_Tekeli?oldid=36624174) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Sevim Tekeli",
+    "oldid": 36624174,
+    "revision_timestamp": "2026-01-09T06:42:40Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Sevim_Tekeli?oldid=36624174",
+    "redirected_from": "Sevim Tekeli",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Sevim Tekeli",
+        "oldid": 36624174,
+        "permalink": "https://tr.wikipedia.org/wiki/Sevim_Tekeli?oldid=36624174"
+      }
+    ],
+    "record_id": "sevim-tekeli"
+  }
+}

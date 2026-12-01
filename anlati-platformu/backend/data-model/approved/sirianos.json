@@ -1,0 +1,45 @@
+{
+  "id": "sirianos",
+  "type": "E5_Event",
+  "title": "Sirianos",
+  "time_span": {
+    "begin": "2000",
+    "end": "2000"
+  },
+  "actors": [],
+  "place": "Dünya",
+  "discipline": "felsefe",
+  "core_sentence": "Kişiliği hakkında çok az şey bilinen Sirianos'un, Atina'da Plutarkhos'un öğrencisi olduğu ve Proklos ile Hermias'a hocalık yapmıştır.",
+  "detail_sentences": [
+    "Kişiliği hakkında çok az şey bilinen Sirianos'un, Atina'da Plutarkhos'un öğrencisi olduğu ve Proklos ile Hermias'a hocalık yapmıştır.",
+    "Plutarkhos'tan sonra Platon'un Akademiasının müdürlüğünü yapmıştır. Proklos'un hocası olması bakımından önemlidir. Aristoteles'in Metafizik adlı eserine yazdığı yorum hayli ünlüdür.",
+    "Bunun yanında Gökyüzü Üzerine ve Yorum Üzerine ve Platon'un Timaios diyaloğuna yazdığı yorumlar vardır.",
+    "Syrianos (ölüm y. 437) Antik Yunan Yeni Platoncu filozoftu.",
+    "Philoksenos'un oğlu olan Syrianos, İskenderiye'nin yerlisidir.",
+    "Mezarı Themistius'un kabriyle aynı yerdedir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Sirianos?oldid=38373908",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Sirianos](https://tr.wikipedia.org/wiki/Sirianos?oldid=38373908) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Sirianos",
+    "oldid": 38373908,
+    "revision_timestamp": "2026-10-30T16:32:26Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Sirianos?oldid=38373908",
+    "redirected_from": "Sirianos",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Sirianos",
+        "oldid": 38373908,
+        "permalink": "https://tr.wikipedia.org/wiki/Sirianos?oldid=38373908"
+      }
+    ]
+  }
+}

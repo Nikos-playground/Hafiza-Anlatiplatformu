@@ -1,0 +1,50 @@
+{
+  "record_id": "irlanda-da-islam",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "senetli-kolelik",
+      "title": "Senetli kölelik",
+      "score": 0.99,
+      "reason": "Ortak kavram: göç"
+    },
+    {
+      "id": "heterodoks-ekonomi",
+      "title": "Heterodoks ekonomi",
+      "score": 0.99,
+      "reason": "Ortak kavram: tarihi"
+    },
+    {
+      "id": "abdulmecid",
+      "title": "Abdülmecid",
+      "score": 0.99,
+      "reason": "Ortak kavram: rlandalı"
+    },
+    {
+      "id": "islam-tarihi",
+      "title": "İslam tarihi",
+      "score": 0.97,
+      "reason": "Ortak kavram: slam"
+    },
+    {
+      "id": "hicret-ms622",
+      "title": "Hicret: Medine'ye göç",
+      "score": 0.91,
+      "reason": "Ortak kavram: slam"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "mustafa-kemal-ataturk",
+      "title": "Mustafa Kemal Atatürk",
+      "score": 0.9,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "nazi-almanyasi",
+      "title": "Nazi Almanyası",
+      "score": 0.88,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

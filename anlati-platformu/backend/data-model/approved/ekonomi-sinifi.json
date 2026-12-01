@@ -1,0 +1,56 @@
+{
+  "id": "ekonomi-sinifi",
+  "type": "E5_Event",
+  "title": "Ekonomi sınıfı",
+  "time_span": {
+    "begin": "2000",
+    "end": "2000"
+  },
+  "actors": [],
+  "place": "Çin",
+  "discipline": "sosyoloji",
+  "core_sentence": "Ekonomi sınıfı, pazarlama nedenlerinden dolayı pek çok demiryolu şirketi tarafından isim değişikliğine uğramıştır.",
+  "detail_sentences": [
+    "Ekonomi sınıfı, pazarlama nedenlerinden dolayı pek çok demiryolu şirketi tarafından isim değişikliğine uğramıştır.",
+    "Pek çok Avrupa ülkesinde ekonomi sınıfı yerine ikinci sınıf denilmektedir. İngiltere ve İrlanda'da ise standart sınıf olarak isim değiştirilmiştir.",
+    "Genellikle ekonomi sınıfı bir demiryolu koltuğu, gece yolculuklarının yapıldığı trenlerde koltuklar geriye doğru yatabilir.",
+    "Dışarıdan bakıldığında vagonun modelinden ekonomi sınıfı olduğu anlaşılabilmektedir.",
+    "İngiltere'deki ekonomi sınıfı yolcuları özellikle dizüstü bilgisayarlarını kullanabilmeleri için elektrik prizleri ve Wi-Fi İnternet hizmeti bulabilirler.",
+    "Uçak yolculuklarında ise, bazı düşük-fiyatlı havayolu şirketleri yalnızca ekonomi sınıfı koltukar sağlarlar.",
+    "Diğer havayolu şirketlerinde de ekonomi sınıfı veya premium ekonomi sınıfı bulunabilmektedir.",
+    "Ekonomi sınıfı hava ve demiryolu ulaşımında en düşük koltuk sınıfıdır.",
+    "Kuzey Amerika'daki ekonomi treni vagonları tamamen ayrılmıştır.",
+    "Ayrıca koltukta dergi ve gazete gibi materyalleri koymak amacıyla tasarlanmış bir cepte bulunabilir.",
+    "Düşük-fiyatlı havayolu şirketlerinde koltuklar dardır, yiyecek ve içecek servisi yoktur, ayrıca okumak amacıyla materyaller ya çok az ya da hiç bulunmaz.",
+    "Bu havayolu şirketlerine örnek verilmek gerekirse easyJet, Ryanair ve bmiBaby sayılabilir.",
+    "Koltuk araları kısadır ve koltuklar geniş değildir.",
+    "Bu koşullar nedeniyle konforlu bir yolculuk sağlamazlar.",
+    "Ancak ucuz fiyatları nedeniyle pek çok yolcu tarafından tercih edilirler.",
+    "Ancak koltuk mesafelerinin darlığından dolayı tam bir konfor sağlanamaz.",
+    "Çalışmak veya yemek yemek için bir katlanır tepsi bulunmaktadır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Ekonomi_s%C4%B1n%C4%B1f%C4%B1?oldid=34458155",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Ekonomi sınıfı](https://tr.wikipedia.org/wiki/Ekonomi_s%C4%B1n%C4%B1f%C4%B1?oldid=34458155) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Ekonomi sınıfı",
+    "oldid": 34458155,
+    "revision_timestamp": "2024-12-07T23:11:15Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Ekonomi_s%C4%B1n%C4%B1f%C4%B1?oldid=34458155",
+    "redirected_from": "Ekonomi sınıfı",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Ekonomi sınıfı",
+        "oldid": 34458155,
+        "permalink": "https://tr.wikipedia.org/wiki/Ekonomi_s%C4%B1n%C4%B1f%C4%B1?oldid=34458155"
+      }
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "record_id": "dort-boyutlu-uzay",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "a-priori-ve-a-posteriori",
+      "title": "A priori ve a posteriori",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "aksiyoloji",
+      "title": "Aksiyoloji",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "diferansiyel-denklem",
+      "title": "Diferansiyel denklem",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "sonsuz",
+      "title": "Sonsuz",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "venn-semasi",
+      "title": "Venn şeması",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

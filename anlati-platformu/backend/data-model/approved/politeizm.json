@@ -1,0 +1,67 @@
+{
+  "id": "politeizm",
+  "type": "E5_Event",
+  "title": "Politeizm",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "din",
+  "core_sentence": "Çoktanrıcılık ya da politeizm, politeizm sözlük anlamıyla birden çok tanrıya inanmak, tapınmak manalarına gelmektedir.",
+  "detail_sentences": [
+    "Çoktanrıcılık ya da politeizm, politeizm sözlük anlamıyla birden çok tanrıya inanmak, tapınmak manalarına gelmektedir.",
+    "Sözcük, etimolojik açıdan, Yunanca πολύς poly (çok) ve θεοί theoiz (tanrı) sözcüklerinden türemiştir.",
+    "Birçok antik din, geleneksel tanrıların toplandığı panteonlarla, politeistik bir yapıya sahipti.",
+    "Bu panteonlar ve farklı tanrılar uzun bir zaman dilimi içerisinde kültürel değiş tokuş ve deneyimle yoğrularak gelişmiştir.",
+    "Politeizmdeki önemli bir nokta, birçok tanrıya tapınmanın her şeyi bilen ve her şeyden güçlü bir ilahi varlığa inancı da içerebilecek olmasıdır.",
+    "Nitekim çoğu politeistik dinde, panteonun başında, her şeyden ve diğer tanrılar da dahil herkesten güçlü ve bilge bir baş tanrı figürü bulunur.",
+    "Politeistik inanç sistemlerinde, tanrılar bireysel yetenek, ihtiyaç, hikâye, arzu ve özelliklere sahip karmaşık kişilikler olarak ortaya çıkar.",
+    "Çoğu zaman bu tanrılar sınırsız güç ve bilgiye sahip değildir, bunun yerine, insan benzeri kişisel özelliklere sahip, ek olarak bazı bireysel (doğaüstü) güç, yetenek ve bilgiye sahip olarak tasvir edilirler.",
+    "Politeistik bir panteonda, tanrıların birden çok ismi olabilir ve her isim tanrının belirli bir rolüne veya hikâyesine gönderme yapıyor olabilir.",
+    "Politeizm'in genel prensipleri arasında tanrılarının sayısının belirsiz olması ve her tanrının kendine özgü görevlerinin bulunması vardır.",
+    "Eski Anadolu uygarlıklarından olan Hitit ve Friglerin dinleri, Antik Yunan ve Roma dinleri, Arapların eski dini ve günümüze ulaşmış olan dinlerden Hinduizm çok tanrılı dinlere örnektir.",
+    "Politeizm dönemindeki tanrıların aşama aşama aile, kabile ve şehir ve ulus tanrılarına dönüştüğü düşünülmektedir.",
+    "Bir sonraki aşama ise tanrılara soyut sıfatlar verilmesi, panteonda yer alan diğer tanrıların isim, sıfat ve eylemlerinin baştanrılarda toplanmasıdır.",
+    "Bazen de bu tanrılar bir sonraki kültürde baştanrının yardımcılarına, melek, cin, şeytan gibi varlıklara dönüşür.",
+    "Bu gelişime en açık örneklerden birisini Marduk oluşturur.",
+    "Sümerlerin 50 kadar tanrısının ismi sonraları Marduk'a verilmiş ve tektanrıcılık yönünde adımlar atılmıştır.",
+    "Ne var ki Buhtunnasr, Marduk'un tektanrı olduğu inancını sadece kendi taşımış, ulusuna yaymak gücünü gösterememiştir.",
+    "Bu tanrının birçok özelliklerinin Yahudi tanrısı Yahova'ya taşındığı, Hammurabi kanunlarının da Yahudi şeriatının temelini oluşturduğu ifade edilmiştir.",
+    "Samuel Reinach, Orpheus adlı kitabında \"Eğer Musevi kanunlarının Musa’ya Tanrı tarafından yazdırıldığı doğruysa, Tanrı, Hammurabi’nin yapıtını aşırmış demektir.\" ifadesini kullanmıştır.",
+    "Çoktanrıcılıktan Tektanrıcılığa doğru gelişimin 4000 yıl kadar önce eş zamanlı olarak Mısır, Babil ve Hint toplumlarında ortaya çıkmaya başladığı ifade edilmektedir.",
+    "Orhan Gökdemir'e göre tek tanrılı dinlere gidiş bir dinde sadeleşme ve devrim hareketidir.",
+    "Bu devrim eski dini anlayışları dümdüz ederek yıkar.",
+    "Ancak başlangıçta görülen hızlı bir yıkım sonrasında devrim yavaşlar ve eski pagan inançlar yeni kimliklere bürünerek yeniden ortaya çıkarlar.",
+    "Musevilik, İsevilik ve Muhammedilik kurucuları kadar bu karşılaşmanın da ürünü olan dinlerdir.",
+    "Tek tanrılı dinlerde eski ilahların bir kısmı melek, cin, şeytan, aziz ve peygamberlere dönüştürülmüşlerdir.",
+    "Yeniden kurgulanan mitolojik anlatımlarda Sümerlilerin eski tanrılarının tek tanrılı dinlerde Hızır, İlyas gibi peygamberlere ya da azizlere, velilere ve hatta meleklere, cinlere dönüştüğü görülebilmektedir.",
+    "Allah'ın isimlerinden bir kısmı da Arap ve diğer Orta Doğu mitolojilerinde eski ilahlara verilen isimlerle ortak kök isimlerden oluşur."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Politeizm?oldid=36625726",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:15:59Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Politeizm](https://tr.wikipedia.org/wiki/Politeizm?oldid=36625726) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Politeizm",
+    "oldid": 36625726,
+    "revision_timestamp": "2026-01-09T16:06:03Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Politeizm?oldid=36625726",
+    "redirected_from": "Politeizm",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Politeizm",
+        "oldid": 36625726,
+        "permalink": "https://tr.wikipedia.org/wiki/Politeizm?oldid=36625726"
+      }
+    ],
+    "record_id": "politeizm"
+  }
+}

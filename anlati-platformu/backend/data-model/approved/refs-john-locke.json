@@ -1,0 +1,50 @@
+{
+  "record_id": "john-locke",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "descartes-1637",
+      "title": "Descartes: 'Düşünüyorum, öyleyse varım'",
+      "score": 0.99,
+      "reason": "Ortak kavram: babası"
+    },
+    {
+      "id": "londra-ekonomi-okulu",
+      "title": "Londra Ekonomi Okulu",
+      "score": 0.99,
+      "reason": "Ortak kavram: bilinen"
+    },
+    {
+      "id": "ebu-l-hasan-el-miri",
+      "title": "Ebü'l-Hasan el-Âmirî",
+      "score": 0.99,
+      "reason": "Ortak kavram: eden"
+    },
+    {
+      "id": "magna-carta-1215",
+      "title": "Magna Carta: kralın yetkisinin sınırlandırılması",
+      "score": 0.99,
+      "reason": "Ortak kavram: ngiliz"
+    },
+    {
+      "id": "john-stuart-mill",
+      "title": "John Stuart Mill",
+      "score": 0.99,
+      "reason": "Ortak kavram: den"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "sam-bahari",
+      "title": "Şam Baharı",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "seksen-yil-savasi",
+      "title": "Seksen Yıl Savaşı",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "record_id": "genel-topoloji",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "alan-turing",
+      "title": "Alan Turing",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "alfred-jules-ayer",
+      "title": "Alfred Jules Ayer",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "alpha-21064",
+      "title": "Alpha 21064",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "alpha-21264",
+      "title": "Alpha 21264",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ardisik-devre",
+      "title": "Ardışık devre",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "arrow-un-imkansizlik-teoremi",
+      "title": "Arrow'un imkânsızlık teoremi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bell-in-uzay-gemisi-paradoksu",
+      "title": "Bell'in Uzay Gemisi Paradoksu",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

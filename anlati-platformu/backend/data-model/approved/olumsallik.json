@@ -1,0 +1,60 @@
+{
+  "id": "olumsallik",
+  "type": "E5_Event",
+  "title": "Olumsallık",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "antropoloji",
+  "core_sentence": "Olumsallık, (Yunanca: τὰ ἐνδεχόμενα endechómena \"mümkün olan bir şey\"; Avrupa dillerinde Latince kökenli contingentia, \"Olasılık\") modal mantık ve ontolojide kullanılan felsefî bir terimdir.",
+  "detail_sentences": [
+    "Olumsallık, (Yunanca: τὰ ἐνδεχόμενα endechómena \"mümkün olan bir şey\"; Avrupa dillerinde Latince kökenli contingentia, \"Olasılık\") modal mantık ve ontolojide kullanılan felsefî bir terimdir.",
+    "Bir sıfat olarak olumsal, var olan, ancak olması da, olmaması da olanaklı olan bir varlığın taşıdığı bir özelliktir.",
+    "Ontolojide varlıkların ya da bir durumun, varoluşunun gerekli ya da gerekli olmadığı durumları tanımlamak için de kullanılır.",
+    "Bununla bağlantılı olarak, din felsefesi ve temel felsefe bağlamında da olumsal varlık tâbiri, bir nesnenin ya da bir durumun var olduğu ve bu varlığın herhangi bir ön koşula bağlı olup olmadığı ile ilgilidir.",
+    "Modal mantık dili olasılığı, olasılık ( \\lozenge ) ve zorunluluk ( \\Box ) şeklinde bilimsel olarak somutlaştırır.",
+    "Örneğin; \\lozenge\\mathrm{A} , A'nın olasılıkla var olduğunu ifade eder.",
+    "Bu durumda A artık olumsal ( \\textbf{kont} ) olarak ifade edilir; yani hem A'nın olması, hem de A'nın olmaması mümkündür: \\textbf{kont} A := \\Diamond A \\wedge \\Diamond \\neg A İşbu durumda olumsallık, olasılığın olabilecek en geniş anlamda mümkün hâli olarak ifade edilir.",
+    "Olumsallık kavramının tanımlanması zor olduğu için, felsefe tarihinde rastlantı, olasılık ve olumsallık arasındaki ilişkinin tanımlanmasına çalışılmıştır.",
+    "Bununla birlikte, günümüzde modal mantık açısından, olumsallık ile olasılık arasında bambaşka kavramlardır.",
+    "Çağdaş felsefede Amerikalı neo-pragmatist ve şüpheci Richard Rorty'nin olumsallık gerçeği teorisi önemli bir açılım getirmiştir: Rorty, bir kavram olarak olasılığın gerçeği tasvir edebilme imkanını dışlamaz.",
+    "Bununla birlikte Rorty, varlığın durumunu bu şekilde izah etme çabasını faydasız da bulur.",
+    "Bu görüşüyle, klasik idealizme ve özellikle gerçekçiliğe karşı felsefe bir tavır alır, Gerçeğin nihayetinde sadece rastlantısal olamayacağını, aynı zamanda irade ile karar verilen bir ifade biçimi olduğunu da iddia eder.",
+    "Bu olumsallık, klasik teolojide de ele alınır.",
+    "Öncesi ve sonrası olmayan, değişmeyen, kendisinden başka hiçbir şeye ihtiyacı olmayan bir varlık, tanrı yegâne mutlak varlık olmak durumundadır.",
+    "In: Die Religion in Geschichte und Gegenwart.",
+    "Handwörterbuch für Theologie und Religionswissenschaft.",
+    "Arnd Hoffmann: Zufall und Kontingenz in der Geschichtstheorie.",
+    "Grundlagen einer Theorie kommunikativen Handelns im Anschluss an Habermas und Merleau-Ponty.",
+    "Kurt Wuchterl: Kontingenz oder das Andere der Vernunft.",
+    "Zum Verhältnis von Philosophie, Naturwissenschaft und Religion."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Olumsall%C4%B1k?oldid=33008900",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:27:46Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Olumsallık](https://tr.wikipedia.org/wiki/Olumsall%C4%B1k?oldid=33008900) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Olumsallık",
+    "oldid": 33008900,
+    "revision_timestamp": "2024-06-04T16:07:46Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Olumsall%C4%B1k?oldid=33008900",
+    "redirected_from": "Olumsallık",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Olumsallık",
+        "oldid": 33008900,
+        "permalink": "https://tr.wikipedia.org/wiki/Olumsall%C4%B1k?oldid=33008900"
+      }
+    ],
+    "record_id": "olumsallik"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "id": "kisaltma",
+  "type": "E5_Event",
+  "title": "Kısaltma",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "edebiyat",
+  "core_sentence": "Kısaltma, herhangi bir sözcük veya sözcük grubunu oluşturan harflerin bir kısmı kullanılarak oluşturulmuş kısa sözcük.",
+  "detail_sentences": [
+    "Kısaltma, herhangi bir sözcük veya sözcük grubunu oluşturan harflerin bir kısmı kullanılarak oluşturulmuş kısa sözcük.",
+    "Kısaltmalar tek bir harften oluşabildiği gibi, harf ve noktalama işaretlerinden veya noktalama işareti olmaksızın yan yana dizilmiş harflerden de meydana gelebilir.",
+    "Kısaltmaların başlıca iki tür kullanımı vardır: Metinlerde sık kullanılan bazı terimler kısaltılır (vb. bkz. MÖ gibi).",
+    "Uzun ifadeler, kurum/kuruluş adları ve standartlaşmış bazı bilimsel kavramlar zaman ve yerden tasarruf etmek için kısaltma hâline getirilirler (AIDS, TBMM, RAM gibi).",
+    "Kısaltmalar okuma ve yazmayı hızlandırır.",
+    "Günümüzde bilgisayar, akıllı telefon gibi cihazların kullanımının yaygınlaşması sonucu kısaltma kullanımında artış görülmüştür.",
+    "Ancak kısaltmalar çok eski zamanlardan kalma metinlerde, mesela Antik Yunanca veya Latince metinlerde de yaygın bir şekilde görülmektedir.",
+    "Kısaltmalar genel olarak iki şekilde yapılır: Kelimelerin ilk veya ilk birkaç harfiyle oluşturulanlar: s. (sayfa), haz. (hazırlayan), gön. (gönderen) gibi.",
+    "Kelimelerin ilk harf veya harflerinin yanında sonraki harflerin de alınmasıyla oluşturulanlar: drl. (derleyen), Bçvş. (başçavuş), Dr. (doktor gibi) gibi.",
+    "Aşağıda kısaltmalar ile ilgili bazı kurallar listelenmiştir.",
+    "Bu kuralların bir kısmı Türkçeye iyice yerleşmiş ve kısaltmanın kaynağı olan açık kavramdan daha çok kullanılır hâle gelmiş pek çok kısaltma için geçerli değildir.",
+    "Genel usulde birden fazla kelimenin kısaltılmasında bunların baş harfleri alınır, araya nokta konulmaz.",
+    "Kısaltmaya ek geldiğinde okunuş, kısaltma kelime gibi okunuyorsa kelimeye göre, okunamıyorsa son harfe göredir (İSO'nun, TBMM'nin gibi).",
+    "Bilimsel çalışmalarda özet bölümünde kısaltma kullanılmaz.",
+    "Kısaltmalar metinden önce veya sonra bir tabloda verilir.",
+    "Metinde bir kısaltma ilk kez geçtiği yerde açık yazılır.",
+    "Tablolarda kullanılan kısaltmalar tablo altında açıklanır.",
+    "Şekillerdeki kısaltmalar metin içinde açık verilir.",
+    "Terim olmayan kısaltmaların sonuna genel olarak nokta konur, bunlara kesme işareti konulmaz (vb., bk. gibi).",
+    "Yabancı kısaltmalar aynen kullanılır (IMF, ILO, WHO).",
+    "Ölçü birimleri uluslararası sistemlere göredir.",
+    "Dipnot ve sonnotlarda Latince ibid, op cit, loc cit, passim kullanılmaz; bunların Türkçeleri kullanılır (a.e., a.g.e.).",
+    "İsimleri yazarken soyaddan önceki bir veya iki adın kısaltmasında iç noktalar arasında boşluk bırakılmaz, ikinci noktadan sonra bırakılır (\"Ş.S. Aydemir\", \"M.K.",
+    "Sayfa, cilt kısaltmasından sonra bir boşluk bırakılır (\"s. 100\", \"c. 1\" gibi).",
+    "Kurum kısaltmalarında noktadan sonra bir boşluk bulunur (\"Gen.",
+    "Hüner Şencan, Bilimsel Yazım, İÜ İşletme Fakültesi Y.",
+    "Türk Dil Kurumu \"Kısaltmalar Dizini\" Türk Dil Kurumu Yazım Kılavuzu 'nda \"Kısaltmalar\" Uluslararası Ticari Terim ve Kısaltmalar Kısaltma-Vikisözlük"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/K%C4%B1saltma?oldid=36842334",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:20:45Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Kısaltma](https://tr.wikipedia.org/wiki/K%C4%B1saltma?oldid=36842334) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Kısaltma",
+    "oldid": 36842334,
+    "revision_timestamp": "2026-02-26T02:00:55Z",
+    "permalink": "https://tr.wikipedia.org/wiki/K%C4%B1saltma?oldid=36842334",
+    "redirected_from": "Kısaltma",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Kısaltma",
+        "oldid": 36842334,
+        "permalink": "https://tr.wikipedia.org/wiki/K%C4%B1saltma?oldid=36842334"
+      }
+    ],
+    "record_id": "kisaltma"
+  }
+}

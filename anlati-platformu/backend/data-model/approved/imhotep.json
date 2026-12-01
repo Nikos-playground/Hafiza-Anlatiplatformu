@@ -1,0 +1,51 @@
+{
+  "id": "imhotep",
+  "type": "E5_Event",
+  "title": "İmhotep",
+  "time_span": {
+    "begin": "2000",
+    "end": "2000"
+  },
+  "actors": [],
+  "place": "Mısır",
+  "discipline": "edebiyat",
+  "core_sentence": "İmhotep (\"barış içinde gelen\", MÖ 2667 - MÖ 2648 ), Antik Mısır'da mimar, yazar, hekim, mucit, mühendis, heykeltıraş, astronom ve firavun Zoser'in veziri olan efsanevi kişi.",
+  "detail_sentences": [
+    "İmhotep (\"barış içinde gelen\", MÖ 2667 - MÖ 2648 ), Antik Mısır'da mimar, yazar, hekim, mucit, mühendis, heykeltıraş, astronom ve firavun Zoser'in veziri olan efsanevi kişi.",
+    "İmhotep, çağının en büyük dehalarından biridir; bilimsel bilgileri yenileyip zenginleştiren bazı hekimlik ve astronomi incelemelerinin yer aldığı Ahlak Bilgilerinin yazarıdır.",
+    "Adı \"Sulh ve sükûndan gelen\" anlamında olan İmhotep, engin tıbbî bilgisinin yanı sıra mimârî ve astrolojide de söz sahibi, yazarlık ve rahiplik yapan, çok yönlü bir alimdir.",
+    "Yunan ve Mısırlı kâtipler, yazı yazdıklarında son damlayı İmhotep için dökerlerdi.",
+    "İmhotep'in mezarı hala bulunamamıştır ama hastalarını tedavi ederken kullandığı oda bulunabilmiştir ve modern tıbbı kullandığı kanıtına bu yolla varılmıştır .",
+    "İmhotep, aynı zamanda kâtiplerin de başıdır.",
+    "İmhotep ilk yapılan basamak piramidinin mimarıdır.",
+    "Babası mimar Khanofer ve annesi Khereduankh'dir. Ronpetnofret adında bir eşi vardır.",
+    "Bu piramidi yaparken Antik Mısır yazılarında kutsal olan Üçgenden (firavunu sonsuzluğa taşıması için) ve merdivenden (firavunu sonsuzluğa daha rahat ulaştırması için) yararlanmıştır .",
+    "Tıbbın babası olarak kabul edilen Hipokrat'tan yüzyıllar önce modern tıbbı kullanmıştır.",
+    "Universal Pictures, çektiği Mumya filmlerindeki Mumya büyücüye onun adını vermiştir.",
+    "Dehasından ötürü sonraki Mısır nesilleri tarafından tanrısallaştırılmıştır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/%C4%B0mhotep?oldid=37814971",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - İmhotep](https://tr.wikipedia.org/wiki/%C4%B0mhotep?oldid=37814971) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "İmhotep",
+    "oldid": 37814971,
+    "revision_timestamp": "2026-08-22T11:37:56Z",
+    "permalink": "https://tr.wikipedia.org/wiki/%C4%B0mhotep?oldid=37814971",
+    "redirected_from": "İmhotep",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "İmhotep",
+        "oldid": 37814971,
+        "permalink": "https://tr.wikipedia.org/wiki/%C4%B0mhotep?oldid=37814971"
+      }
+    ]
+  }
+}

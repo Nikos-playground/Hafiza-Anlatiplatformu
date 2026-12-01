@@ -1,0 +1,25 @@
+{
+  "record_id": "saklayacak-bir-sey-yok",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "gettier-problemi",
+      "title": "Gettier Problemi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ikilem",
+      "title": "İkilem",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "sistem-f",
+      "title": "Sistem F",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

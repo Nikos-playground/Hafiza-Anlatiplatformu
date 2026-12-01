@@ -1,0 +1,46 @@
+{
+  "id": "marvin-minsky",
+  "type": "E5_Event",
+  "title": "Marvin Minsky",
+  "time_span": {
+    "begin": "1927",
+    "end": "2016"
+  },
+  "actors": [],
+  "place": "Dünya",
+  "discipline": "edebiyat",
+  "core_sentence": "Marvin Minsky Playlist Appearance on WMBR's Dinnertime Sampler radio show 26 Kasım 2003",
+  "detail_sentences": [
+    "Marvin Minsky Playlist Appearance on WMBR's Dinnertime Sampler radio show 26 Kasım 2003",
+    "Winograd describes his work in computer science, linguistics, and artificial intelligence at the Massachusetts Institute of Technology (MIT), discussing the work of Marvin Minsky and others.",
+    "Scientist on the Set: An Interview with Marvin Minsky",
+    "Consciousness Is A Big Suitcase: A talk with Marvin Minsky",
+    "Video of Minsky speaking at the International Conference on Complex Systems, hosted by the New England Complex Systems Institute (NECSI)",
+    "Dünya Savaşı'nın sürdüğü yıllarda ABD Donanması'na yazıldı ve 1944-1945 yılları arasında burada hizmet verdi.",
+    "Oral history interview with Terry Winograd at Charles Babbage Institute, University of Minnesota, Minneapolis."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Marvin_Minsky?oldid=38211148",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Marvin Minsky](https://tr.wikipedia.org/wiki/Marvin_Minsky?oldid=38211148) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Marvin Minsky",
+    "oldid": 38211148,
+    "revision_timestamp": "2026-10-08T18:23:57Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Marvin_Minsky?oldid=38211148",
+    "redirected_from": "Marvin Minsky",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Marvin Minsky",
+        "oldid": 38211148,
+        "permalink": "https://tr.wikipedia.org/wiki/Marvin_Minsky?oldid=38211148"
+      }
+    ]
+  }
+}

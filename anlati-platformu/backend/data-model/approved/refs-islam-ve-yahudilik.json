@@ -1,0 +1,50 @@
+{
+  "record_id": "islam-ve-yahudilik",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "platon-mo387",
+      "title": "Platon'un Akademia'sı",
+      "score": 0.99,
+      "reason": "Ortak kavram: slam"
+    },
+    {
+      "id": "islam-mitolojisi",
+      "title": "İslam mitolojisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: edilen"
+    },
+    {
+      "id": "islam-da-kurban",
+      "title": "İslam'da kurban",
+      "score": 0.99,
+      "reason": "Ortak kavram: slam"
+    },
+    {
+      "id": "islam-kulturu",
+      "title": "İslam kültürü",
+      "score": 0.99,
+      "reason": "Ortak kavram: edilen"
+    },
+    {
+      "id": "islam-hakimiyeti-altindaki-yahudilerin-tarihi",
+      "title": "İslam hâkimiyeti altındaki Yahudilerin tarihi",
+      "score": 0.99,
+      "reason": "Ortak kavram: temel"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "bati-felsefesi",
+      "title": "Batı felsefesi",
+      "score": 0.96,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "antik-yunanistan-da-ekonomi",
+      "title": "Antik Yunanistan'da ekonomi",
+      "score": 0.95,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

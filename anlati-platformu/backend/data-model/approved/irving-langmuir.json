@@ -1,0 +1,58 @@
+{
+  "id": "irving-langmuir",
+  "type": "E5_Event",
+  "title": "Irving Langmuir",
+  "time_span": {
+    "begin": "1881",
+    "end": "1957"
+  },
+  "actors": [],
+  "place": "Almanya",
+  "discipline": "bilim",
+  "core_sentence": "Irving Langmuir (31 Ocak 1881- 16 Ağustos 1957), Nobel Kimya ödülüne sahip Amerikalı kimyagerdir.",
+  "detail_sentences": [
+    "Irving Langmuir (31 Ocak 1881- 16 Ağustos 1957), Nobel Kimya ödülüne sahip Amerikalı kimyagerdir.",
+    "Amerika Birleşik Devletleri'nde 1881 yılında New York, Brooklyn'de doğdu.",
+    "1903 yılında Columbia Üniversitesi'nden metalurji mühendisi olarak mezun oldu.",
+    "Lisans üstü eğitimini Almanya'nın Göttingen şehrinde yaptı.",
+    "1909 yılında ABD ye geri döndü ve New Jersey Haboken'de Stevens Teknoloji Enstitüsü'nde kimya öğretmenliği yapmaya başladı.",
+    "Aynı zamanda General Electric şirketinin araştırma laboratuvarında iyonlaşmış gazlara dayanan elektronik aletlerin üzerinde çalışmaya başladı.",
+    "Bu çalışmalar sırasında iyonlaşmış gazların yüksek hızlarda ki elektron iyon ve diğer katkıları taşıma şeklini gözlemleyerek bu olayların kan plazmasının ak ve alyuvarlarla mikropları taşıma şeklinin aynı olduğunu fark etti ve iyonlaşmış gazları plazma olarak adlandırdı.",
+    "1932 yılında, yüzey kimyası konusunda buluşları ve araştırmaları sebebiyle Nobel Kimya Ödülüne layık görülmüştür.",
+    "Onun büyük katkıları matematiksel denklemler, teoriler ve fiziksel icatları içeriyordu.",
+    "Yüzey kimyası alanındaki çalışmaları için 1932 Nobel Kimya Ödülüne layık görülmüştür.",
+    "Langmuir, Nobel ödülü alan ikinci Amerikan ve endüstriyel çalışmalar yapan kimyagerdir.",
+    "Çok iyi bir bilim insanı ve mühendis olmasının yanı sıra Langmuir, oturaklı kişiliği ve hobileri ile de iyi biliniyordu.",
+    "Amerika'nın İzci grubunun büyümesine büyük destek verdi.",
+    "Çevre koruma çalışmalarına, Kuzey Amerika'da kayak ve buz pateni sporlarının gelişimine öncülük etti.",
+    "20. yüzyılın en büyüleyici mühendislerinden biridir.",
+    "Elli yıl aşkın süredir yüzey kimyası ile ilgili çalışmalar yapsa da diğer alanlardaki çalışmaları kimyasal reaksiyonlar, termal etkiler, gazlar içinde elektrik deşarjı, atomik yapı, vakum içinde yüzey fenomeni ve atmosfer ile ilgili bilimdi.",
+    "1912 yılında Marion Merserau ile evlendi, Barbara ve Kenneth adında iki çocukları oldu.",
+    "Irvıng Langmuir, 16 Ağustos 1957'de Massachusetts, Woods Hole şehrinde öldü."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Irving_Langmuir?oldid=37734499",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:00:11Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Irving Langmuir](https://tr.wikipedia.org/wiki/Irving_Langmuir?oldid=37734499) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Irving Langmuir",
+    "oldid": 37734499,
+    "revision_timestamp": "2026-08-10T16:54:42Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Irving_Langmuir?oldid=37734499",
+    "redirected_from": "Irving Langmuir",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Irving Langmuir",
+        "oldid": 37734499,
+        "permalink": "https://tr.wikipedia.org/wiki/Irving_Langmuir?oldid=37734499"
+      }
+    ],
+    "record_id": "irving-langmuir"
+  }
+}

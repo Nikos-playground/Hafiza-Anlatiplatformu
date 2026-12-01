@@ -1,0 +1,25 @@
+{
+  "record_id": "gettier-problemi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "georg-henrik-von-wright",
+      "title": "Georg Henrik von Wright",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "godel-in-eksiklik-teoremi",
+      "title": "Gödel'in eksiklik teoremi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "sistem-f",
+      "title": "Sistem F",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

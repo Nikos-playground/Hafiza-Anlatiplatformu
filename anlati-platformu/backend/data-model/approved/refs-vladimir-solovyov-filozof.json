@@ -1,0 +1,50 @@
+{
+  "record_id": "vladimir-solovyov-filozof",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "dostoyevski-1866",
+      "title": "Dostoyevski: Suç ve Ceza",
+      "score": 0.99,
+      "reason": "Ortak kavram: rus"
+    },
+    {
+      "id": "aleksey-nikolayevic-tolstoy",
+      "title": "Aleksey Nikolayeviç Tolstoy",
+      "score": 0.99,
+      "reason": "Ortak kavram: ocak"
+    },
+    {
+      "id": "fyodor-dostoyevski-bibliyografyasi",
+      "title": "Fyodor Dostoyevski bibliyografyası",
+      "score": 0.99,
+      "reason": "Ortak kavram: rus"
+    },
+    {
+      "id": "fyodor-dostoyevski",
+      "title": "Fyodor Dostoyevski",
+      "score": 0.99,
+      "reason": "Ortak kavram: rusça"
+    },
+    {
+      "id": "sosyologlarin-listesi",
+      "title": "Sosyologların listesi",
+      "score": 0.97,
+      "reason": "Ortak kavram: edebiyat"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "kuzgun-siir",
+      "title": "Kuzgun (şiir)",
+      "score": 0.88,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "xi-konstantinos",
+      "title": "XI. Konstantinos",
+      "score": 0.86,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

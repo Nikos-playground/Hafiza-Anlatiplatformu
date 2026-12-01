@@ -1,0 +1,50 @@
+{
+  "record_id": "felsefe-ve-edebiyat",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "dilci-felsefe",
+      "title": "Dilci felsefe",
+      "score": 0.99,
+      "reason": "Ortak kavram: felsefe"
+    },
+    {
+      "id": "felsefe-tarihi",
+      "title": "Felsefe tarihi",
+      "score": 0.99,
+      "reason": "Ortak kavram: felsefe"
+    },
+    {
+      "id": "kultur-felsefesi",
+      "title": "Kültür felsefesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: felsefe"
+    },
+    {
+      "id": "analitik-felsefe",
+      "title": "Analitik felsefe",
+      "score": 0.99,
+      "reason": "Ortak kavram: felsefe"
+    },
+    {
+      "id": "takiyettin-mengusoglu",
+      "title": "Takiyettin Mengüşoğlu",
+      "score": 0.94,
+      "reason": "Ortak kavram: felsefe"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "harry-potter-ve-felsefe-tasi",
+      "title": "Harry Potter ve Felsefe Taşı",
+      "score": 0.9,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "aile-benzerligi",
+      "title": "Aile benzerliği",
+      "score": 0.88,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

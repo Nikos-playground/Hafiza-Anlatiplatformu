@@ -1,0 +1,37 @@
+{
+  "record_id": "bernoulli-ilkesi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "astronom",
+      "title": "Astronom",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "doga-tarihi",
+      "title": "Doğa tarihi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kimyager",
+      "title": "Kimyager",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "uniformitaryanizm",
+      "title": "Üniformitaryanizm",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "zaman-algisi",
+      "title": "Zaman algısı",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

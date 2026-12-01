@@ -1,0 +1,50 @@
+{
+  "record_id": "turkmen-devlet-ekonomi-ve-yonetim-enstitusu",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "georgia-teknoloji-enstitusu",
+      "title": "Georgia Teknoloji Enstitüsü",
+      "score": 0.99,
+      "reason": "Ortak kavram: bulunan"
+    },
+    {
+      "id": "kaliforniya-teknoloji-enstitusu",
+      "title": "Kaliforniya Teknoloji Enstitüsü",
+      "score": 0.99,
+      "reason": "Ortak kavram: bulunan"
+    },
+    {
+      "id": "izmir-yuksek-teknoloji-enstitusu",
+      "title": "İzmir Yüksek Teknoloji Enstitüsü",
+      "score": 0.99,
+      "reason": "Ortak kavram: bulunan"
+    },
+    {
+      "id": "yugoslavya-da-1968-ogrenci-gosterileri",
+      "title": "Yugoslavya'da 1968 öğrenci gösterileri",
+      "score": 0.9,
+      "reason": "Ortak kavram: yüksek"
+    },
+    {
+      "id": "izmir-ekonomi-universitesi",
+      "title": "İzmir Ekonomi Üniversitesi",
+      "score": 0.89,
+      "reason": "Ortak kavram: bulunan"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "turkiye-kupasi",
+      "title": "Türkiye Kupası",
+      "score": 0.88,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "baktriya-margiyana-arkeoloji-bolgesi",
+      "title": "Baktriya-Margiyana Arkeoloji Bölgesi",
+      "score": 0.86,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

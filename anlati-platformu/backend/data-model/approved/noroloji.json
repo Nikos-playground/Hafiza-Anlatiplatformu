@@ -1,0 +1,68 @@
+{
+  "id": "noroloji",
+  "type": "E5_Event",
+  "title": "Nöroloji",
+  "time_span": {
+    "begin": "2023",
+    "end": "2023"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "bilim",
+  "core_sentence": "Nöroloji ya da sinir bilimi, genel olarak beyin, beyin sapı, omurilik ve çevresel sinir sistemiyle kasların hastalıklarını inceleyen, cerrahi dışındaki tedavi uygulamalarını içeren tıp bilimi dalıdır.",
+  "detail_sentences": [
+    "Nöroloji ya da sinir bilimi, genel olarak beyin, beyin sapı, omurilik ve çevresel sinir sistemiyle kasların hastalıklarını inceleyen, cerrahi dışındaki tedavi uygulamalarını içeren tıp bilimi dalıdır.",
+    "Nöroloji zamanla içine kapalı ve sınırlı bir dal olmaktan çıkmış, epilepsi, hareket bozuklukları, beyin damar hastalıkları, bunamalar, uyku bozuklukları gibi ayrıca özelleşmişlik gerektiren alt disiplinlere bölünmüştür, bunun yanı sıra 19. yüzyılda ruh hastalıklarıyla birlikte ele alınırken, 20. yüzyıldan itibaren psikiyatri ayrı bir dal olarak ayrılmıştır.",
+    "Tüm bu alanlardaki ciddi laboratuvar arka planının yanı sıra günümüze nöroloji pek çok başka tıp alanı ile multidisipliner bir ilişki içindedir Nörolojide Son Gelişmeler.",
+    "Son yıllarda yapay zeka ve nöroteknoloji alanındaki ilerlemeler, nörolojik hastalıkların teşhis ve tedavisinde devrim yaratmaktadır.",
+    "2023 yılında yapılan bir araştırmada, yapay zeka destekli beyin taramalarının Alzheimer teşhisinde %90 doğruluk sağladığı gösterilmiştir.",
+    "Ayrıca, beyin-bilgisayar arayüzleri (BCI) sayesinde felçli hastalar için yeni iletişim ve hareket kabiliyeti sağlanmaktadır.",
+    "Yüzeysel bir analizle, Grekçe νεῦρον (neúron) \"sinir\" kelimesiyle -λογία (-logía) \"bilim, uzmanlık\" edatının bileşiğidir.",
+    "Birçok sistemik hastalık sinir sistemine ait bulgulara neden olabilirken, nörolojik hastalıkların bazıları da diğer organ sistemlerini etkilenebilir.",
+    "Örneğin gebelikte değişen hormon düzeyleri vücudun sıvı ve tuz tutmasını kolaylaştırır, kemiklerin korunaklı yüzeylerinden geçen sinirler bu seviyelerde ödem etkisi nedeni ile bası altında kalarak zarar görürler.",
+    "Sonuçta etkilenen bölgenin altında uyuşma, karıncalanma, ağrı, etkilenen kaslarda kuvvetsizlik gibi belirtiler ortaya çıkar.",
+    "Benzer şekilde şeker hastalığı ve tiroid fonksiyon bozuklukları gibi hastalıklarda bu duruma zemin hazırlar.",
+    "Bu ve benzeri pek çok nörolojik hastalık tek bir sisteme ait bulgu vermediğinden, başvuru sırasında hastaların birçoğu farklı branş hekimlerince görülür.",
+    "Nöroloji polikliniklerine başvuru şikayetleri başlıca; baş ağrıları, baş dönmeleri, inmeler, şuur değişikliği ile giden hastalıklar (epilepsi = sara vs), el ayak uyuşmaları, çeşitli kas güçsüzlükleri gibi durumlardır.",
+    "Yaşlı nüfusun artışı, hipertansiyon, kalp hastalığı ve diyabet gibi sistemik hastalıkların ve bunlara bağlı komplikasyonların daha sık rastlanır olmasına yol açmaktadır.",
+    "İnme bu komplikasyonların en dramatik ve en korkulanıdır.",
+    "Kraniyal tomografi ve/veya magntik rezonans görüntülemesi, ekokardiografi ekstrakranial dopler gibi tetkikler inme kliniği ile başvuran hastalarda uygulanmakta, alınan sonuçlar hastaların takip ve tedavilerine katkıda bulunmaktadır.",
+    "Koma, ilerleyici inme, sık tekrarlayan nöbetler gibi hasta yaşamını tehlikeye sokan ciddi durumlarda hastaların takip ve tedavisi yoğun bakım ünitesinde sürdürülmektedir.",
+    "El ve ayak uyuşmaları gibi sık rastlanılan yakınmalarla ortaya çıkan nöropatileri değerlendirmek ve bel, boyun fıtığı gibi ağrılı durumların tanısında dinamik bir tanı yöntemi olan emg (elektro miyo-nörografi) tetkiki elektrofizyoloji laboratuvarında yapılabilmektedir.",
+    "Başta epilepsi olmak üzere santral sinir sisteminin birçok hastalığında ayırıcı tanı amacı ile kullanılan eeg (elektro ensafolo grafi) tetkiki de elektrofizyoloji laboratuvarında yapılabilmektedir.",
+    "Toplumsal bir sorun olma yoluna giden işgücü verimi ve üretkenliği engelleyen baş ağrısı yakınmaları; baş ağrısı polikliniğinde değerlendirilebilmektedir.",
+    "Nöroloji Bölümü bünyesinde gerçekleştirilen incelemeler,&nbsp;beynin elektriksel aktivitesinin kâğıt üzerine dökülmesiyle gerçekleştirilen&nbsp;EEG&nbsp;ve sinirlerin, kasların ve omuriliğin ve bunların bağlantılarının hastalıkları ile alakalı ölçüm testleri olanEMG'dir.",
+    "EMG ise hızlı bir şekilde yapılıp hastanın tedavisinde kullanılmalıdır.",
+    "Bunlar diğer branşlara yönlendirme ve hastaların tedavisinin planlanması açısından gerekli olan ölçüm yöntemleridir.",
+    "Hastanın getirildiği andan itibaren görüntüleme, laboratuvar gibi tüm incelemelerinin bir çatı altında yapılabilmesi ve teşhisinin konulabilmesi hasta açısından çok büyük bir avantajdır.",
+    "MRI BBT EEG EMG X-Ray (Direkt Grafi) Nörolojik bozukluklar.",
+    "Beyin, omurilik ya da sinirlerin elektriksel yapısındaki anormallikler çeşitli nörolojik bozukluklara yol açabilmektedir.Bu semptomlara örnek; inme, kas zayıflıkları, koordinasyon problemleri, his kaybı, nöbet geçirme, sersemlik, acı ve şuur kayıplarıdır.",
+    "Birçok tanımlanmış nörolojik hastalık bulunmaktadır, bazıları nispeten yaygındır fakat genellikle az görülmektedir.",
+    "Türk Nöroloji Derneği Türk Nöroloji Dergisi Nöroloji Merkezi"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/N%C3%B6roloji?oldid=35628315",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:52:30Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Nöroloji](https://tr.wikipedia.org/wiki/N%C3%B6roloji?oldid=35628315) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Nöroloji",
+    "oldid": 35628315,
+    "revision_timestamp": "2025-07-08T19:10:52Z",
+    "permalink": "https://tr.wikipedia.org/wiki/N%C3%B6roloji?oldid=35628315",
+    "redirected_from": "Nöroloji",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Nöroloji",
+        "oldid": 35628315,
+        "permalink": "https://tr.wikipedia.org/wiki/N%C3%B6roloji?oldid=35628315"
+      }
+    ],
+    "record_id": "noroloji"
+  }
+}

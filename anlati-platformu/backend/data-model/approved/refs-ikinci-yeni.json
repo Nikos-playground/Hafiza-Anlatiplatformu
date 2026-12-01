@@ -1,0 +1,50 @@
+{
+  "record_id": "ikinci-yeni",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "yenibutuncu-siir",
+      "title": "Yenibütüncü Şiir",
+      "score": 0.99,
+      "reason": "Ortak kavram: türk"
+    },
+    {
+      "id": "cumhuriyet-donemi-turk-edebiyati",
+      "title": "Cumhuriyet dönemi Türk edebiyatı",
+      "score": 0.99,
+      "reason": "Ortak kavram: türk"
+    },
+    {
+      "id": "milli-edebiyat-zevk-ve-anlayisini-surduren-siir",
+      "title": "Millî Edebiyat zevk ve anlayışını sürdüren şiir",
+      "score": 0.99,
+      "reason": "Ortak kavram: dönemde"
+    },
+    {
+      "id": "husun-ve-siir",
+      "title": "Hüsün ve Şiir",
+      "score": 0.97,
+      "reason": "Ortak kavram: türk"
+    },
+    {
+      "id": "turk-edebiyatinda-siir",
+      "title": "Türk edebiyatında şiir",
+      "score": 0.95,
+      "reason": "Ortak kavram: türk"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "osmanli-imparatorlugu-yukselme-donemi",
+      "title": "Osmanlı İmparatorluğu yükselme dönemi",
+      "score": 0.67,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "gorsel-antropoloji",
+      "title": "Görsel antropoloji",
+      "score": 0.67,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

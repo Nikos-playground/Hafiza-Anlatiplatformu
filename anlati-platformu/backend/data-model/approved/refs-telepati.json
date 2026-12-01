@@ -1,0 +1,49 @@
+{
+  "record_id": "telepati",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "alman-fizigi",
+      "title": "Alman fiziği",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "alternatif-tip",
+      "title": "Alternatif tıp",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "alternatif-titanic-teorileri",
+      "title": "Alternatif Titanic teorileri",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "anti-kutlecekim",
+      "title": "Anti-kütleçekim",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kimyasal-savas",
+      "title": "Kimyasal savaş",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "komplo-teorisi",
+      "title": "Komplo teorisi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ksenoglosi",
+      "title": "Ksenoglosi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

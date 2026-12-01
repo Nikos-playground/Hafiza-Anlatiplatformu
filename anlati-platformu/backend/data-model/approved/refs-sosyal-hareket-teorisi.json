@@ -1,0 +1,50 @@
+{
+  "record_id": "sosyal-hareket-teorisi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "sosyal-bilimler",
+      "title": "Sosyal bilimler",
+      "score": 0.99,
+      "reason": "Ortak kavram: genellikle"
+    },
+    {
+      "id": "formal-bilim",
+      "title": "Formal bilim",
+      "score": 0.99,
+      "reason": "Ortak kavram: ana"
+    },
+    {
+      "id": "matematiksel-sosyoloji",
+      "title": "Matematiksel sosyoloji",
+      "score": 0.99,
+      "reason": "Ortak kavram: genellikle"
+    },
+    {
+      "id": "analitik-sosyoloji",
+      "title": "Analitik sosyoloji",
+      "score": 0.99,
+      "reason": "Ortak kavram: kültürel"
+    },
+    {
+      "id": "feminist-felsefe",
+      "title": "Feminist felsefe",
+      "score": 0.99,
+      "reason": "Ortak kavram: içerir"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "tibbi-antropoloji",
+      "title": "Tıbbi antropoloji",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "sosyoloji-tarihi",
+      "title": "Sosyoloji tarihi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

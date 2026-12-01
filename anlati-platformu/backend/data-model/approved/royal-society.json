@@ -1,0 +1,57 @@
+{
+  "id": "royal-society",
+  "type": "E5_Event",
+  "title": "Royal Society",
+  "time_span": {
+    "begin": "1314",
+    "end": "1662"
+  },
+  "actors": [],
+  "place": "Çin",
+  "discipline": "antropoloji",
+  "core_sentence": "Her yıl atanan 44 yeni üyesiyle birlikte, şu anda FRS (Fellow of the Royal Society: Kraliyet Topluluğu'nun Akademi Üyesi) düşük ünvanını kullanma imkânı verilen 1314 akademi üyesi vardır.",
+  "detail_sentences": [
+    "Her yıl atanan 44 yeni üyesiyle birlikte, şu anda FRS (Fellow of the Royal Society: Kraliyet Topluluğu'nun Akademi Üyesi) düşük ünvanını kullanma imkânı verilen 1314 akademi üyesi vardır.",
+    "Royal Society (Londra Kraliyet Bilimler Akademisi) üyeliği her ülkenin vatandaşlarına açıktır.",
+    "1660'ta oluşturulmuş ve 1662'de resmen kurulmuş olan bilim topluluğudur.",
+    "A visualization of the Royal Society's publications from 1665 to 2005",
+    "The Royal Society of London for the Improvement of Natural Knowledge, bilime yönelik olarak alanında uzman bir topluluk olup var olma bakımından muhtemelen en eski topluluktur.",
+    "Topluluk, bir araştırma ve tartışma mekânı olmasını amaçlayan kurucularla birlikte başlangıçta \"Görünmez Kolej\"in bir uzantısıydı.",
+    "Topluluk, İngiliz hükûmetine karşı devlet yardımı alan ilmî bir uzman olarak görev yapmaktadır.",
+    "Topluluk Birleşik Krallık'ın Bilimler akademisi olarak görevini yapmakta olup, araştırma derneklerine ve bilimsel kuruluşlara yatırım yapmaktadır.",
+    "Topluluk kendi konseyi tarafından yönetilmektedir ve topluluk başkanı tarafından, bir dizi tüzük ve sabit rütbelere göre başkanlık edilmektedir.",
+    "Konsey üyeleri ve başkan, kendileri var olan akademi üyelerince seçilen, topluluğun temel yani akademi üyeleri tarafından seçilir.",
+    "Bu kişiler genellikle, bilimsel çalışmaları olağanüstü nitelikte olan bilim insanlardan seçilir.",
+    "Foreign Member (Yabancı Üye) (ForMemRS): İngiltere dışından seçkin bilim insanları, yabancı bilim adamları için ayrılmış özel kategoridir.",
+    "Isaac Newton, Michael Faraday, Robert Hooke gibi ünlü bilim adamları Royal Society'nin başkanlığını üstlenmişlerdir.",
+    "The Royal Society website — RS list of Fellows — Citations arranged by year of election",
+    "Three lectures presented at the Royal Society by Harry Kroto (Faraday Lecture), Paul Hoffman (Paul Erdos), Paul Davies (Blackholes, Worm Holes and Time Travel).",
+    "Fellow (Üye) (FRS): Herhangi bir ülkenin vatandaşı üye olabilir.",
+    "The Royal Society Publishing website",
+    "Scholarly Societies Project: Royal Society of London"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Royal_Society?oldid=38312727",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Royal Society](https://tr.wikipedia.org/wiki/Royal_Society?oldid=38312727) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Royal Society",
+    "oldid": 38312727,
+    "revision_timestamp": "2026-10-23T04:06:36Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Royal_Society?oldid=38312727",
+    "redirected_from": "Kraliyet Derneği",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Royal Society",
+        "oldid": 38312727,
+        "permalink": "https://tr.wikipedia.org/wiki/Royal_Society?oldid=38312727"
+      }
+    ]
+  }
+}

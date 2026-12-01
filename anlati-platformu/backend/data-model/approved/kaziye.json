@@ -1,0 +1,59 @@
+{
+  "id": "kaziye",
+  "type": "E5_Event",
+  "title": "Kaziye",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "mantik",
+  "core_sentence": "Kaziye (a kısa okunur, قضيّة) veya hüküm, klasik mantıkta, iki veya daha fazla terimle yapılmış, doğru ya da yanlış olma ihtimali taşıyan bir hüküm bildiren, akıl yürütmelerde başlı başına birer görev îfâ eden önerme cümlesi.",
+  "detail_sentences": [
+    "Kaziye (a kısa okunur, قضيّة) veya hüküm, klasik mantıkta, iki veya daha fazla terimle yapılmış, doğru ya da yanlış olma ihtimali taşıyan bir hüküm bildiren, akıl yürütmelerde başlı başına birer görev îfâ eden önerme cümlesi.",
+    "Aristo; kaziyeyi \"Bir şey hakkında, bir şeyi tasdik veya inkâr eden söz\" olarak tarif eder.",
+    "Ahmet Cevdet Paşa, ilk Türkçe mantık kitabı olan Miyar-ı Sedat'ta, \"Kaziye (hüküm bildiren) bir sözdür ki onu söyleyene, 'Bu, sözünde doğrudur veya yanlıştır yani bu söz vâkıaya uygundur veya değildir' demek doğru olur.\" şeklinde kaziyeyi İsagoci’deki gibi tarif ederken Hâlid-i Bağdâdî de kaziyeyi \"Bir şey hakkında hüküm vermektir.\" şeklinde tarif etmektedir.",
+    "Kaziye; mantık ilminde \"önerme\" olarak ele alınırken matematikte ise \"ispâtı kābil iddia\" olarak geçer.",
+    "Bir kaziyede (önermede) üç terim bulunur.",
+    "Bunlar; konu (mevzû), yüklem (mahmûl) ve bağlaç (râbıta) olup bağlacın görevi, yüklemi konuya bağlamaktır.",
+    "Meselâ, “Biber acıdır.” ve “Yılanlar öldürülürse fareler çoğalır.” önermelerinin ilkinde “biber” konu, “acı” yüklem, “-dır” bağlaçtır; ikinci önermede ise “yılanlar öldürülür” konu, “fareler çoğalır” yüklem, “-sa” bağlaçtır.",
+    "Her önerme, bir cümledir fakat her cümle, bir önerme değildir.",
+    "Önerme; talep, emir, sual, dilek cümlelerinden ayrılır.",
+    "Meselâ \"Allahım, günahlarımı bağışla.\", \"Şu mektubu postaya ver.\", \"Ankara-İstanbul arası kaç kilometredir?, \"Keşke yapmasaydım!\" gibi cümleler; doğru veya yanlış olarak nitelenebilecek bir hüküm içermez.",
+    "Bir sözün doğru veya yanlış olabilmesi için, o sözün bir şeyi tasdik veya inkâr etmesi gerekir, yani bir hükmü ihtiva etmelidir.",
+    "Yine her önerme, bir hüküm bildirmesine mukābil her hüküm, bir önerme olmayabilir.",
+    "Örneğin “ne güzel”, “evet”, “hayır” gibi ifadeler; her ne kadar bir hüküm bildiriyorsa da önermenin temel terimleri olan konu, yüklem ve bağlaç içermediğinden önerme sayılmaz.",
+    "Çünkü önermeler, doğru veya yanlış olabilen hükümlerdir.",
+    "Fakat mantık ilminin ilgi sahasında bir önermenin doğru veya yanlış oluşunun tespiti yoktur.",
+    "Bunun ispatı; başka bilimlerin çeşitli yöntemleriyle yapılır.",
+    "Meselâ; “İki kere iki, beş eder.” önermesinin yanlışlığını göstermek için birtakım aritmetik işlemlere başvurulur.",
+    "Mantıkçının görevi ise, verilen bir önermeden mantıkî çıkarım kaidelerini kullanarak bu önermeye eşdeğer olan önermeleri tespit etmektir.",
+    "TDV İslâm Ansiklopedisi, \"Önerme \" maddesi."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında. Artık cümleler denetimde kaldırıldı.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Kaziye?oldid=38302689",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:14:52Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Kaziye](https://tr.wikipedia.org/wiki/Kaziye?oldid=38302689) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Kaziye",
+    "oldid": 38302689,
+    "revision_timestamp": "2026-10-20T16:34:19Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Kaziye?oldid=38302689",
+    "redirected_from": "Kaziye",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Kaziye",
+        "oldid": 38302689,
+        "permalink": "https://tr.wikipedia.org/wiki/Kaziye?oldid=38302689"
+      }
+    ],
+    "record_id": "kaziye"
+  }
+}

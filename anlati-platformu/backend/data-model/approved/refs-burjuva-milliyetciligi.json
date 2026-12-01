@@ -1,0 +1,49 @@
+{
+  "record_id": "burjuva-milliyetciligi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "antisosyal-kisilik-bozuklugu",
+      "title": "Antisosyal kişilik bozukluğu",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "beklenen-yasam-suresi",
+      "title": "Beklenen yaşam süresi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "beklenti-etkisi",
+      "title": "Beklenti etkisi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "charles-manson",
+      "title": "Charles Manson",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "cocuklarin-askeri-kullanimi",
+      "title": "Çocukların askerî kullanımı",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "degerlerin-degismesi",
+      "title": "Değerlerin değişmesi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "derin-ekoloji",
+      "title": "Derin ekoloji",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

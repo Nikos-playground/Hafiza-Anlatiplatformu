@@ -1,0 +1,50 @@
+{
+  "record_id": "jim-holt-filozof",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "kamu-sosyolojisi",
+      "title": "Kamu sosyolojisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: kitabı"
+    },
+    {
+      "id": "onatas-filozof",
+      "title": "Onatas (filozof)",
+      "score": 0.99,
+      "reason": "Ortak kavram: adlı"
+    },
+    {
+      "id": "fifa-dunya-kupasi",
+      "title": "FIFA Dünya Kupası",
+      "score": 0.95,
+      "reason": "Ortak kavram: yaptığı"
+    },
+    {
+      "id": "derek-parfit",
+      "title": "Derek Parfit",
+      "score": 0.89,
+      "reason": "Ortak kavram: felsefe"
+    },
+    {
+      "id": "nancy-cartwright-filozof",
+      "title": "Nancy Cartwright (filozof)",
+      "score": 0.87,
+      "reason": "Ortak kavram: felsefe"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "bilim-evrim-1859",
+      "title": "Evrim Kuramı: Darwin ve doğal seçilim",
+      "score": 0.86,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "darwin-1859",
+      "title": "Darwin'in Türlerin Kökeni",
+      "score": 0.86,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

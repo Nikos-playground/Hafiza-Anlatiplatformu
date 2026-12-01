@@ -1,0 +1,49 @@
+{
+  "record_id": "svalbard-kuresel-tohum-deposu",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "astronom",
+      "title": "Astronom",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bernoulli-ilkesi",
+      "title": "Bernoulli ilkesi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "dovsing",
+      "title": "Dovsing",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "elektromanyetik-alan",
+      "title": "Elektromanyetik alan",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kirlian-fotografciligi",
+      "title": "Kirlian fotoğrafçılığı",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kriyonik",
+      "title": "Kriyonik",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "zaman-algisi",
+      "title": "Zaman algısı",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

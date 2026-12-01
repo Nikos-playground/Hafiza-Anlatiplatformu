@@ -1,0 +1,50 @@
+{
+  "record_id": "nobel-edebiyat-odulu-sahipleri-listesi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "nobel-ekonomi-odulu-sahipleri-listesi",
+      "title": "Nobel Ekonomi Ödülü sahipleri listesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: tıp"
+    },
+    {
+      "id": "nobel-ekonomi-odulu",
+      "title": "Nobel Ekonomi Ödülü",
+      "score": 0.99,
+      "reason": "Ortak kavram: alanında"
+    },
+    {
+      "id": "tubitak-bilim-odulu",
+      "title": "TÜBİTAK Bilim Ödülü",
+      "score": 0.99,
+      "reason": "Ortak kavram: dan"
+    },
+    {
+      "id": "theodore-maiman",
+      "title": "Theodore Maiman",
+      "score": 0.99,
+      "reason": "Ortak kavram: alanında"
+    },
+    {
+      "id": "tolstoy-1869",
+      "title": "Tolstoy: Savaş ve Barış",
+      "score": 0.99,
+      "reason": "Ortak kavram: yıl"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "istanbul-tarihi",
+      "title": "İstanbul tarihi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bilim-evrim-1859",
+      "title": "Evrim Kuramı: Darwin ve doğal seçilim",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

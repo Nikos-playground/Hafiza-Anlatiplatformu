@@ -1,0 +1,52 @@
+{
+  "id": "goreli-yoksunluk",
+  "type": "E5_Event",
+  "title": "Göreli yoksunluk",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "sosyoloji",
+  "core_sentence": "Göreli yoksunluk veya göreceli yoksunluk, birey veya grupların beklentilerinin konusu olan şeylerin mutlak yoksunluğundan ziyade, diğerlerine göre, göreceli mahrumiyet algısını ifade eder.",
+  "detail_sentences": [
+    "Göreli yoksunluk veya göreceli yoksunluk, birey veya grupların beklentilerinin konusu olan şeylerin mutlak yoksunluğundan ziyade, diğerlerine göre, göreceli mahrumiyet algısını ifade eder.",
+    "Göreli yoksunluk bir hak veya inandığı bir şeyden yoksun olma deneyimidir.",
+    "Göreli yoksunluk bazı durumlarda, isyan, terörizm, iç savaşlar ve suç gibi sosyal sapmanın diğer örnekleri gibi siyasi şiddete yol açabilir.",
+    "Bireysel ve kolektif düzeyde iki ayrı model mevcuttur.",
+    "Kolektif Göreceli Yoksunluk ve Bireysel Göreceli Yoksunluk.",
+    "Kolektif göreceli yoksunluk; bir grubun üyelerinin grubun mevcut durumu ile hak ettiğine inandıkları durum arasında bir çelişki algılamaları halinde yaşanmaktadır.",
+    "Bu yaklaşıma göre grubun diğer gruplara göre gerçek durumunun ne olduğu önemli değildir.",
+    "Grup üyelerinin kişisel durumu da önemli değildir.",
+    "Çoğu kez başkaldırı hareketlerine önderlik edenlerin kişisel olarak yüksek statü ve başarı seviyesine sahip olabildiği de görülmektedir.",
+    "Bireysel göreceli yoksunluk ise aynı kavramların bireysel düzeyde gerçekleşmesidir.",
+    "Bazı sosyologlar, örneğin Karl Polanyi, ekonomik servetteki göreceli farklılıkların mutlak yoksunluktan daha önemli olduğunu ve insan yaşam kalitesini belirlemede daha önemli olduğunu savunmuşlardır.",
+    "Bu tartışmanın sosyal politika için, özellikle de yoksulluğun basitçe toplam zenginliği artırarak ortadan kaldırılıp kaldırılamayacağı veya eşitlikçi tedbirlere de ihtiyaç duyulup duyulmayacağı konusunda önemli sonuçları vardır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/G%C3%B6reli_yoksunluk?oldid=36735129",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:10:14Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Göreli yoksunluk](https://tr.wikipedia.org/wiki/G%C3%B6reli_yoksunluk?oldid=36735129) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Göreli yoksunluk",
+    "oldid": 36735129,
+    "revision_timestamp": "2026-01-31T21:08:58Z",
+    "permalink": "https://tr.wikipedia.org/wiki/G%C3%B6reli_yoksunluk?oldid=36735129",
+    "redirected_from": "Göreli yoksunluk",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Göreli yoksunluk",
+        "oldid": 36735129,
+        "permalink": "https://tr.wikipedia.org/wiki/G%C3%B6reli_yoksunluk?oldid=36735129"
+      }
+    ],
+    "record_id": "goreli-yoksunluk"
+  }
+}

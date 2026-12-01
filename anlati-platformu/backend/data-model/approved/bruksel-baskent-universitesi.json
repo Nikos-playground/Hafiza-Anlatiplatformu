@@ -1,0 +1,54 @@
+{
+  "id": "bruksel-baskent-universitesi",
+  "type": "E5_Event",
+  "title": "Brüksel Başkent Üniversitesi",
+  "time_span": {
+    "begin": "2000",
+    "end": "2002"
+  },
+  "actors": [],
+  "place": "Türkiye",
+  "discipline": "sosyoloji",
+  "core_sentence": "Brussels Capital University veya Türkçe adıyla (Brüksel Başkent Üniversitesi) kısaltılmış adıyla BCU Belçika'da 2002 yılında temelleri atılan hibrit eğitim veren yükseköğretim kurumudur.",
+  "detail_sentences": [
+    "Brussels Capital University veya Türkçe adıyla (Brüksel Başkent Üniversitesi) kısaltılmış adıyla BCU Belçika'da 2002 yılında temelleri atılan hibrit eğitim veren yükseköğretim kurumudur.",
+    "Belçikada ve Avrupa'daki eğitim modellerini uzaktan eğitim ve hibrit eğitim merkezli eğitimle zenginleştirip başta Türkiye ve bilişim teknolojileri merkezli sistem aracılığıyla temsilcilikleri olan ülkelerde geniş kitlelere ulaştırmayı amaçlar.",
+    "2000 yılların başında internetin yaygınlaşması yüksek öğrenimin internet yoluyla da verilebilmesini ve insanların bilgiye daha kolay ulaşmasını sağlamıştır.",
+    "Brussels Capital University hibrit eğitim sistemleri sınıf içi etkileşim modelleriyle birleştirerek öğrenci merkezli eğitim modelini benimsemesiyle internetin yüksek eğitimde de verimli kullanılabileceğini gösteren bir sistem geliştirmiştir.",
+    "Kariyer üniversitesi modelini benimseyen Brussels Capital University farklı engellerden dolayı yüksek öğrenimini tamamlayamamış kişilere eğitimini tamamlama, kişisel gelişimine katkı ve kariyerini zenginleştirme imkânı sunan Avrupa ve Amerika'daki birçok hibrit üniversite modelinin benzeridir.",
+    "Bu uzaktan eğitim veren üniversiteler kimi zaman bir örgün eğitim veren üniversitenin online eğitim modeli olabilir.",
+    "Fakat gerçek uzaktan eğitim veren üniversiteler İngiltere'deki Open University gibi tüm halka açık dilediği bölümü sınavsız mekan sınırlaması olmadan okuma imkânı sağlar.",
+    "Gerçek online üniversiteler kampüs, eğitim binası ya da dersliklere sahip değildir.",
+    "Çoğu zaman gerçek danışman hocalar vasıtasıyla sınıf içi etkileşimi merkeze alan otomasyon sistemleriyle öğrencilerine ulaşırlar.",
+    "Brussels Capital University Belçika'da kurulmasına rağmen yoğun olarak da Türkiye ve temsilciliği aracılığıyla birçok ülkede faaliyetleriyle hibrit üniversite modelinin tanınmasını ve geniş kitlelere ulaşmasını sağlamıştır.",
+    "Brussels Capital University Belçika, İngiltere, Amerika Birleşik Devletleri ve Türkiye ile birlikte 14 ülkede faal temsilcilik ve akademik kadrosu aracılığıyla farklı ülkelerde faaliyet gösterir.",
+    "Kısmi örgün eğitim modeli, eğitimin belli oranlarda internet üzerinden belli oranlarda da örgün olarak verilmesini benimser.",
+    "Brussels Capital University eğitim modelini danışman akademik kadro aracılığıyla öğrencilerine aktarır.",
+    "Psikoloji Sosyoloji İşletme Felsefe Radyo Televizyon Ön Lisans Programları."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Br%C3%BCksel_Ba%C5%9Fkent_%C3%9Cniversitesi?oldid=37748281",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:07:36Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Brüksel Başkent Üniversitesi](https://tr.wikipedia.org/wiki/Br%C3%BCksel_Ba%C5%9Fkent_%C3%9Cniversitesi?oldid=37748281) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Brüksel Başkent Üniversitesi",
+    "oldid": 37748281,
+    "revision_timestamp": "2026-08-13T14:56:33Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Br%C3%BCksel_Ba%C5%9Fkent_%C3%9Cniversitesi?oldid=37748281",
+    "redirected_from": "Brüksel Başkent Üniversitesi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Brüksel Başkent Üniversitesi",
+        "oldid": 37748281,
+        "permalink": "https://tr.wikipedia.org/wiki/Br%C3%BCksel_Ba%C5%9Fkent_%C3%9Cniversitesi?oldid=37748281"
+      }
+    ],
+    "record_id": "bruksel-baskent-universitesi"
+  }
+}

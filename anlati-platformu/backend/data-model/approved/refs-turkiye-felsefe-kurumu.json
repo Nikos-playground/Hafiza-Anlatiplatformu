@@ -1,0 +1,50 @@
+{
+  "record_id": "turkiye-felsefe-kurumu",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "turk-tarih-kurumu",
+      "title": "Türk Tarih Kurumu",
+      "score": 0.99,
+      "reason": "Ortak kavram: kısaca"
+    },
+    {
+      "id": "turkiye-felsefe-olimpiyati",
+      "title": "Türkiye Felsefe Olimpiyatı",
+      "score": 0.99,
+      "reason": "Ortak kavram: felsefe"
+    },
+    {
+      "id": "tarih-vakfi",
+      "title": "Tarih Vakfı",
+      "score": 0.99,
+      "reason": "Ortak kavram: adıyla"
+    },
+    {
+      "id": "turkiye-kupasi",
+      "title": "Türkiye Kupası",
+      "score": 0.99,
+      "reason": "Ortak kavram: adıyla"
+    },
+    {
+      "id": "uluslararasi-felsefe-olimpiyati",
+      "title": "Uluslararası Felsefe Olimpiyatı",
+      "score": 0.99,
+      "reason": "Ortak kavram: felsefe"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "turkiye-milli-futbol-takimi",
+      "title": "Türkiye millî futbol takımı",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "t3-vakfi",
+      "title": "T3 Vakfı",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

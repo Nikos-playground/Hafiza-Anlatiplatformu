@@ -1,0 +1,73 @@
+{
+  "id": "slovenya-tarihi",
+  "type": "E5_Event",
+  "title": "Slovenya tarihi",
+  "time_span": {
+    "begin": "1918",
+    "end": "1941"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "tarih",
+  "core_sentence": "Slovenya tarihi bugünkü Slovenya Cumhuriyeti topraklarının tarih öncesi dönemlerden günümüze kadar uzanan tarihini kapsar.",
+  "detail_sentences": [
+    "Slovenya tarihi bugünkü Slovenya Cumhuriyeti topraklarının tarih öncesi dönemlerden günümüze kadar uzanan tarihini kapsar.",
+    "Slovenler 550 yılı civarında yaşamakta oldukları Moravya'dan göç ederek günümüzdeki Slovenya topraklarına yerleştiler.",
+    "660 yılı civarında Karintiya bölgesinde Karantanya Düklüğü'nü kurdular.",
+    "745 yılında bu düklük Almanların egemenliğindeki Karolenj İmparatorluğu'nun bir parçası haline geldi.",
+    "843 yılında bu imparatorluk parçalanınca Karantanya Şarlman'ın torunlarından Alman Ludwig'e kaldı.",
+    "975 yılından sonra Slovenya toprakları Kutsal Roma Cermen İmparatorluğu'na bağlı Karintiya, Karniola, Stiriye Düklüklerinin bir parçası oldu.",
+    "Dünya Savaşı'nın bitmesinden kısa bir süre önce Slovenler Avusturya-Macaristan İmparatorluğu'ndan ayrılma kararı aldı.",
+    "Savaşın bitmesinden sonra da Slovenlerin katılımıyla 1 Aralık 1918 tarihinde Yugoslavya Krallığı (Sırp, Hırvat ve Sloven Krallığı) kuruldu.",
+    "Yugoslavya kurulduğu tarihten başlayarak içinde barındırdığı etnik grupların çatışmalarına sahne oldu.",
+    "Yugoslavya'dan ayrılmak isteyen bazı Hırvatlar faşist eğilimli Ustaşa örgütünü kurarak terör eylemlerine giriştiler.",
+    "9 Ekim 1934'te Karacorceviç Hanedanından gelen Yugoslavya kralı I.",
+    "Aleksandar bir Ustaşa militanı tarafından Fransa'da suikast sonucu öldürüldü.",
+    "Dünya Savaşı başlayınca Yugoslavya komşularının tersine Mihver Devletlerine katılmadı.",
+    "1941 yılında Nazi Almanyası tarafından işgal edildi ve kısa bir süre içinde teslim olarak birkaç parçaya bölündü.",
+    "Slovenya'nın büyük bölümü ve Banat doğrudan Almanya'ya bağlandı.",
+    "İtalya daha önce hak iddia ettiği Slovenya'nın güneyi ile Dalmaçya'nın önemli bir bölümünü aldı.",
+    "Karadağ'ı işgal eden İtalyan birlikleri göstermelik bir meclisle bağımsızlık ilan etti.",
+    "Vojvodina'nın büyük bölümü Macarlarca ilhak edildi.",
+    "Sınırları iyice daralan Sırbistan'da kukla bir rejim başa geçirildi.",
+    "Sırbistan ve Makedonya'nın geri kalan kesimi Bulgaristan'a bırakıldı.",
+    "Bosna-Hersek'in bağlandığı Hırvatistan'da ise Ustaşa önderi Ante Pavelic'in yönetiminde faşist bir rejim kuruldu.",
+    "Dünya Savaşı boyunca Yugoslavya topraklarında acımasız bir soykırım yaşandı.",
+    "Yahudi ve Çingeneler'in büyük bir bölümü ortadan kaldırıldı.",
+    "Hırvatistan'da çok sayıda Sırplar öldürüldü.",
+    "Faşizme karşı halk arasında başlayan direniş hareketleri iki grupta toplanıyordu: Birisi işgalden önce Yugoslavya Ordusunda görevli olan Albay Draža Mihailović 'in önderliğinde kurulan ve Çetnikler olarak bilinen çetelerdi.",
+    "Diğeri ise Josip Broz Tito yönetimindeki Yugoslavya Komünist Partisi'nin Temmuz 1941'de başlattığı silahlı ayaklanma hareketiydi.",
+    "Kendilerine Partizan adı veren bu kuvvetler Sovyet birliklerinin ortak harekâtıyla Ekim 1944'te Belgrad'ı ele geçirdi.",
+    "Çetnikleri de yenerek Yugoslavya'ya hakim olan Partizanlar 2 Aralık 1945'te Demokratik Yugoslavya Federasyonu'nun kurulduğunu ilan ettiler.",
+    "1946 yılında ülkenin adı Yugoslavya Federal Halk Cumhuriyeti, 1963'te de Sosyalist Federal Yugoslavya Cumhuriyeti olarak değiştirildi.",
+    "Soğuk Savaş yıllarında Tito'nun önderliğindeki Yugoslavya diğer Doğu Bloku ülkelerine göre SSCB'den daha bağımsız bir siyaset izledi.",
+    "1990'ların başında Doğu Bloku'nda başlayan çözülme Yugoslavya'yı da etkiledi.",
+    "Slovenya, Hırvatistan, Kuzey Makedonya ve Bosna-Hersek'te bağımsızlık talepleri ortaya çıktı.",
+    "Janko Prunk, A Brief History of Slovenia, Založba Grad, Ljubljana, 1996"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Slovenya_tarihi?oldid=35229491",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:16:10Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Slovenya tarihi](https://tr.wikipedia.org/wiki/Slovenya_tarihi?oldid=35229491) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Slovenya tarihi",
+    "oldid": 35229491,
+    "revision_timestamp": "2025-04-16T18:17:23Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Slovenya_tarihi?oldid=35229491",
+    "redirected_from": "Slovenya tarihi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Slovenya tarihi",
+        "oldid": 35229491,
+        "permalink": "https://tr.wikipedia.org/wiki/Slovenya_tarihi?oldid=35229491"
+      }
+    ],
+    "record_id": "slovenya-tarihi"
+  }
+}

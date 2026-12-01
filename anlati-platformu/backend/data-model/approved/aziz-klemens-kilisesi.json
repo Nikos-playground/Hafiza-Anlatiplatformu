@@ -1,0 +1,66 @@
+{
+  "id": "aziz-klemens-kilisesi",
+  "type": "E5_Event",
+  "title": "Aziz Klemens Kilisesi",
+  "time_span": {
+    "begin": "1458",
+    "end": "1980"
+  },
+  "actors": [],
+  "place": "Ankara",
+  "discipline": "din",
+  "core_sentence": "Aziz Klemens Kilisesi; Ankara'nın Altındağ ilçesinde bulunan tarihi bir kilisedir.",
+  "detail_sentences": [
+    "Aziz Klemens Kilisesi; Ankara'nın Altındağ ilçesinde bulunan tarihi bir kilisedir.",
+    "4. yüzyılda, Ancyra şehrinin o zamanki episkoposu olan Aziz Klemens adına inşa edilmiştir.",
+    "Doğu Roma dönemi boyunca farklı yıllarda başkaca kilise, manastır ve katedral yapılarının inşa edildiği bilinse de günümüze ulaşan tek emsal olması sebebiyle Ankara'daki yegane Bizans kilisesi olarak kabul edilir.",
+    "Osmanlı döneminde camiye çevrilen fakat 1916 Ankara Yangını esnasında tamamen yanması sonucu terk edilen yapıdan geriye yalnızca bir duvar ve iç cephesinde yatay kolları kazınarak silinmiş bir Latin haçının bulunduğu mermer blok kalmıştır.",
+    "Kurtarılan birkaç sütun başlığı ve pencere sövesi ise Roma Hamamı Açıkhava Müzesi'nde sergilenmektedir.",
+    "Ankaralı Klemens, dönemin Roma imparatoru Diocletianus'un iktidarı sırasında şehrin episkoposluğunu yapmakta olan bir din adamıydı.",
+    "303 senesinde yayımlanan bir fermanla imparatorluk genelinde Hristiyanlığa karşı baskıcı ve sindirici bir tutum benimsenerek bu dine ait bütün kutsal kitaplar ile ibadet yerlerinin yok edilmesi kararlaştırıldı.",
+    "313 yılına kadar devam sürecin ilerleyen aşamalarındaysa, Hristiyanların bir araya gelmeleri yasaklanarak bütün din adamlarının tutuklanması yönünde eyleme geçildi.",
+    "Bu dönemde yakalanarak imparator Diocletianus karşısına çıkartılan Klemens pagan olmayı reddedince önce bir mağaraya kapatılarak çeşitli işkencelere maruz bırakıldı.",
+    "312 yılında yardımcısı Agathangelos ve iki diyakozuyla birlikte katıldığı Kutsal Litürji ayini sırasında, bir Roma askeri tarafından başı kesilerek öldürüldü.",
+    "Bu olayın ardından Ortodoks kilisesi tarafından aziz ilan edilen Klemens için bir kilise yaptırılarak onun adı verildi.",
+    "Anadolu'nun Türk hakimiyeti altına girmesine kadar ayakta kalan kilise; Sultan II.",
+    "Murad'ın tahtta olduğu 1458 yılında, Ahmed bin Hızır Yeğen Bey tarafından camiye çevrildi.",
+    "Yüzyıllar boyunca bir Müslüman mabedi olarak kullanılan yapı, 1916 Ankara Yangını sırasında büyük oranda tahribe uğraması sonucunda terk edildi.",
+    "Cumhuriyet döneminde de kullanılmayan kilise, etrafına yapılan çok sayıda yeni binanın arasında kaybolarak fiziki varlığını büyük oranda yitirdi.",
+    "Yapı, Gayrimenkul Eski Eserler ve Anıtlar Yüksek Kurulunun 12 Nisan 1980 tarihinde aldığı 2167 sayılı karar ile tescillendi.",
+    "Yapı, geleneksel Roma mimarisinde sıklıkla kullanılan kubbeli bazilika modellerinden ziyade Bizans ikonoklazmı döneminde inşa edilen kapalı Yunan haçı planlı kiliselere benzemektedir.",
+    "Fakat orijinal projede neflere de yer verilmiş olması sebebiyle bu tarz kiliselerdena farklılık gösterdiği noktalar da bulunur.",
+    "Bu bağlamda yapının, bir geçiş dönemi eseri olduğu söylenebilir.",
+    "Ana malzeme olarak tuğla kullanıldıysa da, bazı kısımlar moloz taşla örülmüştür.",
+    "Eski çizimler incelendiğinde, batı cephesinde üç bölümlü bir narteks bulunduğu ve üstünün beşik tonozla örtülü olduğu görülür.",
+    "Binaya girişlerin ise bu narteksin orta bölümüne açılan bir kapı vasıtasıyla sağlandığı düşünülmektedir.",
+    "Neflerin kesişim noktasında kalan alanın üzerinde on iki içbükey bölümden oluşan ve deniz kabuğu biçiminde bir kubbe yer aldığı gözlemlenir.",
+    "Kubbeye geçiş elemanı olarak pandantifler ve tromplar kullanılmıştır.",
+    "Galeri katı ise dikdörtgen formlu iki mermer paye ile taşınmaktadır.",
+    "Osmanlı döneminde yapıya minare eklenerek camiye çevrildiği ve yanına bir medrese inşa edildiği bilgisi bulunmaktaysa da 1916'daki yangın sırasında bu değişikliklere dair her şey yanarak yok olduğu için günümüze ulaşan bir parça bulunmamaktadır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Aziz_Klemens_Kilisesi?oldid=38580447",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:02:34Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Aziz Klemens Kilisesi](https://tr.wikipedia.org/wiki/Aziz_Klemens_Kilisesi?oldid=38580447) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Aziz Klemens Kilisesi",
+    "oldid": 38580447,
+    "revision_timestamp": "2026-11-13T01:56:50Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Aziz_Klemens_Kilisesi?oldid=38580447",
+    "redirected_from": "Aziz Klemens Kilisesi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Aziz Klemens Kilisesi",
+        "oldid": 38580447,
+        "permalink": "https://tr.wikipedia.org/wiki/Aziz_Klemens_Kilisesi?oldid=38580447"
+      }
+    ],
+    "record_id": "aziz-klemens-kilisesi"
+  }
+}

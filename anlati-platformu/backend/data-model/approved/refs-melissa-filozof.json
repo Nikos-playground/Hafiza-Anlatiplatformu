@@ -1,0 +1,50 @@
+{
+  "record_id": "melissa-filozof",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "filozof",
+      "title": "Filozof",
+      "score": 0.99,
+      "reason": "Ortak kavram: anlamına"
+    },
+    {
+      "id": "filolaos",
+      "title": "Filolaos",
+      "score": 0.99,
+      "reason": "Ortak kavram: tanınır"
+    },
+    {
+      "id": "apollonios-yeni-pisagorcu-filozof",
+      "title": "Apollonios (Yeni Pisagorcu filozof)",
+      "score": 0.99,
+      "reason": "Ortak kavram: adlı"
+    },
+    {
+      "id": "hippasus",
+      "title": "Hippasus",
+      "score": 0.99,
+      "reason": "Ortak kavram: başka"
+    },
+    {
+      "id": "skolastik-felsefe",
+      "title": "Skolastik felsefe",
+      "score": 0.99,
+      "reason": "Ortak kavram: gelmektedir"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "siilik",
+      "title": "Şiilik",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "teknoloji-tarihi",
+      "title": "Teknoloji tarihi",
+      "score": 0.97,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

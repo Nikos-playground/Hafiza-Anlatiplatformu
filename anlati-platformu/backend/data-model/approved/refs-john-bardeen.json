@@ -1,0 +1,50 @@
+{
+  "record_id": "john-bardeen",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "john-cornforth",
+      "title": "John Cornforth",
+      "score": 0.99,
+      "reason": "Ortak kavram: yüksek"
+    },
+    {
+      "id": "einstein-1905",
+      "title": "Einstein'ın mucize yılı",
+      "score": 0.99,
+      "reason": "Ortak kavram: ödülü"
+    },
+    {
+      "id": "bilim-gorelilik-1905",
+      "title": "Görelilik: Einstein'ın mucize yılı",
+      "score": 0.99,
+      "reason": "Ortak kavram: ödülü"
+    },
+    {
+      "id": "termodinamik-tarihi",
+      "title": "Termodinamik tarihi",
+      "score": 0.99,
+      "reason": "Ortak kavram: temel"
+    },
+    {
+      "id": "ince-film-transistor",
+      "title": "İnce film transistör",
+      "score": 0.99,
+      "reason": "Ortak kavram: bilinen"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "nobel-edebiyat-odulu-sahipleri-listesi",
+      "title": "Nobel Edebiyat Ödülü sahipleri listesi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "nobel-ekonomi-odulu-sahipleri-listesi",
+      "title": "Nobel Ekonomi Ödülü sahipleri listesi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

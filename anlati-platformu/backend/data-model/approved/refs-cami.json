@@ -1,0 +1,50 @@
+{
+  "record_id": "cami",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "islam-da-kurban",
+      "title": "İslam'da kurban",
+      "score": 0.99,
+      "reason": "Ortak kavram: arapça"
+    },
+    {
+      "id": "skolastik-felsefe",
+      "title": "Skolastik felsefe",
+      "score": 0.99,
+      "reason": "Ortak kavram: orta"
+    },
+    {
+      "id": "islam-in-altin-cagi",
+      "title": "İslam'ın Altın Çağı",
+      "score": 0.99,
+      "reason": "Ortak kavram: orta"
+    },
+    {
+      "id": "kible",
+      "title": "Kıble",
+      "score": 0.99,
+      "reason": "Ortak kavram: arapça"
+    },
+    {
+      "id": "tefsir",
+      "title": "Tefsir",
+      "score": 0.99,
+      "reason": "Ortak kavram: arapça"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "edebiyat",
+      "title": "Edebiyat",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "turk-halk-edebiyati",
+      "title": "Türk halk edebiyatı",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "avengers-endgame",
+  "type": "E5_Event",
+  "title": "Avengers: Endgame",
+  "time_span": {
+    "begin": "2018",
+    "end": "2019"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "edebiyat",
+  "core_sentence": "Avengers: Endgame, Marvel Comics'in Yenilmezler adlı süper kahraman grubundan uyarlanan ve Marvel Studios tarafından yapımı üstlenilen ABD süper kahraman filmi.",
+  "detail_sentences": [
+    "Avengers: Endgame, Marvel Comics'in Yenilmezler adlı süper kahraman grubundan uyarlanan ve Marvel Studios tarafından yapımı üstlenilen ABD süper kahraman filmi.",
+    "2018 yapımı Avengers: Sonsuzluk Savaşı filminin devamı niteliğinde olup yirmi ikinci Marvel Sinematik Evreni filmidir.",
+    "Filmde İntikamcılar ekibinden hayatta kalan kahramanlar Avengers: Sonsuzluk Savaşı filminde yaşanılanları tersine çevirmeye çalışıyor ve baş düşman Thanos'a karşı savaşıyorlar.",
+    "İntikamcılar, Sonsuzluk Taşları'nın peşine düşerler ve taşların Thanos tarafından yok edildiğini öğrendiklerinde Thor Thanos'u öldürür.",
+    "Dünya, Sonsuzluk Savaşı'nda evrenin yarısının yok edilmesinin ardından tekrar normale dönmeye çalıştığı bir dönemdedir ve savaşı kaybeden İntikamcılar ekibi dağılmış durumdadır.",
+    "5 yıl sonra Scott Lang kuantum boyutundan kurtularak İntikamcılar'a zamanda yolculuğun kuantum dünyasında mümkün olduğu teorisini anlatır.",
+    "Tony Stark ve Bruce Banner bir zaman makinesi inşa eder ve İntikamcılar zamanda geriye giderek taşları alırlar ve Thanos'un gerçeklikten sildiği herkesi geri getirirler.",
+    "Ancak geçmişten gelen Thanos bunun üzerine İntikamcılar'a saldırır ve İntikamcılar; Galaksinin Koruyucuları, Ravengers, Asgard ve Wakanda orduları ile birlikte Thanos'un ordularıyla savaşırlar.",
+    "Filmin sonunda Thanos, sonsuzluk eldivenini ele geçirir ancak Iron Man sonsuzluk taşlarını çalarak evren için kendini feda eder.",
+    "En sonda Steve Rogers sonsuzluk taşlarını ait olduğu zaman dilimlerine geri götürür.",
+    "Film, ABD'de 26 Nisan 2019'da vizyona girdi.",
+    "21 Temmuz tarihiyle elde ettiği 2,79 milyar dolar hasılatla tüm zamanların en yüksek ikinci hasılatını yapan film oldu.",
+    "Film, ABD ve Birleşik Krallık'ta 26 Nisan 2019'da vizyona girdi."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Avengers%3A_Endgame?oldid=38575170",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:10:01Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Avengers: Endgame](https://tr.wikipedia.org/wiki/Avengers%3A_Endgame?oldid=38575170) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Avengers: Endgame",
+    "oldid": 38575170,
+    "revision_timestamp": "2026-11-12T16:08:34Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Avengers%3A_Endgame?oldid=38575170",
+    "redirected_from": "Avengers: Endgame",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Avengers: Endgame",
+        "oldid": 38575170,
+        "permalink": "https://tr.wikipedia.org/wiki/Avengers%3A_Endgame?oldid=38575170"
+      }
+    ],
+    "record_id": "avengers-endgame"
+  }
+}

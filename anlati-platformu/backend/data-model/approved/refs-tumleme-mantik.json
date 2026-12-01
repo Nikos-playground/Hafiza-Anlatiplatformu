@@ -1,0 +1,50 @@
+{
+  "record_id": "tumleme-mantik",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "cumle-mantik",
+      "title": "Cümle (mantık)",
+      "score": 0.99,
+      "reason": "Ortak kavram: doğru"
+    },
+    {
+      "id": "klasik-mantik",
+      "title": "Klasik mantık",
+      "score": 0.99,
+      "reason": "Ortak kavram: genellikle"
+    },
+    {
+      "id": "akilcilik",
+      "title": "Akılcılık",
+      "score": 0.99,
+      "reason": "Ortak kavram: verilen"
+    },
+    {
+      "id": "niceleme-mantik",
+      "title": "Niceleme (mantık)",
+      "score": 0.99,
+      "reason": "Ortak kavram: mantık"
+    },
+    {
+      "id": "mantik",
+      "title": "Mantık",
+      "score": 0.99,
+      "reason": "Ortak kavram: doğru"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "bilgisayar",
+      "title": "Bilgisayar",
+      "score": 0.86,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "escinsel-edebiyati",
+      "title": "Eşcinsel edebiyatı",
+      "score": 0.65,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "record_id": "kuyruklu-yildiz",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "halley-1705",
+      "title": "Halley'in kuyruklu yıldız öngörüsü (1705)",
+      "score": 0.99,
+      "reason": "Ortak kavram: bilinen"
+    },
+    {
+      "id": "astronomi",
+      "title": "Astronomi",
+      "score": 0.99,
+      "reason": "Ortak kavram: sistemi"
+    },
+    {
+      "id": "cin-ay-kesif-programi",
+      "title": "Çin Ay Keşif Programı",
+      "score": 0.99,
+      "reason": "Ortak kavram: nden"
+    },
+    {
+      "id": "edmond-halley",
+      "title": "Edmond Halley",
+      "score": 0.99,
+      "reason": "Ortak kavram: olduğunu"
+    },
+    {
+      "id": "dunya",
+      "title": "Dünya",
+      "score": 0.99,
+      "reason": "Ortak kavram: bilinen"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "galileo-uzay-araci",
+      "title": "Galileo (uzay aracı)",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "onatas-filozof",
+      "title": "Onatas (filozof)",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

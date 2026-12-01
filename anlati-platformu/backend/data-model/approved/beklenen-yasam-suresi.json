@@ -1,0 +1,66 @@
+{
+  "id": "beklenen-yasam-suresi",
+  "type": "E5_Event",
+  "title": "Beklenen yaşam süresi",
+  "time_span": {
+    "begin": "1961",
+    "end": "2009"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "sosyoloji",
+  "core_sentence": "Orijinal svg-file dosyasını açın ve verilerini göstermek için bir balonun üzerine gelin.",
+  "detail_sentences": [
+    "Orijinal svg-file dosyasını açın ve verilerini göstermek için bir balonun üzerine gelin.",
+    "Beklenen yaşam süresi bir canlının ortalama ne kadar yaşadığını ortaya koyan istatistiki bir ölçüttür.",
+    "Beklenen yaşam süresi genel olarak farklı cinsiyetler ve coğrafyalar için ayrı ayrı hesaplanır.",
+    "Bu ölçüt genel olarak doğumda bir insanın ortalama ne kadar yaşayabileceğini belirtmek için kullanılır ve bu değer ölüm anındaki yaşa eşittir.",
+    "Bununla beraber \"beklenen yaşam süresi\" teknik olarak her yaş için hesaplanabilir ve insanın kalan yaşam süresini verebilir.",
+    "Beklenen yaşam süresi, hesaplamak için seçilen gruba göre büyük değişiklik gösterebilir.",
+    "Örneğin yüksek çocuk ölümlerinin yaşandığı bir ülkede beklenen yaşam süresi yaşamın ilk birkaç senesinde çok hassastır.",
+    "Bundan dolayı 5 yaşından sonrası için hesaplanan beklenen yaşam süresi kullanılabilir ve bu ölçüt çocuk ölümleri haricindeki etkilerin incelenmesinde kolaylık sağlar.",
+    "Terim genellikle insan bağlamında ama aynı zamanda bitki veya hayvanlar için de kullanılır.",
+    "Üretilen nesneler için de kullanılan terim gıdalarda raf ömrü olarak da anılmaktadır.",
+    "İnsanlarda ortalama yaşam süresi ülkelere göre farklılıklar gösterebilmektedir.",
+    "Esvatini'de 39,5 yıl olan yaşam süresi Japonya'da 81 yıldır.",
+    "Andorra ise 83,5 yıl ile dünyanın en uzun ortalama yaşam süresine sahip ülkesidir.",
+    "Türkiye'de ise 2008 yılı itibarıyla beklenen yaşam süresi TÜİK tarafından 73.6 yıl olarak açıklanmıştır.",
+    "Bilinen en uzun yaşamış insan ise 128 yıl ile Türk kadın Halim Solmaz'dır.",
+    "Dünyada yaşam süresi, çoğunlukla halk sağlığı, tıbbi bakım ve diyetlere göre ülkeden ülkeye büyük farklılıklar gösterir.",
+    "Ölümler yoksul ülkelerde çoğunlukla savaş, açlık ve hastalıklardan (AIDS, Sıtma, vb) kaynaklanmaktadır.",
+    "Akdeniz Üniversitesi Gerontoloji (Yaşlılık Bilimi) bölümünce sürdürülen araştırmalara göre, il ve ilçelere göre yapılan değerlendirmede Türkiye'de en uzun ömürlülerin Nazilli'de, en kısa ömürlülerin ise Yozgat'ta olduğu ortaya çıkmıştır.",
+    "Türkiye'nin en uzun ömürlü ama en sağlıklı insanlarının büyük çoğunlukta yaşadığı ilin Aydın, ilçenin ise Nazilli olduğu ortaya çıkmıştır.",
+    "2009 yılı itibarıyla her 100 kişiden 23'ü 60 yaş üzerinde, 90 yaş üzeri 161 sağlıklı yaşlı bulunmaktadır.",
+    "Aynı araştırmaya göre, TÜİK verilerine göre Yozgat ve çevresinde 65-75 yaş aralığında ölümlere daha sık rastlandığını, 80-90 ve üzeri yaş gruplarına çok yoğun rastlanmadığı ortaya çıkmıştır.",
+    "Bölgelerin yaşam sürelerine göre yapılan ölçümlerde en uzun ömürlülerin Karadeniz Bölgesi'nde, en kısa ömürlülerin Güneydoğu ve Doğu Anadolu Bölgesi'nde olduğu görülmüştür.",
+    "Aşağıdaki bilgiler 1961 Encyclopædia Britannica ve diğer kaynaklardan elde edilmiş olup bazıları şüpheli doğruluktadır.",
+    "Aksi belirtilmediği sürece bir bütün olarak dünya nüfusunun yaşam beklentilerini temsil eder.",
+    "Çoğu durumda yaşam beklentisi, sınıf ve cinsiyete göre önemli ölçüde değişmiştir.",
+    "Doğumda beklenen yaşam süresi bebek ölüm oranı hesaba katılır ancak doğum öncesi ölüm oranını dikkate almaz."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Beklenen_ya%C5%9Fam_s%C3%BCresi?oldid=37883397",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:18:12Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Beklenen yaşam süresi](https://tr.wikipedia.org/wiki/Beklenen_ya%C5%9Fam_s%C3%BCresi?oldid=37883397) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Beklenen yaşam süresi",
+    "oldid": 37883397,
+    "revision_timestamp": "2026-09-05T04:52:41Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Beklenen_ya%C5%9Fam_s%C3%BCresi?oldid=37883397",
+    "redirected_from": "Beklenen yaşam süresi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Beklenen yaşam süresi",
+        "oldid": 37883397,
+        "permalink": "https://tr.wikipedia.org/wiki/Beklenen_ya%C5%9Fam_s%C3%BCresi?oldid=37883397"
+      }
+    ],
+    "record_id": "beklenen-yasam-suresi"
+  }
+}

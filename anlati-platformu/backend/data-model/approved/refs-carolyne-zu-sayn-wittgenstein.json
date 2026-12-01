@@ -1,0 +1,50 @@
+{
+  "record_id": "carolyne-zu-sayn-wittgenstein",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "richard-dedekind",
+      "title": "Richard Dedekind",
+      "score": 0.99,
+      "reason": "Ortak kavram: yıllık"
+    },
+    {
+      "id": "kathy-reichs",
+      "title": "Kathy Reichs",
+      "score": 0.86,
+      "reason": "Ortak kavram: soyadı"
+    },
+    {
+      "id": "aleksey-nikolayevic-tolstoy",
+      "title": "Aleksey Nikolayeviç Tolstoy",
+      "score": 0.81,
+      "reason": "Ortak kavram: şubat"
+    },
+    {
+      "id": "imamiye-siilik-ogretisi",
+      "title": "İmamiye (Şiilik öğretisi)",
+      "score": 0.76,
+      "reason": "Ortak kavram: cilt"
+    },
+    {
+      "id": "dava-kafka-romani",
+      "title": "Dava (Kafka romanı)",
+      "score": 0.7,
+      "reason": "Ortak kavram: der"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "galileo-1609",
+      "title": "Galileo'nun teleskopu",
+      "score": 0.69,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bronis-aw-malinowski",
+      "title": "Bronisław Malinowski",
+      "score": 0.69,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

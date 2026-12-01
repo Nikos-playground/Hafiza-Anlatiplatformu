@@ -1,0 +1,59 @@
+{
+  "id": "dunya-sistemi-teorisi",
+  "type": "E5_Event",
+  "title": "Dünya sistemi teorisi",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "sosyoloji",
+  "core_sentence": "Modern dünya sistemi teorisi, Immanuel Wallerstein'ın küresel ekonomik yapıyı, merkez (center) ve çevre (periphery) kavramları aracılığıyla analiz ederek bağımlılık ilişkileri çerçevesinde yorumladığı bir teoridir.",
+  "detail_sentences": [
+    "Modern dünya sistemi teorisi, Immanuel Wallerstein'ın küresel ekonomik yapıyı, merkez (center) ve çevre (periphery) kavramları aracılığıyla analiz ederek bağımlılık ilişkileri çerçevesinde yorumladığı bir teoridir.",
+    "Dünyaca tanınmış sosyolog ve dünya sistemleri analisti Wallerstein, Modern Dünya Sistemi adlı eserinde ülkeler arasındaki eşitsizlikleri açıklamaya yönelik 'Dünya Sistemi Teorisi'ni ele alır.",
+    "Kapitalist dünya sistemi, siyasi, ekonomik ve kültürel yönlerden homojen bir yapıya sahip değildir.",
+    "Sistem içerisindeki sosyal sınıf farklılıkları, sermaye deki artış ve zamanla ortaya çıkan değişikliklerle belirginleşir.",
+    "Modern Dünya Sistemi Teorisi Immanuel Wallerstein tarafından geliştirilen bir yaklaşımdır.",
+    "Bu teori dünyayı; \"merkez\", \"çevre\" ve aralarındaki dinamik ilişkilere göre değişkenlik gösteren \"yarı-çevre\" bölgeleri olmak üzere üç ana kategoride ele alır.",
+    "Merkezi bölgeler teknolojik yeniliklere öncülük ederken, çevre bölgeler bu merkezlere kaynak sağlama rolünü üstlenir.",
+    "Yarı-çevre bölgeler ise kimi zaman merkeze, kimi zaman çevreye yakın özellikler sergiler.",
+    "20. yüzyıl ın sonları itibarıyla Doğu Avrupa, Çin ve Brezilya yarı-çevre bölgeler olarak kabul edilmektedir.",
+    "Wallerstein'ın teorisine göre bu sistem, devletlerin oluşturduğu bir yapıyı tasvir eder.",
+    "Bu yapıyı bir araya getiren temel unsur ekonomidir.",
+    "Özellikle kapitalist ekonomik yapı, sınırsız sermaye birikimi hedefiyle işler.",
+    "Bu birikim ulusal sınırları aşarak bölgesel genişlemelere yol açar; bu süreçte iş gücü verimli bir şekilde kullanılır.",
+    "Ancak genişleyen kapitalist sistem, ulusal kültürlerin farklılaşmasına neden olan süreçlerle çelişerek bazen ulusal farklılıkları aşındırır.",
+    "Ekonomik, politik ve kültürel entegrasyonun bir sonucu olan bu sürece \"küreselleşme\" adı verilir.",
+    "Bu durum, etnik ve ulusal sınırların ötesinde evrensel bir yapı oluşturma eğilimini ifade eder.",
+    "Wallerstein'ın teorik yaklaşımında kültürel birliktelik önemli bir yer tutar.",
+    "Ona göre sistem içerisinde farklı kültürler, çeşitli iş birlikleri ve etkileşimler sonucu zamanla birbirine benzemeye başlar.",
+    "Wallerstein, halihazırda tek tip bir kültürün var olmadığını savunmakla birlikte, kültürlerin bu etkileşimler sonucunda zamanla türdeşleşebileceğini ve tek tip bir yapıya dönüşeceğini ifade eder."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/D%C3%BCnya_sistemi_teorisi?oldid=38702699",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:10:14Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Dünya sistemi teorisi](https://tr.wikipedia.org/wiki/D%C3%BCnya_sistemi_teorisi?oldid=38702699) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Dünya sistemi teorisi",
+    "oldid": 38702699,
+    "revision_timestamp": "2026-11-25T19:57:53Z",
+    "permalink": "https://tr.wikipedia.org/wiki/D%C3%BCnya_sistemi_teorisi?oldid=38702699",
+    "redirected_from": "Dünya sistemi teorisi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Dünya sistemi teorisi",
+        "oldid": 38702699,
+        "permalink": "https://tr.wikipedia.org/wiki/D%C3%BCnya_sistemi_teorisi?oldid=38702699"
+      }
+    ],
+    "record_id": "dunya-sistemi-teorisi"
+  }
+}

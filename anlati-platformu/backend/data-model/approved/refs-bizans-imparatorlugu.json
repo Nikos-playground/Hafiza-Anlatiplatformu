@@ -1,0 +1,50 @@
+{
+  "record_id": "bizans-imparatorlugu",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "ikinci-veba-salgini",
+      "title": "İkinci veba salgını",
+      "score": 0.99,
+      "reason": "Ortak kavram: mparatorluğu"
+    },
+    {
+      "id": "islam-fetih-636",
+      "title": "Yermük Savaşı",
+      "score": 0.99,
+      "reason": "Ortak kavram: boyunca"
+    },
+    {
+      "id": "istanbul-tarihi",
+      "title": "İstanbul tarihi",
+      "score": 0.99,
+      "reason": "Ortak kavram: boyunca"
+    },
+    {
+      "id": "han-mo206",
+      "title": "Han Hanedanı'nın kuruluşu",
+      "score": 0.99,
+      "reason": "Ortak kavram: doğu"
+    },
+    {
+      "id": "viking-cagi",
+      "title": "Viking Çağı",
+      "score": 0.99,
+      "reason": "Ortak kavram: boyunca"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "kuzey-hacli-seferleri",
+      "title": "Kuzey Haçlı Seferleri",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "hacims-seferleri-1095",
+      "title": "Haçlı Seferleri'nin ilanı",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

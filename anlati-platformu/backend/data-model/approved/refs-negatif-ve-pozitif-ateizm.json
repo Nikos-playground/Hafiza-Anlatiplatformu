@@ -1,0 +1,49 @@
+{
+  "record_id": "negatif-ve-pozitif-ateizm",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "bengi-donus",
+      "title": "Bengi dönüş",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "devlet-ateizmi",
+      "title": "Devlet ateizmi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "mustafa-kemal-ataturk-un-dini-inanci",
+      "title": "Mustafa Kemal Atatürk'ün dinî inancı",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ongun",
+      "title": "Ongun",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "peygamber",
+      "title": "Peygamber",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "post-teizm",
+      "title": "Post-teizm",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "sovyetler-birligi-nde-din",
+      "title": "Sovyetler Birliği'nde din",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

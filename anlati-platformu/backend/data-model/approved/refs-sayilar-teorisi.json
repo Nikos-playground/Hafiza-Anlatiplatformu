@@ -1,0 +1,50 @@
+{
+  "record_id": "sayilar-teorisi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "muzik-teorisi",
+      "title": "Müzik teorisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: temel"
+    },
+    {
+      "id": "aritmetik-mantik-birimi",
+      "title": "Aritmetik mantık birimi",
+      "score": 0.99,
+      "reason": "Ortak kavram: tam"
+    },
+    {
+      "id": "matematiksel-mantik",
+      "title": "Matematiksel mantık",
+      "score": 0.99,
+      "reason": "Ortak kavram: temel"
+    },
+    {
+      "id": "grup-teorisi",
+      "title": "Grup teorisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: temel"
+    },
+    {
+      "id": "elek-teorisi",
+      "title": "Elek teorisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: özellikle"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "termodinamik-tarihi",
+      "title": "Termodinamik tarihi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "tibbi-antropoloji",
+      "title": "Tıbbi antropoloji",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

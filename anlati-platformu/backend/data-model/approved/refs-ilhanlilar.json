@@ -1,0 +1,50 @@
+{
+  "record_id": "ilhanlilar",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "timur-imparatorlugu",
+      "title": "Timur İmparatorluğu",
+      "score": 0.99,
+      "reason": "Ortak kavram: devleti"
+    },
+    {
+      "id": "omer",
+      "title": "Ömer",
+      "score": 0.99,
+      "reason": "Ortak kavram: devleti"
+    },
+    {
+      "id": "mogollar-in-harezmsahlar-i-istilasi",
+      "title": "Moğollar'ın Harezmşahlar'ı istilası",
+      "score": 0.99,
+      "reason": "Ortak kavram: devleti"
+    },
+    {
+      "id": "yedinci-hacli-seferi",
+      "title": "Yedinci Haçlı Seferi",
+      "score": 0.99,
+      "reason": "Ortak kavram: mparatorluğu"
+    },
+    {
+      "id": "hilafet",
+      "title": "Hilâfet",
+      "score": 0.97,
+      "reason": "Ortak kavram: devleti"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "mogol-1206",
+      "title": "Moğol İmparatorluğu'nun kuruluşu",
+      "score": 0.89,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ispanya",
+      "title": "İspanya",
+      "score": 0.83,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

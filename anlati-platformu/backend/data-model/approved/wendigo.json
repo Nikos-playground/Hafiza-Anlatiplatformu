@@ -1,0 +1,66 @@
+{
+  "id": "wendigo",
+  "type": "E5_Event",
+  "title": "Wendigo",
+  "time_span": {
+    "begin": "1714",
+    "end": "2017"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "antropoloji",
+  "core_sentence": "Wendigo, Kuzey Kanada bölgesinde yaşadığı düşünülen mitolojik bir karakterdir.",
+  "detail_sentences": [
+    "Wendigo, Kuzey Kanada bölgesinde yaşadığı düşünülen mitolojik bir karakterdir.",
+    "Kuzey Amerikalı Anişinaabe Kızılderilileri, insan eti yiyen bir kişinin Wendigo'ya dönüştüğüne inanır.",
+    "Bu mitolojik karakter, insan eti yiyemediği zaman açlığını yosunla giderir ve tek başına yolculuk eden gezginleri takip ettiği söylenir.",
+    "Kalbinin buzdan olduğu, tek öldürme yolunun da bu buzdan kalbini eritmek olduğu söylenir.",
+    "Nasıl bir görünüşe sahip olduğu konusunda farklı anlatılar mevcuttur.",
+    "Ayı ya da kedi benzeri uzun azı dişlere sahip yırtıcı bir hayvan, hayvan ayaklarına sahip bir kişi, insandan ayırt edilemeyen bir varlık ya da hayalet olarak tanımlanmıştır.",
+    "Kısmen Cree dilindeki wīhtikōw, kısmen de Ojibwe dilindeki wiindigoo biçimlerinden türemiştir; her iki dil de Algonquian dil ailesine aittir.",
+    "Benzer kelime biçimleri İngilizcede ilk kez 1714 yılında Whitego olarak kaydedilmiştir.",
+    "Sözcüğün kökeni, Proto-Algonquian dilinde wi·nteko·wa olarak yeniden yapılandırılmıştır ve olası anlamı “baykuş”tur.",
+    "Bu yaratıkların ıssız ormanlarda yaşadıkları, insanlara tanrıça ya da hayalet biçiminde görüldüğü anlatılır.",
+    "Bir şamanın bedduasına uğramak, rüyada Wendigo'nun çağırdını görmek bireyi Wendigo'ya dönüştürür.",
+    "Bunun yanında insan eti yiyen şahsın da Wendigo olacağı söylenmiştir.",
+    "Bütün söylenceler, soğuk ve karlı bölgelerde şekillenir ve çoğunlukla da wendigonun buzdan kalbinin erimesi ya da doğrudan buraya verilecek zararın Wendigo'yu alt edeceği düşünülür.",
+    "Hannibal (dizi) dizisinde Will Graham karakteri Hannibal Lecter'ı bir Wendigo olarak görür.",
+    "Supernatural dizisi, 1.sezon 2. bölümünde Wendigo'nun kaçırdığı bir karakterin kurtarılması işlenmiştir.",
+    "Wolverine ve X-Men (dizi), bu karaktere yer vermiştir.",
+    "Charlie Adlard, 2009'da, bir çizgi roman yayımlamıştır.",
+    "Larry Fessenden, kendi yazıp yönettiği aynı ismi taşıyan, 91 dakikalık bir film çekmiştir.",
+    "Grimm dizisi, 2. sezon 11. bölümde Wendigo'yu sahneye taşımıştır.",
+    "Dementium II isimli bilgisayar oyununda Wendigo, bir cadı karakter olarak karşımıza çıkar.",
+    "Teen Wolf, 4. sezonunda, Sean Walcott karakterinde bir Wendigo'ya yer vermiştir.",
+    "2017 yılında çıkan Seeking Evil: The Wendigo isimli bilgisayar oyununda lanetli bir ormanda, Wendigo'dan kaçma konusu işlenmiştir.",
+    "1999 yılında çekilen Ravenous filminde Colqhoun karakteri, Wendigo'yu canlandırır.",
+    "Tom Gordon'a Aşık Olan Kız'da Stephen King, isim vermemekle birlikte bir Wentigo'yu anlatır.",
+    "Hayvan Mezarlığı'nda Stephen King, mezarlığa gömülen kedilerin dirilmesini Wendigo'nun lanetine bağlamıştır.",
+    "Until Dawn adlı PS4 korku oyununda dağdaki Wendigolara karşı 8 karakterin şafağa kadar dayanma çabası konu edilmiştir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Wendigo?oldid=37136858",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:08:28Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Wendigo](https://tr.wikipedia.org/wiki/Wendigo?oldid=37136858) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Wendigo",
+    "oldid": 37136858,
+    "revision_timestamp": "2026-05-08T15:58:05Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Wendigo?oldid=37136858",
+    "redirected_from": "Wendigo",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Wendigo",
+        "oldid": 37136858,
+        "permalink": "https://tr.wikipedia.org/wiki/Wendigo?oldid=37136858"
+      }
+    ],
+    "record_id": "wendigo"
+  }
+}

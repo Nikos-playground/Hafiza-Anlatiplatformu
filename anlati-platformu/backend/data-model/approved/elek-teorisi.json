@@ -1,0 +1,49 @@
+{
+  "id": "elek-teorisi",
+  "type": "E5_Event",
+  "title": "Elek teorisi",
+  "time_span": {
+    "begin": "2000",
+    "end": "2000"
+  },
+  "actors": [],
+  "place": "Çin",
+  "discipline": "mantik",
+  "core_sentence": "Elek teorisi, sayı teorisinde, elenmiş tam sayı kümelerini saymak veya daha gerçekçi bir ifadeyle bunların boyutunu tahmin etmek için tasarlanmış bir dizi genel tekniktir.",
+  "detail_sentences": [
+    "Elek teorisi, sayı teorisinde, elenmiş tam sayı kümelerini saymak veya daha gerçekçi bir ifadeyle bunların boyutunu tahmin etmek için tasarlanmış bir dizi genel tekniktir.",
+    "Elek teorisinin orijinal geniş amaçlarına hala büyük ölçüde ulaşılamamış olsa da, özellikle diğer sayı teorisi araçlarıyla birlikte bazı kısmi başarılar elde edilmiştir.",
+    "Modern elekler arasında Brun eleği, Selberg eleği, Turán eleği, büyük elek, daha büyük elek ve Goldston-Pintz-Yıldırım eleği bulunmaktadır.",
+    "Elek teorisinin orijinal amaçlarından biri, sayılar teorisindeki ikiz asal varsayımı gibi varsayımları kanıtlamaya çalışmaktı.",
+    "Elenmiş bir kümenin prototipik örneği, belirli bir X limitine kadar olan asal sayılar kümesidir.",
+    "Buna uygun olarak, bir eleğin prototipik örneği Eratosthenes eleği veya daha genel Legendre eleğidir.",
+    "Bu yöntemler kullanılarak asal sayılara yapılan doğrudan saldırı, hata terimlerinin birikmesi gibi aşılamaz görünen engellerle karşılaşır.[kaynak belirtilmeli] Yirminci yüzyılda sayılar teorisinin en önemli kollarından birinde, eleme işleminin ne olması gerektiğine dair naif bir fikirle önden yapılan bir saldırının bazı zorluklarından kaçınmanın yolları bulunmuştur.",
+    "Başarılı bir yaklaşım, belirli bir elenmiş sayı kümesini (örneğin asal sayılar kümesi), tipik olarak orijinal kümeden biraz daha büyük ve analiz edilmesi daha kolay olan başka, daha basit bir küme (örneğin neredeyse asal sayılar kümesi) ile yaklaştırmaktır.",
+    "Daha sofistike elekler de doğrudan kümelerle çalışmaz, bunun yerine bu kümeler üzerinde dikkatle seçilmiş ağırlık fonksiyonlarına (bu kümelerin bazı elemanlarına diğerlerinden daha fazla \"ağırlık\" verme seçenekleri) göre onları sayar.",
+    "Ayrıca, bazı modern uygulamalarda, elekler elenmiş bir kümenin boyutunu tahmin etmek için değil, kümenin karakteristik fonksiyonundan daha kolay analiz edilebilirken, küme üzerinde büyük ve çoğunlukla dışında küçük olan bir fonksiyon üretmek için kullanılır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Elek_teorisi?oldid=32100223",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Elek teorisi](https://tr.wikipedia.org/wiki/Elek_teorisi?oldid=32100223) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Elek teorisi",
+    "oldid": 32100223,
+    "revision_timestamp": "2024-03-15T04:56:40Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Elek_teorisi?oldid=32100223",
+    "redirected_from": "Elek teorisi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Elek teorisi",
+        "oldid": 32100223,
+        "permalink": "https://tr.wikipedia.org/wiki/Elek_teorisi?oldid=32100223"
+      }
+    ]
+  }
+}

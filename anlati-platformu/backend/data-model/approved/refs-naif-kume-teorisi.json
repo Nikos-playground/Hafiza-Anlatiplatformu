@@ -1,0 +1,50 @@
+{
+  "record_id": "naif-kume-teorisi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "richard-dedekind",
+      "title": "Richard Dedekind",
+      "score": 0.99,
+      "reason": "Ortak kavram: teorisi"
+    },
+    {
+      "id": "saf-kume",
+      "title": "Saf küme",
+      "score": 0.99,
+      "reason": "Ortak kavram: saf"
+    },
+    {
+      "id": "kumeler-teorisi",
+      "title": "Kümeler teorisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: geliştirilen"
+    },
+    {
+      "id": "sira-teorisi",
+      "title": "Sıra teorisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: sıra"
+    },
+    {
+      "id": "elek-teorisi",
+      "title": "Elek teorisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: orijinal"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "modern-felsefe",
+      "title": "Modern felsefe",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "sezar-mo49",
+      "title": "Sezar'ın Rubicon'u geçişi",
+      "score": 0.74,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

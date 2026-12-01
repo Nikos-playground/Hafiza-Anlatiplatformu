@@ -1,0 +1,47 @@
+{
+  "id": "fasizm-ekonomisi",
+  "type": "E5_Event",
+  "title": "Faşizm ekonomisi",
+  "time_span": {
+    "begin": "2000",
+    "end": "2000"
+  },
+  "actors": [],
+  "place": "Dünya",
+  "discipline": "sosyoloji",
+  "core_sentence": "Faşizm ekonomisi ya da faşist ekonomi, faşist hükûmetler tarafından uygulanan ekonomi politikalarını ifade eder. Faşizm otoriter, milliyetçi ve korporatist bir ideolojidir.",
+  "detail_sentences": [
+    "Faşizm ekonomisi ya da faşist ekonomi, faşist hükûmetler tarafından uygulanan ekonomi politikalarını ifade eder. Faşizm otoriter, milliyetçi ve korporatist bir ideolojidir.",
+    "Bununla birlikte, bazı akademisyenler ve analistler faşist ülkelerin paylaştığı temel nitelikleri içeren ve diğer ideolojiler tarafından savunulanlardan farklı olan sistemleri faşizm ekonomisi olarak tanımlar.",
+    "Faşizm, insan ilişkilerinde Sosyal Darwinist bir bakış açısı ile çalıştırılır.",
+    "Bazıları ise her ne kadar faşist ülkelerin ekonomik sistemleri benzerlikler taşısa da bunları yapılandırılmış bir ekonomi sistemi olarak tanımlamanın zor olduğunu savunurlar.",
+    "Bu sistemde amaç üstün bireyleri desteklemek ve zayıf bireyleri sistem dışına taşımaktır.",
+    "Ekonomik uygulama açısından ise, başarılı işadamlarının çıkarlarını savunup ve onları teşvik ederken işçi sınıfının sendika ve diğer kuruluşlarını yok etme şeklinde yorumlanmıştır.",
+    "Ancak faşizmin yerleşmiş bir tanımı yoktur.",
+    "Faşist ekonomi, Nazi Almanyası ve Faşist İtalya'da uygulanmıştır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Fa%C5%9Fizm_ekonomisi?oldid=32808296",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Faşizm ekonomisi](https://tr.wikipedia.org/wiki/Fa%C5%9Fizm_ekonomisi?oldid=32808296) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Faşizm ekonomisi",
+    "oldid": 32808296,
+    "revision_timestamp": "2024-05-19T12:47:09Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Fa%C5%9Fizm_ekonomisi?oldid=32808296",
+    "redirected_from": "Faşizm ekonomisi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Faşizm ekonomisi",
+        "oldid": 32808296,
+        "permalink": "https://tr.wikipedia.org/wiki/Fa%C5%9Fizm_ekonomisi?oldid=32808296"
+      }
+    ]
+  }
+}

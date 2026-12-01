@@ -1,0 +1,60 @@
+{
+  "id": "kucuk-ayasofya-camii",
+  "type": "E5_Event",
+  "title": "Küçük Ayasofya Camii",
+  "time_span": {
+    "begin": "1497",
+    "end": "1956"
+  },
+  "actors": [],
+  "place": "İstanbul",
+  "discipline": "tarih",
+  "core_sentence": "Küçük Ayasofya Camii, İstanbul'un Küçük Ayasofya Mahallesi'ndeki cami.",
+  "detail_sentences": [
+    "Küçük Ayasofya Camii, İstanbul'un Küçük Ayasofya Mahallesi'ndeki cami.",
+    "Justinianus ve eşi Theodora tarafından 527-536 yılları arasında Aya Sergios ve Bakhos Kilisesi () adıyla yaptırılan kilise, 1497'de II.",
+    "Beyazıt dönemi Darüssaade ağası Hüseyin Ağa tarafından camiye çevrilmiştir.",
+    "Temelinde 3 metreye 1,8 metrelik blok taşlar kullanılmıştır.",
+    "8 köşeli ana kubbesi bulunmaktadır.",
+    "İstanbul'un en eski Bizans Dönemi yapısı olarak bilinir.",
+    "Bahçesinin güney kısmında 24 odalı geniş bir bahçesi ve ortasında şadırvanı olan Hüseyin Ağa Medresesi yer alır.",
+    "Medrese Yesevi Vakfı tarafından restore edilmiş ve Türk el sanatlarının hizmetine verilmiştir.",
+    "Yakınında Kesikbaş Hüseyin Ağa türbesi yer alır.",
+    "Yapı, Yunan haçı planı ile inşa edilmiştir.",
+    "Yapı 1836 ve 1956 yıllarında iki onarım görmüş, muhtelif kurşun ve sıvaları yenilenmiş, tek minaresi önemli ölçüde onarılmıştır.",
+    "Söylencelere göre kilise ismini Doğu Roma İmparatoru I.",
+    "Anastasius döneminde gerçekleşen bir olaydan alır.",
+    "Anastasius'a karşı gerçekleşen isyana I.",
+    "Justinianus idam cezasına çarptırılır fakat hükmün ifa edileceği günden önceki gece I.",
+    "Anastasius'un rüyasına girerler ve I.",
+    "Bu rüya imparatora, verilen hükmün hakkaniyeti üzerine tekrar düşünmesine sebebiyet verecek derecede tesir eder.",
+    "Anastasius verdiği karardan vazgeçerek I.",
+    "Justinianus tahta çıktıktan sonra, I.",
+    "Anastasius tarafından hayatının bağışlanması kararına mucip olan Azizlere şükran borcunu ödemek için bir adak kilisesi olarak adına halihazırda Küçük Ayasofya Camii olarak hizmet veren kiliseyi inşa ettirir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/K%C3%BC%C3%A7%C3%BCk_Ayasofya_Camii?oldid=37856988",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:54:30Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Küçük Ayasofya Camii](https://tr.wikipedia.org/wiki/K%C3%BC%C3%A7%C3%BCk_Ayasofya_Camii?oldid=37856988) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Küçük Ayasofya Camii",
+    "oldid": 37856988,
+    "revision_timestamp": "2026-08-31T01:50:15Z",
+    "permalink": "https://tr.wikipedia.org/wiki/K%C3%BC%C3%A7%C3%BCk_Ayasofya_Camii?oldid=37856988",
+    "redirected_from": "Küçük Ayasofya Camii",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Küçük Ayasofya Camii",
+        "oldid": 37856988,
+        "permalink": "https://tr.wikipedia.org/wiki/K%C3%BC%C3%A7%C3%BCk_Ayasofya_Camii?oldid=37856988"
+      }
+    ],
+    "record_id": "kucuk-ayasofya-camii"
+  }
+}

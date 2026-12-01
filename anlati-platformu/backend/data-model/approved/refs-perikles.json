@@ -1,0 +1,50 @@
+{
+  "record_id": "perikles",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "napolyon-1804",
+      "title": "Napolyon'un imparatorluğu",
+      "score": 0.99,
+      "reason": "Ortak kavram: sırasında"
+    },
+    {
+      "id": "parthenon-mo447",
+      "title": "Parthenon'un inşası",
+      "score": 0.99,
+      "reason": "Ortak kavram: kalan"
+    },
+    {
+      "id": "antik-teknoloji",
+      "title": "Antik teknoloji",
+      "score": 0.99,
+      "reason": "Ortak kavram: etmiştir"
+    },
+    {
+      "id": "amerika-birlesik-devletleri",
+      "title": "Amerika Birleşik Devletleri",
+      "score": 0.99,
+      "reason": "Ortak kavram: etti"
+    },
+    {
+      "id": "latin-edebiyati",
+      "title": "Latin edebiyatı",
+      "score": 0.99,
+      "reason": "Ortak kavram: erken"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "fars-edebiyati",
+      "title": "Fars edebiyatı",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kaliforniya-universitesi-los-angeles",
+      "title": "Kaliforniya Üniversitesi (Los Angeles)",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

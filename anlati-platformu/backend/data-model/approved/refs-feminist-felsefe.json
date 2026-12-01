@@ -1,0 +1,50 @@
+{
+  "record_id": "feminist-felsefe",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "kita-felsefesi",
+      "title": "Kıta felsefesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: felsefe"
+    },
+    {
+      "id": "feminist-antropoloji",
+      "title": "Feminist antropoloji",
+      "score": 0.99,
+      "reason": "Ortak kavram: bilgi"
+    },
+    {
+      "id": "bilim-insani",
+      "title": "Bilim insanı",
+      "score": 0.99,
+      "reason": "Ortak kavram: yönelik"
+    },
+    {
+      "id": "postanalitik-felsefe",
+      "title": "Postanalitik felsefe",
+      "score": 0.99,
+      "reason": "Ortak kavram: felsefe"
+    },
+    {
+      "id": "kultur-felsefesi",
+      "title": "Kültür felsefesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: felsefe"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "arkeoloji-felsefesi",
+      "title": "Arkeoloji felsefesi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "matematiksel-sosyoloji",
+      "title": "Matematiksel sosyoloji",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

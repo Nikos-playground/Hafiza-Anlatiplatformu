@@ -1,0 +1,54 @@
+{
+  "id": "sina-robotik-sistemi",
+  "type": "E5_Event",
+  "title": "Sina Robotik Sistemi",
+  "time_span": {
+    "begin": "2005",
+    "end": "2015"
+  },
+  "actors": [],
+  "place": "Amerika Birleşik Devletleri",
+  "discipline": "bilim",
+  "core_sentence": "Sina Robotik Sistemi , Laparoskopik cerrahi yapan, İranlı Noaveran Robotik ve Sina Tıp firmasının bir ürünüdür.",
+  "detail_sentences": [
+    "Sina Robotik Sistemi , Laparoskopik cerrahi yapan, İranlı Noaveran Robotik ve Sina Tıp firmasının bir ürünüdür.",
+    "Bu robotik cerrahi sistemi, cerrahların karmaşık ameliyatlarının gerçekleştirmesini sağlar.",
+    "Bu sistem Amerika Birleşik Devletleri patent ofisi tarafından onaylanmış ve tescil edildi.",
+    "2005 yılından itibaren Sina tele-cerrahi sistemi ile ilgili araştırma çalışmaları başladı.",
+    "Bahsedilen robot, Tahran Tıp Bilimleri Üniversitesi araştırma merkezinde robotik ve mekatronik tasarım alanındaki araştırmacıların 15 yıllık çalışmalarının sonucudur.",
+    "Bu robotun ilk modeli 2015 yılında ulusal bir proje olarak tıbbi cihaz fuarında tanıtıldı.",
+    "Sina Robotik Sistemi iki bölümden oluşur.",
+    "İlk bölüm, cerrahın kullanımına açık olan bir cerrahi işlem kontrol konsoludur.",
+    "Bu bölüm, cerrahın ellerinin hareket komutlarını ve cerrahın parmak ve ayaklarının kontrol komutlarını alır.",
+    "Ayrıca bu süreç sırasında ameliyat bölgesinin üç boyutlu görüntüsünü net bir şekilde görülebilmektedir.",
+    "Sina Robotik Sisteminin diğer bir parçası ise ameliyat yatağı üzerinde bulunan cerrah ve görüntüleme robotudur.",
+    "Operasyon bölgesinden alınan görüntüler cerraha bir bilgisayar monitöründen yansıtılmaktadır.",
+    "Ayrıca operasyon sırasında cerrah bilgisayara komut verip bu komutlar organlar üzerinde etkili olmaktadır.",
+    "Sina Robotik Sistemi şimdiye kadar Endonezya ve Rusya'ya ihraç edilmiştir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Sina_Robotik_Sistemi?oldid=38034593",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:05:24Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Sina Robotik Sistemi](https://tr.wikipedia.org/wiki/Sina_Robotik_Sistemi?oldid=38034593) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Sina Robotik Sistemi",
+    "oldid": 38034593,
+    "revision_timestamp": "2026-09-21T07:59:03Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Sina_Robotik_Sistemi?oldid=38034593",
+    "redirected_from": "Sina Robotik Sistemi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Sina Robotik Sistemi",
+        "oldid": 38034593,
+        "permalink": "https://tr.wikipedia.org/wiki/Sina_Robotik_Sistemi?oldid=38034593"
+      }
+    ],
+    "record_id": "sina-robotik-sistemi"
+  }
+}

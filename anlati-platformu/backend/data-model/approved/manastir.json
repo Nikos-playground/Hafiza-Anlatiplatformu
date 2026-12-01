@@ -1,0 +1,55 @@
+{
+  "id": "manastir",
+  "type": "E5_Event",
+  "title": "Manastır",
+  "time_span": {
+    "begin": "1563",
+    "end": "1584"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "din",
+  "core_sentence": "Manastır, din görevlilerinin ve kendini dine adayan kimselerin bir arada yaşadığı dinî yapıdır.",
+  "detail_sentences": [
+    "Manastır, din görevlilerinin ve kendini dine adayan kimselerin bir arada yaşadığı dinî yapıdır.",
+    "Hristiyanlıkta, Budizm'de ve Hinduizm'de önemli bir yer tutar.",
+    "Genelde şehirden ve uygarlıktan uzakta, ulaşılması zor alanlara kurulurlar.",
+    "Bunun amacı, inzivaya çekilen kişilerin beşerî sorunlardan olabilecek en az düzeyde etkilenmesi ve şehirlere yapılacak olası askerî saldırıları en az zararla atlatmaktır. ’daki San Lorenzo de El Escorial kraliyet manastırı 1563–1584 yılları arasında İspanya Kralı II.",
+    "Manastır binaları genellikle kilise, yemekhane, yatakhane, kütüphane, revir ve bahçelerden oluşur.",
+    "Manastırın bulunduğu yere, manastır düzenine ve içinde yaşayanların mesleklerine göre manastırda kendi kendine yeterlilik ve topluma hizmet etmek için bir takım binalar vardır.",
+    "Bunlar okul ve darülaceze gibi hizmet binaları ve demirci, bira imalathanesi, ahır, ambar vb. imalat ve tarımsal binalardır.",
+    "Manastır kelimesi, Yunanca: monastírios, μοναστήριος‘nün Yunanca: monastírion, μοναστήριον nötür halidir.",
+    "Kelime, Yunanca: monazein, μονάζειν – \"yalnız yaşamak\", \"yalnız veya bekar\" (tüm hristiyan keşişler yalnız yaşar) anlamında Yunanca: mónos, μόνος kelimesi ile \"-terion\" \"bir şey yapmak için yer\" anlamındaki son ek iki kelimenin birleşimidir.",
+    "Pek çok dinde manastırdaki hayat, sakinlerinin bekar hayatı sürmelerini ve hiç mal ve mülke sahip olmamalarını şart koşan cemaat kurallarınca belirlenir.",
+    "Manastırın içindeki hayatın çevre halktan ayrı olma derecesi de manastırdan manastıra değişir.",
+    "Bazı dini gelenekler, gündelik hayattan kopuk derin düşünceye dalmaları için manastır cemaati üyelerinin birbirinden bile ayrı zaman geçirmelerini zorunlu kılar.",
+    "Bazı keşişler veya rahibeler de eğitim, tıbbi bakım gibi hizmetler vererek yerel halkla etkileşim kurar.",
+    "Bazı manastır cemaatleri ise hem ilgili geleneklere hem de yerel hava durumuna göre mevsimsel olarak bir araya gelir.",
+    "Manastırdaki keşiş veya rahibeler, birkaç günden bir ömre kadar değişen sürelerde manastır cemaatine dahil olabilirler."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Manast%C4%B1r?oldid=35619159",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:02:34Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Manastır](https://tr.wikipedia.org/wiki/Manast%C4%B1r?oldid=35619159) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Manastır",
+    "oldid": 35619159,
+    "revision_timestamp": "2025-07-08T16:19:24Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Manast%C4%B1r?oldid=35619159",
+    "redirected_from": "Manastır",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Manastır",
+        "oldid": 35619159,
+        "permalink": "https://tr.wikipedia.org/wiki/Manast%C4%B1r?oldid=35619159"
+      }
+    ],
+    "record_id": "manastir"
+  }
+}

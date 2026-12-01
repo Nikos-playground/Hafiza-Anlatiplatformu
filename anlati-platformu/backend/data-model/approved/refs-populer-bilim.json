@@ -1,0 +1,50 @@
+{
+  "record_id": "populer-bilim",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "bilim-cocuk",
+      "title": "Bilim Çocuk",
+      "score": 0.99,
+      "reason": "Ortak kavram: den"
+    },
+    {
+      "id": "bilim-ve-teknik",
+      "title": "Bilim ve Teknik",
+      "score": 0.99,
+      "reason": "Ortak kavram: den"
+    },
+    {
+      "id": "bilim-ve-utopya",
+      "title": "Bilim ve Ütopya",
+      "score": 0.99,
+      "reason": "Ortak kavram: beri"
+    },
+    {
+      "id": "turkish-journal-of-mathematics",
+      "title": "Turkish Journal of Mathematics",
+      "score": 0.99,
+      "reason": "Ortak kavram: yılından"
+    },
+    {
+      "id": "akilcilik",
+      "title": "Akılcılık",
+      "score": 0.99,
+      "reason": "Ortak kavram: çeşitli"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "penn-muzesi",
+      "title": "Penn Müzesi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "tip-sosyolojisi",
+      "title": "Tıp sosyolojisi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

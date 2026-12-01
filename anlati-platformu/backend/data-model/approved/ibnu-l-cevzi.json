@@ -1,0 +1,54 @@
+{
+  "id": "ibnu-l-cevzi",
+  "type": "E5_Event",
+  "title": "İbnü'l-Cevzî",
+  "time_span": {
+    "begin": "1114",
+    "end": "1201"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "din",
+  "core_sentence": "İbnü'l-Cevzî (1116 - 1201), 12. yüzyılda yaşamış Arap din, tarih ve tıp bilgini.",
+  "detail_sentences": [
+    "İbnü'l-Cevzî (1116 - 1201), 12. yüzyılda yaşamış Arap din, tarih ve tıp bilgini.",
+    "Tam ismi 'Ebu'l-Ferec İbnü'l-Cevzî Ebu Abdurrahman bin Ebi'l Hasan' olan İbnü'l-Cevzî, 1116 yılında doğmuştur.",
+    "Doğum tarihi üzerinde bazı ihtilaflar olmuştur, bazı alimler doğum tarihinin 1116 değil, 1114 olduğunu söylerler.",
+    "Daha çok küçük yaşlarda dönemin büyük alimlerinin yanına girmiş, onların himayesinde yetişmiştir.",
+    "Özellikle hadis ve tefsir alanında birçok çalışmaya imza atmıştır.",
+    "Her ne kadar en çok hadis ve tefsir alanında kaleme aldığı eserlerle adı duyulsa da, özellikle tarih üzerine birçok önemli eseri vardır.",
+    "Bunların dışında dil üzerine de bazı çalışmaları olmuştur.",
+    "Çok fazla okumaya düşkünlüğüyle bilinir ölmeden kısa süre önce hala öğrenmeye doymadığını söylemektedir.",
+    "Çok fazla okumasıyla eşit şekilde yazmıştır.",
+    "Ölmeden önce ev hapsine mahkûm edilmiştir.",
+    "Beş yıl orada kalmış ve kendi ihtiyaçlarını kendisi karşılamış hapsi bittikten bir hafta sonra ölmüştür.",
+    "Üçü erkek sekiz çocuğu olduğu söylenmektedir.",
+    "Çok fazla maddi sıkıntı çekmemesi, kitaplara düşkünlüğü ve kütüphanesini geliştirmekteki avantajlarından olmuştur.",
+    "El-Muntazım fi tarihil-mûluk vel-ümem adlı 10 ciltlik eseri vardır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/%C4%B0bn%C3%BC%27l-Cevz%C3%AE?oldid=38597799",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:47:59Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - İbnü'l-Cevzî](https://tr.wikipedia.org/wiki/%C4%B0bn%C3%BC%27l-Cevz%C3%AE?oldid=38597799) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "İbnü'l-Cevzî",
+    "oldid": 38597799,
+    "revision_timestamp": "2026-11-14T16:34:30Z",
+    "permalink": "https://tr.wikipedia.org/wiki/%C4%B0bn%C3%BC%27l-Cevz%C3%AE?oldid=38597799",
+    "redirected_from": "İbnü'l-Cevzî",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "İbnü'l-Cevzî",
+        "oldid": 38597799,
+        "permalink": "https://tr.wikipedia.org/wiki/%C4%B0bn%C3%BC%27l-Cevz%C3%AE?oldid=38597799"
+      }
+    ],
+    "record_id": "ibnu-l-cevzi"
+  }
+}

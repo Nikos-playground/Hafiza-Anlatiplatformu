@@ -1,0 +1,49 @@
+{
+  "record_id": "ayse-sevim",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "dogan-hizlan",
+      "title": "Doğan Hızlan",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "gunes-taner",
+      "title": "Güneş Taner",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "gungor-tekce",
+      "title": "Güngör Tekçe",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "isa-kocakaplan",
+      "title": "İsa Kocakaplan",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "jale-parla",
+      "title": "Jale Parla",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "mustafa-miyasoglu",
+      "title": "Mustafa Miyasoğlu",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "necat-birinci",
+      "title": "Necat Birinci",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

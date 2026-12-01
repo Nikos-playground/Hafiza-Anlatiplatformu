@@ -1,0 +1,50 @@
+{
+  "record_id": "kuzey-hacli-seferleri",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "hacims-seferleri-1095",
+      "title": "Haçlı Seferleri'nin ilanı",
+      "score": 0.99,
+      "reason": "Ortak kavram: avrupa"
+    },
+    {
+      "id": "selahaddin-eyyubi",
+      "title": "Selahaddin Eyyûbî",
+      "score": 0.99,
+      "reason": "Ortak kavram: seferi"
+    },
+    {
+      "id": "kuzey-amerika-nin-kesfi",
+      "title": "Kuzey Amerika'nın keşfi",
+      "score": 0.99,
+      "reason": "Ortak kavram: avrupa"
+    },
+    {
+      "id": "yedinci-hacli-seferi",
+      "title": "Yedinci Haçlı Seferi",
+      "score": 0.99,
+      "reason": "Ortak kavram: seferi"
+    },
+    {
+      "id": "mogol-1206",
+      "title": "Moğol İmparatorluğu'nun kuruluşu",
+      "score": 0.99,
+      "reason": "Ortak kavram: avrupa"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "vietnam-1955",
+      "title": "Vietnam Savaşı",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "istanbul-fetih-1453",
+      "title": "İstanbul'un Fethi (1453)",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

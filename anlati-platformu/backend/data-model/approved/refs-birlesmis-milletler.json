@@ -1,0 +1,50 @@
+{
+  "record_id": "birlesmis-milletler",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "kathy-reichs",
+      "title": "Kathy Reichs",
+      "score": 0.99,
+      "reason": "Ortak kavram: merkezi"
+    },
+    {
+      "id": "versay-baris-antlasmasi",
+      "title": "Versay Barış Antlaşması",
+      "score": 0.99,
+      "reason": "Ortak kavram: haziran"
+    },
+    {
+      "id": "balkan-1912",
+      "title": "Balkan Savaşları",
+      "score": 0.99,
+      "reason": "Ortak kavram: haziran"
+    },
+    {
+      "id": "turkiye-yugoslavya-iliskileri",
+      "title": "Türkiye-Yugoslavya ilişkileri",
+      "score": 0.99,
+      "reason": "Ortak kavram: ülke"
+    },
+    {
+      "id": "kadin-haklari",
+      "title": "Kadın hakları",
+      "score": 0.99,
+      "reason": "Ortak kavram: elde"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "kazakistan-da-bilim-ve-teknoloji",
+      "title": "Kazakistan'da bilim ve teknoloji",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "istanbul-universitesi-edebiyat-fakultesi",
+      "title": "İstanbul Üniversitesi Edebiyat Fakültesi",
+      "score": 0.98,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "mizan-din",
+  "type": "E5_Event",
+  "title": "Mizan (din)",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "din",
+  "core_sentence": "Mizan, İslam eskatolojisi ve ahiret inancına göre, ahirette insanların yeryüzündeki davranışlarına dair geçtikleri hesaptan sonra herkesin iyi ve kötü davranışlarının tartıldığı ilahi adalet ölçüsüdür.",
+  "detail_sentences": [
+    "Mizan, İslam eskatolojisi ve ahiret inancına göre, ahirette insanların yeryüzündeki davranışlarına dair geçtikleri hesaptan sonra herkesin iyi ve kötü davranışlarının tartıldığı ilahi adalet ölçüsüdür.",
+    "İslam dinine göre bu tartının nasıl bir şey olduğu bilinmemektedir.",
+    "Onun yeryüzündeki ölçü aletlerine, tartılara benzemediği söylenmiştir.",
+    "İnanışa göre, bu tartıda iyi davranışları, iyilikleri kötü davranışlarından daha ağır gelenler cennete girecek ve kurtuluşa ereceklerdir.",
+    "Hafif gelenler ise cehenneme gidecek ve cezalandırılacaktırlar.",
+    "Cehenneme gidenlerden Müslüman olanlar suç ve kötülüklerinin karşılığı olan cezayı çektikten sonra cehennemden çıkıp cennete girerler.",
+    "Mizan, kelime anlamı olarak terazi demektir.",
+    "İslam dininin kutsal kitabı Kur'an'da mizanla ilgili bazı ayetler vardır.",
+    "Bunlar, Enbiya Suresi 47. ayet ve Mü 'minun Suresi 102-103. ayetlerdir.",
+    "Mizan İslam'da mahşer günü insanların amellerinin tartılma görevini görür.",
+    "Mizan'da ağır basan tarafın yukarı çıktığı rivayet edilir.",
+    "Mizan'dan sonra ise Sırat Köprüsüne gidileceği bildirilir. (Araf/8, Embiya/47)"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Mizan_%28din%29?oldid=38049012",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:19:12Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Mizan (din)](https://tr.wikipedia.org/wiki/Mizan_%28din%29?oldid=38049012) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Mizan (din)",
+    "oldid": 38049012,
+    "revision_timestamp": "2026-09-23T19:01:31Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Mizan_%28din%29?oldid=38049012",
+    "redirected_from": "Mizan (din)",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Mizan (din)",
+        "oldid": 38049012,
+        "permalink": "https://tr.wikipedia.org/wiki/Mizan_%28din%29?oldid=38049012"
+      }
+    ],
+    "record_id": "mizan-din"
+  }
+}

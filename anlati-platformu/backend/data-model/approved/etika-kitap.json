@@ -1,0 +1,62 @@
+{
+  "id": "etika-kitap",
+  "type": "E5_Event",
+  "title": "Etika (kitap)",
+  "time_span": {
+    "begin": "1661",
+    "end": "1677"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "felsefe",
+  "core_sentence": "Etika, Ethica veya Törebilim (Latince özgün adıyla Ethica Ordine Geometrico Demonstrata), Baruch Spinoza'nın 1661 ile 1675 yılları arasında yazılan, ilk kez ölümünden sonra 1677'de yayımlanan eseridir.",
+  "detail_sentences": [
+    "Etika, Ethica veya Törebilim (Latince özgün adıyla Ethica Ordine Geometrico Demonstrata), Baruch Spinoza'nın 1661 ile 1675 yılları arasında yazılan, ilk kez ölümünden sonra 1677'de yayımlanan eseridir.",
+    "Eserin İngilizce çevirileri genellikle Ethics ismi altında yapılmıştır.",
+    "Latince yazılmış olan kitap, Spinoza'nın ölümünden sonra 1677'de basılmış ve onun en ünlü eseri olmuştur.",
+    "Spinoza yaşadığı sırada birçok baskılara ve dışlanmalara maruz kalmış, Etika henüz yayımlanmadan belirli çevrelerde okunup tartışmalara vesile olduğundan dolayı kendisi tarafından yayımlatılmak istenmemiştir.",
+    "Bugün yazarın başyapıtı olarak da anılır.",
+    "Önermelerin takip ettiği aksiyom ve tanımlar ile, Spinoza'nın da belirttiği gibi, eserin tarz ve sistemi \"geometrik bir sırada düzenlenmiştir\".",
+    "Geometri, Spinoza'nın düşünce yapısında bir düşünce biçiminin kusursuz bir şekilde ortaya konulmasının yolu olarak anlaşılır.",
+    "Tıpkı Öklid geometrisinde olduğu gibi, Spinoza da Etika 'sında, temel aksiyomları önce ortaya koyar ve daha sonra sistemini bunun üzerinde inşa eder.",
+    "Yani aksiyomların kesinlenmesinden sonra her şey tümdengelimli bir şekilde ortaya konulur.",
+    "Geometrik yöntem Etika 'nın kesinliğinin koşulu olarak öne sürüldüğü gibi, sonradan meydana gelen pek çok tartışmanın da kaynağıdır.",
+    "Etika her şeyi açıklama iddiası içeren yapısı dolayısıyla, metafizik bir nitelikte de görülmüştür.",
+    "Spinoza yapıtında Tanrı, doğa, gerçeklik, özgürlük, insan, tutkular, zihin gibi konulara kesin formüllü ancak yine de çok farklı şekillerde anlaşılan ve dolayısıyla da tartışılan açıklamalar getirir.",
+    "Eserin Törebilim ismine sahip olmasının nedeni kitabın düşünce ve akıl yollu bir yaşam (ki burada Spinoza'nın kastı kelimenin tam anlamıyla Tanrı'dır) ile ahlaki ve hoşnut bir yaşama ulaşılabileceğini göstermek amacını taşımasıdır.",
+    "Ek olarak Spinoza, kişinin her şeyin önceden belirlenmiş bir şekilde olduğunu ve bunun değiştirilemeyeceğini fark ederek huzura kavuşabileceğini belirtmektedir.",
+    "Bu şöyle de ifade edilebilir; özde her şey Tanrı'nın iradesiyle olmaktadır ve bu yüzden kişinin geleceği dert etmemesi veya gelecekten korkmaması gerekir.",
+    "Belirtmekte yarar vardır ki Spinoza'nın felsefi görüşlerinde rastlanabilecek Tanrı kavramı ve ilgili terimler, klasik monoteistik dinî Tanrı kavramıyla eş tutulmamalıdır, zira Spinoza'nın kastı daha farklıdır.",
+    "Beş bölümden (veya kitaptan) oluşan eserin her bir bölümü belirli bir sırayla ilgili konuları ele alarak gelişir.",
+    "Örneğin ilk bölüm, Tanrı'nın, daha uygun bir terminolojiyle Spinoza'nın tercih ettiği şekilde \"Deus sive Natura\"nın (\"Tanrı ya da Doğa\"), tek ve eşsiz bir varlık olarak gerekliliğini ifade etmeye çalışmaktadır.",
+    "Spinoza'nın Tanrı ya da doğa deyişinden, Althusser tarzı bir materyalizm de çıkmıştır, en derin metafizik ve idealizm de.",
+    "Duygulanışların Kökü ve Tabiatı Üzerine.",
+    "İnsanın Köleliği veya Duygulanışların Kuvvetleri Üzerine.",
+    "Zihin Gücü veya İnsanın Hürlüğü Üzerine."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Etika_%28kitap%29?oldid=33886743",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:15:50Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Etika (kitap)](https://tr.wikipedia.org/wiki/Etika_%28kitap%29?oldid=33886743) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Etika (kitap)",
+    "oldid": 33886743,
+    "revision_timestamp": "2024-09-25T13:52:12Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Etika_%28kitap%29?oldid=33886743",
+    "redirected_from": "Etika (kitap)",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Etika (kitap)",
+        "oldid": 33886743,
+        "permalink": "https://tr.wikipedia.org/wiki/Etika_%28kitap%29?oldid=33886743"
+      }
+    ],
+    "record_id": "etika-kitap"
+  }
+}

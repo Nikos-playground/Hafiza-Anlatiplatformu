@@ -1,0 +1,68 @@
+{
+  "id": "nature-dergi",
+  "type": "E5_Event",
+  "title": "Nature (dergi)",
+  "time_span": {
+    "begin": "1869",
+    "end": "2022"
+  },
+  "actors": [],
+  "place": "İngiltere",
+  "discipline": "bilim",
+  "core_sentence": "Nature, İngiltere'nin Londra şehrinde kurulan ve merkezi bulunan, haftalık bir bilimsel araştırma dergisidir.",
+  "detail_sentences": [
+    "Nature, İngiltere'nin Londra şehrinde kurulan ve merkezi bulunan, haftalık bir bilimsel araştırma dergisidir.",
+    "Çok disiplinli bir yayın olarak Nature, öncelikle olarak bilim ve teknoloji alanlarında, çeşitli akademik disiplinlerden hakemli araştırmaları içerir.",
+    "Springer Nature, Amerika Birleşik Devletleri, Avrupa ve Asya'da çekirdek editöryel ofislere sahiptir.",
+    "Nature, 2022 Dergi Atıf Raporları'nın Bilim Baskısı tarafından dünyanın en çok atıf yapılan bilimsel dergilerinden biri olarak belirtilmiştir bununla birlikte dünyanın en çok okunan ve en prestijli akademik dergilerinden biri olarak kabul edilmektedir.",
+    "2012 itibarıyla, aylık yaklaşık üç milyon benzersiz okuyucuya online erişimi olduğunu düşünülmektedir.",
+    "1869 sonbaharında kurulan Nature, Norman Lockyer ve Alexander MacMillan tarafından bilimsel yenilikler için bir kamu forumu olarak yayına başlamıştır.",
+    "1980'lerin sonları ve 1990'ların başları, Birleşik Krallık dışında bir dizi editöryel ofisin kurulmasını ve on yeni ek, alt uzmanlık yayınlarının (örn. Nature Materials) kurulmasını gördü.",
+    "2000'lerin sonlarından itibaren, haftalık olarak özel editöryel ve güncel olaylar köşeleri oluşturulmaktadır.",
+    "Derginin birincil kaynağı araştırmacı bilim insanlarıdır; düzenleme standartları esas olarak teknik okunabilirlikle ilgilidir.",
+    "Her sayı, bilimsel topluluğun genel ilgisini çeken makaleler de içerir, özellikle iş dünyası, finansman, bilimsel etik ve araştırma buluşları.",
+    "Kitaplar, sanat ve kısa bilimkurgu hikâyeleri hakkında bölümler de bulunmaktadır.",
+    "Nature'da yayımlanan araştırmalar, çoğunlukla hafifçe düzenlenmiş formda makalelerden ve mektuplardan oluşmaktadır.",
+    "Yazıların yüksek teknik içerikli ve yoğunluğu sebebiyle oluşan metin sınırlamaları nedeniyle, genellikle daha büyük çalışmaların özetlerini içermektedir.",
+    "Bilimsel veya teknolojik alandaki yenilikler veya buluşlar, dergide ya mektuplar ya da haber makaleleri olarak öne çıkarılır.",
+    "Bununla birlikte, derginin maruz kaldığı durumlar nedeniyle, akademik dürüstlük, bilimsel yöntem ve haber kapsamı konularında çeşitli zamanlarda tartışmalara konu olmuştur.",
+    "Gönderilen makalelerin %8'den azı yayımlanmak üzere kabul edilmektedir.",
+    "2007'de, Nature (Science ile birlikte) İletişim ve İnsanlık için Asturias Prenslik Ödülü'nü aldı.",
+    "Nature dergisi, birçok bilim dalında alt yayınlar yayınlamaktadır.",
+    "Bu yayınlar: Communications Biology Communications Chemistry Communications Earth & Environment Communications Engineering Communications Materials Communications Medicine Communications Physics Communications Psychology Önemli Yayınlar.",
+    "Parçacıkların Dalgasal Doğası - C. Davisson and L.",
+    "The scattering of electrons by a single crystal of nickel.",
+    "Disintegration of uranium by neutrons: a new type of nuclear reaction.",
+    "A structure for deoxyribose nucleic acid.",
+    "Large losses of total ozone in Antarctica reveal seasonal ClOx/NOx interaction.",
+    "İlk Memelinin Klonlanması (Dolly the Sheep) - I.",
+    "Viable offspring derived from fetal and adult mammalian cells.",
+    "İnsan Genom Projesi - International Human Genome Sequencing Consortium (2001).",
+    "Initial sequencing and analysis of the human genome."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Nature_%28dergi%29?oldid=36866564",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:28:47Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Nature (dergi)](https://tr.wikipedia.org/wiki/Nature_%28dergi%29?oldid=36866564) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Nature (dergi)",
+    "oldid": 36866564,
+    "revision_timestamp": "2026-03-04T17:54:49Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Nature_%28dergi%29?oldid=36866564",
+    "redirected_from": "Nature (dergi)",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Nature (dergi)",
+        "oldid": 36866564,
+        "permalink": "https://tr.wikipedia.org/wiki/Nature_%28dergi%29?oldid=36866564"
+      }
+    ],
+    "record_id": "nature-dergi"
+  }
+}

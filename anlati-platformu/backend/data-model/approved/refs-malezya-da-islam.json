@@ -1,0 +1,49 @@
+{
+  "record_id": "malezya-da-islam",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "apateizm",
+      "title": "Apateizm",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "banglades-te-din",
+      "title": "Bangladeş'te din",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bengi-donus",
+      "title": "Bengi dönüş",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "devlet-ateizmi",
+      "title": "Devlet ateizmi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "din-bu",
+      "title": "Din Bu",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "dispensasyonalizm",
+      "title": "Dispensasyonalizm",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "humanistik-yahudilik",
+      "title": "Hümanistik Yahudilik",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

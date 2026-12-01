@@ -1,0 +1,49 @@
+{
+  "record_id": "scientific-linux",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "2023-te-bilim",
+      "title": "2023'te bilim",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "aeronomi",
+      "title": "Aeronomi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "asi-karsitligi",
+      "title": "Aşı karşıtlığı",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "astral-seyahat",
+      "title": "Astral seyahat",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "astroloji",
+      "title": "Astroloji",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "astronot",
+      "title": "Astronot",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bibsys",
+      "title": "BIBSYS",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

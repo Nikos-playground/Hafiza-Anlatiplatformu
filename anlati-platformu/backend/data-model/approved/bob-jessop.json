@@ -1,0 +1,53 @@
+{
+  "id": "bob-jessop",
+  "type": "E5_Event",
+  "title": "Bob Jessop",
+  "time_span": {
+    "begin": "1946",
+    "end": "2016"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "sosyoloji",
+  "core_sentence": "Bob Jessop (3 Mart 1946 doğumlu), ekseriyetle Devlet teorisi ve ekonomi-politik alanlarında yayınları olan İngiliz Marksist akademisyendir.",
+  "detail_sentences": [
+    "Bob Jessop (3 Mart 1946 doğumlu), ekseriyetle Devlet teorisi ve ekonomi-politik alanlarında yayınları olan İngiliz Marksist akademisyendir.",
+    "Halen, Lancaster Üniversitesinde Sosyoloji bölümünde profesör olarak görev yapmaktadır.",
+    "The Capitalist State: Marxist Theories and Methods, Oxford: Blackwell 1982.",
+    "Nicos Poulantzas: Marxist Theory and Political Strategy, London: Macmillan 1985.",
+    "Thatcherism: a Tale of Two Nations, Cambridge: Polity (co-authors—Kevin Bonnett, Simon Bromley, Tom Ling) 1988.",
+    "State Theory: Putting the Capitalist State in Its Place, Cambridge: Polity 1990.",
+    "The Future of the Capitalist State, Cambridge: Polity 2002.",
+    "Beyond the Regulation Approach Putting Capitalist Economies in their Place (co-authored with Ngai-Ling Sum) Cheltenham: Edward Elgar 2006.",
+    "Winner of the Gunnar Myrdal Prize awarded given by the European Association for Evolutionary Political Economy for the best book published in 2006 broadly in line with its aims and objectives.",
+    "State Power: A Strategic-Relational Approach, Cambridge: Polity 2007.",
+    "Towards A Cultural Political Economy.",
+    "Putting Culture in its Place in Political Economy, Cheltenham: Edward Elgar 2014.",
+    "Past, Present, Future, Cambridge: Polity 2016."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Bob_Jessop?oldid=38597658",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:52:31Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Bob Jessop](https://tr.wikipedia.org/wiki/Bob_Jessop?oldid=38597658) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Bob Jessop",
+    "oldid": 38597658,
+    "revision_timestamp": "2026-11-14T16:10:17Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Bob_Jessop?oldid=38597658",
+    "redirected_from": "Bob Jessop",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Bob Jessop",
+        "oldid": 38597658,
+        "permalink": "https://tr.wikipedia.org/wiki/Bob_Jessop?oldid=38597658"
+      }
+    ],
+    "record_id": "bob-jessop"
+  }
+}

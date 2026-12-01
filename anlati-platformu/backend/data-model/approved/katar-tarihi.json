@@ -1,0 +1,60 @@
+{
+  "id": "katar-tarihi",
+  "type": "E5_Event",
+  "title": "Katar tarihi",
+  "time_span": {
+    "begin": "MÖ 2100",
+    "end": "1971"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "tarih",
+  "core_sentence": "Katar tarihi, Katar coğrafyasında geçen olaylardır.",
+  "detail_sentences": [
+    "Katar tarihi, Katar coğrafyasında geçen olaylardır.",
+    "Bölgeye ilk insan yerleşimleri günümüzden 30.000 yıl önce başlamıştır.",
+    "MÖ 2100 ve 1155 yılları arasında Bronz Çağı sırasında çeşitli toplumlar bölgede ikamet etmiştir.",
+    "Antik Çağ'da Asur, Seleukos, Part ve Sasani hakimiyetinde kalmıştır.",
+    "Muhammed'in döneminde İslam dini bölgede yayıldı.",
+    "8. yüzyılda inci üretim merkezi haline geldi.",
+    "Abbâsîler döenminde bölgede yeni yerleşimler kuruldu.",
+    "Portekiz 1521'de bölgede kontrolu sağladı.",
+    "Osmanlı-Portekiz savaşlarından Lahsa Seferi sonucunda bölgenin bir kısmı Osmanlı hakimiyetine girdi, ancak iç işlerinde özgürdü.",
+    "1602'de Portekizler İngiliz ve Hollanda güçleri tarafından kovuldu.",
+    "Halidoğulları 1670'te tam bağımsızlığa sahip oldular.",
+    "1783'e kadir Halidoğulları egemenliğinde kalan bölge Bahreyn'im de kontrol eden Halife Hanedanı'na geçti.",
+    "Halife ve Necdli Vahabiler arasında uzun süreli savaşlar yaşandı.",
+    "1871'den 1915' kadar tekrar Osmanlı himayesine girdi.",
+    "19. yüzyılda bölgenin idaresi bugünkü emîrin büyük dedesi olan Muhammed al Sani'ye geçmiştir.",
+    "Dünya Savaşı'ndan sonra bölge Birleşik Krallık himayesi oldu.",
+    "Katar, 3 Eylül 1971'de bağımsızlığını kazandı.",
+    "Katar birçok şirketi satın alan ya da ortak olarak ve ülkede çıkan petrol sayesinde ülke ekonomik olarak kalkındı.",
+    "1940'larda petrol rezervlerinin keşfiyle ülkenin tüm ekonomisi değişime uğradı.",
+    "Günümüzdeki emiri Temid bin Hamed es-Sani'dir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Katar_tarihi?oldid=34839290",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:30:55Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Katar tarihi](https://tr.wikipedia.org/wiki/Katar_tarihi?oldid=34839290) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Katar tarihi",
+    "oldid": 34839290,
+    "revision_timestamp": "2025-02-24T19:50:35Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Katar_tarihi?oldid=34839290",
+    "redirected_from": "Katar tarihi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Katar tarihi",
+        "oldid": 34839290,
+        "permalink": "https://tr.wikipedia.org/wiki/Katar_tarihi?oldid=34839290"
+      }
+    ],
+    "record_id": "katar-tarihi"
+  }
+}

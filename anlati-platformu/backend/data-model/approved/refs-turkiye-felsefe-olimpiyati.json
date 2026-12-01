@@ -1,0 +1,50 @@
+{
+  "record_id": "turkiye-felsefe-olimpiyati",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "uluslararasi-felsefe-olimpiyati",
+      "title": "Uluslararası Felsefe Olimpiyatı",
+      "score": 0.99,
+      "reason": "Ortak kavram: felsefe"
+    },
+    {
+      "id": "turkiye-felsefe-kurumu",
+      "title": "Türkiye Felsefe Kurumu",
+      "score": 0.99,
+      "reason": "Ortak kavram: felsefe"
+    },
+    {
+      "id": "tubitak-bilim-odulu",
+      "title": "TÜBİTAK Bilim Ödülü",
+      "score": 0.99,
+      "reason": "Ortak kavram: uluslararası"
+    },
+    {
+      "id": "kadin-haklari",
+      "title": "Kadın hakları",
+      "score": 0.92,
+      "reason": "Ortak kavram: nda"
+    },
+    {
+      "id": "kira-makarova",
+      "title": "Kira Makarova",
+      "score": 0.82,
+      "reason": "Ortak kavram: nda"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "butuncul-yaklasim",
+      "title": "Bütüncül yaklaşım",
+      "score": 0.82,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ekonomi-egitimi",
+      "title": "Ekonomi eğitimi",
+      "score": 0.75,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

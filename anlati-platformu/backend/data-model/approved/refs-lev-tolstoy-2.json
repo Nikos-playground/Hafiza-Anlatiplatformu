@@ -1,0 +1,50 @@
+{
+  "record_id": "lev-tolstoy-2",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "sovyetler-birligi-nde-edebiyat",
+      "title": "Sovyetler Birliği'nde edebiyat",
+      "score": 0.99,
+      "reason": "Ortak kavram: yıllarda"
+    },
+    {
+      "id": "aleksey-konstantinovic-tolstoy",
+      "title": "Aleksey Konstantinoviç Tolstoy",
+      "score": 0.99,
+      "reason": "Ortak kavram: tolstoy"
+    },
+    {
+      "id": "tolstoy-1869",
+      "title": "Tolstoy: Savaş ve Barış",
+      "score": 0.99,
+      "reason": "Ortak kavram: savaş"
+    },
+    {
+      "id": "lev-tolstoy",
+      "title": "Lev Tolstoy",
+      "score": 0.91,
+      "reason": "Ortak kavram: tolstoy"
+    },
+    {
+      "id": "senfonik-siir",
+      "title": "Senfonik şiir",
+      "score": 0.87,
+      "reason": "Ortak kavram: yazdı"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "marcus-junius-brutus",
+      "title": "Marcus Junius Brutus",
+      "score": 0.54,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "abdulmecid",
+      "title": "Abdülmecid",
+      "score": 0.51,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

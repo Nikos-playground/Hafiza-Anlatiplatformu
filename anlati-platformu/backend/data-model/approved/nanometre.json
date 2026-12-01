@@ -1,0 +1,56 @@
+{
+  "id": "nanometre",
+  "type": "E5_Event",
+  "title": "Nanometre",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "bilim",
+  "core_sentence": "Nanometre (Uluslararası Ağırlıklar ve Ölçüler Bürosu tarafından kullanılan uluslararası yazım; SI sembolü: nm), bir metrenin milyarda birine denk gelen uzunluk birimidir.",
+  "detail_sentences": [
+    "Nanometre (Uluslararası Ağırlıklar ve Ölçüler Bürosu tarafından kullanılan uluslararası yazım; SI sembolü: nm), bir metrenin milyarda birine denk gelen uzunluk birimidir.",
+    "Genellikle atomik ve moleküler ölçeklerde kullanılarak, gözle görülemeyen maddelerin boyutlarını ifade etmek için tercih edilir.",
+    "1 nanometre, 0,000000001 metreye eşittir.",
+    "Bu boyut, insan gözüyle algılanamayacak kadar küçüktür ve genellikle mikroskoplar veya diğer hassas ölçüm araçlarıyla belirlenir.",
+    "Nanometre ölçeği, birçok bilimsel ve teknolojik alanda önemlidir.",
+    "Özellikle nanoteknoloji, nanobilim ve nanomühendislik gibi alanlarda bu ölçek büyük önem taşır.",
+    "Atomik ve moleküler düzeyde yapılan araştırmaların yanı sıra, nanometre ölçeğindeki materyallerin üretimi ve karakterizasyonu da bu teknolojilerin gelişmesine büyük katkı sağlamıştır.",
+    "Bir örnek olarak, hücre zarının kalınlığı yaklaşık olarak 12 nanometre kadardır.",
+    "Bu, biyolojik sistemlerin bile nanometre ölçeğinde önemli boyutlara sahip olduğunu gösterir.",
+    "Nanometre ayrıca, yarı iletken endüstrisi ve bilgisayar teknolojisi gibi alanlarda da yaygın olarak kullanılır.",
+    "Özellikle, entegre devrelerin üretiminde nanometre ölçeği büyük önem taşır.",
+    "Günümüzde, bilgisayar işlemcileri ve diğer entegre devreler genellikle 3-20 nanometre teknolojisiyle üretilmektedir.",
+    "Bu, daha küçük ve daha güçlü elektronik cihazların geliştirilmesine olanak tanırken, aynı zamanda daha düşük enerji tüketimi ve daha yüksek performans sağlar.",
+    "Sonuç olarak, nanometre ölçeği, modern bilim ve teknolojinin birçok yönünde önemli bir rol oynamaktadır.",
+    "Atomik ve moleküler düzeyde yapılan araştırmalardan, yarı iletken endüstrisine kadar geniş bir uygulama alanına sahiptir.",
+    "Bu nedenle, nanometre ölçeğindeki çalışmaların ve teknolojilerin önemi giderek artmaktadır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Nanometre?oldid=32988063",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T21:07:52Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Nanometre](https://tr.wikipedia.org/wiki/Nanometre?oldid=32988063) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Nanometre",
+    "oldid": 32988063,
+    "revision_timestamp": "2024-06-01T21:46:08Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Nanometre?oldid=32988063",
+    "redirected_from": "Nanometre",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Nanometre",
+        "oldid": 32988063,
+        "permalink": "https://tr.wikipedia.org/wiki/Nanometre?oldid=32988063"
+      }
+    ],
+    "record_id": "nanometre"
+  }
+}

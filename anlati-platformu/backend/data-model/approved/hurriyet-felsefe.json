@@ -1,0 +1,55 @@
+{
+  "id": "hurriyet-felsefe",
+  "type": "E5_Event",
+  "title": "Hürriyet (felsefe)",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "felsefe",
+  "core_sentence": "Teslimiyetin, kulluğun ve belirlenmenin olmadığını gösterir.",
+  "detail_sentences": [
+    "Teslimiyetin, kulluğun ve belirlenmenin olmadığını gösterir.",
+    "Bağımsızlık anlamında, hiçbir baskının bulunmadığını ifade ederek olumsuzlukların bulunmadığını belirtir.",
+    "Bu çerçevede, kişinin kendisi olduğu anlatılmak istenir.",
+    "Kişi kendisi olarak hareket ettiğine göre iradeli bir şekilde davranıyor demektir.",
+    "Buna göre de, hürriyetle irade arasında bir ilişki vardır.",
+    "İnsanî varlık ve iradenin mevcut olduğu fikri ortaya çıkar.",
+    "Bu bakış açısına göre, hürriyet kavramı, aynı zamanda değerlerin varlığını, bu değerlere uygun davranışı ve gerçekliği içerir.",
+    "Hürriyet kavramı, doğada insanın mevkiini ilgilendirdiği ölçüde metafizik bir meseledir.",
+    "Burada hürriyet kavramı, insanın fiziksel dünya ile ilişkisi açısından ele alınır.",
+    "Hürriyet her türlü belirlenmişliğe, yani zorlama düşünceye, kaderci anlayışa ve cüz-î irâdenin söz konusu olmadığı her anlayışa karşıdır.",
+    "Metafizik görüş, ahlâkî hürriyet olarak ele alınmalıdır.",
+    "Sosyolojik açıdan da, insan haklarıyla ilgili olarak ele alınmalıdır.",
+    "Hürriyet, bazen hiçbir engele rastlamadan istediğini yapmak olarak anlaşılmış ve düzensizliğin kaynağı olmuştur.",
+    "Hâlbuki bir tanıma göre hürriyet, herkesin istediğini yapabileceği bir alanda kimsenin bütün isteklerini yerine getiremeyeceğini, başkasının hürriyetini engelleyemeyecek ve hakkını kısıtlayamayacağını ifade eder.",
+    "Maddî hürriyet ve psikolojik (iç) hürriyet gibi iki yönlü ele alınabilecek olan hürriyet, akılla iradenin beraberce şekil kazanması olarak tanımlanabilir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/H%C3%BCrriyet_%28felsefe%29?oldid=31501392",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:05:10Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Hürriyet (felsefe)](https://tr.wikipedia.org/wiki/H%C3%BCrriyet_%28felsefe%29?oldid=31501392) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Hürriyet (felsefe)",
+    "oldid": 31501392,
+    "revision_timestamp": "2024-02-09T21:07:38Z",
+    "permalink": "https://tr.wikipedia.org/wiki/H%C3%BCrriyet_%28felsefe%29?oldid=31501392",
+    "redirected_from": "Hürriyet (felsefe)",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Hürriyet (felsefe)",
+        "oldid": 31501392,
+        "permalink": "https://tr.wikipedia.org/wiki/H%C3%BCrriyet_%28felsefe%29?oldid=31501392"
+      }
+    ],
+    "record_id": "hurriyet-felsefe"
+  }
+}

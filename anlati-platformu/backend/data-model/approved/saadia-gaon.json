@@ -1,0 +1,59 @@
+{
+  "id": "saadia-gaon",
+  "type": "E5_Event",
+  "title": "Saadia Gaon",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "felsefe",
+  "core_sentence": "Bağdat 942) (İbranice:סעדיה בן יוסף גאון‎, Arapça: سعيد بن يوسف الفيومي‎, Said bin Yusuf al-Fayyumi) Geonim döneminin ünlü hahamı, Yahudi filozofu ve Tanah yorumcusuydu.",
+  "detail_sentences": [
+    "Bağdat 942) (İbranice:סעדיה בן יוסף גאון‎, Arapça: سعيد بن يوسف الفيومي‎, Said bin Yusuf al-Fayyumi) Geonim döneminin ünlü hahamı, Yahudi filozofu ve Tanah yorumcusuydu.",
+    "İbrani dilbilimi, Halaha ve Yahudi felsefesiyle ilgili çalışmalarıyla tanınır.",
+    "Saadia Gaon'un felsefi bir çalışması olan Emunoth ve-Deoth Yahudi ilahiyatıyla Yunan felsefesini entegre etme girişiminde bulunulmuş ilk sistematik eserdir.",
+    "Karaizm'e karşı aktif bir şekilde muhalefet etmiştir.",
+    "Saadia, \"Sefer ha-Galui\"da kendi Yahudi aile ağacını vurgular ve asil bir soy olan Yehuda'nın oğlu Şelah'ın soyundan geldiğini savunur (bkz: Chronicles 1 4:21) ve 1. yüzyılın ünlü zahitlerinden olan Hanina Ben Dosa'nın soyundan geldiğini dile getirir.",
+    "Saadia genç yaşta evini terk edip Taberiye'deki Tora alimlerinin yanında çalışmaya gitti.",
+    "20 yaşında, ilk büyük çalışması olan Agron isimli sözlüğünü bitirdi.",
+    "23 yaşında, başta Solomon ben Yeruham olmak üzere Karaizm'in kurucusu Anan Ben David'in takipçileri ile polemiğe girdi.",
+    "Aynı yıl Mısır'dan çıkıp Filistin'e yerleşti.",
+    "928 yılında başka bir din adamı olan Ben Meir'in İbrani takviminde düzeltmeler yapılması gereği görüşüne karşı çıkıp yankı uyandırdı.",
+    "Bu görüşüyle ilgi toplayan Saaida David ben Zakkai tarafından Gaon'luğa (Akademi başkanlığına) getirildi.",
+    "Saadia, Tanah'ın büyük bir kısmını yorumlarını ekleyerek Arapçaya tercüme etti.",
+    "Agron Kutub al-Lughah \"Tafsir al-Sabina Lafgah\" - Tanah'ta ender olarak geçen 70 ila 90 sözcüğün açıklamalarıdır.",
+    "Kitab al-Mawarith: Problematik Yahudi kanunlarının kısa paragraflar şeklinde açıklamaları.",
+    "Kelale ha-Talmud: Rabbi Ishmael'in 13 kuralına dair yorumları.",
+    "Responsa: Günün gereklerine uygun Yahudi kanunları.",
+    "Azharot: Tevrat'ta geçen 613 emirle ilgili şiirsel metin.",
+    "Emunoth ve-Deoth (Kitab al-Amanat wal-I'tkadat): Sistematik olarak Yahudi geleneğiyle felsefi öğretilerin sentez haline getirilmesinin ilk girişimi.",
+    "Rasyonalist Tora yorumcusu Hiwi al-Balkhi'ye karşı polemik."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Saadia_Gaon?oldid=35475770",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:45:47Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Saadia Gaon](https://tr.wikipedia.org/wiki/Saadia_Gaon?oldid=35475770) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Saadia Gaon",
+    "oldid": 35475770,
+    "revision_timestamp": "2025-06-15T15:34:14Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Saadia_Gaon?oldid=35475770",
+    "redirected_from": "Saadia Gaon",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Saadia Gaon",
+        "oldid": 35475770,
+        "permalink": "https://tr.wikipedia.org/wiki/Saadia_Gaon?oldid=35475770"
+      }
+    ],
+    "record_id": "saadia-gaon"
+  }
+}

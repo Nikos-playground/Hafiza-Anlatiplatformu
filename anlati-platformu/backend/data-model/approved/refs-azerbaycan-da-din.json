@@ -1,0 +1,37 @@
+{
+  "record_id": "azerbaycan-da-din",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "din-halkin-afyonudur",
+      "title": "Din halkın afyonudur",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kambocya-da-din",
+      "title": "Kamboçya'da din",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kazakistan-da-din",
+      "title": "Kazakistan'da din",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ongun",
+      "title": "Ongun",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "teistik-evrim",
+      "title": "Teistik evrim",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

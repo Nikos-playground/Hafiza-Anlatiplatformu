@@ -1,0 +1,25 @@
+{
+  "record_id": "meksiko",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "ii-ebu-bekir",
+      "title": "II. Ebu Bekir",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "insan",
+      "title": "İnsan",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "maoriler",
+      "title": "Maoriler",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

@@ -1,0 +1,50 @@
+{
+  "record_id": "roncevaux-gecidi-muharebesi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "reconquista",
+      "title": "Reconquista",
+      "score": 0.99,
+      "reason": "Ortak kavram: yarımadası"
+    },
+    {
+      "id": "karolenj-imparatorlugu",
+      "title": "Karolenj İmparatorluğu",
+      "score": 0.99,
+      "reason": "Ortak kavram: başkenti"
+    },
+    {
+      "id": "roma-imparatoru",
+      "title": "Roma imparatoru",
+      "score": 0.99,
+      "reason": "Ortak kavram: sefer"
+    },
+    {
+      "id": "ninova-muharebesi-mo-612",
+      "title": "Ninova Muharebesi (MÖ 612)",
+      "score": 0.99,
+      "reason": "Ortak kavram: karşı"
+    },
+    {
+      "id": "evrim",
+      "title": "Evrim",
+      "score": 0.92,
+      "reason": "Ortak kavram: karşı"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "osmanli-imparatorlugu",
+      "title": "Osmanlı İmparatorluğu",
+      "score": 0.91,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bilim-muzesi",
+      "title": "Bilim müzesi",
+      "score": 0.91,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

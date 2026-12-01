@@ -1,0 +1,49 @@
+{
+  "record_id": "trablus-antlasmasi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "deli-abdullah-pasa",
+      "title": "Deli Abdullah Paşa",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "iran-sefaretnamesi",
+      "title": "İran Sefaretnâmesi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kabakci-mustafa-isyani",
+      "title": "Kabakçı Mustafa İsyanı",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kars-kusatmasi-1744",
+      "title": "Kars Kuşatması (1744)",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "navarin-deniz-muharebesi",
+      "title": "Navarin Deniz Muharebesi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "seyyid-abdullah-pasa",
+      "title": "Seyyid Abdullah Paşa",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "silahdar-biyikli-ali-pasa",
+      "title": "Silahdar Bıyıklı Ali Paşa",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

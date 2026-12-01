@@ -1,0 +1,32 @@
+{
+  "record_id": "bilim-internet-1969",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "bilim-bilgisayar-1945",
+      "title": "Bilgisayar: ENIAC",
+      "score": 0.7
+    },
+    {
+      "id": "bilim-lazer-1960",
+      "title": "Lazer: Maiman",
+      "score": 0.7
+    },
+    {
+      "id": "bilim-mikroişlemci-1971",
+      "title": "Mikroişlemci: Intel 4004",
+      "score": 0.7
+    },
+    {
+      "id": "bilim-transistor-1947",
+      "title": "Transistör: Bell Labs",
+      "score": 0.7
+    },
+    {
+      "id": "bilim-yapayzekaderin-1956",
+      "title": "Yapay Zekâ: Dartmouth Konferansı",
+      "score": 0.7
+    }
+  ],
+  "İlgili Kavramlar": []
+}

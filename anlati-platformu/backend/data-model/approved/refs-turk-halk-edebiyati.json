@@ -1,0 +1,50 @@
+{
+  "record_id": "turk-halk-edebiyati",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "sik-halk-edebiyati",
+      "title": "Âşık halk edebiyatı",
+      "score": 0.99,
+      "reason": "Ortak kavram: türk"
+    },
+    {
+      "id": "islamiyet-etkisinde-gelisen-turk-edebiyati",
+      "title": "İslamiyet etkisinde gelişen Türk edebiyatı",
+      "score": 0.99,
+      "reason": "Ortak kavram: devam"
+    },
+    {
+      "id": "milli-edebiyat-zevk-ve-anlayisini-surduren-siir",
+      "title": "Millî Edebiyat zevk ve anlayışını sürdüren şiir",
+      "score": 0.99,
+      "reason": "Ortak kavram: halk"
+    },
+    {
+      "id": "turk-edebiyati",
+      "title": "Türk edebiyatı",
+      "score": 0.99,
+      "reason": "Ortak kavram: ran"
+    },
+    {
+      "id": "divan-edebiyati",
+      "title": "Divan edebiyatı",
+      "score": 0.99,
+      "reason": "Ortak kavram: anadolu"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "arap-dunyasi",
+      "title": "Arap dünyası",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "karlomayn-ms800",
+      "title": "Şarlman'ın taç giymesi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

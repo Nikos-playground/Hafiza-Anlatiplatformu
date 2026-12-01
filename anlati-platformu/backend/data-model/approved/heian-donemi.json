@@ -1,0 +1,56 @@
+{
+  "id": "heian-donemi",
+  "type": "E5_Event",
+  "title": "Heian Dönemi",
+  "time_span": {
+    "begin": "1185",
+    "end": "1185"
+  },
+  "actors": [],
+  "place": "Çin",
+  "discipline": "tarih",
+  "core_sentence": "Heian dönemi ( Heian-jidai) Japonya tarihinde MS 794-1185 yıllarını kapsayan dönemdir.",
+  "detail_sentences": [
+    "Heian dönemi ( Heian-jidai) Japonya tarihinde MS 794-1185 yıllarını kapsayan dönemdir.",
+    "Heian dönemi klasik Japon tarihinin son bölümüdür ve adını başkenti bugünkü Kyoto olan Heian-kyō'dan almaktadır.",
+    "Konfüçyüsçülük ve diğer Çin etkileri doruk noktasındayken Japon tarihinde yerini almış bir dönemdir.",
+    "Heian Dönem'inde sanata, özellikle de şiir ve edebiyata önem verilmiştir.",
+    "Heian Dönemi, Nara Dönemi'nin devamıdır ve 794'te Japonya'nın başkentinin 'ya taşınmasından sonra İmparator Kammu (50. imparator) ile başlamıştır.",
+    "Heian Dönemi'nden nesiller sonra bile övgüyle bahsedilmekte ve Japon kültüründe yüksek bir nokta olarak değerlendirilmektedir.",
+    "Bu dönem ayrıca samuray sınıfının da yükselişe geçtiği (nihayetinde gücü ele geçirdikleri ve Japonya'nın feodal dönemini başlattıkları) bir süreçtir.",
+    "Sözde, hakimiyet imparatora aitti fakat gerçekte asil Fujiwara boyu bu gücü elinde tutuyordu.",
+    "Bununla beraber, Fujiwaraların ve diğer asillerin vilayetlerdeki çıkarlarını korumak için askerlere, korumalara ve polislere ihtiyaçları vardı.",
+    "Bu nedenle savaşçı sınıfı Heian dönemi boyunca düzenli kazanç elde etti.",
+    "939'da Taira no Masakado, Hitachi'nin doğu bölgesinin ayaklanmasına yol açarak merkezi yönetime gözdağı verdi ve hemen hemen eşzamanlı olarak Fujiwara no Sumitomo batıda isyan çıkardı.",
+    "Yönetimin gücünün çoğu şogunluğun özel ordusunun içerisinde yer aldığı için askeriyenin kontrolü ele almasına daha yüzyıllar vardı.",
+    "Savaşçı sınıfının saray etkisine girişi, Hōgen Ayaklanması'nın bir sonucu idi.",
+    "Bu sırada Taira no Kiyomori, kral naipliği ile Japonya'yı yönetmek için torununu tahta geçirerek Fujiwara uygulamalarını yeniden canlandırdı.",
+    "Klanları (Taira boyu) Genpei Savaşı sonrasına kadar tahtta kaldı.",
+    "Kamakura dönemi 1185'te Minamoto no Yoritomo güce el koyduğu zaman başladı ve bir bakufu (Kamakura Şogunluğu) kuruldu."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Heian_D%C3%B6nemi?oldid=38268937",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:00:10Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Heian Dönemi](https://tr.wikipedia.org/wiki/Heian_D%C3%B6nemi?oldid=38268937) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Heian Dönemi",
+    "oldid": 38268937,
+    "revision_timestamp": "2026-10-15T18:28:04Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Heian_D%C3%B6nemi?oldid=38268937",
+    "redirected_from": "Heian Dönemi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Heian Dönemi",
+        "oldid": 38268937,
+        "permalink": "https://tr.wikipedia.org/wiki/Heian_D%C3%B6nemi?oldid=38268937"
+      }
+    ],
+    "record_id": "heian-donemi"
+  }
+}

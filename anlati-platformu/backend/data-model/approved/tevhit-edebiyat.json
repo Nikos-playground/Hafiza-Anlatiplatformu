@@ -1,0 +1,57 @@
+{
+  "id": "tevhit-edebiyat",
+  "type": "E5_Event",
+  "title": "Tevhit (edebiyat)",
+  "time_span": {
+    "begin": "2000",
+    "end": "2000"
+  },
+  "actors": [],
+  "place": "Avrupa",
+  "discipline": "edebiyat",
+  "core_sentence": "Tevhit ya da Tevhid, Türk ve İslam edebiyatında Allah'ı, yaratılış ve kainatın aslı gibi unsurları bir arada yorumlayan manzum –mensur edebî tür.",
+  "detail_sentences": [
+    "Tevhit ya da Tevhid, Türk ve İslam edebiyatında Allah'ı, yaratılış ve kainatın aslı gibi unsurları bir arada yorumlayan manzum –mensur edebî tür.",
+    "yüzyılda Divan şiiri geleneğini devam ettiren Yenişehirli Avni ve Hersekli Arif Hikmet'in yanı sıra Ziya Paşa, Abdulhalim Memduh, Muallim Naci, Recaizade Mahmut Ekrem, Menemenlizâde Mehmet Tahir, Tevfik Fikret, Cenab Şahabeddin, Abdullah Cevdet, Tokadîzâde Şekip ve Adanalı Hakkı tevhid kaleme almıştır. Milli Edebiyat ve Cumhuriyet",
+    "İslâmiyet'in kabulüyle birlikte önce Arap ve Fars edebiyatında daha sonra da Türk edebiyatında sıklıkla işlenen bir nazım türdür.",
+    "Tevhid'de Allah'ın büyüklüğü, isimleri, sıfatları, kuvvet ve kudretinin sonsuzluğu, zatının tasvir ve hayal edilebilen şeylerden soyutlanması, hiçbir şeyin O'na eş ve benzer olmayışı, kâinatta O'ndan başka müessir bulunmaması, bütün kudret ve ilimlerin O'na ait oluşu sanatlı bir üslupla anlatılır.",
+    "Manzum tevhidler çoğunlukla divan edebiyatı nazım biçimleri olan gazel, kaside ve mesnevi biçimlerinde ve aruz ölçüsü ile kaleme alınır.",
+    "Şairler, manzum tevhidlerde insanı hayretlere düşüren tabiat olayları başta olmak üzere çok çeşitli ve zengin bir malzemeden faydalanarak tevhid inancını şairane hayaller, ârifane duygu ve düşüncelerle anlatmışlardır.",
+    "Bu tür manzumelerde bütün peygamberlerin tevhid mücadelelerine yer verilir. Hızır, tevhid sırlarının kavranmasında önemli bir isim olarak ayrıca öne çıkar.",
+    "Türk edebiyatında manzum tevhidler on birinci yüzyılda Karahanlı edebiyatından yirminci yüzyılda Necip Fazıl'a kadar gelişip çeşitlenerek gelmiştir.",
+    "Mensur tevhid yazarları düşüncelerini Arapça sözler yanında Farsça zincirleme tamlamalarla uzun cümleler halinde anlatmıştır.",
+    "Tevhidlerin divanların başında yer alması bir gelenektir; bu durum, Klasik Türk Edebiyatının ilk mesnevisi sayılan Kutadgu Bilig'den beri vardır.",
+    "Klasik edebiyatta Sinan Paşa, Fuzulî, Şeyhi, Nâbi ve Niyâzî-i Mısrî bu türün en güzel örneklerini vermiş, Tevhid geleneği 20.",
+    "yüzyılın ilk çeyreğine kadar devam etmiştir. Tanzimat'tan sonra Avrupa bilhassa Fransız şiirinin tesirinde kalan yeni edebiyatçılar da bu tarz şiirlere ilgi göstermişlerdir.",
+    "dönemlerinde Mehmet Akif Ersoy, Ali Ekrem Bolayır, Halil Nihat Boztepe, Enis Behiç Koryürek ve Orhan Seyfi Orhon",
+    "Tevhidlerin ortak özellikleri belirgin olmasına rağmen şairlerin birikim ve meşreplerine göre bu şiirlerin renklilik ve çeşitlilik göstermiştir.",
+    "Ancak halk edebiyatında hece ölçüsüyle de tevhid yazılmıştır.",
+    "Mensur tevhidler genellikle ağır ve tumturaklı bir dille yazılmıştır.",
+    "Türk divan şairi Fuzûlî'nin Türkçe Dîvânı'nın başında",
+    "yazdığı tevhid, bu türün en güzel örneklerinden kabul edilir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Tevhit_(edebiyat)?oldid=35626275",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Tevhit (edebiyat)](https://tr.wikipedia.org/wiki/Tevhit_(edebiyat)?oldid=35626275) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Tevhit (edebiyat)",
+    "oldid": 35626275,
+    "revision_timestamp": "2025-07-08T18:31:07Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Tevhit_(edebiyat)?oldid=35626275",
+    "redirected_from": "Tevhit (edebiyat)",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Tevhit (edebiyat)",
+        "oldid": 35626275,
+        "permalink": "https://tr.wikipedia.org/wiki/Tevhit_(edebiyat)?oldid=35626275"
+      }
+    ]
+  }
+}

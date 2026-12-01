@@ -1,0 +1,49 @@
+{
+  "record_id": "juan-mata",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "berber-paradoksu",
+      "title": "Berber paradoksu",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bulanik-kume",
+      "title": "Bulanık küme",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "gelmis-gecmis-en-zor-mantik-bulmacasi",
+      "title": "Gelmiş geçmiş en zor mantık bulmacası",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "gettier-problemi",
+      "title": "Gettier Problemi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ikilem",
+      "title": "İkilem",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ilginc-sayi-paradoksu",
+      "title": "İlginç sayı paradoksu",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "rubik-kupu",
+      "title": "Rubik Küpü",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

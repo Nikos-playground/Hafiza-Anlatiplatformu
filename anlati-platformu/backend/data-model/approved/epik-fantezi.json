@@ -1,0 +1,57 @@
+{
+  "id": "epik-fantezi",
+  "type": "E5_Event",
+  "title": "Epik fantezi",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "edebiyat",
+  "core_sentence": "Epik Fantezi, fantastik edebiyatın gerçek dünyadan uzak, hayali bir ikincil dünyayı geçen bir alt türüdür.",
+  "detail_sentences": [
+    "Epik Fantezi, fantastik edebiyatın gerçek dünyadan uzak, hayali bir ikincil dünyayı geçen bir alt türüdür.",
+    "Epik fanteziye verilebilecek örnekler, Yüzüklerin Efendisi üçlemesi Buz ve Ateşin Şarkısı serisi ve Hobbit olabilir.",
+    "Fantastik edebiyatın bu alt türünün hikâyelerinin geçtiği evren içinde bulunduğumuz birincil dünyadan farklı olan ikincil bir dünyada geçer.",
+    "Bu dünyada örneğin fizik kuralları bilinen kurallardan farklı olabilir.",
+    "Coğrafi, dini, kültürel yapısı tamamen farklı ve bazen de gerçek dışı olabildiği için genelde harita ve ek kitaplar ile desteklenen hikâyelere sahiptirler.",
+    "Bizim dünyamızdan tamamen farklı bir dünyada geçen hikâyeler örnek olarak Zaman Çarkı, Miras Döngüsü, Yerdeniz Büyücüsü, Gediksavaşları Serisi, Kralkatili Güncesi verilebilir.",
+    "Bizim dünyamıza bir portal vb. araç ile bağlı olan dünyalarda geçen hikâyelere ise Harry Potter serisi, Percy Jackson & Olimposlular, Amerikan Tanrıları ve Narnia Günlükleri örnek verilebilir.",
+    "Fantastik edebiyatın bu türünde hikâye genel olarak büyük kötücül gücün yenilmesi ile sonuçlanır.",
+    "Tüm kitap/kitap serisi boyunca kahraman ve/veya yoldaşlarının nihai hedefi kötücül gücü yenmektir.",
+    "Bu amaç çerçevesinde eğitim alır, savaşır ve yaşarlar.",
+    "Savaşlar hikâyenin genel hatları itibarı ile oldukça önemlidir.",
+    "Türün bu biçimde şekillenmesine katkıyı yapanlar olarak J.R.R.",
+    "Karakterler hikâyenin başında kötü güçler tarafından tehdit edilirler veya doğumlarından itibaren bu güçle savaşmak için yetiştirilirler.",
+    "Normal hayatlarını bir anda geride bırakan karakterler dünyayı kurtarmak için tüm dünyevi zevklerden vazgeçecek kadar ileri gidebilirler.",
+    "Örneğin Zaman Çarkı, Yüzüklerin Efendisi vs. Ana karakter ve arkadaşları bu yolculuklarında başlangıçta çocuksu ve hovarda olsalar da zaman geçtikçe hızlı bir şekilde yetişkin olurlar.",
+    "Yolculuk sırasında kayıp, ölmüş akraba, sevgili, dostlarına rastlayabilir, akıl hocası olarak tabir edilen ve çoğu zaman ana kahramandan çok daha fazla şeyler bilen biriyle karşılaşabilirler.",
+    "Ejderha Mızrağı, Miras Döngüsü, Harry Potter serisi, Narnia Günlükleri vs. Ana karakterin savaşması gereken kötü gücün yanı sıra onunla aynı düzeyde yer alan ve genellikle hikâye boyunca karşısına çıkan kötülüğün hizmetkarları ile dövüşürler."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Epik_fantezi?oldid=32795369",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:20:27Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Epik fantezi](https://tr.wikipedia.org/wiki/Epik_fantezi?oldid=32795369) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Epik fantezi",
+    "oldid": 32795369,
+    "revision_timestamp": "2024-05-17T13:28:53Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Epik_fantezi?oldid=32795369",
+    "redirected_from": "Epik fantezi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Epik fantezi",
+        "oldid": 32795369,
+        "permalink": "https://tr.wikipedia.org/wiki/Epik_fantezi?oldid=32795369"
+      }
+    ],
+    "record_id": "epik-fantezi"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "record_id": "e-ogrenme",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "bilim-internet-1991",
+      "title": "World Wide Web: Berners-Lee",
+      "score": 0.99,
+      "reason": "Ortak kavram: her"
+    },
+    {
+      "id": "bilim-web-1991",
+      "title": "World Wide Web: Tim Berners-Lee",
+      "score": 0.99,
+      "reason": "Ortak kavram: her"
+    },
+    {
+      "id": "internet-1991",
+      "title": "World Wide Web'in doğuşu",
+      "score": 0.99,
+      "reason": "Ortak kavram: her"
+    },
+    {
+      "id": "dunya-bellegi-programi",
+      "title": "Dünya Belleği Programı",
+      "score": 0.99,
+      "reason": "Ortak kavram: tarihi"
+    },
+    {
+      "id": "giyilebilir-teknoloji",
+      "title": "Giyilebilir teknoloji",
+      "score": 0.96,
+      "reason": "Ortak kavram: zaman"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "internet",
+      "title": "İnternet",
+      "score": 0.93,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "world-wide-web-konferansi",
+      "title": "World Wide Web Konferansı",
+      "score": 0.76,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

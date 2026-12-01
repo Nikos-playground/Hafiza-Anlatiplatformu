@@ -1,0 +1,50 @@
+{
+  "record_id": "cumhuriyet-bilim-ve-teknoloji",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "herkese-bilim-teknoloji-dergi",
+      "title": "Herkese Bilim Teknoloji (dergi)",
+      "score": 0.99,
+      "reason": "Ortak kavram: kısaca"
+    },
+    {
+      "id": "georgia-teknoloji-enstitusu",
+      "title": "Georgia Teknoloji Enstitüsü",
+      "score": 0.99,
+      "reason": "Ortak kavram: birinci"
+    },
+    {
+      "id": "bilim-ve-utopya",
+      "title": "Bilim ve Ütopya",
+      "score": 0.99,
+      "reason": "Ortak kavram: etmiştir"
+    },
+    {
+      "id": "husun-ve-siir",
+      "title": "Hüsün ve Şiir",
+      "score": 0.99,
+      "reason": "Ortak kavram: birinci"
+    },
+    {
+      "id": "bilim-ve-teknik",
+      "title": "Bilim ve Teknik",
+      "score": 0.99,
+      "reason": "Ortak kavram: etmiştir"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "tarih-vakfi",
+      "title": "Tarih Vakfı",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "turkiye-de-medya",
+      "title": "Türkiye'de medya",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

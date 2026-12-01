@@ -1,0 +1,50 @@
+{
+  "record_id": "zermelo-fraenkel-kume-teorisi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "kumeler-teorisi",
+      "title": "Kümeler teorisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: sadece"
+    },
+    {
+      "id": "kume",
+      "title": "Küme",
+      "score": 0.99,
+      "reason": "Ortak kavram: seçim"
+    },
+    {
+      "id": "kategori-teorisi",
+      "title": "Kategori teorisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: kuramı"
+    },
+    {
+      "id": "saf-kume",
+      "title": "Saf küme",
+      "score": 0.99,
+      "reason": "Ortak kavram: tüm"
+    },
+    {
+      "id": "wac-aw-sierpi-ski",
+      "title": "Wacław Sierpiński",
+      "score": 0.99,
+      "reason": "Ortak kavram: seçim"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "bilisim",
+      "title": "Bilişim",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "matematiksel-sosyoloji",
+      "title": "Matematiksel sosyoloji",
+      "score": 0.88,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

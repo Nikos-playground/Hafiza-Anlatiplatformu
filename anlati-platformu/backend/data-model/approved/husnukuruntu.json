@@ -1,0 +1,55 @@
+{
+  "id": "husnukuruntu",
+  "type": "E5_Event",
+  "title": "Hüsnükuruntu",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "mantik",
+  "core_sentence": "Hüsnükuruntu, kanıt, rasyonellik ya da gerçeklik üzerine olmaktan çok hayal etmesi zevk veren şeyler üzerine karar verme ve inanç oluşturma kavramıdır.",
+  "detail_sentences": [
+    "Hüsnükuruntu, kanıt, rasyonellik ya da gerçeklik üzerine olmaktan çok hayal etmesi zevk veren şeyler üzerine karar verme ve inanç oluşturma kavramıdır.",
+    "İnanç ile istek arasındaki çatışmaları çözümlemenin bir ürünüdür.",
+    "Hüsnükuruntuyu inceleme yöntemleri çok çeşitlidir.",
+    "Farklı bilim dalları ve düşünce ekolleri nöral yollar, insan bilişseliği ve duygusallığı, yanlılık tipleri, ertelemecilik, motivasyon, iyimserlik, dikkat ve çevre gibi ilişkili mekanizmaları inceler.",
+    "Bu kavram bir safsata olarak incelenir.",
+    "Arzulu görme kavramı ile ilişkilidir.",
+    "Bazı psikologlar olumlu düşünmenin davranışları olumlu etkileyeceğine ve dolayısıyla daha iyi sonuçlar getireceğine inanır.",
+    "Christopher Booker hüsnükuruntuyu şöyle tanımlamıştır: \"fantezi döngüsü\" ...",
+    "Bilmeden hüsnükuruntunun etkisi ile bir eyleme giriştiğimizde bir süre için her şey yolunda gidiyor görünebilir, \"rüya evresi\" diyebileceğimiz bir dönemde.",
+    "Ama bu hayal ürünü hiçbir zaman gerçeklikle bağdaşmayacağı için olaylar kötüye gittikçe bir \"hüsran evresi\"ne dönüşür ve fanteziyi mevcut tutmak için daha kararlı bir çabayı tetikler.",
+    "Gerçeklik zorlamaya başladıkça artık her şeyin kötüye gittiği \"kâbus evresi\"ne dönüşür ve fantezi sonunda çökünce de \"gerçekliğe infilak\" ile doruğa çıkar.",
+    "Yapılan çalışmalar diğer her şey eşit olduğunda deneklerin olumsuz sonuçlardansa olumlu sonuçların daha olası olduğunu tahmin ettiklerini tutarlı olarak göstermiştir.",
+    "Yine de araştırmalar, örneğin tehdidin arttığı gibi bazı durumlar altında tam tersi bir fenomenin oluştuğunu önermektedir.",
+    "Bilişsel eğilim ve kötü bir karar verme yöntemi olmasının yanı sıra bir şeyin doğru ya da yanlış olmasını arzuladığımız durumda gerçekten doğru ya da yanlış olmasının varsayılması savında hüsnükuruntu açık bir serbest safsata olarak görülür.",
+    "Bu safsata \"P'nin doğru/yanlış olduğunu arzuluyorum; öyleyse P doğrudur/yanlıştır.\" biçimini alır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/H%C3%BCsn%C3%BCkuruntu?oldid=32867483",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:55:37Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Hüsnükuruntu](https://tr.wikipedia.org/wiki/H%C3%BCsn%C3%BCkuruntu?oldid=32867483) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Hüsnükuruntu",
+    "oldid": 32867483,
+    "revision_timestamp": "2024-05-21T20:07:24Z",
+    "permalink": "https://tr.wikipedia.org/wiki/H%C3%BCsn%C3%BCkuruntu?oldid=32867483",
+    "redirected_from": "Hüsnükuruntu",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Hüsnükuruntu",
+        "oldid": 32867483,
+        "permalink": "https://tr.wikipedia.org/wiki/H%C3%BCsn%C3%BCkuruntu?oldid=32867483"
+      }
+    ],
+    "record_id": "husnukuruntu"
+  }
+}

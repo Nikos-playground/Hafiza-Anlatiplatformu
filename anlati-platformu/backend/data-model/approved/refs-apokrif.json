@@ -1,0 +1,50 @@
+{
+  "record_id": "apokrif",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "bilim-ve-utopya",
+      "title": "Bilim ve Ütopya",
+      "score": 0.99,
+      "reason": "Ortak kavram: karşı"
+    },
+    {
+      "id": "islam-da-kurban",
+      "title": "İslam'da kurban",
+      "score": 0.99,
+      "reason": "Ortak kavram: sahiptir"
+    },
+    {
+      "id": "kuzey-hacli-seferleri",
+      "title": "Kuzey Haçlı Seferleri",
+      "score": 0.99,
+      "reason": "Ortak kavram: karşı"
+    },
+    {
+      "id": "civi-yazisi-hukuku",
+      "title": "Çivi yazısı hukuku",
+      "score": 0.99,
+      "reason": "Ortak kavram: doğu"
+    },
+    {
+      "id": "arkeoloji",
+      "title": "Arkeoloji",
+      "score": 0.99,
+      "reason": "Ortak kavram: antik"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "budizm",
+      "title": "Budizm",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "onatas-filozof",
+      "title": "Onatas (filozof)",
+      "score": 0.98,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

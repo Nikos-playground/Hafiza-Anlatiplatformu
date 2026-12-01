@@ -1,0 +1,63 @@
+{
+  "id": "islami-bayram",
+  "type": "E5_Event",
+  "title": "İslami bayram",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "din",
+  "core_sentence": "İslam dininde Ramazan bayramı ve Kurban Bayramı olmak üzere iki büyük bayram vardır.",
+  "detail_sentences": [
+    "İslam dininde Ramazan bayramı ve Kurban Bayramı olmak üzere iki büyük bayram vardır.",
+    "Bayramlar kültür ve mezheplerin farklılığına göre değişik şekillerde kutlanır.",
+    "İslami bayramlar ay takvimine göre düzenlenir.",
+    "İslami takvimde 12 ay ve 354–355 gün vardır.",
+    "Ehl-i Sünnet ve Şîa ay takvimleri her zaman örtüşmez.",
+    "Bazen hem Şiilerin hem de Sünnîlerin kutladığı bir bayram farklı günlere denk gelebilir.",
+    "İslami bayramlar ay takvimine göre düzenlendiğinden 1-2 günlük farklılıklar olabilir.",
+    "Bu gecelere \"Kandil Geceleri\" denir.",
+    "Kandil Geceleri İslâm peygamberi Muhammed'in uygulamasında yoktur.",
+    "Hicret sonrası 3. asırdan itibaren tasavvufi çevrelerde kutlanmaya başlanmış ve II.",
+    "Selim'den itibaren minarelerde kandil yakılmasıyla kandil adını almıştır.",
+    "Kur'an'da mübarek gecelerle ilgili: \"Apaçık olan Kitab'a andolsun ki, biz onu mübârek bir gecede indirdik.",
+    "Şüphesiz biz insanları uyarmaktayız.\" \"Kadir gecesi bin aydan daha hayırlıdır.\" Kandil geceleri namazların kılındığı, Kuran'ın okunduğu, duaların yapıldığı ve salavatların getirildiği gecelerdir.",
+    "Kandil geceleri, bir Ay takvimi olan Hicri Takvim esas alınarak tespit edilir.",
+    "Diğer Hicri Takvim gecelerinde olduğu gibi Kandil Geceleri de, tamamlayan gündüzden önce gelmektedir.",
+    "Gecelerin eşleştikleri gündüzden sonra değil de önce gelmesiyle ilgili Hammami Tefsiri'nde şöyle izah edilir: \"Onlara gece de bir delildir.",
+    "Bir de bakarlar ki karanlıklar içinde kalmışlar.\" Âyetin mânâsı, \"Gündüzü giderir geceyi getiririz\" demektir, \"Kudretimize ve birliğimize delâlet etmek üzere, geceden gündüzü sıyırırıp çıkarırız da insanlar karanlık içinde kalırlar.",
+    "Nitekim, güneş battığı zaman, gündüzü geceden soyuyoruz ve ortalığı karanlık kaplıyor.\" Aslolan gecedir, gündüz onun üzerine sonradan gelmektedir.",
+    "Çeşitli din ve mezheplerin önem verdiği, muharremin onuncu günü.",
+    "Kur'ân-ı Kerîm'in indirildiği mübarek gece.",
+    "İslam peygamberi Muhammed'in Mescid-i Harâm'dan Mescid-i Aksâ'ya, oradan da göğe yaptığı yolculuğu ifade eden terim.",
+    "İslam peygamberi Muhammed'in doğumu; doğum yıl dönümü vesilesiyle yapılan törenlere verilen isim; bu törenlerde okunmak üzere yazılmış eserlerin ortak adı.",
+    "İslami bayramlar ve diğer özel günlerin tarihleri ve özel notlar: Miladî takvime göre verilen bazı tarihler ülkelere göre değişiklik gösterebilir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/%C4%B0slami_bayram?oldid=38508258",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:51:48Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - İslami bayram](https://tr.wikipedia.org/wiki/%C4%B0slami_bayram?oldid=38508258) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "İslami bayram",
+    "oldid": 38508258,
+    "revision_timestamp": "2026-11-07T10:40:30Z",
+    "permalink": "https://tr.wikipedia.org/wiki/%C4%B0slami_bayram?oldid=38508258",
+    "redirected_from": "İslami bayram",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "İslami bayram",
+        "oldid": 38508258,
+        "permalink": "https://tr.wikipedia.org/wiki/%C4%B0slami_bayram?oldid=38508258"
+      }
+    ],
+    "record_id": "islami-bayram"
+  }
+}

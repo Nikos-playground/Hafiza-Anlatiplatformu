@@ -1,0 +1,50 @@
+{
+  "record_id": "tevhit-edebiyat",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "ara-nesil-edebiyat",
+      "title": "Ara nesil (edebiyat)",
+      "score": 0.99,
+      "reason": "Ortak kavram: şiiri"
+    },
+    {
+      "id": "pastoral-siir",
+      "title": "Pastoral şiir",
+      "score": 0.99,
+      "reason": "Ortak kavram: türk"
+    },
+    {
+      "id": "servet-i-funun-edebiyati",
+      "title": "Servet-i Fünûn edebiyatı",
+      "score": 0.99,
+      "reason": "Ortak kavram: devam"
+    },
+    {
+      "id": "cevdet-kudret-edebiyat-odulu",
+      "title": "Cevdet Kudret Edebiyat Ödülü",
+      "score": 0.99,
+      "reason": "Ortak kavram: türk"
+    },
+    {
+      "id": "turk-edebiyatinda-siir",
+      "title": "Türk edebiyatında şiir",
+      "score": 0.99,
+      "reason": "Ortak kavram: şiiri"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "islam-da-kurban",
+      "title": "İslam'da kurban",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "islam-kulturu",
+      "title": "İslam kültürü",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

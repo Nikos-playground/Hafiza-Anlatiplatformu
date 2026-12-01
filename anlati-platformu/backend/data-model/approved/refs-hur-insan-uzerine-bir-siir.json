@@ -1,0 +1,50 @@
+{
+  "record_id": "hur-insan-uzerine-bir-siir",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "epik-siir",
+      "title": "Epik şiir",
+      "score": 0.99,
+      "reason": "Ortak kavram: şiiri"
+    },
+    {
+      "id": "turk-edebiyatinda-siir",
+      "title": "Türk edebiyatında şiir",
+      "score": 0.98,
+      "reason": "Ortak kavram: şiiri"
+    },
+    {
+      "id": "bati-edebiyati",
+      "title": "Batı edebiyatı",
+      "score": 0.88,
+      "reason": "Ortak kavram: yunan"
+    },
+    {
+      "id": "fars-edebiyati",
+      "title": "Fars edebiyatı",
+      "score": 0.82,
+      "reason": "Ortak kavram: antik"
+    },
+    {
+      "id": "musluman",
+      "title": "Müslüman",
+      "score": 0.8,
+      "reason": "Ortak kavram: kişi"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "crotone",
+      "title": "Crotone",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "antik-yunanistan-da-ekonomi",
+      "title": "Antik Yunanistan'da ekonomi",
+      "score": 0.69,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

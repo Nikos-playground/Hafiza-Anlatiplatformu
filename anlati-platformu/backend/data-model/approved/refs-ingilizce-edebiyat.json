@@ -1,0 +1,50 @@
+{
+  "record_id": "ingilizce-edebiyat",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "antik-cag-felsefesi",
+      "title": "Antik Çağ felsefesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: orta"
+    },
+    {
+      "id": "rus-edebiyati",
+      "title": "Rus edebiyatı",
+      "score": 0.99,
+      "reason": "Ortak kavram: yazılmış"
+    },
+    {
+      "id": "londra-ekonomi-okulu",
+      "title": "Londra Ekonomi Okulu",
+      "score": 0.99,
+      "reason": "Ortak kavram: bilinen"
+    },
+    {
+      "id": "turkiye-cumhuriyeti-anayasasi",
+      "title": "Türkiye Cumhuriyeti Anayasası",
+      "score": 0.99,
+      "reason": "Ortak kavram: belirtmektedir"
+    },
+    {
+      "id": "kur-an",
+      "title": "Kur'an",
+      "score": 0.98,
+      "reason": "Ortak kavram: orta"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "dilci-felsefe",
+      "title": "Dilci felsefe",
+      "score": 0.98,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "huari-bumedyen-fen-ve-teknoloji-universitesi",
+      "title": "Huari Bumedyen Fen ve Teknoloji Üniversitesi",
+      "score": 0.92,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

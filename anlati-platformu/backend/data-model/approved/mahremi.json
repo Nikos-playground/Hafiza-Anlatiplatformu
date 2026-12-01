@@ -1,0 +1,57 @@
+{
+  "id": "mahremi",
+  "type": "E5_Event",
+  "title": "Mahremî",
+  "time_span": {
+    "begin": "1536",
+    "end": "1536"
+  },
+  "actors": [],
+  "place": "İstanbul",
+  "discipline": "edebiyat",
+  "core_sentence": "Divan Edebiyatı'nda Türki-i Basit (Yalın Türkçe) Basitname akımının öncüsüdür.",
+  "detail_sentences": [
+    "Divan Edebiyatı'nda Türki-i Basit (Yalın Türkçe) Basitname akımının öncüsüdür.",
+    "İstanbul'un Tatavla (Kurtuluş) semtinde doğmuştur.Bu nedenle bu lakapla bilinir.",
+    "Galata kadısının naipliğini 20 yıla yakın bir süre yapmıştır Kadı Hasan Çelebi 'nin maiyetinde Selanik'e gitti.Bir süre orada kaldı.",
+    "Bir gemi yolculuğu sırasında karısı ve iki çocuğuyla korsanlarca tutsak alındı.",
+    "Ailesini kurtarmak için gerekli fidyeyi bulmak koşuluyla serbest bırakıldı.",
+    "İstanbul'a perişan bir şekilde döndü.",
+    "Tatavlalı Mahremi istenen parayı bulmaya çalışırken İstanbul 'da 1536 yılında öldü.",
+    "Karısı ve çocuklarını korsanlardan arkadaşı Minyatürcü Nigari kurtarmıştır.",
+    "Divan Edebiyatında Arapça ve Farsça sözcüklerin daha çok yer bulmaya başlaması ile şiir dili anlaşılması zor bir hale gelmişti.",
+    "Halk bu şekilde yazılan şiirleri anlamıyordu.",
+    "Divan Edebiyatı yalnızca Osmanlı Sarayının anladığı bir edebiyat olmuştu.",
+    "Halkında bu edebiyatı anlaması için dilde yalınlaşma gerekliydi.",
+    "Tatavlı Mahremi aruz veznini ve divan edebiyatının nazım şekillerini kullanmakla beraber özTürkçe şiirler yazarak Türki-i Basit (Yalın Türkçe) akımının öncüsü olmuştur.",
+    "Türkçe sözcüklerle halk dilindeki atasözlerini deyimleri mecazları kullanmaya çalıştı.",
+    "Diğer Türki-i Basit şairleri Edirneli Nazmi, Adem Dede ve Aydınlı Visali'dir.",
+    "Ancak diğer divan şairleri bu akıma katılmadığı için sonradan bu akımı izleyenler olmamıştır.",
+    "Abdi Abdürrahman Eşref Abdullah Bosnevi Abdullah Vassaf Efendi Adem Dede Edirneli Nazmi Kami Saruca Kemal"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Mahrem%C3%AE?oldid=38059204",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:11:07Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Mahremî](https://tr.wikipedia.org/wiki/Mahrem%C3%AE?oldid=38059204) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Mahremî",
+    "oldid": 38059204,
+    "revision_timestamp": "2026-09-24T21:22:42Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Mahrem%C3%AE?oldid=38059204",
+    "redirected_from": "Mahremî",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Mahremî",
+        "oldid": 38059204,
+        "permalink": "https://tr.wikipedia.org/wiki/Mahrem%C3%AE?oldid=38059204"
+      }
+    ],
+    "record_id": "mahremi"
+  }
+}

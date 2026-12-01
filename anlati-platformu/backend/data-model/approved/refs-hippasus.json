@@ -1,0 +1,50 @@
+{
+  "record_id": "hippasus",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "melissa-filozof",
+      "title": "Melissa (filozof)",
+      "score": 0.99,
+      "reason": "Ortak kavram: başka"
+    },
+    {
+      "id": "filolaos",
+      "title": "Filolaos",
+      "score": 0.99,
+      "reason": "Ortak kavram: olduğunu"
+    },
+    {
+      "id": "descartes-1637",
+      "title": "Descartes: 'Düşünüyorum, öyleyse varım'",
+      "score": 0.99,
+      "reason": "Ortak kavram: ayrıca"
+    },
+    {
+      "id": "filozof",
+      "title": "Filozof",
+      "score": 0.99,
+      "reason": "Ortak kavram: filozof"
+    },
+    {
+      "id": "onatas-filozof",
+      "title": "Onatas (filozof)",
+      "score": 0.99,
+      "reason": "Ortak kavram: hiçbir"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "termodinamik-tarihi",
+      "title": "Termodinamik tarihi",
+      "score": 0.96,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "islam-da-kurban",
+      "title": "İslam'da kurban",
+      "score": 0.82,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

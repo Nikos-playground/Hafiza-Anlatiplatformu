@@ -1,0 +1,50 @@
+{
+  "record_id": "mustafa-kemal-ataturk-2",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "muzaffer-senyurek",
+      "title": "Muzaffer Şenyürek",
+      "score": 0.99,
+      "reason": "Ortak kavram: stanbul"
+    },
+    {
+      "id": "izmir-arkeoloji-muzesi",
+      "title": "İzmir Arkeoloji Müzesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: daki"
+    },
+    {
+      "id": "ren-descartes",
+      "title": "René Descartes",
+      "score": 0.99,
+      "reason": "Ortak kavram: asker"
+    },
+    {
+      "id": "turkiye-siyasi-tarihi",
+      "title": "Türkiye siyasi tarihi",
+      "score": 0.99,
+      "reason": "Ortak kavram: stanbul"
+    },
+    {
+      "id": "mustafa-kemal-ataturk",
+      "title": "Mustafa Kemal Atatürk",
+      "score": 0.99,
+      "reason": "Ortak kavram: tarih"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "felix-hausdorff",
+      "title": "Felix Hausdorff",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kastamonu-arkeoloji-muzesi",
+      "title": "Kastamonu Arkeoloji Müzesi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

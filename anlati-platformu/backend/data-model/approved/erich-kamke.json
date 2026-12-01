@@ -1,0 +1,58 @@
+{
+  "id": "erich-kamke",
+  "type": "E5_Event",
+  "title": "Erich Kamke",
+  "time_span": {
+    "begin": "1890",
+    "end": "1961"
+  },
+  "actors": [],
+  "place": "Dünya",
+  "discipline": "mantik",
+  "core_sentence": "Erich Kamke (18 Ağustos 1890 - 28 Eylül 1961), diferansiyel denklemler teorisinde uzmanlaşmış bir Alman matematikçi idi.",
+  "detail_sentences": [
+    "Erich Kamke (18 Ağustos 1890 - 28 Eylül 1961), diferansiyel denklemler teorisinde uzmanlaşmış bir Alman matematikçi idi.",
+    "Stettin'de okula gittikten sonra Kamke, 1909'dan itibaren Giessen Üniversitesi ve Göttingen Üniversitesi'nde matematik ve fizik okudu.",
+    "1920 ile 1926 yılları arasında öğretmenlik yaparken Kamke, 1922'de Münster Üniversitesi'nde habilitasyon kazandı.",
+    "Evliliği ve Nasyonal Sosyalizme muhalefeti nedeniyle, matematikçi arkadaşı Erich Schönhardt tarafından ihbar edildi ve sonunda 1937'de emekli olmak zorunda kaldı.",
+    "Kamke Marienburg, Batı Prusya, Alman İmparatorluğu (günümüzde Malbork, Polonya)'da doğdu.",
+    "Doktorasını 1919'da Göttingen Üniversitesi'nde Edmund Landau'nun yanında Verallgemeinerungen des Waring-Hilbertschen Satzes teziyle kazandı.",
+    "Dünya Savaşı'nın ardından Tübingen Üniversitesi'ne yeniden profesör olarak atandı ve 1946 sonbaharında Tübingen'de, savaştan sonra Almanya'daki ilk bilimsel kongre olan bir matematik kongresinin düzenlenmesinde etkili oldu.",
+    "1948'de Alman Matematik Derneği'ni yeniden kurdu ve 1952'ye kadar başkanlığını yaptı.",
+    "Differentialgleichungen reeller Funktionen, Akademische Verlagsgesellschaft, Leipzig 1930; ab der 4.",
+    "1919'da Yahudi bir iş adamının kızı olan Dora Heimowitch ile evlendi.",
+    "1926'da Tübingen Üniversitesi'ne profesör olarak atandı.",
+    "1954'te Uluslararası Matematik Birliği'nin başkan yardımcısı oldu.",
+    "Mengenlehre, Sammlung Göschen/Walter de Gruyter, Berlin 1928",
+    "Einführung in die Wahrscheinlichkeitstheorie, S. Hirzel, Leipzig 1932",
+    "Ordnung für eine gesuchte Funktion, Leipzig 1944",
+    "Ayrıca, küme teorisi üzerine yazdığı kitap, küme teorisi alanına standart bir giriş kitabı haline geldi.",
+    "Dünya Savaşı'nda sinyal kuvvetlerinde gönüllü olarak görev yaptı.",
+    "Rottenburg am Neckar'da bir kalp krizi sonucu öldü.",
+    "Eine Einführung in die neuere Theorie der reellen Funktionen, B."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Erich_Kamke?oldid=35501197",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Erich Kamke](https://tr.wikipedia.org/wiki/Erich_Kamke?oldid=35501197) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Erich Kamke",
+    "oldid": 35501197,
+    "revision_timestamp": "2025-06-18T15:14:21Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Erich_Kamke?oldid=35501197",
+    "redirected_from": "Erich Kamke",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Erich Kamke",
+        "oldid": 35501197,
+        "permalink": "https://tr.wikipedia.org/wiki/Erich_Kamke?oldid=35501197"
+      }
+    ]
+  }
+}

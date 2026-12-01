@@ -1,0 +1,57 @@
+{
+  "id": "yuksek-kultur",
+  "type": "E5_Event",
+  "title": "Yüksek kültür",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "Çin",
+  "discipline": "sosyoloji",
+  "core_sentence": "Üst kültür veya Yüksek kültür; Bir toplumda geçerli olan genel kültür özellikleridir.",
+  "detail_sentences": [
+    "Üst kültür veya Yüksek kültür; Bir toplumda geçerli olan genel kültür özellikleridir.",
+    "Toplumun her kesiminde bilinir ve benimsenir.Öneğin; Genel Türk kültürü, genel Çin kültürü, genel İtalyan kültürü gibi...",
+    "Yüksek kültürde yüksek kavramıyla bir sınıfın ayırt edici özelliği ve bu ayırt ediciliğin korunması kastedilmektedir.",
+    "Yüksek kültür seçkinler sınıfının kültürüdür: Geçmişin yüksek kültür ürünlerini (klasikleri) içerir; Keşfedici, yaratıcı ve devrimci bir kültür olarak tanımlanmaktadır.",
+    "Yüksek kültürün üretimi yüksek kültüre dahil olanlar ve onlar için çalışanlar tarafından yüksek kültür için üretilir.",
+    "Yüksek kültürü belirleyen pratikler o kültürü oluşturan insanların günlük yaşam şekilleridir.",
+    "Bu yaşam şekliyle belli pratikler içeri alınırken diğerleri dışarıda bırakılır.",
+    "Böylece yüksek olmayan da (Alçak kültür) belirlenmiş olur.",
+    "Kral, feodal lord, padişah, beylerbeyi vb etrafında toplananların yaşamları ve yaşamlarını ifade biçimleriyle dışarıda bırakılanların (halkın, köylünün, avamın) yaşamlarını ifadeleri arasındaki fark bir egemenliğin ve mücadelenin sonucunu simgeler.",
+    "Yüksek kültür aynı zamanda Tiyatro, bale, klasik müzik, güzel sanatlar, şiir vb. alanlardaki sanat eserlerini de kapsamaktadır.",
+    "Yüksek sanat eserleri; geniş kitleler tarafından değil sanatla ilgilenen kişilerce algılanan ve yorumlanabilen, müze ve galerilerde sergilenen eserlerdir.",
+    "Yüksek sanatta \"Sanat sanat içindir\" anlayışı benimsenmektedir.",
+    "Yüksek sanatta popüler kitle kültürü benimsenmez.",
+    "Popüler sanatta eserlerinin aksine yüksek sanat eserlerinin anlaşılması daha zordur.",
+    "Yüksek sanat eserlerinin anlaşılabilmesi ve yorumlanabilmesi için kültürel ve sanatsal birikim gerekmektedir.",
+    "Yüksek sanat eserleri, herkes tarafından aynı şekilde yorumlanmaz.",
+    "Gözlemcinin bilgi birikime göre farklı anlamlar ortaya çıkabilir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Y%C3%BCksek_k%C3%BClt%C3%BCr?oldid=36450590",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:48:47Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Yüksek kültür](https://tr.wikipedia.org/wiki/Y%C3%BCksek_k%C3%BClt%C3%BCr?oldid=36450590) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Yüksek kültür",
+    "oldid": 36450590,
+    "revision_timestamp": "2025-11-27T19:21:23Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Y%C3%BCksek_k%C3%BClt%C3%BCr?oldid=36450590",
+    "redirected_from": "Yüksek kültür",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Yüksek kültür",
+        "oldid": 36450590,
+        "permalink": "https://tr.wikipedia.org/wiki/Y%C3%BCksek_k%C3%BClt%C3%BCr?oldid=36450590"
+      }
+    ],
+    "record_id": "yuksek-kultur"
+  }
+}

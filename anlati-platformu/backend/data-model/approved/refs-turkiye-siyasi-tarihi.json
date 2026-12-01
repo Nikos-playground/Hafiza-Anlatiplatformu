@@ -1,0 +1,50 @@
+{
+  "record_id": "turkiye-siyasi-tarihi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "turkiye-buyuk-millet-meclisi",
+      "title": "Türkiye Büyük Millet Meclisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: kez"
+    },
+    {
+      "id": "turkiye-de-tek-partili-donem",
+      "title": "Türkiye'de tek partili dönem",
+      "score": 0.99,
+      "reason": "Ortak kavram: yılları"
+    },
+    {
+      "id": "turkiye-cumhurbaskani",
+      "title": "Türkiye cumhurbaşkanı",
+      "score": 0.99,
+      "reason": "Ortak kavram: mustafa"
+    },
+    {
+      "id": "turk-tarih-kurumu",
+      "title": "Türk Tarih Kurumu",
+      "score": 0.99,
+      "reason": "Ortak kavram: kısaca"
+    },
+    {
+      "id": "cumhuriyet-1923",
+      "title": "Türkiye Cumhuriyeti'nin ilanı",
+      "score": 0.99,
+      "reason": "Ortak kavram: mustafa"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "fedakaran-i-millet-cemiyeti",
+      "title": "Fedakâran-ı Millet Cemiyeti",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kastamonu-arkeoloji-muzesi",
+      "title": "Kastamonu Arkeoloji Müzesi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

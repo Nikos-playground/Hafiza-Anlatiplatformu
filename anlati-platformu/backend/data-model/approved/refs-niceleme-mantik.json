@@ -1,0 +1,50 @@
+{
+  "record_id": "niceleme-mantik",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "aristoteles",
+      "title": "Aristoteles",
+      "score": 0.99,
+      "reason": "Ortak kavram: mantık"
+    },
+    {
+      "id": "mantik-felsefesi",
+      "title": "Mantık felsefesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: sembolik"
+    },
+    {
+      "id": "mantik-kapisi",
+      "title": "Mantık kapısı",
+      "score": 0.99,
+      "reason": "Ortak kavram: temel"
+    },
+    {
+      "id": "tumleme-mantik",
+      "title": "Tümleme (mantık)",
+      "score": 0.99,
+      "reason": "Ortak kavram: mantık"
+    },
+    {
+      "id": "heterodoks-ekonomi",
+      "title": "Heterodoks ekonomi",
+      "score": 0.99,
+      "reason": "Ortak kavram: temel"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "gorsel-siir",
+      "title": "Görsel şiir",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "astronomi",
+      "title": "Astronomi",
+      "score": 0.83,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

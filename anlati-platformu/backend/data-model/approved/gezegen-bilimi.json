@@ -1,0 +1,63 @@
+{
+  "id": "gezegen-bilimi",
+  "type": "E5_Event",
+  "title": "Gezegen bilimi",
+  "time_span": {
+    "begin": "1965",
+    "end": "2008"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "bilim",
+  "core_sentence": "Gezegen bilimi, gezegenlerin (Dünya dahil), gök cisimlerinin (uydular, asteroitler, kuyruklu yıldızlar gibi) ve gezegen sistemlerinin (özellikle Güneş Sistemi'ndekiler) ve bunların oluşum süreçlerinin bilimsel olarak incelenmesidir.",
+  "detail_sentences": [
+    "Gezegen bilimi, gezegenlerin (Dünya dahil), gök cisimlerinin (uydular, asteroitler, kuyruklu yıldızlar gibi) ve gezegen sistemlerinin (özellikle Güneş Sistemi'ndekiler) ve bunların oluşum süreçlerinin bilimsel olarak incelenmesidir.",
+    "Mikrometeoroidlerden gaz devlerine kadar değişen büyüklükteki nesneleri inceler ve bunların bileşimlerini, dinamiklerini, oluşumlarını, karşılıklı ilişkilerini ve tarihlerini belirlemeyi amaçlar.",
+    "Başlangıçta astronomi ve yer bilimlerinden doğan ve günümüzde gezegen jeolojisi, kozmokimya, atmosfer bilimi, fizik, oşinografi, hidroloji, teorik gezegen bilimi, buzulbilim ve ötegezegen bilimi gibi birçok disiplini içeren güçlü bir disiplinler arası alandır.",
+    "Müttefik disiplinler arasında Güneş'in Güneş Sistemi cisimleri üzerindeki etkileriyle ilgilenen uzay fiziği ve astrobiyoloji yer alır.",
+    "Gezegen sistemlerinin oluşumu, Gezegen sistemlerinin evrişimi, Güneş Sistemi'ndeki gezegensel cisimlerin oluşumu, evrişim târihi ve özellikleridir.",
+    "Güneşdışı gezegenlerin keşfiyle araştırma konusu büyük ölçüde genişledi.",
+    "O zamandan bu yana nötron yıldızları etrâfında dönen gezegenler gibi egzotik güneşdışı cisimleri de kapsamaktadır.",
+    "Planetolojinin metotları Dünya'dan veya uzaydan yapılan ölçümlerdir.",
+    "Bilhassa astronominin ışık, kızılötesi ve radarla resimleyen teknikleri kullanılır, araştırılacak cisimlere uzay araçları gönderilir ve bunlardan geri gelen örnekler (şimdiye kadar sâdece Ay, Güneş rüzgârı ve bir kuyruklu yıldızdan böyle örnekler vardır), meteoritler v.sö.",
+    "Ayrıca teorik bazda modellere göre hesaplamalar yapılır ve fikir yürütülür.",
+    "Planetolojide analojiyle yeni bir sonuca varmak önemlidir.",
+    "Bu sonuçlar için kaynak bilimler glasyoloji, hidroloji, jeofizik, jeoloji, meteoroloji, mineraloji, sismoloji, vulkanoloji gibi bilim dallarıdır.",
+    "Planetoloji, geleneksel Dünya bilimleriyle akraba olmasına ve ondan oluşmasına rağmen astronomiyle yakın bağlantıları vardır.",
+    "Mesela gezegenlerin nasıl oluştuğu yörünge parametreleriyle ilgilidir.",
+    "Planetoloji, ayrıca egzobiolojiyle de ilgilenir.",
+    "Planetolojik uzay uçuşları, Mars'a gönderilen Viking ve yakın zamandaki Satürn ve Titan'a gönderilen Cassini-Huygens gibi araçlar, deneyler yaparak güneşdışı biyolojide var olan soruları cevaplandırmaya çalışırlar.",
+    "Frank Herbert'in 1965 tarihli Bilimkurgu Romanı Dune'da, ana ikincil karakter Liet-Kynes, babası Pardot Kynes'ten miras kalan bir pozisyon olan kurgusal gezegen Arrakis için “İmparatorluk Gezegenbilimcisi” olarak hizmet vermektedir.",
+    "Bu rolde, bir gezegenbilimci, ekolog, jeolog, meteorolog ve biyolog becerilerinin yanı sıra insan sosyolojisinin temel anlayışlarına sahip olarak tanımlanmaktadır.",
+    "Gezegenbilimciler bu uzmanlıklarını tüm gezegenlerin incelenmesine uygularlar.",
+    "Dune serisinde gezegenbilimciler gezegensel kaynakları anlamak ve dünyalaştırma veya diğer gezegen ölçeğindeki mühendislik projelerini planlamak için istihdam edilirler.",
+    "Dune'daki bu kurgusal konum, gezegen bilimini çevreleyen söylem üzerinde etkili olmuş ve bir yazar tarafından ilgili disiplinler içinde bir “mihenk taşı” olarak anılmıştır.",
+    "Seitzinger tarafından Nature dergisinde yayınlanan bir yayın, Dune'daki kurgusal rol hakkında kısa bir girişle başlar ve Dünya'daki insan faaliyetlerini yönetmeye yardımcı olmak için Liet-Kyenes'e benzer becerilere sahip bireyleri atamayı düşünmemiz gerektiğini önerir.",
+    "Institut für Planetologie Münster Thorsten Dambeck: Europas Planetenforschung etabliert sich, Bericht von der EPSC-Konferenz in Münster, NZZ vom 29.10.2008"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Gezegen_bilimi?oldid=37423330",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:16:19Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Gezegen bilimi](https://tr.wikipedia.org/wiki/Gezegen_bilimi?oldid=37423330) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Gezegen bilimi",
+    "oldid": 37423330,
+    "revision_timestamp": "2026-07-02T23:48:36Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Gezegen_bilimi?oldid=37423330",
+    "redirected_from": "Gezegen bilimi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Gezegen bilimi",
+        "oldid": 37423330,
+        "permalink": "https://tr.wikipedia.org/wiki/Gezegen_bilimi?oldid=37423330"
+      }
+    ],
+    "record_id": "gezegen-bilimi"
+  }
+}

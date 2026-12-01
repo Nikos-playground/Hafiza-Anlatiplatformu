@@ -1,0 +1,58 @@
+{
+  "id": "natty-bumppo",
+  "type": "E5_Event",
+  "title": "Natty Bumppo",
+  "time_span": {
+    "begin": "1740",
+    "end": "1826"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "edebiyat",
+  "core_sentence": "Nathaniel \"Natty\" Bumppo, James Fenimore Cooper'ın yarattığı kurgusal kahraman.",
+  "detail_sentences": [
+    "Nathaniel \"Natty\" Bumppo, James Fenimore Cooper'ın yarattığı kurgusal kahraman.",
+    "Yazarın beş romanının kahramanı olmakla birlikte, en çok The Last of the Mohicans (Son Mohikan) adlı romanla tanınmıştır.",
+    "Romanlarda şu isimlerle de anılmaktadır: Hawkeye (Şahingöz), La Lounge Carabine (Uzun Tüfek), Deerslayer (Geyik avcısı) ve Leatherstocking (Meşin Çorap).",
+    "Anne ve babası Amerika'nın Avrupa kökenli ilk yerleşimcilerinden olmakla birlikte Amerikan yerlileri (Deleware yerlileri) tarafından büyütülmüş fakat Hristiyan eğitimi almıştır.",
+    "Mohikanların son şefi Chingachook'un evlatlık kardeşidir.",
+    "Chingachook ve oğlu Uncas, ona maceralarında eşlik eder.",
+    "Korkusuz ve becerikli bir savaşçı olarak yetişmiş olan Natty Bumppo, menzili çok geniş uzun namlulu tüfeğiyle imkânsız isabetler kaydedebilmesi sayesinde Şahin Göz lakabını almıştır.",
+    "İlk kez 1823'te yayınlanan The Pioneers (Öncüler) romanında ortaya çıktı.",
+    "Onu dünya çapında şöhrete kavuşturan, The Last of the Mohicans (Son Mohikan) romanı ise, 1826'da yayınlandı.",
+    "Bu kitap, Amerika'nın ilk çoksatar kitaplarındandır.",
+    "Aynı karakterin farklı zaman dilimlerindeki yaşamını anlatan beş kitap, Leatherstockings (Meşin Çorap) Hikâyeleri olarak bilinir.",
+    "Bu eserlerde karakterin 1740 ile 1806 arasındaki yaşamı, kronolojik olmayan bir sırayla anlatılmıştır.",
+    "Örneğin, Bumppo'nun gençliği, serinin son kitabı olan The Deer Slayer (Geyik kesen) adlı kitapta anlatılmıştır.",
+    "Karakterin yaşamına göre kronolojik sıraya dizilmiş haliyle serinin kitapları şunlardır: The Deerslayer (Geyik kesen): Karakterin hayatının 1740 ile 1755 arasında geçen yaşam öyküsünü anlatır.",
+    "The Last of the Mohicans (Son Mohikan): Karakterin 1757'deki yaşamını anlatır.",
+    "The Pathfinder (İzci): Karakterin hayatının 1758 ile 1759 arasında geçen yaşam öyküsünü anlatır.",
+    "The Pioneers (Öncüler): Karakterin 1793'teki yaşamını anlatır.",
+    "The Prairie (Çayır): Karakterin 1804'teki yaşamını anlatır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Natty_Bumppo?oldid=34512964",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:57:36Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Natty Bumppo](https://tr.wikipedia.org/wiki/Natty_Bumppo?oldid=34512964) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Natty Bumppo",
+    "oldid": 34512964,
+    "revision_timestamp": "2024-12-19T16:02:06Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Natty_Bumppo?oldid=34512964",
+    "redirected_from": "Natty Bumppo",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Natty Bumppo",
+        "oldid": 34512964,
+        "permalink": "https://tr.wikipedia.org/wiki/Natty_Bumppo?oldid=34512964"
+      }
+    ],
+    "record_id": "natty-bumppo"
+  }
+}

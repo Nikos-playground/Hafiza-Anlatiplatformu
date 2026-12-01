@@ -1,0 +1,64 @@
+{
+  "id": "2020-ler",
+  "type": "E5_Event",
+  "title": "2020'ler",
+  "time_span": {
+    "begin": "2020",
+    "end": "2023"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "tarih",
+  "core_sentence": "2020'ler, 1 Ocak 2020'den 31 Aralık 2029'a kadar olan 10 yıllık zaman dilimini kapsamaktadır.",
+  "detail_sentences": [
+    "2020'ler, 1 Ocak 2020'den 31 Aralık 2029'a kadar olan 10 yıllık zaman dilimini kapsamaktadır.",
+    "30 Mayıs 2020'de SpaceX, iki NASA astronotunu mürettebatlı bir yörünge göreviyle Uluslararası Uzay İstasyonu'na (ISS) gönderen ilk özel şirket olarak tarihe geçti.",
+    "Aynı yılın Temmuz ayında NASA, Perseverance keşif aracını ve Ingenuity helikopter drone'unu içeren Mars 2020 görevini başlatarak uzay keşif yolculuğuna devam etti.",
+    "19 Nisan 2021'de Ingenuity drone, Dünya dışında bir gezegende bir hava aracı tarafından gerçekleştirilen ilk motorlu, kontrollü uçuşu gerçekleştirerek çığır açan bir başarıya imza attı.",
+    "Bilim dünyası için önemli bir keşifte bulunan Kraliyet Astronomi Topluluğu, 14 Eylül 2020'de Venüs atmosferinde fosfin gazının tespit edildiğini duyurdu.",
+    "Fosfinin mikrobiyal yaşamın güçlü bir belirleyicisi olduğu bilindiğinden, bu keşif komşu gezegende yaşam belirtileri bulma olasılığını artırıyor.",
+    "Çin, Nie Haisheng, Liu Boming ve Tang Hongbo adlı astronotları Tiangong Uzay İstasyonu'nu monte etmek ve yerleştirmek üzere gönderdi.",
+    "11 Temmuz 2021'de Virgin Galactic, bağımsız olarak uzaya ödeme yapan bir sivili fırlatan ilk uzay uçuşu şirketi olarak tarihe geçti.",
+    "Şirketin kurucusu Sir Richard Branson, Dünya atmosferinin üzerinde ağırlıksızlığı deneyimleyen mürettebat arasındaydı.",
+    "Aynı ay içinde Blue Origin, sivil yolcularla birlikte tam otomatik bir uzay aracını uzaya fırlatan ilk şirket oldu.",
+    "Mürettebat arasında şirketin kurucusu Jeff Bezos ve uzaya giden en genç ve en yaşlı insanlar olan iki kişi daha vardı..",
+    "25 Aralık 2021'de James Webb Uzay Teleskobu bir Ariane 5 fırlatma aracı kullanılarak Fransız Guyanası'ndan fırlatıldı.",
+    "2022 yılında, Çift Asteroit Yönlendirme Testi (DART), NASA tarafından Dünya'ya yakın nesnelere karşı gezegen savunmasını test etmek için gerçekleştirilen bir testte, asteroit Dimorphos ile başarılı bir şekilde temas kurdu.",
+    "NASA ayrıca birkaç aylık gecikmelerin ardından ayın yörüngesinde mürettebatsız bir görev olan Artemis 1 görevini başarıyla başlattı.",
+    "DeepMind, 2020'de CASP14'te 50 yıllık büyük bir meydan okuma olan protein katlama problemini yüzde 90 doğrulukla çözdü.",
+    "DALL-E (1 ve 2) ve Stable Diffusion gibi metinden görüntüye yapay zeka sanat sistemleri, metin komutlarından son derece ayrıntılı ve gerçekçi görüntüler oluşturabilecek şekilde duyuruldu.",
+    "2020'ye gelindiğinde 3D baskı, birçok insanın 3D yazıcı sahibi olmasına olanak tanıyan makul kaliteye ve uygun fiyata ulaştı.",
+    "Tüketici elektroniğinde 8K çözünürlük ve 4K çözünürlük yaygınlaştı.",
+    "Adobe Flash Player desteği 31 Aralık 2020'de sona erdi.",
+    "Windows 11, Windows 10'un ardından 5 Ekim 2021'de piyasaya sürüldü.",
+    "Internet Explorer desteği 15 Haziran 2022'de sona erdi.",
+    "Windows 8.1 desteği 10 Ocak 2023'te sona erdi.",
+    "BBC'nin haberine göre \"ilk kez omuriliği tamamen kesilmiş bir kişi, ameliyatla omurgasına takılan elektrikli bir implant sayesinde özgürce yürüyebildi\".",
+    "Elektrikli araç satışları önemli ölçüde artmıştır ve bunun on yıl boyunca devam etmesi beklenmektedir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/2020%27ler?oldid=35774599",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:17:01Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - 2020'ler](https://tr.wikipedia.org/wiki/2020%27ler?oldid=35774599) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "2020'ler",
+    "oldid": 35774599,
+    "revision_timestamp": "2025-08-07T10:59:38Z",
+    "permalink": "https://tr.wikipedia.org/wiki/2020%27ler?oldid=35774599",
+    "redirected_from": "2020'ler",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "2020'ler",
+        "oldid": 35774599,
+        "permalink": "https://tr.wikipedia.org/wiki/2020%27ler?oldid=35774599"
+      }
+    ],
+    "record_id": "2020-ler"
+  }
+}

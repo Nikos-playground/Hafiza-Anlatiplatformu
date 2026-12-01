@@ -1,0 +1,49 @@
+{
+  "id": "dunhuang",
+  "type": "E5_Event",
+  "title": "Dunhuang",
+  "time_span": {
+    "begin": "2010",
+    "end": "2010"
+  },
+  "actors": [],
+  "place": "Çin",
+  "discipline": "sosyoloji",
+  "core_sentence": "Dunhuang, MÖ 117'de İmparator Han Wudi tarafından il yapılmıştır. Han ve Tang hanedanlıkları döneminde Çin ile dış dünya arasında iletişimin önemli bir kapısı olmuştur.",
+  "detail_sentences": [
+    "Dunhuang, MÖ 117'de İmparator Han Wudi tarafından il yapılmıştır. Han ve Tang hanedanlıkları döneminde Çin ile dış dünya arasında iletişimin önemli bir kapısı olmuştur.",
+    "Yüzyıllar boyunca Budist batıdan topladıkları heykelleri Dunhuang'da biriktirmiş, yolları buradan geçen gezginler Mogao mağaralarına duvar resimleri yapmıştır.",
+    "Bu mağaralarda bulunan yazmalar ve sanat eserleri Uluslararası Dunhuang Projesi kapsamında dijital ortama aktarılmıştır.",
+    "Dunhuang'a Dunhuang Demiryolu İstasyonu, Dunhuang Havalimanı ile G215 kara yolu hizmet vermektedir.",
+    "Dunhuang Çin'in Kansu eyaletinde bulunan bir şehirdir.",
+    "Günümüzde Dunhuang şehir merkezi önemli bir turist odağı ve ticaret merkezidir.",
+    "Dunhuang Collection at the British Museum",
+    "Şehrin nüfusu 2010 yılı itibarı ile 186,027'dir.",
+    "Tarihte Kuzey ve Güney İpek yollarının kesiştiği noktanın yakınlarında, önemli bir askeri merkezdi.",
+    "Şehir, tarihi önemi olan bir vahada kurulmuştur."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Dunhuang?oldid=36894106",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Dunhuang](https://tr.wikipedia.org/wiki/Dunhuang?oldid=36894106) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Dunhuang",
+    "oldid": 36894106,
+    "revision_timestamp": "2026-03-11T21:04:19Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Dunhuang?oldid=36894106",
+    "redirected_from": "Dunhuang",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Dunhuang",
+        "oldid": 36894106,
+        "permalink": "https://tr.wikipedia.org/wiki/Dunhuang?oldid=36894106"
+      }
+    ]
+  }
+}

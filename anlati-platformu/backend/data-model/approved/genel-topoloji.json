@@ -1,0 +1,57 @@
+{
+  "id": "genel-topoloji",
+  "type": "E5_Event",
+  "title": "Genel topoloji",
+  "time_span": {
+    "begin": "1955",
+    "end": "1955"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "mantik",
+  "core_sentence": "Matematikte, genel topoloji (veya nokta-küme topolojisi), topolojide kullanılan temel kümeler teorisi tanımları ve yapılarıyla ilgilenen topoloji dalıdır.",
+  "detail_sentences": [
+    "Matematikte, genel topoloji (veya nokta-küme topolojisi), topolojide kullanılan temel kümeler teorisi tanımları ve yapılarıyla ilgilenen topoloji dalıdır.",
+    "Diferansiyel topoloji, geometrik topoloji ve cebirsel topoloji dahil diğer birçok topoloji dalının temelini oluşturur.",
+    "Nokta küme topolojisindeki temel kavramlar süreklilik, kompaktlık ve bağlantılılıktır: Sürekli işlevler, sezgisel olarak yakındaki noktaları yakındaki noktalara götürür.",
+    "Kompakt kümeler, keyfi olarak küçük boyutlu sonlu sayıda küme tarafından kapsanabilen kümelerdir.",
+    "Bağlantılı kümeler birbirinden uzak iki parçaya bölünemeyen kümelerdir.",
+    "Topolojisi olan bir kümeye topolojik uzay denir.",
+    "Metrik uzaylar, kümedeki nokta çiftleri üzerinde metrik olarak da adlandırılan gerçek, negatif olmayan bir mesafenin tanımlanabildiği bir topolojik uzay sınıfıdır.",
+    "Bir metriğe sahip olmak, birçok ispatı basitleştirir.",
+    "En yaygın topolojik uzayların çoğu metrik uzaylardır.",
+    "Genel topolojiyle ilgili bazı standart kitaplar: Bourbaki, Topologie Générale ( Genel Topoloji ), .",
+    "Kelley (1955) Genel Topoloji, İnternet Arşivinden bağlantı, orijinal olarak David Van Nostrand Company tarafından yayınlandı.",
+    "Stephen Willard, Genel Topoloji , .",
+    "Simmons, Topolojiye ve Modern Analize Giriş , .",
+    "Shick, Topoloji: Nokta Kümesi ve Geometrik , .",
+    "Ryszard Engelking, Genel Topoloji , .",
+    "Viro, OA Ivanov, VM Kharlamov ve N.Yu.",
+    "Netsvetaev, Temel Topoloji: Problemlerde Ders Kitabı , ."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Genel_topoloji?oldid=35093632",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T21:06:45Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Genel topoloji](https://tr.wikipedia.org/wiki/Genel_topoloji?oldid=35093632) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Genel topoloji",
+    "oldid": 35093632,
+    "revision_timestamp": "2025-03-09T16:40:47Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Genel_topoloji?oldid=35093632",
+    "redirected_from": "Genel topoloji",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Genel topoloji",
+        "oldid": 35093632,
+        "permalink": "https://tr.wikipedia.org/wiki/Genel_topoloji?oldid=35093632"
+      }
+    ],
+    "record_id": "genel-topoloji"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "record_id": "wall-street",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "tiraj",
+      "title": "Tiraj",
+      "score": 0.99,
+      "reason": "Ortak kavram: the"
+    },
+    {
+      "id": "makroekonomi",
+      "title": "Makroekonomi",
+      "score": 0.99,
+      "reason": "Ortak kavram: ekonomik"
+    },
+    {
+      "id": "mandira-filozofu",
+      "title": "Mandıra Filozofu",
+      "score": 0.98,
+      "reason": "Ortak kavram: şehir"
+    },
+    {
+      "id": "arap-dunyasi",
+      "title": "Arap dünyası",
+      "score": 0.93,
+      "reason": "Ortak kavram: batıda"
+    },
+    {
+      "id": "kuzgun-siir",
+      "title": "Kuzgun (şiir)",
+      "score": 0.85,
+      "reason": "Ortak kavram: the"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "kudus-arkeoloji-parki",
+      "title": "Kudüs Arkeoloji Parkı",
+      "score": 0.79,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "hristiyan-bilim",
+      "title": "Hristiyan Bilim",
+      "score": 0.76,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

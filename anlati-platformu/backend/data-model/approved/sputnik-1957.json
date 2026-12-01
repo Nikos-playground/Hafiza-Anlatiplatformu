@@ -1,0 +1,83 @@
+{
+  "id": "sputnik-1957",
+  "type": "E5_Event",
+  "title": "Sputnik: uzay çağının başlangıcı",
+  "time_span": {
+    "begin": "1957",
+    "end": "1957"
+  },
+  "actors": [
+    "SSCB"
+  ],
+  "place": "SSCB",
+  "discipline": "mantik",
+  "core_sentence": "Sputnik, insanlığın uzaya ilk adımıdır.",
+  "detail_sentences": [
+    "Sputnik 1 (Rusça: Спутник-1), Dünya'nın ilk yapay uydusudur. Sputnik serisinden ilk uzay aracıdır. SSCB tarafından 4 Ekim 1957'de yörüngeye oturtuldu.",
+    "Sputnik 1'in uzaya gönderilmesi Soğuk Savaş yıllarında gerçekleşti ve süper güçler arasında yeni bir rekabet olan Uzay Yarışı'nı başlattı.",
+    "Uydunun ağırlığı 80 kg olup, çapı 58 cm, yörünge yüksekliği 250 km idi. Küre şeklinde bir gövdesi ve bundan ayrılan 2,4 ila 2,9 m uzunluğunda dört uzun anteni vardı.",
+    "20 ve 40 MHz gücünde iki radyo vericisi bulunmaktaydı.",
+    "Bu radyo sinyalleri iyonosferdeki elektron yoğunluğunu ölçmede kullanıldı.",
+    "Ayrıca, uydunun iç basıncı ve sıcaklığı da sinyallerle iletiliyordu.",
+    "Böylece uydu çeperinin bir göktaşı tarafından delinip delinmediği takip edilebiliyordu.",
+    "Ancak yörünge sırasında uydu çeperinin hiç delinmediği tespit edildi.",
+    "Bu durum, gelecekteki uzay uçuşları için Dünya yörüngesinin güvenli olduğunu gösteriyordu.",
+    "Sputnik 1, uzaya SSCB'deki (bugün Kazakistan sınırları içinde kalan) Baykonur Uzay Üssü'nden fırlatıldı.",
+    "Sputnik kelimesi Rusçada \"yol arkadaşı\" ve astronomi ile ilgili metinlerde \"uydu\" anlamına gelmektedir.",
+    "Sputnik'in fırlatılışının gerçek nedeni propagandadır, görünüşteki nedense Uluslararası Jeofizik Yılı (1957-1958) çalışmalarına katkı sağlamaktır.",
+    "Sovyetler'in Dünya yörüngesine uydu yerleştirebilecek teknolojiyi geliştirdiği anlaşıldığında, SSCB Bilimler Akademisi'nden Mstislav Keldiş, uzayda çeşitli deneyler yapabilecek bir buçuk tonluk konik bir uydu planladı.",
+    "Ancak bu sırada Sovyet istihbaratı, ABD'nin uzaya, tek amacı yörüngeye oturup oturmayacağının görülmesi olan \"basit bir uydu\" göndermek istediğini haber aldı.",
+    "\"Basit uydu\" fikrini kapan Sovyetler, geride kalmamak için hızla Sputnik 1'i geliştirdiler.",
+    "Sputnik 1, pilleri bitinceye kadar üç hafta boyunca sinyal gönderdi.",
+    "Yörüngesi gitgide alçalan Sputnik 1, fırlatmadan 92 gün sonra, 4 Ocak 1958'de atmosfere girerek yandı.",
+    "Sputnik 1, yörüngede 1.400 tur atmış, 70 milyon km yol kat etmiştir.",
+    "Sputnik 1'i yörüngeye oturtan roket de yörüngeye girmiş olup, Dünya'dan 1. kadirde görülebilmekteydi.",
+    "Sputnik 1'e karşılık ABD hemen uzaya bir uydu göndermeyi denedi.",
+    "Ancak yaptığı ilk denemeler başarısızlıkla sonuçlandı. ABD uzaya ancak 1958'de bir uydu gönderebildi. ABD'nin başarısızlığı, bu ülkede eğitim müfredatının ve sisteminin gözden geçirilmesine, roket bilimine ve fen bilimlerine ilgi uyanmasına ve uzay projelerine ayrılan mali kaynağın artmasına neden oldu.",
+    "Sputnik 1'in çeşitli kopyaları ve maketleri Rusya'da ve diğer ülkelerdeki müzelerde sergilenmektedir. SSCB'nin yedekleme ve test amacıyla dört ila yirmi kadar Sputnik 1 kopyası yaptığı iddia edilmektedir.",
+    "Aynı zamanda bir uzay ajansının yönetimini ele almamıza fırsat veren Kerbal Space Program isimli oyunda Sputnik'e eşdeğer olan uzay aracında \"Stayputnik\" ismi kullanılmıştır.",
+    "Sovyetler Birliği, resmî adıyla Sovyet Sosyalist Cumhuriyetler Birliği, kısa adlarıyla SSCB veya Sovyetler, 1922'den 1991'deki dağılışına kadar Avrasya'nın büyük bir bölümünü kapsayan kıtalararası bir ülkeydi.",
+    "Var olduğu süre boyunca on bir zaman dilimine yayılan ve sınırlarını on dört ülkeyle paylaşan bir ülke, ayrıca yüzölçümü bakımından en büyük ülke ve en kalabalık üçüncü ülkeydi.",
+    "Avrupa'nın doğu kesimiyle, Asya'nın kuzey kesimi boyunca yayılan SSCB, II.",
+    "Nüfus bakımından da 293.047.571 (Haziran 1991) kişiyle, dünyada 3.",
+    "1917 Ekim Devrimi ile iktidara gelen Vladimir Lenin önderliğindeki Bolşevikler tarafından 1922 yılında kurulan SSCB, Soğuk Savaş sürecinde Amerika Birleşik Devletleri'nin karşısında önemli bir güç konumunda idi.",
+    "1980'li yıllarda dünya genelinde sanayi üretim hacminin %16,5'lik kısmını yaparak 2.",
+    "1985 yılında iktidara gelen Mihail Gorbaçov'un başlattığı Glasnost ve Perestroyka denilen ve 6 yıl süren reformların ardından 1991'in sonunda Sovyet Sosyalist Cumhuriyetler Birliği resmen dağıldı.",
+    "Böylece Dünya yörüngesine daha pahalı uyduların gönderilmesi imkânı da sınanmış olacaktı.",
+    "Uydu ve roketin tasarımı Sovyet roket bilimci Sergey Korolyov tarafından yapıldı.",
+    "Aylar sonra Vanguard uydusu yörüngeye girdiğinde, Nikita Kruşçev, onunla \"greyfurt\" diye alay edecekti.",
+    "Ayrıca, uydu, Ekim Devrimi'nin yıl dönümü kutlamalarına yetişecekti.",
+    "Aslında, bu uydu, ABD'nin \"basit uydusu\" Vanguard'dan çok daha ağırdı.",
+    "Uydu, yörüngede kaldığı sürece 6. kadirden bir cisim parlaklığında gözlenebiliyordu.",
+    "Bundan sonra uydunun yörüngesi görsel olarak izlenmeye devam edildi."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Sputnik_1?oldid=38379589",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-23T14:43:46Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Sputnik 1](https://tr.wikipedia.org/wiki/Sputnik_1?oldid=38379589) ve [Vikipedi - Sovyetler Birliği](https://tr.wikipedia.org/wiki/Sovyetler_Birli%C4%9Fi?oldid=38686802) sayfalarından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Sputnik 1",
+    "oldid": 38379589,
+    "revision_timestamp": "2026-11-23T14:43:46Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Sputnik_1?oldid=38379589",
+    "redirected_from": "Sputnik 1",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Sputnik 1",
+        "oldid": 38379589,
+        "permalink": "https://tr.wikipedia.org/wiki/Sputnik_1?oldid=38379589"
+      },
+      {
+        "article": "Sovyetler Birliği",
+        "oldid": 38686802,
+        "permalink": "https://tr.wikipedia.org/wiki/Sovyetler_Birli%C4%9Fi?oldid=38686802"
+      }
+    ]
+  }
+}

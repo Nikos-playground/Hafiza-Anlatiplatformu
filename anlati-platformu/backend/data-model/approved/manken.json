@@ -1,0 +1,57 @@
+{
+  "id": "manken",
+  "type": "E5_Event",
+  "title": "Manken",
+  "time_span": {
+    "begin": "2000",
+    "end": "2000"
+  },
+  "actors": [],
+  "place": "Çin",
+  "discipline": "mantik",
+  "core_sentence": "1853'te, modacı olan kocası Charles Frederick Worth'e yardım etmek için ilk profesyonel manken olmuştur.",
+  "detail_sentences": [
+    "1853'te, modacı olan kocası Charles Frederick Worth'e yardım etmek için ilk profesyonel manken olmuştur.",
+    "Manken ya da model, sanat, moda veya reklam için poz veren kişidir.",
+    "Yüksek kazançlı bir meslek olarak bilinmesine rağmen, ABD İşçi İstatistikleri Bürosuna göre, 2006'da ABD'deki mankenlerin medyan ortalama ücreti saatte $11,22 idi.",
+    "Modellik; oyunculuk, dansçılık veya mim sanatçılığı gibi bir gösteri performansı alanıdır ancak kapsamının sınırları pek tanımlanmamıştır.",
+    "Mankenliğin moda, fitness, bikini, güzel sanat ve vücut mankenliği gibi türleri vardır.",
+    "Mankenliği meslek olarak icra eden ilk kişinin, Marie Vernet Worth adlı Parisli bir kadın olduğu konusunda yaygın bir kanaat vardır.",
+    "Süper modeller, büyük projelerde yer alan, dolayısıyla oldukça yüksek gelire sahip mankenlerdir.",
+    "Çoğunluğu kadın olan süper modeller saygın kabul edilen moda dergilerinde, kataloglarda ve defilelerde görev alırlar.",
+    "Diğer dünyaca ünlü kadın süper modeller arasında Miranda Kerr, Tricia Helfer, Ana Beatriz Barros, Behati Prinsloo, Erin Heatherton, Lindsay Ellingson, Candice Swanepoel, Gia Carangi, Lisa Snowdon, Tyra Banks, Adriana Lima, Naomi Campbell, Cindy Crawford, Elle Macpherson, Elizabeth Hurley, Claudia Schiffer, Kate Moss, Gisele Bündchen, Twiggy, Karolína Kurková, Gemma Ward, Milla Yovoviç sayılabilir.",
+    "Ünlü erkek modellere örnek olaraksa Tyson Beckford, Marcus Schenkenberg, Scott McGregor ve Evandro Soldati verilebilir.",
+    "Fitness mankenleri vücut geliştirmecilere benzerler, ama kaslarının kütlesi daha azdır.",
+    "Fitness mankenlerinin vücut ağırlıkları, genellikle moda mankenlerinin ağırlığına benzer (veya onlardan biraz ağırdır), ama daha az vücut yağı yüzdesine sahiptirler, çünkü ağırlıklarının sebebi kaslarıdır.",
+    "Bununla birlikte bazı süper modellerin yıllık kazancı milyon dolarlarla ifade edilmektedir.",
+    "Mankenler çoğunlukla giysilerin tanıtımını yapmak için kullanılırlar.",
+    "Medya modelliği (dergiler, gazeteler vb. için)",
+    "\"Süper model\" tanımını ilk yapan kişi, idi.",
+    "Fitness modelinin atletik ve sağlıklı bir vücut biçimine sahip olması gerekir.",
+    "Vücut geliştirmecilerle kıyaslandıklarında normal atletik insanlardır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Manken?oldid=37474438",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Manken](https://tr.wikipedia.org/wiki/Manken?oldid=37474438) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Manken",
+    "oldid": 37474438,
+    "revision_timestamp": "2026-07-16T19:57:43Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Manken?oldid=37474438",
+    "redirected_from": "Manken",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Manken",
+        "oldid": 37474438,
+        "permalink": "https://tr.wikipedia.org/wiki/Manken?oldid=37474438"
+      }
+    ]
+  }
+}

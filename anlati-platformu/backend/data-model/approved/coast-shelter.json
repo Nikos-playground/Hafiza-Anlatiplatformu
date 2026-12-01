@@ -1,0 +1,58 @@
+{
+  "id": "coast-shelter",
+  "type": "E5_Event",
+  "title": "Coast Shelter",
+  "time_span": {
+    "begin": "1985",
+    "end": "2018"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "sosyoloji",
+  "core_sentence": "Sahil Barınağı (Central Coast Emergency Accommodation Services Ltd.",
+  "detail_sentences": [
+    "Sahil Barınağı (Central Coast Emergency Accommodation Services Ltd.",
+    "Sahil Barınağı, NSW'deki en büyük bölgesel Uzman Evsizlik Servisi'dir ve yerel toplumda sıkıntı yaşayanlara çeşitli konaklama ve diğer hizmetler sunmaktadır.",
+    "Organizasyon 1992 yılında Gosford Acil Durum Konaklama Hizmetleri olarak kuruldu.",
+    "Hizmetin öncüsü, Gosford Kent Konseyi tarafından 1985 yılında kurulan Rumbalara Gençlik Sığınağı idi.",
+    "Kurum, kuruluşundan bu yana 16.000'den fazla kişiye yardımcı olmuştur.",
+    "Sahil Barınağı'nın CEO'su, Temmuz 2018'de emekli olduktan sonra Laurie Maher'in rolünü üstlenen Rachel Willis'dir.",
+    "Maher, örgütü 1992'de kurmasından bu yana örgütün CEO'sudur.",
+    "Sahil Barınağı, Gosford, Yeni Güney Galler'deki Rumbalara Gençlik Sığınağı'ndan faaliyete geçti.",
+    "Gosford Kent Konseyi Rumbalara tarafından 1985 yılında yaptırılmıştır ve bu kuruluşun iki amacı vardı: evsiz gençlere dört yatak ve haftasonları evine dönebilen öğrenciler için iki yatak.",
+    "Konsey, ayrıca evsiz yetişkinler için ayrı bir yerde hizmet vermiştir.",
+    "Aralık 1991'de, fon kesintileri konseyin hizmetini kapatmasına neden oldu, ancak Laurie Maher, sitenin işleyişini ele geçirmek için Katolik Kilisesi'nin Centacare Kırık Koyu'ndan Jim Grainger ile görüştü.",
+    "Hareket Yeni Güney Galler Aile ve Toplum Hizmetleri Dairesi tarafından onaylandı.",
+    "Maher 1992 yılında Gosford Acil Durum Konaklama Hizmetleri adlı yeni kuruluşu kurdu.",
+    "Yıllar geçtikçe organizasyon, Merkez Sahil bölgesindeki diğer kriz konaklama hizmetlerine de destek verdi ve ek hizmetler yürütmekle görevlendirildi.",
+    "Bugün, Sahil Barınağı dokuz kriz konaklama hizmeti, bir toplum merkezi ve toplum restoranı işletmektedir ve evsizlik veya ev içi ve aile içi şiddet yaşayan ya da risk altında olan kişiler için başka destek biçimleri sunmaktadır.",
+    "NSW Hükûmeti'nin 2014-15 yıllarındaki \"Eve Dönüş Evinde Kalma\" reformları, Devlet genelinde kriz konaklama hizmetlerinin finansmanını ve işleyişini önemli ölçüde değiştirdi ve organizasyon içinde önemli değişikliklere yol açtı.",
+    "Nihayetinde, Sahil Barınağı, bölgedeki ek kriz konaklama hizmetleri ile birlikte sitelerinin çoğunun yönetimini sağladı.",
+    "Sahil Barınağı Facebook Sayfası Sahil Barınağı Twitter Sayfası Bakan Julia Gillard Sahil Barınağında konuşma"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Coast_Shelter?oldid=35672545",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:55:01Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Coast Shelter](https://tr.wikipedia.org/wiki/Coast_Shelter?oldid=35672545) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Coast Shelter",
+    "oldid": 35672545,
+    "revision_timestamp": "2025-07-13T10:26:03Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Coast_Shelter?oldid=35672545",
+    "redirected_from": "Coast Shelter",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Coast Shelter",
+        "oldid": 35672545,
+        "permalink": "https://tr.wikipedia.org/wiki/Coast_Shelter?oldid=35672545"
+      }
+    ],
+    "record_id": "coast-shelter"
+  }
+}

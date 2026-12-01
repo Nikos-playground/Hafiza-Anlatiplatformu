@@ -1,0 +1,50 @@
+{
+  "record_id": "antik-teknoloji",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "ulusal-arkeoloji-muzesi-tiran",
+      "title": "Ulusal Arkeoloji Müzesi (Tiran)",
+      "score": 0.99,
+      "reason": "Ortak kavram: orta"
+    },
+    {
+      "id": "kur-an",
+      "title": "Kur'an",
+      "score": 0.99,
+      "reason": "Ortak kavram: orta"
+    },
+    {
+      "id": "islam-in-altin-cagi",
+      "title": "İslam'ın Altın Çağı",
+      "score": 0.99,
+      "reason": "Ortak kavram: orta"
+    },
+    {
+      "id": "perikles",
+      "title": "Perikles",
+      "score": 0.99,
+      "reason": "Ortak kavram: etmiştir"
+    },
+    {
+      "id": "meiji-1868",
+      "title": "Meiji Restorasyonu",
+      "score": 0.99,
+      "reason": "Ortak kavram: etmiştir"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "arkhimedes-mo250",
+      "title": "Arşimet'in kaldıraç ve hidrostatik",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "peripatetik-ekol",
+      "title": "Peripatetik ekol",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

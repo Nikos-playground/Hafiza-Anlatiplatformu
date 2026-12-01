@@ -1,0 +1,55 @@
+{
+  "id": "mathworld",
+  "type": "E5_Event",
+  "title": "MathWorld",
+  "time_span": {
+    "begin": "1995",
+    "end": "2000"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "bilim",
+  "core_sentence": "Weisstein tarafından oluşturulan ve büyük ölçüde kendisi tarafından yazılan çevrimiçi bir matematik referans çalışmasıdır.",
+  "detail_sentences": [
+    "Weisstein tarafından oluşturulan ve büyük ölçüde kendisi tarafından yazılan çevrimiçi bir matematik referans çalışmasıdır.",
+    "Weisstein, matematiksel okumaları üzerine not yazma alışkanlığı edinmiş bir fizik ve astronomi öğrencisiydi.",
+    "1995'te notlarını internete koydu ve buna \"Eric'in Matematik Hazinesi\" adını verdi.",
+    "Çok çeşitli matematiksel konuları kapsayan yüzlerce sayfa/makale içeriyordu.",
+    "Site, web üzerinde matematik üzerine kapsamlı bir kaynak olarak popüler hale geldi.",
+    "Weisstein, notları sürekli olarak geliştirdi ve çevrimiçi okuyuculardan gelen düzeltmeleri ve yorumları kabul etti.",
+    "1998 yılında CRC Press ile sözleşme yaptı ve sitenin içeriği CRC Concise Encyclopedia of Mathematics başlıklı basılı ve CD-ROM formunda yayınlandı.",
+    "Ücretsiz çevrimiçi sürüm halka yalnızca kısmen erişilebilir hale geldi.",
+    "1999'da Weisstein, Wolfram Research, Inc. (WRI) için çalışmaya başladı ve WRI, Math Treasure Trove'u MathWorld olarak yeniden adlandırdı ve erişim kısıtlamaları olmaksızın şirketin web sitesinde barındırdı.",
+    "2000 yılında CRC Press, Wolfram Research Inc.'e (WRI) dava açtı, WRI başkanı Stephen Wolfram ve yazar Eric Weisstein, bir sözleşme ihlali olarak gördükleri şey nedeniyle: MathWorld içeriği yalnızca basılı olarak kalacaktı.",
+    "Dava daha sonra mahkeme dışında çözüldü, WRI açıklanmayan bir miktar ödedi ve diğer şartlara uydu.",
+    "Bu şartlar arasında, web sitesinin altına bir telif hakkı bildiriminin eklenmesi ve CRC Press'in MathWorld'ü basılı kitap biçiminde üretmesi için geniş haklar bulunmaktadır.",
+    "Site daha sonra tekrar halka açık hale geldi.",
+    "Bu vaka, çevrimiçi yayıncılık çevrelerinde bir manşet dalgası yarattı.",
+    "PlanetMath projesi MathWorld'ün kullanılamaz olmasının bir sonucuydu."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/MathWorld?oldid=32310546",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:52:10Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - MathWorld](https://tr.wikipedia.org/wiki/MathWorld?oldid=32310546) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "MathWorld",
+    "oldid": 32310546,
+    "revision_timestamp": "2024-03-27T14:48:06Z",
+    "permalink": "https://tr.wikipedia.org/wiki/MathWorld?oldid=32310546",
+    "redirected_from": "MathWorld",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "MathWorld",
+        "oldid": 32310546,
+        "permalink": "https://tr.wikipedia.org/wiki/MathWorld?oldid=32310546"
+      }
+    ],
+    "record_id": "mathworld"
+  }
+}

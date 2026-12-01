@@ -1,0 +1,37 @@
+{
+  "record_id": "kambocya-da-din",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "azerbaycan-da-din",
+      "title": "Azerbaycan'da din",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "buyuk-dini-gruplar",
+      "title": "Büyük dinî gruplar",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "din-halkin-afyonudur",
+      "title": "Din halkın afyonudur",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kazakistan-da-din",
+      "title": "Kazakistan'da din",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "sentientizm",
+      "title": "Sentientizm",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

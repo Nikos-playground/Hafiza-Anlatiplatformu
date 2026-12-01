@@ -1,0 +1,68 @@
+{
+  "id": "kriyonik",
+  "type": "E5_Event",
+  "title": "Kriyonik",
+  "time_span": {
+    "begin": "1773",
+    "end": "2023"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "bilim",
+  "core_sentence": "Kriyonik (Yunanca 'soğuk' anlamına gelen κρύος 'kryos-'), gelecekte çağdaş tıp teknolojisinin gelişmesi umuduyla insan ya da hayvan bedeninin dondurulması ve düşük sıcaklıkta korunmasıdır.",
+  "detail_sentences": [
+    "Kriyonik (Yunanca 'soğuk' anlamına gelen κρύος 'kryos-'), gelecekte çağdaş tıp teknolojisinin gelişmesi umuduyla insan ya da hayvan bedeninin dondurulması ve düşük sıcaklıkta korunmasıdır.",
+    "Türkçede kriyojeni terimi çok düşük sıcaklıklarda yapılan işlemler anlamında kullanılmaktadır.",
+    "Kriyonik, kriyoprotektanlara rağmen hücrelerde soğuktan kaynaklanan hasar nedeniyle bilimsel topluluk tarafından şüphecilikle görülüyor.",
+    "2018'de yeni bir süreç olan vitrifikasyon geliştirildi, ancak sinapsların uyarılabilirlik eşiğinin korunmasından yoksundur.",
+    "Bu nedenle, 2023'te, vitrifikasyon sırasında sinapsların uyarılabilirlik eşiğinin korunmasına yönelik araştırmaları yönlendirmek gerekir.",
+    "ABD'de ölümsüzlük araştırması yapan bir bilim insanı olan Jacques Dubourg’a, Benjamin Franklin 1773’te bir mektup yazarak, “Keşke insanları dondurup ileride uyandıracağımız bilimsel bir metot mümkün olsaydı.",
+    "Bu sayede Amerika’nın 100 yıl sonrasını bir günlüğüne görebilmeyi, ardından ölmeyi bile kabul edebilirdim.",
+    "Bunu normal bir ölüme kesinlikle tercih ederdim.",
+    "İleride bilimimizin bunları da başaracağından hiç şüphem yok.” demiştir.",
+    "1955 yılında James Lovelock mikrodalga diatermi yöntemini kullanarak 0 Celsius'ta dondurulmuş fareleri canlandırmayı başarmıştır.",
+    "1962 yılında Fizikçi Robert Ettinger'in 'Ölümsüzlük Beklentisi' (The Prospect for Immortality) adlı kitabında Kriyoniğin temeli atılmış oldu.",
+    "Ettinger bu işlemin 'tam ölüm anında' kendisine uygulanmasını da öngörüyordu.",
+    "1964 yılında Evan Cooper tarafından 'Life Extension Society' (LES) kuruldu.",
+    "1967 yılında ise psikoloji profesörü James Bedford dondurulan ilk insan olarak tarihe geçti.",
+    "Cryonics Ensitütüsünde dondurulan profesörün bedeni saklama ünitesinde 1979 yılında bir izolasyon sorunu yaşansa da kurtarılmıştır.",
+    "Aynı yıl ünitede 9 bedenin çözüldüğü anlaşılmıştır.",
+    "1987 yılında Berkeley Üniversitesinden Dr. Paul E.",
+    "Segall köpeğini 15 dakikalığına dondurmuştur.",
+    "2015 yılında ise Çinli çocuk edebiyatı yazarı Du Hong, 61 yaşında dondurularak saklandı.",
+    "ABD'deki Cryonics Ensitütüsü bilinen ilk merkezdir.",
+    "1977'de kurulan Alcor, cryonics ar-ge faaliyetlerine önem vermiştir.",
+    "Ancak 1990'lı yıllarda yöntemin hücrelere ve dokulara zarar verdiği fikri yaygınlaşmaya başladığı için, akademisyenlerle yeni bir medikal prosedür belirlemiştir.",
+    "90'lı yıllarda kullanılan gliserol ile dondurma yerine hücreler içerisindeki suyun buzlaşmasının engellendiği camlaştırma teknolojisi kullanılmaya başlanmıştır.",
+    "Alcor Life Extension Foundation (Amerika Birleşik Devletleri - Arizona) 2.",
+    "American Cryonics Society (Amerika Birleşik Devletleri - California) 3.",
+    "Cryonics Institute (Amerika Birleşik Devletleri - Michigan) 4.",
+    "Trans Time (Amerika Birleşik Devletleri - Kaliforniya) 5.",
+    "KrioRus (Rusya - Moskova) Sinemada kriyonik."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Kriyonik?oldid=36115670",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:54:35Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Kriyonik](https://tr.wikipedia.org/wiki/Kriyonik?oldid=36115670) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Kriyonik",
+    "oldid": 36115670,
+    "revision_timestamp": "2025-10-04T15:58:21Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Kriyonik?oldid=36115670",
+    "redirected_from": "Kriyonik",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Kriyonik",
+        "oldid": 36115670,
+        "permalink": "https://tr.wikipedia.org/wiki/Kriyonik?oldid=36115670"
+      }
+    ],
+    "record_id": "kriyonik"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "record_id": "alp-arslan",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "buyuk-selcuklu-imparatorlugu-2",
+      "title": "Büyük Selçuklu İmparatorluğu",
+      "score": 0.99,
+      "reason": "Ortak kavram: anadolu"
+    },
+    {
+      "id": "malazgirt-meydan-muharebesi",
+      "title": "Malazgirt Meydan Muharebesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: selçuklu"
+    },
+    {
+      "id": "gaius-cassius-longinus",
+      "title": "Gaius Cassius Longinus",
+      "score": 0.99,
+      "reason": "Ortak kavram: yılları"
+    },
+    {
+      "id": "malazgirt-1071",
+      "title": "Malazgirt Savaşı",
+      "score": 0.99,
+      "reason": "Ortak kavram: anadolu"
+    },
+    {
+      "id": "malazgirt-meydan-muharebesi-2",
+      "title": "Malazgirt Meydan Muharebesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: selçuklu"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "buyuk-selcuklu-imparatorlugu",
+      "title": "Büyük Selçuklu İmparatorluğu",
+      "score": 0.97,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "gazzali",
+      "title": "Gazzâlî",
+      "score": 0.91,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "record_id": "islami-demokrasi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "seriat",
+      "title": "Şeriat",
+      "score": 0.99,
+      "reason": "Ortak kavram: karşı"
+    },
+    {
+      "id": "ilimli-islam",
+      "title": "Ilımlı İslam",
+      "score": 0.99,
+      "reason": "Ortak kavram: çağdaş"
+    },
+    {
+      "id": "johannes-gutenberg",
+      "title": "Johannes Gutenberg",
+      "score": 0.99,
+      "reason": "Ortak kavram: bulunmaktadır"
+    },
+    {
+      "id": "islami-arastirmalar",
+      "title": "İslami araştırmalar",
+      "score": 0.93,
+      "reason": "Ortak kavram: müslüman"
+    },
+    {
+      "id": "musluman",
+      "title": "Müslüman",
+      "score": 0.85,
+      "reason": "Ortak kavram: müslüman"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "klasik-ekonomi",
+      "title": "Klasik ekonomi",
+      "score": 0.85,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "feminist-felsefe",
+      "title": "Feminist felsefe",
+      "score": 0.83,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

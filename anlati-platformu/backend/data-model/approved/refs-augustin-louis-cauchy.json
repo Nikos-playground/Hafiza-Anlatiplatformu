@@ -1,0 +1,49 @@
+{
+  "record_id": "augustin-louis-cauchy",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "aksiyoloji",
+      "title": "Aksiyoloji",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "arthur-schopenhauer",
+      "title": "Arthur Schopenhauer",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ciplak-maya",
+      "title": "Çıplak Maya",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "d-alembert-paradoksu",
+      "title": "D'Alembert paradoksu",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "eugene-charles-catalan",
+      "title": "Eugène Charles Catalan",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "euler-mascheroni-sabiti",
+      "title": "Euler-Mascheroni sabiti",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "felix-klein",
+      "title": "Felix Klein",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

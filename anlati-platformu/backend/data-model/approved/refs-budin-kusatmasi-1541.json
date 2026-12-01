@@ -1,0 +1,25 @@
+{
+  "record_id": "budin-kusatmasi-1541",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "civizade-muhiddin-mehmed-efendi",
+      "title": "Çivizade Muhiddin Mehmed Efendi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kucuk-ayasofya-camii",
+      "title": "Küçük Ayasofya Camii",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "trablus-kusatmasi",
+      "title": "Trablus Kuşatması",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

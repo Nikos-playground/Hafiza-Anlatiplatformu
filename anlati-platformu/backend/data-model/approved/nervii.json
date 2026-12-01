@@ -1,0 +1,67 @@
+{
+  "id": "nervii",
+  "type": "E5_Event",
+  "title": "Nervii",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "Fransa",
+  "discipline": "antropoloji",
+  "core_sentence": "Nervii (Latin: Nervii, Fransızca: Nerviens), antik çağda büyük bir Belçika kabilesiydi.",
+  "detail_sentences": [
+    "Nervii (Latin: Nervii, Fransızca: Nerviens), antik çağda büyük bir Belçika kabilesiydi.",
+    "Bu kabile, bugünkü Belçika'nın kuzeyinde ve batısında, Meuse ve Schelde nehirleri arasındaki Galya Belgica bölgesinde geniş bir alanda yaşıyordu.",
+    "Yakınlarında Menapyalılar, Aduatuci, Eburones, Remer, Bellovacs, Viromandus ve Atrebatlar gibi diğer kabileler bulunuyordu.",
+    "Nervii'nin birkaç müşteri kabilesi vardı.",
+    "Başkentleri, gelecekteki İmparator Tiberius'un muhtemelen MS 4 civarında ziyaret ettiği Bagacum'du (bugünkü Fransa'da Bavay).",
+    "Nervii Kabilesi, antik dönemde Kuzeybatı Avrupa'da, günümüz Belçika sınırları içinde yer alan bir Galyalı kabileydi.",
+    "Özellikle Scheldt Nehri çevresinde yoğunlaşan Nervii'ler, M.Ö.",
+    "1. yüzyılda Jül Sezar'ın \"De Bello Gallico\" adlı eserinde detaylı şekilde anlatılmıştır.",
+    "Sezar, Nervii'leri diğer Galya kabilelerinden daha cesur ve savaşçı olarak tanımlamaktadır.",
+    "Nervii'ler, yoğun ormanlık alanlarda yaşamayı tercih ederlerdi.",
+    "Bu ormanlar, hem yaşamlarını sürdürebilmek hem de düşman saldırılarından korunmak için stratejik bir avantaj sağlıyordu.",
+    "Scheldt Nehri çevresindeki bu bölge, tarım ve hayvancılık için de elverişliydi.",
+    "Nervii Kabilesi, tarım ve hayvancılıkla uğraşmaktaydı.",
+    "Ayrıca, ticaretle de ekonomik güçlerini artırmışlardır.",
+    "Nervii'lerin ekonomisi, düzenli baskınlar ve ticaret yoluyla desteklenmiştir.",
+    "Bu sayede kabile, bölgedeki diğer topluluklara karşı üstünlük kurmuştur.",
+    "Nervii'ler, Galyalı diğer kabileler gibi, druidler tarafından yönetilen dini ritüellere sahipti.",
+    "Dini inançlar ve ayinler, kabile yaşamında önemli bir yer tutmaktaydı.",
+    "Aynı zamanda, savaşçı yapılarıyla tanınan bu kabile, kültürel olarak da disiplinli ve organize bir yapıya sahipti.",
+    "Julius Caesar'ın anlatımlarına göre, Nervii Kabilesi, Roma İmparatorluğu'na karşı şiddetli bir direniş göstermiştir.",
+    "57 yılında Caesar'ın Nervii'lere karşı düzenlediği seferde, Nervii'ler güçlü ve organize bir savunma yapmış, hatta Romalıları neredeyse yenilgiye uğratmışlardır.",
+    "Caesar, Nervii'leri \"en cesur Galyalılar\" olarak nitelendirmiştir.",
+    "Modern araştırmalar ve arkeolojik bulgular.",
+    "Nervii Kabilesi hakkında modern tarihçilerin çalışmaları ve arkeolojik bulgular, bu kabilenin yaşam tarzı, ekonomik faaliyetleri ve sosyal yapısı hakkında daha fazla bilgi sağlamaktadır.",
+    "Arkeolojik kazılar, Nervii'lerin yerleşim yerlerini, savunma yapılarının kalıntılarını ve günlük yaşamlarına dair çeşitli eserleri ortaya çıkarmıştır.",
+    "Nervii ve batı komşuları Menapii, Belçika'daki Galyalı Asteriks'in Maceraları çizgi romanının ana konularıdır .",
+    "Bu çizgi romanda, Julius Sezar'ın beklenmedik kararıyla, Belçikalılar ve Armorica'dan Galyalılar arasında kimin en cesur olduğuna karar vermek için bir yarışma gerçekleşir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Nervii?oldid=36535375",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:32:00Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Nervii](https://tr.wikipedia.org/wiki/Nervii?oldid=36535375) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Nervii",
+    "oldid": 36535375,
+    "revision_timestamp": "2025-12-17T17:36:32Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Nervii?oldid=36535375",
+    "redirected_from": "Nervii",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Nervii",
+        "oldid": 36535375,
+        "permalink": "https://tr.wikipedia.org/wiki/Nervii?oldid=36535375"
+      }
+    ],
+    "record_id": "nervii"
+  }
+}

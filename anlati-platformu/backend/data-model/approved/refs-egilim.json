@@ -1,0 +1,25 @@
+{
+  "record_id": "egilim",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "burjuvazi",
+      "title": "Burjuvazi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "cezaevi",
+      "title": "Cezaevi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "sakalavalar",
+      "title": "Sakalavalar",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

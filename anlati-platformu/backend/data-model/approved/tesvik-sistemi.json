@@ -1,0 +1,52 @@
+{
+  "id": "tesvik-sistemi",
+  "type": "E5_Event",
+  "title": "Teşvik sistemi",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "felsefe",
+  "core_sentence": "Teşvik sistemi, bireylerin belirli eylemleri gerçekleştirmek için motive edilmesini sağlayan teşvik uygulamalarını ifade eden genel bir terimdir ve biyoloji, eğitim ve felsefe dahil olmak üzere çeşitli alanlarda uygulanabilir.",
+  "detail_sentences": [
+    "Teşvik sistemi, bireylerin belirli eylemleri gerçekleştirmek için motive edilmesini sağlayan teşvik uygulamalarını ifade eden genel bir terimdir ve biyoloji, eğitim ve felsefe dahil olmak üzere çeşitli alanlarda uygulanabilir.",
+    "Organizasyonel psikoloji, ekonomi ve işletme.",
+    "Organizasyonel psikoloji, ekonomi ve işletme alanlarında bir teşvik sistemi, bir organizasyonun parçası olan bireyleri, organizasyonun çıkarları doğrultusunda hareket etmeye motive eden bir yapıyı ifade eder.",
+    "Bireyler ve organizasyon için işleyen bir teşvik sistemi oluşturmanın temel bir gerekliliği, insan davranışını ve insan davranışının motive edicilerini anlamaktır.",
+    "İnsan davranışını anlamaya yardımcı olan ilgili teoriler arasında fayda teorisi, asil-vekil teorisi, ihtiyaçlar hiyerarşisi teorisi, iki faktör teorisi, bilişsel değerlendirme teorisi, beklenti teorisi, hedef belirleme teorisi ve eşitlik teorisi bulunmaktadır.",
+    "İnsan yargısını ve karar vermesini etkileyen birçok belirleyici faktör, insan davranışını anlamanın karmaşıklığını vurgular.",
+    "Bonner, bu faktörleri bilgi ve kişisel katılım, bilişsel süreçler, görev değişkenleri ve çevresel değişkenler, yetenekler, içsel motivasyon ve diğer kişisel değişkenler olarak gruplandırmıştır.",
+    "Bir teşvik sisteminin parçası olan unsurlar.",
+    "Teşvik etkileri, teşvik sisteminin performansı iyileştirmesinden kaynaklanan doğrudan etkilerdir.",
+    "Ayıklama etkileri ise daha dolaylı etkilerdir.",
+    "Belirli özelliklere sahip bireyleri çeken belirli teşvik sistemlerini tanımlarlar.",
+    "Örneğin, sabit yerine değişken tazminat, daha yüksek beceri seviyelerine ve daha düşük kontrol inançlarına (kontrol odağı - bireyin olaylar üzerindeki kontrol algısı) sahip bireyleri çekme eğilimindedir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Te%C5%9Fvik_sistemi?oldid=35193018",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:32:18Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Teşvik sistemi](https://tr.wikipedia.org/wiki/Te%C5%9Fvik_sistemi?oldid=35193018) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Teşvik sistemi",
+    "oldid": 35193018,
+    "revision_timestamp": "2025-04-07T15:41:01Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Te%C5%9Fvik_sistemi?oldid=35193018",
+    "redirected_from": "Teşvik sistemi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Teşvik sistemi",
+        "oldid": 35193018,
+        "permalink": "https://tr.wikipedia.org/wiki/Te%C5%9Fvik_sistemi?oldid=35193018"
+      }
+    ],
+    "record_id": "tesvik-sistemi"
+  }
+}

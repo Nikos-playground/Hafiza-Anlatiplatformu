@@ -1,0 +1,71 @@
+{
+  "id": "dramatik-yapi",
+  "type": "E5_Event",
+  "title": "Dramatik yapı",
+  "time_span": {
+    "begin": "1863",
+    "end": "1863"
+  },
+  "actors": [],
+  "place": "Yunanistan",
+  "discipline": "edebiyat",
+  "core_sentence": "Dramatik yapı, film ya da oyun gibi bir dramatik işin yapısı.",
+  "detail_sentences": [
+    "Dramatik yapı, film ya da oyun gibi bir dramatik işin yapısı.",
+    "Birçok alim dramatik yapının analizini yapmıştır.",
+    "Bu analizler ilk kez Aristoteles tarafından Poetika eserinde başlatılmıştır.",
+    "Antik Yunanistan filozofu Aristoteles, Poetika adlı eserinde \"Bütün; bir başlangıcı, ortası ve sonu olan bir şeydir\" fikrini ortaya koydu.",
+    "Romalı drama eleştirmeni Horatius Ars Poetica isimli eserinde 5 bölümlü yapıyı savunan kadar Aristoteles'in bu üçlü bakışına ikna olunmadı.",
+    "Horatius eserinde şöyle diyordu; \"Bir oyun, 5 bölümden ne uzun ne de kısa olmalıdır.\" 5 bölümlü kullanım terk edildikten sonra, Rönesans oyun yazarları bunu tekrar dirilttiler.",
+    "1863'te Henrik Ibsen gibi oyun yazarları 5 bölümlü yapıyı terk ederek 3 ve 4 bölümlü yapıyı denediler.",
+    "Alman oyun ve roman yazarı Gustav Freytag \"Die Technik des Dramas\" isimli eserinde 5 bölümlü dramatik yapının kesin bir çalışmasını yaptı.",
+    "Bu yapı, Freytag'ın Piramidi diye bilinmeye başlandı.",
+    "Freytag'ın Piramidi'nde hikâye 5 parçadan oluşurdu.",
+    "Bunlar; Serim, yükselen aksiyon, zirve, düşen aksiyon ve vahiy/felâket bölümleriydi.",
+    "Freytag'a göre, bir drama 5 parçaya ya da bölüme bölünürdü.",
+    "Bazıları bunu dramatik kavis olarak adlandırır.",
+    "Bu bölümler; Serim, yükselen aksiyon, zirve, düşen aksiyon ve sonuç bölümleridir.",
+    "Freytag'ın bu 5 bölümlü dramatik yapı analizi tiyatro oyunlarına dayanarak yapılmıştı.",
+    "Ama bu kısa hikâyelere ve romanlara da uyarlandı.",
+    "Bu uyarlama bazen değişiklikler içeriyordu.",
+    "Yine de piramidin kullanımı o kadar kolay değildir.",
+    "Özellikle, Alfred Uhry'nin 25 bölüme bölünmüş Driving Miss Daisy oyunu gibi modern oyunlarda elle tutulur bölümler (perdeler) yoktur.",
+    "Serim ya da sergileme bölümü hikâyenin tam anlamıyla anlaşılabilmesi için gerekli arka plan bilgisinin verildiği bölümdür.",
+    "Bu bölümde izleyici olayların yaşandığı mekan ve zaman ile birlikte filmin kahramanları ve onların durumuyla tanışır.",
+    "Bu bölümde filmsel olaylar ve kahramanlar arasındaki dramatik anlaşmazlık çok zayıftır.",
+    "Buna rağmen izleyici filmin türünün (drama, komedi vb.) ne olduğunu tahmin edebilir.",
+    "Sergileme bölümünün en karakteristik özelliği güçler arasındaki mücadelenin çok sayıda çözümleme çeşidini içermesidir.",
+    "Bununla birlikte sergileme bölümünün bu çözümlerden birisini içermesi ise yapıya dair en büyük sorundur.",
+    "Yükselen aksiyon ya da düğüm ve gelişme bölümü, senaryoda mevcut güçlerin arasındaki dengenin bozulması, iç ve dış çelişkilerin derinleşmesi ve şiddetlenmesi ile oluşur.",
+    "Senaryo'nun serim bölümünde temelleri kurulan dramatik anlaşmazlık bu bölümde hızla gelişmeye başlar.",
+    "Bu bölümde kimin kimin tarafını tuttuğu ve ne için mücadele ettiği ortaya dökülür.",
+    "Dramatik anlaşmazlık tamamen ortaya serilir.",
+    "Ve bölümün en önemli özelliklerinden biri de yazarın kahramanlarla ilgili tutumunu artık belli etmesidir.",
+    "Böylece seyirci de kiminle özdeşleşeceğini saptar."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Dramatik_yap%C4%B1?oldid=35257623",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:27:23Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Dramatik yapı](https://tr.wikipedia.org/wiki/Dramatik_yap%C4%B1?oldid=35257623) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Dramatik yapı",
+    "oldid": 35257623,
+    "revision_timestamp": "2025-04-23T19:00:22Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Dramatik_yap%C4%B1?oldid=35257623",
+    "redirected_from": "Dramatik yapı",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Dramatik yapı",
+        "oldid": 35257623,
+        "permalink": "https://tr.wikipedia.org/wiki/Dramatik_yap%C4%B1?oldid=35257623"
+      }
+    ],
+    "record_id": "dramatik-yapi"
+  }
+}

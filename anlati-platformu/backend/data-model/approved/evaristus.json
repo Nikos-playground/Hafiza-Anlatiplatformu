@@ -1,0 +1,54 @@
+{
+  "id": "evaristus",
+  "type": "E5_Event",
+  "title": "Evaristus",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "Roma",
+  "discipline": "din",
+  "core_sentence": "Papa Aziz Evaritus (?, Beytüllahim, Yahudiye eyaleti, Roma İmparatorluğu - 107, Roma, Roma İmparatorluğu), Aristus olarak da tanınır.",
+  "detail_sentences": [
+    "Papa Aziz Evaritus (?, Beytüllahim, Yahudiye eyaleti, Roma İmparatorluğu - 107, Roma, Roma İmparatorluğu), Aristus olarak da tanınır.",
+    "Evaristus MS 99-107 döneminde papalık yapmıştır.",
+    "Aziz Evaristus, hakkında çok az şey bilinmektedir.",
+    "Liber Pontificalis'e göre, Beytüllahimli Yahudi kökenli bir aileden gelmekteydi.",
+    "Papalık döneminde Roma İmparatoru Trajan'un saltanat döneminde geçmiştir.",
+    "Bu imparatorun saltanat dönemi, Roma'nın en zulümlü dönemiydi.",
+    "Papa olmasından önce, Roma piskoposluğunu yürütmekteydi.",
+    "Aynı zamanda da \"Papa\" olarak seçilmiş ve böylece hem papalığı hem de Roma piskoposluğunu yürütmekteydi.",
+    "8 yıl boyunca bu görevi başarıyla yürüttü.",
+    "Birçok belgeye göre 107 yılının 26 Ekim tarihinde, suikast ile şehit edildiği yazılmaktadır.",
+    "Bu nedenle 26 Ekim, Papa Evaristus yortusu olarak kutlanmıştır.",
+    "Liber Pontificalis'e göre; papalığı süresinde Roma'nın 25 parçaya bölünmüş olduğu için bucaklara, bölgelere din adamlarını, kendi atamış ve bu sayede, bu bölünmüşlüğü bitirmeyi ve bu bölgelerde başarılı olmayı umduğu düşünülmüştür.",
+    "Papa Evaristus, halk arasında sevilen bir papa olduğu bilinmektedir.",
+    "Hristiyan şehidi olunca, Roma'da Aziz Petrus Bazilikası'nda, Papa Aziz Petrus'un yanına defnedildi."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Evaristus?oldid=38307029",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:00:09Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Evaristus](https://tr.wikipedia.org/wiki/Evaristus?oldid=38307029) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Evaristus",
+    "oldid": 38307029,
+    "revision_timestamp": "2026-10-21T18:29:37Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Evaristus?oldid=38307029",
+    "redirected_from": "Evaristus",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Evaristus",
+        "oldid": 38307029,
+        "permalink": "https://tr.wikipedia.org/wiki/Evaristus?oldid=38307029"
+      }
+    ],
+    "record_id": "evaristus"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "record_id": "cambridge-universitesi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "amia-merkezi-ilmi-kutuphane",
+      "title": "AMİA Merkezî İlmî Kütüphane",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "padova-universitesi",
+      "title": "Padova Üniversitesi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "roger-bacon",
+      "title": "Roger Bacon",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

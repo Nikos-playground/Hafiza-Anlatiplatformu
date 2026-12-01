@@ -1,0 +1,31 @@
+{
+  "record_id": "ali-catalbas",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "afsar-timucin",
+      "title": "Afşar Timuçin",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ilham-dilman",
+      "title": "İlham Dilman",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ratip-berker",
+      "title": "Ratip Berker",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "selahattin-hilav",
+      "title": "Selahattin Hilav",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

@@ -1,0 +1,31 @@
+{
+  "record_id": "erzincan-binali-yildirim-universitesi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "bhutan-tarihi",
+      "title": "Bhutan tarihi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "cekya-da-yahudilerin-tarihi",
+      "title": "Çekya'da Yahudilerin tarihi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "devrim",
+      "title": "Devrim",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kuveyt-tarihi",
+      "title": "Kuveyt tarihi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

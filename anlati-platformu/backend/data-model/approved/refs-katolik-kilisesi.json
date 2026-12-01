@@ -1,0 +1,49 @@
+{
+  "record_id": "katolik-kilisesi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "ateizm",
+      "title": "Ateizm",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "dai",
+      "title": "Dâî",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "davet",
+      "title": "Dâvet",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "hashasiler",
+      "title": "Haşhaşîler",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "hudiler",
+      "title": "Hudiler",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kadi-abdulcebbar",
+      "title": "Kadı Abdülcebbar",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "nizarilik",
+      "title": "Nizarîlik",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

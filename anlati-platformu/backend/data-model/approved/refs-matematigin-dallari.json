@@ -1,0 +1,50 @@
+{
+  "record_id": "matematigin-dallari",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "matematigin-ana-hatlari",
+      "title": "Matematiğin ana hatları",
+      "score": 0.99,
+      "reason": "Ortak kavram: genel"
+    },
+    {
+      "id": "matematiksel-mantik",
+      "title": "Matematiksel mantık",
+      "score": 0.99,
+      "reason": "Ortak kavram: mantık"
+    },
+    {
+      "id": "mantik-felsefesi",
+      "title": "Mantık felsefesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: sembolik"
+    },
+    {
+      "id": "matematik",
+      "title": "Matematik",
+      "score": 0.99,
+      "reason": "Ortak kavram: konu"
+    },
+    {
+      "id": "formal-bilim",
+      "title": "Formal bilim",
+      "score": 0.99,
+      "reason": "Ortak kavram: biri"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "heterodoks-ekonomi",
+      "title": "Heterodoks ekonomi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "sosyolojinin-onculeri",
+      "title": "Sosyolojinin öncüleri",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

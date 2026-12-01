@@ -1,0 +1,60 @@
+{
+  "id": "isagoci",
+  "type": "E5_Event",
+  "title": "İsagoci",
+  "time_span": {
+    "begin": "2010",
+    "end": "2010"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "mantik",
+  "core_sentence": "Isagoge veya Îsâgûcî, (Grekçe: Εἰσαγωγή, Eisagōgḗ; \"giriş, medhal\") Porphyrios tarafından Yunanca yazılan ve Boethius tarafından Latinceye çevrilen Aristoteles'in kategorilerine giriş niteliği taşıyordu.",
+  "detail_sentences": [
+    "Isagoge veya Îsâgûcî, (Grekçe: Εἰσαγωγή, Eisagōgḗ; \"giriş, medhal\") Porphyrios tarafından Yunanca yazılan ve Boethius tarafından Latinceye çevrilen Aristoteles'in kategorilerine giriş niteliği taşıyordu.",
+    "Onun ölümünden sonra en az bin yıl boyunca mantık üzerine standart ders kitabıydı.",
+    "Tüm antik yorumcular Ammonius, Elias ve David'e göre, 268-270 yılları arasında Sicilya'daki Porphyrios tarafından bestelenmiş ve Khrysaorium'a gönderilmiştir.",
+    "Çalışma; \"Porfirios ağacı\" olarak bilinen, genel olarak maddeden bireylere kadar cinslerin ve türlerin oldukça etkili hiyerarşik sınıflandırmasını ve evrenseller sorunundan bahseden bir giriş içeriyordu.",
+    "Boethius'un Latince çevirisi, Avrupa okullarında ve üniversitelerinde standart bir Orta Çağ ders kitabı hâline geldi.",
+    "Böylece mantık, Orta Çağ felsefi-teolojik gelişmelerine zemin hazırladı.",
+    "Başta Boethius'un kendisi olmak üzere İbn Rüşd, Abelardus, Scotus gibi birçok filozof kitap hakkında yorumlar yazdı.",
+    "Ockhamlı William gibi diğer yazarlar, bunları mantık üzerine ders kitaplarına dâhil ettiler.",
+    "Artık mevcut olmayan en eski Latince çevirisi, Marius Victorinus tarafından dördüncü yüzyılda yapılmıştır.",
+    "Boethius, kendi çevirisinde büyük ölçüde buna güveniyordu.",
+    "Bilinen en eski Süryanice çevirisi, 7. yüzyılda Baladlı Athanasius tarafından yapılmıştır.",
+    "Eserin erken bir Ermenice çevirisi de mevcuttur.",
+    "Giriş, İbnü'l-Mukaffa tarafından Süryanice bir versiyondan Arapçaya çevrildi.",
+    "Uzun zamanlar Müslüman dünyasında standart mantığa giriş metni olarak kaldı ve teoloji, felsefe, gramer ve içtihat çalışmalarını etkiledi.",
+    "Bu eserin uyarlamaları ve özetlerinin yanı sıra, Müslüman filozofların mantık üzerine yaptığı birçok bağımsız eserlere de Îsâgûcî adı verilmiştir.",
+    "Porphyrios'un araz tartışması, araz ve özün uygulanması üzerine uzun zaman sürecek bir tartışmayı ateşledi.",
+    "Orta Çağ ders kitaplarında, çok önemli olan Arbor porfiri (Porfirios ağacı), maddenin mantıksal sınıflandırmasını gösterir.",
+    "Günümüzde taksonomi, Porfirios ağacındaki canlı organizmaları sınıflandırmada kullanılan kavramlardan yararlanmaktadır.",
+    "Clarendon Press (Isagoge'nin modern çevirisi) Kral Daniel (2010).",
+    "Aristoteles'in Kategorilerinin En Eski Süryanice Çevirisi: Metin, Çeviri ve Yorum ."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/%C4%B0sagoci?oldid=36509848",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:30:02Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - İsagoci](https://tr.wikipedia.org/wiki/%C4%B0sagoci?oldid=36509848) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "İsagoci",
+    "oldid": 36509848,
+    "revision_timestamp": "2025-12-12T04:56:55Z",
+    "permalink": "https://tr.wikipedia.org/wiki/%C4%B0sagoci?oldid=36509848",
+    "redirected_from": "İsagoci",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "İsagoci",
+        "oldid": 36509848,
+        "permalink": "https://tr.wikipedia.org/wiki/%C4%B0sagoci?oldid=36509848"
+      }
+    ],
+    "record_id": "isagoci"
+  }
+}

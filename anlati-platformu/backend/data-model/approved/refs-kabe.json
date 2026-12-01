@@ -1,0 +1,50 @@
+{
+  "record_id": "kabe",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "mekke",
+      "title": "Mekke",
+      "score": 0.99,
+      "reason": "Ortak kavram: mekke"
+    },
+    {
+      "id": "omer",
+      "title": "Ömer",
+      "score": 0.99,
+      "reason": "Ortak kavram: bin"
+    },
+    {
+      "id": "siilik",
+      "title": "Şiilik",
+      "score": 0.99,
+      "reason": "Ortak kavram: slam"
+    },
+    {
+      "id": "cuma-namazi",
+      "title": "Cuma namazı",
+      "score": 0.99,
+      "reason": "Ortak kavram: slam"
+    },
+    {
+      "id": "islam-ms610",
+      "title": "İslam'ın ortaya çıkışı",
+      "score": 0.99,
+      "reason": "Ortak kavram: slam"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "arap-2010",
+      "title": "Arap Baharı",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "arap-birligi",
+      "title": "Arap Birliği",
+      "score": 0.92,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

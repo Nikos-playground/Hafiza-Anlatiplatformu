@@ -1,0 +1,53 @@
+{
+  "id": "tabiiyyun",
+  "type": "E5_Event",
+  "title": "Tabiiyyun",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "felsefe",
+  "core_sentence": "Tabiiyyûn ya da tabiat felsefesi, İslam felsefesi içerisinde natüralizm akımına verilen addır.",
+  "detail_sentences": [
+    "Tabiiyyûn ya da tabiat felsefesi, İslam felsefesi içerisinde natüralizm akımına verilen addır.",
+    "Her şeyi doğa içinde gören bir anlayışa sahiptir.",
+    "Aristo'ya muhalif olan Râzî, felsefesini oluştururken Sokrates öncesi doğa filozoflarından faydalanmıştır.",
+    "Öklid, Batlamyus, Hipokrat, Calinus bu felsefenin etkilendiği filozoflardır.",
+    "Bu felsefeye göre Allah, zaman, mekan ve nefs tabiatın dışında değil, içindedir.",
+    "Akademik çevrelerce deist olarak betimlenen Râzî peygamberliği ve dinleri reddeder.",
+    "Ona göre: \"Bütün insanlar yaratılıştan eşittir.",
+    "Peygamberlerin hiçbir akli ve ruhi üstünlükleri yoktur.",
+    "Mucizeler birer gerçek değil, efsanedir, tek olan sonsuz gerçeğe aykırıdır.",
+    "Savaşların çıkmasına ve insanlığın mahvolmasına dinler sebep olmaktadır.",
+    "Din adamları felsefi düşüncenin ve ilmi araştırmaların en büyük düşmanı ve engelidirler.",
+    "Filozofların eserleri, insanlık için mukaddes kitaplardan çok daha faydalıdır.",
+    "Dine bağlı olmanın sebepleri taklit, alışkanlık, köhnelik, tembellik ve hadiselerin meydana getirdiği korkudur.\" Tabiiyyun filozofları İhvan-ı Safa batıniler üzerinde etkili olmuştur."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Tabiiyyun?oldid=35179773",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:13:19Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Tabiiyyun](https://tr.wikipedia.org/wiki/Tabiiyyun?oldid=35179773) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Tabiiyyun",
+    "oldid": 35179773,
+    "revision_timestamp": "2025-04-04T08:17:19Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Tabiiyyun?oldid=35179773",
+    "redirected_from": "Tabiiyyun",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Tabiiyyun",
+        "oldid": 35179773,
+        "permalink": "https://tr.wikipedia.org/wiki/Tabiiyyun?oldid=35179773"
+      }
+    ],
+    "record_id": "tabiiyyun"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "cin-edebiyati",
+  "type": "E5_Event",
+  "title": "Çin edebiyatı",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "Çin",
+  "discipline": "edebiyat",
+  "core_sentence": "Çin edebiyatı, hem geçmişte hem de günümüzde toplumun ve yaşamın yansıması olmanın yanı sıra tek başına bir siyasi meseledir.",
+  "detail_sentences": [
+    "Çin edebiyatı, hem geçmişte hem de günümüzde toplumun ve yaşamın yansıması olmanın yanı sıra tek başına bir siyasi meseledir.",
+    "Mükemmel okuma ve yazma beceri ve belagat sahipleri sıklıkla yüksek seviyede memurluk statüsünü kazanırlardı.",
+    "Bu durum ayrıca çoğunlukla etkin şekilde Çin felsefesinin gelişiminde katkıda bulunma fırsatını sağlardı.",
+    "Üstelik bazı krallar şair ya da edebiyatçı olarak başarı elde etmiştir.",
+    "Zamanın geçmesiyle dilin değişmesi edebiyatı etkilemiştir.",
+    "Sadece sözcük kullanımları ve yapıları değil, dilin telaffuzu da değişmiştir.",
+    "Bu olgu mesela, Çin Hanedanı öncesi şiirlerin çağdaş Çince telaffuzuyla neden artık kafiye yapmamasının açıklamasıdır.",
+    "Buna rağmen bu tür eski şiirler, şiir kuralları nedeniyle klasik veya antik Çince telaffuzlarının yeniden kurulmasında oldukça etkili bir kılavuz haline gelmiştir.",
+    "Bunun dışında Çin edebiyatı, başta Kore, Japonya ve Vietnam olmak üzere Çin'i çevreleyen farklı bölgeleri etkilemiştir.",
+    "Aynı zamanda birçok çeşitli yabancı etki benimsemiştir.",
+    "Li Bai gibi birçok önemli edebiyatçı Çin'in dışında dünyaya gelmiştir.",
+    "Çin edebiyatındaki temel dürtüler özellikle hem İpek Yolu üzerinde karşılaştığı Batılı halklarla hem de güneydeki halklarla bulunduğu irtibatlarla bağlanabilir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/%C3%87in_edebiyat%C4%B1?oldid=37145256",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:05:44Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Çin edebiyatı](https://tr.wikipedia.org/wiki/%C3%87in_edebiyat%C4%B1?oldid=37145256) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Çin edebiyatı",
+    "oldid": 37145256,
+    "revision_timestamp": "2026-05-10T08:33:33Z",
+    "permalink": "https://tr.wikipedia.org/wiki/%C3%87in_edebiyat%C4%B1?oldid=37145256",
+    "redirected_from": "Çin edebiyatı",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Çin edebiyatı",
+        "oldid": 37145256,
+        "permalink": "https://tr.wikipedia.org/wiki/%C3%87in_edebiyat%C4%B1?oldid=37145256"
+      }
+    ],
+    "record_id": "cin-edebiyati"
+  }
+}

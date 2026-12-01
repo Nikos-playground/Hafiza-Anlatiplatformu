@@ -1,0 +1,50 @@
+{
+  "record_id": "eyyubiler",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "selahaddin-eyyubi",
+      "title": "Selahaddin Eyyûbî",
+      "score": 0.99,
+      "reason": "Ortak kavram: müslüman"
+    },
+    {
+      "id": "delhi-sultanligi",
+      "title": "Delhi Sultanlığı",
+      "score": 0.99,
+      "reason": "Ortak kavram: ilan"
+    },
+    {
+      "id": "mescid-i-aksa",
+      "title": "Mescid-i Aksa",
+      "score": 0.99,
+      "reason": "Ortak kavram: geri"
+    },
+    {
+      "id": "abbasiler",
+      "title": "Abbâsîler",
+      "score": 0.99,
+      "reason": "Ortak kavram: müslüman"
+    },
+    {
+      "id": "timur-imparatorlugu",
+      "title": "Timur İmparatorluğu",
+      "score": 0.99,
+      "reason": "Ortak kavram: devleti"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "ingiltere",
+      "title": "İngiltere",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "sinop-arkeoloji-muzesi",
+      "title": "Sinop Arkeoloji Müzesi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

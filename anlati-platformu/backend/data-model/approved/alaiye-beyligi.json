@@ -1,0 +1,57 @@
+{
+  "id": "alaiye-beyligi",
+  "type": "E5_Event",
+  "title": "Alâiye Beyliği",
+  "time_span": {
+    "begin": "1276",
+    "end": "1471"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "tarih",
+  "core_sentence": "Alâiye Beyliği veya Alâiye Karamanlıları, bugünkü Alanya'da kurulmuş bir Türkmen beyliğidir.",
+  "detail_sentences": [
+    "Alâiye Beyliği veya Alâiye Karamanlıları, bugünkü Alanya'da kurulmuş bir Türkmen beyliğidir.",
+    "Kökleri Afşar boyunun Karamanlu oymağından gelmektedir.",
+    "1292 veya 1293'te Karaman Bey'in oğlu Bedreddin Mahmud Bey, Alanya'yı Haçlılardan almıştır.",
+    "Bazı tarihçiler tarafından beyliğin bu fetih ile birlikte kurulduğu kabul edilmekte ve ilk Beyinin de Mahmud Bey olduğu belirtilmektedir.",
+    "Bunun yanı sıra Mahmud Bey'in 1308'deki ölümüne kadar şehrin Karamanoğullarına bağlı olduğunu ve Mahmud Bey'e bağlı olarak şehri yöneten Yusuf Bey'in beyliğin ilk kurucusu olduğu belirtilmektedir.",
+    "İbn Battuta Alanya'ya yaptığı gezi sırasında Yusuf Bey ile tanışmış ve onun bağımsız bir bey olduğunu belirtmiştir.",
+    "Beylik, 1471 yılında Osmanlı egemenliği altına girmiştir.",
+    "Selçuklu sultanlarından Üçüncü Gıyâseddîn Keyhüsrev zamanında, devletin nüfuzu sarsılmaya başladı.",
+    "Alâiye, sık sık Karamanoğullarının baskınına uğruyordu.",
+    "Selçuklu Hanedanı, bu baskınları önlemek için kaleyi devamlı tahkim ettiler.",
+    "1276 senesinde Karamanoğlu Mehmed Bey, büyük bir ordu ile Alâiye ve çevresini ele geçirdi ise de ölümü üzerine, Sultan Üçüncü Gıyâseddîn Keyhüsrev Alâiye'yi geri aldı.",
+    "İkinci Mes’ûd zamanında, Selçuklu Devleti'nde hızlı bir çöküş devri başladı.",
+    "Alâiye, bu dönemde Kıbrıs şövalyelerinin tehdidi altına girdi.",
+    "Bu tehlikeyi önlemek isteyen Karamanoğulları, Mısır Memlûk Sultanlığı'nın da desteğini sağlayarak Alâiye'yi almaya karar verdi.",
+    "1292 senesinde harekete geçen Kerimüddin Karaman Bey'in oğlu Bedreddin Mahmud Bey, Alâiye'yi alarak burada küçük bir beylik kurdu.",
+    "Bedreddin Mahmud Bey, Alâiye'nin fethinde büyük yardımlarını gördüğü Memlûk sultanı Meliku'l-Eşref Sultan Salahuddin Halil'e tâbiiyetini arz ederek, hutbeyi onun adına okuttu.",
+    "Alâiye beyleri, önce Karamanoğulları'na sonra da Memlûklar'a bağlı kaldıklarından, beylik olarak kaydolunmamıştır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Al%C3%A2iye_Beyli%C4%9Fi?oldid=38045065",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:17:07Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Alâiye Beyliği](https://tr.wikipedia.org/wiki/Al%C3%A2iye_Beyli%C4%9Fi?oldid=38045065) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Alâiye Beyliği",
+    "oldid": 38045065,
+    "revision_timestamp": "2026-09-22T20:51:35Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Al%C3%A2iye_Beyli%C4%9Fi?oldid=38045065",
+    "redirected_from": "Alâiye Beyliği",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Alâiye Beyliği",
+        "oldid": 38045065,
+        "permalink": "https://tr.wikipedia.org/wiki/Al%C3%A2iye_Beyli%C4%9Fi?oldid=38045065"
+      }
+    ],
+    "record_id": "alaiye-beyligi"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "record_id": "kore-1950",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "soguk-1947",
+      "type": "E5_Event",
+      "title": "Soğuk Savaş",
+      "score": 0.6,
+      "reason": "Soğuk Savaş çatışmaları"
+    },
+    {
+      "id": "vietnam-1955",
+      "type": "E5_Event",
+      "title": "Vietnam Savaşı",
+      "score": 0.6,
+      "reason": "Soğuk Savaş savaşları"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

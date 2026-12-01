@@ -1,0 +1,47 @@
+{
+  "id": "nwchem",
+  "type": "E5_Event",
+  "title": "NWChem",
+  "time_span": {
+    "begin": "2000",
+    "end": "2000"
+  },
+  "actors": [],
+  "place": "Dünya",
+  "discipline": "mantik",
+  "core_sentence": "NWChem, hem kuantum kimyasal ve hem de moleküler dinamik işlevselliği içeren ab initio bilgisayarlı kimya yazılımıdır.",
+  "detail_sentences": [
+    "NWChem, hem kuantum kimyasal ve hem de moleküler dinamik işlevselliği içeren ab initio bilgisayarlı kimya yazılımıdır.",
+    "ECCE (NWChem için resmi GUI), girdi oluşturma, uzaktan veri gönderme, analiz, geniş görselleştirmeyi destekler.",
+    "Geleneksel iş istasyonu kümelerinin yanı sıra yüksek performanslı paralel süper bilgisayarlarda da çalışacak şekilde tasarlanmıştır.",
+    "Post-Hartree-Fock yöntemleri: MP2, multikonfigürasyonel kendi içinde tutarlı alan (multiconfigurational self-consistent-field / MCSCF), teorik, seçilen konfigürasyon etkileşimi (Cl), Moller-Plesset pertürbasyon teorisi (MP2, MP3, MP4), konfigürasyon etkileşimi (CISD, CISDT, CISDTQ) ve birleştirilmiş küme teorisi (CCSD, CCSDT, CCSDTQ, EOMCCSD, EOMCCSDT, EOMCCSDTQ).",
+    "Ascalaph Designer, model yapımı için ücretsiz ve açık kaynaklı bir yazılım paketi",
+    "Hartree – Fock (kendinden tutarlı alan yöntemi)",
+    "Zamana bağlı yoğunluk fonksiyonel teorisi",
+    "with the included and GUI shell for Windows"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/NWChem?oldid=33965331",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - NWChem](https://tr.wikipedia.org/wiki/NWChem?oldid=33965331) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "NWChem",
+    "oldid": 33965331,
+    "revision_timestamp": "2024-10-07T21:24:08Z",
+    "permalink": "https://tr.wikipedia.org/wiki/NWChem?oldid=33965331",
+    "redirected_from": "NWChem",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "NWChem",
+        "oldid": 33965331,
+        "permalink": "https://tr.wikipedia.org/wiki/NWChem?oldid=33965331"
+      }
+    ]
+  }
+}

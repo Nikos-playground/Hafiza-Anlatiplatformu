@@ -1,0 +1,50 @@
+{
+  "record_id": "teknoloji-felsefesi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "programlama-dili-teorisi",
+      "title": "Programlama dili teorisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: edilir"
+    },
+    {
+      "id": "dunya-savasi",
+      "title": "Dünya savaşı",
+      "score": 0.99,
+      "reason": "Ortak kavram: eski"
+    },
+    {
+      "id": "nancy-cartwright-filozof",
+      "title": "Nancy Cartwright (filozof)",
+      "score": 0.99,
+      "reason": "Ortak kavram: felsefe"
+    },
+    {
+      "id": "fizik-tarihi",
+      "title": "Fizik tarihi",
+      "score": 0.99,
+      "reason": "Ortak kavram: felsefe"
+    },
+    {
+      "id": "bati-felsefesi",
+      "title": "Batı felsefesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: felsefe"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "theano-filozof",
+      "title": "Theano (filozof)",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "uluslararasi-felsefe-olimpiyati",
+      "title": "Uluslararası Felsefe Olimpiyatı",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

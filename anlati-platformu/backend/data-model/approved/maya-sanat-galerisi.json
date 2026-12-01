@@ -1,0 +1,60 @@
+{
+  "id": "maya-sanat-galerisi",
+  "type": "E5_Event",
+  "title": "Maya Sanat Galerisi",
+  "time_span": {
+    "begin": "1950",
+    "end": "1955"
+  },
+  "actors": [],
+  "place": "Türkiye",
+  "discipline": "mantik",
+  "core_sentence": "Maya Sanat Galerisi, İstanbul'un Beyoğlu semtinde 1950-1955 yılları arasında faaliyette bulunmuş özel sanat galerisi.",
+  "detail_sentences": [
+    "Maya Sanat Galerisi, İstanbul'un Beyoğlu semtinde 1950-1955 yılları arasında faaliyette bulunmuş özel sanat galerisi.",
+    "Türkiye'nin ilk uzun soluklu özel sanat galerisidir.",
+    "Açık olduğu beş yıl boyunca gerçekleştirdiği sergilerle Türk kültür ve sanat dünyasında öncü rol oynamış; birçok genç sanatçı ilk sergisini bu galeride açmış ve birçok kişiye sanat eseri satın alma alışkanlığı kazandırmıştır.",
+    "Türkiye'de modern sanat eserlerinin alıcı buldukları bir sanat piyasasının olmadığı ve sanatçıların yabancı elçilikler dışında eserlerini sergileyebilecekleri bir mekan bulamadıkları bir dönemde Adalet Cimcoz tarafından Sabahattin Eyüboğlu'nun desteği ile 25 Aralık 1950'de açıldı.",
+    "Galerinin açılış fikri Cimcoz, Eyüboğlu ve Orhan Veli'nin bir dost meclisinde doğdu.",
+    "Orhan Veli açılışını göremeden yaşamını yitirdi.",
+    "Maya adını Sabahattin Eyüpoğlu bir Anadolu kilimindeki Maya kuşundan esinlenerek koydu.",
+    "Amblemi de bir Şarköy kiliminden çıkarılmış maya kuşu motifinden kaynaklanmaktaydı Galeri, Kallavi Sokak 20 numaradaki iki katlı bir aparmanın giriş katındaki iki odadan ibaret, ulaşımı kolay bir mekan idi.",
+    "İlk sergi, Bedri Rahmi Eyüboğlu, Eren Eyüboğlu, İbrahim Çallı, Cemal Tollu, Balaban ve Agop Arad gibi sanatçıların eserlerinin yer aldığı karma bir sergiydi.",
+    "İlk sergiden sonra on beş günde bir düzenli sergiler düzenlendi.",
+    "Galeride 5 yılda 70'ten fazla sergi düzenlendi.",
+    "Pazar hariç her gün 14:00-19:00 arası açık olan galeride o sırada genç sanatçı adayları olan Kuzgun Acar, Mengü Ertel gibi gençler misaifirleri ağırlamakta, hazırlıklara yardımcı olmakta idi.",
+    "Plastik sanatların yanı sıra fotoğraf, karikatür, mimari, edebiyat gibi sanat dallarına da galeride yer verildi.",
+    "Kuzgun Acar, Ali Teoman Germaner, Ömer Uluç, Nevin Demiryol, Nedim Günsür ilk sergilerini Maya'da açan sanatçılardandı.",
+    "Avni Arbaş, Paris'ten gönderdiği resimlerini sergiledi.",
+    "Füreya, yurtdışından sonra Türkiye'deki ilk sergisini Maya'da açtı.",
+    "Fikret Adil'in resim koleksiyonunun bir kısmı sergilendi.",
+    "Çocuk karikatürleri sergisi, şiirli resim sergisi gibi daha önce denenmemiş yenilikler galeride denendi.",
+    "Açılışından dört yıl sonra galerinin ekonomik sıkıntılar yüzünden kapanması söz konusu olunca bir \"kurtarıcı sergi\" düzenlendi.",
+    "1954 yılındaki bu sergiye rağmen galeri sıkıntıları atlatamadı ve bir yıl sonra 31 Temmuz 1955 tarihinde kapandı."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Maya_Sanat_Galerisi?oldid=36517656",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:17:04Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Maya Sanat Galerisi](https://tr.wikipedia.org/wiki/Maya_Sanat_Galerisi?oldid=36517656) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Maya Sanat Galerisi",
+    "oldid": 36517656,
+    "revision_timestamp": "2025-12-13T17:30:18Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Maya_Sanat_Galerisi?oldid=36517656",
+    "redirected_from": "Maya Sanat Galerisi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Maya Sanat Galerisi",
+        "oldid": 36517656,
+        "permalink": "https://tr.wikipedia.org/wiki/Maya_Sanat_Galerisi?oldid=36517656"
+      }
+    ],
+    "record_id": "maya-sanat-galerisi"
+  }
+}

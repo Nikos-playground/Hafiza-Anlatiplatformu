@@ -1,0 +1,50 @@
+{
+  "record_id": "sicim-teorisi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "kuantum-kutlecekimi",
+      "title": "Kuantum kütleçekimi",
+      "score": 0.99,
+      "reason": "Ortak kavram: genel"
+    },
+    {
+      "id": "kutlecekimsel-elektromanyetizma",
+      "title": "Kütleçekimsel elektromanyetizma",
+      "score": 0.99,
+      "reason": "Ortak kavram: temel"
+    },
+    {
+      "id": "kuantum-termodinamigi",
+      "title": "Kuantum termodinamiği",
+      "score": 0.99,
+      "reason": "Ortak kavram: tek"
+    },
+    {
+      "id": "bilim-kuantum-1925",
+      "title": "Kuantum Mekaniği: Heisenberg ve Schrödinger",
+      "score": 0.99,
+      "reason": "Ortak kavram: temel"
+    },
+    {
+      "id": "kumeler-teorisi",
+      "title": "Kümeler teorisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: denilen"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "heterodoks-ekonomi",
+      "title": "Heterodoks ekonomi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bilim-gorelilik-1905",
+      "title": "Görelilik: Einstein'ın mucize yılı",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

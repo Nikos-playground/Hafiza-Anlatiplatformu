@@ -1,0 +1,37 @@
+{
+  "record_id": "sitoloji",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "boyle-yasasi",
+      "title": "Boyle yasası",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "dovsing",
+      "title": "Dovsing",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "gostergebilim",
+      "title": "Göstergebilim",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "sozlukbilim",
+      "title": "Sözlükbilim",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "taksonomi",
+      "title": "Taksonomi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

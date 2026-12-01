@@ -1,0 +1,54 @@
+{
+  "id": "kon-tiki-kitap",
+  "type": "E5_Event",
+  "title": "Kon-Tiki (kitap)",
+  "time_span": {
+    "begin": "1947",
+    "end": "2006"
+  },
+  "actors": [],
+  "place": "Türkiye",
+  "discipline": "antropoloji",
+  "core_sentence": "Kon-Tiki (Norveççe: Kon-Tiki ekspedisjonen), Norveçli kâşif Thor Heyerdahl'ın 1947 yılında yine kendisinin tasarladığı ve Kon-Tiki adını verdiği arkaik salla yaptığı maceralı Pasifik yolculuğunu anlattığı, 1948 yılında yayımladığı çok satan belgesel kitabının adıdır.",
+  "detail_sentences": [
+    "Kon-Tiki (Norveççe: Kon-Tiki ekspedisjonen), Norveçli kâşif Thor Heyerdahl'ın 1947 yılında yine kendisinin tasarladığı ve Kon-Tiki adını verdiği arkaik salla yaptığı maceralı Pasifik yolculuğunu anlattığı, 1948 yılında yayımladığı çok satan belgesel kitabının adıdır.",
+    "1950 yılında bu keşif yolculuğunu anlatan 77 dakikalık siyah-beyaz bir belgesel film de yapılmış ve bu film 1951'de En İyi Belgesel Film Akademi Ödülü'nü almıştı Dünyanın birçok ülkesinde 70'ten fazla dilde sayısız baskıları yapılan kitap, Türkiye'de ilk kez Doğan Kardeş Yayınları tarafından 1954 yılında yayımlandı.",
+    "Kitabın alt başlığı \"Pasifik Okyanusu'nda Bir Sal Yolculuğu\" idi.",
+    "Baskısında alt başlığı değiştirerek \"Pasifik Okyanusunda Heyecanlı Bir Sal Yolculuğu\" yapmıştır.",
+    "Kelebek Yayınlarının 2006 yılındaki Türkçe baskısında ise \"Kon-Tiki\" adından sonra \"Pasifik'te 100 Gün\" alt başlığı kullanılmıştır.",
+    "Heyerdahl'ın, günümüzde Polinezya'da yaşayan insanların, Kolomb öncesi zamanlarda balsa ağacından yapılmış sallarla buraya deniz yoluyla gelmiş Güney Amerika yerlileri, özellikle de Peru'nun insanları olduğu şeklinde bir teorisi vardı.",
+    "Bu devrimci teorisini kanıtlamak için 8000 kilometrelik söz konusu mesafeyi aynı şartlarla katetmeye karar vermiş ve eski çağlarda da kullanılmış olduğu muhtemel ilkel malzemeleri ve o günün teknolojisini kullanarak kendi inşa ettiği ahşap bir salla sansasyon yaratacak maceralı bir yolculuğa çıkmıştı.",
+    "Peru'dan başlayan ve 101 gün süren bu tehlikelerle dolu ama başarılı geçen yolculukta kendisine beş arkadaşı daha eşlik etmişti.",
+    "Salın inşasında her ne kadar modern malzeme ve araç gereç kullanılmamış olsa da, yolculuk sırasında ekibin yanına aldığı telsiz, sekstant, saat, metal bıçak ve harita gibi çağdaş malzemeler o tarihte tartışmalara yol açmıştı.",
+    "28 Nisan 1947'de başlayan yolculuk 7 Ağustos 1947'de sona ermişti.",
+    "Yolculuğun öyküsünü anlatan ve bol fotoğrafla desteklenmiş kitap İngilizcede ilk kez 1948'de The Kon-Tiki Expedition: By Raft Across the South Seas (Kon-Tiki'nin Keşif Gezisi: Güney Denizleri Boyunca Bir Salla) adıyla, daha sonra da Kon-Tiki: Across the Pacific in a Raft (Kon-Tiki: Pasifik Boyunca Bir Salla) adıyla yayımlandı.",
+    "Kitap (ve tekne), adını İnkaların \"Güneş ve Fırtına Tanrısı\" Tici Viracocha'dan almıştır.",
+    "Heyerdahl'ın orijinal salı şimdi Oslo'da bulunan \"Kon-Tiki Müzesi\"nde sergilenmektedir.",
+    "Kitabın bazı ülkelerdeki yayın yılları ve adlandırmaları şöyledir (Adlandırmalar kitapların üzerlerinde yazıldığı şekliyle aktarılmış, imlâ/baskı hataları düzeltilmemiştir)."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Kon-Tiki_%28kitap%29?oldid=35973207",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:55:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Kon-Tiki (kitap)](https://tr.wikipedia.org/wiki/Kon-Tiki_%28kitap%29?oldid=35973207) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Kon-Tiki (kitap)",
+    "oldid": 35973207,
+    "revision_timestamp": "2025-09-03T18:38:59Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Kon-Tiki_%28kitap%29?oldid=35973207",
+    "redirected_from": "Kon-Tiki (kitap)",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Kon-Tiki (kitap)",
+        "oldid": 35973207,
+        "permalink": "https://tr.wikipedia.org/wiki/Kon-Tiki_%28kitap%29?oldid=35973207"
+      }
+    ],
+    "record_id": "kon-tiki-kitap"
+  }
+}

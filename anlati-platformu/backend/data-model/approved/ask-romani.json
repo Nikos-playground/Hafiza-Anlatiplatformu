@@ -1,0 +1,69 @@
+{
+  "id": "ask-romani",
+  "type": "E5_Event",
+  "title": "Aşk romanı",
+  "time_span": {
+    "begin": "1485",
+    "end": "2001"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "edebiyat",
+  "core_sentence": "Aşk romanı, edebiyat′da bir roman türü.",
+  "detail_sentences": [
+    "Aşk romanı, edebiyat′da bir roman türü.",
+    "Aşk romanı İngilizce konuşulan ülkelerde başta olmak üzere, Batı kültüründe gelişen bir edebi türdür.",
+    "Bu tarz romanlar ikili ilişki üzerine odaklanır.",
+    "İki kişi arasındaki romantik aşk bu romanların karakteristik özelliyidir.",
+    "Bu romanların sonunun \"duygusal tatmin edici ve iyimser biten\" olması gerekmektedir.",
+    "Aşk romanının bir sürü türleri vardır.",
+    "Örneğin, tarihi aşk romanı, romantik aşk romanı, paranormal aşk romanı, fantezi aşk romanı, erotik aşk romanı ve bşk.",
+    "Tarihi aşk romanı iki edebi türün, bir alt türüdür.",
+    "Bu türler Aşk romanı ve Tarihi roman türleridir.",
+    "Tarihi aşk romanlarının bir sürü türleri vardır.",
+    "Örneğin, Dark Ages veya Orta Çağ boyunca Vikingler özelliğinde Viking türü yaranmıştır.",
+    "938-1485 arasındaki devrdeyse ise Medieval türü mevcut olmuştur.",
+    "Tudor türü 1485 ve 1558 yılları arasında İngiltere'de meydana gelmiştir.",
+    "1558 ve 1603 yılları arasında Elizabethan, 1714 ve 1810 yılları arasında Georgian, 1810 ve 1820 yılları arasında Regency, 1832 ve 1901 yılları arasındaki devrin tarihi aşk romanı Victorian adlanıyor.",
+    "2001 yılında, 778 tarihi aşk romanı romantik yayınlanmıştır.",
+    "Erotik aşk romanı denilen romanlar, romantizm ile erotikanın bir karışımıdır.",
+    "Dünya genelinde, bu türdeki romanların büyük çoğunluğu sansürlenmiştir.",
+    "Erotik aşk romanları, güçlü cinsel içeriği ile karakterize olunur; ama diğer romantizmin herhangi unsurlarını içerebilir.",
+    "Erotik aşk romanları daha samimi dil ile yazılıyor.",
+    "Bu romanlar genellikle daha fazla seks sahneleri içerir.",
+    "Erotik aşk romanları adanmış en büyük online sitesi Internet Yetişkin Kitap veritabanıdır.",
+    "Kişiselleştirilmiş aşk romanları, okuyucuların hayal güçlerini harekete geçirmek için tasarlanmıştır.",
+    "Bu tür romanlar, okuyucunun kendisini kahraman olarak görmesine imkan tanır ve roman kurgusu okuyucunun kişisel tercihlerine göre şekillenir.",
+    "Profesyonel yazarlar tarafından hazırlanan bu romanlar, okuyucuların verdikleri cevaplar doğrultusunda kişiselleştirilir ve romanın içeriği okuyucunun isteklerine göre değişebilir.",
+    "Kişiselleştirilmiş aşk romanının yazarı da okuyucunun tercihine göre belirlenebilir.",
+    "Kişiselleştirilmiş aşk romanları, okuyucuların isteklerine göre değişebilen hikâye kurguları ile dikkat çeker ve okuyucuların hayal güçlerine hitap eder.",
+    "Bu tür romanlar, okuyucuların beklentilerine göre şekillenen karakterler ve olaylar sayesinde okuyucuların daha fazla zevk almasını sağlar.",
+    "Kişiselleştirilmiş aşk romanları, okuyucuların kendilerini kahraman olarak görmelerine ve hayal güçlerini harekete geçirmelerine imkan tanır.",
+    "Bunun yanı sıra, bu tür romanlar, okuyucuların aşk hikâyelerini daha da özelleştirmelerine ve yönlendirmelerine olanak tanır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/A%C5%9Fk_roman%C4%B1?oldid=37343946",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:09:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Aşk romanı](https://tr.wikipedia.org/wiki/A%C5%9Fk_roman%C4%B1?oldid=37343946) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Aşk romanı",
+    "oldid": 37343946,
+    "revision_timestamp": "2026-06-16T17:46:11Z",
+    "permalink": "https://tr.wikipedia.org/wiki/A%C5%9Fk_roman%C4%B1?oldid=37343946",
+    "redirected_from": "Aşk romanı",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Aşk romanı",
+        "oldid": 37343946,
+        "permalink": "https://tr.wikipedia.org/wiki/A%C5%9Fk_roman%C4%B1?oldid=37343946"
+      }
+    ],
+    "record_id": "ask-romani"
+  }
+}

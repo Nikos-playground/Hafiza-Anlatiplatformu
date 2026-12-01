@@ -1,0 +1,59 @@
+{
+  "id": "chp-sanat-mukafati",
+  "type": "E5_Event",
+  "title": "CHP Sanat Mükafatı",
+  "time_span": {
+    "begin": "1942",
+    "end": "1950"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "edebiyat",
+  "core_sentence": "CHP Sanat Mükafatı, Cumhuriyet Halk Partisi'nin 1942, 1943, 1945, 1946 ve 1947 yıllarında verdiği ödüldür.",
+  "detail_sentences": [
+    "CHP Sanat Mükafatı, Cumhuriyet Halk Partisi'nin 1942, 1943, 1945, 1946 ve 1947 yıllarında verdiği ödüldür.",
+    "Roman, şiir, tiyatro, müzik, resim, heykel ve mimarî olmak üzere yedi dalda verilmesi planlanmıştır.",
+    "Ödül, her yıl güzel sanatlardan birine veya birkaçına verilmek suretiyle her beş yılda bir devrolunacaktı.",
+    "Kazananlar, Halkevleri’nin kuruluş tarihi olan 19 Şubat’ı takip eden ilk Pazar günü açıklanacaktı.",
+    "Ödülün ilk kez 1942'de roman dalında verilmesi kararlaştırıldı, Sinekli Bakkal'a verildi.",
+    "Ödül; Ulvi Cemal Erkin, Ahmet Adnan Saygun ve Hasan Ferit Alnar arasında paylaştırılmıştır.",
+    "Gerekli hazırlıklar tamamlanamadığı için bu yıl ödül verilmemiştir.",
+    "Ön elemeyi geçen 11 piyesten hiçbiri ödül almamıştır.",
+    "Mimari, Şiir ve Tiyatro olmak üzere üç farklı kategoride verilmiştir.",
+    "Mimari: Mimar Feridun Akozan, Halit Femir, Nezahat Süğüder, Maruf Önal’ın ortaklaşa hazırladıkları (99199) numaralı proje birinci oldu.",
+    "Şiir: Cahir Sıtkı Tarancı \"Otuz Beş Yaş\" adlı şiiriyle birinci oldu.",
+    "Attila İlhan \"Gavurdağlarından Rivayet\" adlı eseriyle ikinci; Fazıl Hüsnü Dağlarca \"Çakırın Destanı\" adlı eseriyle üçüncü olmuştur.",
+    "Piyes: “Toprağın Çocuğu\", \"Çerçi\" ve \"Odun\" adlı eserler 102 eser arasından seçilip jüriye gönderilmiş ancak bu eserlerden hiçbiri ödüle layık görülmemiştir.",
+    "Jüri ilk raporunda birinciliği Necip Fazıl Kısakürek'in \"Sabır Taşı\" adlı piyesine vermiştir.",
+    "Ancak CHP Genel İdare Kurulu bu rapora itiraz etmiş ve eserin şartnamedeki yarışmaya katılım süresini karşılamadığını ileri sürmüştür.",
+    "İtirazlar sonrası jüri ek bir rapor hazırlamış; bu rapora göre birincilik ödülünü kazanmaya haiz bir eser bulunamamıştır.",
+    "İkinciliği, Ahmet Muhip Dıranas; üçüncülüğü ise Bekir Büyükarkın elde etmiştir.",
+    "1947'den sonra herhangi bir ödül verilmemiştir.",
+    "1950'de DP'nin iktidar olmasıyla birlikte yarışma tamamen rafa kalkmıştır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/CHP_Sanat_M%C3%BCkafat%C4%B1?oldid=36715096",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:04:44Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - CHP Sanat Mükafatı](https://tr.wikipedia.org/wiki/CHP_Sanat_M%C3%BCkafat%C4%B1?oldid=36715096) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "CHP Sanat Mükafatı",
+    "oldid": 36715096,
+    "revision_timestamp": "2026-01-26T23:11:19Z",
+    "permalink": "https://tr.wikipedia.org/wiki/CHP_Sanat_M%C3%BCkafat%C4%B1?oldid=36715096",
+    "redirected_from": "CHP Sanat Mükafatı",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "CHP Sanat Mükafatı",
+        "oldid": 36715096,
+        "permalink": "https://tr.wikipedia.org/wiki/CHP_Sanat_M%C3%BCkafat%C4%B1?oldid=36715096"
+      }
+    ],
+    "record_id": "chp-sanat-mukafati"
+  }
+}

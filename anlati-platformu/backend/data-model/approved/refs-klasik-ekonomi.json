@@ -1,0 +1,50 @@
+{
+  "record_id": "klasik-ekonomi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "siyaset-bilimi",
+      "title": "Siyaset bilimi",
+      "score": 0.99,
+      "reason": "Ortak kavram: olsa"
+    },
+    {
+      "id": "chicago-ekonomi-okulu",
+      "title": "Chicago ekonomi okulu",
+      "score": 0.99,
+      "reason": "Ortak kavram: önceki"
+    },
+    {
+      "id": "karma-ekonomi",
+      "title": "Karma ekonomi",
+      "score": 0.99,
+      "reason": "Ortak kavram: devletin"
+    },
+    {
+      "id": "heterodoks-ekonomi",
+      "title": "Heterodoks ekonomi",
+      "score": 0.99,
+      "reason": "Ortak kavram: temel"
+    },
+    {
+      "id": "marksist-ekonomi",
+      "title": "Marksist ekonomi",
+      "score": 0.99,
+      "reason": "Ortak kavram: birçok"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "oklid-mo300",
+      "title": "Öklid: Geometrinin temelleri",
+      "score": 0.98,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "komunist-1848",
+      "title": "Komünist Manifesto",
+      "score": 0.94,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

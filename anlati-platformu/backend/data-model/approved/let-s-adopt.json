@@ -1,0 +1,65 @@
+{
+  "id": "let-s-adopt",
+  "type": "E5_Event",
+  "title": "Let's Adopt",
+  "time_span": {
+    "begin": "2000",
+    "end": "2009"
+  },
+  "actors": [],
+  "place": "Türkiye",
+  "discipline": "sosyoloji",
+  "core_sentence": "Türkiye'de Viktor Larkhill tarafından kurulduğu 8 Ocak 2008'den beri faaliyet gösteren bir hayvan hakları hareketidir.",
+  "detail_sentences": [
+    "Türkiye'de Viktor Larkhill tarafından kurulduğu 8 Ocak 2008'den beri faaliyet gösteren bir hayvan hakları hareketidir.",
+    "Dernek ya da vakıf olarak kayıtlı olmayan Let's Adopt!, genellikle internet üzerindeki sosyal medya olanaklarını ve özellikle Facebook sitesini kullanmaktadır.",
+    "Grup, toplumu hayvan refahı konusunda bilinçlendirmenin ve tehlike altında bulunan ya da kötü durumdaki hayvanları kurtararak onları sahiplendirmenin yanı sıra, devlet organlarını ve karar mekanizmalarını etkilemek için çalışmalar yürütmektedir.",
+    "Başlangıçta yalnızca internet kullanıcısı olan kısıtlı sayıda hayvansever tarafından tanınan Let's Adopt!",
+    "Türk kamuoyunun gündemine ilk kez 2009 yılının Haziran ayında, bakımını Taksim'deki Marmara Oteli'nin üstlendiği yaşlı sokak köpeği Ebru'nun bir grup genç tarafından öldürüldüğü iddiasıyla geldi.",
+    "Ebru'nun katilleri hakkında bilgi sağlayabileceklere 2000 TL ödül vereceğini açıklayan Let's Adopt!, bu sayede birçok gazetede yer aldı.",
+    "Ancak, grubun Türk medyası ile olan ilk karşılaşması bazı tartışmalara da neden oldu.",
+    "Ebru'nun sorumluluğunu üstlendiği söylenen Marmara Oteli, köpeğin ölümünde hiçbir saldırganın rol oynamadığına ve köpeğin doğal nedenlerle öldüğüne ilişkin bir basın açıklaması yaptı.",
+    "Bazı gazeteler grubun Viktor Larkhill isminde bir yabancı tarafından kurulmuş olduğunu söyleyerek, V for Vendetta adlı 80'lerde yaratılmış çizgi romana bir gönderme yapan bu adın gerçek olduğu zannına kapıldılar.",
+    "Bu olaydan sonra daha önce gerçek kimliğini saklayan ve profil fotoğraflarında yalnızca çizgi romandan esinlenmiş bir maske kullanan Viktor Larkhill Facebook profiline kendi resmini koydu.",
+    "Viktor Larkhill henüz gerçek kimliğini açıklamadı.",
+    "Sahiplenen ailenin evde ikinci bir köpeği ya da kedisi olmalıdır.",
+    "Bu kural sahiplenilen hayvanın terkedilmesi riskini en aza indirgemek için uygulanmaktadır.",
+    "Sahiplenilen hayvanın ev içinde aile üyeleriyle birlikte yaşaması gerekmektedir.",
+    "Aldığı hayvana bahçesinde ya da evinin önünde bakmak isteyen adaylara hayvan verilmemektedir.",
+    "Bu kural sahiplenilen hayvanın her zaman güvende olmasını garanti altına almak amacıyla konmuştur.",
+    "Sahiplenilen hayvan çiğ et ile beslenmelidir.",
+    "Sonradan eklenen bu kural, ev hayvanlarının ilerleyen yaşlarda karşılaştığı sorunların çoğunun, hayvanlar için geliştirilmiş ticari besinlerden kaynaklandığı inancı doğrultusunda geliştirilmiştir.",
+    "Hareketin kurucuları, laboratuvarlarda geliştirilmiş yemekler yerine, doğanın milyarlarca yıldır uyguladığı evrim testinden geçmiş olan çiğ beslenme metodunun en sağlıklısı olduğuna inanmaktadır.",
+    "Türkiye'nin konu ile ilgili yasasında benimsemiş olduğu kısırlaştır yaşat prensibine göre hareket etmektedir.",
+    "Türkiye'nin hayvan nüfusunu kontrol altında tutmayla ilgili yasaları da bu yaklaşıma uygundur.",
+    "Bazı belediyelerin köpekleri zehirlediği ya da açlıktan ölmek üzere ormanlarda ölüme terk ettiği iddiaları Avrupa Birliği gündemine de getirilmiştir.",
+    "2009 yılının temmuzundan beri, grup uluslararası alanda kullandığı Let's Adopt!",
+    "Şu ana dek Kanada, Fransa, Almanya, ve ABD'de yerel gruplar oluşturmuştur.",
+    "Bu gruplar yürüttükleri faaliyetlerde Türkiye tabanlı ana grubun yöntem ve prensiplerini benimsemektedir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Let%27s_Adopt?oldid=38375237",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:25:49Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Let's Adopt](https://tr.wikipedia.org/wiki/Let%27s_Adopt?oldid=38375237) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Let's Adopt",
+    "oldid": 38375237,
+    "revision_timestamp": "2026-10-30T21:18:49Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Let%27s_Adopt?oldid=38375237",
+    "redirected_from": "Let's Adopt",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Let's Adopt",
+        "oldid": 38375237,
+        "permalink": "https://tr.wikipedia.org/wiki/Let%27s_Adopt?oldid=38375237"
+      }
+    ],
+    "record_id": "let-s-adopt"
+  }
+}

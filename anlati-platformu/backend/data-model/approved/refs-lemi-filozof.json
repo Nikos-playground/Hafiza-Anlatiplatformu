@@ -1,0 +1,50 @@
+{
+  "record_id": "lemi-filozof",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "lale-devri-dizi",
+      "title": "Lale Devri (dizi)",
+      "score": 0.99,
+      "reason": "Ortak kavram: dizisinde"
+    },
+    {
+      "id": "sophie-freud",
+      "title": "Sophie Freud",
+      "score": 0.83,
+      "reason": "Ortak kavram: aldı"
+    },
+    {
+      "id": "mandira-filozofu",
+      "title": "Mandıra Filozofu",
+      "score": 0.77,
+      "reason": "Ortak kavram: rol"
+    },
+    {
+      "id": "tekkekoy-magaralari-arkeoloji-vadisi",
+      "title": "Tekkeköy Mağaraları Arkeoloji Vadisi",
+      "score": 0.74,
+      "reason": "Ortak kavram: nda"
+    },
+    {
+      "id": "alain-filozof",
+      "title": "Alain (filozof)",
+      "score": 0.73,
+      "reason": "Ortak kavram: filozof"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "gaius-cassius-longinus",
+      "title": "Gaius Cassius Longinus",
+      "score": 0.73,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "oyun-teorisi",
+      "title": "Oyun teorisi",
+      "score": 0.72,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

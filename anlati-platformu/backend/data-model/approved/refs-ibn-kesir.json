@@ -1,0 +1,49 @@
+{
+  "record_id": "ibn-kesir",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "alaiye-beyligi",
+      "title": "Alâiye Beyliği",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "arnavutluk-taki-yahudilerin-tarihi",
+      "title": "Arnavutluk'taki Yahudilerin tarihi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ermenistan-daki-yahudilerin-tarihi",
+      "title": "Ermenistan'daki Yahudilerin tarihi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ii-mursili",
+      "title": "II. Murşili",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "nobirda",
+      "title": "Nobırda",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "prag",
+      "title": "Prag",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "v-muhammed-girnata-emiri",
+      "title": "V. Muhammed (Gırnata emiri)",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

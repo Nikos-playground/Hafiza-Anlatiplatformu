@@ -1,0 +1,31 @@
+{
+  "record_id": "cezayir-tarihi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "el-salvador-daki-yahudilerin-tarihi",
+      "title": "El Salvador'daki Yahudilerin tarihi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ozgur-fransa",
+      "title": "Özgür Fransa",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "schengen-anlasmasi",
+      "title": "Schengen Anlaşması",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "suadit",
+      "title": "Şuadit",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

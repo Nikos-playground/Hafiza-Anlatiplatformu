@@ -1,0 +1,61 @@
+{
+  "id": "dadaloglu",
+  "type": "E5_Event",
+  "title": "Dadaloğlu",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "Anadolu",
+  "discipline": "edebiyat",
+  "core_sentence": "Dadaloğlu (gerçek adı: Veli), Osmanlı Devleti'nin Anadolu Türkmenlerini iskân etme politikasına karşı koymuş bir halk ozanıdır.",
+  "detail_sentences": [
+    "Dadaloğlu (gerçek adı: Veli), Osmanlı Devleti'nin Anadolu Türkmenlerini iskân etme politikasına karşı koymuş bir halk ozanıdır.",
+    "18. yüzyılın son çeyreğinde Kayseri'nin Tomarza ilçesinde doğup 19. yüzyılın ortalarında öldüğü bilinmektedir.",
+    "Çukurova ve Binboğa Dağları arasında yarı göçebe bir hayat sürmüştür.",
+    "Doğum ve ölüm tarihleri hakkında kesin bilgi yoktur.",
+    "Osmanlı İmparatorluğu'nda iki ayrı edebiyat çeşidi vardı.",
+    "Divan Edebiyatı Osmanlı Türkçesi, Farsça ve Arapça kelimelerin harmanlanmış hali ile yazılıyordu.",
+    "Bu dil, günlük konuşmada kullanılmıyordu ve nüfusun çoğu için anlaşılabilir değildi.",
+    "Öte yandan Halk Edebiyatı, halkın kullandığı günlük konuşma dili ile oluşturuluyor ve çoğunlukla sözlü edebiyat eserleri üretiliyordu.",
+    "Halk edebiyatının bilinen en yaygın türü koşma adlı şiir türüdür.",
+    "Koşma şiir türünün özel bir ezgiyle söylenenine ise varsağı denirdi.",
+    "Dadaloğlu Güney Anadolu'da (Nur Dağları ve muhtemelen Toros Dağları) dağlık bölgelerde yaşıyordu.",
+    "Bu isim şairlerin kullandığı mahlas (takma ismi) ismiydi.",
+    "Osmanlı Devleti'nin konar-göçer Avşar, Karsantı (Aladağ), Sırkıntı, Bozdoğan, Kırıntı, Berber, Menemenci gibi Türkmen aşiretlerini yerleşik hayata geçirmek için verdiği uğraş, yer yer başkaldırılara ve çatışmalara neden olmuştur.",
+    "Dadaloğlu'nun şiirleri, yerleşik hayata geçmek istemeyen Türkmen aşiretlerinin sesi ve sözlü tarihi sayılabilir.",
+    "Bu itirazlardan dolayı Osmanlı, Avşarlara tarım arazileri verdi.",
+    "Ama o yine de kabile üyelerinin en geleneksel göçebe yaşam tarzını tercih etti ve Osmanlı'ya karşı mücadele etti.",
+    "Dadaloğlu mücadelesini şiirlerine de yansıtmış, halkının duygularını ve tepkilerini konu almıştı.",
+    "Bunun için şu sözleri söylemiştir: Ferman padişahınsa, dağlar bizimdir!",
+    "Mücadelenin sonunda, Dadaloğlu ile maiyetindeki Avşar ve Cerit Türkmenleri çoğunlukla İç Anadolu Bölgesi'ne yerleşti.",
+    "Dadaloğu Kırşehir'in Kaman ilçesinde ölmüştür.",
+    "Mezarı Kaman'ın Ziyaret Tepe Mahallesinde ilçeye hakim bir noktada bulunmaktadır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Dadalo%C4%9Flu?oldid=38297886",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:19:40Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Dadaloğlu](https://tr.wikipedia.org/wiki/Dadalo%C4%9Flu?oldid=38297886) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Dadaloğlu",
+    "oldid": 38297886,
+    "revision_timestamp": "2026-10-19T11:59:48Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Dadalo%C4%9Flu?oldid=38297886",
+    "redirected_from": "Dadaloğlu",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Dadaloğlu",
+        "oldid": 38297886,
+        "permalink": "https://tr.wikipedia.org/wiki/Dadalo%C4%9Flu?oldid=38297886"
+      }
+    ],
+    "record_id": "dadaloglu"
+  }
+}

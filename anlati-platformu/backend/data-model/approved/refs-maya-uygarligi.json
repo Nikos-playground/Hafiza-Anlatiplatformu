@@ -1,0 +1,50 @@
+{
+  "record_id": "maya-uygarligi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "maya-dilleri",
+      "title": "Maya dilleri",
+      "score": 0.99,
+      "reason": "Ortak kavram: orta"
+    },
+    {
+      "id": "maya-el-yazmalari",
+      "title": "Maya el yazmaları",
+      "score": 0.99,
+      "reason": "Ortak kavram: orta"
+    },
+    {
+      "id": "maya-biyoloji",
+      "title": "Maya (biyoloji)",
+      "score": 0.99,
+      "reason": "Ortak kavram: yıl"
+    },
+    {
+      "id": "penn-muzesi",
+      "title": "Penn Müzesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: orta"
+    },
+    {
+      "id": "iii-fernando",
+      "title": "III. Fernando",
+      "score": 0.99,
+      "reason": "Ortak kavram: hüküm"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "islam-fetih-636",
+      "title": "Yermük Savaşı",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "osmanli-imparatorlugu",
+      "title": "Osmanlı İmparatorluğu",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

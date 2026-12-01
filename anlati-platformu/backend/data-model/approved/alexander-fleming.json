@@ -1,0 +1,66 @@
+{
+  "id": "alexander-fleming",
+  "type": "E5_Event",
+  "title": "Alexander Fleming",
+  "time_span": {
+    "begin": "1881",
+    "end": "1955"
+  },
+  "actors": [],
+  "place": "Çin",
+  "discipline": "antropoloji",
+  "core_sentence": "1901'de 20 yaşındayken, amcası John Fleming'den kendisine bir miktar para miras kaldı.",
+  "detail_sentences": [
+    "1901'de 20 yaşındayken, amcası John Fleming'den kendisine bir miktar para miras kaldı.",
+    "Fleming'in laboratuvarı her zaman dağınık olurdu, fakat 1928 yılının eylül ayında bu durum bir avantaja dönüştü, laboratuvarın dört bir yanına dağılmış türlü deneyleri bir düzene sokmaya çalışıyordu.",
+    "Fleming her iki keşfini de 1920'li yıllarda rastlantılar sonucu yapmıştır.",
+    "Fleming, ressam James McNeil Whistler'ın daveti sonucu 1891'de kurulmuş olan ve her daldan sanatkarı bünyesinde kabul eden Chelsea Sanat Kulübünün de üyelerindendir.",
+    "Parayı tıp fakültesine gitmek için kullanmaya karar verdi; kardeşi Tom Fleming gibi doktor olmak istiyordu.",
+    "İlki olan lizozim, Fleming'in içinde bir bakteri ağı olan kapların içine hapşırması sonucu bulundu.",
+    "Fleming genelde bahçe toprağı ile çalışırdı, bu da bir kimyager için zor bir işti; çünkü bahçe toprağını analiz etmek, elemek ve içinde doğru mantarları yetiştirmek uzun ve zahmetli bir süreçti.",
+    "Fleming, gerçekleştirdikleri sayesinde 1944 yılında şövalyelik unvanını aldı.",
+    "Fleming, Florey ve Chain, 1945 Nobel Fizyoloji veya Tıp Ödülünü kazandı.",
+    "Fleming, 11 Mart 1955 tarihinde 73 yaşındayken kalp krizi sonucu öldü.",
+    "Mary's Hospital) (\"Aşılama Bölümünde\") görev yaptığı 1924-1948 yılları arasında bilim çalışmalarında bulundu.",
+    "1927 yılından başlayarak penicillium cinsi içinde bir küfün özellikleri üzerinde incelemeler yaptı. Çıbanlara sebep olan bakterilerin üretilmesi sırasında havadan gelen bazı sporların saf kültürü mavi-yeşil renkli bir küf lekesi gibi çevrelediğini ve bakterileri öldürdüğünü tespit etti.",
+    "Aynı sene penicillium üzerindeki bakteriyolojik tetkiklerini bitirmesine rağmen maddeyi üretmek için maddi imkânı olmadığından 1939 yılına kadar bekledi.",
+    "Londra'da hastanede bulunduğu 1924-1948 yılları arasında bilimsel çalışmalarda bulundu.",
+    "Bunun önemini hemen kavradı ve bir yıl sonra (1929'da) Penisilin adını verdiği keşfi hakkında bir makale yayımladı.",
+    "İki arkadaşı ile birlikte 1945 yılında Nobel Tıp Ödülünü kazandı.",
+    "1903'te Paddington'daki St Mary's Hospital Medical School'a kaydoldu.",
+    "Dünya Savaşında milyonların hayatını kurtarmış olmak Fleming için çok daha büyük bir onur olacaktı.",
+    "Fleming mikrop boyamalarıyla kulübe kabul edilmiştir; çünkü bakteriler görünmezdir ama Fleming onları parlak renklere boyayarak görünür kıldı ve bu yöntem bugün bile laboratuvarlarda kullanılmaktadır.",
+    "Hart'ın kaleme aldığı “List of the Most Influential Figures in History” (En Etkin 100 - Sabah Kitapları, 1994) isimli eserde 43'üncü sırada yer aldı.",
+    "Cephelerdeki hizmeti sırasında askerlerin enfeksiyonlar sonucu korkunç ölümlerine şahit olmuştu, savaşın bitiminden sonra St.",
+    "Mary's Hospital'a geri döndü ve çalışmalarını antiseptikler üzerinde yoğunlaştırdı.",
+    "Sıraya koyarken her birini dikkatle inceliyordu ki ilginç bir mantar kolonisi keşfetti, mantarlar Staphylococcus aureus bakterisi tarafından sarılmış kaplarda yetişmişlerdi.",
+    "Fakat dikkatle incelendiğinde görülecekti ki bu mantarlar, zararlı olma potansiyeli olan bakterileri yıkıyordu.",
+    "Buluşun bugünkü haline gelmesi iki farklı bilim adamına kalmıştı, Howard Florey ve Ernst Boris Chain, penisilininin geliştirilip etkili bir hale getirilmesini sağladılar.",
+    "Birkaç gün sonra fark etti ki mukusla temas eden bölgedeki bakteriler ölmüştü.",
+    "Buluşuyla modern tıbbın antibiyotiklere bakışını değiştirmiş, milyonların yaşamını kurtarmıştır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Alexander_Fleming?oldid=38063863",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Alexander Fleming](https://tr.wikipedia.org/wiki/Alexander_Fleming?oldid=38063863) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Alexander Fleming",
+    "oldid": 38063863,
+    "revision_timestamp": "2026-09-25T19:20:51Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Alexander_Fleming?oldid=38063863",
+    "redirected_from": "Alexander Fleming",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Alexander Fleming",
+        "oldid": 38063863,
+        "permalink": "https://tr.wikipedia.org/wiki/Alexander_Fleming?oldid=38063863"
+      }
+    ]
+  }
+}

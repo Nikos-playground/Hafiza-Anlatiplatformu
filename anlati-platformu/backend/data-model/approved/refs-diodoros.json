@@ -1,0 +1,25 @@
+{
+  "record_id": "diodoros",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "alfabe-tarihi",
+      "title": "Alfabe tarihi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "yazi-tarihi",
+      "title": "Yazı tarihi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "yesil-hat-israil",
+      "title": "Yeşil Hat (İsrail)",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

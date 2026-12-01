@@ -1,0 +1,37 @@
+{
+  "record_id": "ic-savas",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "bireycilik",
+      "title": "Bireycilik",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "film-teorisi",
+      "title": "Film Teorisi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ideal-tip",
+      "title": "İdeal tip",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "marcello-musto",
+      "title": "Marcello Musto",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "menachem-friedman",
+      "title": "Menachem Friedman",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

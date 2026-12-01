@@ -1,0 +1,62 @@
+{
+  "id": "misir-bitki",
+  "type": "E5_Event",
+  "title": "Mısır (bitki)",
+  "time_span": {
+    "begin": "1600",
+    "end": "1949"
+  },
+  "actors": [],
+  "place": "Mısır",
+  "discipline": "bilim",
+  "core_sentence": "Mısır (Zea mays), genellikle çok nemli iklim bölgelerinde yetiştirilebilen bir tarım bitkisi.",
+  "detail_sentences": [
+    "Mısır (Zea mays), genellikle çok nemli iklim bölgelerinde yetiştirilebilen bir tarım bitkisi.",
+    "Meksika ve Orta Amerika kökenlidir.",
+    "Mısırda lisin ve triptofan proteinin biyolojik değeri de aminoasitlerin limite edici etkisi altındadır.",
+    "Tanesindeki ham yağ yulaftan sonra en yüksek değer veren besin maddesidir.",
+    "Sınıflandırma koçan sekli, tane şekli, tane iriliği, sıralar arası açıklık, koçan ucundaki boşluk ve somak rengine bakılarak yapılır.",
+    "1600 yıllarında Suriye yoluyla Mısır'dan İstanbul'a \"Mısır buğdayı\" ya da \"Mısır darısı\" adıyla gelmiştir.",
+    "Zaman içinde de kısaltılarak (dil biliminde ellipse adı verilen olay) mısır adını almıştır.",
+    "Ayrıca Anadolu'da mısır en çok Doğu Karadeniz bölgesinde ekildiğinden ve Karadeniz bölgesine mısırı Laz denizciler yaydığından dolayı mısıra \"Laz otu\" ya da kısaca \"lazut /lazot \" da deniyordu.",
+    "Bununla beraber günümüzde bu tabir kullanılmamaktadır.",
+    "Mısır, Avrupa'ya Osmanlı'dan yayıldığı için birçok Avrupa dilinde mısır \"Türk buğdayı\" olarak isimlendirilmişti.",
+    "Orta Asya Türkleri ise mısıra benzeyen bir bitkiyi cugan adıyla tanımlıyordu.",
+    "Mısırın kökeni bilim insanları tarafından uzun zamandır tartışılan bir konudur.",
+    "İsviçreli botanikçi Augustin Pyramus de Candolle bu konu üzerinde ayrıntılı çalışma yapan ilk bilim insanlarından biridir.",
+    "Candeolle tarafından ortaya atılan, mısırın Amerika kökenli olması fikri bilim insanları tarafından kabul edilmiştir ve Edward Enfield'in 1866'da yayınlanmış olan Indian Corn: Its Value, Culture, and Uses kitabında mısırın kökeninin kesinleştiği ele alınmıştır.",
+    "Yine de 20. yüzyıl boyunca tartışmalar devam etmiştir.",
+    "Çin'de bulunan bir mısır çeşidinde daha önce bilinmeyen bir endosperm türü keşfedilmesinin ardından Guy N.",
+    "Collins, mısırın Kristof Kolomb'dan önce, Asya'da bilinen bir bitki olmuş olabileceği öne sürülmüştür.",
+    "Assam mısırları üzerine C.R Anderson ve Edgar Stonor tarafından 1949 yılında benzer bir çalışma yapılmıştır.",
+    "Bazı bilim insanları, Asya ve Amerika arasında kültürel benzerlikler olduğunu ve bu benzerliklerin Kristof Kolomb'dan önce ortak bir merkezden yayıldığına (\"difüzyon\") inanıyorlardı.",
+    "Carter, Thor Heyerdahl ve Carl Sauer, Stonor ve Anderson tezini kabul etmiş ancak Elmer Drew Merrill yayılım kuramları için yeterli kanıt olmadığını ortaya atmıştır.",
+    "Merrill'a göre 15. yüzyıldan beri işleyen ticaret yolundan bitkiler Asya'ya ulaşmış olabilir.",
+    "Üstelikle Ping-Ti Ho'un tarihi Çin kaynakları üzerinde yaptığı önemli çalışması mısırın 16. yüzyıldan önce Çin'de bulunmadığını ispatlamıştır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/M%C4%B1s%C4%B1r_%28bitki%29?oldid=38308894",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:39:18Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Mısır (bitki)](https://tr.wikipedia.org/wiki/M%C4%B1s%C4%B1r_%28bitki%29?oldid=38308894) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Mısır (bitki)",
+    "oldid": 38308894,
+    "revision_timestamp": "2026-10-22T07:40:16Z",
+    "permalink": "https://tr.wikipedia.org/wiki/M%C4%B1s%C4%B1r_%28bitki%29?oldid=38308894",
+    "redirected_from": "Mısır (bitki)",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Mısır (bitki)",
+        "oldid": 38308894,
+        "permalink": "https://tr.wikipedia.org/wiki/M%C4%B1s%C4%B1r_%28bitki%29?oldid=38308894"
+      }
+    ],
+    "record_id": "misir-bitki"
+  }
+}

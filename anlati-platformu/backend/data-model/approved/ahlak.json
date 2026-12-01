@@ -1,0 +1,73 @@
+{
+  "id": "ahlak",
+  "type": "E5_Event",
+  "title": "Ahlak",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "felsefe",
+  "core_sentence": "Ahlak ya da sağtöre, kelimenin en dar anlamıyla, neyin doğru veya yanlış sayıldığı (sayılması gerektiği) anlamına gelir.",
+  "detail_sentences": [
+    "Ahlak ya da sağtöre, kelimenin en dar anlamıyla, neyin doğru veya yanlış sayıldığı (sayılması gerektiği) anlamına gelir.",
+    "Terim genellikle kültürel, dinî, dünyevi ve felsefi topluluklar tarafından, insanların (öznel olarak) çeşitli davranışlarının yanlış veya doğru oluşunu belirleyen bir yargı ve ilkeler sistemi kavramı ve/veya inancı için kullanılır.",
+    "Ahlak, kelimesinin etimolojik kökeninin Arapça \"hulk\" sözcüğüne dayandığı bilinir.",
+    "Arapça \"hulk\", \"huy\" anlamına gelmektedir.",
+    "Arapça “ahlak-ı hamide” ve “ahlak-ı hasene” iyi ahlak; “ahlak-ı zemime” ve “ahlak-ı seyyie” ise kötü ahlak anlamlarına gelmektedir.",
+    "Ahlak tek bir tanıma haiz olmasa da üzerine yapılan tanımlar şu iki başlıkta toparlanabilirler: Tanımlayıcı ahlak: Evrensel bir anlayışa değil toplum yahut topluluklarca oluşturulup davranışlara yön veren kurallar bütününe yapılan vurgudur -ki bu durumda ahlakın evrensel olduğu görüşü yadsınır-.",
+    "Normatif ahlak: Tanımlayıcı ahlakın aksine topluluksal ögelerden -gelenek vs- bağımsız biçimde tüm rasyonel kişilerce onaylanacak olan kurallardır.",
+    "Ahlak bu tanımlardan hareketle \"doğru davranış kuralları\" olarak tanımlanabilir.",
+    "Bu kuralların kuramsal özüyse etik dalıyla incelenir.",
+    "Etik kavramı ahlakla eşanlamlı kullanılsa da bu doğru değildir.",
+    "Etik, davranışların alacağı \"doğruluk\" ve \"yanlışlık\" değerlerinin kuramıyken ahlak, etiğin uygulamasıdır.",
+    "Bunun yanı sıra ahlak olgusu daha kişiselken etik olgusu toplumsaldır.",
+    "Şöyle özetlenebilir: Ahlakı sistematik biçimde inceleyen dal, felsefenin bir dalı olan etiktir.",
+    "Etik, çeşitli soru ve sorunları sorar ve bunları inceler; birisinin belirli (spesifik) bir durumda nasıl davranması (\"uygulamalı etik\"), birisinin Ahlaki bir durum veya görüşü nasıl kanıtlayacağı (\"normatif etik\") ve birisinin etik veya Ahlakın kökten yapısını nasıl anlayacağı (\"meta-etik\") gibi.",
+    "Örneğin, bugün ABD'de kürtajın Ahlaki açıdan izin verilebilir, bunun uygun bir eylem olup olmadığı uygulamalı etikte tartışılan güncel sorulardandır.",
+    "Normatif etikteki yaygın bir soru da, kişinin birisini korumak amacıyla yalan söylemesinin Ahlaki olarak savunulup savunulamayacağıdır.",
+    "Meta-etik ise, \"iyi\"nin varlığını nasıl doğruladığımızı yoksa her şeyin göreceli olduğunu ve Ahlakın sadece birisinin tercihlerinin ifadesi olup olmadığı sorularını sorar ve inceler.",
+    "İyiye ve doğruya yönelmiş eylemi talep eden kurallardır.",
+    "Bazı davranışlara üstün değerler yüklenerek yapılması teşvik edilir.",
+    "Ahlak kuralları bireylerin davranışlarını düzenlemeyi amaçlayan, bunu yaparken de iyi ya da kötü, doğru ya da yanlış davranışın ne olduğu sorusuna cevaplar veren kuralların tümüdür.",
+    "Yani dışarıdan bir zorlama olmadan kendiliğinden uygulanır.",
+    "Fakat Ahlakın nasıl edinildiği ayrı bir tartışma konusudur.",
+    "A) Subjektif (Öznel) Ahlak: Ahlakın doğuştan edinildiği, kişinin yaratılışından kaynaklandığı öne sürülür.",
+    "Bu nedenle kişinin kendisine yaptığı telkinlerle oluşur.",
+    "Vicdan önemli ve belirleyici bir kavram olarak görülür.",
+    "Vicdan: İnsanın iyiyi veya kötüyü ayırt etmesini sağlayan, doğruyu veya yanlışı bulduran içsel güç ve yetenektir.",
+    "Özellikle hakimlerin (yargıçların) vicdani kanaatleriyle ve bağımsız olarak yani baskı altında kalmadan, kimseden tavsiye ve telkin almadan karar vermeleri gerekir.",
+    "Arapçada sözcüğün kökeninde “bulmak” manası vardır. (“Bulunç” sözcüğü Anadolu'da bazı yörelerde “Vicdan” anlamında kullanılır.) B) Objektif (Nesnel) Ahlak: Ahlakın sonradan edinildiği, aile, okul, çevre, din gibi kurumlar aracılığıyla toplum tarafından bireye aktarıldığı kabul edilir.",
+    "Felsefedeki “Tabula Rasa” (Boş Levha) anlayışı savunulur.",
+    "Bu anlayışa göre insan zihni boş bir levha (tablo) gibidir.",
+    "Doğumda insan zihni boştur ve sonradan toplumsal etkileşimle doldurulur.",
+    "Bu nedenle Objektif Ahlak bireyin diğer insanlara nasıl davranacağını belirler.",
+    "The Definition of Morality Boston College's Morality Lab"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Ahlak?oldid=38216744",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:32:26Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Ahlak](https://tr.wikipedia.org/wiki/Ahlak?oldid=38216744) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Ahlak",
+    "oldid": 38216744,
+    "revision_timestamp": "2026-10-09T20:48:59Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Ahlak?oldid=38216744",
+    "redirected_from": "Ahlak",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Ahlak",
+        "oldid": 38216744,
+        "permalink": "https://tr.wikipedia.org/wiki/Ahlak?oldid=38216744"
+      }
+    ],
+    "record_id": "ahlak"
+  }
+}

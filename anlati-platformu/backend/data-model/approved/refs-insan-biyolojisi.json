@@ -1,0 +1,50 @@
+{
+  "record_id": "insan-biyolojisi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "evrimsel-antropoloji",
+      "title": "Evrimsel antropoloji",
+      "score": 0.99,
+      "reason": "Ortak kavram: birçok"
+    },
+    {
+      "id": "tibbi-antropoloji",
+      "title": "Tıbbi antropoloji",
+      "score": 0.99,
+      "reason": "Ortak kavram: farklı"
+    },
+    {
+      "id": "biyolojik-antropoloji",
+      "title": "Biyolojik antropoloji",
+      "score": 0.99,
+      "reason": "Ortak kavram: birçok"
+    },
+    {
+      "id": "formal-bilim",
+      "title": "Formal bilim",
+      "score": 0.99,
+      "reason": "Ortak kavram: farklı"
+    },
+    {
+      "id": "insanlik-tarihi",
+      "title": "İnsanlık tarihi",
+      "score": 0.99,
+      "reason": "Ortak kavram: şekilde"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "mimari-teknoloji",
+      "title": "Mimari teknoloji",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "matematiksel-sosyoloji",
+      "title": "Matematiksel sosyoloji",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

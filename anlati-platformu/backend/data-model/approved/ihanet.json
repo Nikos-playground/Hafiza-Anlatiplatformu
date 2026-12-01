@@ -1,0 +1,53 @@
+{
+  "id": "ihanet",
+  "type": "E5_Event",
+  "title": "İhanet",
+  "time_span": {
+    "begin": "2001",
+    "end": "2001"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "antropoloji",
+  "core_sentence": "İhanet, kişilerarası ilişkilerde, kuruluşlar arasında veya bireyler ve kuruluşlar arasında bir ilişki içinde ahlaki ve psikolojik çatışma üreten varsayımsal bir sözleşmenin, güvenin veya itimatın bozulması veya ihlalidir.",
+  "detail_sentences": [
+    "İhanet, kişilerarası ilişkilerde, kuruluşlar arasında veya bireyler ve kuruluşlar arasında bir ilişki içinde ahlaki ve psikolojik çatışma üreten varsayımsal bir sözleşmenin, güvenin veya itimatın bozulması veya ihlalidir.",
+    "Genellikle ihanet, rakip bir grubu veya kişiyi destekleme eylemidir veya bir tarafın diğerlerinden daha önce karar verdiği veya varsayılan normlardan tamamen kopmasıdır.",
+    "Başkalarına ihanet eden birine hain denir.",
+    "İhanet aynı zamanda yaygın olarak kullanılan bir edebi unsurdur, ayrıca filmler ve TV dizileri gibi kurgularda da kullanılır ve genellikle bir olay örgüsüyle ilişkilendirilir veya bir olay örgüsü olarak kullanılır.",
+    "Sırasıyla The Ambiguities of Betrayal ve Frames of Deceit kitaplarının yazarları olan filozof Judith Shklar ve Peter Johnson, net bir tanımı bulunmamakla birlikte ihanetin edebiyat yoluyla daha etkili bir şekilde anlaşıldığını iddia ederler.",
+    "Jackson, neden net bir tanıma ihtiyaç duyulduğunu şöyle açıklıyor: İhanet hem bir \"halk\" hem de bir filozof sorunudur.",
+    "Filozoflar ihanet kavramını açıklığa kavuşturabilmeli, onu diğer ahlaki kavramlarla karşılaştırabilmeli ve ihanet durumlarını eleştirel bir şekilde değerlendirebilmelidir.",
+    "Pratik düzeyde insanlar ihaneti dürüst bir şekilde anlamlandırabilmeli ve aynı zamanda onunla başa çıkmak, onun tarafından saldırıya uğramamak için sonuçlarını hafifletebilmelidir.",
+    "İhtiyacımız olan şey, gerçek ve yalnızca algılanan ihanet arasında ayrım yapan ve aynı zamanda gerçek hayatta iddia edilen ihanetin değerlendirilmesi için sistematik rehberlik sağlayan kavramsal olarak açık bir ihanet tanımıdır.",
+    "Ben-Yehuda'nın 2001 tarihli çalışması (\"İhanetler ve Güven ve Sadakat İhlalleri\"), açıklayıcı araçlar olarak sadakat, güven ve ahlaki sınırları kullanarak her türlü ihaneti ve vatana ihaneti analitik bir çerçeve altında birleştirdi.",
+    "İhanet travması, travma sonrası stres bozukluğuna benzer semptomlara sahiptir ancak amnezi ve ayrışma unsuru muhtemelen daha fazladır.",
+    "Geleneksel travma sonrası stres bozukluğu (TSSB) ile ihanet travması arasındaki temel fark, ilkinin öncelikle korkudan kaynaklandığı düşünülürken, ihanet travmasının aşırı öfkeye bir tepki olmasıdır.",
+    "Korku ve öfke savaş ya da kaç tepkisinin iki yüzüdür ve bu nedenle en güçlü ve en temel psikolojik duygularımızdır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/%C4%B0hanet?oldid=38501652",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:52:35Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - İhanet](https://tr.wikipedia.org/wiki/%C4%B0hanet?oldid=38501652) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "İhanet",
+    "oldid": 38501652,
+    "revision_timestamp": "2026-11-07T00:46:56Z",
+    "permalink": "https://tr.wikipedia.org/wiki/%C4%B0hanet?oldid=38501652",
+    "redirected_from": "İhanet",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "İhanet",
+        "oldid": 38501652,
+        "permalink": "https://tr.wikipedia.org/wiki/%C4%B0hanet?oldid=38501652"
+      }
+    ],
+    "record_id": "ihanet"
+  }
+}

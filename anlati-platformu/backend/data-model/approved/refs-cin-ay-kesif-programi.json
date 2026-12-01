@@ -1,0 +1,50 @@
+{
+  "record_id": "cin-ay-kesif-programi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "galileo-uzay-araci",
+      "title": "Galileo (uzay aracı)",
+      "score": 0.99,
+      "reason": "Ortak kavram: ekim"
+    },
+    {
+      "id": "kuyruklu-yildiz",
+      "title": "Kuyruklu yıldız",
+      "score": 0.99,
+      "reason": "Ortak kavram: nden"
+    },
+    {
+      "id": "ay-1969",
+      "title": "Ay'a iniş",
+      "score": 0.99,
+      "reason": "Ortak kavram: uzay"
+    },
+    {
+      "id": "bilim-uzay-1969",
+      "title": "Ay'a İniş: Apollo 11",
+      "score": 0.99,
+      "reason": "Ortak kavram: uzay"
+    },
+    {
+      "id": "kaliforniya-teknoloji-enstitusu",
+      "title": "Kaliforniya Teknoloji Enstitüsü",
+      "score": 0.99,
+      "reason": "Ortak kavram: ulusal"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "sputnik-1957",
+      "title": "Sputnik: uzay çağının başlangıcı",
+      "score": 0.78,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kazakistan-da-bilim-ve-teknoloji",
+      "title": "Kazakistan'da bilim ve teknoloji",
+      "score": 0.77,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

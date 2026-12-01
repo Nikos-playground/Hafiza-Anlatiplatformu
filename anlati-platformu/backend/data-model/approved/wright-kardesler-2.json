@@ -1,0 +1,40 @@
+{
+  "id": "wright-kardesler-2",
+  "type": "E5_Event",
+  "title": "Wright Kardeşler",
+  "time_span": {
+    "begin": "1006",
+    "end": "1948"
+  },
+  "actors": [],
+  "place": "Çin",
+  "discipline": "tarih",
+  "core_sentence": "Wilbur Wright, kaynak metinde belgelenen bir konudur.",
+  "detail_sentences": [
+    "Wilbur Wright, kaynak metinde belgelenen bir konudur."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Wright_Karde%C5%9Fler?oldid=38144602",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Wright Kardeşler](https://tr.wikipedia.org/wiki/Wright_Karde%C5%9Fler?oldid=38144602) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Wright Kardeşler",
+    "oldid": 38144602,
+    "revision_timestamp": "2026-10-04T12:23:06Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Wright_Karde%C5%9Fler?oldid=38144602",
+    "redirected_from": "Wilbur Wright",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Wright Kardeşler",
+        "oldid": 38144602,
+        "permalink": "https://tr.wikipedia.org/wiki/Wright_Karde%C5%9Fler?oldid=38144602"
+      }
+    ]
+  }
+}

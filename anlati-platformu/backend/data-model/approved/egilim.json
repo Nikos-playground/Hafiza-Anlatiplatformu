@@ -1,0 +1,64 @@
+{
+  "id": "egilim",
+  "type": "E5_Event",
+  "title": "Eğilim",
+  "time_span": {
+    "begin": "1600",
+    "end": "2008"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "sosyoloji",
+  "core_sentence": "Eğilim bireysel ve toplumsal eğilim olmak üzere 2 şekilde incelenir.",
+  "detail_sentences": [
+    "Eğilim bireysel ve toplumsal eğilim olmak üzere 2 şekilde incelenir.",
+    "Sosyolojiye göre eğilim (trend) toplumun genelinde uzun bir süreliğine popüler olan şeydir.",
+    "Yatırımcılar genellikle belirli hisse senetleri hakkında veya bir bütün olarak ekonominin yönü hakkında farklı görüşlere sahiptirler.",
+    "Her işlem gününde, farklı beklentiler göz önüne alındığında çeşitli fiyatlarla alım satım yapan iyimser kişilerle ve kötümser kişiler arasındaki mücadeleye benzemektedir.",
+    "Borsaya temsil ettiği şirketler hakkında var olan tüm bilgilerin bir araya getirildiği söylenir ve bu fiyat olarak kendini gösterir.",
+    "İyimserler hükmettiğinde, fiyatlar yukarı doğru eğilim gösterir ve boğa piyasasında olduğumuzu söyleriz.",
+    "Tam tersi olduğunda ve fiyatlar düşüş eğilimi gösterdiğinde, ayı piyasasındayızdır.",
+    "Boğa piyasası, ekonomideki her şeyin objektif olarak iyi çalıştığı zamanlardır: insanlar iş bulur ve işsizlik düşer, ekonomi gayrisafi yurt içi hasıla (GSYİH) ile ölçülerek büyür ve hisse senedi fiyatları da yükselir.",
+    "Bir boğa piyasasında hisse senedi toplamak tartışmasız daha kolay çünkü her şey yukarıya doğru tırmanıyor.",
+    "Bir kişi iyimser ise ve hisse senetlerinin fiyatlarının yükseleceğine inanıyorsa, ona boğa denir ve yükseliş görünümüne sahip olduğu söylenir.",
+    "Boğa piyasaları sonsuza kadar sürmez ve hisse senetleri aşırı değerlenirse bazen tehlikeli durumlara neden olabilirler.",
+    "Aslında, boğa piyasasının ciddi bir biçimi, hisse senedi fiyatlarının yükselen yörüngesinin artık temellerle uyuşmadığı bir balon olarak bilinir ve iyimser düşünce tamamen devralır.",
+    "Tarihsel olarak balonlar, 1600'lü yılların Lale Çılgınlığı'na kadar uzanır – lale soğanlarının fiyatı o kadar yükselmişti ki, bir tanesi bir evden daha fazla değere sahipti.",
+    "2008 Ekonomik Krizi'ne yol açan 2008'deki emlak balonu da buna örnek verilebilir.",
+    "Gerçeklik, aşırı şişirilmiş fiyatlarla yakalandığında balonlar patlar.",
+    "Yatırımcıların bir balonun içinde olduklarını tespit edebilmek zor ve ne zaman patlayacaklarını önceden tahmin etmek daha zordur.",
+    "Bir ayı piyasası, gayriresmî olarak geniş endekslerde %20 düşüş olarak tanımlanır.",
+    "Ekonominin durgunluğun içinde ya da yakınında olduğu, işsizliğin arttığı, şirket karının düştüğü ve GSYİH'nin azaldığı zamanlarda ayı piyasaları yaşanıyor.",
+    "Ayı piyasaları, yatırımcıların karlı hisse senedi seçmelerini zorlaştırıyor.",
+    "Bunun bir çözümü, hisse senetlerinin fiyatları düştüğünde açığa satış yoluyla kâr etmektir.",
+    "Başka bir strateji, ayı piyasasının sonuna yaklaştığını hissedene kadar kenarda beklemek, sadece boğa piyasası beklentisiyle satın almaya başlamaktır.",
+    "Ayı piyasaları, tipik olarak hisse senedi piyasasındaki oynaklığın artmasıyla ilişkilidir, çünkü yatırımcılar genellikle kazançlarını duygusal düzeyde takdir ettiklerinden daha çok kayıplardan korkmaktadırlar.",
+    "İnsanlar her zaman akılcı katılımcılar değildir – özellikle de para ve yatırım söz konusu olduğunda.",
+    "Ayı piyasası süresince, fiyatların bazı temel fiyat seviyelerine düzgün veya rasyonel bir şekilde düşmemekte, aksine piyasa katılımcıları panik içinde aşırı tepki gösterirler ve fiyatları makul değerlemelerin altına düşmelerini sağlarlar."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/E%C4%9Filim?oldid=33887390",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:26:24Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Eğilim](https://tr.wikipedia.org/wiki/E%C4%9Filim?oldid=33887390) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Eğilim",
+    "oldid": 33887390,
+    "revision_timestamp": "2024-09-25T14:44:23Z",
+    "permalink": "https://tr.wikipedia.org/wiki/E%C4%9Filim?oldid=33887390",
+    "redirected_from": "Eğilim",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Eğilim",
+        "oldid": 33887390,
+        "permalink": "https://tr.wikipedia.org/wiki/E%C4%9Filim?oldid=33887390"
+      }
+    ],
+    "record_id": "egilim"
+  }
+}

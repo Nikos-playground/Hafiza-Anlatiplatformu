@@ -1,0 +1,31 @@
+{
+  "record_id": "nimet-ozguc",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "ali-alpar",
+      "title": "Ali Alpar",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "erdal-inonu",
+      "title": "Erdal İnönü",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kaya-kilicturgay",
+      "title": "Kaya Kılıçturgay",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "sevim-tekeli",
+      "title": "Sevim Tekeli",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

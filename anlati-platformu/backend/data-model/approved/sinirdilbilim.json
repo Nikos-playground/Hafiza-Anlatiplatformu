@@ -1,0 +1,67 @@
+{
+  "id": "sinirdilbilim",
+  "type": "E5_Event",
+  "title": "Sinirdilbilim",
+  "time_span": {
+    "begin": "1974",
+    "end": "1980"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "bilim",
+  "core_sentence": "Sinirdilbilim, beyin dilbilimi ya da nörolinguistik; insan beyninde dil kavraması, üretimi ve edinilmesini denetleyen sinirsel mekanizmalara ilişkin çalışmaları kapsayan akademik alandır.",
+  "detail_sentences": [
+    "Sinirdilbilim, beyin dilbilimi ya da nörolinguistik; insan beyninde dil kavraması, üretimi ve edinilmesini denetleyen sinirsel mekanizmalara ilişkin çalışmaları kapsayan akademik alandır.",
+    "Disiplinlerarası bir alan olarak sinirdilbilim; sinirbilim, dilbilim, bilişsel bilim, iletişim bozuklukları ve nöropsikoloji gibi dallardan yöntemler ve teorilerden faydalanır.",
+    "Birçok farklı geçmişi olan sinirdilbilim araştırmacıları, bu alana çeşitli deneysel tekniklerin yanı sıra büyük oranda farklılık gösteren teorik bakış açıları getirmiştir.",
+    "Sinirdilbilim dalında yapılmış çalışmalar ağırlıklı olarak ruhdilbilim (psikolinguistik) ve kuramsal dilbilimden kaynaklanan modellerin kullanımıyla şekillendirilmiş ve beynin ruh ile kuramsal dilbilim dallarında dilin üretimi ve kavrayışı için şart olduğu önerilen işlemleri nasıl uyguladığını araştırmaya odaklanır.",
+    "Sinirdilbilimciler, beynin dil ile ilgili bilgileri işleme almak için kullandığı işlevbilimsel mekanizmaları araştırır ve afaziyoloji (sözyitimi bilimi), beyin görüntüleme, elektrofizyoloji ve bilgisayar modellemesini kullanarak dilbilimsel ve ruhdilbilimsel teorileri değerlendirirler.",
+    "Sinirdilbilimin tarihi kökenleri; beyin hasarından sonuçlanan afazi gibi dil bozukluklarının çalışılmasıyla ilgili afaziyoloji dalının 19. yüzyıldaki gelişimine kadar dayanır.",
+    "Afaziyoloji, beyin hasarlarının dil işletimi üzerindeki etkilerini inceleyerek beyin yapılarını belli işlevlerle bağdaştırmayı çabalar.",
+    "Spesifik beyin alanlarını dil işletimiyle bağdaştıran ilk insanlardan biri Fransız cerrah Paul Broca idi.",
+    "Broca, konuşma eksiklikleriyle mücadele etmiş çok sayıda insan üzerinde otopsi yaptı ve bunların neredeyse hepsinin sol frontal lobda günümüzde Broca alanı olarak bilinen bir alanda beyin hasarı (veya lezyonu) geçirmiş olduğunu keşfetti.",
+    "19. yüzyılın başlarında frenologlar, beyindeki farklı bölgelerinde farklı işlevlerin uygulandığı ve dilin çoğunlukla beynin frontal bölgelerinde kontrol edildiği iddiasında bulunmuşlardı, ancak Broca'nın araştırmaları, böyle bir ilişkiye dair tespitler sunan büyük ihtimalle ilk çalışmalardı ve hem sinirdilbilim hem de bilişsel bilim dalları için çığır açtığı ve kilit rolü oynadığı görüşleri yaygındır.",
+    "Sonradan ismi Wernicke alanına verilmiş Carl Wernicke, beynin farklı alanlarının farklı dilbilimsel görevler işlettiğini ileri sürdü; Broca alanı, konuşmanın motor üretimini, Wernicke alanı ise işitsel konuşma anlamasını işletir.",
+    "Broca ile Wernicke'nın çalışmaları afaziyoloji dalının kuruluşunun ve beynin fiziksel özelliklerini inceleyerek dil hakkında çalışmaların yürütülebildiği fikrinin kaynağıdır.",
+    "Ayrıca afaziyoloji dalı kapsamındaki ilk çalışmalar, beyindeki her alanın hücre mimarisi ve işlevine dayalı olarak beyni numaralı alanlara bölerek beyin yüzeyinin \"haritası\"nı tasarlamış Korbinian Brodmann'ın 20. yüzyılda yaptığı ilk çalışmalarından yararlandı; Brodmann alanları olarak bilinen bu alanlar, günümüz sinirbilim (nörobilim) çalışmalarında kullanılmaya devam etmektedir.",
+    "Bu terimin yaratılışı Edith Crowell Trager, Henri Hecaen ve Alexandr Luria'ya atfedilir; Luria'nın kitabı \"Nörolengüstiğin Temel Sorunları\" (Rusça: Основные проблемы нейролингвистики, Osbovnıye problyemı neyrolingvistiki), başlığı \"nörolengüstik/-linguistik\" terimini içeren ilk kitaptır.",
+    "Harry Whitaker, 1974 yılında Brain and Language (\"Beyin ve Dil\") akademik dergisini kurarak Amerika Birleşik Devletleri'nde sinirdilbilim dalını popülerleştirdi.",
+    "Yabancı kaynaklı \"nörolengüstik/-linguistik\" teriminin Türkçe karşılığı \"sinirdilbilim\", ancak \"nörolenguistik\" ve \"nörolinguistik\" terimleri de Türkçe kaynaklarda geçmektedir.",
+    "Afaziyolojinin tarihi olarak sinirdilbilim alanının ana odak noktasını oluşturmasına rağmen, kısmen yeni beyin görüntüleme teknolojileri (ör.",
+    "PET ve fMRG) ve zamana duyarlı elektrofizyolojik teknikler (EEG ile MEG)in ortaya çıkması nedeniyle sinirdilbilim alanı büyük oranda genişlemiştir.",
+    "Bu yeni zamana duyarlı elektrofizyolojik tekniklerle insanların çeşitli dil görevlerde bulunduğu esnada beyin aktivasyon örüntülerini kaydetmek mümkün oldu; üstelik 1980 yılında dil anlama kapsamında anlambilimsel (semantik) sorunlara duyarlı N400 beyin yanıtının keşfiyle elektrofizyolojik tekniklerin dil üzerindeki çalışmalarda uygulanabilir bir yöntem olduğu kanıtlandı.",
+    "N400, dil ile doğrudan ilişkili teşhis edilen ilk beyin yanıtıdır ve bunun keşfinden beri EEG ile MEG yöntemleri dil üzerinde araştırmaların yürütülmesinde giderek daha yaygın olarak kullanılmıştır.",
+    "Sinirdilbilim, ruhdilbilim (psikolinguistik) ile yakından ilişkilidir, ancak ruhdilbilim, deneysel psikoloji dalındaki geleneksel teknikleri kullanarak dilin bilişsel mekanizmalarını açıklamayı amaçlar; günümüzde ruhdilbilimsel ile sinirdilbilimsel teoriler birbirlerinin üzerine kuruludur ve her iki arasında büyük oranda işbirliği yer almaktadır.",
+    "Sinirdilbilim kapsamında yürütülen birçok çalışma, ruhdilbilimciler ile kuramsal dilbilimcilerin ileri sürdüğü teorileri test etmek ve bunları değerlendirmek ile ilgilidir.",
+    "Genel olarak, kuramsal dilbilimciler, dilin yapısını ve dil bilgilerinin nasıl düzenlendiğini açıklamak için modeller önerirler; ruhdilbilimciler, dil bilgilerinin ruhen nasıl işlendiğini açıklamak için modeller ve algoritmalar önerirler; sinirdilbilimciler ise biyolojik yapılar (sinir nüfusları ve ağları)ın bu ruhdilbilimsel işletme algoritmalarını nasıl gerçekleştirdiğini anlamak için beyin aktivitelerini incelerler.",
+    "Örneğin, cümle işlemesine ilişkin deneylerde; işlevbilimsel beyin yanıtlarının ruhdilbilimcilerinin cümle işleme modelleri (ör.",
+    "Sinirdilbilimciler ayrıca beynin fizyolojisi hakkındaki anlayışlara dayanarak dilin yapısı ve düzeni hakkında yeni tahminlerde bulunur.",
+    "Sinirdilbilimsel araştırmalar, dilbilimin tüm ana alanlarında yürütülmektedir; temel dilbilimsel alt alanları ve sinirdilbilimin bunlarla nasıl etkileşimde bulunduğu aşağıdaki tabloda açıklanmaktadır: Elde edinen konular.",
+    "Sinirdilbilim kapsamında yürütülen araştırmalar birçok farklı konuyu inceler: ör., dil bilgileri nerede işletilir, dil işlemesi zamanla nasıl gerçekleşir, beyin yapıları dil edinimi ve öğrenimiyle nasıl ilişkilidir ve nörofizyoloji dil ve konuşma patolojisinde nasıl katkıda bulunur."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Sinirdilbilim?oldid=36768788",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:31:47Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Sinirdilbilim](https://tr.wikipedia.org/wiki/Sinirdilbilim?oldid=36768788) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Sinirdilbilim",
+    "oldid": 36768788,
+    "revision_timestamp": "2026-02-05T19:03:51Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Sinirdilbilim?oldid=36768788",
+    "redirected_from": "Sinirdilbilim",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Sinirdilbilim",
+        "oldid": 36768788,
+        "permalink": "https://tr.wikipedia.org/wiki/Sinirdilbilim?oldid=36768788"
+      }
+    ],
+    "record_id": "sinirdilbilim"
+  }
+}

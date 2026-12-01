@@ -1,0 +1,58 @@
+{
+  "id": "israrli-takip",
+  "type": "E5_Event",
+  "title": "Israrlı takip",
+  "time_span": {
+    "begin": "1933",
+    "end": "2022"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "antropoloji",
+  "core_sentence": "Israrlı takip; özel hayatın gizliliğini ihlal etmek, tehdit ve şantaja başvurmak gibi yollarla bir kişiyi hürriyetinden yoksun bırakma durumudur.",
+  "detail_sentences": [
+    "Israrlı takip; özel hayatın gizliliğini ihlal etmek, tehdit ve şantaja başvurmak gibi yollarla bir kişiyi hürriyetinden yoksun bırakma durumudur.",
+    "Eylemi gerçekleştiren kişi karşı tarafta korku uyandırmayı, ona gözdağı vermeyi ve kendisini güvensiz hissetmesini hedefler.",
+    "Psikoloji, sosyoloji, kriminoloji ve hukuk gibi disiplinlerin çalışma alanına girmekle birlikte ısrarlı takibin hukuki bir nitelik kazanması nispeten daha yeni bir olaydır.",
+    "Çeşitli uzmanlar tarafından farklı tanımları yapılmış olsa da genel itibarıyla bir taciz ve sarkıntılık türü olduğu kabul edilmektedir.",
+    "Günümüzde ısrarlı takip pek çok ülkede suç olarak sayılmakta ve ilgili yasalarca yaptırıma tabii tutulmaktadır.",
+    "Literatüre İngilizce \"stalking\" kelimesinden türeyerek giren ısrarlı takibin tam Türkçe karşılığı \"musallat olma\" veya \"dadanma\"dır.",
+    "Israrlı takip konusunda yasal düzenlemeler yapan ilk Avrupa ülkesi Danimarka olmuştur.",
+    "1933 yılında çıkartılan kanunla ısrarlı takip suç olarak kabul edilmiş ve hapis cezasının yanı sıra para cezası, koruma tedbiri gibi ilave uygulamalarla caydırıcılığı arttırılmaya çalışılmıştır.",
+    "Uzun yıllar boyunca diğer ülkelerin gündemini ve yasalarını pek meşgul etmeyen bu konu, 1997'de İrlanda yasalarına girmiş ve böylece İrlanda ısrarlı takibi ele alan ilk AB üyesi ülke olmuştur.",
+    "1998'de Belçika, 2000'de Hollanda, 2006'da Avusturya ve son olarak 2007 yılında Almanya da ısrarlı takibi suç olarak kabul etmiştir.",
+    "Ayrıca; Fransa, İsveç ve Slovenya anayasalarında, doğrudan bir düzenleme bulunmasa da, \"ısrarlı takip\" kavramı yer almaktadır.",
+    "Türk hukukunda ısrarlı takibe yönelik eylemler müstakil bir suç olarak düzenlenmeden önce kişilerin huzur ve sükûnunu bozma suçu kapsamında değerlendirilmekteydi.",
+    "Ancak bunun yeterli bir koruma imkanı sağlamadığı konusunda eleştiriler bulunmaktaydı.",
+    "Avrupa İnsan Hakları Mahkemesi'nin 2009 yılında önüne gelen Opuz/Türkiye davası ile verdiği \"Türk yargı makamlarının kadına yönelik şiddet konusunda gereken hassasiyeti göstermeyip suçun cezalandırılması konusunda da cinsiyet ayrımcılığına dayalı hak ihlali yaptıkları\" şeklindeki karar bu konuda bir dönüm noktası olmuş ve bu konuda ilk düzenleme 2012 yılında getirilen 6284 Sayılı Kanun ile gerçekleştirilmiştir.",
+    "Bu kanun ile ısrarlı takip durumlarında fail hakkında uzaklaştırma, mağdur hakkında ise koruma tedbiri alınabileceğine dair hükümler getirilmiştir.",
+    "2022 yılında ise ısrarlı takip eylemleri, kişilerin huzur ve sükûnunu bozma suçunun özel bir şekli olarak müstakil bir suç haline getirilmiştir.",
+    "Düzenlemenin en önemli noktası fail açısından özel kastın aranmamasıdır.",
+    "12 Mayıs 2022 tarihli ve 7406 sayılı kanun değişikliyle, Türk Ceza Kanununun \"Hürriyete Karşı Suçlar\" başlığının 123. maddesinde müstakil bir suç olarak tanımlanmaya başlayan ısrarlı takip; suçun basit halinde altı aydan iki yıla kadar, nitelikli halinde ise bir yıldan üç yıla kadar hapis cezası kapsamına alınmıştır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Israrl%C4%B1_takip?oldid=38674222",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:02:53Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Israrlı takip](https://tr.wikipedia.org/wiki/Israrl%C4%B1_takip?oldid=38674222) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Israrlı takip",
+    "oldid": 38674222,
+    "revision_timestamp": "2026-11-23T12:27:17Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Israrl%C4%B1_takip?oldid=38674222",
+    "redirected_from": "Israrlı takip",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Israrlı takip",
+        "oldid": 38674222,
+        "permalink": "https://tr.wikipedia.org/wiki/Israrl%C4%B1_takip?oldid=38674222"
+      }
+    ],
+    "record_id": "israrli-takip"
+  }
+}

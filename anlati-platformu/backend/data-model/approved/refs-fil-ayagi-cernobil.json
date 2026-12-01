@@ -1,0 +1,50 @@
+{
+  "record_id": "fil-ayagi-cernobil",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "eurovision-sarki-yarismasi-nda-turkiye",
+      "title": "Eurovision Şarkı Yarışması'nda Türkiye",
+      "score": 0.99,
+      "reason": "Ortak kavram: çekildi"
+    },
+    {
+      "id": "cernobil-faciasi",
+      "title": "Çernobil Faciası",
+      "score": 0.99,
+      "reason": "Ortak kavram: yakınlarındaki"
+    },
+    {
+      "id": "thomas-jefferson",
+      "title": "Thomas Jefferson",
+      "score": 0.99,
+      "reason": "Ortak kavram: rağmen"
+    },
+    {
+      "id": "bilim-radyoaktivite-1896",
+      "title": "Radyoaktivite: Curie ve Becquerel",
+      "score": 0.96,
+      "reason": "Ortak kavram: zaman"
+    },
+    {
+      "id": "formal-bilim",
+      "title": "Formal bilim",
+      "score": 0.95,
+      "reason": "Ortak kavram: zaman"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "dinozor",
+      "title": "Dinozor",
+      "score": 0.9,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ms-79-vezuv-yanardagi-patlamasi",
+      "title": "MS 79 Vezüv Yanardağı patlaması",
+      "score": 0.87,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

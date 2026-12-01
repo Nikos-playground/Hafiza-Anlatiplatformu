@@ -1,0 +1,50 @@
+{
+  "record_id": "berlin-duvari-nin-yikilisi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "berlin-1961",
+      "title": "Berlin Duvarı",
+      "score": 0.99,
+      "reason": "Ortak kavram: doğu"
+    },
+    {
+      "id": "berlin",
+      "title": "Berlin",
+      "score": 0.99,
+      "reason": "Ortak kavram: doğu"
+    },
+    {
+      "id": "seksen-yil-savasi",
+      "title": "Seksen Yıl Savaşı",
+      "score": 0.99,
+      "reason": "Ortak kavram: kısa"
+    },
+    {
+      "id": "sputnik-krizi",
+      "title": "Sputnik Krizi",
+      "score": 0.99,
+      "reason": "Ortak kavram: kasım"
+    },
+    {
+      "id": "sputnik-1957",
+      "title": "Sputnik: uzay çağının başlangıcı",
+      "score": 0.99,
+      "reason": "Ortak kavram: başlangıcı"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "kadin-haklari",
+      "title": "Kadın hakları",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kerbela-olayi",
+      "title": "Kerbelâ Olayı",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

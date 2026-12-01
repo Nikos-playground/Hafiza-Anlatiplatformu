@@ -1,0 +1,50 @@
+{
+  "record_id": "birinci-mesrutiyet-2",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "pablo-picasso-2",
+      "title": "Pablo Picasso",
+      "score": 0.99,
+      "reason": "Ortak kavram: kaynak"
+    },
+    {
+      "id": "kristof-kolomb",
+      "title": "Kristof Kolomb",
+      "score": 0.99,
+      "reason": "Ortak kavram: kaynak"
+    },
+    {
+      "id": "matbaacilik-2",
+      "title": "Matbaacılık",
+      "score": 0.99,
+      "reason": "Ortak kavram: kaynak"
+    },
+    {
+      "id": "matbaacilik",
+      "title": "Matbaacılık",
+      "score": 0.99,
+      "reason": "Ortak kavram: kaynak"
+    },
+    {
+      "id": "wright-kardesler-2",
+      "title": "Wright Kardeşler",
+      "score": 0.99,
+      "reason": "Ortak kavram: kaynak"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "mesrutiyet-1876",
+      "title": "I. Meşrutiyet",
+      "score": 0.61,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "turkiye-de-cumhuriyetin-ilani",
+      "title": "Türkiye'de cumhuriyetin ilanı",
+      "score": 0.33,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

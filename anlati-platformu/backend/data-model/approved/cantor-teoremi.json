@@ -1,0 +1,56 @@
+{
+  "id": "cantor-teoremi",
+  "type": "E5_Event",
+  "title": "Cantor teoremi",
+  "time_span": {
+    "begin": "1891",
+    "end": "1891"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "mantik",
+  "core_sentence": "Cantor teoremi, kümeler teorisinin başlıca teoremlerindendir.",
+  "detail_sentences": [
+    "Cantor teoremi, kümeler teorisinin başlıca teoremlerindendir.",
+    "Teorem; boş olmayan herhangi bir X kümesinin kuvvet kümesinin kardinalitesinin, X kümesinin kardinalitesinden büyük olduğunu söyler.",
+    "P(X) ile kuvvet kümesi gösterilirse, teoreme göre X kümesi ile P(X) arasında birebir eşleme yapılamaz.",
+    "Georg Cantor bu teoremi 1891 yılında ispatlamıştır.",
+    "Sonlu kümeler için teoremin doğru olduğu açıkça görülmektedir: Bir X kümesinin n tane elemanı olduğunu kabul edelim.",
+    "Bu durumda X kümesinin kuvvet kümesi 2 n elemana sahip olacaktır.",
+    "Her n doğal sayısı için, n n olduğuna göre, X ile P(X) arasında birebir eşleme yapılamaz.",
+    "O halde sonlu sayıda elemana sahip kümeler için Cantor Teoremi doğrudur.",
+    "Şimdi sonsuz kümeler için teoremi ele alalım: X ile Y iki küme olsun ve X kümesinin kardinalitesi Y kümesinin kardinalitesinden küçük olsun.",
+    "Öyleyse X kümesinden Y kümesine birebir bir fonksiyon vardır, ancak örten bir fonksiyon yoktur. (Y kümesinden X kümesine birebir bir fonksiyon yoktur.) f birebir ve örten bir fonksiyon olsun, öyle ki; f: X → P(X) x → f(x) = {...} Şimdi A kümesini, X in bir alt kümesi olarak alalım ve A = {x ∈ X : x ∉ f(x)} olsun.",
+    "A ∈ P(X) olduğuna göre; X te öyle bir a elemanı vardır ki f(a) = A dır.",
+    "Bu durumda a ∈ A ya da a ∉ A olmalıdır.",
+    "Eğer a ∈ A ise; A kümesinin tanımından dolayı a ∉ f(a) olmalıdır.",
+    "Bu durumda f(a) = A koşulunu sağlayan herhangi bir a yoktur ve A kümesi f fonkiyonunun görüntüsünde değildir.",
+    "Yani X ten P(X) e örten bir fonksiyon yoktur.",
+    "Cantor'un köşegen yöntemi Cantor paradoksu"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Cantor_teoremi?oldid=35161303",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:50:47Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Cantor teoremi](https://tr.wikipedia.org/wiki/Cantor_teoremi?oldid=35161303) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Cantor teoremi",
+    "oldid": 35161303,
+    "revision_timestamp": "2025-03-29T19:46:18Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Cantor_teoremi?oldid=35161303",
+    "redirected_from": "Cantor teoremi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Cantor teoremi",
+        "oldid": 35161303,
+        "permalink": "https://tr.wikipedia.org/wiki/Cantor_teoremi?oldid=35161303"
+      }
+    ],
+    "record_id": "cantor-teoremi"
+  }
+}

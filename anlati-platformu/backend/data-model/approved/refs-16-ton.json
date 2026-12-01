@@ -1,0 +1,50 @@
+{
+  "record_id": "16-ton",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "yazi-mo3200",
+      "title": "Yazının icadı: Sümer kil tabletleri",
+      "score": 0.99,
+      "reason": "Ortak kavram: maden"
+    },
+    {
+      "id": "gorsel-antropoloji",
+      "title": "Görsel antropoloji",
+      "score": 0.79,
+      "reason": "Ortak kavram: görsel"
+    },
+    {
+      "id": "mta-sehit-cuma-dag-tabiat-tarihi-muzesi",
+      "title": "MTA Şehit Cuma Dağ Tabiat Tarihi Müzesi",
+      "score": 0.7,
+      "reason": "Ortak kavram: açıldı"
+    },
+    {
+      "id": "izmir-arkeoloji-muzesi",
+      "title": "İzmir Arkeoloji Müzesi",
+      "score": 0.66,
+      "reason": "Ortak kavram: adını"
+    },
+    {
+      "id": "kagit",
+      "title": "Kâğıt",
+      "score": 0.63,
+      "reason": "Ortak kavram: ton"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "karolenj-imparatorlugu",
+      "title": "Karolenj İmparatorluğu",
+      "score": 0.58,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "harry-potter-ve-felsefe-tasi-film",
+      "title": "Harry Potter ve Felsefe Taşı (film)",
+      "score": 0.56,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

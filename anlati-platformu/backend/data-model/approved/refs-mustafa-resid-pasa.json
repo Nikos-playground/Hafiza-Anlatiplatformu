@@ -1,0 +1,50 @@
+{
+  "record_id": "mustafa-resid-pasa",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "tanzimat-1839",
+      "title": "Tanzimat Fermanı'nın okunması (1839)",
+      "score": 0.99,
+      "reason": "Ortak kavram: yapılan"
+    },
+    {
+      "id": "turkiye-de-anayasal-surec",
+      "title": "Türkiye'de anayasal süreç",
+      "score": 0.99,
+      "reason": "Ortak kavram: osmanlı"
+    },
+    {
+      "id": "ataturk-1919",
+      "title": "Mustafa Kemal ve Kurtuluş Savaşı",
+      "score": 0.99,
+      "reason": "Ortak kavram: ali"
+    },
+    {
+      "id": "kurtulus-1919",
+      "title": "Kurtuluş Savaşı",
+      "score": 0.99,
+      "reason": "Ortak kavram: ali"
+    },
+    {
+      "id": "ii-mehmed",
+      "title": "II. Mehmed",
+      "score": 0.99,
+      "reason": "Ortak kavram: ali"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "tanzimat",
+      "title": "Tanzimat",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "turkiye-de-cumhuriyetin-ilani",
+      "title": "Türkiye'de cumhuriyetin ilanı",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

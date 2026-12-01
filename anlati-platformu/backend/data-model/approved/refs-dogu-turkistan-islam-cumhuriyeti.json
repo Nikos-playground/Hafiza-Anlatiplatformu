@@ -1,0 +1,49 @@
+{
+  "record_id": "dogu-turkistan-islam-cumhuriyeti",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "aritmetik-mantik-birimi",
+      "title": "Aritmetik mantık birimi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bulanik-mantik",
+      "title": "Bulanık mantık",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "jack-ma",
+      "title": "Jack Ma",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "matematigin-temelleri",
+      "title": "Matematiğin temelleri",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "oyun-teorisi",
+      "title": "Oyun teorisi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "varsova-matematik-okulu",
+      "title": "Varşova Matematik Okulu",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "zermelo-fraenkel-kume-teorisi",
+      "title": "Zermelo-Fraenkel küme teorisi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

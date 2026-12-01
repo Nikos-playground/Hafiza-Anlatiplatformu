@@ -1,0 +1,50 @@
+{
+  "record_id": "filozof-dionisios",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "sputnik-krizi",
+      "title": "Sputnik Krizi",
+      "score": 0.76,
+      "reason": "Ortak kavram: diye"
+    },
+    {
+      "id": "aristoteles",
+      "title": "Aristoteles",
+      "score": 0.68,
+      "reason": "Ortak kavram: stanbul"
+    },
+    {
+      "id": "sigmund-freud",
+      "title": "Sigmund Freud",
+      "score": 0.58,
+      "reason": "Ortak kavram: şehirde"
+    },
+    {
+      "id": "mustafa-kemal-ataturk-3",
+      "title": "Mustafa Kemal Atatürk",
+      "score": 0.52,
+      "reason": "Ortak kavram: yerine"
+    },
+    {
+      "id": "berlin-duvari-nin-yikilisi",
+      "title": "Berlin Duvarı'nın Yıkılışı",
+      "score": 0.5,
+      "reason": "Ortak kavram: cesaret"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "cami",
+      "title": "Cami",
+      "score": 0.5,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "gaius-cassius-longinus",
+      "title": "Gaius Cassius Longinus",
+      "score": 0.5,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

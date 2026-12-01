@@ -1,0 +1,61 @@
+{
+  "id": "yazarin-olumu",
+  "type": "E5_Event",
+  "title": "Yazarın Ölümü",
+  "time_span": {
+    "begin": "1915",
+    "end": "1980"
+  },
+  "actors": [],
+  "place": "Paris",
+  "discipline": "edebiyat",
+  "core_sentence": "Yazarın Ölümü, (Orijinal Fransızca isim: La mort de l'auteur) Fransız edebiyat eleştirmeni Roland Barthes(1915-1980) tarafından 1967 yılında yazılmış bir denemedir.",
+  "detail_sentences": [
+    "Yazarın Ölümü, (Orijinal Fransızca isim: La mort de l'auteur) Fransız edebiyat eleştirmeni Roland Barthes(1915-1980) tarafından 1967 yılında yazılmış bir denemedir.",
+    "Eser ilk olarak Richard Howard'ın çevirisi ile Aspen dergisinin 5-6. sayısında yayınlanmıştır.",
+    "Metnin ilk Fransızca versiyonu 1968 yılında Paris'te Manteia dergisinin 5. sayısında çıkmıştır.",
+    "Metin kitap olarak ilk defa Barthes denemelerin bir derlemesi olan Image-Music-Text(1977) adlı kitapta yayınlandı.",
+    "Yazarın Ölümü, Roland Barthes'in yapısalcılıktan postyapısalcılığa geçiş döneminde yazdığı eserlerden biridir.",
+    "Deneme yazarın eserin merkezi olarak konumlandırıldığı ve anlamın yazarın niyetlerinden ve biyografisinden türetildiği bir anlayışa karşı çıkmaktadır.",
+    "Barthes'a göre edebi eserin merkezine yazarın yerleştirmek anlamın çoğalmasını (difference) bastırma konusunda kapitalist toplum ile iş birliği yapmak demektir.",
+    "Denemenin ana tezi eserin her okuyucu tarafından kendi bakış açısıyla yorumlanmasıdır.",
+    "Edebiyat'ta yazarın ölümü fikri şuna dayanır: Bir metin okunduğu an varolmaktadır.",
+    "Okur merkezli yaklaşım, metnin okuru olmadan varolmadığını öne sürer.",
+    "Metin, sadece okunduğu sürece vardır ve okunduğu an varolmaya, yaşamaya, değişmeye başlar.",
+    "Okurmerkezli eleştiri, bir metnin, okur sayısı kadar potansiyel okuması olduğunu savunur.",
+    "Dolayısıyla metin, yazıldığı an yazarından bağımsızlaşır ve okurun okumasıyla, yorumuyla yeniden yaratılır.",
+    "Artık metin, bağımısızlaşmıştır ve yazarından bağımsız varolur.",
+    "Yazar'ın \"demek istedikleri\" önemli değil, okurun \"anladığı\" ve imgeleminde canlandırdığı metnin varoluşuna zemin oluşturur.",
+    "O nedenle, tek bir gerçekliğin ortadan kalkıp kübist bir çözümlemeye maruz kaldığı postmodern harekette metin, okurlarınındır ve okurların sayısı kadar farklı okuması bulunur.",
+    "Bir metnin yaşaması için yazarın ölmesi gerektiğini savunur postmodern akımla gelen edebiyat anlayışı.",
+    "Çünkü, yazar, eserini oluştururken içinde bulunduğu amaç ve niyeti açıklamaya kalkarsa yorum ölür.",
+    "Yorum, postmodern dünyanın temel yapıtaşıdır.",
+    "Bu nedenle, serbest yorum yapılabilmesi için metnin, yazarından tamamen bağımsızlaşması gerekir.",
+    "Postmodern yorumlar, yazarın ölümünü bekler. (ölüm, metafor olarak kullanılmıştır; yazarın aradan çekilmesi, yorumlara müdahale etmemesi olarak da anlaşılabilir)"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Yazar%C4%B1n_%C3%96l%C3%BCm%C3%BC?oldid=38653559",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:23:51Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Yazarın Ölümü](https://tr.wikipedia.org/wiki/Yazar%C4%B1n_%C3%96l%C3%BCm%C3%BC?oldid=38653559) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Yazarın Ölümü",
+    "oldid": 38653559,
+    "revision_timestamp": "2026-11-21T22:49:54Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Yazar%C4%B1n_%C3%96l%C3%BCm%C3%BC?oldid=38653559",
+    "redirected_from": "Yazarın Ölümü",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Yazarın Ölümü",
+        "oldid": 38653559,
+        "permalink": "https://tr.wikipedia.org/wiki/Yazar%C4%B1n_%C3%96l%C3%BCm%C3%BC?oldid=38653559"
+      }
+    ],
+    "record_id": "yazarin-olumu"
+  }
+}

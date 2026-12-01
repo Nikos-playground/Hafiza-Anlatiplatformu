@@ -1,0 +1,61 @@
+{
+  "id": "ljubljana",
+  "type": "E5_Event",
+  "title": "Ljubljana",
+  "time_span": {
+    "begin": "1900",
+    "end": "1991"
+  },
+  "actors": [],
+  "place": "Roma",
+  "discipline": "tarih",
+  "core_sentence": "Ljubljana veya Lübliyana (; Almanca:Laibach), Slovenya'nın başkenti ve en büyük şehri olan Ljubljana, Kuzey Adriyatik Denizi ile Tuna bölgesi arasındaki ticaret yolu üzerinde yer almaktadır ve ülkenin en büyük bataklığının kuzeyindedir; tarih öncesi çağlardan beri yerleşim yeri olmuştur.",
+  "detail_sentences": [
+    "Ljubljana veya Lübliyana (; Almanca:Laibach), Slovenya'nın başkenti ve en büyük şehri olan Ljubljana, Kuzey Adriyatik Denizi ile Tuna bölgesi arasındaki ticaret yolu üzerinde yer almaktadır ve ülkenin en büyük bataklığının kuzeyindedir; tarih öncesi çağlardan beri yerleşim yeri olmuştur.",
+    "Ülkenin kültürel, eğitimsel, ekonomik, siyasi ve idari merkezi olup Ljubljana Şehir Belediyesi'nin merkezidir.",
+    "Antik Çağ'da, bölgede Emona adında bir Roma şehri bulunmaktaydı.",
+    "Şehirden ilk olarak 12. yüzyılın ilk yarısında bahsedilmiştir.",
+    "Habsburg monarşisinin Slovenlerin yaşadığı bölgelerinden biri olan Carniola'nın tarihi başkentiydi.",
+    "Orta Çağ'dan 1918'de Avusturya-Macaristan İmparatorluğu'nun dağılmasına kadar Habsburg yönetimi altındaydı.",
+    "Dünya Savaşı'ndan sonra Ljubljana, Yugoslavya Sosyalist Federal Cumhuriyeti'nin bir parçası olan Slovenya Sosyalist Cumhuriyeti'nin başkenti oldu.",
+    "Şehir, Slovenya'nın 1991'de bağımsızlığını kazanmasına ve Ljubljana'nın yeni kurulan devletin başkenti olmasına kadar bu statüsünü korudu.",
+    "Şehrin isminin kökeninin ne olduğu net değildir.",
+    "Bazı tarihçiler ismini, \"Laburus\" denilen antik Slav şehrinden aldığına inanırlar.",
+    "Diğerleri ise kelimenin kasabadaki bir selden sonra Latince \"Aluvina\"dan geldiğini düşünür.",
+    "Sonuç olarak bazıları kökeninin Slav sözcüğü olan Luba (sevilen) olduğunu var saymaktadırlar.",
+    "Bilinen Yunan efsanesine göre, kahraman Jason (Latince \"Yason\" olarak telaffuz edilir) ve Argonotlar Colchis'teki altın postu bulduktan sonra, Ege Denizi'ne dönmek yerine Tuna Nehri'nde yol alarak kuzey yönüne varmışlardır.",
+    "Giderek, Tuna'nın bir kolu olan Sava'nın etrafından Lublianitsa ırmağının kaynağına varmışlardır.",
+    "Gemilerini batıdaki evlerine dönmek için Adriyatik Denizi'ne taşımış, karaya çıkmışlardır.",
+    "Argonotlar, günümüz şehirleri Vrhnika ve Ljubljana arasında, bataklıkla çevrili bir göl bulmuşlardır.",
+    "Burası Jason'un bir canavarı devirdiği yerdir.",
+    "Bu canavar, şehrin arması ve bayrağı üzerinde bulunan ejderhadır.",
+    "Çok kanatlı ejderhalar Ejderha Köprüsü'nü süsler.",
+    "1900 ve 1901 yılları arasında yapılan bu köprü, Zaninoviç'in çalışmasıdır.",
+    "Ejderha, ayrıca yüzyıllar boyunca Slovenya'nın ruhani merkezi olan yakın Avusturya kenti Klagenfurt'un sembolüdür."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Ljubljana?oldid=38223281",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:06:40Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Ljubljana](https://tr.wikipedia.org/wiki/Ljubljana?oldid=38223281) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Ljubljana",
+    "oldid": 38223281,
+    "revision_timestamp": "2026-10-11T10:58:36Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Ljubljana?oldid=38223281",
+    "redirected_from": "Ljubljana",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Ljubljana",
+        "oldid": 38223281,
+        "permalink": "https://tr.wikipedia.org/wiki/Ljubljana?oldid=38223281"
+      }
+    ],
+    "record_id": "ljubljana"
+  }
+}

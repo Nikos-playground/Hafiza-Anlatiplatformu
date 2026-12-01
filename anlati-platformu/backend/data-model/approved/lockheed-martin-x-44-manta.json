@@ -1,0 +1,52 @@
+{
+  "id": "lockheed-martin-x-44-manta",
+  "type": "E5_Event",
+  "title": "Lockheed Martin X-44 MANTA",
+  "time_span": {
+    "begin": "2000",
+    "end": "2000"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "mantik",
+  "core_sentence": "Lockheed Martin X-44 MANTA (İngilizce: Multi-Axis No-Tail Aircraft - Çok Eksenli Kuyruksuz Uçak), Lockheed Martin tarafından tasarlanan, NASA ve ABD Hava Kuvvetleri tarafından incelenen konsept uçak tasarımıydı.",
+  "detail_sentences": [
+    "Lockheed Martin X-44 MANTA (İngilizce: Multi-Axis No-Tail Aircraft - Çok Eksenli Kuyruksuz Uçak), Lockheed Martin tarafından tasarlanan, NASA ve ABD Hava Kuvvetleri tarafından incelenen konsept uçak tasarımıydı.",
+    "Projede yatay ve dikey kuyruk düzlemleri olmadan tam yalpalama, yunuslama ve yuvarlanma otoritesinin fizibilitesini test etmek amaçlanmıştır.",
+    "Aracın uçuş kontrolü tamamen 3D itiş vektörlemesine dayanır.",
+    "Uçak tasarımı F-22 Raptor'dan türetildi ve kuyruk yüzeyleri olmayan uzatılmış bir delta kanadı içeriyordu.",
+    "X-44, Lockheed Martin tarafından sadece itiş vektörlemesi ile kontrol edilen bir uçağın fizibilitesini göstermek üzere tasarlanmıştır.",
+    "X-44 tasarımı yatay ve dikey stabilize olmaması sayesinde azaltılmış bir radar kesitine sahipti.",
+    "Kuyruk ve dümen yüzeylerini ortadan kaldırarak ve bunun yerine yalpalama, yunuslama ve yuvarlanma kontrolleri için itiş vektörlemesi kullanarak daha verimli hale getirildi.",
+    "X-44 MANTA tasarımı, kuyruksuz ve tam bir delta kanadı içeren bir F-22'ydi.",
+    "Temel X-44 MANTA, daha büyük delta kanat tasarımı nedeniyle F-22'den daha büyük bir silah taşıma yükü ve daha fazla yakıt kapasitesine sahip olacaktı.",
+    "MANTA, azaltılmış mekanik karmaşıklığa, artan yakıt verimliliğine ve daha fazla çevikliğe sahip olacak şekilde tasarlanmıştır.",
+    "X-44 MANTA, itme vektörü kullanarak kontrol ve itki sistemlerini birleştirdi.",
+    "X-44 programının finansmanı 2000 yılında sona erdi."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Lockheed_Martin_X-44_MANTA?oldid=37467940",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:17:01Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Lockheed Martin X-44 MANTA](https://tr.wikipedia.org/wiki/Lockheed_Martin_X-44_MANTA?oldid=37467940) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Lockheed Martin X-44 MANTA",
+    "oldid": 37467940,
+    "revision_timestamp": "2026-07-15T13:02:39Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Lockheed_Martin_X-44_MANTA?oldid=37467940",
+    "redirected_from": "Lockheed Martin X-44 MANTA",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Lockheed Martin X-44 MANTA",
+        "oldid": 37467940,
+        "permalink": "https://tr.wikipedia.org/wiki/Lockheed_Martin_X-44_MANTA?oldid=37467940"
+      }
+    ],
+    "record_id": "lockheed-martin-x-44-manta"
+  }
+}

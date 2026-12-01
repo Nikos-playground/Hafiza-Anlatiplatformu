@@ -1,0 +1,50 @@
+{
+  "record_id": "giovanni-canestrini",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "darwin-1859",
+      "title": "Darwin'in Türlerin Kökeni",
+      "score": 0.99,
+      "reason": "Ortak kavram: kökeni"
+    },
+    {
+      "id": "bilim-evrim-1859",
+      "title": "Evrim Kuramı: Darwin ve doğal seçilim",
+      "score": 0.99,
+      "reason": "Ortak kavram: ortak"
+    },
+    {
+      "id": "turlerin-kokeni",
+      "title": "Türlerin Kökeni",
+      "score": 0.99,
+      "reason": "Ortak kavram: kökeni"
+    },
+    {
+      "id": "akilli-tasarim",
+      "title": "Akıllı tasarım",
+      "score": 0.99,
+      "reason": "Ortak kavram: aralık"
+    },
+    {
+      "id": "rekin-teksoy",
+      "title": "Rekin Teksoy",
+      "score": 0.93,
+      "reason": "Ortak kavram: talyan"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "platon-mo387",
+      "title": "Platon'un Akademia'sı",
+      "score": 0.87,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "perennial-felsefe",
+      "title": "Perennial felsefe",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

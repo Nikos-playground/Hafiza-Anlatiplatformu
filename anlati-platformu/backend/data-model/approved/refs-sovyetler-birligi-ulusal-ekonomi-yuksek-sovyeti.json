@@ -1,0 +1,50 @@
+{
+  "record_id": "sovyetler-birligi-ulusal-ekonomi-yuksek-sovyeti",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "sovyetler-birligi",
+      "title": "Sovyetler Birliği",
+      "score": 0.99,
+      "reason": "Ortak kavram: ekonomik"
+    },
+    {
+      "id": "bolsevikler",
+      "title": "Bolşevikler",
+      "score": 0.99,
+      "reason": "Ortak kavram: cumhuriyeti"
+    },
+    {
+      "id": "kazan-tataristan",
+      "title": "Kazan, Tataristan",
+      "score": 0.99,
+      "reason": "Ortak kavram: cumhuriyeti"
+    },
+    {
+      "id": "cernobil-faciasi",
+      "title": "Çernobil Faciası",
+      "score": 0.99,
+      "reason": "Ortak kavram: şekilde"
+    },
+    {
+      "id": "cernobil-1986",
+      "title": "Çernobil felaketi",
+      "score": 0.99,
+      "reason": "Ortak kavram: yüksek"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "kira-makarova",
+      "title": "Kira Makarova",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "semerkant",
+      "title": "Semerkant",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

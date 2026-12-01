@@ -1,0 +1,50 @@
+{
+  "record_id": "mersin-arkeoloji-muzesi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "pamukkale-arkeoloji-muzesi",
+      "title": "Pamukkale Arkeoloji Müzesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: ilçesi"
+    },
+    {
+      "id": "usak-arkeoloji-muzesi",
+      "title": "Uşak Arkeoloji Müzesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: bulunan"
+    },
+    {
+      "id": "istanbul-arkeoloji-muzeleri",
+      "title": "İstanbul Arkeoloji Müzeleri",
+      "score": 0.99,
+      "reason": "Ortak kavram: arasındadır"
+    },
+    {
+      "id": "arkeoloji-muzesi",
+      "title": "Arkeoloji müzesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: kurulmuştur"
+    },
+    {
+      "id": "adana-arkeoloji-muzesi",
+      "title": "Adana Arkeoloji Müzesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: hemen"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "herakleia-pontiki",
+      "title": "Herakleia Pontiki",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kaletu-l-endulus",
+      "title": "Kaletü'l-Endülüs",
+      "score": 0.95,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

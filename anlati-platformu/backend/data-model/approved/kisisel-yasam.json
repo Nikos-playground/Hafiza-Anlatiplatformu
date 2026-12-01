@@ -1,0 +1,58 @@
+{
+  "id": "kisisel-yasam",
+  "type": "E5_Event",
+  "title": "Kişisel yaşam",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "Amerika Birleşik Devletleri",
+  "discipline": "antropoloji",
+  "core_sentence": "Kişisel yaşam, bireyin kimliğini oluşturan tercihler bütünüdür.",
+  "detail_sentences": [
+    "Kişisel yaşam, bireyin kimliğini oluşturan tercihler bütünüdür.",
+    "Çağdaş yaşam koşullarının geçerli olduğu Batı Avrupa ve Kuzey Amerika gibi bölgelerde sıkça atıfta bulunulan bir kavramdır.",
+    "İnsanların yaşam standartları psikoterapi ve yaşam koçluğu gibi yöntemlerle iyileştirilebilmektedir.",
+    "Halen Batı'da anlaşıldığı şekliyle kişisel yaşam kavramı, kısmen modern Batı toplumunun bir eseridir.",
+    "Özellikle Amerika Birleşik Devletleri'ndeki insanlar gizliliğe büyük değer verir.",
+    "Sömürge döneminden beri yorumcular Amerikalıların bireyciliğine ve kendilerini tanımlama arayışlarına dikkat çekerler.",
+    "Nitekim Amerika Birleşik Devletleri Bağımsızlık Bildirgesi ve Anayasası, mutluluk arayışını ve mahremiyet beklentisini açıkça haklar düzeyine çıkarır.",
+    "George Lakoff, yaşamın metaforunu \"bir yolculuk\" olarak \"kültürümüzde\" kayda değer bir yapılanma fikri olarak görür.",
+    "Geleneksel Çin tao kavramını karşılaştırın.",
+    "Modern zamanlarda, birçok insan kişisel yaşamlarını işlerinden ayrı olarak düşünmeye başladı.",
+    "Bu 9'dan 5'e paradigması, çalışmayı ve dinlenmeyi farklı şeyler olarak görür; insan ya iştedir ya da değildir ve geçiş ani olur.",
+    "Çalışanların belirli çalışma saatleri vardır ve dinlenme zamanlarında çalışmaları nadirdir.",
+    "Bu işlerin devam eden uzmanlaşmasını ve hem işte hem de evde artan verimlilik talebini yansıtıyor olabilir.",
+    "Yaygın olarak kullanılan \"Sıkı çalış, sıkı oyna\" ifadesi bu zihniyeti gösterir.",
+    "Bununla birlikte, \"uygun\" bir iş-yaşam dengesi sağlamak amacıyla, daha bütünsel yaşamaya ve iş ile eğlence arasındaki bu tür katı ayrımları en aza indirmeye yönelik büyüyen bir eğilim vardır.",
+    "Kişisel yaşam kavramı aynı zamanda bireylerin giyinme şekli, yedikleri yemek, aldıkları eğitim ve ileri eğitimin yanı sıra hobileri, boş zaman etkinlikleri ve kültürel ilgileriyle de ilişkilendirilme eğilimindedir.",
+    "Gelişmiş dünyada, bir kişinin günlük yaşamı, televizyon, bilgisayar ve internet, cep telefonu ve dijital kamera gibi tüketici elektroniklerinin boş zaman kullanımından da giderek daha fazla etkilenmektedir.",
+    "Kişisel yaşamı etkileyen diğer faktörler arasında bireylerin sağlık, kişisel ilişkiler, evcil hayvan'ların yanı sıra ev ve kişisel mülkiyetler yer alır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Ki%C5%9Fisel_ya%C5%9Fam?oldid=38697269",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:15:26Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Kişisel yaşam](https://tr.wikipedia.org/wiki/Ki%C5%9Fisel_ya%C5%9Fam?oldid=38697269) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Kişisel yaşam",
+    "oldid": 38697269,
+    "revision_timestamp": "2026-11-25T08:17:17Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Ki%C5%9Fisel_ya%C5%9Fam?oldid=38697269",
+    "redirected_from": "Kişisel yaşam",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Kişisel yaşam",
+        "oldid": 38697269,
+        "permalink": "https://tr.wikipedia.org/wiki/Ki%C5%9Fisel_ya%C5%9Fam?oldid=38697269"
+      }
+    ],
+    "record_id": "kisisel-yasam"
+  }
+}

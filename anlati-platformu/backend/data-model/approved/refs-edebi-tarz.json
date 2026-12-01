@@ -1,0 +1,50 @@
+{
+  "record_id": "edebi-tarz",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "adli-antropoloji",
+      "title": "Adli antropoloji",
+      "score": 0.99,
+      "reason": "Ortak kavram: çocuk"
+    },
+    {
+      "id": "postyapisalci-felsefe",
+      "title": "Postyapısalcı felsefe",
+      "score": 0.99,
+      "reason": "Ortak kavram: derrida"
+    },
+    {
+      "id": "edebiyat",
+      "title": "Edebiyat",
+      "score": 0.99,
+      "reason": "Ortak kavram: söz"
+    },
+    {
+      "id": "escinsel-edebiyati",
+      "title": "Eşcinsel edebiyatı",
+      "score": 0.96,
+      "reason": "Ortak kavram: kurgusal"
+    },
+    {
+      "id": "endustri-ekonomi",
+      "title": "Endüstri (ekonomi)",
+      "score": 0.88,
+      "reason": "Ortak kavram: söz"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "bilim-dna-1953",
+      "title": "DNA Yapısı: Watson ve Crick",
+      "score": 0.71,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kastamonu-arkeoloji-muzesi",
+      "title": "Kastamonu Arkeoloji Müzesi",
+      "score": 0.61,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

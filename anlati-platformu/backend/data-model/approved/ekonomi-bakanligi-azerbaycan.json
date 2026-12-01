@@ -1,0 +1,45 @@
+{
+  "id": "ekonomi-bakanligi-azerbaycan",
+  "type": "E5_Event",
+  "title": "Ekonomi Bakanlığı (Azerbaycan)",
+  "time_span": {
+    "begin": "2000",
+    "end": "2000"
+  },
+  "actors": [],
+  "place": "Dünya",
+  "discipline": "sosyoloji",
+  "core_sentence": "Azerbaycan Cumhuriyeti Cumhurbaşkanının 30 Nisan 2001 tarihli Kararnamesi ile Devlet Malları Bakanlığı, Ekonomi Bakanlığı, Ticaret Bakanlığı, Antihisar Politika ve Girişimciliğe Destek Devlet Komitesi ve Yabancı Yatırım Ajansı kaldırılmış ve Ekonomik Kalkınma Bakanlığı kurulmuştur.",
+  "detail_sentences": [
+    "Azerbaycan Cumhuriyeti Cumhurbaşkanının 30 Nisan 2001 tarihli Kararnamesi ile Devlet Malları Bakanlığı, Ekonomi Bakanlığı, Ticaret Bakanlığı, Antihisar Politika ve Girişimciliğe Destek Devlet Komitesi ve Yabancı Yatırım Ajansı kaldırılmış ve Ekonomik Kalkınma Bakanlığı kurulmuştur.",
+    "Azerbaycan Cumhuriyeti Ekonomi ve Sanayi Bakanlığı, 22 Ekim 2013 tarihli Azerbaycan Cumhuriyeti Cumhurbaşkanı'nın emriyle Azerbaycan Cumhuriyeti Ekonomi ve Kalkınma Bakanlığı temelinde kurulmuştur.",
+    "Azerbaycan Cumhuriyeti Ekonomi Bakanlığı, 15 Ocak 2016 tarihli Azerbaycan Cumhuriyeti Cumhurbaşkanı'nın emriyle Azerbaycan Cumhuriyeti Ekonomi ve Sanayi Bakanlığı temelinde kurulmuştur.",
+    "Azerbaycan Cumhuriyeti Ekonomi Bakanlığı , Azerbaycan'da ekonomiden sorumlu bakanlıktır.",
+    "1920-1991'de SSCB'nin bir parçası olan Azerbaycan Sovyet Sosyalist Cumhuriyeti'ndeki ekonomik konular Ticaret, Sanayi ve Gıda Komiseriği, Ticaret ve Sanayi Bakanlığı ve Azerbaycan SSC Devlet Planlama Komitesi gibi organlar tarafından düzenlendi.",
+    "1918 yılında Azerbaycan Demokratik Cumhuriyetinin, ilk Ticaret ve Sanayi Bakanı kulurdu."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Ekonomi_Bakanl%C4%B1%C4%9F%C4%B1_(Azerbaycan)?oldid=36734177",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Ekonomi Bakanlığı (Azerbaycan)](https://tr.wikipedia.org/wiki/Ekonomi_Bakanl%C4%B1%C4%9F%C4%B1_(Azerbaycan)?oldid=36734177) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Ekonomi Bakanlığı (Azerbaycan)",
+    "oldid": 36734177,
+    "revision_timestamp": "2026-01-31T18:11:52Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Ekonomi_Bakanl%C4%B1%C4%9F%C4%B1_(Azerbaycan)?oldid=36734177",
+    "redirected_from": "Ekonomi Bakanlığı (Azerbaycan)",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Ekonomi Bakanlığı (Azerbaycan)",
+        "oldid": 36734177,
+        "permalink": "https://tr.wikipedia.org/wiki/Ekonomi_Bakanl%C4%B1%C4%9F%C4%B1_(Azerbaycan)?oldid=36734177"
+      }
+    ]
+  }
+}

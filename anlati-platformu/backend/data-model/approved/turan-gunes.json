@@ -1,0 +1,62 @@
+{
+  "id": "turan-gunes",
+  "type": "E5_Event",
+  "title": "Turan Güneş",
+  "time_span": {
+    "begin": "1921",
+    "end": "2009"
+  },
+  "actors": [],
+  "place": "İstanbul",
+  "discipline": "bilim",
+  "core_sentence": "Turan Güneş (25 Haziran 1921, Kandıra, Kocaeli - 9 Nisan 1982, Çanakkale), Türk siyasetçi ve bilim insanıydı.",
+  "detail_sentences": [
+    "Turan Güneş (25 Haziran 1921, Kandıra, Kocaeli - 9 Nisan 1982, Çanakkale), Türk siyasetçi ve bilim insanıydı.",
+    "Kıbrıs Harekâtı sırasında dışişleri bakanı olarak görev yapmaktaydı.",
+    "1945'te İstanbul Üniversitesi Hukuk Fakültesi'ni (İÜHF) bitirdi.",
+    "Doktora çalışmasını Fransa'da Paris Hukuk Fakültesinde yaptı.",
+    "1951'de İÜHF Anayasa Kürsüsünde asistan, 1954'te doçent oldu.",
+    "1947'de DP Kandıra örgütünün kurucuları arasında yer alarak siyasete atıldı, 1954'te DP'den Kocaeli milletvekili seçildi.",
+    "Bir süre sonra parti yönetimini eleştirmeye başladı.",
+    "Basına ispat hakkı tanınmasını isteyen arkadaşlarıyla birlikte 1955'te DP'den çıkarıldı.",
+    "HP'nin kurucuları arasında yer aldı, partinin genel sekreterliğini üstlendi.",
+    "1958'de HP'nin feshine karar verilince birçok HP'liyle birlikte CHP'ye katıldı ve partinin merkez yönetiminde yer aldı.",
+    "Güneş 27 Mayıs darbesi sonra Kurucu Meclis Cumhuriyet Halk Partisi Temsilcisi (6 Ocak 1961 - 25 Ekim 1961) olarak seçildi.",
+    "1961 seçimlerinde TBMM'ye giremeyince öğretim üyeliğine geri döndü, 1965'te Ankara Üniversitesi Siyasal Bilgiler Fakültesinde idare hukuku profesörü oldu.1965'ten sonra CHP'nin içinde gelişen ortanın solu hareketinin önderleri arasında yer aldı.",
+    "1973 seçimlerinde Kocaeli milletvekili olarak yeniden TBMM'ye girdi.",
+    "1974 yılında kurulan CHP-MSP koalisyonunda Dışişleri Bakanlığı yaptı.",
+    "20 Temmuz 1974'teki Kıbrıs Harekâtı ardından yapılan Cenevre görüşmelerinde Türkiye'yi temsil etti.",
+    "Haziran 1977 seçimlerinde de Kocaeli milletvekili seçilen Güneş, güvenoyu alamayan CHP azınlık hükûmetinde devlet bakanı ve başbakan yardımcısıydı.",
+    "Turan Güneş ayrıca değişik dönemlerde Avrupa Konseyi Danışma Meclisi üyeliği ve Avrupa Konseyi Siyasi İşler Komisyonu başkanlığı yaptı.",
+    "24. dönem CHP Kocaeli milletvekili olan, ekonomist Hurşit Güneş'in babasıdır.",
+    "Ölümünden sonra, 1983'te Araba Devrilmeden Önce adlı kitabı, 1989'da Ferenc Fejtő'den çevirdiği Herşeye Rağmen Sosyal Demokrasi ve 2009'da Hurşit Güneş tarafından derlenen Türk Demokrasisinin Analizi yayımlanmıştır.",
+    "Ankara'da TRT Ankara yönetim binasının bulunduğu bir bulvar ile Bülent Ecevit ve ailesinin Or-An'da yaşadığı ev onun adını taşımaktadır.",
+    "Turan Güneş 9 Nisan 1982'de İstanbul'dan İzmir'e giderken, Çanakkale yakınlarında gemide geçirdiği kalp krizi sonucu öldü.",
+    "Cenazesi İstanbul'a getirilerek Levent Camii'nde kılınan cenaze namazının ardından Zincirlikuyu Mezarlığı'ndaki aile kabristanlığında toprağa verildi."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Turan_G%C3%BCne%C5%9F?oldid=36181271",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:03:16Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Turan Güneş](https://tr.wikipedia.org/wiki/Turan_G%C3%BCne%C5%9F?oldid=36181271) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Turan Güneş",
+    "oldid": 36181271,
+    "revision_timestamp": "2025-10-13T23:14:57Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Turan_G%C3%BCne%C5%9F?oldid=36181271",
+    "redirected_from": "Turan Güneş",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Turan Güneş",
+        "oldid": 36181271,
+        "permalink": "https://tr.wikipedia.org/wiki/Turan_G%C3%BCne%C5%9F?oldid=36181271"
+      }
+    ],
+    "record_id": "turan-gunes"
+  }
+}

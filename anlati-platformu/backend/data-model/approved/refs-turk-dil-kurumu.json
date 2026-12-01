@@ -1,0 +1,49 @@
+{
+  "record_id": "turk-dil-kurumu",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "annales-okulu",
+      "title": "Annales Okulu",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "arnavutluk-demokratik-hukumeti",
+      "title": "Arnavutluk Demokratik Hükûmeti",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "baas-partisinin-tarihi",
+      "title": "Baas Partisinin tarihi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "balikesir-hutbesi",
+      "title": "Balıkesir Hutbesi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "besiktas-in-avrupa-kupalari-tarihi",
+      "title": "Beşiktaş'ın Avrupa kupaları tarihi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "burgaz-bolgesel-tarihi-muzesi",
+      "title": "Burgaz Bölgesel Tarihi Müzesi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "buzkiran-kitap",
+      "title": "Buzkıran (kitap)",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

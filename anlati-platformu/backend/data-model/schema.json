@@ -1,0 +1,160 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://hafiza.local/schemas/event.schema.json",
+  "title": "Hafıza Olay Kaydı",
+  "description": "Kademeli erişim modeli için tek bir olay/kavram kaydının şeması. Kaynak ve lisans alanları zorunludur.",
+  "type": "object",
+  "required": [
+    "id",
+    "type",
+    "title",
+    "time_span",
+    "actors",
+    "place",
+    "discipline",
+    "core_sentence",
+    "detail_sentences",
+    "references",
+    "source_url",
+    "license",
+    "license_verified",
+    "anonymized",
+    "collected_at",
+    "language",
+    "attribution_text"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[A-Za-z0-9_.-]+$",
+      "description": "Kayıt kimliği."
+    },
+    "type": {
+      "type": "string",
+      "enum": [
+        "E5_Event",
+        "E39_Actor",
+        "E53_Place",
+        "E55_Type",
+        "NarrativeUnit"
+      ],
+      "description": "CIDOC CRM sınıf kodu veya yerel anlatı birimi."
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Kaydın başlığı."
+    },
+    "time_span": {
+      "type": "object",
+      "required": [
+        "begin",
+        "end"
+      ],
+      "properties": {
+        "begin": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Başlangıç; ISO 8601 tarih veya yıl (örn. 1450)."
+        },
+        "end": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Bitiş; ISO 8601 tarih veya yıl (örn. 1450)."
+        }
+      }
+    },
+    "actors": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "description": "Olayda yer alan aktörler."
+    },
+    "place": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Olayın geçtiği yer."
+    },
+    "discipline": {
+      "type": "string",
+      "enum": [
+        "tarih",
+        "felsefe",
+        "sosyoloji",
+        "mantik",
+        "antropoloji",
+        "edebiyat",
+        "bilim",
+        "din"
+      ]
+    },
+    "core_sentence": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 400,
+      "description": "İlk gösterilen kısa, edebi anlatı; en fazla 400 karakter."
+    },
+    "detail_sentences": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "description": "Tıklandıktan sonra açılan tam metin cümleleri."
+    },
+    "references": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "description": "Referans zincirindeki diğer kayıt kimlikleri."
+    },
+    "source_url": {
+      "type": "string",
+      "format": "uri",
+      "minLength": 1
+    },
+    "license": {
+      "type": "string",
+      "enum": [
+        "public-domain",
+        "CC0",
+        "CC-BY",
+        "CC-BY-SA-3.0",
+        "CC-BY-SA-4.0",
+        "fair-use",
+        "belirsiz"
+      ]
+    },
+    "license_verified": {
+      "type": "boolean",
+      "description": "Lisansın doğrulanıp doğrulanmadığı."
+    },
+    "anonymized": {
+      "type": "boolean",
+      "description": "Anonim kaynak korunduysa true."
+    },
+    "collected_at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "Toplama zamanı, ISO 8601."
+    },
+    "language": {
+      "type": "string",
+      "enum": [
+        "tr",
+        "other"
+      ],
+      "description": "other değeri yabancı kaynak onayı gerektirir."
+    },
+    "attribution_text": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Vikipedi kaynaklıysa zorunlu atıf metni."
+    }
+  }
+}

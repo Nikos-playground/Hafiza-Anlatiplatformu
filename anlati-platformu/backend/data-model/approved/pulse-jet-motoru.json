@@ -1,0 +1,73 @@
+{
+  "id": "pulse-jet-motoru",
+  "type": "E5_Event",
+  "title": "Pulse jet motoru",
+  "time_span": {
+    "begin": "1900",
+    "end": "1900"
+  },
+  "actors": [],
+  "place": "Dünya",
+  "discipline": "edebiyat",
+  "core_sentence": "Pulse jet motoru, en basit anlamda yanma sonucu oluşan etkiden yararlanan jet motorlardır.",
+  "detail_sentences": [
+    "Pulse jet motoru, en basit anlamda yanma sonucu oluşan etkiden yararlanan jet motorlardır.",
+    "İlk icat edildikleri 1900'lerin başından beri, nispeten diğer jet motorlarına göre geri planda kalmışlardır. II.Dünya Savaşı sırasında Alman cruise füzelerinde kullanımından sonra, pulse jetler hakkında birçok yanlış ve abartılı bilgi yayılmış oldu.",
+    "Her ne kadar bilinçli bir yanlış bilgilendirme amacıyla örülü de olsa bu dönem pulse jet motorların altın çağı olarak da yorumlanmaktadır.",
+    "Son zamanlarda bilim insanları pulse jet motorların özelliklerine bağlı olarak gelişen pratik faydalarını fark ederek pulse jet motorlar üzerine çalışmalarını artırmışlardır.",
+    "Pulse jet motorlar eşsiz bir tasarım anlayışına sahiptir.",
+    "Bu çalışmaların çizgisi daha çok pulse detonasyonlu motorların daha çok etkin maliyet ve küçük skaladaki örneklerini değerlendirme amacındadır.",
+    "Bu patent 1908 yılına ait olmakla beraber V-1 “buzz bomb” da kullanılan tasarımın sahibi Paul Schmid'in büyük oranda bu çalışmadan esinlendiği ileri sürülmektedir.",
+    "Münih merkezli bağımsız bir mühendislik şirketinin mühendisidir ve 1933 yılında gerçekleştirdiği çalışmalar Alman Savunma Bakanlığı'ndan destek bularak V-1'in üretilmesini sağlamıştır.",
+    "Bu motorlar az sayıda hareketli parçalardan oluşabildiği gibi tamamen hareketsiz parçalardan da oluşabilir ve statik çalışabilmektedirler.",
+    "Bu yanlış ve abartılı bilgiler halen bazı mühendislik kitaplarında propaganda amacı güden çalışmalar olarak sürmektedir.",
+    "İsviçreli bilim insanı Martin Wiberg pulsejet üzerine ilk çalışmaları yapan kişi olarak bilinse de patent anlamında ve gerçek, çalışan bir modellemesine rastlanılamadığından bu olay belirsizliğini korumaktadır.",
+    "Bir Fransız bilim insanı olan Georges Marconnet valfsiz pulsejet tasarımı yapmış ve patentini almıştır.",
+    "Bunların her ikisi de rezonans yanma ve koşum genişleyen yanma (resonant combustion and harness the expanding combustion) özelliğini kullanarak egzoz gazlarını aralıklı kullanarak itiş gücü oluştururlar.",
+    "Valfli motorlar akışı kontrol etmek ve egzoz gazlarını dışarı atıp itkiyi oluşturabilmek için mekanik kontrollü bir valfin kullanıldığı pulsejetlerdir.",
+    "Bu tipte sıcak gazların sadece kuyruk borusuna arkaya doğru akışı ve böylece bunu takiben ön bölümde taze hava alınması ve yakıtla karıştırılıp yakılması işlemi gerçekleştirilir.",
+    "II.Dünya Savaşı sırasında kullanılan V-1 “buzz bomb” valfli tipin konvansiyonel örneklerinden biridir.",
+    "Genel olarak “intake” olarak adlandırılan kısa kanal ve “tailpipe olarak adlandırılan uzun kanaldan bahsedilmektedir.",
+    "Bu tip motorların küçük versiyonlarında bu bölümde hava-yakıt karışımı da sağlanmaktadır.",
+    "Bu motorda patlamanın meydana geldiği yanma bölgesine iki kanal bağlanmaktadır.",
+    "Ön hava alığının fonksiyonu yanma için taze havayı sağlamaktır.",
+    "Kuyruk borusunun amacı ise hava kütlesinin kontollü bir şekilde akışını sağlayıp itki kuvvetinden yararlanmaktır.",
+    "Esnek bir tek yönlü düşük akış valfi yanma bölgesiyle “intake” kısmını ayırmaktadır.",
+    "Her döngün sonunda ise kuyruk borusundan atmosfere aerodinamik yapısından dolayı kuvvetli akışla boşaltılmalıdır.",
+    "Bu iki temel eylem ilk kez Kadenacy tarafından tanımlandığından Kadenacy effect olarak isimlendirilmiştir.",
+    "(doğal parlama sonucu genleşme) Bu kısa süreli düşük basınç durumu valfin açılmasını sağlayarak içeriye taze hava girişini sağlar.",
+    "Bu süreçte tekrar basınç yükselmeye başladığından valf hızlı bir şekilde kapanır ve yeni bir döngü başlamış olur.",
+    "Ancak bu tipte herhangi mekanik kontrollü bir valf yerine motorun geometrik yapısından dolayı havanın akışı bir valf özelliği göstererek aynı prensibi uygular.",
+    "Bu tipte yakıt gaz ya da yüksek sıcaklıkta buhar olarak ya hava girişine ya da direkt olarak yanma odasına enjekte edilir.",
+    "Modern motorlarda bu işlem basınçlı hava yerine zengin karışım oluşturularak ateşleme ve kendi kendine döngü oluşturma prosedürüyle başlar.",
+    "Yanma bölümü ve “tailpipe” motorun ana tube kısmını oluşturmaktadır.",
+    "Ayrıca aynı anda kuyruk borusundan yanma ürünü atılır.",
+    "Valfsiz pulsejetler de valfi pulsejetlerle aynı prensipta çalışırlar.",
+    "Motor ilk çalıştırması hava tahriki ile buji kullanılarak yapılır.",
+    "Çok yüksek verimli yanma neredeyse hiç çevre kirletmemesi."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Pulse_jet_motoru?oldid=34227748",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Pulse jet motoru](https://tr.wikipedia.org/wiki/Pulse_jet_motoru?oldid=34227748) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Pulse jet motoru",
+    "oldid": 34227748,
+    "revision_timestamp": "2024-11-18T04:38:05Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Pulse_jet_motoru?oldid=34227748",
+    "redirected_from": "Pulse jet motoru",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Pulse jet motoru",
+        "oldid": 34227748,
+        "permalink": "https://tr.wikipedia.org/wiki/Pulse_jet_motoru?oldid=34227748"
+      }
+    ]
+  }
+}

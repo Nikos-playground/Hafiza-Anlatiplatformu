@@ -1,0 +1,24 @@
+{
+  "record_id": "kadin-1934",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "harf-1928",
+      "title": "Harf Devrimi",
+      "score": 0.7
+    },
+    {
+      "id": "medeni-1926",
+      "title": "Medeni Kanun (1926)",
+      "score": 0.7
+    },
+    {
+      "id": "cokparti-1946",
+      "type": "E5_Event",
+      "title": "Çok partili hayata geçiş",
+      "score": 0.6,
+      "reason": "Toplumsal ve siyasi değişim"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

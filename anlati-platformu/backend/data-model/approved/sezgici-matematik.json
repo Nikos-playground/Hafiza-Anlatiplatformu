@@ -1,0 +1,55 @@
+{
+  "id": "sezgici-matematik",
+  "type": "E5_Event",
+  "title": "Sezgici matematik",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "mantik",
+  "core_sentence": "Matematik felsefesinde, sezgicilik ya da ( karşıtı olarak) yeni sezgicilik akımı, matematiğe insanların oluşturucu etkinliği olarak bakan bir yaklaşımdır.",
+  "detail_sentences": [
+    "Matematik felsefesinde, sezgicilik ya da ( karşıtı olarak) yeni sezgicilik akımı, matematiğe insanların oluşturucu etkinliği olarak bakan bir yaklaşımdır.",
+    "Sezgici matematikte her türlü matematiksel nesne bir aklın ürünüdür dolayısıyla nesnenin var olma olanağı da nesnenin oluşturulabilme olanağına denktir.",
+    "Bu görüş, bir nesnenin varlığının, nesnenin var olmamasının bir çelişki teşkil etmesine dayanarak ispatlanabileceğini savunan klasik yaklaşıma karşıttır ve sezgicilere göre bu klasik yaklaşım geçersizdir.",
+    "Nesnenin var olmamasının bir çelişki yaratması nesnenin var olduğuna ilişkin oluşturmacı bir kanıtın var olabileceği anlamına gelmez.",
+    "Bu yaklaşımıyla sezgicilik oluşturmacı matematiğin bir türüdür.",
+    "Sezgici matematik, matematiksel önermelerin geçerliliğini, önerme için bir ispatın var olmasına bağlar.",
+    "Sezgici matematikçiye göre matematiksel nesneler salt ussal yapılar ise geçerli olabilmeleri için ispatlanabilir olmalarından başka herhangi bir ölçüt olamaz.",
+    "Bunun sonucu olarak sezgici matematikçi bir matematiksel önermeyi klasik bir matematikçinin aldığı anlamda kabul etmez.",
+    "Örneğin bir sezgici matematikçiye A ya da B demek ya A ya da B önermesinin ispatlanabileceğini savunmaktır.",
+    "Özel olarak Üçüncü olanağın dışlanması kanunu, A ya da değil A, geçersizdir çünkü her zaman için A ya da değil A önermesini ispatlamanın mümkün olduğunu varsaymak mümkün değildir. (Ayrıca bkz. Sezgici mantık.) Sezgicilik soyut sonsuzluk kavramını da reddeder.",
+    "Örneğin tüm doğal sayıların kümesi ya da rasyonel sayıların herhangi bir dizisi gibi sonsuz nesneleri meşru olarak kabul etmez.",
+    "Bu yaklaşım kümeler teorisi ve kalkülüsün büyük bir bölümünün yeniden oluşturulmasını gerekli kılar ve klasik kuramlardan çok farklı olan kuramlara yol açar.",
+    "Sezgici matematiğe katkıda bulunan matematikçiler.",
+    "Brouwer Arend Heyting Stephen Kleene Sezgici matematiğin dalları.",
+    "Anti-gerçekçilik BHK yorumu Brouwer-Hilbert tartışması Hesaplanabilirlik mantığı Kavramcılık Yapılandırmacı mantık Yapılandırmacılık (matematik felsefesi) Curry-Howard izomorfizmi Sonlulukçuluk Matematiğin temelleri Bulanık mantık Oyun anlambilimi Sezgi (bilgi) Model kuramı Topos kuramı Aşırı sezgicilik Sezgicilik"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Sezgici_matematik?oldid=37887655",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:17:04Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Sezgici matematik](https://tr.wikipedia.org/wiki/Sezgici_matematik?oldid=37887655) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Sezgici matematik",
+    "oldid": 37887655,
+    "revision_timestamp": "2026-09-05T17:32:27Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Sezgici_matematik?oldid=37887655",
+    "redirected_from": "Sezgici matematik",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Sezgici matematik",
+        "oldid": 37887655,
+        "permalink": "https://tr.wikipedia.org/wiki/Sezgici_matematik?oldid=37887655"
+      }
+    ],
+    "record_id": "sezgici-matematik"
+  }
+}

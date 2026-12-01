@@ -1,0 +1,50 @@
+{
+  "record_id": "evrim",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "bilim-evrim-1859",
+      "title": "Evrim Kuramı: Darwin ve doğal seçilim",
+      "score": 0.99,
+      "reason": "Ortak kavram: dair"
+    },
+    {
+      "id": "darwin-1859",
+      "title": "Darwin'in Türlerin Kökeni",
+      "score": 0.99,
+      "reason": "Ortak kavram: dair"
+    },
+    {
+      "id": "turlerin-kokeni",
+      "title": "Türlerin Kökeni",
+      "score": 0.99,
+      "reason": "Ortak kavram: ancak"
+    },
+    {
+      "id": "genetik",
+      "title": "Genetik",
+      "score": 0.99,
+      "reason": "Ortak kavram: yapılan"
+    },
+    {
+      "id": "francis-crick",
+      "title": "Francis Crick",
+      "score": 0.99,
+      "reason": "Ortak kavram: yapılan"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "amerika-birlesik-devletleri",
+      "title": "Amerika Birleşik Devletleri",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "evrimsel-antropoloji",
+      "title": "Evrimsel antropoloji",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

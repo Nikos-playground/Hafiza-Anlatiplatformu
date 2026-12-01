@@ -1,0 +1,58 @@
+{
+  "id": "paradoks",
+  "type": "E5_Event",
+  "title": "Paradoks",
+  "time_span": {
+    "begin": "1982",
+    "end": "2004"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "mantik",
+  "core_sentence": "Paradoks, görünüşte doğru olan bir ifade veya ifadeler topluluğunun bir çelişki oluşturması veya sezgiye karşı bir sonuç oluşturmasıdır.",
+  "detail_sentences": [
+    "Paradoks, görünüşte doğru olan bir ifade veya ifadeler topluluğunun bir çelişki oluşturması veya sezgiye karşı bir sonuç oluşturmasıdır.",
+    "Çoğunlukla, çelişkili görünen sonuç veya sonuçların aslında çelişkili tarafları vardır.",
+    "Paradoks teriminin karşılığı olarak Türkçede açmaz, çatışkı, çelişki, yanıltmaç sözcükleri kullanılmaktadır.",
+    "Şekil A'da bir paradoks yoktur, bir illüzyon veya göz yanılmasıdır.",
+    "Şekilde ilk durumda iki parçadan oluşan üst eğimli yüzey içe doğru bükük durmakta, ikinci durumda ise bu yüzey yine parçalı fakat dışa bükük olduğu için oradan alan kazancı olmuş, bu da içeriye bir boş kare olarak yansımıştır.",
+    "Ancak bu pek çok kişi tarafından da uzun süre fark edilemeyebilmektedir.",
+    "Başka bir bakış açısı olarak; kırmızı üçgenin eğimi olan 3/8 ile mavi üçgenin eğimi olan 2/5, görüldüğü gibi eşit değildir.",
+    "Dolayısıyla bu iki üçgen ile iki parçacığın oluşturduğu her iki şekil de üçgen değildir.",
+    "Bu yüzden de iki şeklin alanlarının farklı çıkması gibi bir şey söz konusu olamaz.",
+    "Ayrıca kendi içinde çelişen veya tam tersi şekilde sonuç olarak doğru olan fakat absürt veya çelişkili gözüken bir ifadeye (ifadelere veya ifadeler bütününe) de paradoks denmektedir.",
+    "Kökleşmiş inanışlara aykırı olarak ileri sürülen düşünce olarak da tanımlanabilir.",
+    "Yıkılamaz bir duvara durdurulamaz bir trenin çarptığı zaman oluşacak çelişki (paradoks) gibi, sonucun görülmesi engellenmiş olur.",
+    "Türkçeye, Fransızca paradoxe sözcüğünden türeyerek giren paradoks sözcüğünün, etimolojik anlamda kökeni Yunanca paradoksos yani \"karşıt-çelişen (düşünce)\"dir.",
+    "Paradokson, paradoks (karşıt düşünce) içeren iddia anlamındadır. (Yunanca para: Yan(ında), boyunca; üzerinden, dışa; karşı.",
+    "Ayrıca Yunanca dogma: Düşünce; karar; tez.) Bu Yunanca kökenli sözcüğün Latince'ye paradoxus olarak girmesi, sözcüğün daha sonra (17. yüzyılda) batı dillerinde yer almasını sağlamıştır.",
+    "Kökende sözcük \"kabul görmüş bir düşünceyle çelişen, karşıt bir ifade\" anlamında kullanılırken, bugün bu anlamdan ziyade felsefi ve mantıksal anlamda kullanılmaktadır.",
+    "Concise Oxford English Dictionary, paradox, Oxford University Press, 2004.",
+    "Concise Oxford İngilizce sözlük paradox - Origin, Oxford University Press, 2004. * Gerhard Wahrig, Deutsches Wörterbuch, Verlagsgruppe Bertelsmann GMBH, 1982. * Günther Drosdowski, Paul Grebe, Das Herkunftswörterbuch, DUDEN, Bibliographisches Institut & F.A."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Paradoks?oldid=36445572",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:02:16Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Paradoks](https://tr.wikipedia.org/wiki/Paradoks?oldid=36445572) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Paradoks",
+    "oldid": 36445572,
+    "revision_timestamp": "2025-11-26T08:33:40Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Paradoks?oldid=36445572",
+    "redirected_from": "Paradoks",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Paradoks",
+        "oldid": 36445572,
+        "permalink": "https://tr.wikipedia.org/wiki/Paradoks?oldid=36445572"
+      }
+    ],
+    "record_id": "paradoks"
+  }
+}

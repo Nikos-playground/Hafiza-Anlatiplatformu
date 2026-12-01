@@ -1,0 +1,50 @@
+{
+  "record_id": "yorumsal-arkeoloji",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "surecsel-arkeoloji",
+      "title": "Süreçsel arkeoloji",
+      "score": 0.99,
+      "reason": "Ortak kavram: ileri"
+    },
+    {
+      "id": "arkeoloji-felsefesi",
+      "title": "Arkeoloji felsefesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: arkeolojik"
+    },
+    {
+      "id": "olcu-matematik",
+      "title": "Ölçü (matematik)",
+      "score": 0.99,
+      "reason": "Ortak kavram: belirli"
+    },
+    {
+      "id": "alfred-radcliffe-brown",
+      "title": "Alfred Radcliffe-Brown",
+      "score": 0.99,
+      "reason": "Ortak kavram: sosyal"
+    },
+    {
+      "id": "seriat",
+      "title": "Şeriat",
+      "score": 0.99,
+      "reason": "Ortak kavram: karşı"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "sanat-sosyolojisi",
+      "title": "Sanat sosyolojisi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "troya-2",
+      "title": "Troya",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

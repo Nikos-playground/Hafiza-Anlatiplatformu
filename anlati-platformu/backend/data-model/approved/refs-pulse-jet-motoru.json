@@ -1,0 +1,50 @@
+{
+  "record_id": "pulse-jet-motoru",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "bilim-ucak-jet-1939",
+      "title": "Jet Motoru: Whittle",
+      "score": 0.99,
+      "reason": "Ortak kavram: bağlı"
+    },
+    {
+      "id": "ucak",
+      "title": "Uçak",
+      "score": 0.99,
+      "reason": "Ortak kavram: savaşı"
+    },
+    {
+      "id": "bilim-ve-teknoloji-tarihi",
+      "title": "Bilim ve teknoloji tarihi",
+      "score": 0.99,
+      "reason": "Ortak kavram: pratik"
+    },
+    {
+      "id": "termodinamik-yasalari",
+      "title": "Termodinamik yasaları",
+      "score": 0.86,
+      "reason": "Ortak kavram: bağlı"
+    },
+    {
+      "id": "tubitak-bilim-odulu",
+      "title": "TÜBİTAK Bilim Ödülü",
+      "score": 0.84,
+      "reason": "Ortak kavram: altın"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "mantik-felsefesi",
+      "title": "Mantık felsefesi",
+      "score": 0.83,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "perikles",
+      "title": "Perikles",
+      "score": 0.81,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

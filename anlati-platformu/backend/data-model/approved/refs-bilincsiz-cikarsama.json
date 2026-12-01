@@ -1,0 +1,49 @@
+{
+  "record_id": "bilincsiz-cikarsama",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "altyapi-ve-ustyapi",
+      "title": "Altyapı ve üstyapı",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "animizm",
+      "title": "Animizm",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "dilbilim",
+      "title": "Dilbilim",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "felsefi-karamsarlik",
+      "title": "Felsefi karamsarlık",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ince-ayarli-evren",
+      "title": "İnce ayarlı evren",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kratilos",
+      "title": "Kratilos",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "psikoloji-felsefesi",
+      "title": "Psikoloji felsefesi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

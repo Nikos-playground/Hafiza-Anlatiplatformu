@@ -1,0 +1,38 @@
+{
+  "id": "refs-tanzimat-1839",
+  "record_id": "tanzimat-1839",
+  "status": "pending",
+  "created_at": "2026-11-22T21:37:52Z",
+  "Benzer Olaylar": [
+    {
+      "id": "ilahi-komedya-1321",
+      "type": "E5_Event",
+      "title": "İlahi Komedya: yüz kantoluk yolculuk (1321)",
+      "score": 0.5,
+      "reason": "Kamusal anlatının yeniden kurulması: yerel lehçenin edebî dile, fermanın kamusal metne dönüşmesi."
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "concept-gulhane",
+      "type": "E55_Type",
+      "title": "Gülhâne Hatt-ı Hümâyûnu",
+      "score": 0.62,
+      "reason": "Ferman'ın Gülhane Parkı'nda okunmasından gelen ad."
+    },
+    {
+      "id": "concept-mesrutiyet",
+      "type": "E55_Type",
+      "title": "Meşrutiyet",
+      "score": 0.62,
+      "reason": "Tanzimat sonrası dönemi sonlandıran yönetim değişikliği."
+    },
+    {
+      "id": "concept-tanzimat-donemi",
+      "type": "E55_Type",
+      "title": "Tanzimat Dönemi",
+      "score": 0.62,
+      "reason": "1839-1876 arasındaki reform dönemi."
+    }
+  ]
+}

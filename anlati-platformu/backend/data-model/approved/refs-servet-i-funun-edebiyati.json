@@ -1,0 +1,50 @@
+{
+  "record_id": "servet-i-funun-edebiyati",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "ara-nesil-edebiyat",
+      "title": "Ara nesil (edebiyat)",
+      "score": 0.99,
+      "reason": "Ortak kavram: batı"
+    },
+    {
+      "id": "tevhit-edebiyat",
+      "title": "Tevhit (edebiyat)",
+      "score": 0.99,
+      "reason": "Ortak kavram: devam"
+    },
+    {
+      "id": "turk-edebiyatinda-siir",
+      "title": "Türk edebiyatında şiir",
+      "score": 0.99,
+      "reason": "Ortak kavram: şiiri"
+    },
+    {
+      "id": "pastoral-siir",
+      "title": "Pastoral şiir",
+      "score": 0.99,
+      "reason": "Ortak kavram: türk"
+    },
+    {
+      "id": "cumhuriyet-donemi-turk-edebiyati",
+      "title": "Cumhuriyet dönemi Türk edebiyatı",
+      "score": 0.99,
+      "reason": "Ortak kavram: kesin"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "herkese-bilim-teknoloji-dergi",
+      "title": "Herkese Bilim Teknoloji (dergi)",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bilim-ve-utopya",
+      "title": "Bilim ve Ütopya",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

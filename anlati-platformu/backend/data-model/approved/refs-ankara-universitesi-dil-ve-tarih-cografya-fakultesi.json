@@ -1,0 +1,50 @@
+{
+  "record_id": "ankara-universitesi-dil-ve-tarih-cografya-fakultesi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "turkiye-de-arkeoloji",
+      "title": "Türkiye'de arkeoloji",
+      "score": 0.99,
+      "reason": "Ortak kavram: yapılan"
+    },
+    {
+      "id": "muzaffer-senyurek",
+      "title": "Muzaffer Şenyürek",
+      "score": 0.99,
+      "reason": "Ortak kavram: haziran"
+    },
+    {
+      "id": "nermin-erdentug",
+      "title": "Nermin Erdentuğ",
+      "score": 0.99,
+      "reason": "Ortak kavram: dil"
+    },
+    {
+      "id": "istanbul-saglik-ve-teknoloji-universitesi",
+      "title": "İstanbul Sağlık ve Teknoloji Üniversitesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: üniversitesi"
+    },
+    {
+      "id": "turk-tarih-kurumu",
+      "title": "Türk Tarih Kurumu",
+      "score": 0.99,
+      "reason": "Ortak kavram: kısaca"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "gazi-universitesi-fen-edebiyat-fakultesi",
+      "title": "Gazi Üniversitesi Fen Edebiyat Fakültesi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "gebze-teknik-universitesi",
+      "title": "Gebze Teknik Üniversitesi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

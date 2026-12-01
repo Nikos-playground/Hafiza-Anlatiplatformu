@@ -1,0 +1,25 @@
+{
+  "record_id": "besarabya-daki-yahudilerin-tarihi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "ebu-l-muzaffer-sem-ani",
+      "title": "Ebü'l-Muzaffer Sem'anî",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "hirvatistan-tarihi",
+      "title": "Hırvatistan tarihi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "taceddin-hatun",
+      "title": "Tâceddîn Hâtun",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

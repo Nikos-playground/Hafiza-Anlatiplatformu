@@ -1,0 +1,50 @@
+{
+  "record_id": "internet",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "bilim-internet-1969",
+      "title": "İnternet: ARPANET",
+      "score": 0.99,
+      "reason": "Ortak kavram: iletişim"
+    },
+    {
+      "id": "bilim-televizyon-1927",
+      "title": "Televizyon: Baird ve Farnsworth",
+      "score": 0.99,
+      "reason": "Ortak kavram: karşılık"
+    },
+    {
+      "id": "bilgisayar",
+      "title": "Bilgisayar",
+      "score": 0.99,
+      "reason": "Ortak kavram: sistemi"
+    },
+    {
+      "id": "internetin-tarihi",
+      "title": "İnternetin tarihi",
+      "score": 0.99,
+      "reason": "Ortak kavram: bağlı"
+    },
+    {
+      "id": "bilgisayar-bilimi",
+      "title": "Bilgisayar bilimi",
+      "score": 0.99,
+      "reason": "Ortak kavram: başında"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "e-ogrenme",
+      "title": "E-öğrenme",
+      "score": 0.93,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "figurasyonel-sosyoloji",
+      "title": "Figürasyonel sosyoloji",
+      "score": 0.9,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

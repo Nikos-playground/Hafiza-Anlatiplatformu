@@ -1,0 +1,60 @@
+{
+  "id": "issos",
+  "type": "E5_Event",
+  "title": "İssos",
+  "time_span": {
+    "begin": "1140",
+    "end": "2012"
+  },
+  "actors": [],
+  "place": "Dünya",
+  "discipline": "edebiyat",
+  "core_sentence": "İssos veya Issos Hatay'ın kuzeydoğusunda İskenderun 'un kuzeyinde Akdeniz kıyısında yer alan önemli bir antik şehirdir.",
+  "detail_sentences": [
+    "İssos veya Issos Hatay'ın kuzeydoğusunda İskenderun 'un kuzeyinde Akdeniz kıyısında yer alan önemli bir antik şehirdir.",
+    "Antik kentin kuruluş tarihi tam olarak bilinmemektedir. Hierokles’un yazmış olduğu metinlerde, İssos MÖ V.",
+    "İssos Antik Kenti Kilikya'daki en büyük Klasik Antik Çağ öncesi yerleşimi olarak kabul edilmektedir.",
+    "İssos Muharebesi (622) veya Üçüncü İssos Muharebesi: Bizans İmparatoru Herakleios'un Sasani Şahı Şahrbaraz'ı yendiği savaş.",
+    "İssos'un modern bir yerleşim yerinde hala var olup olmadığı araştırmacılar arasında hararetle tartışılmaktadır.",
+    "Daha sonra uzun bir süre terk edilen bölgede, yaklaşık 1140 yılında yeni bir yerleşim kurulmuş ve yapay bir liman havzası inşa edilmiştir.",
+    "Ancak yaklaşık 1330 yılında yerleşim tamamen terk edilmiştir.",
+    "İssos'un bir zamanlar piskoposluk merkezi olduğu düşünülse de, bu fikri destekleyecek hiçbir kanıt yoktur: İssos, Roma'nın Kilikya eyaletinin ait olduğu Antakya Patrikliği'nin \"Notitiae Episcopatuum\"unda (Piskoposluk Listeleri) geçmemektedir.",
+    "Issos antik kentinde darb edilmiş MÖ 333'te Issus Savaşı'ndan sonra Kilikya'nın satraplığına atanan Büyük İskender'in korumlarından olan 'a ait Stater sikke.",
+    "Sikke ön yüzde sağ elinde nilüfer uçlu asa tutan şehir tanrısı Sandon/Baal, ön tarafta başak ve üzüm salkımı, arka tip üç tepeli Attika miğferi ile Tanrıça Athena. Yunan mitolojisine göre, şehrin kurucusu Kilikya Tanrısı Sandon ile bir tuttukları Herakles'tir. Herakles'in tasvirleri MÖ 4.",
+    "yüzyıla ait Tarsus sikkeleri üzerinde Sandon yani şehir tanrısı olarak görülmektedir.",
+    "Günümüzde Hatay ilinin Erzin ilçesine bağlı olan Aşağıburnaz yakınlarında, İskenderun Körfezinin doğu kıyısında, denize 500 metre mesafede yer alan antik kenttir.",
+    "yüzyılın ortalarına kadar, büyük boşluklar olmaksızın sürekli bir yerleşim yeri olmuştur.",
+    "yüzyılın ortalarında Büyük Kraliçe Puduḫepa'nın deniz kenarında bir dua ettiği Issiya şehri de muhtemelen Issos veya Kinet Höyük ile aynı yerdir.",
+    "Savaşların hangi dağ deresinin etrafında gerçekleştiğinden bağımsız olarak, eski şehir bugünkü İskenderun yakınlarında ve İskenderun Körfezi kıyısında yer alıyordu.",
+    "Issos antik kentinde darb edilmiş Stater kategorisinde olan antik sikke.",
+    "Zeminden 26 metre yükseklikteki höyük 33 dönüm alana yayılmış durumdadır.",
+    "binyıla kadar uzanan en eski yerleşim izlerini ortaya çıkarmıştır.",
+    "Erken Tunç Çağı II'den (yaklaşık MÖ 2900/2800) MÖ 1.",
+    "Geç Demir Çağı'ndan Helenistik Dönem'e kadar [MÖ 7.-1.",
+    "Günümüzde, Pinarus nehri'nin her iki tarafında da herhangi bir şehir bulunmamaktadır ve bu nehrin Issos olarak adlandırılıp adlandırılmadığı da belirsizdir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/%C4%B0ssos?oldid=38112477",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - İssos](https://tr.wikipedia.org/wiki/%C4%B0ssos?oldid=38112477) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "İssos",
+    "oldid": 38112477,
+    "revision_timestamp": "2026-10-02T19:41:21Z",
+    "permalink": "https://tr.wikipedia.org/wiki/%C4%B0ssos?oldid=38112477",
+    "redirected_from": "İssos",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "İssos",
+        "oldid": 38112477,
+        "permalink": "https://tr.wikipedia.org/wiki/%C4%B0ssos?oldid=38112477"
+      }
+    ]
+  }
+}

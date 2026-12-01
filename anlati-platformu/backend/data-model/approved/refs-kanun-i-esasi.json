@@ -1,0 +1,50 @@
+{
+  "record_id": "kanun-i-esasi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "ikinci-mesrutiyet",
+      "title": "İkinci Meşrutiyet",
+      "score": 0.99,
+      "reason": "Ortak kavram: osmanlı"
+    },
+    {
+      "id": "bolsevikler",
+      "title": "Bolşevikler",
+      "score": 0.99,
+      "reason": "Ortak kavram: rus"
+    },
+    {
+      "id": "osmanli-imparatorlugu",
+      "title": "Osmanlı İmparatorluğu",
+      "score": 0.99,
+      "reason": "Ortak kavram: osmanlı"
+    },
+    {
+      "id": "cocuk-siirleri",
+      "title": "Çocuk Şiirleri",
+      "score": 0.96,
+      "reason": "Ortak kavram: temel"
+    },
+    {
+      "id": "tarihsel-sosyoloji",
+      "title": "Tarihsel sosyoloji",
+      "score": 0.93,
+      "reason": "Ortak kavram: olayın"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "ii-mehmed",
+      "title": "II. Mehmed",
+      "score": 0.89,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "istanbul-fetih-1453",
+      "title": "İstanbul'un Fethi (1453)",
+      "score": 0.78,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

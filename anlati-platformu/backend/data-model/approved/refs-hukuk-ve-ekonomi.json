@@ -1,0 +1,50 @@
+{
+  "record_id": "hukuk-ve-ekonomi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "chicago-ekonomi-okulu",
+      "title": "Chicago ekonomi okulu",
+      "score": 0.99,
+      "reason": "Ortak kavram: eski"
+    },
+    {
+      "id": "ekonomi-bilim-dali",
+      "title": "Ekonomi (bilim dalı)",
+      "score": 0.99,
+      "reason": "Ortak kavram: etkisi"
+    },
+    {
+      "id": "londra-ekonomi-okulu",
+      "title": "Londra Ekonomi Okulu",
+      "score": 0.93,
+      "reason": "Ortak kavram: hukuk"
+    },
+    {
+      "id": "yeni-ekonomi",
+      "title": "Yeni ekonomi",
+      "score": 0.92,
+      "reason": "Ortak kavram: civarında"
+    },
+    {
+      "id": "komunist-1848",
+      "title": "Komünist Manifesto",
+      "score": 0.9,
+      "reason": "Ortak kavram: avrupa"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "karlomayn-ms800",
+      "title": "Şarlman'ın taç giymesi",
+      "score": 0.89,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "karolenj-768",
+      "title": "Şarlman'ın yükselişi",
+      "score": 0.89,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

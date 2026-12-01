@@ -1,0 +1,63 @@
+{
+  "id": "semitik-mitoloji",
+  "type": "E5_Event",
+  "title": "Semitik mitoloji",
+  "time_span": {
+    "begin": "1928",
+    "end": "1960"
+  },
+  "actors": [],
+  "place": "Babil",
+  "discipline": "din",
+  "core_sentence": "Antik Semitik din, antik Yakın Doğu ve Kuzeydoğu Afrika'daki Semitik halkların çok tanrılı dinlerini kapsar.",
+  "detail_sentences": [
+    "Antik Semitik din, antik Yakın Doğu ve Kuzeydoğu Afrika'daki Semitik halkların çok tanrılı dinlerini kapsar.",
+    "Semitik terimi, kültürlere atıfta bulunurken dillerin aksine kaba bir kategoriyi temsil ettiğinden, \"antik Sami dini\" teriminin kesin sınırlara yalnızca yaklaşıktır.",
+    "Semitik gelenekler ve onların panteonları bölgesel kategorilere ayrılır: Levant'ın Kenan dinleri, Sümer geleneği - esinlenen Mezopotamya'daki Asur-Babil dini, İsrailoğullarının eski İbrani dini ve Arap çok tanrılılığı.",
+    "Etiyopyalı ' Ilu : \"tanrı\" (Gök tanrısı, panteonun başı: Ac.",
+    "Allāh, OSA ʼl). ' Aṯiratu : (Ilu'nun eşi: Ug.",
+    "Ašērāh, OSA ʼṯrt) - İsmin anlamı bilinmiyor.",
+    "Aynı zamanda ' Ilatu \"tanrıça\" olarak da adlandırılır (Ac.",
+    "Allāt). 'Aṯtaru: (Bereket Tanrısı: Ug'ṯtr, OSA'ṯtr, Et.. 'Astar gök tanrısı). ' Aṯtartu : (Doğurganlık Tanrıçası: Ac.",
+    "Ištar, Ug. ʻṮtrt, Pp. ʻŠtrt / Astarte, Ib. ' Aštoreṯ).",
+    "İsmin anlamı bilinmemektedir ve ʼAṯiratu ile ilgili değildir.",
+    "İsmin anlamı muhtemelen \"gök gürültüsü\" dir. Śamšu : \"güneş\" (Güneş tanrıçası: Ug. Špš, OSA: šmš, ancak Ac. Šamaš bir erkek tanrıdır).",
+    "Beş gezegen tanımlandığında, bunlar güneş ve ay ile ilişkilendirildi ve Babil panteonunun baş tanrılarıyla bağlantılıydı.",
+    "British Museum'daki iki dilli bir liste, yedi katlı gezegen grubunu aşağıdaki sırayla düzenler: Sin (Ay ) Şamaş (Güneş ) Marduk (Jüpiter ) İştar (Venüs ) Ninurta (Satürn ) Nabu (Merkür ) Nergal (Mars ) Asur tanrılarının olumlu olarak kaydedilen son ibadeti MS 3. yüzyıla kadar uzanıyor.",
+    "Aynı adı taşıyan başkentin Geç Tunç Çağı'nın koruyucu tanrısı Aşur, Babil'in koruyucu tanrısı Marduk ile sürekli rekabet içindeydi .",
+    "Asur'da Aşur sonunda Marduk'un yerini aldı ve hatta İştar'ın kocası oldu.",
+    "Başlıca Asur-Babil ve Akad tanrıları şunlardı: Aşur İştar Nabu Nergal Tiamat Samnuha Kubaba Marduk Enlil Ninlil Nisroch Hanbi Anu Kishar Sin Ishara Şamaş Adad/Hadad Dagan/Dagon Bel Tammuz Başlıca Asur-Babil iblisleri ve kahramanları şunlardı: Adapa (Oannes) Gılgamış Lugalbanda Lilitu Pazuzu Ninurta Kenan.",
+    "Kenan dini, Tunç Çağı ve Demir Çağı boyunca antik Levant'ta yaşayan insanlar tarafından uygulanmıştır.",
+    "Kuzey Suriye'deki Ras Şamra (Ugarit olarak da bilinir) kentinin kazısına (1928'den itibaren) ve onun Bronz Çağı'na ait kil tablet alfabetik çivi yazısı metinleri arşivinin keşfine bilim adamları Kenanlı dini uygulamalar hakkında çok az şey biliyorlardı.",
+    "Papirüs o zamanlar yazarlar için tercih edilen yazı malzemesi gibi görünüyor.",
+    "Mısır'da bulunan papirüs belgelerinin aksine, Levant'taki eski papirüsler genellikle nemli Akdeniz iklimine maruz kalmaktan çürümüştür.",
+    "Sonuç olarak, İncil'deki kayıtlar eski Kenanlı diniyle ilgili birincil bilgi kaynakları haline geldi.",
+    "İncil kayıtlarını tamamlayan, Samsatlı Lukianos'un eseri De Dea Suriye (Suriye Tanrıçası, MS 2. yüzyıl) ve Byblos'lu Philo tarafından korunan Fenike Sanchuniathon Tarihi parçaları (M.Ö.",
+    "Ugaritik malzeme üzerinde yapılan son çalışma, din hakkında ek bilgiler ortaya çıkardı, Levant ve Tel Mardikh arşivinden (1960'ların başında kazıldı) yazıtlarla desteklendi."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Semitik_mitoloji?oldid=36968236",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:22:36Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Semitik mitoloji](https://tr.wikipedia.org/wiki/Semitik_mitoloji?oldid=36968236) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Semitik mitoloji",
+    "oldid": 36968236,
+    "revision_timestamp": "2026-03-24T20:28:51Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Semitik_mitoloji?oldid=36968236",
+    "redirected_from": "Semitik mitoloji",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Semitik mitoloji",
+        "oldid": 36968236,
+        "permalink": "https://tr.wikipedia.org/wiki/Semitik_mitoloji?oldid=36968236"
+      }
+    ],
+    "record_id": "semitik-mitoloji"
+  }
+}

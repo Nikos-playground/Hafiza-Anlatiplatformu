@@ -1,0 +1,52 @@
+{
+  "id": "koylu-sinifi",
+  "type": "E5_Event",
+  "title": "Köylü sınıfı",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "sosyoloji",
+  "core_sentence": "Köylü sınıfı, toprağı işleyen küçük çiftçiler ile ziraî işçiler ve rençberlerden oluşan sosyal sınıf.",
+  "detail_sentences": [
+    "Köylü sınıfı, toprağı işleyen küçük çiftçiler ile ziraî işçiler ve rençberlerden oluşan sosyal sınıf.",
+    "Köylü sınıfı kavramı ilk önce Avrupa tarihinde, küçük ölçekli ziraatle uğraşan kimseleri tanımlamak amacıyla ortaya çıktı; ancak gerek geçmişte gerekse günümüzde pek çok farklı toplum köylü sınıfına sahip olmuştur.",
+    "Köylü ekonomisi genellikle basit aletlerin kullanımına dayanır.",
+    "İş bölümü yaş ve cinsiyete göre ayrılır.",
+    "Köylü ekonomisinin en dikkat çekici özelliklerinden birisi kendi kendine yeterliliktir.",
+    "Köylü aileleri ürettikleri malın büyük bir kısmını kendileri tüketirler.",
+    "Kalan ürünleri pazarlarda satarlar ancak toplam kazançları genellikle ailenin ihtiyaçlarını karşılamaya yetecek kadardır.",
+    "İşçi başına ve birim yüzölçümü başına düşen üretim miktarı genellikle düşüktür.",
+    "Köylü sınıfı pek çok ülkenin endüstrileşmesi sonucu kaybolmaya yüz tutmuştur.",
+    "Bunun en önemli nedeni tarımın mekanize hale gelmesi ve küçük arazilerin el değiştirerek ve birleşerek büyük tarım ünitelerini oluşturmasıdır.",
+    "Buna bağlı olarak kırsal kesimde yaşayan ziraat işçileri endüstriyel iş imkanlarının olduğu şehirlere göçmeye başlamışlardır.",
+    "Gelişmiş devletlerde, köylü sınıfının varlığını sağlayan küçük ölçekli tarım, ekonomik anlamda devam ettirilebilir bir meslek değildir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/K%C3%B6yl%C3%BC_s%C4%B1n%C4%B1f%C4%B1?oldid=34589771",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:16:32Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Köylü sınıfı](https://tr.wikipedia.org/wiki/K%C3%B6yl%C3%BC_s%C4%B1n%C4%B1f%C4%B1?oldid=34589771) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Köylü sınıfı",
+    "oldid": 34589771,
+    "revision_timestamp": "2025-01-06T07:44:41Z",
+    "permalink": "https://tr.wikipedia.org/wiki/K%C3%B6yl%C3%BC_s%C4%B1n%C4%B1f%C4%B1?oldid=34589771",
+    "redirected_from": "Köylü sınıfı",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Köylü sınıfı",
+        "oldid": 34589771,
+        "permalink": "https://tr.wikipedia.org/wiki/K%C3%B6yl%C3%BC_s%C4%B1n%C4%B1f%C4%B1?oldid=34589771"
+      }
+    ],
+    "record_id": "koylu-sinifi"
+  }
+}

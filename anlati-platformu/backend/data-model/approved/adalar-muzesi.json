@@ -1,0 +1,52 @@
+{
+  "id": "adalar-muzesi",
+  "type": "E5_Event",
+  "title": "Adalar Müzesi",
+  "time_span": {
+    "begin": "2009",
+    "end": "2014"
+  },
+  "actors": [],
+  "place": "Türkiye",
+  "discipline": "tarih",
+  "core_sentence": "Adalar Müzesi, Türkiye'nin İstanbul ilinin Adalar ilçesine bağlı Büyükada'da yer alan müze.",
+  "detail_sentences": [
+    "Adalar Müzesi, Türkiye'nin İstanbul ilinin Adalar ilçesine bağlı Büyükada'da yer alan müze.",
+    "10 Eylül 2010 tarihinde İstanbul 2010 Avrupa Kültür Başkenti Ajansının desteği ile açıldı.",
+    "İstanbul'un ilk çağdaş kent müzesi olarak bilinmektedir.",
+    "Adalar Vakfı ve Adalar Belediyesi iş birliği ile Büyükada (Prinkipo)'nın güneyinde adanın en eski tarihsel yerleşim yeri olan Aya Nikola bölgesinde kurulmuş olan müzenin kalıcı sergilerinin yer aldığı ana binasına yenilenerek kullanıma sokulan eski bir helikopter hangarı ev sahipliği yapmaktadır.",
+    "Müze, Prens Adaları'nın jeolojik oluşumundan bugününe uzanan hikâyesini binlerce Osmanlı arşiv belgesi, fotoğraf, yüzlerce belgesel film, bugünün Adalar'ını belgeleyen video klipler, Adalar'da hizmet veren kamu kurumlarının arşivlerinden elde edilen dokümanlar, sözlü tarih kayıtları, Adalılar'ın bağışlarından oluşan bir koleksiyon ile sunmaktadır.",
+    "Müze Adalar'ın çok kültürlü tarihini ve değerlerini tanıtırken, tarihi, kültürel ve doğal mirasının zenginleştirdiği toplumsal yaşamını korumak ve Prens Adaları'na olan ilgiyi artırmayı hedeflemektedir.",
+    "Müze, Adalar'ın nüfus ve yüzölçümü olarak en büyüğü olan Büyükada'da iki farklı sergi mekanına sahiptir.",
+    "Çınar Müze Alanı (açık hava sergileri) Aya Nikola Hangar Müze Alanı (sürekli sergi) Sürekli serginin bölümleri.",
+    "Kronoloji 10 dakikada Prens Adaları Adalar'ın Doğası İlk insane izleri İlk yerleşimler Mimari, Mimarlar, Bahçeler Eğitim Edebiyat Ticaret Dinlenme Eğlence Göç ve Nüfus Gelenekler ve Ritüeller Yeme İçme Ulaşım & Haberleşme Spor Müzik Adalılar Yerel Yönetim Doğal Afetler Sağlık Adalar'ın Sesleri İmar Haritalarda Prens Adaları Gelecek Senaryoları Geçici sergiler.",
+    "Adalar Müzesi'ne Doğru (2009) Ada Sahillerinde Bekliyorum (2010) Adalılar (2010) Adalar'da İz Bırakanlar (2010) Havadan Adalar (2010) Adalar Binalar Mimarlar (2011) Adalar Yazarlar Şairler: Mitolojiden edebiyata (2011) Lefter, Biz Bu Memleketi Seninle Sevdik (2012) Halki'den Yansımalar Kartpostallarda Ada (2012) Marmara'da Hayat Var.",
+    "Şimdilik. (2012) Hala Hatırlıyorum, Büyükada (2013) Balık Ağalara Takıldı (2013) Adalar'da Tanrı'nın Evleri (2014) Galeri.",
+    "Adalar Müzesi Sanal Adalar Müzesi Adalar Müzesi Adalılar Sitesi Adalar Müzesi Sözlü Tarih Sitesi Adalar Belediyesi"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Adalar_M%C3%BCzesi?oldid=37066738",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:19:07Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Adalar Müzesi](https://tr.wikipedia.org/wiki/Adalar_M%C3%BCzesi?oldid=37066738) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Adalar Müzesi",
+    "oldid": 37066738,
+    "revision_timestamp": "2026-04-24T23:47:52Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Adalar_M%C3%BCzesi?oldid=37066738",
+    "redirected_from": "Adalar Müzesi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Adalar Müzesi",
+        "oldid": 37066738,
+        "permalink": "https://tr.wikipedia.org/wiki/Adalar_M%C3%BCzesi?oldid=37066738"
+      }
+    ],
+    "record_id": "adalar-muzesi"
+  }
+}

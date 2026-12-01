@@ -1,0 +1,50 @@
+{
+  "record_id": "dilbilimsel-antropoloji",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "kulturel-antropoloji",
+      "title": "Kültürel antropoloji",
+      "score": 0.99,
+      "reason": "Ortak kavram: kültürel"
+    },
+    {
+      "id": "tibbi-antropoloji",
+      "title": "Tıbbi antropoloji",
+      "score": 0.99,
+      "reason": "Ortak kavram: kültürel"
+    },
+    {
+      "id": "askeri-sosyoloji",
+      "title": "Askerî sosyoloji",
+      "score": 0.99,
+      "reason": "Ortak kavram: günümüzde"
+    },
+    {
+      "id": "insan-biyolojisi",
+      "title": "İnsan biyolojisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: arası"
+    },
+    {
+      "id": "seksoloji",
+      "title": "Seksoloji",
+      "score": 0.99,
+      "reason": "Ortak kavram: dalıdır"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "bilim-climate-2023",
+      "title": "İklim Krizi: Küresel Isınma",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "programlama-dili-teorisi",
+      "title": "Programlama dili teorisi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

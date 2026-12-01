@@ -1,0 +1,50 @@
+{
+  "record_id": "kral-john",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "rekin-teksoy",
+      "title": "Rekin Teksoy",
+      "score": 0.99,
+      "reason": "Ortak kavram: adlı"
+    },
+    {
+      "id": "tiraj",
+      "title": "Tiraj",
+      "score": 0.99,
+      "reason": "Ortak kavram: birçok"
+    },
+    {
+      "id": "makroekonomi",
+      "title": "Makroekonomi",
+      "score": 0.99,
+      "reason": "Ortak kavram: adlı"
+    },
+    {
+      "id": "kur-an",
+      "title": "Kur'an",
+      "score": 0.99,
+      "reason": "Ortak kavram: olmuştur"
+    },
+    {
+      "id": "harry-potter-ve-felsefe-tasi-film",
+      "title": "Harry Potter ve Felsefe Taşı (film)",
+      "score": 0.98,
+      "reason": "Ortak kavram: adlı"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "avrupa-tarihi",
+      "title": "Avrupa tarihi",
+      "score": 0.84,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kadin-1934",
+      "title": "Kadınlara seçme hakkı (Türkiye)",
+      "score": 0.79,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

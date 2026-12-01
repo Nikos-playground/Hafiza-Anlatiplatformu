@@ -1,0 +1,25 @@
+{
+  "record_id": "iii-hasan-hashasi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "iii-muhammed-hashasi",
+      "title": "III. Muhammed (Haşhaşi)",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kiyam-i-kiyamet",
+      "title": "Kıyâm-ı Kıyâmet",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "rukneddin-hursah",
+      "title": "Rükneddin Hürşah",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

@@ -1,0 +1,49 @@
+{
+  "record_id": "osteopati",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "alman-fizigi",
+      "title": "Alman fiziği",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "alternatif-tip",
+      "title": "Alternatif tıp",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "alternatif-titanic-teorileri",
+      "title": "Alternatif Titanic teorileri",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "anti-kutlecekim",
+      "title": "Anti-kütleçekim",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "antroposofik-tip",
+      "title": "Antroposofik tıp",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bates-yontemi",
+      "title": "Bates yöntemi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "biorezonans",
+      "title": "Biorezonans",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

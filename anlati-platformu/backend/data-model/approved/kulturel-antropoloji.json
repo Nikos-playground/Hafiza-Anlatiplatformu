@@ -1,0 +1,47 @@
+{
+  "id": "kulturel-antropoloji",
+  "type": "E5_Event",
+  "title": "Kültürel antropoloji",
+  "time_span": {
+    "begin": "1908",
+    "end": "1910"
+  },
+  "actors": [],
+  "place": "Avrupa",
+  "discipline": "antropoloji",
+  "core_sentence": "Kültürel antropoloji, etnolojik, etnografik, dilbilimsel, sosyal ve psikolojik analiz yöntemlerine dayanarak kültürlerin gelişimini inceleyen bilim dalı. Fiziksel antropoloji, arkeoloji ve dilbilimsel antropoloji ile birlikte antropolojinin geleneksel dört ana bölümünden biri olarak tanımlanır.",
+  "detail_sentences": [
+    "Kültürel antropoloji, etnolojik, etnografik, dilbilimsel, sosyal ve psikolojik analiz yöntemlerine dayanarak kültürlerin gelişimini inceleyen bilim dalı. Fiziksel antropoloji, arkeoloji ve dilbilimsel antropoloji ile birlikte antropolojinin geleneksel dört ana bölümünden biri olarak tanımlanır.",
+    "Kültürel antropoloji, katılımcı gözlem (genellikle saha çalışması olarak adlandırılır, çünkü antropolog, araştırma yerinde uzun bir vakit geçirerek gözlem yapar), görüşme ve anketler dahil olmak üzere çeşitli metodolojilere sahiptir.",
+    "Avrupa'da özellikle İngiltere'de 1908 - 1910 yılları arasında gelişen Sosyal Antropoloji; insan davranışlarının karşılaştırmalı incelenmesi olarak tanımlanabilir.",
+    "Kültürel uyarlanma ödünç alma, yenilik ya da bireysel öğrenme yoluyla mümkün, hatta normaldir.",
+    "Araştırmalarında toplumsal yapıya ağırlık veren; toplumsal kurumların ve formların sistematik ve karşılaştırmalı araştırmalarını yapan sosyal antropoloji Radcliffe Bronw ve Bronislaw Malinowski tarafından kurulmuş ve geliştirilmiş olup difüzyonizme ve evrimci kurama bir tepki olarak doğmuş; kısmen Durkheim sosyolojisini izlemiş kısmende sosyolojideki yapısal fonsiyonalist görüşün öncüsü olmuştur.",
+    "Franz Boas ve pek çok öğrencisi kültüre difüzyonist, tarihsel bir yaklaşım getirmiş, daha sonra gelen Margaret Mead ve başkaları kültür ve kişilik arasındaki ilişkiyi ele alan bir yaklaşım geliştirmişlerdir. Ruth Benedict gibi bazı bilim insanlarına göre kültür bir bütün olup kapalı bir sistemdir; başkalarına göre ise, o daha çok tarihsel olaylardan etkilenen gevşek biçimde bütünleşmiş bir davranış dizisidir.",
+    "Ne kadar değişirse değişsin, tüm bu yazarların görüşleri şu temel varsayımı paylaşmaktadır: Kültür, davranışların başlıca belirleyicisidir.",
+    "Bu düşüncenin doğal sonucu, insanın kolaylıkla yoğurulabilen bir şey olduğu fikridir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/K%C3%BClt%C3%BCrel_antropoloji?oldid=36388894",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Kültürel antropoloji](https://tr.wikipedia.org/wiki/K%C3%BClt%C3%BCrel_antropoloji?oldid=36388894) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Kültürel antropoloji",
+    "oldid": 36388894,
+    "revision_timestamp": "2025-11-13T14:08:59Z",
+    "permalink": "https://tr.wikipedia.org/wiki/K%C3%BClt%C3%BCrel_antropoloji?oldid=36388894",
+    "redirected_from": "Kültürel antropoloji",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Kültürel antropoloji",
+        "oldid": 36388894,
+        "permalink": "https://tr.wikipedia.org/wiki/K%C3%BClt%C3%BCrel_antropoloji?oldid=36388894"
+      }
+    ]
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "id": "geronimo-stilton",
+  "type": "E5_Event",
+  "title": "Geronimo Stilton",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "Türkiye",
+  "discipline": "edebiyat",
+  "core_sentence": "Geronimo Stilton, ünlü İtalyan çocuk kitapları yazarıdır.",
+  "detail_sentences": [
+    "Geronimo Stilton, ünlü İtalyan çocuk kitapları yazarıdır.",
+    "Kitapları İtalya'da Harry Potter'dan bile fazla satarak 3 milyon traja ulaşmıştır.",
+    "Geronimo Stilton serisinin Türkiye'de sadece 7 kitabı yayınlanmıştır.",
+    "Türkiye'de yayınlan kitapları ise şunlardır.: Bütün Kabahat Sütlü Kahvenin Kont İçin Buzlu Sinek Şurubu Mona Farlisa'nın Gülümseyişi Zümrüt Gözün Gizemi Korsan Kedilerin Kalyonu Peynir Piramidin Gizemi Faredamus'un Gizemli El Yazması Kitaplarında Geronimo karakteri.",
+    "Geronimo: Geronimo kitaplarında Farilya'nın en çok satan gazetesi Kemirgenin Sesi'nin yayın yönetmeni olan bir faredir.",
+    "Geronimo, bilgili, kültürlü ve biraz ukala.",
+    "Sinirli, titiz ama rahatına da düşkün.",
+    "Doğru bildiklerini söyleyen, sahte davranışlardan uzak, öğrenmeyi seven, kaçmak ister görünse de maceradan maceraya koşan bir faredir.",
+    "İşkolik denecek kadar çalışıyor, yolculuktan nefret ediyor.",
+    "Kız kardeşi Thea ise tam bir macera düşkünü.",
+    "Tembel kuzeni Trap ise Geronimo'nun kuzenidir.",
+    "Gazeteci fare Geronimo Stilton yolculuktan nefret etmesine rağmen kız kardeşi Thea ve Trap'ın ısrarları ile haber yapmak için çeşitli yerlere giderek maceralara atılıyor.",
+    "Geronimo Stilton Fare Adası'nın başkenti Farilya'da yaşıyor.",
+    "Macerayı ve motosiklete binmeyi çok sever.",
+    "Tembel, aç gözlü, şakacı ve kendini beğenmiştir.",
+    "Genellikle bu tavırlarıyla Geronimo'yu çıldırtır..",
+    "Benjamin Geronimo'nun en sevdiği yeğenidir.",
+    "Geronimo ona masal okumayı çok sever.",
+    "Geronimo Hakkında Harry Potter'ın Peşindeki Fare Haberi"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Geronimo_Stilton?oldid=35148630",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:03:26Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Geronimo Stilton](https://tr.wikipedia.org/wiki/Geronimo_Stilton?oldid=35148630) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Geronimo Stilton",
+    "oldid": 35148630,
+    "revision_timestamp": "2025-03-25T20:16:07Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Geronimo_Stilton?oldid=35148630",
+    "redirected_from": "Geronimo Stilton",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Geronimo Stilton",
+        "oldid": 35148630,
+        "permalink": "https://tr.wikipedia.org/wiki/Geronimo_Stilton?oldid=35148630"
+      }
+    ],
+    "record_id": "geronimo-stilton"
+  }
+}

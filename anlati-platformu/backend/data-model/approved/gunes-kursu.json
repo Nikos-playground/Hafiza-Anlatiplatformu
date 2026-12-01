@@ -1,0 +1,55 @@
+{
+  "id": "gunes-kursu",
+  "type": "E5_Event",
+  "title": "Güneş kursu",
+  "time_span": {
+    "begin": "1973",
+    "end": "1995"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "felsefe",
+  "core_sentence": "Güneş kursu, Hitit uygarlığı ve sanatının simgesi sayılan bir nesnedir.",
+  "detail_sentences": [
+    "Güneş kursu, Hitit uygarlığı ve sanatının simgesi sayılan bir nesnedir.",
+    "Güneşi simgeleyen dairesel biçimin etrafına yerleştirilmiş öğelerden oluşur.",
+    "Bazılarının üstünde ses çıkarması için sallanan parçalar, kimisinin üstünde barışı simgeleyen geyik imgesi, kimisinde ise üremeyi simgelemek üzere kuş, ağaç figürleri vardır.",
+    "Ahşap asaların ucuna takılarak dini törenlerde veya at koşum takımlarının arasında kullanıldığı sanılmaktadır.",
+    "En seçkin örnekleri Çorum yakınlarında Alacahöyük'te bulunmuştur.",
+    "Hititlerin sembolü haline gelmesine rağmen, aslında Anadolu'nun en eski uygarlığı olan Hattilere ait bir eserdir.",
+    "Hatti kralları öldükleri zaman güneş kursu ve benzeri 4-5 sembolle birlikte gömülmekteydi.",
+    "Eskiden astrologlar tarafından yıldızların birbirlerine göre konumlarını belirlemekte kullanıldığı, daha sonra bu amaçla başka araçlar geliştirilince törensel bir nesneye dönüştüğü sanılmaktadır.",
+    "Ortadoğu uygarlıklarında hükümdarlığın simgesi olan “alem”lerin atası kabul edilir.",
+    "Çorum Alacahöyük'te bulunmuş olan bu tarihî eser, Çorum'un simgesi olarak valilik ve belediye dahil birçok resmi ve sivil kurum tarafından kullanılmaktadır.",
+    "Çorum'un sivil toplum kuruluşlarının itirazına rağmen Türk Patent ve Marka Kurumu (TPE), \"Güneş Kursu\"nu, Ankara Üniversitesinin marka ve logosu olarak tescilledi.",
+    "Bu konudaki tartışmalar devam etmektedir.",
+    "Ankara'nın Sıhhiye Meydanı'nda yapılmış olan \"geyik figürlü güneş kursu anıtı\" yine Alacahöyük'teki kazılarda ele geçirilmiş bir Hitit eserinin kopyasıdır.",
+    "1973'te belediye başkanı Vedat Dalokay tarafından şehrin simgesi yapılmış ve 1995'te yine belediye tarafından değiştirilmiştir.",
+    "Hitit krallarının mezarlarından çıkan Güneş Kursu örnekleri Anadolu Medeniyetleri Müzesi'nde görülebilir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/G%C3%BCne%C5%9F_kursu?oldid=38643779",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:06:05Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Güneş kursu](https://tr.wikipedia.org/wiki/G%C3%BCne%C5%9F_kursu?oldid=38643779) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Güneş kursu",
+    "oldid": 38643779,
+    "revision_timestamp": "2026-11-21T00:06:12Z",
+    "permalink": "https://tr.wikipedia.org/wiki/G%C3%BCne%C5%9F_kursu?oldid=38643779",
+    "redirected_from": "Güneş kursu",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Güneş kursu",
+        "oldid": 38643779,
+        "permalink": "https://tr.wikipedia.org/wiki/G%C3%BCne%C5%9F_kursu?oldid=38643779"
+      }
+    ],
+    "record_id": "gunes-kursu"
+  }
+}

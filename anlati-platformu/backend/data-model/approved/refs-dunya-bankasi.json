@@ -1,0 +1,50 @@
+{
+  "record_id": "dunya-bankasi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "babil-mo539",
+      "title": "Babil'in düşüşü",
+      "score": 0.99,
+      "reason": "Ortak kavram: içinde"
+    },
+    {
+      "id": "varsova-matematik-okulu",
+      "title": "Varşova Matematik Okulu",
+      "score": 0.91,
+      "reason": "Ortak kavram: arasındaki"
+    },
+    {
+      "id": "istanbul-tarihi",
+      "title": "İstanbul tarihi",
+      "score": 0.87,
+      "reason": "Ortak kavram: ana"
+    },
+    {
+      "id": "endustri-ekonomi",
+      "title": "Endüstri (ekonomi)",
+      "score": 0.86,
+      "reason": "Ortak kavram: ana"
+    },
+    {
+      "id": "egitim-kultur-spor-bilim-ve-teknoloji-bakanligi",
+      "title": "Eğitim, Kültür, Spor, Bilim ve Teknoloji Bakanlığı",
+      "score": 0.84,
+      "reason": "Ortak kavram: ana"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "askeri-sosyoloji",
+      "title": "Askerî sosyoloji",
+      "score": 0.82,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bilim-internet-1969",
+      "title": "İnternet: ARPANET",
+      "score": 0.73,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

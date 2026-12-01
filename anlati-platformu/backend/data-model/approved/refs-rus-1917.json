@@ -1,0 +1,21 @@
+{
+  "record_id": "rus-1917",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "ww1-1914",
+      "type": "E5_Event",
+      "title": "Birinci Dünya Savaşı",
+      "score": 0.6,
+      "reason": "Savaş ve devrim"
+    },
+    {
+      "id": "komunist-1848",
+      "type": "E5_Event",
+      "title": "Komünist Manifesto",
+      "score": 0.6,
+      "reason": "Sosyalizm"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

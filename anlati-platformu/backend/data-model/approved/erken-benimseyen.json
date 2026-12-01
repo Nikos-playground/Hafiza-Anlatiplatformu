@@ -1,0 +1,54 @@
+{
+  "id": "erken-benimseyen",
+  "type": "E5_Event",
+  "title": "Erken benimseyen",
+  "time_span": {
+    "begin": "1962",
+    "end": "1962"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "sosyoloji",
+  "core_sentence": "Erken benimseyen, belirli bir şirketin, ürünün veya teknolojinin erken dönem müşterisidir.",
+  "detail_sentences": [
+    "Erken benimseyen, belirli bir şirketin, ürünün veya teknolojinin erken dönem müşterisidir.",
+    "Terimin çıkış noktası Everett M. Rogers'ın Yeniliklerin Yayılımı (1962) adlı kitabıdır.",
+    "Genellikle, erken benimseyenler, satıcının ürününü veya teknolojisini kullanmalarının yanı sıra, satıcının gelecekteki ürün sürümlerinin iyileştirilmesine yardımcı olmak için önemli ve samimi geri bildirimler sağlayan ve ayrıca ilgili dağıtım, hizmet ve destek yollarını sunan müşterilerdir.",
+    "Erken benimseme, bir ürünün ilk aşamalarında yapılan bir tür deneme olarak da ifade edilebilir.",
+    "Müşteri yeni ve avantajlı bir ürün ya da teknolojiye erkenden ulaşabilir.",
+    "Buna mukabil, müşteri de bir tür kobay görevi görebilir.",
+    "Erken benimseyen olmanın ve dolayısıyla erken aşama ürün testi ve dağıtımında yaygın olan sorunlara, risklere ve sıkıntılara maruz kalmanın karşılığında, bazen özellikle özenli satıcı desteği ve yardımı verilir, hatta uygulamaya yardımcı olmak için müşterinin çalışma sahasında personel bulundurulur.",
+    "Müşteriye bazen ayrıcalıklı fiyatlandırma, şartlar ve koşullar sunulur, yeni teknoloji genellikle çok pahalıdır, bu nedenle erken benimseyen kişi yine de oldukça yüksek ödemeler yapar.",
+    "Öte yandan satıcı, erken gelir elde etmenin yanı sıra müşterinin onayından ve ürünün ve pazara açılma mekanizmalarının daha da geliştirilmesine yardımcı olmasından da fayda sağlar.",
+    "Müşteri edinmek, yeni ürün geliştirme ve uygulamada yaygın bir aşamadır.",
+    "Bu tür bir ilişkinin bir satıcıya getirebileceği gerçek dünyaya yönelik odak noktası son derece değerli olabilir.",
+    "Erken benimseme bazı tehlikeleri de beraberinde getirir: Ürünlerin ilk sürümleri hatalı ve/veya arızaya meyilli olabilir.",
+    "Ayrıca, ürünün daha verimli ve bazen daha ucuz sürümleri genellikle ilk sürümden (Apple iPhone) birkaç ay sonra ortaya çıkar.",
+    "Yeni teknolojinin piyasaya sürüldüğünde daha pahalıya mal olması eğilimi genellikle \"erken benimseyen vergisi\" olarak ifade edilir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Erken_benimseyen?oldid=37829606",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:10:33Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Erken benimseyen](https://tr.wikipedia.org/wiki/Erken_benimseyen?oldid=37829606) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Erken benimseyen",
+    "oldid": 37829606,
+    "revision_timestamp": "2026-08-25T17:04:21Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Erken_benimseyen?oldid=37829606",
+    "redirected_from": "Erken benimseyen",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Erken benimseyen",
+        "oldid": 37829606,
+        "permalink": "https://tr.wikipedia.org/wiki/Erken_benimseyen?oldid=37829606"
+      }
+    ],
+    "record_id": "erken-benimseyen"
+  }
+}

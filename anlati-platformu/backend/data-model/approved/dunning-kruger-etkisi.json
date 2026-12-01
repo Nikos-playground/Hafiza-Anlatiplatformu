@@ -1,0 +1,69 @@
+{
+  "id": "dunning-kruger-etkisi",
+  "type": "E5_Event",
+  "title": "Dunning-Kruger etkisi",
+  "time_span": {
+    "begin": "1995",
+    "end": "2014"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "mantik",
+  "core_sentence": "Dunning-Kruger etkisi, bir görevde düşük yeterliliğe sahip kişilerin yeterliliklerini abarttığı bilişsel bir önyargı varsayımıdır.",
+  "detail_sentences": [
+    "Dunning-Kruger etkisi, bir görevde düşük yeterliliğe sahip kişilerin yeterliliklerini abarttığı bilişsel bir önyargı varsayımıdır.",
+    "Varsayım, birçok insanın adaletli dünya kuramlarıyla uyumludur ancak matematiksel çözümleme ve kültürler arası karşılaştırmalar tarafından itirazlarla karşı karşıya kalır.",
+    "Sosyal psikologlar David Dunning ve Justin Kruger tarafından tanımlandığı gibi, önyargı, düşük yeterlilikli insanlarda bir iç yanılsamadan ve yüksek yeterlilikli insanlarda dışsal bir yanlış algılamadan kaynaklanır.",
+    "Yani, yetersizin yanlış ölçümlemesi, kendiyle ilgili bir hatadan kaynaklanırken, yüksek derecede yeterli olanın yanlış ölçümlemesi başkalarıyla ilgili bir hatadan kaynaklanır.",
+    "Hayalî üstünlüğün bilişsel önyargısı ile ilgilidir ve insanların yetersizlik eksikliğini fark edememesinden kaynaklanır.",
+    "Üstbilişin öz farkındalığı olmadan, insanlar yeterlilik düzeylerini nesnel olarak değerlendiremezler.",
+    "Halk dilinde, bu önyargıyı yaşayan insanların \"aptal dağında\" olduğu söylenir.",
+    "Hayalî üstünlüğün ruh bilimsel olgusu, Kruger ve Dunning'in 1999 tarihli \"Niteliksiz ve Farkında Olmama: Kişinin Kendi Yetersizliğini Tanımadaki Zorluklar Nasıl Şişirilmiş Öz Değerlendirmelere Yol Açıyor?\" çalışmasında bilişsel önyargının bir biçimi olarak tanımlandı.",
+    "Tanımlama, McArthur Wheeler'ın 19 Nisan 1995'te yüzü limon suyuyla kaplıyken iki bankayı soyan ve bunun güvenlik kameralarına görünmez durumuna getireceğine inandığı ceza davasındaki bilişsel önyargıdan kaynaklanıyordu.",
+    "Bu inanç, limon suyunun görünmez bir mürekkep olarak kimyasal özelliklerini yanlış anlamasına dayanıyordu.",
+    "Dunning ve Kruger'ın araştırması, bir mantık bulmacasını çözmek gibi bir görevdeki eğitimin, insanların o işte ne kadar iyi olduklarını doğru bir şekilde değerlendirme yeteneklerini artırdığını da gösteriyor.",
+    "Dunning, \"Öz İçgörü: Kendini Tanımaya Giden Yolda Engeller ve Sapmalar\" adlı kitabında, Dunning Kruger etkisini \"günlük yaşamın anozognosisi\" olarak tanımladı ve engelli bir kişinin engelliliğini inkâr ettiği ya da farkında olmadığı sinir bilimsel bir duruma atıfta bulunarak şöyle dedi: \"Eğer yetersizseniz, yetersiz olduğunuzu bilemezsiniz...",
+    "2014 yılında, Dunning ve Helzer, Dunning Kruger etkisinin nasıl kötü performans gösterenlerin performanslarındaki eksiklikleri fark edecek bir konumda olmadığını gösterdiğini açıkladı.",
+    "Dunning ve Kruger, öğrencilerin tümevarım, tümdengelim ve büsbütün gidimsel mantıksal çıkarım, İngilizce dil bilgisi, kişisel algı ve mizah anlayışı alanlarındaki aydın becerilerinin öz değerlendirmelerini inceleyerek, ruh biliminde giriş derslerinin lisans öğrencilerinde hayalî üstünlüğün bilişsel önyargısının varsayımlarını test etti.",
+    "Öz değerlendirme puanlarını öğrendikten sonra, öğrencilerden ruh bilimi dersindeki sıralarını tahmin etmeleri istendi.",
+    "Yeterli öğrenciler sınıf derecelerini küçümsedi ve yetersiz öğrenciler onlarınkini abarttılar ancak yetersiz öğrenciler sınıf sıralarını yeterli grup tarafından tahmin edilen derecelerden daha yüksek olarak tahmin etmediler.",
+    "Dört çalışmada yapılan araştırma, mizah duygusu, dil bilgisi ve mantıksal çıkarım testlerinde en alt çeyrekte puan alan çalışma katılımcılarının test performanslarını ve yeteneklerini abarttığını gösterdi.",
+    "Onları 12. yüzdelik dilimde tutan test puanlarına rağmen, katılımcılar 62. yüzdelik dilimde olduklarını tahmin ettiler.",
+    "Dahası, yeterli öğrenciler kendi yeterliliklerini küçümseme eğilimindeydiler çünkü onlar hatalı bir biçimde kendileri için gerçekleştirmesi kolay görevlerin diğer insanlar için de kolay olduğunu varsaydılar.",
+    "Yetersiz öğrenciler, söz konusu algılama becerilerinde kazanılan herhangi bir nesnel gelişmeye bakılmaksızın, daha önce sahip olmadıkları becerilerde asgari eğitim aldıktan sonra, sınıf sıralarını doğru tahmin etme yeteneklerini geliştirdiler.",
+    "Katılımcıların coğrafya bilgisi test edildi.",
+    "Bazı testlerin katılımcıların öz görüşlerini olumlu yönde etkilemesi, bazılarının da olumsuz etkilemesi amaçlanmıştır.",
+    "Daha sonra katılımcılardan performanslarını derecelendirmeleri istendi.",
+    "Olumlu niyetle testler verilen katılımcılar, olumsuz niyetle yapılan testlere göre daha iyi performans bildirdi.",
+    "Dunning ve Kruger'in \"tüm performans seviyelerinde insanların göreceli performanslarını tahmin etmede eşit derecede zayıf olduklarını\" test etmek için, \"Nitelikli veya Niteliksiz Ama Yine de Farkında Olmuyor: Göreceli Karşılaştırmalarda Zorluk Algılamaları Yanlış Kalibrasyona Yol Açıyor\" çalışması, görevlerin algılanan zorluklarını ve dolayısıyla katılımcıların göreceli duruşlarıyla ilgili inançlarını manipüle eden üç çalışmayı araştırdı.",
+    "Araştırma, deneysel deneklere orta derecede zor görevler sunulduğunda, performanslarını doğru bir şekilde tahmin etme yeteneklerinde en iyi performans gösterenler ve en kötü performans gösterenler arasında çok az farklılık olduğunu gösterdi.",
+    "Daha zor görevlerde, en iyi performans gösterenler, performanslarını tahmin etmede en kötü performans gösterenlere göre daha az doğruydu.",
+    "Bu nedenle, tüm yetenek düzeylerindeki yargılar, görevlerin yerine getirilmesinde benzer derecelerde hataya bağımlıdır.",
+    "Gurur Hybris İtimat Megalomani Narsisizm Kaynaklar. __DEĞİŞTİRYOK__ __DİZİN__ __YENİBAŞLIKBAĞLANTISIYOK__"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Dunning-Kruger_etkisi?oldid=36415032",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T21:05:27Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Dunning-Kruger etkisi](https://tr.wikipedia.org/wiki/Dunning-Kruger_etkisi?oldid=36415032) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Dunning-Kruger etkisi",
+    "oldid": 36415032,
+    "revision_timestamp": "2025-11-19T15:36:35Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Dunning-Kruger_etkisi?oldid=36415032",
+    "redirected_from": "Dunning-Kruger etkisi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Dunning-Kruger etkisi",
+        "oldid": 36415032,
+        "permalink": "https://tr.wikipedia.org/wiki/Dunning-Kruger_etkisi?oldid=36415032"
+      }
+    ],
+    "record_id": "dunning-kruger-etkisi"
+  }
+}

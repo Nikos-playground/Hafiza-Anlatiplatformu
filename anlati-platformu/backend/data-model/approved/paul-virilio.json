@@ -1,0 +1,61 @@
+{
+  "id": "paul-virilio",
+  "type": "E5_Event",
+  "title": "Paul Virilio",
+  "time_span": {
+    "begin": "1932",
+    "end": "2018"
+  },
+  "actors": [],
+  "place": "Paris",
+  "discipline": "felsefe",
+  "core_sentence": "Paul Virilio (4 Ocak 1932, Paris - 10 Eylül 2018, Rueil-Malmaison), Fransız kentbilimci ve estetik felsefecisidir.",
+  "detail_sentences": [
+    "Paul Virilio (4 Ocak 1932, Paris - 10 Eylül 2018, Rueil-Malmaison), Fransız kentbilimci ve estetik felsefecisidir.",
+    "Şehir hayatı, teknik, hız, sınırların yok olması gibi kavramlar üzerine düşünceler geliştirdi.",
+    "Özellikle \"Hız ve Politika\" (Vitesse et Politique) kitabı ile tanınır.",
+    "1932 yılında Paris’te doğan Virilo'nun çocukluk yılları, İkinci Dünya Savaşı nedeniyle önemli ölçüde zarar gören Nantes'ta geçti.",
+    "1950’lerde önemli ressamların yanında vitraycı olarak çalıştı.",
+    "Aynı dönemde mimarlık üzerine dersler vermeye başladı.",
+    "Paris Özel Mimari Okulu'nda yönetici ve profesör olarak çalışmıştır.",
+    "1973 yılında Galilée yayınlarının \"L'espace critique\" dizisine yönetici oldu.",
+    "1987 yılında mimari eleştiri büyük ulusal ödülünü aldı.",
+    "1990 yılında Jacques Derrida'nın yönetiminde Uluslararası Felsefe Koleji programını yönetti.",
+    "Şiddetsizlik Ortaklığı Vakfı XXI'in 2001 yılındaki kuruluşundan itibaren destekçisi olmuştur.",
+    "Eski dil uzmanları için bir anlamı olan \"dromotoloji\" kavramını 1970'li yıllardan itibaren yeni bir bağlamda kullanarak geliştirdi.",
+    "Teknoloji, bilgi tarihi ve felsefe disiplinleri arasındaki bağları kurması ve karşılaştırmalı çalışmaları ile öne çıkmaktadır.",
+    "Virilio, teknik gelişmeler ve toplumsal ilişkiler arasında bağlantılar kurmuştur.",
+    "Virilio'ya göre üç sanayi devrimi olmuştur; bunlar ulaşım devrimi, iletişim devrimi ve doku nakli devrimidir.",
+    "Coğrafi dünyanın ulaşım ve iletişim yoluyla sömürgeleştirilmesine benzer biçimde, teknolojinin de vücudu sömürgeleştirilme ihtimali olduğunu savunmuştur.",
+    "Tekno-bilimsel gücün, politik ya da dinî güç gibi, hem bir nimet hem de bir felaket içerdiğini vurgular.",
+    "Eski Yunanca'da “yol üstünde olmak”, “yol almak”, “hareket halinde olmak” gibi anlamlara sahip olan dromos kavramını dromoloji, dromoman, dromokrat gibi kavramlara dönüştürmüştür.",
+    "Bu kavramlar hareket eden bir failin çeşitli biçimlerdeki ilişkilerini kast eder.",
+    "Virilio, hareket etmekten geri duramayan öznelerin modern siyasetin içinde nasıl birer savaş makinesine dönüştüğünü inceler.",
+    "Hızın gittikçe artması, özneleri olduklarından başka bir şeye çevirmektedir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Paul_Virilio?oldid=38332112",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:28:13Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Paul Virilio](https://tr.wikipedia.org/wiki/Paul_Virilio?oldid=38332112) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Paul Virilio",
+    "oldid": 38332112,
+    "revision_timestamp": "2026-10-26T11:18:41Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Paul_Virilio?oldid=38332112",
+    "redirected_from": "Paul Virilio",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Paul Virilio",
+        "oldid": 38332112,
+        "permalink": "https://tr.wikipedia.org/wiki/Paul_Virilio?oldid=38332112"
+      }
+    ],
+    "record_id": "paul-virilio"
+  }
+}

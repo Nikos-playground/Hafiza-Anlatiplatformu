@@ -1,0 +1,58 @@
+{
+  "id": "istanbul-saglik-ve-teknoloji-universitesi",
+  "type": "E5_Event",
+  "title": "İstanbul Sağlık ve Teknoloji Üniversitesi",
+  "time_span": {
+    "begin": "2018",
+    "end": "2024"
+  },
+  "actors": [],
+  "place": "Dünya",
+  "discipline": "bilim",
+  "core_sentence": "İstanbul Sağlık ve Teknoloji Üniversitesi, 2023-2024 eğitim öğretim döneminden itibaren Sütlüce'de bulunan yerleşkesinde eğitim vermektedir.",
+  "detail_sentences": [
+    "İstanbul Sağlık ve Teknoloji Üniversitesi, 2023-2024 eğitim öğretim döneminden itibaren Sütlüce'de bulunan yerleşkesinde eğitim vermektedir.",
+    "İstanbul Sağlık ve Teknoloji Üniversitesi (İSTÜN); Eski adı ( Semerkand Bilim ve Medeniyet Üniversitesi ) Menzil Cemaati bağlı Hacegan Vakfı tarafından kurulmuş, ancak daha sonra ismi ve yapısı değiştirilmiş ve Neutec, Bilgiç Vakfı'na devredilmiştir.",
+    "İstanbul Sağlık ve Teknoloji Üniversitesi, Zeytinburnu'nda Topkapı Yerleşkesi ile eğitim hayatına başlamıştır.",
+    "İstanbul Sağlık ve Teknoloji Üniversitesi bünyesinde daha önce faaliyet gösteren Sağlık Meslek Yüksekokulu kapatılmıştır.",
+    "İkinci eğitim senesinde Merter Yerleşkesini açarak 2023-2024 eğitim öğretim yılına kadar iki yerleşkede eğitim vermiştir.",
+    "2023-2024 eğitim öğretim yılından itibaren eğitimine Sütlüce Kampüsünde devam etmektedir.",
+    "3 Ocak 2024 tarihinde yapılan devir teslim töreni ile kurucu rektör Prof. Dr. Seyhan Alkan görevini yerine atanan Prof. Dr. Buğra Özen'e devretmiştir.",
+    "Topkapı Yerleşkesinin ise tıp öğrencileri için tıp merkezine dönüştürüleceği öğrencilere açıklanmıştır.",
+    "A blok tek binadan oluşurken B ve C blokları aynı bina içerisinde teras ile ayrılmaktadır.",
+    "Buradan aktarma yapılarak Halıcıoğlu otobüs durağından Sütlüce yönüne 41ST ve 500T otobüsleri ile Üniversite-Silahtar durağına gidilmektedir.",
+    "Ayrıca üniversite, ring servisleri ile öğrenciler için metrobüse gidiş-geliş olanağı sağlamaktadır.",
+    "Yüksekokul bünyesinde Ağız ve Diş Sağlığı, Anestezi, İlk ve Acil Yardım, Tıbbi Görüntüleme Teknikleri ve Tıbbi Laboratuvar Teknikleri programları yer almıştır.",
+    "Önceden Topkapı ve Merter Yerleşkelerinde eğitim verilmekteydi.",
+    "Yerleşke, 3 bloğa ayrılmış 2 binadan oluşmaktadır.",
+    "En yakın metrobüs durağı Halıcıoğlu durağıdır.",
+    "Mühendislik ve Doğa Bilimleri Fakültesi",
+    "İktisadi, İdari ve Sosyal Bilimler Fakültesi",
+    "İlaç Araştırma ve Geliştirme Enstitüsü",
+    "Biyoanalitik İlaç Araştırma ve Uygulama Merkezi"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/%C4%B0stanbul_Sa%C4%9Fl%C4%B1k_ve_Teknoloji_%C3%9Cniversitesi?oldid=38204918",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - İstanbul Sağlık ve Teknoloji Üniversitesi](https://tr.wikipedia.org/wiki/%C4%B0stanbul_Sa%C4%9Fl%C4%B1k_ve_Teknoloji_%C3%9Cniversitesi?oldid=38204918) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "İstanbul Sağlık ve Teknoloji Üniversitesi",
+    "oldid": 38204918,
+    "revision_timestamp": "2026-10-07T11:48:09Z",
+    "permalink": "https://tr.wikipedia.org/wiki/%C4%B0stanbul_Sa%C4%9Fl%C4%B1k_ve_Teknoloji_%C3%9Cniversitesi?oldid=38204918",
+    "redirected_from": "İstanbul Sağlık ve Teknoloji Üniversitesi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "İstanbul Sağlık ve Teknoloji Üniversitesi",
+        "oldid": 38204918,
+        "permalink": "https://tr.wikipedia.org/wiki/%C4%B0stanbul_Sa%C4%9Fl%C4%B1k_ve_Teknoloji_%C3%9Cniversitesi?oldid=38204918"
+      }
+    ]
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "robin-hood",
+  "type": "E5_Event",
+  "title": "Robin Hood",
+  "time_span": {
+    "begin": "1938",
+    "end": "1991"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "edebiyat",
+  "core_sentence": "Robin Hood, İngiliz halk hikâyelerinde mevcut olan bir sosyal hayduttur.",
+  "detail_sentences": [
+    "Robin Hood, İngiliz halk hikâyelerinde mevcut olan bir sosyal hayduttur.",
+    "Robin Hood hakkındaki birçok kaynak, onu en çok Fulk Fitzwarin isimli bir Norman soylusunun Kral John'a karşı çıkarak haydut olmasıyla bağdaştırır.",
+    "İlk Robin Hood hikâyelerinde haydutun düşmanı şeriftir, ancak şerif bu role yalnızca görevi vesilesi ile katılmaktadır.",
+    "Ancak daha sonraları şerif despot, görevini kötüye kullanan, topraklara saldıran, yüksek vergilendirmenin yanı sıra yoksullara kötü davranan biri olmuştur.",
+    "Bazı hikâyelerde de Prens John'un düşmanıdır ve bazen de yanlış olarak Aslan Yürekli Richard düşmanıdır.",
+    "En yaygın anlatımda Kral Richard, Üçüncü Haçlı Seferi'ne çıktığı zaman yönetimi ele geçiren Prens John'a karşı mücadele etmiş ve hem halkın hem de Kral Richard'ın haklarını korumuştur.",
+    "Ayrıca çoğu anlatımda Richard Avusturya'da esir düştüğü zaman Robin onun serbest kalması için fidye biriktirmiştir Robin Hood'un en eski hikâyelerinde; o bir çiftçidir.",
+    "Daha sonraki hikâyelerinde de bir soylu olmuştur.",
+    "Hatta bazı hikâyelerinde Haçlı Savaşlarına bile iştirak etmiştir, savaşlardan geri döndüğünde de şerif topraklarını alıkoymuştur.",
+    "Hikâyeler Robin Hood sayesinde İngiltere'nin en ünlü ormanlarından biri olan Sherwood Ormanı'da geçmektedir.",
+    "Sir Walter Scott'un Ivanhoe romanından sonra saf Anglo-Sakson olarak kabul edilmiş ve fakir İngiliz halkı ezen azınlık zengin Norman soyluları ve Norman işgaline karşı direnen vatansever İngiliz kahraman olarak anlatılmıştır. (Modern yazarlar arasında Robin'i Norman, Galli, İskoç, Fransız ya da İrlandalı olarak gösterenler de vardır.) Bu orman da Nottinghamshire'da bulunmaktadır.",
+    "Robin Hood birçok film, kitap, çizgi dizi ve oyunlara konu olmuştur.",
+    "Robin Hood zenginlerin mallarını çalıp fakirlere dağıtan bir kahramandır.",
+    "En iyi yardımcılarından biri Küçük John'dur.",
+    "Hakkında yazılan en meşhur romanlar Sir Walter Scott'ın Ivanhoe romanı ve Howard Pyle'ın yazdığı Robin Hood'un Neşeli Maceraları adlı derlemedir (Pyle'ın kitabında Robin Hood'un hırsızlık hayatı pek çok yerde anlatılanın aksine Kral Richard'ın haçlı seferinde olup, yönetimin Prens John'a geçtiği dönemde değil, daha önce John ve babası Kral II.",
+    "Robin Hood filmleri içinde en önemlisi Türkiye'de ilk olarak Vatan Kurtaran Aslan, daha sonra Robin Hood'un Maceraları adıyla gösterilen ve başrollerinde Errol Flynn ve Olivia de Havilland'in oynadığı, 1938 yapımı The Adventures of Robin Hood filmidir.",
+    "Bir diğer film de başrolünde Kevin Costner'ın oynadığı, 1991 yılı yapımı filmdir.",
+    "Robin Hood zenginden alıp fakire veren bir şöhrete sahip olduğu için benzer şekilde yoksulların hakları için kanun güçlüklerine karşı ayaklanan kişiler onun bu yönüne öykünmüşlerdir.",
+    "Vahşi Batı'nın ünlü silahşorlarından Jesse James için de Robin Hood benzetmesi yapılmıştır.",
+    "Almanya'da yaşayan Max Hölz'e de Kızıl Robin Hood lakabı verilmiştir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Robin_Hood?oldid=38217351",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:03:26Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Robin Hood](https://tr.wikipedia.org/wiki/Robin_Hood?oldid=38217351) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Robin Hood",
+    "oldid": 38217351,
+    "revision_timestamp": "2026-10-10T01:36:25Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Robin_Hood?oldid=38217351",
+    "redirected_from": "Robin Hood",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Robin Hood",
+        "oldid": 38217351,
+        "permalink": "https://tr.wikipedia.org/wiki/Robin_Hood?oldid=38217351"
+      }
+    ],
+    "record_id": "robin-hood"
+  }
+}

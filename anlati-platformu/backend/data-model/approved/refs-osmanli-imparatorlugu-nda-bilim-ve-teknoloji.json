@@ -1,0 +1,50 @@
+{
+  "record_id": "osmanli-imparatorlugu-nda-bilim-ve-teknoloji",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "hacims-seferleri-1095",
+      "title": "Haçlı Seferleri'nin ilanı",
+      "score": 0.99,
+      "reason": "Ortak kavram: avrupa"
+    },
+    {
+      "id": "turkiye-de-mimarlik",
+      "title": "Türkiye'de mimarlık",
+      "score": 0.99,
+      "reason": "Ortak kavram: modern"
+    },
+    {
+      "id": "antropoloji",
+      "title": "Antropoloji",
+      "score": 0.99,
+      "reason": "Ortak kavram: tarihinin"
+    },
+    {
+      "id": "tanzimat-1839",
+      "title": "Tanzimat Fermanı'nın okunması (1839)",
+      "score": 0.99,
+      "reason": "Ortak kavram: nda"
+    },
+    {
+      "id": "massachusetts-teknoloji-enstitusu",
+      "title": "Massachusetts Teknoloji Enstitüsü",
+      "score": 0.99,
+      "reason": "Ortak kavram: modern"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "karlomayn-ms800",
+      "title": "Şarlman'ın taç giymesi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "karolenj-768",
+      "title": "Şarlman'ın yükselişi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

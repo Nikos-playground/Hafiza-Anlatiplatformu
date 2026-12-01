@@ -1,0 +1,50 @@
+{
+  "record_id": "maturidilik",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "insan-proteom-projesi",
+      "title": "İnsan Proteom Projesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: sayı"
+    },
+    {
+      "id": "selefilik",
+      "title": "Selefilik",
+      "score": 0.99,
+      "reason": "Ortak kavram: slam"
+    },
+    {
+      "id": "hilafet",
+      "title": "Hilâfet",
+      "score": 0.99,
+      "reason": "Ortak kavram: slam"
+    },
+    {
+      "id": "islam-da-kurban",
+      "title": "İslam'da kurban",
+      "score": 0.99,
+      "reason": "Ortak kavram: slam"
+    },
+    {
+      "id": "ilimli-islam",
+      "title": "Ilımlı İslam",
+      "score": 0.99,
+      "reason": "Ortak kavram: slam"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "theano-filozof",
+      "title": "Theano (filozof)",
+      "score": 0.83,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "serbest-nazim-ve-toplumcu-siir",
+      "title": "Serbest nazım ve toplumcu şiir",
+      "score": 0.83,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "record_id": "akinci-siir",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "han-duvarlari-siir",
+      "title": "Han Duvarları (şiir)",
+      "score": 0.99,
+      "reason": "Ortak kavram: türk"
+    },
+    {
+      "id": "lirik-siir",
+      "title": "Lirik şiir",
+      "score": 0.99,
+      "reason": "Ortak kavram: türk"
+    },
+    {
+      "id": "epik-siir",
+      "title": "Epik şiir",
+      "score": 0.99,
+      "reason": "Ortak kavram: türk"
+    },
+    {
+      "id": "cumhuriyet-donemi-turk-edebiyati",
+      "title": "Cumhuriyet dönemi Türk edebiyatı",
+      "score": 0.99,
+      "reason": "Ortak kavram: türk"
+    },
+    {
+      "id": "pastoral-siir",
+      "title": "Pastoral şiir",
+      "score": 0.99,
+      "reason": "Ortak kavram: türk"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "platon-mo387",
+      "title": "Platon'un Akademia'sı",
+      "score": 0.9,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "istanbul-tarihi",
+      "title": "İstanbul tarihi",
+      "score": 0.85,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

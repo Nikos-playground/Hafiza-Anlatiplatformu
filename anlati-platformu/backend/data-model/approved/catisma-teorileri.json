@@ -1,0 +1,56 @@
+{
+  "id": "catisma-teorileri",
+  "type": "E5_Event",
+  "title": "Çatışma teorileri",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "sosyoloji",
+  "core_sentence": "Çatışma teorileri, toplumu içindeki farklı gruplar arasındaki eşitsizliklere odaklanarak inceler.",
+  "detail_sentences": [
+    "Çatışma teorileri, toplumu içindeki farklı gruplar arasındaki eşitsizliklere odaklanarak inceler.",
+    "Toplumu oluşturan gruplar arasındaki rekabetten kaynaklanan çıkar çelişkisini ele alan, çatışmanın toplumun gelişimi açısından önemli bir yeri olduğunu dile getiren teori.",
+    "Toplumların genel yapısını çözümleyen bir yaklaşım olarak, işlevselciliğe karşı oluşturulmuştur.",
+    "İçinde üç kabulü bulundurur: İnsanların istedikleri, elde etmeye çalıştıkları; ancak toplum tarafından belirlenmemiş olan ama insanların hepsinde ortak bazı temel çıkarlara sahip olduklarıdır.",
+    "Toplumsal ilişkilerin çekirdeği olarak güç'e verilen ağırlıktır.",
+    "Çatışma kuramcıları her zaman güçü yalnız az bulur ve eşitsizce bölünmüş ve dolayısıyla çatışmanın bir kaynağı olarak değil esas itibarıyla zorlayıcı olarak görülürler.",
+    "Değerlerin ve düşüncelerin bütün toplumun kimliğini ve hedeflerini belirleyen araçlar olmaktan çok, farklı toplulukların kendi amaçlarını gerçekleştirmek üzere kullandıkları silahlar olarak görülmesidir.",
+    "Çatışma teorisi temel olarak sosyal ve ekonomik gücün suça etkileri, kişi ve grupların davranışlarını belirleme ve kontrol etme yeteneğini tanımlamaktır.",
+    "Gücün eşit olmayan dağılımı çatışmayı yaratır.",
+    "Çatışma güç için rekabete yerleşmiştir.",
+    "Çatışma kuramına göre, suç kavramı güçlüler tarafından tanımlanmıştır, yasalar kültürel olarak görelidirler ve doğru ile yanlışın kesin bir standardı ile bağlanmamışlardır.",
+    "Çatışma teorisinin temellerini ilk sosyologlardan Karl Marx ve Max Weber atmıştır.",
+    "Sosyolojide çatışma teorisi Karl Marx tarafından 19. yy başlarında yaratılmıştır.",
+    "Çatışma teorisinin temel ögeleri Marxın eserlerinde açık bir şekilde bulunmaktadır.",
+    "İlk olarak insanların belli bir tabiata ve önceden belirlenmiş çıkar duygularına sahip olduklarına inanır.",
+    "İkinci olarak tarihsel ve çağdaş toplumu, farklı çıkarlara sahip toplumsal kümeler arasındaki çatışmalar açısından incelenir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/%C3%87at%C4%B1%C5%9Fma_teorileri?oldid=33450868",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:24:28Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Çatışma teorileri](https://tr.wikipedia.org/wiki/%C3%87at%C4%B1%C5%9Fma_teorileri?oldid=33450868) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Çatışma teorileri",
+    "oldid": 33450868,
+    "revision_timestamp": "2024-07-05T22:18:01Z",
+    "permalink": "https://tr.wikipedia.org/wiki/%C3%87at%C4%B1%C5%9Fma_teorileri?oldid=33450868",
+    "redirected_from": "Çatışma teorileri",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Çatışma teorileri",
+        "oldid": 33450868,
+        "permalink": "https://tr.wikipedia.org/wiki/%C3%87at%C4%B1%C5%9Fma_teorileri?oldid=33450868"
+      }
+    ],
+    "record_id": "catisma-teorileri"
+  }
+}

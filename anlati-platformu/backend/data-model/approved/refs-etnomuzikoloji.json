@@ -1,0 +1,49 @@
+{
+  "record_id": "etnomuzikoloji",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "devletin-kokeni",
+      "title": "Devletin kökeni",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "etnografya",
+      "title": "Etnografya",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "etnolojik-film",
+      "title": "Etnolojik film",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "evelyn-hooker",
+      "title": "Evelyn Hooker",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "federation-of-saskatchewan-indian-nations",
+      "title": "Federation of Saskatchewan Indian Nations",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "genesis-felsefesi",
+      "title": "Genesis Felsefesi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "george-herbert-mead",
+      "title": "George Herbert Mead",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

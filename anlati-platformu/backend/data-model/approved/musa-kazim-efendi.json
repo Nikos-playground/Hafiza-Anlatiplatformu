@@ -1,0 +1,53 @@
+{
+  "id": "musa-kazim-efendi",
+  "type": "E5_Event",
+  "title": "Musa Kazım Efendi",
+  "time_span": {
+    "begin": "1858",
+    "end": "1920"
+  },
+  "actors": [],
+  "place": "İstanbul",
+  "discipline": "din",
+  "core_sentence": "Musa Kazım Efendi (1858–1920), Osmanlı Devleti'nin son yıllarında 4 kez şeyhülislamlık görevini üstlenmiş din adamı.",
+  "detail_sentences": [
+    "Musa Kazım Efendi (1858–1920), Osmanlı Devleti'nin son yıllarında 4 kez şeyhülislamlık görevini üstlenmiş din adamı.",
+    "Ayrıca İttihat ve Terakki Cemiyeti üyesiydi.",
+    "Musa Kazım Efendi, 1858 yılında Erzurum'un Tortum ilçesi Pehlivanlı köyünde doğdu.",
+    "Balıkesir'de Selahaddin Ali Şuuri ve Lutfi Efendilerden, İstanbul'da da Kazasker Eşref ve Hoca Şakir Efendilerden ders aldı.",
+    "Müderrisliği döneminde İstanbul Hukuk Mektebi'nde, Mektebi Sultani, Darül Fünun ve Darül Muallimin'de hocalık yaptı.",
+    "1907'de Bab-ı Fetha Tetkik-i Müellefat Başkatipliğine ve daha sonra da kurul üyeliğine getirildi.",
+    "İttihat ve Terakki'nin bilim kuruluşunda yer aldı.",
+    "Meşrutiyetin ilanından sonra (1908) İbrahim Hakkı Paşa, Mehmed Said Paşa, Said Halim Paşa ve Talat Paşa kabinelerinde dört kez şeyhülislam olarak görev aldı.",
+    "Dünya Savaşı'ndan sonra, İttihat ve Terakkinin önde gelen öteki üyeleriyle birlikte tutuklanarak 15 yıl kürek cezasına çarptırıldı.",
+    "Sürgüne gönderildiği Edirne'de 1920 yılında öldü.",
+    "Musa Kazım Efendi, Sırat-ı Müstakim ve İslâm gibi dergilerde yazdı.",
+    "Başlıca eserleri arasında, Usul-ü Meşveret ve Hürriyet (1908) İslam'da Cihad (1917), Sure-i İhlas ve Alak Tefsirleri (1918), Külliyat-ı Şeyhülislam Musa Kazım (1920) sayılabilir.",
+    "Musa Kazım Efendi, ayrıca Şeyh Bedreddin'in Varidat adlı eserini Türkçeye çevirmiştir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Musa_Kaz%C4%B1m_Efendi?oldid=38593708",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:26:36Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Musa Kazım Efendi](https://tr.wikipedia.org/wiki/Musa_Kaz%C4%B1m_Efendi?oldid=38593708) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Musa Kazım Efendi",
+    "oldid": 38593708,
+    "revision_timestamp": "2026-11-14T07:21:01Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Musa_Kaz%C4%B1m_Efendi?oldid=38593708",
+    "redirected_from": "Musa Kazım Efendi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Musa Kazım Efendi",
+        "oldid": 38593708,
+        "permalink": "https://tr.wikipedia.org/wiki/Musa_Kaz%C4%B1m_Efendi?oldid=38593708"
+      }
+    ],
+    "record_id": "musa-kazim-efendi"
+  }
+}

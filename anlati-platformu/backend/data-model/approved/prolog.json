@@ -1,0 +1,53 @@
+{
+  "id": "prolog",
+  "type": "E5_Event",
+  "title": "Prolog",
+  "time_span": {
+    "begin": "1970",
+    "end": "1981"
+  },
+  "actors": [],
+  "place": "Fransa",
+  "discipline": "mantik",
+  "core_sentence": "Prolog, yapay zekâ uygulamalarında kullanılan dördüncü nesil bilgisayar dili ailesinden olan bir mantık programlama dilidir.",
+  "detail_sentences": [
+    "Prolog, yapay zekâ uygulamalarında kullanılan dördüncü nesil bilgisayar dili ailesinden olan bir mantık programlama dilidir.",
+    "1970'li yılların başlarında Fransa'nın Aix-Marseille Üniversitesi'nde Alain Colmerauer ve çalışma grubu tarafından icat edilmiştir.",
+    "Fransızca \"Programmation en Logique\" kelimesinden gelmektir.",
+    "Mantığın doğrudan doğruya bir bilgisayar dili olarak kullanılabilmesini sağlamak amacıyla yapılan çalışmalar da 1980 yıllarının başlarında da yoğunluk kazanmıştır.",
+    "1981 yılında Japonlar beşinci nesil bilgisayar projesini açıklamalarıyla da konuya olan ilgi büyük bir ölçüde artmıştır.",
+    "Prolog üzerine çeşitli amaç ve seviyelerde birçok kitap yayınlanmış ve dilin bir standardı oluşmuştur.",
+    "Bilgisayarın belirli bir problemi çözebilmesi için kendisine problemle ve çözüm yoluyla ilgili bilgi verilmesi gereklidir.",
+    "Programlama dilleri aracılığıyla insan bilgisayarlarla iletişim kurabilir.",
+    "Prolog mantıksal ve sembolik düşünmeye uygun yapısıyla, problemin tanımlanması ve çözümü için gerekli yöntemlerin geliştirilmesi aşamalarında insanoğluna yardımcı olan bir araçtır.",
+    "Bir örnek verilecek olursa Sokrates bir insandır ve Tüm insanlar ölümlüdür cümlelerinden, Sokrates ölümlüdür sonucuna varılır.",
+    "Bu basit mantık probleminin bir prolog programı olarak şöyle ifade edilebilebilir: Problem önce dilin iki öğesi olan, gerçekler ve kurallar aracılığıyla tanımlanır.",
+    "Gerçekler, matematiksel aksiyomlar gibi, bir veya daha fazla nesne arasında bulunan bir ilişkiyi veya bir nesneyle ilgili bir özelliği, deklare etmek için yazılan Prolog tümceleridir.",
+    "Prolog tümceleri mantıktaki Horn cümlelerini ifade eder."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Prolog?oldid=35094392",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:53:03Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Prolog](https://tr.wikipedia.org/wiki/Prolog?oldid=35094392) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Prolog",
+    "oldid": 35094392,
+    "revision_timestamp": "2025-03-09T19:59:11Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Prolog?oldid=35094392",
+    "redirected_from": "Prolog",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Prolog",
+        "oldid": 35094392,
+        "permalink": "https://tr.wikipedia.org/wiki/Prolog?oldid=35094392"
+      }
+    ],
+    "record_id": "prolog"
+  }
+}

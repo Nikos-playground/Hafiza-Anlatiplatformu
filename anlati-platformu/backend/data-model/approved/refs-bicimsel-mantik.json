@@ -1,0 +1,50 @@
+{
+  "record_id": "bicimsel-mantik",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "klasik-mantik",
+      "title": "Klasik mantık",
+      "score": 0.99,
+      "reason": "Ortak kavram: başka"
+    },
+    {
+      "id": "diyalektik-mantik",
+      "title": "Diyalektik mantık",
+      "score": 0.99,
+      "reason": "Ortak kavram: mantık"
+    },
+    {
+      "id": "mantik-felsefesi",
+      "title": "Mantık felsefesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: mantık"
+    },
+    {
+      "id": "onermeler-mantigi",
+      "title": "Önermeler mantığı",
+      "score": 0.99,
+      "reason": "Ortak kavram: mantık"
+    },
+    {
+      "id": "tractatus-logico-philosophicus",
+      "title": "Tractatus Logico-Philosophicus",
+      "score": 0.99,
+      "reason": "Ortak kavram: mantık"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "dilci-felsefe",
+      "title": "Dilci felsefe",
+      "score": 0.98,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "formal-bilim",
+      "title": "Formal bilim",
+      "score": 0.77,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

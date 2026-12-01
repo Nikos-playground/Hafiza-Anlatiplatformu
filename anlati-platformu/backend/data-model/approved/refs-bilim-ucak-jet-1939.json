@@ -1,0 +1,19 @@
+{
+  "record_id": "bilim-ucak-jet-1939",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "bilim-penisilin-1928",
+      "title": "Penisilin: Fleming'in Keşfi",
+      "score": 0.7
+    },
+    {
+      "id": "bilim-ucak-1903",
+      "type": "E5_Event",
+      "title": "Uçak: Wright Kardeşler",
+      "score": 0.6,
+      "reason": "Jet ve uçak"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

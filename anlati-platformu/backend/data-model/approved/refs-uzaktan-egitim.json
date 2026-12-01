@@ -1,0 +1,49 @@
+{
+  "record_id": "uzaktan-egitim",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "burokrasi",
+      "title": "Bürokrasi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "incel",
+      "title": "Incel",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "istatistik",
+      "title": "İstatistik",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kisisel-gelisim",
+      "title": "Kişisel gelişim",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kitle-kaynak",
+      "title": "Kitle kaynak",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "mihaylo-hrusevski",
+      "title": "Mihaylo Hruşevski",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "sosyal-ogrenme-sosyal-pedagoji",
+      "title": "Sosyal öğrenme (sosyal pedagoji)",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

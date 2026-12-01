@@ -1,0 +1,65 @@
+{
+  "id": "kayip-kare-bulmacasi",
+  "type": "E5_Event",
+  "title": "Kayıp kare bulmacası",
+  "time_span": {
+    "begin": "1953",
+    "end": "1953"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "mantik",
+  "core_sentence": "Kayıp kare bulmacası, matematik derslerinde öğrencilerin geometrik şekiller üzerine akıl yürütmelerine yardımcı olmak için kullanılan bir optik illüzyondur; ya da daha doğrusu, onlara şekilleri kullanarak değil, yalnızca metinsel tanımları ve geometri aksiyomlarını kullanarak akıl yürütmeyi öğretmek için kullanılır.",
+  "detail_sentences": [
+    "Kayıp kare bulmacası, matematik derslerinde öğrencilerin geometrik şekiller üzerine akıl yürütmelerine yardımcı olmak için kullanılan bir optik illüzyondur; ya da daha doğrusu, onlara şekilleri kullanarak değil, yalnızca metinsel tanımları ve geometri aksiyomlarını kullanarak akıl yürütmeyi öğretmek için kullanılır.",
+    "Benzer şekillerden oluşan, ancak konfigürasyonları biraz farklı olan iki düzenlemeyi tasvir eder.",
+    "Her biri görünüşte 13×5'lik bir dik üçgen oluşturur, ancak birinde 1×1'lik bir boşluk vardır.",
+    "Bulmacanın anahtarı, 13×5'lik \"üçgenlerin\" hiçbirinin gerçekte bir üçgen olmaması ve olsalardı bile 13x5 ölçülerinde olamayacakları gerçeğidir; çünkü hipotenüs gibi görünen kısım bükülmüştür.",
+    "Başka bir deyişle, insan gözüne öyle görünse de \"hipotenüs\" sabit bir eğim korumaz.",
+    "Verilen bileşen parçalarından gerçek bir 13×5 üçgen oluşturulamaz.",
+    "Dört şekil (sarı, kırmızı, mavi ve yeşil şekiller) toplam 32 birimkarelik alana sahiptir.",
+    "Şekillerden oluşturulan görünürdeki üçgenler 13 birim genişliğinde ve 5 birim yüksekliğindedir, bu nedenle alanın S = = 32,5 birim olması gerektiği görülür.",
+    "Ancak, mavi üçgen 5:2 (=2,5) oranına sahipken, kırmızı üçgen 8:3 (≈2,667) oranına sahiptir; dolayısıyla her şekildeki görünür birleşik hipotenüs aslında büküktür.",
+    "Bükülmüş hipotenüs ile ilk şekil aslında toplam 32 birim yer kaplarken, ikinci şekil \"kayıp\" kare de dahil olmak üzere 33 birim yer kaplar.",
+    "Bükülme miktarı yaklaşık birimdir (1,245364267°); bu, bulmacanın diyagramında görülmesi zor bir miktardır ve grafikte gösterilmiştir.",
+    "Alttaki resimde kırmızı ve mavi üçgenlerin birleştiği ızgara noktasına dikkat edin (birleşik şeklin sol alt köşesinden 5 kare sağa ve iki birim yukarı) ve bunu diğer şekildeki aynı noktayla karşılaştırın; kenar üstteki resimde işaretin biraz altındayken, alttaki resimde işaretin içinden geçer.",
+    "Her iki şeklin \"hipotenüsleri\" üst üste bindirildiğinde, alanı tam olarak bir ızgara karesi olan çok ince bir paralelkenar (yukarıdaki resimde dört kırmızı nokta ile temsil edilmiştir) ortaya çıkar.",
+    "Pick teoremine göre bu alan (0 + &minus; 1 = 1) \"kayıp\" alana karşılık gelir.",
+    "Martin Gardner'a göre, bu özel bulmaca 1953 yılında New Yorklu amatör bir sihirbaz olan Paul Curry tarafından icat edilmiştir.",
+    "Ancak, bir parçalanma paradoksu ilkesi 16. yüzyılın başından beri bilinmektedir.",
+    "Bulmacanın parçalarının tam sayı boyutları (2, 3, 5, 8, 13) ardışık Fibonacci sayılarıdır ve bu da ince paralelkenardaki tam birim alanı ortaya çıkarır.",
+    "Diğer birçok geometrik parçalanma bulmacası, Fibonacci dizisinin birkaç basit özelliğine dayanmaktadır.",
+    "Sam Loyd'un satranç tahtası paradoksu, 8×8'lik bir karenin iki farklı yeniden düzenlenmesini gösterir.",
+    "Mitsunobu Matsuyama'nın paradoksu, dört eş dörtgen ve küçük bir kare kullanır; bunlar daha büyük bir kare oluşturur.",
+    "Dörtgenler merkezleri etrafında döndürüldüğünde küçük karenin alanını doldururlar, ancak şeklin toplam alanı değişmemiş gibi görünür.",
+    "Görünürdeki paradoks, yeni büyük karenin kenarının orijinalinden biraz daha küçük olması gerçeğiyle açıklanır.",
+    "Bir kaybolma bulmacası, bulmacanın parçaları hareket ettirildiğinde belirli bir nesnenin farklı sayılarda göründüğü mekanik bir optik illüzyondur.",
+    "Video gösterimi ile yazdırılabilir bir Kayıp Kare varyasyonu.",
+    "Yapboz (Jigsaw) Paradoksu On Bir Delik Bulmacası \"Sonsuz Çikolata Barı Numarası\", 4×6'lık bir çikolata kullanılarak yapılan kayıp kare bulmacasının bir gösterimi."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Kay%C4%B1p_kare_bulmacas%C4%B1?oldid=38693783",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T21:05:47Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Kayıp kare bulmacası](https://tr.wikipedia.org/wiki/Kay%C4%B1p_kare_bulmacas%C4%B1?oldid=38693783) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Kayıp kare bulmacası",
+    "oldid": 38693783,
+    "revision_timestamp": "2026-11-24T21:40:14Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Kay%C4%B1p_kare_bulmacas%C4%B1?oldid=38693783",
+    "redirected_from": "Kayıp kare bulmacası",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Kayıp kare bulmacası",
+        "oldid": 38693783,
+        "permalink": "https://tr.wikipedia.org/wiki/Kay%C4%B1p_kare_bulmacas%C4%B1?oldid=38693783"
+      }
+    ],
+    "record_id": "kayip-kare-bulmacasi"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "record_id": "mana",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "islam-da-kurban",
+      "title": "İslam'da kurban",
+      "score": 0.99,
+      "reason": "Ortak kavram: slam"
+    },
+    {
+      "id": "islam-dunyasi",
+      "title": "İslam dünyası",
+      "score": 0.99,
+      "reason": "Ortak kavram: slam"
+    },
+    {
+      "id": "sicim-teorisi",
+      "title": "Sicim teorisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: sahip"
+    },
+    {
+      "id": "heterodoks-ekonomi",
+      "title": "Heterodoks ekonomi",
+      "score": 0.99,
+      "reason": "Ortak kavram: farklı"
+    },
+    {
+      "id": "dunya-ekonomisi",
+      "title": "Dünya ekonomisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: farklı"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "ismaililik",
+      "title": "İsmailîlik",
+      "score": 0.96,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "jul-sezar-in-rubicon-u-gecisi",
+      "title": "Jül Sezar'ın Rubicon'u geçişi",
+      "score": 0.94,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

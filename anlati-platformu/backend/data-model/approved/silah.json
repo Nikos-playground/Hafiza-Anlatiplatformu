@@ -1,0 +1,68 @@
+{
+  "id": "silah",
+  "type": "E5_Event",
+  "title": "Silah",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "bilim",
+  "core_sentence": "Silah veya teçhizat, canlıların diğer canlılara karşı savunma veya saldırı amacıyla kullandığı her türlü araç.",
+  "detail_sentences": [
+    "Silah veya teçhizat, canlıların diğer canlılara karşı savunma veya saldırı amacıyla kullandığı her türlü araç.",
+    "Silahlar, bıçak ve kılıç gibi kesici araçlardan, top ve tüfek gibi patlayıcı araçlara kadar çok geniş bir yelpazede yer alırlar.",
+    "Ateşsiz yaralayıcı ve ölümcül silahlar.",
+    "Gürz, bıçak, kılıç, pala, mızrak, kargı, kırbaç, kalkan, zırh, hançer, balta, kama, koçbaşı ve bunlara benzer pek çok çeşitte silah geliştirildi.",
+    "Bunların savaşta en yaygın olanı kılıçtı.",
+    "Meç, şimşir, gaddare, yatağan gibi çeşitleri vardı.",
+    "Günümüzde hala kullanılmakta olan kasatura, tüfeğin ucuna takılan dürtücü ve kesici ateşsiz bir silahtır.",
+    "Koçbaşı, ucunda demir bir koçbaşı bulunan asılı bir kirişten ibarettir.",
+    "Kale kapılarını yıkmak için kullanılır.",
+    "Yay, tatar yayı, cirit, bumerang, mancınık.",
+    "Ateşli silahların bulunuşuna kadar yaygın olarak kullanılan diğer bir silah oktu.",
+    "Mancınık, gülleleri ve büyük okları fırlatmaya yarayan bir aletten çok bir mekanizmaydı.",
+    "Çin gibi Uzak Doğu ülkelerinde bulunan barutun, Orta Doğu ve Avrupa'ya geçmesiyle ateşli silahlarda da önemli gelişmeler oldu.",
+    "Eskiden beri Orta Asya'da Türkler ve Çinliler tarafından kullanılan barut, sonradan roket, top ve tüfek gibi silahlarda kullanılmaya başlandı.",
+    "Orta Çağ'da en çok Selçuklu ve Osmanlı döneminde bu tür silahlarda büyük gelişmeler kaydedildi.",
+    "Kosova Meydan Muharebesi'nde ve özellikle II.",
+    "Mehmed tarafından, İstanbul'un fethinde toptan büyük ölçüde faydalanıldı.",
+    "Selim zamanındaysa kısa ve orta menzilli tüfekler askerî birim ve orduda yaygın bir şekilde kullanılmaktaydı.",
+    "Zamanla büyük değişikliğe uğrayan ateşli silahlar, tabanca, tüfek, bomba atar, top, obüs, havan gibi çeşitli adlar altında, değişik vasıflara sahip birçok çeşitlere ayrıldı.",
+    "Bunların her birinin kullanım amacına göre özellikleri vardır.",
+    "Ayrıca günümüzde bu silahların makineli, yarı otomatik tipleri gelişmiştir.",
+    "Güdümlü mermiler, deniz hedeflerine karşı kullanılan torpidolar, çeşitli tipteki bombalar, roketler ve mayınlar da ateşli silahlar grubuna dahil edilebilir.",
+    "Kara, deniz ve hava birliklerince kullanılan bu silahların bazısı saldırı, bazısı savunma, bazısı da hem saldırı hem de savunma amacı taşır.",
+    "Örneğin savaş uçaklarında saldırı için kullanılan makineli tüfek, top, roket, güdümlü mermi ve çeşitli bombalar bulunabildiği gibi uçaklara karşı savunmada kullanılan güdümlü uçaksavar sistemleri de vardır.",
+    "Zırhlı bir savaş aracı olan tankta kullanılan makineli tüfek, top, roket, alev makinesi, sis ve gaz makineleri ayrıca tanklara karşı kullanılan tanksavar topları, roketleri, bombaları, füzeleri bu silahların çeşitli değişik amaçlardaki kullanımına örnektir.",
+    "Her ne kadar bir silah olmamakla birlikte, üzerlerinde çeşitli silahlar taşıyan ve birer savaş aracı olan askerî araç, askerî gemi, askerî uçak, savaş uçağı, savaş gemisi, denizaltı, uçak gemisi, tank da komplike ve dolaylı bir silah olarak kabul etmek mümkündür.",
+    "Barış zamanlarında politik, istihbarat ve propaganda faaliyetleriyle kültürel ve sosyal yapı üzerinde tahribat yapmak için kullanılan usuller ve yapılan işler de bir silahtır.",
+    "Savunmada bir vasıta olarak kullanılan radar, sonar, lidar gibi sistemler, lazer ve yapay uydu da birer silah grubu teşkil ederler."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Silah?oldid=36898987",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:35:24Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Silah](https://tr.wikipedia.org/wiki/Silah?oldid=36898987) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Silah",
+    "oldid": 36898987,
+    "revision_timestamp": "2026-03-13T11:58:29Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Silah?oldid=36898987",
+    "redirected_from": "Silah",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Silah",
+        "oldid": 36898987,
+        "permalink": "https://tr.wikipedia.org/wiki/Silah?oldid=36898987"
+      }
+    ],
+    "record_id": "silah"
+  }
+}

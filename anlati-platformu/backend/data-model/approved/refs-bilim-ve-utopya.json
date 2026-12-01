@@ -1,0 +1,50 @@
+{
+  "record_id": "bilim-ve-utopya",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "bilim-tarihi-yaziciligi",
+      "title": "Bilim tarihi yazıcılığı",
+      "score": 0.99,
+      "reason": "Ortak kavram: tarihi"
+    },
+    {
+      "id": "populer-bilim",
+      "title": "Popüler bilim",
+      "score": 0.99,
+      "reason": "Ortak kavram: beri"
+    },
+    {
+      "id": "cumhuriyet-bilim-ve-teknoloji",
+      "title": "Cumhuriyet Bilim ve Teknoloji",
+      "score": 0.99,
+      "reason": "Ortak kavram: etmiştir"
+    },
+    {
+      "id": "apokrif",
+      "title": "Apokrif",
+      "score": 0.99,
+      "reason": "Ortak kavram: karşı"
+    },
+    {
+      "id": "sanayi-1760",
+      "title": "Sanayi Devrimi: makine çağı",
+      "score": 0.99,
+      "reason": "Ortak kavram: toplumsal"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "kahire",
+      "title": "Kahire",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "matematiksel-mantik",
+      "title": "Matematiksel mantık",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

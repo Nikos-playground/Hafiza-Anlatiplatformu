@@ -1,0 +1,56 @@
+{
+  "id": "ari-maya",
+  "type": "E5_Event",
+  "title": "Arı Maya",
+  "time_span": {
+    "begin": "1900",
+    "end": "2012"
+  },
+  "actors": [],
+  "place": "Türkiye",
+  "discipline": "mantik",
+  "core_sentence": "Arı Maya veya Maya the Bee 1900'lü yıllarda ortaya çıkan kitaptır.",
+  "detail_sentences": [
+    "Arı Maya veya Maya the Bee 1900'lü yıllarda ortaya çıkan kitaptır.",
+    "1975 yılında çizgi diziye uyarlanmış, çizgi dizisi ilk olarak Japonya'da yayın yapan TV Asahi tarafından yayınlanmıştır.",
+    "Arı Maya (Maya the Honey Bee veya Mitsubachi Māya no Bōken), ilk olarak 1975'te ortaya çıkmış 1976'da tamamlanmıştır.",
+    "3 yıl aradan sonra ikinci sezonu olan The New Adventures of Maya the Honey Bee (Arı Maya'nın Maceraları) için 1979 yılında çalışmalar başlamış 1980'de tamamlanmıştır.",
+    "Japonya başta olmak üzere Almanya, Bulgaristan, Finlandiya, Fransa, Polonya, Türkiye gibi neredeyse tüm dünyada yayınlanmış ve çocukların ilgisini çekmiştir.",
+    "2012 yılında Fransa'da Studio 100 şirketi üretmiş ve TF1 kanalı tarafından yayına sokulmuş yeni versiyondur.",
+    "13 dakikalık 78 bölümden oluşan yeni versiyon Türkiye'de ilk önce TRT Çocuk ve daha sonra minikaÇOCUK tarafından yayınlanmıştır.",
+    "Maya: Hikâyenin ana karakteri, meraklı, maceracı ve biraz uçarı genç bal arısı.",
+    "Willy: Maya'nın iyi biraz da korkak aç her zaman yorgun arkadaşı.",
+    "Genellikle isteksizce Maya tarafından maceralar içine sürüklenir.",
+    "Kraliçe Başvekil Balmumu: Yanlışlıklara katlanamayan, biraz korkak ve kibirli bir bal arısı.",
+    "Philip: Bilge ve müzisyen bir çekirge.",
+    "Bayan Cassandra: Arı kovanını düzenleyici arılardan biri.",
+    "Barry: Çok zeki olmasa da kendine güvenen gözlüksüz yapamayan sinektir.",
+    "Çayırın karınca birliklerini kontrol eder.",
+    "Bütün gün yaptığı dışkı topunu yuvarlar."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Ar%C4%B1_Maya?oldid=38094941",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:15:30Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Arı Maya](https://tr.wikipedia.org/wiki/Ar%C4%B1_Maya?oldid=38094941) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Arı Maya",
+    "oldid": 38094941,
+    "revision_timestamp": "2026-09-30T20:35:32Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Ar%C4%B1_Maya?oldid=38094941",
+    "redirected_from": "Arı Maya",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Arı Maya",
+        "oldid": 38094941,
+        "permalink": "https://tr.wikipedia.org/wiki/Ar%C4%B1_Maya?oldid=38094941"
+      }
+    ],
+    "record_id": "ari-maya"
+  }
+}

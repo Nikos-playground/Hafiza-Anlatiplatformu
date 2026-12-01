@@ -1,0 +1,50 @@
+{
+  "record_id": "siyaset-bilimi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "askeri-sosyoloji",
+      "title": "Askerî sosyoloji",
+      "score": 0.99,
+      "reason": "Ortak kavram: günümüzde"
+    },
+    {
+      "id": "oyun-teorisi",
+      "title": "Oyun teorisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: siyasi"
+    },
+    {
+      "id": "londra-ekonomi-okulu",
+      "title": "Londra Ekonomi Okulu",
+      "score": 0.99,
+      "reason": "Ortak kavram: dan"
+    },
+    {
+      "id": "uluslararasi-iliskiler",
+      "title": "Uluslararası ilişkiler",
+      "score": 0.99,
+      "reason": "Ortak kavram: çağ"
+    },
+    {
+      "id": "klasik-ekonomi",
+      "title": "Klasik ekonomi",
+      "score": 0.99,
+      "reason": "Ortak kavram: olsa"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "egitim-sosyolojisi",
+      "title": "Eğitim sosyolojisi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ekonomi-bilim-dali",
+      "title": "Ekonomi (bilim dalı)",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

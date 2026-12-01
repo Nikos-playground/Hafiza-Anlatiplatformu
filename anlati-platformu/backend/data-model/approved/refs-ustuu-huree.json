@@ -1,0 +1,49 @@
+{
+  "record_id": "ustuu-huree",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "bengi-donus",
+      "title": "Bengi dönüş",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "devlet-ateizmi",
+      "title": "Devlet ateizmi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "mustafa-kemal-ataturk-un-dini-inanci",
+      "title": "Mustafa Kemal Atatürk'ün dinî inancı",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "negatif-ve-pozitif-ateizm",
+      "title": "Negatif ve pozitif ateizm",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ongun",
+      "title": "Ongun",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "peygamber",
+      "title": "Peygamber",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "post-teizm",
+      "title": "Post-teizm",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

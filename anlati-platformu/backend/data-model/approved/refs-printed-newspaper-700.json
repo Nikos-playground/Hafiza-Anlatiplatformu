@@ -1,0 +1,40 @@
+{
+  "id": "refs-printed-newspaper-700",
+  "record_id": "printed-newspaper-700",
+  "status": "approved",
+  "created_at": "2026-11-22T21:21:26Z",
+  "Benzer Olaylar": [
+    {
+      "id": "woodblock-593",
+      "type": "E5_Event",
+      "title": "Ağaç oyma baskının ilk matbaası (593)",
+      "score": 0.5,
+      "reason": "Pekin'deki gazete, 593'teki ilk matbaanın tekniğini sürdürdü."
+    },
+    {
+      "id": "bi-sheng-1040",
+      "type": "E5_Event",
+      "title": "Bi Sheng'in dökme harfleri (1040)",
+      "score": 0.5,
+      "reason": "Çoğaltma ihtiyacı, dökme harf arayışını doğuran zincirin parçası."
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "concept-diamond-sutra",
+      "type": "E55_Type",
+      "title": "Diamond Sutra",
+      "score": 0.62,
+      "reason": "868 tarihli, korunan en eski basılı kitaplardan biri."
+    },
+    {
+      "id": "concept-budist-metinler",
+      "type": "E55_Type",
+      "title": "Budist kutsal metinler",
+      "score": 0.62,
+      "reason": "Doğu Asya'da basımı besleyen metin geleneği."
+    }
+  ],
+  "approved_at": "2026-11-22T21:21:26Z",
+  "approval_note": "Yerel görüntüleme için kullanıcı onayı (2026-11-23)"
+}

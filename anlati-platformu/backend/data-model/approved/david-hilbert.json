@@ -1,0 +1,55 @@
+{
+  "id": "david-hilbert",
+  "type": "E5_Event",
+  "title": "David Hilbert",
+  "time_span": {
+    "begin": "1862",
+    "end": "1943"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "mantik",
+  "core_sentence": "David Hilbert, (; ; 23 Ocak 1862, Königsberg - 14 Şubat 1943, Göttingen) ünlü Alman matematikçi.",
+  "detail_sentences": [
+    "David Hilbert, (; ; 23 Ocak 1862, Königsberg - 14 Şubat 1943, Göttingen) ünlü Alman matematikçi.",
+    "Geometriyi bir dizi aksiyoma indirgeyen ve matematiğin biçimsel temellerinin oluşturulmasına önemli katkıda bulunan Alman matematikçi David Hilbert integralli denklemlere ilişkin çalışmalarıyla fonksiyonel analizin 20. yüzyıldaki gelişmesine öncülük etmiştir.",
+    "1895 ile 1929 yılları arasında Göttingen Üniversitesi'nde profesörlük yaptı.",
+    "Yirminci yüzyılın başlarında, Alman matematik okulunun önderi sayılır.",
+    "1897 yılında cisim kavramını ve cebirsel sayılar cisminin kuramını kurdu.",
+    "1890 yıllarındaki ilk çalışmaları sırasında, cebirsel geometri ve modern cebirde önemli bir rol oynayan çokterimli idealleri kuramının temellerini atarak, invaryantlar kuramının temel kanunlarını ortaya koymayı başardı.",
+    "1899 yılında, geometrinin temelleri üstüne araştırmalarının bit sentezi olan \"Geometrinin Temelleri\" adlı eserini yayınladı.",
+    "Bu, matematiğin çeşitli bölümlerinde aksiyomlaştırma amacına yönelen birçok verimli çalışmaya yol açtı.",
+    "Somut görüntülere başvurmaktan kaçınan Hilbert, noktalar, doğrular ve düzlemler diye adlandırdığı \"Üç nesne sistemini\" matematiğe soktu.",
+    "Ne oldukları kesin olarak gösterilmeyen bu nesneler, 5 grupta toplanmış 21 aksiyomla açıklanan bazı ilişkiler ortaya koyar.",
+    "Ait olma, sıra, eşitlik veya denklik, paralellik ve süreklilik aksiyomu bunlardandır.",
+    "Bundan sonra, aksiyomlardan birinin veya öbürünün doğrulanmadığı geometriler kurdu.",
+    "Temel terimleri kendilerine aksiyomlarla yüklenen özelliklerden başka özellikleri bulunmayan mantıksal varlıklar olarak ele aldı.",
+    "Klasik matematiği savunmak ve ondaki apaçıklığı göstermek için Brouwer ile giriştiği tartışmalar, matematikte geniş biçimli incelemelere yol açtı.",
+    "1930'da Göttingen Üniversitesinden emekli olan Hilbert, aynı yıl Königsberg'in fahri hemşeriliğine seçildi."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/David_Hilbert?oldid=38624797",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:27:43Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - David Hilbert](https://tr.wikipedia.org/wiki/David_Hilbert?oldid=38624797) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "David Hilbert",
+    "oldid": 38624797,
+    "revision_timestamp": "2026-11-18T19:28:30Z",
+    "permalink": "https://tr.wikipedia.org/wiki/David_Hilbert?oldid=38624797",
+    "redirected_from": "David Hilbert",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "David Hilbert",
+        "oldid": 38624797,
+        "permalink": "https://tr.wikipedia.org/wiki/David_Hilbert?oldid=38624797"
+      }
+    ],
+    "record_id": "david-hilbert"
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "id": "risaletu-n-nushiyye",
+  "type": "E5_Event",
+  "title": "Risâletü'n-Nushiyye",
+  "time_span": {
+    "begin": "1307",
+    "end": "1308"
+  },
+  "actors": [],
+  "place": "Anadolu",
+  "discipline": "felsefe",
+  "core_sentence": "Risâletü'n-Nushiyye (), Yunus Emre'nin dinî nasihatler içeren mesnevi türünde Türkçe eseri.",
+  "detail_sentences": [
+    "Risâletü'n-Nushiyye (), Yunus Emre'nin dinî nasihatler içeren mesnevi türünde Türkçe eseri.",
+    "Adı, \"Nasihatler Kitabı\" anlamına gelir.",
+    "Yunus'un ilk eseri olan Dîvânndan sonra ikinci ve son eseridir.",
+    "Risalenin sonunda yer alan \"Söze tarih yedi yüz yediydi, Yunus canı bu yolda fidiydi\" mısrasında 1307 veya 1308 yılında yazıldığı tarih düşme sanatıyla belirtilmiştir.",
+    "Nasihatname türünün Anadolu'daki ilk örneklerinden biri olan eser, bireyin nefsi ile başa çıkabilmesi için yaptığı mücadeleyi konu edinir.",
+    "Eserde İslamiyet'in öne çıkardığı değerler Anadolu insanına sembolik bir dille, somutlamalar yaparak anlatılmıştır.",
+    "Aruz ölçüsü ile yazılmış ahlakî ve öğretici, 573 beyitlik küçük bir mesnevidir.",
+    "Başındaki fâ’ilâtün fâ’ilâtün fâ’ilün kalıbıyla yazılan 13 beyit dışında, mefâ’îlün mefâ’îlün fa’ûlün vezniyle yazılmıştır.",
+    "13 beyitlik başlangıçtan sonra kısa bir düz yazı vardır.",
+    "Arkasından gelen manzum kısım ruh, nefis, kanaat, gazap, sabır, haset, cimrilik, akıl gibi konuların işlendiği \"dâstân\" adı verilen altı bölümden oluşur.",
+    "Buradaki beyitler müfteilün müfteilün fâilün/-..-/-..-/-.- ölçüsüyle yazılmıştır.",
+    "Eserde alegori, kıssa, kişileştirme, konuşturma, anlatıcı çeşitliliği, bakış açısı gibi anlatım yöntem ve teknikler kullanılmıştır.",
+    "Konunun işlendiği asıl bölümde şair, insan gönlünü büyük bir ülkeye benzetmiştir.",
+    "Bu ülkeyi ele geçirmeye çalışan \"şeytanî (nefs)\", \"rahmanî (ruh)\" iki sembolik sultan vardır.",
+    "Adaletli, ulu bir sultan olan \"Akıl\" onlara yol gösterir.",
+    "Her bölümde, kötülük içindeki insan, \"Akıl\"ın huzuruna çıkartılır ve doğru yolu bulur.",
+    "Böylece gönül ülkesi kötülüklerden temizlenmiş olur.",
+    "Yunus, bu şekle soyut kavramları somutlaştırır.",
+    "Örneğin tevazû ve onun karşıtı olan kibir, dağ ve su sembolleri ile somutlaştırılmıştır.",
+    "13. yüzyılda önemli görülen ve insanların sahip olması istenen kanaat, tevazu, cömertlik ve doğruluk; dünya ve ahiret mutluluğunun kapısını açan anahtarlar olarak sunulmuştur.",
+    "Eserin beş nüshası bulunmaktadır: Bir nüsha Fatih Kitaplığında, Bir nüsha Üsküdar Selimağa Kitaplığında, Bir nüsha Beşiktaş Yahya Efendi Kitaplığında, Bir nüsha Nur-i Osmani Kitaplığında, Bir nüsha Taşbasması kitaplığındadır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Ris%C3%A2let%C3%BC%27n-Nushiyye?oldid=35638566",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:08:46Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Risâletü'n-Nushiyye](https://tr.wikipedia.org/wiki/Ris%C3%A2let%C3%BC%27n-Nushiyye?oldid=35638566) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Risâletü'n-Nushiyye",
+    "oldid": 35638566,
+    "revision_timestamp": "2025-07-08T22:25:27Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Ris%C3%A2let%C3%BC%27n-Nushiyye?oldid=35638566",
+    "redirected_from": "Risâletü'n-Nushiyye",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Risâletü'n-Nushiyye",
+        "oldid": 35638566,
+        "permalink": "https://tr.wikipedia.org/wiki/Ris%C3%A2let%C3%BC%27n-Nushiyye?oldid=35638566"
+      }
+    ],
+    "record_id": "risaletu-n-nushiyye"
+  }
+}

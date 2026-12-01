@@ -1,0 +1,37 @@
+{
+  "record_id": "1876-bulgar-isyani",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "i-kosova-muharebesi",
+      "title": "I. Kosova Muharebesi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "i-mehmed",
+      "title": "I. Mehmed",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "i-mihail-eflak-voyvodasi",
+      "title": "I. Mihail (Eflak voyvodası)",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "manisa-celal-bayar-universitesi",
+      "title": "Manisa Celal Bayar Üniversitesi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "tarih-i-naima",
+      "title": "Târîh-i Naîmâ",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

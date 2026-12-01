@@ -1,0 +1,48 @@
+{
+  "id": "henri-becquerel",
+  "type": "E5_Event",
+  "title": "Henri Becquerel",
+  "time_span": {
+    "begin": "1852",
+    "end": "1908"
+  },
+  "actors": [],
+  "place": "Dünya",
+  "discipline": "bilim",
+  "core_sentence": "1903 Nobel Fizik Ödülü sahibidir. SI ölçü sistemindeki radyoaktivite birimi Bekerel (Becquerel, Bq) onun ismine ithafen verilmiştir.",
+  "detail_sentences": [
+    "1903 Nobel Fizik Ödülü sahibidir. SI ölçü sistemindeki radyoaktivite birimi Bekerel (Becquerel, Bq) onun ismine ithafen verilmiştir.",
+    "1903 yılında Pierre Curie ve Marie Curie ile birlikte radyokativitenin keşfinde oynadığı rolden dolayı Nobel Fizik Ödülü'nü aldı.",
+    "25 Ağustos 1908 tarihinde Fransa'nın Le Croisic şehrinde öldü.",
+    "Ölümünün ardından onuruna, radyoaktivitenin SI ölçü sistemindeki birimine Bekerel (Becquerel veya Bq olarak da adlandırılır) ismi verildi.",
+    "Ayrıca biri Ay'da diğeri Mars'ta olmak üzere iki kratere Becquerel krateri ismi verildi.",
+    "Siyah kağıda sarılı film ve üstüne konmuş uranyum bileşiği, birkaç gün çekmecesinde bekletti.",
+    "1 Mart günü, belli bir nedeni olmaksızın, çekmecedeki filmi banyo etti ve uranyum kristalinin güneş ışığına maruz kalmadığı halde filme iz bıraktığını gördü.",
+    "Bunun yanı sıra, yeni hazırlanmış uranyumun belli bir süre sonra kısmen yok olduğuna ve radyoaktiflik kazandığına dikkat çekti.",
+    "Birçok onur ödülü ve Fransa'da ve dünyadaki çeşitli akademik topluluklara olan üyeliklerine layık görüldü."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Henri_Becquerel?oldid=38104799",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Henri Becquerel](https://tr.wikipedia.org/wiki/Henri_Becquerel?oldid=38104799) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Henri Becquerel",
+    "oldid": 38104799,
+    "revision_timestamp": "2026-10-01T18:25:07Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Henri_Becquerel?oldid=38104799",
+    "redirected_from": "Henri Becquerel",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Henri Becquerel",
+        "oldid": 38104799,
+        "permalink": "https://tr.wikipedia.org/wiki/Henri_Becquerel?oldid=38104799"
+      }
+    ]
+  }
+}

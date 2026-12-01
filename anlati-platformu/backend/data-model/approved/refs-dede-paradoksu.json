@@ -1,0 +1,49 @@
+{
+  "record_id": "dede-paradoksu",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "alfred-jules-ayer",
+      "title": "Alfred Jules Ayer",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ardisik-devre",
+      "title": "Ardışık devre",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "birlesik-devre",
+      "title": "Birleşik devre",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bonaria-manca",
+      "title": "Bonaria Manca",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bulanik-kume",
+      "title": "Bulanık küme",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bulmaca",
+      "title": "Bulmaca",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "buyulu-gercekcilik",
+      "title": "Büyülü gerçekçilik",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

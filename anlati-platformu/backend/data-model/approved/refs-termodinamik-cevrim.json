@@ -1,0 +1,50 @@
+{
+  "record_id": "termodinamik-cevrim",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "bilim-termodinamik-1824",
+      "title": "Termodinamik: Carnot",
+      "score": 0.99,
+      "reason": "Ortak kavram: enerji"
+    },
+    {
+      "id": "termodinamik-yasalari",
+      "title": "Termodinamik yasaları",
+      "score": 0.99,
+      "reason": "Ortak kavram: sistem"
+    },
+    {
+      "id": "kur-an",
+      "title": "Kur'an",
+      "score": 0.92,
+      "reason": "Ortak kavram: ifade"
+    },
+    {
+      "id": "planli-ekonomi",
+      "title": "Planlı ekonomi",
+      "score": 0.79,
+      "reason": "Ortak kavram: olmadığı"
+    },
+    {
+      "id": "felsefe-sosyolojisi",
+      "title": "Felsefe sosyolojisi",
+      "score": 0.78,
+      "reason": "Ortak kavram: haline"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "akiskanlar-mekanigi-tarihi",
+      "title": "Akışkanlar mekaniği tarihi",
+      "score": 0.76,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "nukleer-teknoloji",
+      "title": "Nükleer teknoloji",
+      "score": 0.73,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

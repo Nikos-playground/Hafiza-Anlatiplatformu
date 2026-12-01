@@ -1,0 +1,53 @@
+{
+  "id": "encyclopdia-iranica",
+  "type": "E5_Event",
+  "title": "Encyclopædia Iranica",
+  "time_span": {
+    "begin": "1300",
+    "end": "2026"
+  },
+  "actors": [],
+  "place": "İran",
+  "discipline": "tarih",
+  "core_sentence": "Encyclopædia Iranica, Columbia Üniversitesi'nin İran ve İran halklarının tarih öncesi dönemlerden modern zamanlara kadar tarih, kültür ve medeniyetini konu alan kapsamlı bir ansiklopedidir.",
+  "detail_sentences": [
+    "Encyclopædia Iranica, Columbia Üniversitesi'nin İran ve İran halklarının tarih öncesi dönemlerden modern zamanlara kadar tarih, kültür ve medeniyetini konu alan kapsamlı bir ansiklopedidir.",
+    "Encyclopædia Iranica, Orta Doğu, Kafkaslar, Güneydoğu Avrupa, Orta Asya ve Hindistan Yarımadası'ndaki İran uygarlığının incelenmesine adanmıştır.",
+    "Akademik kaynak eseri, İran tarihi ve kültürünün tüm yönlerinin yanı sıra tüm İran dilleri ve edebiyatlarını kapsamakta olup, arkeolojiden siyaset bilimine kadar İran araştırmalarının tüm yelpazesini kapsamaktadır.",
+    "1973 yılında Ehsan Yarshater tarafından kurulmuş olup ve şu anda Columbia Üniversitesi İran Araştırmaları Merkezi'nde yürütülmektedir.",
+    "Encyclopædia Iranica, İranoloji (İranbilim, İran çalışmaları) disiplininin standart ansiklopedisi olarak kabul edilir.",
+    "2026 itibarıyla online olarak 9.407 içerik taşımaktadır.",
+    "Günümüze kadar dünya çapında 1300'den fazla bilim insanı İngilizce, Rusça, Farsça, Türkçe ve Çince dahil olmak üzere çeşitli dillerde ansiklopedide makale yayımlamıştır.",
+    "Ansiklopedinin kapsamı modern İran'ın ötesine geçer ve tüm İran kültürel alanını ve çok daha fazlasını kapsar.",
+    "İran dünyasının diğer kültürlerle (Çin, Türk, Rus, Arap Avrupa ülkeleri vb.) ilişkileri de ele alınmaktadır.",
+    "Antropoloji, arkeoloji, coğrafya, sanat tarihi, etnografya, sosyoloji, ekonomi, din tarihi, felsefe, tasavvuf, bilim ve tıp tarihi, İslam tarihi, botanik, zooloji, folklor, tarım ve sanayinin gelişimi, siyaset bilimi, uluslararası ilişkiler ve diplomatik tarih gibi konuları içermektedir.",
+    "Toplam 45 cilde kadar yayınlanması planlanmaktadır.",
+    "O dönemde Columbia Üniversitesi Orta Doğu ve Asya Dilleri ve Kültürleri Bölümü başkanı olan Yarshater, 1973 yılında öğrencilerine İran kültürü ve tarihiyle ilgili konularda araştırma yapmaları için güvenilir ve kapsamlı bir kaynak önerememesinden duyduğu hayal kırıklığı üzerine Encyclopædia Iranica'yı tasarlamıştır.",
+    "Yarshater, İslam Ansiklopedisi'nin iyi bir kaynak olduğunu ve İslam dönemi İran'ını belirli bir ölçüde kapsadığını ancak tam olarak veya yeterince kapsamadığını ve İran tarihinin çoğunun İslam öncesine dayandığını belirtmiştir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Encyclop%C3%A6dia_Iranica?oldid=37384287",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:39:07Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Encyclopædia Iranica](https://tr.wikipedia.org/wiki/Encyclop%C3%A6dia_Iranica?oldid=37384287) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Encyclopædia Iranica",
+    "oldid": 37384287,
+    "revision_timestamp": "2026-06-24T19:15:57Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Encyclop%C3%A6dia_Iranica?oldid=37384287",
+    "redirected_from": "Encyclopædia Iranica",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Encyclopædia Iranica",
+        "oldid": 37384287,
+        "permalink": "https://tr.wikipedia.org/wiki/Encyclop%C3%A6dia_Iranica?oldid=37384287"
+      }
+    ],
+    "record_id": "encyclopdia-iranica"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "doktora",
+  "type": "E5_Event",
+  "title": "Doktora",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "bilim",
+  "core_sentence": "Doktora, bir lisans ve yüksek lisans programını bitirdikten sonra o bilim dalında sınav ve bilimsel bir eserle erişilen bir derece veya basamaktır.",
+  "detail_sentences": [
+    "Doktora, bir lisans ve yüksek lisans programını bitirdikten sonra o bilim dalında sınav ve bilimsel bir eserle erişilen bir derece veya basamaktır.",
+    "Bu dereceyle \"bilim doktoru\" veya uluslararası kısaltmayla \"PhD\" ünvanı alınır.",
+    "Üniversiteyi bitirdikten sonra akademik kariyer yapmak isteyenler yüksek lisansını da tamamladıktan sonra doktora programına başvururlar.",
+    "Ancak sadece lisans programını tamamlayanlar da başvuru yapabilirler.",
+    "Buna, bütünleşik doktora programı denir.",
+    "Doktora, en yüksek seviyeli akademik derecedir.",
+    "Doçentlik ve profesörlük sadece akademik ünvanlardır.",
+    "Doktora uluslararası itibar taşıyan bir bilimsel ünvan olmasına rağmen, doçentlik ve profesörlük bazı durumlarda başka üniversiteler ve/veya ülkelerce tanınmayabilir, ancak bunlar da genelde tanınırlar.",
+    "Doktoranın amacı, öğrenciye bağımsız bir şekilde araştırma yapabilme, bilimsel konuları derin bir şekilde inceleyip yorum yapabilme ve yeni sonuçlar elde edebilmek için yöntemler belirleyebilme yeteneği kazandırmasıdır.",
+    "Bu programı tamamlayarak \"doktor\" ünvanı alınır.",
+    "Fahri Doktora, akademik olarak doktora çalışması yapmasa da, bir konuda yaptığı çalışmalarla yeterliliğini kanıtlamış şahıslara verilen ve amacı yapılan çalışmaları takdir etmek olan bir ünvandır.",
+    "Zaman zaman devletler, başka devletlerin yetkililerini onore etmek amacıyla da bu ünvanı verirler."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Doktora?oldid=37372776",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:31:52Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Doktora](https://tr.wikipedia.org/wiki/Doktora?oldid=37372776) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Doktora",
+    "oldid": 37372776,
+    "revision_timestamp": "2026-06-22T20:34:00Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Doktora?oldid=37372776",
+    "redirected_from": "Doktora",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Doktora",
+        "oldid": 37372776,
+        "permalink": "https://tr.wikipedia.org/wiki/Doktora?oldid=37372776"
+      }
+    ],
+    "record_id": "doktora"
+  }
+}

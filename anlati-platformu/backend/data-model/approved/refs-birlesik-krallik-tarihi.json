@@ -1,0 +1,37 @@
+{
+  "record_id": "birlesik-krallik-tarihi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "karpat-rutenya-daki-yahudilerin-tarihi",
+      "title": "Karpat Rutenya'daki Yahudilerin tarihi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "lebensreform",
+      "title": "Lebensreform",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "monroe-doktrini",
+      "title": "Monroe Doktrini",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "sonderweg",
+      "title": "Sonderweg",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "uluslararasi-sosyal-tarih-enstitusu",
+      "title": "Uluslararası Sosyal Tarih Enstitüsü",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

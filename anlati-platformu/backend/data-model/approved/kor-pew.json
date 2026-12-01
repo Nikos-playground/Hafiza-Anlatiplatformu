@@ -1,0 +1,56 @@
+{
+  "id": "kor-pew",
+  "type": "E5_Event",
+  "title": "Kör Pew",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "İngiltere",
+  "discipline": "edebiyat",
+  "core_sentence": "Kör Pew (İngilizce Blind Pew-Piyu okunur) Robert Louis Stevenson'ın Korsan romanı Define Adası'ndaki karakterlerden biridir.",
+  "detail_sentences": [
+    "Kör Pew (İngilizce Blind Pew-Piyu okunur) Robert Louis Stevenson'ın Korsan romanı Define Adası'ndaki karakterlerden biridir.",
+    "Korsan Kaptan Flint'in mürettebatından olan Pew, bir çatışmada gözlerini kaybetmiştir (Marinelbaşı Long John Silver da aynı çatışmada bir bacağını kaybetmiştir).",
+    "Flint'in ölümünden sonra Pew, aralarında Kara Köpek'in de olduğu Silver idaresindeki eski korsan mürettebatıyla beraber Karayipler'deki Define Adası olarak bilinen adada gömülü olan hazinenin haritasını yanında taşıyan ikinci kaptanı Billy Bones'un peşine düşmüştür.",
+    "Bones'u Batı İngiltere'de Amiral Benbow Hanı'nda bulup onu haritayı vermesi konusunda uyarmak için önce Kara Köpek, sonra Pew ziyaret etmişlerdir.",
+    "Zaten kalbi zayıf olan Bones kalp krizi geçirip ölünce korsanlar gece terkedilmiş hanı basıp Bones'un eski denizci sandığında haritayı ararlar.",
+    "Ama sandığın hancı kadın ve oğlu Jim Hawkins tarafından gündüz açılıp haritanın alındığını anladıklarında, onların çevrede saklandıklarını anlayıp etrafı araştırmaya başlarlar.",
+    "Ama araştırmaları o sırada çıkagelen bölge şerifi Dance ve atlı adamları tarafından kesilr.",
+    "Diğer korsanlar panikle kaçarken atların gürültüsünden başı dönen Pew, kaçan arkadaşlarından boş yere yardım ister.",
+    "Ama yanlışlıkla şerifin atına doğru koşar ve ezilerek ölür.",
+    "Kaçan korsanlar koydaki bir tekneye atlayıp kaçarlar.",
+    "Bu olanları izleyen Jim Hawkins, gizli haritayı ayrıca bölge yargıcı da olan Dr.Livesey ve yerel soylu Squire Trelawney huzurunda açar.",
+    "Trelawney hazineyi aramak için bir gemi hazırlatır.",
+    "Kaçan korsanların daha sonra Long John Silver'ın hazırladığı mürettebatta olduğu öğrenilir.",
+    "Bunlardan Kara Köpek, Silver'ın hanı Spy Glass'ta Jim Hawkins tarafından fark edilir, ama diğer korsanlar tarafından fark edilmez.",
+    "Sinema, televizyon ve tiyatroda Lon Chaney, William V.",
+    "Mong, John Laurie, Jacques Garcia, Paul Muller, David Collings, Christopher Lee, Paul Johnstone, Rob Rackstraw, Charles Augins, Jerry Nelson, John Payne, Keith Allen gibi oyuncular tarafından canlandırılmıştır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/K%C3%B6r_Pew?oldid=38064100",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:04:37Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Kör Pew](https://tr.wikipedia.org/wiki/K%C3%B6r_Pew?oldid=38064100) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Kör Pew",
+    "oldid": 38064100,
+    "revision_timestamp": "2026-09-25T19:41:04Z",
+    "permalink": "https://tr.wikipedia.org/wiki/K%C3%B6r_Pew?oldid=38064100",
+    "redirected_from": "Kör Pew",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Kör Pew",
+        "oldid": 38064100,
+        "permalink": "https://tr.wikipedia.org/wiki/K%C3%B6r_Pew?oldid=38064100"
+      }
+    ],
+    "record_id": "kor-pew"
+  }
+}

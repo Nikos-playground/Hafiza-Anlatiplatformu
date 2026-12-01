@@ -1,0 +1,50 @@
+{
+  "record_id": "ludwig-wittgenstein",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "wittgenstein-1921",
+      "title": "Wittgenstein: Tractatus",
+      "score": 0.99,
+      "reason": "Ortak kavram: dünyaya"
+    },
+    {
+      "id": "babil-mo539",
+      "title": "Babil'in düşüşü",
+      "score": 0.99,
+      "reason": "Ortak kavram: üzerinde"
+    },
+    {
+      "id": "copernicus-1543",
+      "title": "Kopernik: heliosentrik model",
+      "score": 0.99,
+      "reason": "Ortak kavram: üzerinde"
+    },
+    {
+      "id": "john-locke",
+      "title": "John Locke",
+      "score": 0.98,
+      "reason": "Ortak kavram: üzerinde"
+    },
+    {
+      "id": "friedrich-engels",
+      "title": "Friedrich Engels",
+      "score": 0.97,
+      "reason": "Ortak kavram: devam"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "bilim-genetik-1900",
+      "title": "Genetik: Mendel'in Kanunları",
+      "score": 0.93,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "nermin-erdentug",
+      "title": "Nermin Erdentuğ",
+      "score": 0.93,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

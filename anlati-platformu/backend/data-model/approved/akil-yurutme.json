@@ -1,0 +1,68 @@
+{
+  "id": "akil-yurutme",
+  "type": "E5_Event",
+  "title": "Akıl yürütme",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "mantik",
+  "core_sentence": "Mantıkta akıl yürütme, muhakeme ya da uslamlama bilinen olgular ve kurallar kullanılarak yeni bilgiye ulaşılmasıdır.",
+  "detail_sentences": [
+    "Mantıkta akıl yürütme, muhakeme ya da uslamlama bilinen olgular ve kurallar kullanılarak yeni bilgiye ulaşılmasıdır.",
+    "Akıl yürütme üç başlıkta incelenebilir: tümdengelim (dedüksiyon), tümevarım (indüksiyon) ve analoji.",
+    "Klasik mantığın temelinde tümdengelim vardır.",
+    "Tümdengelim öncül bilgilerden yeni sonuçlar çıkarmaktır.",
+    "Öncüller halihazırda bilinen ya da varsayılan olgulardır.",
+    "Örneğin, \"Arabalar dört tekerlidir\" ve \"Kara Şimşek bir arabadır\" öncüllerinden tümdengelim yoluyla \"Kara Şimşek dört tekerlidir\" sonucu elde edilebilir.",
+    "Tümevarım özelden yola çıkılarak genel hakkında bilgi elde edilmesidir.",
+    "Bilimsel yöntemin temeli olan tümevarımda, çok sayıda tikel bilgi kullanılarak tümel bir kural doğrulanır.",
+    "Örneğin, \"Serçe, güvercin, karga uçar\", \"Serçe, güvercin, karga kuştur\" tikel bilgilerinden \"Kuşlar uçar\" tümel bilgisine varılabilir.",
+    "Ancak, tümevarımsal akıl yürütme, tümdengelimde olduğu gibi kesin bir sonuca götürmez.",
+    "Tümevarım var olan gözlemlerle tutarlı olmasına karşın, henüz yapılmamış gözlemlerle çelişmesi mümkündür.",
+    "Örneğin, \"Penguen uçamaz\" ve \"Penguen kuştur\" bilgileri edinildiğinde, daha dar bir öncül kümesiyle çıkarsanmış olan \"Kuşlar uçar\" önermesi geçersiz olacaktır.",
+    "Dışaçekim, belli koşullara uyan olgular için bir açıklama üretmek için kullanılan akıl yürütme metodudur.",
+    "En iyi açıklamanın üretilmesi şeklinde de ifade edilebilir.",
+    "Dışaçekim, eldeki -çoğu zaman eksik olan- bilgi ile mümkün olanın en iyisinin yapılmaya çalışıldığı günlük karar verme süreçlerinin temelini teşkil eden bir muhakeme metodudur.",
+    "Bir dizi semptomun varlığı bilinirken bunları en iyi şekilde açıklayan teşhisi bulmaya yönelik tıbbi tanı çabası dışaçekimin en yaygın örneklerinden biri olarak verilebilir.",
+    "Bir hâkimin, mahkemeye sunulan delilleri, savcının mı yoksa savunmanın mı argümanlarının daha iyi açıkladığını tespiti çabası dışaçekim örneğidir.",
+    "Peirce'ye göre her bilimsel araştırma şaşırtıcı gelen bir olgunun gözemlenmesi ile başlar.",
+    "Bilimsel araştırmanın ilk adımı olan olan dışaçekim, gözlemlenen olgunun nasıl olup da ortaya çıktığını açıklamaya yönelik hipotez veya hipotezlerin geliştirilmesi sürecidir.",
+    "Bu durumda Peirce, dışaçekimin salt bir akıl yürütme çeşidi olmayıp aynı zamanda bilimsel buluş metodu olduğunu da ifade eder.",
+    "Analoji iki şey arasındaki benzerliğe dayanarak birisi hakkında verilen bir hükmü diğeri hakkında da vermek şeklindeki akıl yürütme yoludur.",
+    "Örneğin, \"Dünya gezegeninin atmosferi vardır ve üzerinde canlılar yaşar\", \"Mars gezegeninde atmosfer vardır\" öncüllerinden hareketle \"O zaman Mars gezegeninde canlılar bulunması gerekir\" sonucunun elde edilmesi bir analoji örneğidir.",
+    "Dünya ile Mars arasındaki bir benzerlikten hareketle Dünya için geçerli olan bir durumun Mars için de geçerli olması gerektiği kabul edilerek Marsta canlılar olması gerektiği hükmüne varılmıştır.",
+    "Ancak burada, \"Mars'ta canlılar olmalıdır\" sonucuna ulaşmak için yapılan benzetme, Dünya ile Mars arasındaki benzerliğin sınırlarının göz ardı edilmesinden kaynaklanan bir yanlış analojidir.",
+    "Bu analoji, her iki gezegenin atmosfer yapısının ve diğer koşullarının tamamen aynı olduğunu varsayar, ancak aslında bu benzerlik, iki gezegenin biyolojik yaşam barındırma kapasitesine dair geçerli bir çıkarım yapmaya yeterli değildir.",
+    "Analojinin hem indüktif hem dedüktif metodun kullanıldığı bir akıl yürütme yoludur.",
+    "Analoji varsayımsal (hypothetique) bir dedüksiyon olup dayandığı zımni hükümler ispat edilmiş değil varsayılmıştır.",
+    "Bu sebeple analoji ile verilen hüküm bir zorunluluk değil ancak bir ihtimal bildirir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında. Artık cümleler denetimde kaldırıldı.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Ak%C4%B1l_y%C3%BCr%C3%BCtme?oldid=38444212",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:22:14Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Akıl yürütme](https://tr.wikipedia.org/wiki/Ak%C4%B1l_y%C3%BCr%C3%BCtme?oldid=38444212) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Akıl yürütme",
+    "oldid": 38444212,
+    "revision_timestamp": "2026-11-03T12:57:06Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Ak%C4%B1l_y%C3%BCr%C3%BCtme?oldid=38444212",
+    "redirected_from": "Akıl yürütme",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Akıl yürütme",
+        "oldid": 38444212,
+        "permalink": "https://tr.wikipedia.org/wiki/Ak%C4%B1l_y%C3%BCr%C3%BCtme?oldid=38444212"
+      }
+    ],
+    "record_id": "akil-yurutme"
+  }
+}

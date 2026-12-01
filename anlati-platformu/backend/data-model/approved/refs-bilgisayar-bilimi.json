@@ -1,0 +1,50 @@
+{
+  "record_id": "bilgisayar-bilimi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "japonya",
+      "title": "Japonya",
+      "score": 0.99,
+      "reason": "Ortak kavram: şekilde"
+    },
+    {
+      "id": "malzeme-bilimi",
+      "title": "Malzeme bilimi",
+      "score": 0.99,
+      "reason": "Ortak kavram: bilimi"
+    },
+    {
+      "id": "oyun-teorisi",
+      "title": "Oyun teorisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: bilimi"
+    },
+    {
+      "id": "programlama-dili-teorisi",
+      "title": "Programlama dili teorisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: bilimi"
+    },
+    {
+      "id": "londra-ekonomi-okulu",
+      "title": "Londra Ekonomi Okulu",
+      "score": 0.99,
+      "reason": "Ortak kavram: bilimi"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "saf-kume",
+      "title": "Saf küme",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "onatas-filozof",
+      "title": "Onatas (filozof)",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "record_id": "katalonya-ya-selam",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "turkiye-siyasi-tarihi",
+      "title": "Türkiye siyasi tarihi",
+      "score": 0.99,
+      "reason": "Ortak kavram: savaşı"
+    },
+    {
+      "id": "george-orwell",
+      "title": "George Orwell",
+      "score": 0.99,
+      "reason": "Ortak kavram: karşı"
+    },
+    {
+      "id": "mustafa-kemal-ataturk-3",
+      "title": "Mustafa Kemal Atatürk",
+      "score": 0.99,
+      "reason": "Ortak kavram: ilgili"
+    },
+    {
+      "id": "1515-1577-osmanli-ispanya-savasi",
+      "title": "1515-1577 Osmanlı-İspanya Savaşı",
+      "score": 0.99,
+      "reason": "Ortak kavram: savaşı"
+    },
+    {
+      "id": "vladimir-lenin",
+      "title": "Vladimir Lenin",
+      "score": 0.99,
+      "reason": "Ortak kavram: sosyalist"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "bilim-ve-utopya",
+      "title": "Bilim ve Ütopya",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "thomas-jefferson",
+      "title": "Thomas Jefferson",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

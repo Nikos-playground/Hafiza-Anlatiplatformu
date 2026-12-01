@@ -1,0 +1,52 @@
+{
+  "id": "id2020",
+  "type": "E5_Event",
+  "title": "ID2020",
+  "time_span": {
+    "begin": "2016",
+    "end": "2019"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "bilim",
+  "core_sentence": "ID2020, dünya çapında milyarlarca belgesiz insan ve mülteciler gibi yetersiz hizmet alan gruplar için dijital kimliği savunan bir sivil toplum örgütüdür.",
+  "detail_sentences": [
+    "ID2020, dünya çapında milyarlarca belgesiz insan ve mülteciler gibi yetersiz hizmet alan gruplar için dijital kimliği savunan bir sivil toplum örgütüdür.",
+    "Dakota Gruener, ID2020'nin genel müdürüdür.",
+    "STK, komplo teorisyenleri tarafından COVID-19 salgınıyla ilgili yanlış bilgiler nedeniyle yayınlanmadan önce nispeten bilinmiyordu.",
+    "Mayıs 2016'da, New York'taki Birleşmiş Milletler Genel Merkezinde, açılış ID2020 zirvesi 400'den fazla kişiyi herkese nasıl dijital kimlik sağlanacağını tartışmak için bir araya getirdi.",
+    "Blockchain ve diğer kriptografik teknoloji uzmanları, teknoloji ve diğer özel sektör uzmanlığının hedefe nasıl ulaşabileceğini belirlemek için teknik standart kuruluşlarının temsilcileriyle bir araya geldi.",
+    "2019'da ID2020, Bangladeş hükûmeti ve Küresel Aşı ve Aşılama İttifakı (GAVI) ile işbirliği içinde yeni bir dijital kimlik programı başlattı.",
+    "ID2020, dünyanın en savunmasız nüfusları da dahil olmak üzere tüm insanlara yasal kimlik sağlayan Birleşmiş Milletler 2030 Sürdürülebilir Kalkınma Hedefine hizmet eden bir kamu-özel konsorsiyumudur.",
+    "ID2020, şunları içeren 10 maddelik bir misyon bildirisi yayınladı: \"Bireylerin, kişisel verilerin nasıl toplandığı, kullanıldığı ve paylaşıldığı dahil olmak üzere kendi dijital kimlikleri üzerinde kontrol sahibi olması gerektiğine inanıyoruz.\" Katılımcılar.",
+    "Accenture Microsoft, Avanade Inc PricewaterhouseCoopers Cisco Systems Inc COVID-19 komplo teorisi.",
+    "Komplo teorisyenleri, yanlış bir şekilde ID2020 ve Bill Gates'in zorunlu COVID-19 aşısı ve mikroçiplerin hastaların vücutlarına yerleştirilmesi için planlar yaptığını iddia etmektedir.",
+    "Bu komplo teorilerinin bir sonucu olarak, ID2020'deki personel ölüm tehditleri almaktadır.",
+    "Dünya Sağlık Örgütü: Koronavirüs hastalığı (COVID-19) halk için tavsiyeler: Efsane avcıları Politifact şirketinde Coronavirus"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/ID2020?oldid=38671655",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:01:47Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - ID2020](https://tr.wikipedia.org/wiki/ID2020?oldid=38671655) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "ID2020",
+    "oldid": 38671655,
+    "revision_timestamp": "2026-11-23T05:49:01Z",
+    "permalink": "https://tr.wikipedia.org/wiki/ID2020?oldid=38671655",
+    "redirected_from": "ID2020",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "ID2020",
+        "oldid": 38671655,
+        "permalink": "https://tr.wikipedia.org/wiki/ID2020?oldid=38671655"
+      }
+    ],
+    "record_id": "id2020"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "id": "zenon-paradokslari",
+  "type": "E5_Event",
+  "title": "Zenon paradoksları",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "mantik",
+  "core_sentence": "Zeno'nun paradoksları, Parmenides'in felsefi doktrinini, çoğulluk ve değişimin, algılarımızın tersine, var olmadığını ve özellikle de hareketin sadece bir yanılsamadan ibaret olduğu desteklemek amacıyla Elealı Zenon tarafından ortaya atılmış paradokslar.",
+  "detail_sentences": [
+    "Zeno'nun paradoksları, Parmenides'in felsefi doktrinini, çoğulluk ve değişimin, algılarımızın tersine, var olmadığını ve özellikle de hareketin sadece bir yanılsamadan ibaret olduğu desteklemek amacıyla Elealı Zenon tarafından ortaya atılmış paradokslar.",
+    "Zeno'nun bugüne ulaşmış sekiz paradoksundan bir kısmı birbirlerinin dengidir ve çoğu, antik zamanlarda bile, kolayca çürütülebilir kabul edilmişlerdir.",
+    "Bunların en ünlüleri Akhilleus ve kaplumbağa, dikotomi ve ok paradokslarıdır.",
+    "Yunan kahramanı Akhilleus'un, bir kaplumbağa ile yarış yaptığını hayal edelim.",
+    "Çok iyi bir koşucu olduğu için Akhilleus, kaplumbağanın belirli bir mesafe, örneğin yüz metre, ileriden başlamasına izin verir.",
+    "Eğer her ikisinin de sabit hızlarda koştuğunu düşünürsek (biri sabit yüksek bir hızda, diğer sabit düşük bir hızda), belirli bir süre sonra Akhilleus yüz metre koştuğunda, kaplumbağanın başladığı yere gelmiş olacaktır; bu süre boyunca kaplumbağa da küçük de olsa belirli bir mesafe koşmuştur, örneğin 1 metre.",
+    "Akhilleus bir süre sonra bu mesafeyi de tamamladığında, o süre zarfında kaplumbağa yine küçük de olsa bir mesafe ilerlemiş olacaktır ve bu böyle devam edecektir.",
+    "Böylece, Akhilleus ne zaman kaplumbağanın varmış olduğu bir noktaya varsa, daha hâlâ gitmesi gereken bir mesafe kalmış olacaktır.",
+    "Bu nedenle Zenon, Akhilleus'un kaplumbağayı hiçbir zaman geçemeyeceğini söylemiştir.",
+    "Amacı mantıksal düşünme bakımından hareketin imkansızlığını göstermektir.",
+    "A kişisinin a noktasından d noktasına gitmesi gerektiğini hayal edelim.",
+    "Fakat d'ye gitmeden, önce d'ye olan mesafenin yarısını gitmek zorundadır.",
+    "Fakat d'ye olan mesafenin yarısını gitmeden önce bu mesafenin çeyreğini gitmesi gerektir.",
+    "Daha sonra çeyreği gidebilmek için sekizde birini gitmesi gerekmektedir; bu böyle devam eder.",
+    "A-\\frac{d}{8}-\\frac{d}{4}---\\frac{d}{2}-------d Sonuç olarak A kişisinin sonsuz sayıda mesafe gitmesi gerekir.",
+    "Bu seride bir sorun daha vardır; her ilk mesafe aralığı ikiye bölünebileceği için gidilmesi gereken belirli bir ilk mesafe yoktur.",
+    "Böylece bu yolculuğun bir başlangıç noktası yoktur, yani yolculuğa başlayamaz.",
+    "Bu paradoks sonuç olarak belirli bir mesafenin yolculuğunun tamamlanamayacağını veya başlanamayacağını, böylece de her hareketin sadece bir illüzyondan ibaret olacağını ifade eder.",
+    "Yaydan çıkmış ve ilerleyen bir ok, zaman içindeki her anda belirli bir konumdadır.",
+    "Eğer an belirli, tek bir nokta ise o anda okun hareket etmeye zamanı yoktur ve durağandır.",
+    "Bu nedenle gelecek anların hepsinde de durağan yani hareket etmeyen şekilde olması gerektir.",
+    "Böylece ok her zaman durağandır ve hareket etmez; hareket imkânsızdır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Zenon_paradokslar%C4%B1?oldid=38555941",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:02:16Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Zenon paradoksları](https://tr.wikipedia.org/wiki/Zenon_paradokslar%C4%B1?oldid=38555941) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Zenon paradoksları",
+    "oldid": 38555941,
+    "revision_timestamp": "2026-11-11T03:34:41Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Zenon_paradokslar%C4%B1?oldid=38555941",
+    "redirected_from": "Zenon paradoksları",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Zenon paradoksları",
+        "oldid": 38555941,
+        "permalink": "https://tr.wikipedia.org/wiki/Zenon_paradokslar%C4%B1?oldid=38555941"
+      }
+    ],
+    "record_id": "zenon-paradokslari"
+  }
+}

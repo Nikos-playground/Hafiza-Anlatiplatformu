@@ -1,0 +1,19 @@
+{
+  "record_id": "turkcede-italyan-edebiyati",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "istanbul-universitesi-edebiyat-fakultesi",
+      "title": "İstanbul Üniversitesi Edebiyat Fakültesi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "turkiye-de-tek-partili-donem",
+      "title": "Türkiye'de tek partili dönem",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

@@ -1,0 +1,68 @@
+{
+  "id": "antik-yunanistan-da-tip",
+  "type": "E5_Event",
+  "title": "Antik Yunanistan'da tıp",
+  "time_span": {
+    "begin": "MÖ 700",
+    "end": "MÖ 700"
+  },
+  "actors": [],
+  "place": "Yunanistan",
+  "discipline": "bilim",
+  "core_sentence": "Antik Yunanistan'da tıp büyük ölçüde Eski Mısır tıbbından etkilenmiştir.",
+  "detail_sentences": [
+    "Antik Yunanistan'da tıp büyük ölçüde Eski Mısır tıbbından etkilenmiştir.",
+    "Bu dönemde Mısırlıların tıp alanındaki ve şifalı otlarla ilgili olarak bildikleri şeylerin ünü Odysseia'da görülebilir.",
+    "Tarihte ilk tıp okulu Antik Yunan dünyasında MÖ 700 yılında Knidos'da açıldı.",
+    "İlk anatomi araştırmacısı olan Alcmaeon bu okulda çalıştı ve araştırmalarını burada sürdürdü.",
+    "Daha sonra Hipokrat, Kos'ta kendi tıp okulunu kurdu.",
+    "Mısır tıbbına karşı duydukları büyük ilginin bilinmesine rağmen, Antik Yunan tıbbını dış etkilerden ayırarak inceleme girişimleri döneme ait bilgi ve kaynak yetersizliği nedeniyle oldukça kısıtlı kalmıştır.",
+    "Antik Yunanların Mısır tıbbından pek çok şeyi kendi kültürlerine aktardığı kesin olmasına karşın, bu İskenderiye'de bir Yunan tıp okulunun açılması ile en üst düzeyine ulaşmıştır.",
+    "Hipokrat'ın bırakmış olduğu yazılı eserler kurduğu okulun da tıbbi bilgi birikiminin çekirdeğini oluşturur.",
+    "Tüm bu külliyatın Hipokrat'ın kendi tarafından yazıldığına inanan araştırmacılar olsa da, bugün pek çok kesim bunların Hipokrat'ın kendi dönemi ve öncesinde yazılmış olan parçaları bir araya getirdiğine inanmaktadır.",
+    "Bunların içinden hangisinin Hipokrat'ın kendisi tarafından yazılmış olduğunu ayırmak olanaksız olduğundan bugün tüm içerik Hipokrat'a atfedilmektedir.",
+    "Hipokrat Yemini'nin varlığı Hipokrat tıbbının, birbirlerine etik olarak sıkı hâlde bağlı bir grup profesyonel hekim tarafından yapıldığını göstermektedir.",
+    "İsteyen öğrenciler bir miktar para ödeyerek Hipokrat'ın okuluna girer ve öğretmenleriyle sıkı bir iş-aile ilişkisi kurarak çalışırdı.",
+    "Eğitim süreci genelde sözlü öğretimlerle geçerdi.",
+    "Hipokrat'ın etmiş olduğu yeminayrıca o dönemde bir hekimin neler yapması ya da yapmaması konusunda pek çok şeyi kısıtlardı.",
+    "Dönemin pek çok hekimi gibi Hipokrat ve çevresindekiler de dört mizaç kuramının varlığına inanıyordu.",
+    "Bu kuramın kökeni Empedokles'in evrendeki her bir varlığın ateş, su, toprak ve hava olmak üzere dört ögeden oluştuğu ve bunların ıslaklık, kuruluk, ısı ve nemi temsil ettiği inancına dayanmaktadır.",
+    "Bu dörtlü aynı zamanda kuru güzü, soğuk kışı, sıcak yazı ve yağışlı ilkbaharı simgeliyordu.",
+    "Siyah güze, yeşil kışa, sarı yaza, kırmızı ilkbahara denk düşüyordu.",
+    "Bazı kaynaklarda bu renkler kan alma, kusma gibi tıbbi terimleri karşılıyordu.",
+    "Mizaçlar ve renkler arasındaki ilişkiye yönelik inançlar farklılık gösterse de, Hipokrat bir kişinin sağlığının ancak bu dört mizacın dengede olduğu zaman mükemmel olabileceğini düşünüyordu.",
+    "Antik Yunan filozofu Aristo, Klasik Çağ'da en etkili olan araştırmacılardan biriydi.",
+    "Önceleri yaptığı doğal felsefe kuramsal olgulardan oluşuyor olsa da sonraki dönemlerde biyoloji ve tıp alanında yaptığı çalışma ve araştırmalar deneycilik, bijolojik neden-sonuç ilişkileri ve yaşamın çeşitliliği konusunda büyük mantıklılık ve kanıtlanabilirlik taşımaktaydı.",
+    "Aristo, özellikle bitki ve hayvanların davranışsal özellikleri ile alışkanlıkları üzerine sayısız gözlem yaptı.",
+    "Çevresindeki canlı varlıkları kategorilemek için büyük zaman harcadı.",
+    "Yaşamı boyunca 540 canlı türünü sınıflandırdı ve yaklaşık 50 canlıyı tüm birimleriyle keserek inceledi.",
+    "Yunan toplumlarıyla içinde bulundukları büyük kültürel etkileşim ve Yunanların yaşadığı pek çok yeri ele geçirmeleri nedeniyle Romalılar Yunan tıbbından pek çok şeyi alarak kullanmaya başladılar ve bunların pek çoğunu da geliştirdiler.",
+    "Tüm bu etkileşim sonucu Yunan tıbbının kuram ve kuralları önce Roma İmparatorluğu toprakları içinde daha sonra tüm Batı dünyasında yayılmaya başladı.",
+    "Kavimler Göçü sonucunda hızla kan kaybetmeye başlayan Roma İmparatorluğu'nun sonunda yıkılması ile Katolik Kilisesi tarafından resmen desteklenen Galen'in tıp alanındaki, Yunan tıbbı üzerine kurulmuş çalışmaları, Rönesans'a kadar kabul gören tek öğreti oldu."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Antik_Yunanistan%27da_t%C4%B1p?oldid=37814986",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:49:28Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Antik Yunanistan'da tıp](https://tr.wikipedia.org/wiki/Antik_Yunanistan%27da_t%C4%B1p?oldid=37814986) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Antik Yunanistan'da tıp",
+    "oldid": 37814986,
+    "revision_timestamp": "2026-08-22T11:38:42Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Antik_Yunanistan%27da_t%C4%B1p?oldid=37814986",
+    "redirected_from": "Antik Yunanistan'da tıp",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Antik Yunanistan'da tıp",
+        "oldid": 37814986,
+        "permalink": "https://tr.wikipedia.org/wiki/Antik_Yunanistan%27da_t%C4%B1p?oldid=37814986"
+      }
+    ],
+    "record_id": "antik-yunanistan-da-tip"
+  }
+}

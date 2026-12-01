@@ -1,0 +1,50 @@
+{
+  "record_id": "1968-kusagi-protestolari-2",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "1968-kusagi-protestolari",
+      "title": "1968 kuşağı protestoları",
+      "score": 0.99,
+      "reason": "Ortak kavram: mart"
+    },
+    {
+      "id": "berlin-duvari-nin-yikilisi",
+      "title": "Berlin Duvarı'nın Yıkılışı",
+      "score": 0.99,
+      "reason": "Ortak kavram: çekoslovakya"
+    },
+    {
+      "id": "buhara",
+      "title": "Buhara",
+      "score": 0.87,
+      "reason": "Ortak kavram: han"
+    },
+    {
+      "id": "altinci-filo-protestolari",
+      "title": "Altıncı Filo protestoları",
+      "score": 0.82,
+      "reason": "Ortak kavram: protestoları"
+    },
+    {
+      "id": "arap-2010",
+      "title": "Arap Baharı",
+      "score": 0.7,
+      "reason": "Ortak kavram: olayları"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "ii-mehmed",
+      "title": "II. Mehmed",
+      "score": 0.64,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "nazi-almanyasi",
+      "title": "Nazi Almanyası",
+      "score": 0.62,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "turk-edebiyati-dergi",
+  "type": "E5_Event",
+  "title": "Türk Edebiyatı (dergi)",
+  "time_span": {
+    "begin": "1972",
+    "end": "2021"
+  },
+  "actors": [],
+  "place": "Türkiye",
+  "discipline": "edebiyat",
+  "core_sentence": "Türk Edebiyatı, merkezi Sultanahmet'te bulunan ve Türk Edebiyatı Vakfı tarafından hazırlanan bir edebiyat dergisidir.",
+  "detail_sentences": [
+    "Türk Edebiyatı, merkezi Sultanahmet'te bulunan ve Türk Edebiyatı Vakfı tarafından hazırlanan bir edebiyat dergisidir.",
+    "Yayın hayatına 15 Ocak 1972'de başlayan Türk Edebiyatı dergisi Türkiye'de yayın hayatına aralıksız devam eden en eski üçüncü edebiyat dergisidir.",
+    "Ahmet Kabaklı, derginin ilk sayısında yer alan “Çıkarken” başlıklı yazısında derginin amacının “fikir ve sanat hayatımızdaki hercümercin içinde telaşsız ve tarafsız olarak sağduyu ve sakin düşünceyi işaret eden bir gösterge olmak” olduğunu belirtmiştir.",
+    "Ayrıca Kabaklı, aynı yazısında yaşayan Türkçeyi esas aldıklarını da ifade etmiştir.",
+    "Derginin o dönemki yazar kadrosunda Mehmet Kaplan, Cemil Meriç, Erol Güngör, A.",
+    "Süheyl Ünver gibi önemli isimler bulunmaktadır.",
+    "Günümüzdeki birçok yazarın ilk eserleri derginin “Sanat Fidanlığı” köşesinde yayınlanmıştır.",
+    "Erol Güngör, Senail Özkan ve İnci Enginün gibi isimlerin yaptıkları çeviriler de dergide yer almıştır.",
+    "Ahmet Kabaklı'nın ardından derginin genel yönetmenliğini İsa Kocakaplan devralmıştır.",
+    "2005-2015 yılları arasında Beşir Ayvazoğlu derginin genel yayın yönetmenliğini yürütmüştür.",
+    "2015-2021 yıllarında ise bu görevi Bahtiyar Aslan üstlenmiştir.",
+    "2021 yılından itibaren derginin genel yayın yönetmenliğini İmdat Avşar yürütmektedir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/T%C3%BCrk_Edebiyat%C4%B1_%28dergi%29?oldid=37415693",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:16:29Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Türk Edebiyatı (dergi)](https://tr.wikipedia.org/wiki/T%C3%BCrk_Edebiyat%C4%B1_%28dergi%29?oldid=37415693) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Türk Edebiyatı (dergi)",
+    "oldid": 37415693,
+    "revision_timestamp": "2026-07-01T08:54:29Z",
+    "permalink": "https://tr.wikipedia.org/wiki/T%C3%BCrk_Edebiyat%C4%B1_%28dergi%29?oldid=37415693",
+    "redirected_from": "Türk Edebiyatı (dergi)",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Türk Edebiyatı (dergi)",
+        "oldid": 37415693,
+        "permalink": "https://tr.wikipedia.org/wiki/T%C3%BCrk_Edebiyat%C4%B1_%28dergi%29?oldid=37415693"
+      }
+    ],
+    "record_id": "turk-edebiyati-dergi"
+  }
+}

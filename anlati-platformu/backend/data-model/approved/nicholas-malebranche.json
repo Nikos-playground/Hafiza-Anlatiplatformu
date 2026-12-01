@@ -1,0 +1,52 @@
+{
+  "id": "nicholas-malebranche",
+  "type": "E5_Event",
+  "title": "Nicholas Malebranche",
+  "time_span": {
+    "begin": "1638",
+    "end": "1715"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "felsefe",
+  "core_sentence": "Nicholas Malebranche (6 Ağustos 1638 - 13 Ekim 1715) , Oratorium tarikatı üyesi, papaz, Fransız filozof ve Teolog.",
+  "detail_sentences": [
+    "Nicholas Malebranche (6 Ağustos 1638 - 13 Ekim 1715) , Oratorium tarikatı üyesi, papaz, Fransız filozof ve Teolog.",
+    "Malebranche, gerçek Hristiyan felsefesi olarak gördüğü Descartes felsefesine bağlanmış ve Arnold Geulincx gibi zihin-beden ilişkisi üzerinde durmuştur.",
+    "O, iki farklı özle tanımlandığı için, aralarında ortak hiçbir nokta bulunmayan ve bu nedenle birbirine bağlanamayan iki töz, yani zihin beden ilişkisi konusunda, Tanrı'nın ruha, bedensel süreçleri birer vesile ya da ara neden olarak kullanmak suretiyle ideler koyduğunu, zihinle beden arasındaki gözle görülür bağın Tanrı'nın müdahalesiyle kurulduğunu savunan Occasyonalizm görüşünün doruk noktasıdır.",
+    "Gerçek bir neden olmanın yaratıcı bir nedensel güç olmak olduğunu söyleyen Malebranche'a göre, hiçbir insan yaratıcı olamaz.",
+    "Dahası, Tanrı yaratma gücünü insana aktarmış da değildir.",
+    "Öyleyse tek ve gerçek bir neden vardır ve o da Tanrı'dır.",
+    "Onun Hume'un görüşüne çok benzeyen nedensellik görüşünün mantıksal sonucu, \"bizim her şeyi Tanrı'da gördüğümüz sonucudur, zira dış dünyadaki nesneler bizde, bir ide ya da düşünce meydana getiremeyeceği için, tüm idelerimiz Tanrı'dan çıkar.",
+    "Bir şeyi bildiğimiz zaman, Tanrı'nın zihnindeki ideleri bildiğimizi söyleyen Malebranche'a göre, bizi aydınlatmak suretiyle, bir şeyi bilme olanağı veren Tanrı'dır.",
+    "Alnının teriyle bilgi edinmeyenler asla bu bilginin zevkine asla varamazlar.",
+    "Böylece gerçek Sokratik yöntemi salık veriyor.",
+    "Malebranche 'ın felsefesi, Augustinus ile Descartes felsefelerini kaynaştırmaktan oluşmuş bir sistemdir.",
+    "Bu iki felsefe de Tanrı'yı bilmek ile 'insanın kendini bilmesi' ni, bu iki bilgi çeşidini sıkı sıkıya birbirine bağlar."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Nicholas_Malebranche?oldid=38116950",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:00:12Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Nicholas Malebranche](https://tr.wikipedia.org/wiki/Nicholas_Malebranche?oldid=38116950) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Nicholas Malebranche",
+    "oldid": 38116950,
+    "revision_timestamp": "2026-10-03T11:41:15Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Nicholas_Malebranche?oldid=38116950",
+    "redirected_from": "Nicholas Malebranche",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Nicholas Malebranche",
+        "oldid": 38116950,
+        "permalink": "https://tr.wikipedia.org/wiki/Nicholas_Malebranche?oldid=38116950"
+      }
+    ],
+    "record_id": "nicholas-malebranche"
+  }
+}

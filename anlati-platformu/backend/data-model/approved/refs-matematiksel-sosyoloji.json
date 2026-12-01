@@ -1,0 +1,50 @@
+{
+  "record_id": "matematiksel-sosyoloji",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "oyun-teorisi",
+      "title": "Oyun teorisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: davranış"
+    },
+    {
+      "id": "dorothy-e-smith",
+      "title": "Dorothy E. Smith",
+      "score": 0.99,
+      "reason": "Ortak kavram: olmak"
+    },
+    {
+      "id": "sosyal-hareket-teorisi",
+      "title": "Sosyal hareket teorisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: genellikle"
+    },
+    {
+      "id": "ekonomi-bilim-dali",
+      "title": "Ekonomi (bilim dalı)",
+      "score": 0.99,
+      "reason": "Ortak kavram: davranış"
+    },
+    {
+      "id": "sosyal-bilimler",
+      "title": "Sosyal bilimler",
+      "score": 0.99,
+      "reason": "Ortak kavram: genellikle"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "insan-biyolojisi",
+      "title": "İnsan biyolojisi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "cemal-sureya-siir-odulu",
+      "title": "Cemal Süreya Şiir Ödülü",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

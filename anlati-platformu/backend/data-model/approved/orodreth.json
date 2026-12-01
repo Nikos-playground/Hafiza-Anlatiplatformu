@@ -1,0 +1,53 @@
+{
+  "id": "orodreth",
+  "type": "E5_Event",
+  "title": "Orodreth",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "edebiyat",
+  "core_sentence": "Orodreth, Tolkien Evreni'ne ait kurgusal bir karakter.",
+  "detail_sentences": [
+    "Orodreth, Tolkien Evreni'ne ait kurgusal bir karakter.",
+    "Babası Noldo Finarfin ve annesi Teleri'den olan Eärwen'dir.",
+    "Fingolfin ve Feanor ile birlikte Orta Dünya'ya dönen Noldor'dandır.",
+    "Kardeşleri: Finrod Felagund, Angrod, Aegnor ve Galadriel'dir.",
+    "Çocuğu Finduilas'tır Finrod tarafından Sirion Vadisi üzerinde yapılan ve daha sonra Tol-in-Gaurhoth (Kurtadamlar Adası) adını alan Minas Tiriht'i bir süre elinde tutmuş fakat Sauron tarafından ele geçirilmesinin ardından Nargothrond'a gitmiştir.",
+    "Feanor'un oğulları Celegorm ve Curufin Nargothrond'a gelip Finrod'un tacını bırakmasını sağladıktan ve Finrod Beren'in Silmaril seferine katıldıktan sonra naip kral olmuştur.",
+    "Kral Orodreth olsa da güç Celegorm ve Curufin'in elindeydi.",
+    "Finrod, Sauron tarafından öldürüldükten sonra Celegorm ve Curufin'i Nargothrond'dan sürmüş ve kral olmuştur.",
+    "Túrin Turambar Nargothrond'a geldiğinde Orodreth'i ikna ederek Nargothrond Köprüsü'nü inşa etmesini ve Nargothrond'un Morgoth ile olan mücadelesini açıkça yapmasını sağladı.",
+    "Ejderha Glaurung'un komutasında olan Morgoth'un birlikleri ve Nargothrond elfleri Tumhalad düzlüğü üzerinde savaştı.",
+    "Tumhalad Savaşı Morgoth'un kesin zaferi ile sonuçlandı.",
+    "Orodreth savaş esnasında öldü ve ölümünden çok kısa bir süre sonra Nargothrond düştü.",
+    "Yıkılan krallığın hazinesi Glaurung tarafından ele geçirildi."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Orodreth?oldid=33013057",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:57:38Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Orodreth](https://tr.wikipedia.org/wiki/Orodreth?oldid=33013057) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Orodreth",
+    "oldid": 33013057,
+    "revision_timestamp": "2024-06-04T19:03:47Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Orodreth?oldid=33013057",
+    "redirected_from": "Orodreth",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Orodreth",
+        "oldid": 33013057,
+        "permalink": "https://tr.wikipedia.org/wiki/Orodreth?oldid=33013057"
+      }
+    ],
+    "record_id": "orodreth"
+  }
+}

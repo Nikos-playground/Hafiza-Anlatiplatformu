@@ -1,0 +1,25 @@
+{
+  "record_id": "aydinlanmaci-mutlakiyet",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "cogito-ergo-sum",
+      "title": "Cogito ergo sum",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "sagduyu",
+      "title": "Sağduyu",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "tarih-felsefesi",
+      "title": "Tarih felsefesi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

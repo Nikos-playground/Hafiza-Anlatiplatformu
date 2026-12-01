@@ -1,0 +1,47 @@
+{
+  "id": "birlesmis-milletler-anit-mezarligi",
+  "type": "E5_Event",
+  "title": "Birleşmiş Milletler Anıt Mezarlığı",
+  "time_span": {
+    "begin": "1951",
+    "end": "1951"
+  },
+  "actors": [],
+  "place": "Çin",
+  "discipline": "antropoloji",
+  "core_sentence": "Birleşmiş Milletler Anıt Mezarlığı, Güney Kore'nin Busan kentinde bulunan ve Birleşmiş Milletler tarafından yaptırılmış olan şehitliktir. Kore Savaşı'nda ölmüş BM Çok Uluslu Gücü'nün askerleri için yaptırılmıştır.",
+  "detail_sentences": [
+    "Birleşmiş Milletler Anıt Mezarlığı, Güney Kore'nin Busan kentinde bulunan ve Birleşmiş Milletler tarafından yaptırılmış olan şehitliktir. Kore Savaşı'nda ölmüş BM Çok Uluslu Gücü'nün askerleri için yaptırılmıştır.",
+    "Çatışmalar ilerledikçe, Birleşmiş Milletler güçleri tarafından Taejon (9 Temmuz 1950), Kwan-ui (Kwan-ni), Kumchon ve Sindong yakınlarında savaşta ölenler için geçici askeri mezarlıklar kuruldu.",
+    "14,4 hektarlık bir alanda kurulu olan Kore Savaşı Mezarlığı 18 Ocak 1951'de inşa edilmiştir.",
+    "Kore Savaşı Mezarlığı'nda 462 Türk şehit , 36 Amerikalı, 117 Hollandalı, 34 Yeni Zelandalı, 281 Avustralyalı, 378 Kanadalı, 44 Fransız, 1 Norveçli, 36 Güney Koreli, 11 Güney Afrikalı, 885 İngiliz ve 15 milliyeti bilinmeyen şehit askerler yatmaktadır.",
+    "Savaş Mezarlığı'nda, her askerin adını ve milletini belirten yazılı bir taş bulunmaktadır.",
+    "Kore Savaşı, Haziran 1950'de Kuzey Kore Halk Ordusu'nun güneyi saldırmasıyla başladı.",
+    "Şehitlik içerisinde Türk askerlerinin yattığı kısıma \"Busan Türk Şehitliği\" adı verilmiştir.",
+    "Kuzey Kore güçleri Busan'a doğru ilerlediğinde, bu mezarlıklar terk edilmek zorunda kaldı."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Birle%C5%9Fmi%C5%9F_Milletler_An%C4%B1t_Mezarl%C4%B1%C4%9F%C4%B1?oldid=37991281",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Birleşmiş Milletler Anıt Mezarlığı](https://tr.wikipedia.org/wiki/Birle%C5%9Fmi%C5%9F_Milletler_An%C4%B1t_Mezarl%C4%B1%C4%9F%C4%B1?oldid=37991281) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Birleşmiş Milletler Anıt Mezarlığı",
+    "oldid": 37991281,
+    "revision_timestamp": "2026-09-18T07:25:33Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Birle%C5%9Fmi%C5%9F_Milletler_An%C4%B1t_Mezarl%C4%B1%C4%9F%C4%B1?oldid=37991281",
+    "redirected_from": "Birleşmiş Milletler Anıt Mezarlığı",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Birleşmiş Milletler Anıt Mezarlığı",
+        "oldid": 37991281,
+        "permalink": "https://tr.wikipedia.org/wiki/Birle%C5%9Fmi%C5%9F_Milletler_An%C4%B1t_Mezarl%C4%B1%C4%9F%C4%B1?oldid=37991281"
+      }
+    ]
+  }
+}

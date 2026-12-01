@@ -1,0 +1,19 @@
+{
+  "record_id": "pontus-cumhuriyeti",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "eksioglu-ailesi",
+      "title": "Ekşioğlu ailesi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "suleymaniye-mahallesi-gumushane",
+      "title": "Süleymaniye Mahallesi (Gümüşhane)",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

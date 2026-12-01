@@ -1,0 +1,43 @@
+{
+  "record_id": "boykot",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "bireycilik",
+      "title": "Bireycilik",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "burokrasi",
+      "title": "Bürokrasi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "grup-dinamigi",
+      "title": "Grup dinamiği",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "isgal",
+      "title": "İşgal",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kentsel-isi-adasi",
+      "title": "Kentsel ısı adası",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "orgutsel-davranis",
+      "title": "Örgütsel davranış",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

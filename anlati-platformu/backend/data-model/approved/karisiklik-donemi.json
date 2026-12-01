@@ -1,0 +1,67 @@
+{
+  "id": "karisiklik-donemi",
+  "type": "E5_Event",
+  "title": "Karışıklık Dönemi",
+  "time_span": {
+    "begin": "1598",
+    "end": "1613"
+  },
+  "actors": [],
+  "place": "Rusya",
+  "discipline": "tarih",
+  "core_sentence": "Zygmunt Waza'ı Moskova Kremlin'den kovmak için bir ordu toplar.",
+  "detail_sentences": [
+    "Zygmunt Waza'ı Moskova Kremlin'den kovmak için bir ordu toplar.",
+    "Burada, verandasında Kuzma Minin'in bulunduğu Vaftizci Yahya'nın ahşap kilisesini görebilirsiniz.",
+    "Karışıklık Dönemi veya Dertler Dönemi (), Rusya tarihinde 16. yüzyılın sonlarından 17. yüzyılın ilk çeyreğine kadar süren ve imparatorluğun siyasi, toplumsal ve ekonomik yapısını derinden sarsan bir kriz dönemidir.",
+    "1598'de son Rurik hanedanı hükümdarı I.",
+    "Fyodor'un erkek evlat bırakmadan ölmesiyle başlayan bu süreç, hanedanın sona ermesiyle birlikte devlet otoritesinde ortaya çıkan boşlukla birleşerek ülkeyi uzun süre kaos, kıtlık ve anarşi boşluğuna sürüklemiştir.",
+    "Fyodor'un ölümüyle Rurik Hanedanı'nın son üyesinin ölümünden sonra başlamış 1613'te I.",
+    "Mihail'in çar olmasıyla sona ermiştir.",
+    "Fyodor zayıf ve muhtemelen zihinsel engelli bir hükümdardı.",
+    "1598'de varisi olmadan ölmesi, Rurik Hanedanı'nın sona ermesi, taht iddiasında bulunan çok sayıda gaspçı ve sahtekarın ortaya çıkması Karışıklık Döneminin zeminini hazırladı.",
+    "Boris Godunov'un tahta çıkışı başlangıçta bir istikrar umudu yaratsa da 1601–1603 kıtlığı sırasında yüz binlerce insanın ölmesi, toplumun devlet otoritesine olan güvenini sarsmış ve merkezi otoriteyi zayıflatmıştır.",
+    "Bu ortamda Taht Sahtekarları olarak bilinen çok sayıda kişi, kendilerini Çar Dmitri'nin hayatta kaldığı iddiasıyla tanıtarak iktidar üzerindeki hak iddiasını gündeme getirmiştir.",
+    "Dönemin en belirleyici gelişmelerinden biri, Lehistan-Litvanya Birliği'nin iç karışıklıklardan faydalanarak Rusya'nın batı bölgelerinde nüfuz kurma girişimidir.",
+    "1605'te başlayan Lehistan-Rusya Savaşı, taht mücadelesiyle iç içe geçerek Moskova'nın defalarca el değiştirmesine yol açmıştır.",
+    "Polonyalı güçlerin Moskova'ya girişi, Rus toplumunda güçlü bir tepkiye yol açmış ve ulusal direniş hareketlerinin yükselmesine zemin hazırlamıştır.",
+    "Bu süreçte ortaya çıkan halk liderleri arasında en çok öne çıkanlardan biri Nijni Novgorod'lu tüccar Kuzma Minin ile Prens Dmitri Pojarski olmuştur.",
+    "İkili, şehir kuvvetlerini örgütleyerek Moskova'yı işgalden kurtaran milis ordusunu kurmuş ve halkın siyasal kurtuluş hareketinde önemli bir rol oynamıştır.",
+    "Karışıklık Dönemi yalnızca siyasi istikrarsızlıkla değil, aynı zamanda tarım üretimindeki çöküş, kıtlık, nüfus hareketleri ve soylular ile köylüler arasındaki gerilimlerin derinleşmesiyle de karakterize edilmiştir.",
+    "Kıtlık yıllarında devletin vergi toplayamaması, köylülerin büyük gruplar hâlinde göç etmesi ve birçok kasabanın ekonomik olarak çökmesi, merkezi idarenin yeniden güç kazanmasını zorlaştırmıştır.",
+    "Bu yıllarda yerel liderler, eşkıya grupları ve paralı asker birlikleri geniş bölgeleri fiilen kontrol ederek devlet otoritesinin parçalanmasına neden olmuştur.",
+    "Siyasal kaosun yanı sıra Rusya'nın geleneksel yönetim yapısı da bu dönemde ciddi bir dönüşüm geçirmiştir.",
+    "Boyar aileleri arasındaki rekabet, taht üzerinde etkili olabilmek için dış güçlerle iş birliği yapılmasına kadar varmış, böylece iç siyaset yabancı müdahalelere açık hâle gelmiştir.",
+    "Bu ortam, Rus toplumunda hem siyasal hem kültürel anlamda geniş çaplı bir travmaya yol açmış ve Karışıklık Dönemi'nin kolektif hafızada uzun süre yaşamaya devam etmesine neden olmuştur.",
+    "Dönemin son bulması, 1613 yılında toplanan Zemsky Sobor'un (toprak sahipleri meclisi) genç Mihail Romanov'u çar olarak seçmesiyle gerçekleşmiştir.",
+    "Romanov'un tahta çıkışı, hem iç savaş niteliğindeki çatışmaların hem de yabancı müdahalelerin sona ermesini sağlamış, böylece üç yüzyıldan uzun süre hüküm sürecek olan Romanov Hanedanı'nın başlangıcı olmuştur.",
+    "Bu seçim, Rus devlet mekanizmasının yeniden inşa edilmesinin ve toplumun savaşlardan yorgun düşmüş unsurlarının yeni bir otorite etrafında birleşmesinin sembolik bir ifadesi olarak görülür.",
+    "Karışıklık Dönemi, Rus tarih yazımında çoğu zaman devletin çöküşün eşiğine geldiği bir dönem olarak ele alınır.",
+    "Ancak aynı zamanda merkeziyetçi devlet modelinin güçlenmesine, ulusal bilincin oluşumunda belirleyici rol oynayan halk direnişlerinin gelişmesine ve Romanov Hanedanı'nın meşruiyet temelinin atılmasına katkı sağlayarak modern Rus devletinin şekillenmesinde anahtar bir aşama oluşturmuştur."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Kar%C4%B1%C5%9F%C4%B1kl%C4%B1k_D%C3%B6nemi?oldid=37733176",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:49:10Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Karışıklık Dönemi](https://tr.wikipedia.org/wiki/Kar%C4%B1%C5%9F%C4%B1kl%C4%B1k_D%C3%B6nemi?oldid=37733176) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Karışıklık Dönemi",
+    "oldid": 37733176,
+    "revision_timestamp": "2026-08-10T14:02:28Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Kar%C4%B1%C5%9F%C4%B1kl%C4%B1k_D%C3%B6nemi?oldid=37733176",
+    "redirected_from": "Karışıklık Dönemi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Karışıklık Dönemi",
+        "oldid": 37733176,
+        "permalink": "https://tr.wikipedia.org/wiki/Kar%C4%B1%C5%9F%C4%B1kl%C4%B1k_D%C3%B6nemi?oldid=37733176"
+      }
+    ],
+    "record_id": "karisiklik-donemi"
+  }
+}

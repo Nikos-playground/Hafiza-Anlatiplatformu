@@ -1,0 +1,83 @@
+{
+  "id": "bilim-mikroislemci-1971",
+  "type": "E5_Event",
+  "title": "Mikroişlemci: Intel 4004",
+  "time_span": {
+    "begin": "1971",
+    "end": "1971"
+  },
+  "actors": [
+    "Intel",
+    "Federico Faggin"
+  ],
+  "place": "ABD",
+  "discipline": "bilim",
+  "core_sentence": "Intel 4004, ilk mikroişlemci olarak geliştirildi.",
+  "detail_sentences": [
+    "Intel 4004, tek tümdevreli ilk mikroişlemci olup Intel firması tarafından üretilmiştir.",
+    "Aslında bir çip tasarımcısı olmayan Marcian “Ted” Hoff, 1969 yılında MCS-4'ün mimari taslağına katkıda bulunmuş ama tasarım ve geliştirmesine katılmamıştır.",
+    "MCS-4'ün tasarımı daha sonraları, 1970 yılının Nisan ayında, İtalyan doğumlu fizikçi Federico Faggin'in Intel firmasına MCS-4 tasarımcısı ve proje lideri olarak katılması ile başlamıştır.",
+    "1970-1971 yılları arasında Faggin, bir merkezi işlemciyi (CPU) tek bir çip içinde entegre etmeyi (Dünya'nın ilk mikroişlemcisi) başarabilen ilk çip tasarımcısı olmuştur.",
+    "Intel firması Faggin’i, 1968’de orijinal silisyum geçit teknolojisini (“Silicon Gate Technology”, SGT) geliştirdiği ve bu teknolojiyi kullanarak Dünya'nın ilk ticari entegre devresinin (Fairchild 3708) tasarımını yaptığı Fairchild firmasında çalışmakta iken keşfetmiş ve işe almıştır.",
+    "Faggin, Intel'de çalışırken daha önce var olmayan yeni bir silisyum geçit metodu geliştirdi (silisyum geçit teknolojisi yeni bir teknoloji olduğundan eskiden kullanılan metal geçit teknolojisinden daha farklı bir tasarım metodu gerektiriyor ve o zamana kadar sadece hafıza kartı üretiminde kullanılıyordu) ve aynı zamanda, Dünya'nın ilk tek çipte entegre edilmiş mikroişlemcisinin yaratılmasını mümkün kılan birçok temel buluşa da katkıda bulundu.",
+    "Busicom firmasında çalışan bir program ve lojik devre tasarımcısı olan Masatoshi Shima, daha önceden hiç çip tasarım deneyimi olmadığı halde, Faggin'e MCS-4'ün tasarımında yardım etmiş ve daha sonraları ona Zilog firmasında katılmıştı.",
+    "Zilog, özel olarak mikroişlemcilere odaklanmış Dünya'daki ilk firma olup 1974 yılının sonlarında Federico Faggin ve Ralph Ungermann tarafından kurulmuştur.",
+    "Faggin ve Shima birlikte Z80 mikroişlemcisini geliştirmiştir ve bu mikroişlemci bugün halen üretilmektedir.",
+    "Bir Intel 4004 işlemcisi Pioneer 10 uzay aracının beyni olarak kullanılmıştır, 1972 yılı Mart ayından fırlatılan uzay aracı, gizli görevini iki yıl boyunca sürdürmüş fakat en son 2003 yılında araç radyo sinyal menzillerinden çıkmıştır.",
+    "Bilgisayar ve birçok elektronik devrelerde hâlâ fonksiyonları çalışmaktadır.",
+    "Mikroişlemci (genellikle kısaltma olarak µP kullanılır), bir merkezî işlem biriminin (CPU) tüm mantıksal ve aritmetik işlevlerini tek bir yarı iletken tümleşik devrede (entegre devre / IC) toplayan programlanabilir sayısal bir elektronik bileşendir.",
+    "Mikroişlemciler; kişisel bilgisayarlarda, sunucularda, mobil cihazlarda ve endüstriyel gömülü sistemlerde ana hesaplama ve denetim birimi olarak görev yapar.",
+    "1970'lerin başında tümleşik devre teknolojisinin gelişmesiyle mikrobilgisayarların ortaya çıkmasını sağlamıştır.",
+    "Bu dönemden önce işlemciler, çok sayıda ayrık transistörden ya da küçük ölçekli tümleşik devrelerden (SSI) oluşan büyük elektronik kartlar biçiminde üretilmekteydi.",
+    "Milyonlarca transistörün tek bir silikon yonga üzerine sığdırılması (Büyük Ölçekli Tümleşim - LSI ve VLSI), üretim maliyetlerini düşürürken bilgi işlem hızını ve enerji verimliliğini kayda değer ölçüde artırmıştır.",
+    "Mikroişlemcilerin performansı ve bileşen yoğunluğu, uzun yıllar boyunca Moore Yasası ile paralellik göstermiştir.",
+    "1970'lerden günümüze mikroişlemciler, süper bilgisayarlardan küçük ev aletlerine kadar modern bilişim altyapısının temel yapı taşı haline gelmiştir.",
+    "Intel, merkezi Santa Clara, Kaliforniya'daki Silikon Vadisi'nde bulunan Amerika Birleşik Devletleri merkezli bir teknoloji şirketidir.",
+    "Çoğu kişisel bilgisayarda bulunan işlemciler olan X86 serisi mikroişlemcilerin mucididir.",
+    "Intel, toplam gelirine göre en büyük ABD şirketleri arasında 2018 Fortune 500 listesinde 46.",
+    "2024-2025 sezonundan itibaren UEFA ile 3 yıllık sözleşme imzalayarak dünyada ilk kez futbol ile inovasyonun birleşimi için büyük bir adım attı.",
+    "Intel; Apple, Lenovo, HP , Dell ve CHUWI gibi bilgisayar sistemi üreticileri için mikroişlemciler sağlar.",
+    "Intel ayrıca anakart chipset'i, ethernet kartı ve entegre devreler, flaş bellek, grafik işlemci birimleri, gömülü sistemler ve iletişim ve bilgi işlemleri ile ilgili diğer aygıtları da üretir.",
+    "18 Temmuz 1968'de yarı iletken öncüleri Robert Noyce ve Gordon Earle Moore (Moore yasası) tarafından kuruldu ve Andrew Grove'un yönetici liderliği ve vizyonuyla ilişkilendirildi.",
+    "Intel, 1981 yılına kadar işlerinin çoğunu temsil eden SRAM ve DRAM bellek yongalarının da ilk geliştiricisiydi.",
+    "Dünyanın ilk ticari mikroişlemci yongasını 1971'de üretmiş olsa da bu, kişisel bilgisayarın başarısına kadar birincil işi hâline gelmedi.",
+    "1990'larda Intel, bilgi teknolojisinin hızlı büyümesini teşvik eden yeni mikroişlemci tasarımlarına büyük yatırım yaptı.",
+    "Bu dönemde Intel, PC'ler için mikroişlemcilerin baskın tedarikçisi oldu ve pazar konumunu, özellikle Advanced Micro Devices'a (AMD) karşı savunmak için agresif, rekabete aykırı taktikler ve Microsoft ile birlikte PC endüstrisinin yönünü belirledi.",
+    "Intel'deki Açık Kaynak Teknoloji Merkezi, PowerTOP ve LatencyTOP'I barındırır ve Wayland, Mesa3D, Intel Array Building Blocks, Threading Building Blocks (TBB) ve Xen gibi diğer açık kaynaklı projeleri destekler.",
+    "Busicom hesaplayıcısından esinlenerek dizayn edilmiştir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Intel_4004?oldid=36648819",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-23T18:53:55Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Intel 4004](https://tr.wikipedia.org/wiki/Intel_4004?oldid=36648819), [Vikipedi - Mikroişlemci](https://tr.wikipedia.org/wiki/Mikroi%C5%9Flemci?oldid=38629522) ve [Vikipedi - Intel](https://tr.wikipedia.org/wiki/Intel?oldid=38673267) sayfalarından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Intel 4004",
+    "oldid": 36648819,
+    "revision_timestamp": "2026-11-23T18:53:55Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Intel_4004?oldid=36648819",
+    "redirected_from": "Intel 4004",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Intel 4004",
+        "oldid": 36648819,
+        "permalink": "https://tr.wikipedia.org/wiki/Intel_4004?oldid=36648819"
+      },
+      {
+        "article": "Mikroişlemci",
+        "oldid": 38629522,
+        "permalink": "https://tr.wikipedia.org/wiki/Mikroi%C5%9Flemci?oldid=38629522"
+      },
+      {
+        "article": "Intel",
+        "oldid": 38673267,
+        "permalink": "https://tr.wikipedia.org/wiki/Intel?oldid=38673267"
+      }
+    ]
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "id": "dasein",
+  "type": "E5_Event",
+  "title": "Dasein",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "felsefe",
+  "core_sentence": "Dasein, Almanca varoluş anlamına gelen ve Martin Heidegger tarafından Varlık ve Zaman adlı eserinde kullanılan bir terimdir.",
+  "detail_sentences": [
+    "Dasein, Almanca varoluş anlamına gelen ve Martin Heidegger tarafından Varlık ve Zaman adlı eserinde kullanılan bir terimdir.",
+    "Heidegger'in asıl ilgi alanı \"Varlığın Anlamı\"dır; fakat bunun aslında özellikle insan varlığı için \"Bazı varlıkların varlığının kipi\" olduğunu söyler.",
+    "Varlığın anlamı \"Varoluş'un analizi\" yoluyla keşfedilmelidir savını işler.",
+    "Bu ona göre varlık konusunda Antik Yunan düşünürlerinden beri süregelen kördüğümü (bu kördüğüm hiç değilse Aristo'dan beri varlık yerine varlıkların tartışılmasından kaynaklanmaktadır) çözecek tek yoldur.",
+    "Varlığa bir yaklaşım sağlayabilmek, şeylerin değil varlığın kipinin incelenmesine bağlıdır ve bize en açık olan varlık kipi kendi varlığımızdır yani varoluşumuzdur.",
+    "Terim ilk kez Alman filozof Karl Jaspers tarafından kullanılmıştır.",
+    "Jaspers'e göre insan varlığının iki farklı düzeyinden birincisini, onun mekansal ve zamansal boyutunu tanımlar.",
+    "Dasein toplum içindeki varlık, yerini başkasının alabileceği parçacıktır.",
+    "Başkalarıyla ayrı durumda olma halini, kendisinde içsel yaşantının yerini dışsal kurumların ve dış düşüncelerin aldığı; kilisenin de partinin de kendisini, özgür değil, eşit yapmaya uğraştığı insan varlığını tanımlar.",
+    "Terimi kamuoyunda tanıtan ve Jaspers'in varoluş anlamına eklemeler yapan Heidegger'dir.",
+    "Onun felsefesinde dasein belirli bir türden var oluştur.",
+    "İnsan bireylerinin var olma tarzıdır.",
+    "Heidegger'deki fark onun, varlığın kendisi için bir problem olması, var olmanın ne anlama geldiğini soran bireyin var oluşu olmasıdır.",
+    "Modern çağın insanını bilinç varlığı olarak merkeze koyan özne felsefesine alternatif bir felsefenin temel kavramı olarak önermiştir.",
+    "İnsan öz bilincinin ekseni etrafında dönemez; her şeye kendince bakar ve etki eder.",
+    "Daseini betimleyen üç temel vardır: 1.",
+    "Kişinin amaçlı varlığını ve yapabileceklerini kavraması 3.",
+    "İnsanın meşguliyetler içinde kendisini unutması ve bunun sonucunda has özelliklerini ve gerçek var oluşunu kaybetmesi."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Dasein?oldid=35793927",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:22:04Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Dasein](https://tr.wikipedia.org/wiki/Dasein?oldid=35793927) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Dasein",
+    "oldid": 35793927,
+    "revision_timestamp": "2025-08-09T07:07:29Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Dasein?oldid=35793927",
+    "redirected_from": "Dasein",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Dasein",
+        "oldid": 35793927,
+        "permalink": "https://tr.wikipedia.org/wiki/Dasein?oldid=35793927"
+      }
+    ],
+    "record_id": "dasein"
+  }
+}

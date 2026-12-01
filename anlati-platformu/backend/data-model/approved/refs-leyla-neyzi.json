@@ -1,0 +1,25 @@
+{
+  "record_id": "leyla-neyzi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "bedia-akarsu",
+      "title": "Bedia Akarsu",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bubi-david-hoyan",
+      "title": "Bubi (David Hoyan)",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "nur-yalman",
+      "title": "Nur Yalman",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

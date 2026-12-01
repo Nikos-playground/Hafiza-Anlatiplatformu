@@ -1,0 +1,55 @@
+{
+  "id": "eduard-spranger",
+  "type": "E5_Event",
+  "title": "Eduard Spranger",
+  "time_span": {
+    "begin": "1882",
+    "end": "1963"
+  },
+  "actors": [],
+  "place": "Berlin",
+  "discipline": "felsefe",
+  "core_sentence": "Eduard Spranger (27 Haziran 1882, Berlin - 17 Eylül 1963, Tübingen), Alman filozof ve psikologdur.",
+  "detail_sentences": [
+    "Eduard Spranger (27 Haziran 1882, Berlin - 17 Eylül 1963, Tübingen), Alman filozof ve psikologdur.",
+    "Spranger kişilik kuramına, Lebensformen İnsan Tipleri isimli kitabında değindiği kişilerin değer tutumlarıya katkıda bulundu.",
+    "Bu tutumlar şöyledir: Teorik: Başat ilgi alanı doğruluğun bulunması olan kimseler.",
+    "Ekonomik: Faydalı olan şeyler ile ilgilenenler.",
+    "Estetik: En üstün değeri düzen ve uyum olanlar.",
+    "Sosyal: En üstün değeri insan sevgisi olanlar.",
+    "Politik: Öncelikle güç ile ilgilenenler.",
+    "Dindar: En üstün değeri birlik olanlar.",
+    "Daha detaylı olarak: Teorik: Keşfetmeye, sistematik hale getirip analiz etmeye; bilgiyi aramaya duyulan tutku.",
+    "Faydacı: Zaman, para ve kaynaklar bakımından bütün yatırımlardan getiri elde etmeye duyulan tutku.",
+    "Estetik: Dünya izlenimlerini tecrübe etmeye ve yaşamında düzen ve uyuma ulaşmaya duyulan tutku; kendini gerçekleştirme.",
+    "Sosyal: Başkalarının kendi yeterliliklerini ortaya çıkarmalarına yardım etmek adına kendime, zamanıma ve kaynaklarıma yatırım yapmaya duyulan tutku.",
+    "Bireyci: Başkalarını etkilemek ve onlara sözünü geçirmek adına bir mevki elde etmeye duyulan tutku.",
+    "Geleneksel: Hayatındaki, kutsalındaki ya da idealindeki en üstün anlamı bulmak ve onun peşinden gitmek ile yaşamı için bir sistem oluşturmaya duyulan tutku.",
+    "Bu araç bazen DISC değerlendirmesinde de önerilir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Eduard_Spranger?oldid=38204052",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:22:06Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Eduard Spranger](https://tr.wikipedia.org/wiki/Eduard_Spranger?oldid=38204052) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Eduard Spranger",
+    "oldid": 38204052,
+    "revision_timestamp": "2026-10-07T08:41:00Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Eduard_Spranger?oldid=38204052",
+    "redirected_from": "Eduard Spranger",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Eduard Spranger",
+        "oldid": 38204052,
+        "permalink": "https://tr.wikipedia.org/wiki/Eduard_Spranger?oldid=38204052"
+      }
+    ],
+    "record_id": "eduard-spranger"
+  }
+}

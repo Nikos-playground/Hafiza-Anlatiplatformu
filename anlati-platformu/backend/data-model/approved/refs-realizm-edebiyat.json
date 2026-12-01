@@ -1,0 +1,50 @@
+{
+  "record_id": "realizm-edebiyat",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "egitim-sosyolojisi",
+      "title": "Eğitim sosyolojisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: yani"
+    },
+    {
+      "id": "sosyal-grup",
+      "title": "Sosyal grup",
+      "score": 0.99,
+      "reason": "Ortak kavram: benzer"
+    },
+    {
+      "id": "islami-arastirmalar",
+      "title": "İslami araştırmalar",
+      "score": 0.99,
+      "reason": "Ortak kavram: ilgili"
+    },
+    {
+      "id": "sovyetler-birligi-nde-edebiyat",
+      "title": "Sovyetler Birliği'nde edebiyat",
+      "score": 0.99,
+      "reason": "Ortak kavram: edebi"
+    },
+    {
+      "id": "escinsel-edebiyati",
+      "title": "Eşcinsel edebiyatı",
+      "score": 0.99,
+      "reason": "Ortak kavram: ilgili"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "feminist-felsefe",
+      "title": "Feminist felsefe",
+      "score": 0.97,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "biyolojik-antropoloji",
+      "title": "Biyolojik antropoloji",
+      "score": 0.95,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

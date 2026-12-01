@@ -1,0 +1,59 @@
+{
+  "id": "cinsel-siddet",
+  "type": "E5_Event",
+  "title": "Cinsel şiddet",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "antropoloji",
+  "core_sentence": "Cinsel şiddet, kişiden onay almaksızın cinsel ilişkide bulunmayı ya da cinselliğe yönelik girişim veya tehdit içeren herhangi bir eylem gerçekleştirmeyi ifade eder.",
+  "detail_sentences": [
+    "Cinsel şiddet, kişiden onay almaksızın cinsel ilişkide bulunmayı ya da cinselliğe yönelik girişim veya tehdit içeren herhangi bir eylem gerçekleştirmeyi ifade eder.",
+    "Farklı şiddet türlerini kapsayan şemsiye bir terimdir.",
+    "Sözel saldırı, fiziksel cinsel saldırı, zorla pornografi izletme, ırza geçme, cinselliğe yönelik gözdağı, şantaj gibi eylemleri kapsar.",
+    "Gerçekleşmiş bir eylem olabildiği gibi, sadece girişim ya da tehdit boyutunda kalmış olan gerçekleşememiş davranışlar da cinsel şiddettir.",
+    "Fiziksel temas içermeden sözlü, duygusal, psikolojik veya dijital yollarla da gerçekleşebilir.",
+    "Örneğin kişinin bedenine ya da cinselliğine ilişkin hakaret etmek, birini cinsel içerikli mesajlarla rahatsız etmek, kendisinin onayı olmadan birinin görüntüsünü paylaşmak fiziksel temas içermeyen cinsel şiddet davranışlarıdır.",
+    "Cinsel şiddet uygulayan kişi, saldırıya maurz kalan kişiye yabancı biri olabileceği gibi; eş, arkadaş, sevgili, akraba gibi yakın bir kişi de olabilir.",
+    "Eğer bir saldırgan, tanıdığı herhangi birini rızası dışında cinsel ilişkide bulunmaya zorlarsa, kendinde olmadığı bir anda (örneğin sarhoş, bayılmış ya da anestezi etkisinde bulunduğu bir anda) biriyle cinsel ilişkiye girerse buna \"tanıdığın uyguladığı cinsel şiddet\" denir.",
+    "Cinsel şiddet, genellikle kadınlara ve kız çocuklarına yönelen bir şiddet türü olmakla birlikte; cinsiyeti ve cinsiyet kimliğine bakılmaksızın herkesin maruz kalabileceği bir şiddet biçimidir.",
+    "Cinsel şiddet kavramı, gücün şiddet aracı olarak kullanılması ile ortaya çıkan bir hak ve özgürlük ihlalidir.",
+    "Toplum sağlığını etkileyen bir sorundur.",
+    "Cinselleştirilmiş Şiddet: Sadece “cinsel eylemler” yoluyla gerçekleşen şiddetin dışında; görünmeyen ve dolaylı cinsel şiddet biçimlerini ifade etmek için tercih edilen bir terimdir.",
+    "Kadınların, LGBTİ+’ların, gençlerin, çocukların ve hayvanların bedenlerini ve cinselliklerini kontrol altına alma, denetleme, cezalandırma ve aşağılama amaçlarıyla uygulananan her türlü şiddet eylemlerini kapsar.",
+    "Mağdur suçlayıcılık: Cinsel şiddet vakalarında, olayın faili yerine şiddete maruz bırakılanın suçlanması veya sorgulanmasını, failin sorumluluğunu görünmez kılınmasını ifade eder.",
+    "Cinsel şiddete mağdur kalan kişi için \"O saatte orada ne işi vardı\" sorgulamasını yapılması en sık kullanılan mağdur suçlayıcılıktır.",
+    "Bedensel özerklik: Her bireyin, dışarıdan herhangi bir baskı veya müdahaleye maruz kalmaksızın kendi bedenini yönetme hakkına saygı duyulmasını ifade eder.",
+    "Tecavüz kültürü: Bir toplumda cinsel şiddetin normalleştirilmesi, yok sayılması ve şaka malzemesi yapılmasıdır.",
+    "Onay kültürü: Bir toplumda, duygulara ve cinselliğe dayalı her türlü ilişkide onayın olup olmadığının sorgulanması, onayın bulunmadığı hiçbir cinsel davranışın cinsellik olarak kabul edilmemesidir.",
+    "Cinsel Şiddeti Dile Getirmek Güç Ama Mümkün (Mor Çatı) Cinsel Şiddet (CETAD) Kadına Yönelik Şiddet ve Şiddet Türleri Cinsel Şiddetle Mücadele Derneği Cinsel Şiddet: Ataerkil Cinsellik Anlayışının Bir Ürünü (Ezgi Sakman, PiVOLKA) Hasıraltı edilen cinsel şiddet (Şule Kayabaşı)"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Cinsel_%C5%9Fiddet?oldid=37377120",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:59:38Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Cinsel şiddet](https://tr.wikipedia.org/wiki/Cinsel_%C5%9Fiddet?oldid=37377120) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Cinsel şiddet",
+    "oldid": 37377120,
+    "revision_timestamp": "2026-06-24T04:03:47Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Cinsel_%C5%9Fiddet?oldid=37377120",
+    "redirected_from": "Cinsel şiddet",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Cinsel şiddet",
+        "oldid": 37377120,
+        "permalink": "https://tr.wikipedia.org/wiki/Cinsel_%C5%9Fiddet?oldid=37377120"
+      }
+    ],
+    "record_id": "cinsel-siddet"
+  }
+}

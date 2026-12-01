@@ -1,0 +1,73 @@
+{
+  "id": "bilim-senfonisi",
+  "type": "E5_Event",
+  "title": "Bilim Senfonisi",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "bilim",
+  "core_sentence": "Symphony of Science); YouTube'da yayınlanan bir dizi videodur.",
+  "detail_sentences": [
+    "Symphony of Science); YouTube'da yayınlanan bir dizi videodur.",
+    "Her videonun farklı bir teması vardır.",
+    "Çoğunlukla ana konu felsefe, astrofizik veya fizik ile ilgilidir .",
+    "Videolar, çeşitli belgesellerden alınan bir dizi alıntıdan oluşmaktadır.",
+    "Bu belgesellerde bahsi geçen araştırmacılar ya da kişiler çeşitli konuların uzmanıdır.",
+    "Konular genellikle fizik ve diğer pozitif bilimlerle ilgilidir.",
+    "Yapımcı, belgeselden alıntıları bir dj mikserine koyarak şiirsel bir yapı oluşturdu.",
+    "Ardından klavyenin sesiyle sesi bütünleştiren bir teknik kullandı.",
+    "Bu teknik, araştırmacıların kendilerinin şarkı söylediği izlenimini vermektedir.",
+    "Bu oluşturulmuş parçalar ile her videoyu ayrı ayrı oluşturmayı başardı.",
+    "Video dizisi çeşitli kişiliklere odaklanıyor.",
+    "Bunlar bilim dünyasından Michio Kaku, Carl Sagan ve sanat dünyasından bazı isimlerdir.",
+    "Sanat dünyasından, bütün bir videonun adandığı Charlie Chaplin örneği dikkate alınabilir.",
+    "YouTube'da başarıya imza atan ilk videolardan biri \" A Glorious Dawn \"dır.",
+    "Bu video 500.000'den fazla görüntüleme aldı.",
+    "Videoda Carl Sagan ve Stephen Hawking \"icracılar\" olarak yer alıyor.",
+    "İkisinin de sırayla şarkı söylediği bölümü vardır.",
+    "Sagan'ın seansında esasen video da bir mesaj göndermek isteniyor.",
+    "Mesaj, insanın bilimsel evrimi ile ilgilidir.",
+    "İki araştırmacının her birinin mesajı farklıdır.",
+    "Bu mesajlar videonun akışı içerisinde paylaşılır.",
+    "Sagan'ın yer aldığı alıntıda bizleri nasıl \"muhteşem bir gün doğumu\"nun beklediğinden bahsediyor.",
+    "Sagan'ın yer aldığı fragman, Cosmos belgeselinden alınmıştır.",
+    "Cosmos, kendisinin oluşturduğu bir bilim belgeselidir.",
+    "Hawking'in bölümü ise BBC tarafından yapılmış bir programdan alınmıştır.",
+    "Bu parçanın vurguladığı tema, bizimle evrenin geri kalanı arasındaki bağlantıdır.",
+    "Bu videoda Neil deGrasse Tyson, Richard Feynman ve Bill Nye \"icracılar\" olarak yer alıyor.",
+    "Her birinin yorumlanması gereken bir kıtası vardır.",
+    "İlk kıtanın teması, hepimizin evrene bağlı olduğumuzdur.",
+    "İlk kıtaya ek olarak, Tyson koroyu da gerçekleştirir.",
+    "İkinci kıtanın teması, bazı şeylerin diğerlerine göre ne kadar önemsiz olduğunu anlamaktır.",
+    "Bu oyunda Feynman videonun sonuna sahiptir.",
+    "Feynman nihayet bir yerde durmamız gerektiğini çünkü evrenin ulaşılamayacak kadar büyük olduğunu belirtiyor."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Bilim_Senfonisi?oldid=38037647",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:14:34Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Bilim Senfonisi](https://tr.wikipedia.org/wiki/Bilim_Senfonisi?oldid=38037647) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Bilim Senfonisi",
+    "oldid": 38037647,
+    "revision_timestamp": "2026-09-21T17:29:41Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Bilim_Senfonisi?oldid=38037647",
+    "redirected_from": "Bilim Senfonisi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Bilim Senfonisi",
+        "oldid": 38037647,
+        "permalink": "https://tr.wikipedia.org/wiki/Bilim_Senfonisi?oldid=38037647"
+      }
+    ],
+    "record_id": "bilim-senfonisi"
+  }
+}

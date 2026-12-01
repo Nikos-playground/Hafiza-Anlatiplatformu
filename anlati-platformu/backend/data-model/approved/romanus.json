@@ -1,0 +1,62 @@
+{
+  "id": "romanus",
+  "type": "E5_Event",
+  "title": "Romanus",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "tarih",
+  "core_sentence": "Romanus, 4 ay gibi kısa bir süreliğine Katolik Kilisesinin papası ve Papalık Devleti'nin başı oldu.",
+  "detail_sentences": [
+    "Romanus, 4 ay gibi kısa bir süreliğine Katolik Kilisesinin papası ve Papalık Devleti'nin başı oldu.",
+    "Doğum, papa ilan edildiği ve öldüğü tarih tam olarak bilinmemektedir.",
+    "Kısa saltanatı Katolik Kilisesi içindeki kapışmanın olduğu ve Orta İtalya'da şiddet ve kargaşanın hüküm sürdüğü bir zamana denk geldi.",
+    "Papalığı azledilince sona erdi ve bir manastıra kapatıldı.",
+    "Civita Castellana yakınlarındaki Gallese'de doğdu.",
+    "Anura Guruge'ye göre; Romanus, aynı zamanda Galleseli olan papa I.",
+    "Romanus 867 yılında Roma'daki San Pietro in Vincoli'de kardinal oldu.",
+    "Stephanus, Papa Formosus'u yargıladığı Kadavra Sinodu adı verilen yargılamayı gerçekleştirdi.",
+    "Suçlu bulunduktan sonra Formosus'un yaptığı her türlü eylem ve organizasyon iptal edildi.",
+    "Vücudu önce normal bir mezarlığa yeniden gömüldü, ardından Tiber Nehri'ne atıldı.",
+    "Formosus'un destekçileri ayaklandı ve yargılamadan 7 ay sonra VI.",
+    "Stephanus azledildi ve hapishanede öldü.",
+    "Genel olarak Formosus'un destekçisi olarak düşünülür ve halefinin yaptığı her türlü eylem organizasyonları iptal etti.",
+    "15. yüzyıl tarihçilerinden Bartolomeo Platina bu geleneğin Haleflerinin hatıralarını ve onurlarını yok etmekten hiçbir işe yaramaz demiştir.",
+    "Romanus'un saltanatı Kasım 897'de sona ermiştir.",
+    "Stephanus'un destekçileri tarafından mı yoksa Formosus'u daha fazla savunulmasını gerektiğini düşünen Formosus'un destekçileri tarafından mı azledildiği bilinmemektedir.",
+    "Romanus'un ölüm tarihi de kesin olarak bilinmemektedir.",
+    "Romanus'un ölümünden sonra Formasus ve Stephanus destekçilerinin güç mücadelesi 10 yıl kadar daha sürdü.",
+    "20 günlük kısa saltanatında Theodorus, Formasus'u yeniden gömdü ve Kadavra Sinodu'nu iptal eden başka bir yargılama düzenledi.",
+    "Ioannes tarafından yeniden teyit edildi ve daha sonra insanların öldükten sonra yargılanmalarını yasakladı.",
+    "Ioannes'in yargılamalarını iptal ederek Kadavra Sinodu'nun geçerliliğini geri getirdi.",
+    "Opera Omnia by Migne Patrologia Latina with analytical indexes"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Romanus?oldid=34831022",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:51:57Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Romanus](https://tr.wikipedia.org/wiki/Romanus?oldid=34831022) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Romanus",
+    "oldid": 34831022,
+    "revision_timestamp": "2025-02-22T20:15:10Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Romanus?oldid=34831022",
+    "redirected_from": "Romanus",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Romanus",
+        "oldid": 34831022,
+        "permalink": "https://tr.wikipedia.org/wiki/Romanus?oldid=34831022"
+      }
+    ],
+    "record_id": "romanus"
+  }
+}

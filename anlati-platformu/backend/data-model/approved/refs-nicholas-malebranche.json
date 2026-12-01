@@ -1,0 +1,37 @@
+{
+  "record_id": "nicholas-malebranche",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "aydinlanmaci-mutlakiyet",
+      "title": "Aydınlanmacı mutlakiyet",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "baruch-spinoza",
+      "title": "Baruch Spinoza",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "cambridge-platonculari",
+      "title": "Cambridge Platoncuları",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "olasilik",
+      "title": "Olasılık",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "tarih-felsefesi",
+      "title": "Tarih felsefesi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

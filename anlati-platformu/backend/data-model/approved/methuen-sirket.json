@@ -1,0 +1,57 @@
+{
+  "id": "methuen-sirket",
+  "type": "E5_Event",
+  "title": "Methuen (şirket)",
+  "time_span": {
+    "begin": "1889",
+    "end": "1928"
+  },
+  "actors": [],
+  "place": "Londra",
+  "discipline": "edebiyat",
+  "core_sentence": "Methuen Publishing, North Yorkshire, Birleşik Krallık merkezli yayınevidir.",
+  "detail_sentences": [
+    "Methuen Publishing, North Yorkshire, Birleşik Krallık merkezli yayınevidir.",
+    "1889'da Algernon Methuen tarafından kuruldu ve 1892'de Londra'da yayınlanmaya başladı.",
+    "Başlangıçta Methuen çoğunlukla kurgusal olmayan akademik eserler yayınladı, sonunda kadın yazarları ve daha sonra tercüme edilen eserleri teşvik etmek için çeşitlendi.",
+    "Lucas firmaya 1924'ten 1928'e kadar başkanlık etti.",
+    "1889 Haziran'ında, öğretime son olarak Algernon Methuen, kendi ders kitabılarını Methuen & Co markası altında yayınlamaya ve pazarlamaya başladı.",
+    "Şirketin ilk başarısı, 1892'de Rudyard Kipling'in Barrack-Room Ballads'ın yayınlanmasıyla başladı.",
+    "Hızlı büyüme, Marie Corelli, Hilaire Belloc, Robert Louis Stevenson ve Oscar Wilde'nin (De Profundis, 1905) ve Edgar Rice Burroughs'un Maymun Tarzan'ı çalışmalarıyla geldi.",
+    "Webster kurucuya yönetim kurulunda katılıyor.",
+    "Şirket, 1920'de Albert Einstein'ın Görelilik, Özel ve Genel Teori: Popüler Bir İfade çevirisini yaptı.",
+    "Yayıncı Grant Richards'da çocuk edebiyatı edindiği bilgisiyle E.",
+    "Lucas şirketin erken başarısı üzerine inşa etti.",
+    "Lucas, şirkete imza attığı yazarlar arasında A.",
+    "Milne, Kenneth Grahame, ayrıca illüstratör W.",
+    "Heath Robinson, H.M. Bateman ve E.H.",
+    "1920'lerde Anthony Hope, Gilbert Keith Chesterton, Henry James, D.",
+    "Lawrence, T.S. Eliot, Ruth Manning-Sanders ve The Arden Shakespeare serilerini içeren bir edebi listeye sahipti.",
+    "Pearson Education Princeton University Press University of Chicago Press Wiley (yayınevi) Henry Holt and Company Addison-Wesley Simon & Schuster Springer Science+Business Media Cengage Simon & Schuster McGraw-Hill"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Methuen_%28%C5%9Firket%29?oldid=36664047",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:49:36Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Methuen (şirket)](https://tr.wikipedia.org/wiki/Methuen_%28%C5%9Firket%29?oldid=36664047) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Methuen (şirket)",
+    "oldid": 36664047,
+    "revision_timestamp": "2026-01-18T15:34:18Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Methuen_%28%C5%9Firket%29?oldid=36664047",
+    "redirected_from": "Methuen (şirket)",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Methuen (şirket)",
+        "oldid": 36664047,
+        "permalink": "https://tr.wikipedia.org/wiki/Methuen_%28%C5%9Firket%29?oldid=36664047"
+      }
+    ],
+    "record_id": "methuen-sirket"
+  }
+}

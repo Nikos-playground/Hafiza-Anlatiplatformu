@@ -1,0 +1,52 @@
+{
+  "id": "tibet-alfabesi",
+  "type": "E5_Event",
+  "title": "Tibet alfabesi",
+  "time_span": {
+    "begin": "1200",
+    "end": "1200"
+  },
+  "actors": [],
+  "place": "Çin",
+  "discipline": "edebiyat",
+  "core_sentence": "Tibet alfabesi (Tibetçe: བོད་ཡིག་; Wylie transliterasyonu: bod yig; : bö yik); Limbu, Lepça ve Phags-pa alfabelerinin de atası olan Tibet merkezli bir alfabedir.",
+  "detail_sentences": [
+    "Tibet alfabesi (Tibetçe: བོད་ཡིག་; Wylie transliterasyonu: bod yig; : bö yik); Limbu, Lepça ve Phags-pa alfabelerinin de atası olan Tibet merkezli bir alfabedir.",
+    "Tibet alfabesi kendisine kaynaklık eden Brahmi yazısı gibi yarı hece yarı alfabe yazısı özelliğindendir.",
+    "yüzyılın başında Eski Tibetçede yapılan imla reformlarından sonra dilin yazımı asla değişmemiş olup günümüz Tibetçesi dünyadaki en eski yazımlardan birisine sahiptir ve de alfabenin kendisinin ve 1200 yıllık yazımının Himalaya dolaylarındaki Tibet dilleri için kullanımı genel bir Tibetli kimliğiyle bağdaşmıştır.",
+    "yüzyılda Tibet imparatoru Songtsen Gampo'nun isteği üzerine Tibetli vekil Thonmi Sambhota tarafından Hindistandaki Brahmi kaynaklı Gupta alfabesinden geliştirilmiştir.",
+    "Tibet alfabesinde, ünsüzler için bazen \"radikaller\" olarak bilinen otuz temel harf bulunur.",
+    "Diğer Hint alfabeleri'nde olduğu gibi, her ünsüz harf bir doğal sesli harf alır; Tibet alfabesinde /a/ şeklindedir.",
+    "Bazı Tibet lehçeleri tonal olsa da, yazının icadı sırasında dilin bir tonu yoktu ve ton için özel bir sembol yoktur.",
+    "Tibet alfabesinde heceler soldan sağa yazılır.",
+    "Heceler tsek (་) ile ayrılır; Birçok Tibetçe kelime tek heceli olduğundan, bu işaret genellikle neredeyse bir boşluk işlevi görür.",
+    "Bununla birlikte, tonlar segmental özelliklerden geliştiğinden, genellikle Tibetçe kelimelerin arkaik yazılışlarıyla doğru bir şekilde tahmin edilebilirler.",
+    "Yazı, 30 ünsüz, 5 ünlü (a, u, e, i, o), bir ters çevrik i, 3 tane de harf altı ünsüzü işareti içerir.",
+    "Kelimeleri bölmek için boşluk kullanılmaz.",
+    "harfi de bağımlı sesli harf işaretlerinin temelidir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Tibet_alfabesi?oldid=35878019",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Tibet alfabesi](https://tr.wikipedia.org/wiki/Tibet_alfabesi?oldid=35878019) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Tibet alfabesi",
+    "oldid": 35878019,
+    "revision_timestamp": "2025-08-21T20:12:06Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Tibet_alfabesi?oldid=35878019",
+    "redirected_from": "Tibet alfabesi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Tibet alfabesi",
+        "oldid": 35878019,
+        "permalink": "https://tr.wikipedia.org/wiki/Tibet_alfabesi?oldid=35878019"
+      }
+    ]
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "id": "naive-bayes-siniflandiricisi",
+  "type": "E5_Event",
+  "title": "Naive Bayes sınıflandırıcısı",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "mantik",
+  "core_sentence": "Naïve Bayes sınıflandırıcı, örüntü tanıma problemine ilk bakışta oldukça kısıtlayıcı görülen bir önerme ile kullanılabilen olasılıksal bir yaklaşımdır.",
+  "detail_sentences": [
+    "Naïve Bayes sınıflandırıcı, örüntü tanıma problemine ilk bakışta oldukça kısıtlayıcı görülen bir önerme ile kullanılabilen olasılıksal bir yaklaşımdır.",
+    "Bu önerme, örüntü tanımada kullanılacak her bir tanımlayıcı öznitelik ya da parametrenin istatistik açıdan bağımsız olması gerekliliğidir.",
+    "Her ne kadar bu önerme Naive Bayes sınıflandırıcının kullanım alanını kısıtlasa da istatistik bağımsızlık koşulu esnetilerek kullanıldığında da daha karmaşık yapay sinir ağları gibi metotlarla karşılaştırabilir sonuçlar vermektedir.",
+    "Bir Naive Bayes sınıflandırıcı, her özniteliğin birbirinden koşulsal bağımsız olduğu ve öğrenilmek istenen kavramın tüm bu özniteliklere koşulsal bağlı olduğu bir Bayes ağı olarak da düşünülebilir.",
+    "Naïve Bayes sınıflandırıcısı adını İngiliz matematikçi Thomas Bayes'ten (yak.",
+    "Naive Bayes sınıflandırıcısı Bayes teoreminin bağımsızlık önermesiyle basitleştirilmiş halidir.",
+    "Bayes teoremi aşağıdaki denklemle ifade edilir; P(A|B) = \\frac{P(B | A)\\, P(A)}{P(B)} P(A|B) ; B olayı gerçekleştiği durumda A olayının meydana gelme olasılığıdır (bakınız koşullu olasılık) P(B|A) ; A olayı gerçekleştiği durumda B olayının meydana gelme olasılığıdır P(A) ve P(B) ; A ve B olaylarının önsel olasılıklarıdır.",
+    "Burada önsel olasılık Bayes teoreminine öznellik katar.",
+    "Diğer bir ifadeyle örneğin P(A) henüz elde veri toplanmadan A olayı hakkında sahip olunan bilgidir.",
+    "Diğer taraftan P(B|A) ardıl olasılıktır çünkü veri toplandıktan sonra, A olayının gerçekleşmiş olduğu durumlarda B olayının gerçekleşme ihtimali hakkında bilgi verir.",
+    "Naive Bayes Sınıflandırması Makine öğreniminde öğreticili öğrenme alt sınıfındadır.",
+    "Daha açık bir ifadeyle sınıflandırılması gereken sınıflar(kümeler) ve örnek verilerin hangi sınıflara ait olduğu bellidir.",
+    "E-posta kutusuna gelen e-postaların spam olarak ayrıştırılması işlemi buna örnek verilebilir.",
+    "Bu örnekte spam e-posta ve spam olmayan e-posta ayrıştırılacak iki sınıfı temsil eder.",
+    "Elimizdeki spam ve spam olmayan e-postalardan yaralanarak gelecekte elimize ulaşacak e-postaların spam olup olmadığına karar verecek bir Algoritma da öğreticili makine öğrenmesine örnektir.",
+    "Sınıflandırma işleminde genel olarak elde bir örüntü (pattern) vardır.",
+    "Buradaki işlem de bu örüntüyü daha önceden tanımlanmış sınıflara sınıflandırmaktır.",
+    "Her örüntü nicelik (feature ya da parametre) kümesi tarafından temsil edilir.",
+    "Yine yukarıda bahsedilen spam e-posta örneğinden devam edilecek olunursa; Posta kutumuzda bulunan spam e-postaları spam olmayan e-postalardan ayıran parametrelerden oluşan bir küme, mesela ikramiye,ödül gibi sözcüklerden oluşan, nicelik kümesine örnektir.",
+    "Matematiksel bir ifadeyle nicelik kümesi; x(i), i = 1, 2, . . ., L , ise x = [x(1), x(2), . . . , x(L)]^T ∈ R L L-boyutlu nicelik vektörünü oluşturur.",
+    "Elimizde sınıfı belli olmayan bir örüntü olsun.",
+    "Bu durumda x = [x(1), x(2), . . . , x(L)]^T ∈ R L sınıfı belli olmayan örüntünün L-boyutlu nicelik vektörüdür.",
+    "Spam e-posta örneğinden gidecek olursak spam olup olmadığını bilmediğimiz yeni bir e-posta sınıfı belli olmayan örüntüdür.",
+    "Yine S i x'in atanacağı sınıf ise; Bayes karar teorisine göre x sınıf S i 'ya aittir eğer P(S_i |x) > P(S_j |x) , ∀j \\neq,i diğer bir ifadeyle eğer P(x |S_i)P(S_i) > P(x|S_j )P(S_j) , ∀j \\neq,i Naive Bayes sınıflandırması.",
+    "Verilen bir x'in (x = [x(1), x(2), . . ., x(L)] T ∈ R L ) sınıf S i 'ye ait olup olmadığına karar vermek için kullanılan yukarıda formüle edilen Bayes karar teoreminde istatistik olarak bağımsızlık önermesinden yararlanılırsa bu tip sınıflandırmaya Naive bayes sınıflandırılması denir.",
+    "Matematiksel bir ifadeyle P(x |S_i)P(S_i) > P(x|S_j )P(S_j) , ∀j \\neq,i ifadesindeki P(x |S_i) terimi yeniden aşağıdaki gibi yazılır P(x |S_i)\\approx\\prod_{k=1}^L P(x_k|S_i) böylece Bayes karar teoremi aşagıdaki şekli alır.",
+    "Bayes karar teorisine göre x sınıf S i 'ya aittir eğer P(S_i)\\prod_{k=1}^L P(x_k|S_i)>P(S_j)\\prod_{k=1}^L P(x_k|S_j) P(S_i) ve P(S_j ) i ve j sınıflarının öncel olasılıklarıdır.",
+    "Elde olan veri kümesinden değerleri kolayca hesaplanabilir.",
+    "Naive bayes sınıflandırıcının kullanım alanı her ne kadar kısıtlı gözükse de yüksek boyutlu uzayda ve yeterli sayıda veriyle x'in (nicelik kümesi) bileşenlerinin istatistik olarak bağımsız olması koşulu esnetilerek başarılı sonuçlar elde edilebilinir.",
+    "Theodoridis, Sergios and Koutroumbas, Konstantinos.",
+    "Rouveirol, edited by Claire Nellec, Cine.",
+    "Machine Learning: ECML-98 10th European Conference on Machine Learning Chemnitz, Germany, April 2123, 1998 Proceedings.",
+    "Naive Bayes örneği (python) Naive Bayes (matlab) Naive Bayes ile ürün sınıflandırma örneği (C++)"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Naive_Bayes_s%C4%B1n%C4%B1fland%C4%B1r%C4%B1c%C4%B1s%C4%B1?oldid=37207152",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T21:14:36Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Naive Bayes sınıflandırıcısı](https://tr.wikipedia.org/wiki/Naive_Bayes_s%C4%B1n%C4%B1fland%C4%B1r%C4%B1c%C4%B1s%C4%B1?oldid=37207152) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Naive Bayes sınıflandırıcısı",
+    "oldid": 37207152,
+    "revision_timestamp": "2026-05-23T15:15:12Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Naive_Bayes_s%C4%B1n%C4%B1fland%C4%B1r%C4%B1c%C4%B1s%C4%B1?oldid=37207152",
+    "redirected_from": "Naive Bayes sınıflandırıcısı",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Naive Bayes sınıflandırıcısı",
+        "oldid": 37207152,
+        "permalink": "https://tr.wikipedia.org/wiki/Naive_Bayes_s%C4%B1n%C4%B1fland%C4%B1r%C4%B1c%C4%B1s%C4%B1?oldid=37207152"
+      }
+    ],
+    "record_id": "naive-bayes-siniflandiricisi"
+  }
+}

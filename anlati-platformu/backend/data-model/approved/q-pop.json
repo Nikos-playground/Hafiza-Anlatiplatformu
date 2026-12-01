@@ -1,0 +1,56 @@
+{
+  "id": "q-pop",
+  "type": "E5_Event",
+  "title": "Q-pop",
+  "time_span": {
+    "begin": "2000",
+    "end": "2018"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "sosyoloji",
+  "core_sentence": "Q-pop veya Qazaq pop, Kazakistan kökenli bir müzik türüdür.",
+  "detail_sentences": [
+    "Q-pop veya Qazaq pop, Kazakistan kökenli bir müzik türüdür.",
+    "Q-pop, Batının pop müziği ile Kazakistan'ın Hip hop, EDM, R&B ve Toi-pop unsurlarının birleştirilmesi ve Güney Kore'nin K-pop kültüründen esinlenilmesi ile oluşmuştur.",
+    "Tür ilk kez 2015'te, ilk Q-pop grubu olan Ninety One'ın çıkışıyla ortaya çıktı.",
+    "O zamandan beri Q-pop, Kazakistanlı gençler giderek popülerleşti, daha fazla Q-pop grupları veya sanatçıları çıkış yaptı.",
+    "2000'li yılların ortalarında Kore draması ve Kore filmlerinin ülkeye girmesiyle, Kazakistan Kore Dalgası'nı yaşadı.",
+    "İnternetin erişilebilirliğinin artmasıyla desteklenen bu dalga, Kazakistanlılar arasında Güney Kore pop kültürüdaha fazla ilgi gördü.",
+    "Bu da Kazakistan'daki K-pop müzik türünün popülerleşmesine yardımcı oldu.",
+    "K-pop, çekici, daha az kısıtlayıcı ve eşsiz bir tür olarak kabul edilir.",
+    "Kazakistan'daki k-pop'un yüksek popülaritesi, 2014 yılında JUZ Entertainment'ın ilk Q-pop grubu Ninety One'ı kurmasına teşvik etti.",
+    "Grup 2015 yılında çıkış yaptıktan sonra, yüksek kaliteli müziği ve şarkılarında Kazakça kullanımı nedeniyle Kazakistan, Türkiye ve diğer ülkelerin gençleri arasında anında popüler oldu.",
+    "Q-pop, gençler arasında Kazakça ve Latin alfabesinin kullanımını teşvik etmek ve yaygınlaştırmak için hem Kazakistan hükûmeti'nden hem de halktan destek alıyor.",
+    "Bununla birlikte toplumun gelenekselci kesimi, özellikle sanatçılarının sahnede ortaya çıkmasına karşı çeşitli eleştiriler yaptı.",
+    "2018'den beri, genellikle Sonbahar'da Almatı'da düzenlenen Q-Fest adlı yıllık bir Q-pop müzik festivali de bulunmaktadır.",
+    "10iz DNA Mad Men Ninety One Sevenlight Kız grupları.",
+    "ASHAD (ex AJ) Arsenaleen AZ (Ninety One) Bala (Ninety One) Kyle Ruh Madi Rymbaev Ne1tron (DNA) Kadın solistler.",
+    "ALBA Ayree C.C. TAY Diuoou Malika Yes Polina Max Ziruza İlişkili sanatçılar."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Q-pop?oldid=36946267",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:27:33Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Q-pop](https://tr.wikipedia.org/wiki/Q-pop?oldid=36946267) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Q-pop",
+    "oldid": 36946267,
+    "revision_timestamp": "2026-03-18T15:10:11Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Q-pop?oldid=36946267",
+    "redirected_from": "Q-pop",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Q-pop",
+        "oldid": 36946267,
+        "permalink": "https://tr.wikipedia.org/wiki/Q-pop?oldid=36946267"
+      }
+    ],
+    "record_id": "q-pop"
+  }
+}

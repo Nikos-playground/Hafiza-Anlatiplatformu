@@ -1,0 +1,49 @@
+{
+  "record_id": "mustafa-isen",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "bilge-karasu",
+      "title": "Bilge Karasu",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "istanbul-universitesi-edebiyat-fakultesi",
+      "title": "İstanbul Üniversitesi Edebiyat Fakültesi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "radyo",
+      "title": "Radyo",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "salihli-siir-ikindileri",
+      "title": "Salihli Şiir İkindileri",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "sinirli-sorumlu-yazar-ve-cevirmenler-yayin-uretim-kooperatifi",
+      "title": "Sınırlı Sorumlu Yazar ve Çevirmenler Yayın Üretim Kooperatifi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "turk-edebiyati-dergi",
+      "title": "Türk Edebiyatı (dergi)",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "turkcede-italyan-edebiyati",
+      "title": "Türkçede İtalyan edebiyatı",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

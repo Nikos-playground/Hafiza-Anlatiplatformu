@@ -1,0 +1,70 @@
+{
+  "id": "film-teorisi",
+  "type": "E5_Event",
+  "title": "Film Teorisi",
+  "time_span": {
+    "begin": "1910",
+    "end": "1970"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "sosyoloji",
+  "core_sentence": "Film teorisi, sinemayı yalnızca bir anlatı veya eğlence aracı olarak değil; felsefi, estetik ve ideolojik boyutları olan derinlemesine bir disiplin olarak ele alan akademik bir alandır.",
+  "detail_sentences": [
+    "Film teorisi, sinemayı yalnızca bir anlatı veya eğlence aracı olarak değil; felsefi, estetik ve ideolojik boyutları olan derinlemesine bir disiplin olarak ele alan akademik bir alandır.",
+    "Bu alanın temel amacı, tek bir filmin \"ne anlattığına\" odaklanmaktan ziyade, sinemanın bir sanat formu olarak \"nasıl çalıştığını\" ve izleyici üzerindeki etkilerini çözümlemektir.",
+    "Sinemanın gerçeklikle olan bağını, kendine has dilini ve toplumsal işlevini sorgulayan bu teori; dilbilim den psikanalize, sosyoloji den sanat tarihi ne kadar pek çok farklı disiplinden beslenerek sinemanın doğasına dair kavramsal bir çerçeve çizer.",
+    "Bu noktada film teorisini, günlük dildeki \"film eleştirmenliği\" ile karıştırmamak gerekir.",
+    "Film eleştirisi genellikle belirli bir yapıma odaklanarak; oyunculuk, teknik başarı veya senaryo gibi unsurları izleyici için bir rehber niteliğinde değerlendirir.",
+    "Film teorisi ise çok daha soyut bir düzeyde hareket eder; tekil filmleri birer örneklem olarak kullansa da asıl amacı sinemanın ideolojik, estetik ve felsefi yapısını, yani sinemanın özünde \"ne olduğunu\" tartışmaya açmaktır.",
+    "Sinemanın ilk yıllarında (1910-1920’ler), teorisyenler daha çok \"Sinema bir sanat mıdır?\" sorusuna yanıt aradılar.",
+    "Bu dönemde sinemanın tiyatrodan farklı olduğu, özellikle kurgu ve kamera açılarıyla özgün bir dil yarattığı vurgulandı.",
+    "Erken film teorisyenlerinden , sinemayı diğer klasik sanat dallarıyla harmanlayan bir yaklaşımla \"Yedinci Sanat\" olarak adlandırdı ve bu tanımı literatüre kazandırdı.",
+    "1920'lerde Sovyet montajcıları, kurgunun ideolojik ve psikolojik gücüne odaklanırken; II.",
+    "Dünya Savaşı sonrasında Fransız Yeni Dalgası ve André Bazin gibi teorisyenler, sinemanın \"gerçekliği olduğu gibi yansıtma\" yeteneğine dikkat çektiler.",
+    "Film teorisi, yıllar içinde farklı perspektiflere ayrılmıştır: 1.",
+    "Dünya Savaşı öncesi ve hemen sonrasını kapsayan bu dönem, iki ana kutup üzerinden şekillenmiştir: Biçimcilik (Formalizm): Sinemanın gerçekliği yeniden inşa etme gücüne, teknik yapısına, ışık kullanımına, kurguya ve sesin nasıl düzenlendiğine odaklanır.",
+    "Bu yaklaşıma göre sinemanın gücü, gerçekliği manipüle etme ve yeniden inşa etme yeteneğinden gelir.",
+    "Sovyet Montaj Teorisi bu yaklaşımın en önemli örneğidir; Sergey Ayzenştayn gibi yönetmenler, montajın görüntüler arasında yeni anlamlar yarattığını savunmuştur.",
+    "Gerçekçilik (Realizm): André Bazin gibi teorisyenler, sinemanın asıl başarısının, hayatı en saf ve müdahalesiz haliyle kaydetmek (mekanik röprodüksiyon) olduğunu savunur.",
+    "Uzun çekimler ve derin odak kullanımı bu teorinin temel taşlarındandır.",
+    "1960’lardan itibaren film teorisi ve sinema çalışmaları; dilbilim, psikanaliz, feminizm, yapısalcılık, Marksizm ve göstergebilim gibi farklı alanlarla dirsek temasına geçti.",
+    "Bu dönemde sinema, toplumdaki güç ilişkilerini ve bilinçaltını yansıtan bir göstergeler sistemi olarak incelenmeye başlandı.",
+    "Auteur Teorisi: Fransız Cahiers du Cinéma dergisi çevresinde şekillenen bu kuram, bir filmin asıl \"yazarının\" (auteur) yönetmen olduğunu savunur.",
+    "Bu yaklaşıma göre yönetmen, sadece senaryoyu uygulayan bir teknik görevli değil; tüm eserlerinde kendine has bir üslup, görsel imza ve dünya görüşü ortaya koyan asıl yaratıcı güçtür.",
+    "Göstergebilim ve Psikanaliz: Sinemayı bir göstergeler sistemi ve \"dil\" olarak çözümleyen bu yaklaşım, özellikle gibi isimlerle ön plana çıkmıştır.",
+    "Psikanalitik film teorisi ise perdedeki görüntünün izleyicinin bilinçaltıyla kurduğu bağı odağa alır; bu doğrultuda sinemanın arzu, özdeşleşme ve \"bakış\" (gaze) üzerinden nasıl bir psikolojik deneyim sunduğunu inceler.",
+    "Feminist Film Teorisi: 1970'lerde Laura Mulvey 'in çalışmalarıyla ivme kazanan bu teori, sinemadaki kadın temsilini ve toplumsal cinsiyet rollerini sorgular.",
+    "Literatüre kazandırdığı \"eril bakış\" (male gaze) kavramıyla, kameranın ve anlatının nasıl erkek egemen bir bakış açısıyla inşa edildiğine dair eleştirel bir çözümleme sunar.",
+    "Tür Teorisi: Filmleri Western, Korku veya Kara Film gibi belirli kategoriler altında sınıflandırarak inceler.",
+    "Bu teori, filmlerin kullandığı ortak görsel kalıpları, anlatı yapılarını ve bu türlerin izleyicideki toplumsal karşılıkları ile beklentilerini analiz eder.",
+    "Günümüzde film teorisi, dijital teknolojilerin ve internetin sinema üzerindeki dönüştürücü etkilerini de odağına almıştır.",
+    "Bilgisayar tabanlı görüntü ler (CGI), sanal gerçeklik (VR) ve yeni medya platformları, geleneksel \"sinematik görüntü\" kavramının sınırlarını zorlamaktadır.",
+    "Modern teorisyenler, izleyicinin artık yalnızca perde karşısında pasif bir gözlemci olmadığını; aksine dijitalleşmeyle birlikte anlatının ve etkileşimli süreçlerin aktif bir parçası haline geldiğini savunmaktadır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Film_Teorisi?oldid=37937438",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:13:11Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Film Teorisi](https://tr.wikipedia.org/wiki/Film_Teorisi?oldid=37937438) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Film Teorisi",
+    "oldid": 37937438,
+    "revision_timestamp": "2026-09-11T21:07:40Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Film_Teorisi?oldid=37937438",
+    "redirected_from": "Film Teorisi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Film Teorisi",
+        "oldid": 37937438,
+        "permalink": "https://tr.wikipedia.org/wiki/Film_Teorisi?oldid=37937438"
+      }
+    ],
+    "record_id": "film-teorisi"
+  }
+}

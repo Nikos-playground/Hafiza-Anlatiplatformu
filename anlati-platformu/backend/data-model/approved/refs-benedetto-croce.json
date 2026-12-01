@@ -1,0 +1,49 @@
+{
+  "record_id": "benedetto-croce",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "altyapi-ve-ustyapi",
+      "title": "Altyapı ve üstyapı",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "animizm",
+      "title": "Animizm",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bilincsiz-cikarsama",
+      "title": "Bilinçsiz çıkarsama",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "carlo-michelstaedter",
+      "title": "Carlo Michelstaedter",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "daniel-dennett",
+      "title": "Daniel Dennett",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "dilbilim",
+      "title": "Dilbilim",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "dogrudan-ve-dolayli-gercekcilik",
+      "title": "Doğrudan ve dolaylı gerçekçilik",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

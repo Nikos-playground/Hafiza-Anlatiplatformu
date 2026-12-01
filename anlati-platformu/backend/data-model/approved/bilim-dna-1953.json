@@ -1,0 +1,102 @@
+{
+  "id": "bilim-dna-1953",
+  "type": "E5_Event",
+  "title": "DNA Yapısı: Watson ve Crick",
+  "time_span": {
+    "begin": "1953",
+    "end": "1953"
+  },
+  "actors": [
+    "James Watson",
+    "Francis Crick",
+    "Rosalind Franklin"
+  ],
+  "place": "Cambridge",
+  "discipline": "bilim",
+  "core_sentence": "Watson ve Crick, DNA'nın çift sarmal yapısını ortaya koydu.",
+  "detail_sentences": [
+    "DNA yapısı, hem tek iplikli hem çift iplikli DNA'da çeşitli biçimler gösterir. Hücreler için DNA'nın yapısıyla ilişkili olan DNA'nın mekanik yapısı hücreler için önemli bir sorun yaratır.",
+    "DNA'nın aşırı uzunluğunun (bir kromozomdaki DNA'nın uzunluğu 10 cm'yi bulabilir), onun sertliğinin ve sarmal yapısının bir sonucu olarak, hücre DNA'sının düzenlenebilmesi için histon gibi yapısal proteinler ve topoizomeraz ve helikaz gibi enzimler evrimleşmiştir.",
+    "DNA'nın özellikleri onun moleküler yapısı ve dizisi ile yakından ilişkilidir.",
+    "DNA'nın mekanik yapısını doğrudan ölçebilen deneysel teknikler nispeten yenidir ve çözelti içinde yüksek çözünümlü görüntüleme genelde zordur.",
+    "Bir baz çiftinin geometrisi 6 koordinat ile tanımlanabilir: yükselti, burulma, kayma, ötelenme, yatıklık ve yalpa (İngilizce rise, twist, slide, shift, tilt, ve roll).",
+    "Bu değerler DNA molekülündeki her bir baz çiftinin uzaydaki konum ve doğrultusunu, sarmalda kendisinden bir evvelkine göreli olarak tam olarak tanımlar.",
+    "Pervane burulması(Propeller twist): Aynı baz çiftindeki bir bazın düzleminin diğerinin düzlemine göre açısı",
+    "Öteleme (Shift) : Baz çifti düzleminde bir bazın ötekine göre kayma oranı, küçük oyuktan büyük oyuk doğrultusunda.",
+    "Kayma (Slide) : Baz çifti düzleminde bir iplikten ötekine doğru kayma.",
+    "Baz çift düzlemini uzun ekseni etrafında dönmesi (Roll): rotation around this axis.",
+    "Hatve (Pitch) : Sarmalda bir tam dönüşteki baz çifti sayısı",
+    "Yatıklık ve yalpa, ardışık baz çiftlerinin daha az paralel olmasına neden olur ve bunlar tipik olarak küçük değerlerdir.",
+    "Bilimsel literatürde yatıklık (İngilizce \"tilt\") başka bir anlamda da kullanılabilir; ilk baz çifti ekseninin, sarmal eksenine olan diklikten olan sapması için de bu terim kullanılabilir.",
+    "Bu anlam, ardışık iki baz çifti arasındaki kaymaya karşılık gelir ve sarmal-tabanlı koordinatlarda daha uygun olarak \"eğim\" (İng.",
+    "Çifte sarmal her 10,4-10,5 baz çifti için bir tam dönüş yapar.",
+    "Bu burulma sıklığı (sarmal hatvesi), her bir bazın komşularına yaptığı istifleme (İng.",
+    "DNA halkalaşması için optimal uzunluk 400 baz çiftidir (136 nm uzunluk), DNA sarmalındaki dönmelerin sayısı tam sayı olmak zorundadır.",
+    "Francis Crick DNA süpersarımlarında bağlantı sayısının önemini ilk öneren kişilerden olmuştur.",
+    "1976'da yayımlanan bir makalede, Crick problemi dile getirmiştir",
+    "Eğer çift iplikli sarmal DNA'nın uçları birleştirilip bir halka oluşursa iplikler topolojik anlamda düğümlenmiş olurlar.",
+    "James Dewey Watson (6 Nisan 1928 - 6 Kasım 2025), 1954 yılında yaptığı çalışma ile DNA'nın ikili sarmal yapısını, araştırmacı Francis Crick ile keşfederek Nobel Ödülü almış bilim adamıdır.",
+    "Chicago Üniversitesinde zooloji öğrenimi gördükten sonra 1950 yılında Indiana Üniversitesinde doktora yaptı.",
+    "1950 ve 1953 yılları arası önce Kopenhag, sonra da Cambridge Üniversitesi'nde DNA'nın yapı çözümü konusunda çalışmalarda bulundu.",
+    "Cambridge Üniversitesinden Francis Crick ile giriştiği çalışmalar sonuç verdi ve 1953 yılında Nature dergisinde 900 kelimeden oluşan makalelerinin yayınlanmasıyla bilim adına önemli bir karanlık bölüm aydınlanmış oldu.",
+    "Ancak bu keşif içinde Londra'daki King's Kolejinde kristalograf olarak çalışan Rosalind Franklin'in de katkısı büyüktür.",
+    "DNA'nın çift sarmal olduğunun bulunmasında Rosalind Franklin'in X ışını resimleri kilit rol oynamıştır.",
+    "James Watson 1956'da Harvard Üniversitesi'nde Moleküler Biyoloji ve Biyokimya Profesörlüğüne getirildi.",
+    "1962 yılında Dr.Crick'le DNA'nın 3 boyutlu yapısını keşfetmelerinden dolayı Nobel Ödülü'ne layık bulundular.",
+    "1967 yılında ise The Double Helix: A Personal Account of the Discovery of the Structure of DNA (İkili Sarmal : DNA Yapı Çözümünün Öyküsü) adlı, DNA'nın ayrıntılı çözüm öyküsünü içeren kitabını yazdı.",
+    "Watson ve Maurice Wilkins ile beraber DNA molekülünün yapısını keşfederek 1962 Nobel Fizyoloji veya Tıp Ödülü'nü paylaşmıştır.",
+    "Başka konformasyonlar da olasıldır; A-DNA, B-DNA, C-DNA, D-DNA, E-DNA, L-DNA(D-DNA'nın enatiomerik yapısı), P-DNA, S-DNA, Z-DNA, v.s.",
+    "Çözeltideki DNA'nın rijit bir yapısı yoktur, termal titreşimler ve su molekülleri ile çarpışmalar nedeniyle sürekli değişen bir konformasyona sahiptir ve bu yüzden rijitliğin klasik ölçümleri mümkün değildir.",
+    "Bu aşırı gerilmiş DNA için önerilen yapı \"P-biçimli DNA\" olarak adlandırılmıştır, DNA'nın yapısı daha bilinmezken bu yapıyı önermiş olan Linus Pauling'e atfen.",
+    "DNA'nın sıkıştırılıncaki mekanik yapısı betimlenmemiştir, polimerin sıkıştırıcı kuvvet altın bükülmesini engellemenin teknik zorluklarından dolayı.",
+    "DNA'nın okunması veya ona bağlanmasıyla ilgili her hücresel süreç, onun tanınması, paketlenmesi veya değişime uğratılmasına etki edecek şekilde onun mekanik yapılarını da kullanır ya da değiştirir.",
+    "Buna rağmen, bilimciler bu polimerin mekanik özellikleri hakkında büyük miktarda veri üretmişlerdir ve DNA'nın mekanik özelliklerinin hücresel süreçlere olan etkileri halen aktif olarak araştırılmakta olan bir konudur.",
+    "Çoğu hücrede bulunan DNA'nın uzunluk bakımından mikroskobik olduğunu belirtmek önemlidir—her bir insan kromozomundaki DNA birkaç santimetre uzunluğundadır.",
+    "Dolayısıyla, hücreler DNA'yı içlerinde taşıyabilmek için onu sıkıştırmak veya \"paketlemek\" zorundadırlar. Ökaryotlarda, histon olarak adlandırılan makara gibi proteinler etrafından DNA'nın sarılması ile bu gerçekleşir.",
+    "A-DNA ve B-DNA'nın X-işini kırınım örüntülerinin ilk yayımlanan raporları Patterson transformlarına dayanan analizler kullanmış, bunlar buzağı timus DNA'sının yönlendirilmiş lifleri için sınırlı miktarda yapısal bilgi sağlamışlardı.",
+    "Buna karşın, Bessel fonksiyonlarının Fourier transformu ve DNA moleküler modelleri kullanılarak yapılan standart analizler, A-DNA ve Z-DNA'nın X-ışını kırınım örüntülerinin analizinde rutin olarak hâlâ kullanılmaktadır.",
+    "A yapısı, sadece su kaybetmiş (dehidrate) DNA örneklerinde (kristalografik deneylerde olduğu gibi) ve belki DNA-RNA ipliklerinin hibrit eşleşmelerinde görülebildiği muhtemel sayılmaktadır.",
+    "Hücrelerde DNA'nın metilasyona uğramış kısımları Z-DNA geometrisini sahip olabilir.",
+    "DNA'nın B biçimi her 10,4-10,5 bç bir tam dönüş yapar, torsiyon gerilimi olmayınca.",
+    "DNA'nın sarmal olmayan biçimleri de betimlenmiştir, örneğin yan yana ve üçlü sarmal biçimleri.",
+    "Bunların her biri DNA'nın hücre içindeki yeteneklerine belli sınırlamalar getirir.",
+    "Burulma/torsiyonal tutukluğu, DNA'nın halkasallaşmasına ve DNA'ya bağlanan proteinlerin birbirlerine göreceli doğrultusuna etki eder.",
+    "Bükülme/eksensel tutukluğu DNA'nın sarılmasına, onun halkasallaşmasına ve proteinlerle etkileşimine etki eder.",
+    "Sulu çözeltilerde ortalama süreğenlik uzunluğu 46-50 nm veya 140-150 baz çiftidir (DNA'nın çapı 2 nm'dir), ama bu değer büyük çeşitlilik gösterebilir.",
+    "DNA'nın belli bir kısmının süreğenlik uzunluğu kısmen onun dizisine bağlı olduğu için büyük bir varyasyon gösterebilir.",
+    "DNA'nın entropik esnekliği standart polimer fiziği modelleri (Kratky-Porod solucan benzeri zincir modeli gibi) ile dikkate değer derecede uyumludur."
+  ],
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/DNA%27n%C4%B1n_yap%C4%B1s%C4%B1?oldid=36438618",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-23T18:51:48Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - DNA'nın yapısı](https://tr.wikipedia.org/wiki/DNA%27n%C4%B1n_yap%C4%B1s%C4%B1?oldid=36438618), [Vikipedi - James Dewey Watson](https://tr.wikipedia.org/wiki/James_Dewey_Watson?oldid=38625586) ve [Vikipedi - Francis Crick](https://tr.wikipedia.org/wiki/Francis_Crick?oldid=38387413) sayfalarından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "DNA'nın yapısı",
+    "oldid": 36438618,
+    "revision_timestamp": "2026-11-23T18:51:48Z",
+    "permalink": "https://tr.wikipedia.org/wiki/DNA%27n%C4%B1n_yap%C4%B1s%C4%B1?oldid=36438618",
+    "redirected_from": "DNA'nın yapısı",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "DNA'nın yapısı",
+        "oldid": 36438618,
+        "permalink": "https://tr.wikipedia.org/wiki/DNA%27n%C4%B1n_yap%C4%B1s%C4%B1?oldid=36438618"
+      },
+      {
+        "article": "James Dewey Watson",
+        "oldid": 38625586,
+        "permalink": "https://tr.wikipedia.org/wiki/James_Dewey_Watson?oldid=38625586"
+      },
+      {
+        "article": "Francis Crick",
+        "oldid": 38387413,
+        "permalink": "https://tr.wikipedia.org/wiki/Francis_Crick?oldid=38387413"
+      }
+    ]
+  }
+}

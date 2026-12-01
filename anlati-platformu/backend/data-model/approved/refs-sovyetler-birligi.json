@@ -1,0 +1,50 @@
+{
+  "record_id": "sovyetler-birligi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "sovyetler-birligi-ulusal-ekonomi-yuksek-sovyeti",
+      "title": "Sovyetler Birliği Ulusal Ekonomi Yüksek Sovyeti",
+      "score": 0.99,
+      "reason": "Ortak kavram: ekonomik"
+    },
+    {
+      "id": "soguk-1947",
+      "title": "Soğuk Savaş",
+      "score": 0.99,
+      "reason": "Ortak kavram: batı"
+    },
+    {
+      "id": "kudus-arkeoloji-parki",
+      "title": "Kudüs Arkeoloji Parkı",
+      "score": 0.99,
+      "reason": "Ortak kavram: birinci"
+    },
+    {
+      "id": "vladimir-lenin",
+      "title": "Vladimir Lenin",
+      "score": 0.99,
+      "reason": "Ortak kavram: aldı"
+    },
+    {
+      "id": "bilim-bilgisayar-1945",
+      "title": "Bilgisayar: ENIAC",
+      "score": 0.99,
+      "reason": "Ortak kavram: ocak"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "kira-makarova",
+      "title": "Kira Makarova",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "azerbaycan-turkiye-iliskileri",
+      "title": "Azerbaycan-Türkiye ilişkileri",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

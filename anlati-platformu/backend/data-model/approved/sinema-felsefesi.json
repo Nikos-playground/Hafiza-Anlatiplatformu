@@ -1,0 +1,56 @@
+{
+  "id": "sinema-felsefesi",
+  "type": "E5_Event",
+  "title": "Sinema felsefesi",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "felsefe",
+  "core_sentence": "Sinema felsefesi veya alternatif olarak film felsefesi, estetiğin ana odağına sinemayı koyan bir dalıdır.",
+  "detail_sentences": [
+    "Sinema felsefesi veya alternatif olarak film felsefesi, estetiğin ana odağına sinemayı koyan bir dalıdır.",
+    "Sinema felsefesi genellikle sinema kuramı ve sinema çalışmaları ile öne çıkar.",
+    "Sinema ile ilgili ilk felsefi soruşturmayı yapan kişi Hugo Münsterberg'tir.",
+    "Sessiz sinema döneminde, onu tiyatrodan ayıranın ne olduğu konusunda kafa yordu.",
+    "Yakın çekim, geri dönüş ve düzenlemenin sinemanın doğasında olduğu kanaatine vardı.",
+    "Filmlerde görüntü ile sesin senkronize edildiği dönemin başlamasıyla Rudolf Arnheim, önceki filmlerin daha üstün olduğunu savundu.",
+    "Ona göre, sinema yalnızca hareket eden bedenlerin izleneceği benzersiz bir sanat formu olmaktan çıkmıştı.",
+    "Ses ve görüntünün aynı anda takip edilmesini zorunlu hale getiren bir sanata dönüşmüştü.",
+    "Arnheim'in tersine André Bazin, filmlerde ses olup olmamasının çok da önemli olmadığını savundu.",
+    "Filmin fotoğrafla olan temel ilişkisinin onun gerçekçi bir yönünün olduğunu düşünüyordu.",
+    "Filmin gerçek dünyayı yakalama yeteneğinin olduğunu vurguladı.",
+    "Walking Life filminde Bazin'in kuramı işlenmiştir.",
+    "Filmde karakter, her anın Tanrı'nın bir yönünü yakadığını söyler.",
+    "Noël Carroll ise daha önce yapılan film veya sinema tanımlarının meselenin doğasını oldukça daralttığını ve bir film türünden filmlerin veya sinemanın tamamını yorumladıklarını savunmuştur.",
+    "Bazin'in gerçekçi kuramı Caroll'un itirazına rağmen filozoflarca kabul görmüştür.",
+    "Filmin gerçekliği yansıttığını savunan şeffaflık tezi ise Kendall Walton tarafından dillendirilmiştir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Sinema_felsefesi?oldid=33571158",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:28:28Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Sinema felsefesi](https://tr.wikipedia.org/wiki/Sinema_felsefesi?oldid=33571158) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Sinema felsefesi",
+    "oldid": 33571158,
+    "revision_timestamp": "2024-07-28T01:18:57Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Sinema_felsefesi?oldid=33571158",
+    "redirected_from": "Sinema felsefesi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Sinema felsefesi",
+        "oldid": 33571158,
+        "permalink": "https://tr.wikipedia.org/wiki/Sinema_felsefesi?oldid=33571158"
+      }
+    ],
+    "record_id": "sinema-felsefesi"
+  }
+}

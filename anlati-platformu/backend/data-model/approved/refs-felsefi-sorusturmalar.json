@@ -1,0 +1,50 @@
+{
+  "record_id": "felsefi-sorusturmalar",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "tractatus-logico-philosophicus",
+      "title": "Tractatus Logico-Philosophicus",
+      "score": 0.99,
+      "reason": "Ortak kavram: dil"
+    },
+    {
+      "id": "dilci-felsefe",
+      "title": "Dilci felsefe",
+      "score": 0.99,
+      "reason": "Ortak kavram: dil"
+    },
+    {
+      "id": "onatas-filozof",
+      "title": "Onatas (filozof)",
+      "score": 0.99,
+      "reason": "Ortak kavram: adlı"
+    },
+    {
+      "id": "george-dickie-filozof",
+      "title": "George Dickie (filozof)",
+      "score": 0.99,
+      "reason": "Ortak kavram: birçok"
+    },
+    {
+      "id": "felsefe",
+      "title": "Felsefe",
+      "score": 0.99,
+      "reason": "Ortak kavram: birçok"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "mustafa-kemal-ataturk-3",
+      "title": "Mustafa Kemal Atatürk",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "matematik",
+      "title": "Matematik",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

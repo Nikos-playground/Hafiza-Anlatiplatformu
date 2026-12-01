@@ -1,0 +1,55 @@
+{
+  "id": "moskova-tarihi-camii",
+  "type": "E5_Event",
+  "title": "Moskova Tarihi Camii",
+  "time_span": {
+    "begin": "1816",
+    "end": "1993"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "tarih",
+  "core_sentence": "Moskova Tarihi Camii (, ), Yapımı 1816-1823 rekonstrüksiyonu da 1991-1993'te yapılan Moskova'nın en eski camisi.",
+  "detail_sentences": [
+    "Moskova Tarihi Camii (, ), Yapımı 1816-1823 rekonstrüksiyonu da 1991-1993'te yapılan Moskova'nın en eski camisi.",
+    "Moskova Zamoskvorechye, Bolshaya Tatarskaya caddesinde bulunan Moskova'nın en eski cami.",
+    "1823 yılında tatarlar tarafından ibadete açıldı.",
+    "1816 yılında Moskova'da yaşayan müslüman tüccarlar Makay Abdulov, Nadran İzmaylov, Mirza Radi Navruzov ve Mula Abdula Uzbekov Rus Çarı I.",
+    "Aleksandr'a Kazan'daki ve St. Petersburg'daki taştan yapılmış minareli camiler gibi bir cami yapma teklif sundular.",
+    "Minareli caminin yapılması hükümdar tarafından yasaklanmıştı.",
+    "Sadece 1823 yılında Müslüman topluluğundan tüccar Haşalov, dışarıdan bakıldığında ev gibi duran ve camiye hiç benzemeyen dua evini yapmaya izni almıştı.",
+    "1823 yılının sonbaharında Tatar Müslüman topluluğu tarafından tek katlı dua evi yapılmıştı.",
+    "1880'da ise yeni düzenleme planı onaylanmıştır.",
+    "Yapıldıktan sonra Moskova Tarihi Camii bütün imtihanlara rağmen zor zamanlarda ayakta kalabildi.",
+    "Sovyetler Birliği döneminde caminin imamı Abdulla Hazra kurşuna dizildi ve 1939 yılında cami kapatılıp minaresi tahrip edildi.",
+    "Cami de askerlik şubesi yapıldı ve basım evi atölyesi açıldı.",
+    "Müslümanların çabalarıyla 1991 yılında cami Müslümanlara geri verildi.",
+    "Caminin rekonstrüksiyonu Suudi Arabistan Büyükelçiliğinin de katkılarıyla 1993 yılın Mayıs ayında tekrar açıldı.",
+    "Moskova Tarihi Camii Resmi Websitesi"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Moskova_Tarihi_Camii?oldid=38720523",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:31:39Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Moskova Tarihi Camii](https://tr.wikipedia.org/wiki/Moskova_Tarihi_Camii?oldid=38720523) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Moskova Tarihi Camii",
+    "oldid": 38720523,
+    "revision_timestamp": "2026-11-28T18:01:47Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Moskova_Tarihi_Camii?oldid=38720523",
+    "redirected_from": "Moskova Tarihi Camii",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Moskova Tarihi Camii",
+        "oldid": 38720523,
+        "permalink": "https://tr.wikipedia.org/wiki/Moskova_Tarihi_Camii?oldid=38720523"
+      }
+    ],
+    "record_id": "moskova-tarihi-camii"
+  }
+}

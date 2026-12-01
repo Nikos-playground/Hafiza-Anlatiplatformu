@@ -1,0 +1,50 @@
+{
+  "record_id": "yeni-ekonomi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "turkiye-de-mimarlik",
+      "title": "Türkiye'de mimarlık",
+      "score": 0.99,
+      "reason": "Ortak kavram: süregelen"
+    },
+    {
+      "id": "klasik-ekonomi",
+      "title": "Klasik ekonomi",
+      "score": 0.99,
+      "reason": "Ortak kavram: yerini"
+    },
+    {
+      "id": "turbofan",
+      "title": "Turbofan",
+      "score": 0.99,
+      "reason": "Ortak kavram: eden"
+    },
+    {
+      "id": "avicenna-1025",
+      "title": "İbn Sina: Kanun (Tıp)",
+      "score": 0.99,
+      "reason": "Ortak kavram: civarında"
+    },
+    {
+      "id": "ara-nesil-edebiyat",
+      "title": "Ara nesil (edebiyat)",
+      "score": 0.99,
+      "reason": "Ortak kavram: dönemi"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "avrupa-tarihi",
+      "title": "Avrupa tarihi",
+      "score": 0.97,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "jakobenler",
+      "title": "Jakobenler",
+      "score": 0.95,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

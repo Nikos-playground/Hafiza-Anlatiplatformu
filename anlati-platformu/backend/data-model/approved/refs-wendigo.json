@@ -1,0 +1,49 @@
+{
+  "record_id": "wendigo",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "anisinabeler",
+      "title": "Anişinabeler",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "danezalar",
+      "title": "Danezalar",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "denesulineler",
+      "title": "Denesulineler",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "didero-etkisi",
+      "title": "Didero Etkisi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "insan-dogasi-uzerine-bir-inceleme",
+      "title": "İnsan Doğası Üzerine Bir İnceleme",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "sayisi-deneleri",
+      "title": "Sayisi Deneleri",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "william-allan",
+      "title": "William Allan",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

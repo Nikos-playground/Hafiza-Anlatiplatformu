@@ -1,0 +1,50 @@
+{
+  "record_id": "kopernik-gunmerkezliligi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "copernicus-1543",
+      "title": "Kopernik: heliosentrik model",
+      "score": 0.99,
+      "reason": "Ortak kavram: modern"
+    },
+    {
+      "id": "gunmerkezlilik",
+      "title": "Günmerkezlilik",
+      "score": 0.99,
+      "reason": "Ortak kavram: merkezli"
+    },
+    {
+      "id": "nicolaus-copernicus",
+      "title": "Nicolaus Copernicus",
+      "score": 0.99,
+      "reason": "Ortak kavram: modern"
+    },
+    {
+      "id": "kopernik-devrimi",
+      "title": "Kopernik Devrimi",
+      "score": 0.99,
+      "reason": "Ortak kavram: adlı"
+    },
+    {
+      "id": "ronesans-ta-bilim-tarihi",
+      "title": "Rönesans'ta bilim tarihi",
+      "score": 0.99,
+      "reason": "Ortak kavram: olmuştur"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "dunya",
+      "title": "Dünya",
+      "score": 0.97,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "sunnilik",
+      "title": "Sünnilik",
+      "score": 0.87,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

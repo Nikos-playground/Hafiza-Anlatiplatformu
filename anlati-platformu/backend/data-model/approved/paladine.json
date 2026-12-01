@@ -1,0 +1,57 @@
+{
+  "id": "paladine",
+  "type": "E5_Event",
+  "title": "Paladine",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "edebiyat",
+  "core_sentence": "Paladine, Margaret Weis ve Tracy Hickman ikilisinin yazdığı Ejderha Mızrağı evrenindeki hayali karakterlerden biri ve üçlemenin başkahramanlarındandır.",
+  "detail_sentences": [
+    "Paladine, Margaret Weis ve Tracy Hickman ikilisinin yazdığı Ejderha Mızrağı evrenindeki hayali karakterlerden biri ve üçlemenin başkahramanlarındandır.",
+    "O Krynn dünyasının iyilik tanrısı ve iyilik pantheonunun başıdır.",
+    "Paladine, Kiri-Jolith, Habbakuk ve Solinari'nin babasıdır.",
+    "Karakter gelişiminin başlarında, Paladine'ın avatar'ı olarak Huma Dragonbane karakteri tasarlanmıştı.",
+    "Ancak, Tracy Hickman Fizban karakterini Paladine'ın avatarı olarak yarattı.",
+    "Ejderha Mızrağı serisinin ilk romanı olan Güz Alacakaranlığının Ejderhalarında, kahramanların karşısına kendini \"Fizban\" olarak tanıtan beceriksiz, unutkan ve yaşlı bir büyücü olarak çıkar.",
+    "Serinin devam kitaplarında da Paladine kendini sürekli Fizban olarak tanıtır.",
+    "Ancak Fizban'ın göründüğünden daha fazla şey sakladığı zamanla anlaşılmaya başlar.",
+    "Sonunda, kender olan Tasselhoff Burfoot ile olan dostluğunun gücü nedeniyle Paladine avatarı olarak \"Fizban\"ı seçer.",
+    "Ruhlar savaşından sonra dengenin bozulmaması için Takhisis nedeniyle tanrılığından vazgeçer ve kendini Valthonis (elf dilinde \"Sürgün\" anlamına gelir.) adında bir elf yapar.",
+    "Paladine'ın diğer isimleri, Ejderha Şövalye, E'li, Platin Ejderha, Ejderha Efendisi, Yiğit Savaşçı, Bah'mut, Göklerin Bıçağı, Ejderhaların Lordu, Yüce Ejderha ve Platin Tüy olarak sıralanabilir.",
+    "Mızrak savaşı ve sonrasında ise Fizban ismiyle de tanınabilir.",
+    "Onun sembolleri, örs, gümüş üçgen, çam ağacı ve platin ejderha sayılabilir.",
+    "Krynn'de gökyüzünün açık olarak göründüğü gecelerde Yiğit Savaşçı ya da Platin Ejderha olarak isimlendirilen yıldız takımı olarak da görülebilir.",
+    "Güz Alacakaranlığının Ejderhalarının ilk bölümünde, Raistlin Majere gökyüzündeki Paladine ve Takhisis'in takım yıldızlarının eksik olduğunu fark eder ki bu da onların Krynn üzerinde avatar formlarında bulunduklarını belirtir.",
+    "Bu daha sonra Raistlin'in Fizban ile tanışmasıyla kanıtlanır.",
+    "Paladine Krynn yaratılırken kötülük tanrıçası Takhisis ve tarafsızlık tanrısı Gilean ile birlikte var olmuştur."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Paladine?oldid=36569449",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:57:38Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Paladine](https://tr.wikipedia.org/wiki/Paladine?oldid=36569449) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Paladine",
+    "oldid": 36569449,
+    "revision_timestamp": "2025-12-25T23:43:27Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Paladine?oldid=36569449",
+    "redirected_from": "Paladine",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Paladine",
+        "oldid": 36569449,
+        "permalink": "https://tr.wikipedia.org/wiki/Paladine?oldid=36569449"
+      }
+    ],
+    "record_id": "paladine"
+  }
+}

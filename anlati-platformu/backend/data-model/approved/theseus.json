@@ -1,0 +1,70 @@
+{
+  "id": "theseus",
+  "type": "E5_Event",
+  "title": "Theseus",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "Atina",
+  "discipline": "edebiyat",
+  "core_sentence": "Theseus, (Yunanca: Θησεύς) Atina'nın efsanevi kralı.",
+  "detail_sentences": [
+    "Theseus, (Yunanca: Θησεύς) Atina'nın efsanevi kralı.",
+    "Annesinin Ethra, babasının Egeus veya Poseidon olduğu söylenir.",
+    "Atinalılar onu büyük bir reformcu olarak kabul ediyorlardı.",
+    "Attika'nın Atina önderliğinde siyasi bütünleşmesini sağlayan kişi olduğu kabul ediliyordu.",
+    "Efsaneye göre, Atina'nın kadim krallarından Egeus, çeşitli kadınlarla evlenmesine rağmen çocuk sahibi olamaz.",
+    "Sonunda Troezen kralının kızı Ethra ile evlenir.",
+    "Ethra, Egeus'tan, bir söylentiye göre ise yüzerken birlikte olduğu Poseidon'dan hamile kalır.",
+    "Theseus büyüdüğünde gerçekten kayayı kaldırır ve babasının emanetlerini alır.",
+    "Annesi genç Theseus'a gerçek kimliğini açıklar.",
+    "Bunun üzerine Atina'ya yola çıkan Theseus yolda Skiron,&nbsp;Sinis, bir de&nbsp;Prokrustes adında yol kesen haydutları öldürür.",
+    "Çeşitli maceralardan sonra Atina'ya ulaşan Theseus, Egeus'a gerçek kimliğini açıklamaz.",
+    "Ancak Egeus'un eşi Medea, Theseus'un veliaht olduğunu anlar ve kendi oğlu Medus yerine tahta geçmesinden endişe eder.",
+    "Ölmesini sağlamak için kendisinden Maraton boğasını öldürmesini ister.",
+    "Ancak Theseus boğayı yakalayıp Atina'ya kadar getirmeyi başarır ve kurban eder.",
+    "Bunun üzerine Medea, Theseus'u zehirlemeye karar verir.",
+    "Son anda Egeus kılıcı ve sandaletleri görerek Theseus'un oğlu olduğunu anlar ve zehiri döker.",
+    "Bunun üzerine Medea ile Medus kovulur.",
+    "Girit kralı Minos'a yenilen Atinalılar, barış anlaşması gereğince dokuz yılda bir, Minotor adlı öküz başlı canavara yedi genç kız ve erkeği kurban etmek zorundadır.",
+    "Theseus, canavarla savaşmaya gönüllü olur.",
+    "Babasına eğer muzaffer olursa dönüşte beyaz bir yelken açacağını söyler.",
+    "Kral Minos'un kızı Ariadne, Theseus'a aşık olur ve Minotor'un içinde bulunduğu labirentten çıkabilmesi için ona bir ip yumağı verir.",
+    "Theseus, Minotor'u çıplak elleriyle öldürür, Atinalı gençleri kurtarır ve ip yumağını kullanarak labirentten çıkmayı başarır.",
+    "Ariadne'ı da yanına alıp Atina'ya yelken açar ancak Nakşa adasında mola verdiklerinde onu adada \"unutur\".",
+    "Theseus, Atina'ya yaklaştıklarında da beyaz yelkeni çekmeyi unutur.",
+    "Kıyıdan koyu renk yelkeni gören baba Egeus, denize atlayarak intihar eder (Ege Denizi'nin adını bu olaydan aldığı söylenir).",
+    "Babasının trajik ölümünden sonra Theseus, Atina kralı olur ve Amazonlar'ın kraliçesi Antiope ile evlenir.",
+    "Bu evlilikten oğlu Hippolitus dünyaya gelir.",
+    "Ancak eşi bir savaşta Theseus ile birlikte savaşırken ölür.",
+    "Bunun üzerine Theseus, Ariadne'ın kızkardeşi Faidra ile evlenir.",
+    "Efsaneye göre Theseus, Atina'dan ayrılarak hayatının son yıllarını İskiri adasında huzur içinde geçirir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Theseus?oldid=37128522",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:59:02Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Theseus](https://tr.wikipedia.org/wiki/Theseus?oldid=37128522) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Theseus",
+    "oldid": 37128522,
+    "revision_timestamp": "2026-05-06T13:31:58Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Theseus?oldid=37128522",
+    "redirected_from": "Theseus",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Theseus",
+        "oldid": 37128522,
+        "permalink": "https://tr.wikipedia.org/wiki/Theseus?oldid=37128522"
+      }
+    ],
+    "record_id": "theseus"
+  }
+}

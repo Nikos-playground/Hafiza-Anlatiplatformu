@@ -1,0 +1,21 @@
+{
+  "record_id": "bilim-kuantum-1925",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "bilim-gorelilik-1905",
+      "type": "E5_Event",
+      "title": "Görelilik: Einstein'ın mucize yılı",
+      "score": 0.6,
+      "reason": "Kuantum ve görelilik"
+    },
+    {
+      "id": "bilim-periodik-1869",
+      "type": "E5_Event",
+      "title": "Periyodik Tablo: Mendeleev",
+      "score": 0.6,
+      "reason": "Kimya ve fizik"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

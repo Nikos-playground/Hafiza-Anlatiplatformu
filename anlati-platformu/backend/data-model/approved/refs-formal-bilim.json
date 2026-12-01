@@ -1,0 +1,50 @@
+{
+  "record_id": "formal-bilim",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "sosyal-bilimler",
+      "title": "Sosyal bilimler",
+      "score": 0.99,
+      "reason": "Ortak kavram: arasındaki"
+    },
+    {
+      "id": "sosyal-hareket-teorisi",
+      "title": "Sosyal hareket teorisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: ana"
+    },
+    {
+      "id": "fantastik-edebiyat",
+      "title": "Fantastik edebiyat",
+      "score": 0.99,
+      "reason": "Ortak kavram: gerçek"
+    },
+    {
+      "id": "insan-biyolojisi",
+      "title": "İnsan biyolojisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: farklı"
+    },
+    {
+      "id": "dilci-felsefe",
+      "title": "Dilci felsefe",
+      "score": 0.99,
+      "reason": "Ortak kavram: var"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "oyun-teorisi",
+      "title": "Oyun teorisi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "tarih",
+      "title": "Tarih",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "id": "molekuler-biyoloji-tarihcesi",
+  "type": "E5_Event",
+  "title": "Moleküler biyoloji tarihçesi",
+  "time_span": {
+    "begin": "1940",
+    "end": "1953"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "tarih",
+  "core_sentence": "Moleküler biyolojideki ilk gelişmeler, hızlı çoğalan ve kullanışlı bakteri (E.",
+  "detail_sentences": [
+    "Moleküler biyolojideki ilk gelişmeler, hızlı çoğalan ve kullanışlı bakteri (E.",
+    "İlerideki birçok çalışma, öncelikle prokaryotlarda, sonrasında ökaryotlara uyarlanarak sağlanmıştır.",
+    "Canlılarda kalıtım şekillerinin gözlenmesiyle, replikasyon yapabilme, bilgi depolama, bilgiyi ifade etme ve mutasyon taşıma kapistesindeki büyük bir materyalin varlığı ortaya çıkmıştır.",
+    "Genetik materyalin DNA olduğunun ve yapısının anlaşılmasıyla günümüz moleküler biyolojisinin temelleri atılmıştır.",
+    "Başlangıçta hem proteinler, hem de nükleik asitler, genetik materyal olma özelliği için aday olarak düşünülmüştür.",
+    "Proteinler, nükleik asitlere göre daha fazla çeşitlilik gösterir; bu durum genetik materyalden beklenen bir davranıştır ve o dönemin protein kimyasındaki gelişmeler sayesinde genetik materyal olarak proteinlere ağırlık verilmiştir.",
+    "Ayrıca, Levene'nin tetranükleotit hipotezi, nükleik asitlerdeki kimyasal çeşitliliğin boyutlarını dikkate almamıştır.",
+    "1952'lerde bakteriyofajlarla enfekte edilen bakterilerle yapılan aktarım çalışmaları, bakterilerde ve virüslerin çoğunda DNA'nın gerçek genetik materyal olduğunu açıkça göstermiştir.",
+    "Başlangıçta ökaryotlarda DNA'nın kalıtımı yönlendirdiği kavramı dolaylı kanıtlarla desteklenmekteydi.",
+    "Bunların arasında, DNA'nın hücrede dağılımı, DNA'nın nicel tayini ve UV ile uyarılmış mutasyon oluşturma çalışmaları vardır.",
+    "Son zamanlarda rekombinant DNA teknikleri ve transgenik fare çalışmaları ile ökaryot materyalin DNA olduğu doğrudan kanıtlanmıştır.",
+    "Genetik materyali RNA olan çeşitli virüsler bu genel kuralın dışında kalan önemli örneklerdir.",
+    "Bunların arasında bazı bakteriyofajlar, bitki ve hayvan virüsleri ve retrovirüsler yer almaktadır.",
+    "DNA'nın genetik materyal olarak kabul edilmesi, moleküler genetik araştırmalarının yolunu açmış ve hemen hemen yarım yüzyıla yakın bir süredir yapılan önemli çalışmaların dönüm noktasını oluşturmuştur.",
+    "1940'ların sonunda ve 1950'lerin başında nükleik asitlerin kimyasal yapısı ile ilgili bilgi birikimi, DNA'nın moleküler yapısının modeline aktarılmaya çalışılmıştır.",
+    "Franklin ve Wilkins'in verileri DNA'nın bir çeşit sarmal yapıda bulunduğuna işaret etmiştir.",
+    "1953'te Watson ve Crick, X-ışını kırınımı çalışmalarına ve Chargaff'ın DNA'nın baz komposizyonu analizlerine dayanarak, DNA'nın sarmal modelini ortaya koymuşlardır.",
+    "DNA molekülü, iki antiparalel polinükleotit zinciri boyunca birbirinin tamamlayıcısı olarak adenin-timin ve guanin-sitozin baz eşlemesi gösterir.",
+    "DNA'nın bu modeli replikasyon mekanizmasını da doğrudan açıklar.",
+    "Sarmalın aldığı yapı, nükleotit dizisinin ve bulunduğu kimyasal ortamın bir fonksiyonudur.",
+    "DNA'nın pek çok başka sarmal formları da bulunmaktadır.",
+    "Watson ve Crick çeşitli sağ el sarmallarından biri olan B konfigürasyonundaki sarmalı tanımlamıştır.",
+    "Wang ve Rich, son zamanlarda, fizyolojik ve genetik açıdan önemi araştırılan sol el sarmallı Z-DNA'yı bulmuşlardır.",
+    "Önemli genetik işlevi olan bir diğer nükleik asiit sınıfı RNA'dır.",
+    "RNA çoğunlukla tek zincirli olması, deoksiriboz şekeri yerine riboz şekerini ve pirimidin olarak timin yerine urasil içermesi gibi farklılıkların dışında DNA'ya benzer.",
+    "DNA'dan RNA'ya ve proteine bilgi aktarımında yer alan RNA tipleri, (ribozomal, taşıyıcı ve haberci RNA), pek çok genin son ürünleridir.",
+    "DNA'nın yapısı, genetik sistemin işlevsel yönlerinin ortaya çıkaran çeşitli çalışmaların yapılmasına uygundur.",
+    "UV ışığı absorbsiyonu, çökelme özellikleri, elektroforez yöntemleri, nükleik asit çalışmalarında önemli olan araçlardır.",
+    "Tekrar birleşme kinetiği çalışmnaları sayesinde genetikçiler, ökaryotik genomda bazı nükleotitlerin dizlierinin birçok kez bulunduğunu ve tekrarlanan DNA dizilerinin varlığını ortaya koymuşlardır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında. Artık cümleler denetimde kaldırıldı.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Molek%C3%BCler_biyoloji_tarih%C3%A7esi?oldid=35970580",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:26:39Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Moleküler biyoloji tarihçesi](https://tr.wikipedia.org/wiki/Molek%C3%BCler_biyoloji_tarih%C3%A7esi?oldid=35970580) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Moleküler biyoloji tarihçesi",
+    "oldid": 35970580,
+    "revision_timestamp": "2025-09-03T16:56:41Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Molek%C3%BCler_biyoloji_tarih%C3%A7esi?oldid=35970580",
+    "redirected_from": "Moleküler biyoloji tarihçesi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Moleküler biyoloji tarihçesi",
+        "oldid": 35970580,
+        "permalink": "https://tr.wikipedia.org/wiki/Molek%C3%BCler_biyoloji_tarih%C3%A7esi?oldid=35970580"
+      }
+    ],
+    "record_id": "molekuler-biyoloji-tarihcesi"
+  }
+}

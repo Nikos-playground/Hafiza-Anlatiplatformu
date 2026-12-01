@@ -1,0 +1,49 @@
+{
+  "record_id": "sus-barbatus",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "acik-metin",
+      "title": "Açık metin",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ahmet-necdet-sozer",
+      "title": "Ahmet Necdet Sözer",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "alaaddin-in-lambasi",
+      "title": "Alâaddin'in Lambası",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "avengers-endgame",
+      "title": "Avengers: Endgame",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "avengers-sonsuzluk-savasi",
+      "title": "Avengers: Sonsuzluk Savaşı",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "aydin-simsek",
+      "title": "Aydın Şimşek",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "az-sekerli",
+      "title": "Az Şekerli",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

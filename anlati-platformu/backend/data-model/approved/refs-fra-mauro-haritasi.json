@@ -1,0 +1,25 @@
+{
+  "record_id": "fra-mauro-haritasi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "joao-vaz-corte-real",
+      "title": "João Vaz Corte-Real",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "miguel-corte-real",
+      "title": "Miguel Corte-Real",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "vinland-haritasi",
+      "title": "Vinland Haritası",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

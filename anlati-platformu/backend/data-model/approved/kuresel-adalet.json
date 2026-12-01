@@ -1,0 +1,67 @@
+{
+  "id": "kuresel-adalet",
+  "type": "E5_Event",
+  "title": "Küresel adalet",
+  "time_span": {
+    "begin": "1970",
+    "end": "1980"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "sosyoloji",
+  "core_sentence": "Küresel adalet, siyaset felsefesi nde adaletin uluslararası ve küresel ölçekte nasıl uygulanacağına ilişkin bir tartışma alanıdır ve zaman zaman bir enternasyonalizm biçimi olarak tanımlanır.",
+  "detail_sentences": [
+    "Küresel adalet, siyaset felsefesi nde adaletin uluslararası ve küresel ölçekte nasıl uygulanacağına ilişkin bir tartışma alanıdır ve zaman zaman bir enternasyonalizm biçimi olarak tanımlanır.",
+    "Küreselleşme süreci, ekonomik kalkınma ve refah açısından ülkeler ve bireyler arasında ayrışma ve kutuplaşmaya yol açarak küresel adalet sorununu gündeme getirmiştir.",
+    "Teknoloji yayılımının yanı sıra küresel düzeyde yaşanan yoksulluk, işsizlik ve salgın hastalıklar gibi sorunlar sosyoekonomik farklılıkları derinleştirmiştir.",
+    "Bu kapsamda, üye ülkelerin insani ve ekonomik kalkınmalarını desteklemek amacıyla Birleşmiş Milletler Kalkınma Programı faaliyet göstermektedir.",
+    "Küreselleşme, 15. yüzyılda sömürgeciliğin yaygınlaşması ve 19. yüzyılda Sanayi Devrimi ile başlayan, 1970'lerden sonra hız kazanan tarihsel bir sürece sahiptir.",
+    "15. yüzyıldaki sömürgecilik dalgasıyla birlikte Afrika, Asya ve Amerika kıtaları arasında ticaret ve insan hareketliliği artmıştır.",
+    "Küreselleşme, siyasal, ekonomik ve kültürel boyutlarıyla dünya çapında etkisini göstermiştir.",
+    "Bu kavram, dünyanın sınırlarının ötesinde bütünleşmiş tek bir alan olarak ele alınması biçiminde de tanımlanmaktadır.",
+    "Teknolojik gelişmelerle birlikte bu bütünleşme süreci ivme kazanmıştır.",
+    "Küreselleşme beş farklı boyutta gelişmiştir.",
+    "Bunlar ekonomik, siyasi, sosyokültürel, coğrafi-ekolojik ve teknolojik küreselleşmedir.",
+    "Ekonomik küreselleşme, üretim ve sermayenin uluslararası ölçekte hareketliliğini ifade eden bir süreçtir.",
+    "1970'li yıllardan itibaren neoliberal politikaların ve finansal serbestleşmenin yaygınlaşmasıyla gelir dağılımı eşitsizliği belirginleşmiştir.",
+    "Bu süreçte dünya genelinde küreselleşme ve bölgeselleşme eğilimleri eş zamanlı gelişmiş, bölgeselleşme hareketleri ülkeler arası ticari ve siyasi iş birliklerini artırmıştır.",
+    "Türkiye'de ise 1980 sonrasında dışa açılma politikalarıyla birlikte yabancı sermaye yatırımlarına yönelik düzenlemeler yapılmış ve dış yatırım girişleri dönemsel dalgalanmalarla birlikte varlığını sürdürmüştür.",
+    "Siyasal küreselleşmeyle birlikte sınır aşan güvenlik sorunları ve terörizm olgusu uluslararası siyasetin öncelikli konuları arasına girmiştir.",
+    "Sınırların ve iletişim ağlarının esnekleşmesi, devlet dışı aktörlerin faaliyet alanını genişleterek küresel ölçekte güvenlik risklerinin yayılmasına zemin hazırlamıştır.",
+    "Sosyokültürel küreselleşme ile birlikte tüketim alışkanlıkları, giyim tarzları ve bilgi kaynakları dünya genelinde benzeşme eğilimi göstermiştir.",
+    "Bu süreç, ortak bir kültürün oluşması tartışmasını gündeme getirmiştir.",
+    "Yerel değerlerin ve toplumsal yapının küreselleşme karşısındaki durumu, tek tipleşme ve kültürler arası etkileşim bağlamında değerlendirilmektedir.",
+    "Coğrafi ve ekoloji k küreselleşmeyle birlikte teknolojik gelişmeler yaşanmış, dünyada ulaşım ağları gelişmiştir.",
+    "Ulaşım ağlarının gelişimi kolaylıklar sağlamakla birlikte virüslerin daha hızlı yayılması gibi olumsuz sonuçlara da yol açmıştır.",
+    "Bu durum aynı zamanda canlı yaşamını tehdit etmektedir.",
+    "Teknolojik küreselleşmeyle birlikte otomasyon artmış, üretim kapasitesi yükselmiş, ancak işsizlik de artmıştır.",
+    "İnternet gibi iletişim araçları gelişmiş ve insanların etkileşimi artmıştır.",
+    "Gelişmiş ülkelerin izlediği politikalar, gelişmekte olan ülkeler üzerinde ekonomik dalgalanmalara yol açabilmektedir.",
+    "Dünyada bölgeselleşme eğilimleri artmış ve teknolojinin gelişmesiyle birlikte insanlar arasındaki dijital etkileşim yaygınlaşmıştır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/K%C3%BCresel_adalet?oldid=38525528",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:10:38Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Küresel adalet](https://tr.wikipedia.org/wiki/K%C3%BCresel_adalet?oldid=38525528) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Küresel adalet",
+    "oldid": 38525528,
+    "revision_timestamp": "2026-11-08T19:08:05Z",
+    "permalink": "https://tr.wikipedia.org/wiki/K%C3%BCresel_adalet?oldid=38525528",
+    "redirected_from": "Küresel adalet",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Küresel adalet",
+        "oldid": 38525528,
+        "permalink": "https://tr.wikipedia.org/wiki/K%C3%BCresel_adalet?oldid=38525528"
+      }
+    ],
+    "record_id": "kuresel-adalet"
+  }
+}

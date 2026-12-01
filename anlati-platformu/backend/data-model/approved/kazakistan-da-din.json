@@ -1,0 +1,54 @@
+{
+  "id": "kazakistan-da-din",
+  "type": "E5_Event",
+  "title": "Kazakistan'da din",
+  "time_span": {
+    "begin": "1847",
+    "end": "2010"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "din",
+  "core_sentence": "Kazakistan vatandaşlarının çoğunluğu, geleneksel olarak nüfusun çoğunluğunu oluşturan etnik Kazaklar ile Özbekler, Uygurlar ve Tatarlar genellikle Sünniliğin Hanefi mezhebine bağlıdırlar. % 1'den azı Şafilik ve Şiiliğe tabidir.",
+  "detail_sentences": [
+    "Kazakistan vatandaşlarının çoğunluğu, geleneksel olarak nüfusun çoğunluğunu oluşturan etnik Kazaklar ile Özbekler, Uygurlar ve Tatarlar genellikle Sünniliğin Hanefi mezhebine bağlıdırlar. % 1'den azı Şafilik ve Şiiliğe tabidir.",
+    "Toplam 2.300 cami vardır, bunların tamamı bir müftünün başkanlık ettiği devlete bağlı Kazakistan Müslümanları Dini İdaresi'ne bağlıdır.",
+    "Kurban Bayramı ülkede resmî tatildir.",
+    "İslam, Kazakistan'da en yaygın olarak inanılan dindir.",
+    "Geleneksel olarak etnik Kazaklar, çoğunlukla Hanefi mezhebini takip eden Müslümanlardır.",
+    "Ülkenin güney bölgesi, kendini Müslüman olarak tanımlayanların en yoğun olduğu bölgedir.",
+    "Kazakistan'da Bahai inancı, Sovyetler Birliği'nde dine yönelik baskı politikası sırasında başlamıştır.",
+    "O tarihten önce, Rus İmparatorluğu'nun bir parçası olan Kazakistan'ın Bahai Dini ile dolaylı teması 1847 yılına kadar uzanmaktadır.",
+    "Bahai öncülerinin gelişiyle birlikte Bahai topluluğu, her ne kadar küçük bir yüzdeliği oluştursa da, İslam ve Hristiyanlıktan sonra en büyük dini topluluk haline gelmiştir.",
+    "1994 yılında Kazakistan Ulusal Ruhani Meclisi seçilmiş ve topluluk çeşitli ilgi alanlarına yönelik çabalarını çoğaltmaya başlamıştır.",
+    "Din Veri Arşivleri Derneği (Dünya Hristiyan Ansiklopedisi'ne dayanarak) Kazakistan'da 2010 yılında yaklaşık 7.000 Bahai'nin bulunduğunu tahmin etmektedir.",
+    "Budizm, Kazakistan'da 17. yüzyıldan beri varlığını sürdürmektedir.",
+    "Bu, bilim insanlarının kazılar sırasında keşfettiği antik pagodalar ve tapınaklarla kanıtlanmaktadır.",
+    "Şu anda Kazakistan'da sadece iki adet resmi olarak kayıtlı Budist örgütü bulunmaktadır, biri Kore kökenli Won Budizm'ine, diğeri ise Tibet Budizm'ine dayanmaktadır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Kazakistan%27da_din?oldid=35091966",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:19:16Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Kazakistan'da din](https://tr.wikipedia.org/wiki/Kazakistan%27da_din?oldid=35091966) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Kazakistan'da din",
+    "oldid": 35091966,
+    "revision_timestamp": "2025-03-09T09:23:20Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Kazakistan%27da_din?oldid=35091966",
+    "redirected_from": "Kazakistan'da din",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Kazakistan'da din",
+        "oldid": 35091966,
+        "permalink": "https://tr.wikipedia.org/wiki/Kazakistan%27da_din?oldid=35091966"
+      }
+    ],
+    "record_id": "kazakistan-da-din"
+  }
+}

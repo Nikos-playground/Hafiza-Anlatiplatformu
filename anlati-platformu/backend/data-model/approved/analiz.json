@@ -1,0 +1,57 @@
+{
+  "id": "analiz",
+  "type": "E5_Event",
+  "title": "Analiz",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "mantik",
+  "core_sentence": "Analiz, karmaşık bir konuyu veya maddeyi daha iyi anlamak için daha küçük parçalara ayırma sürecidir.",
+  "detail_sentences": [
+    "Analiz, karmaşık bir konuyu veya maddeyi daha iyi anlamak için daha küçük parçalara ayırma sürecidir.",
+    "Teknik, matematik ve mantık çalışmalarında Aristoteles'ten önce uygulanmıştır.",
+    "Finansal analiz Finansal durum analizi Mantıksal analiz, veri veya istatistiğin sistematik hesaplamalı analizi Teknik analiz Pazarlama.",
+    "Doğrusal ayırma analizi, özelliklerin bir doğrusal birleşimini bularak veriyi sınıflara ayırma usûlü SWOT analizi, bir projede ya da ticarî girişimde kurumun, tekniğin, sürecin, durumun veya kişinin güçlü ve zayıf yönlerini belirleyen, iç ve dış çevreden kaynaklanan fırsat ve tehditleri tespit etmeye yarayan stratejik teknik Matematik.",
+    "Sağkalım analizi, biyolojik organizmalarda ölüm ve mekanik sistemlerde başarısızlık ile ilgilenen bir istatistik dalı Temel bileşen analizi, çok boyutlu uzaydaki bir verinin daha düşük boyutlu bir uzaya izdüşümünü varyansı maksimize edecek şekilde bulma yöntemi Metodoloji.",
+    "Çapraz etki analizi, geleceği tahmin etmek için geliştirilmiş analitik usul Mimarî.",
+    "Bulanık mimarî mekân analizi, mimarî teşkilâtlanma içerisindeki mekân oluşumu ve yoğunluğunu inceleyen mekân analizi modeli Mühendislik.",
+    "Boyut analizi, fizikî büyüklüklerin farklı çeşitlerinin karışımını içeren fizikî durumları içeren ve sık sık fizik, kimya ve mühendislikte kullanılan kavramsal metoo Hata türleri ve etkileri analizi, bir sistemin potansiyel hata türlerini analiz etmek için hataları ihtimâllerine ve benzerliklerine göre tasnif eden ürün geliştirme ve operasyon idare prosedürü Mühendislik analizi Elektrik/Elektronik mühendisliği.",
+    "Devre analizi, bir elektrik devresinde bulunan bütün düğüm voltajlarını ve kollardaki akımları bulmak için tercih edilen usûl Düğüm analizi, bir elektrik devresinde kolların birbirine bağlandığı düğümler arasındaki gerilimleri belirleyen metod Düğüm Gerilimleri Analizi, elektrik devresindeki düğümlerdeki voltajı dallardaki akımlar cinsinden belirlemeye yarayan metod Gıda mühendisliği.",
+    "Tehlike analizi ve risk bazlı önleyici kontroller, gıda güvenliği sisteminde Tehlike Analizleri ve Kritik Kontrol Noktaları sisteminin devamı vasfındaki sistem.",
+    "Yol kalitesi analizi Ziraat mühendisliği.",
+    "İşlem analizi Protokol analizi Psikanaliz Uygulamalı davranış analizi, sosyal öneme sahip davranışı değiştirmek için öğrenme ilkelerine dayalı ampirik tekniklerin uygulanması ile aalakadar olan disiplin Zekâ analizi Temel bilimler.",
+    "Dizi analizi, bir DNA veya protein dizisini bilgisayar kullanarak biyoenformatik metodlarla incelenmesi Sağkalım analizi, biyolojik organizmalarda ölüm ve mekanik sistemlerde başarısızlık ile ilgilenen bir istatistik dalı Fizik.",
+    "Boyut analizi, fizikî büyüklüklerin farklı çeşitlerinin karışımını içeren fizikî durumları içeren ve sık sık fizik, kimya ve mühendislikte kullanılan kavramsal metoo İzotop analizi Kimya.",
+    "Boyut analizi, fizikî büyüklüklerin farklı çeşitlerinin karışımını içeren fizikî durumları içeren ve sık sık fizik, kimya ve mühendislikte kullanılan kavramsal metoo Retrosentetik analiz, organik sentezlerin planlanmasındaki problemleri çözmek için kullanılan bir teknik Volumetrik analiz Tıp.",
+    "Göz analizi Güç analizi İdrar analizi Kan gazı analizi Kromozom analizi Felsefe.",
+    "Analysis Analitik Analist Gerçek zamanlı direkt analiz"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Analiz?oldid=38444182",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:13:21Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Analiz](https://tr.wikipedia.org/wiki/Analiz?oldid=38444182) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Analiz",
+    "oldid": 38444182,
+    "revision_timestamp": "2026-11-03T12:55:36Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Analiz?oldid=38444182",
+    "redirected_from": "Analiz",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Analiz",
+        "oldid": 38444182,
+        "permalink": "https://tr.wikipedia.org/wiki/Analiz?oldid=38444182"
+      }
+    ],
+    "record_id": "analiz"
+  }
+}

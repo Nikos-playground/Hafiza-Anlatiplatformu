@@ -1,0 +1,50 @@
+{
+  "record_id": "ii-mehmed",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "iii-ahmed",
+      "title": "III. Ahmed",
+      "score": 0.99,
+      "reason": "Ortak kavram: ali"
+    },
+    {
+      "id": "yedinci-hacli-seferi",
+      "title": "Yedinci Haçlı Seferi",
+      "score": 0.99,
+      "reason": "Ortak kavram: mparatorluğu"
+    },
+    {
+      "id": "istanbul-fetih-1453",
+      "title": "İstanbul'un Fethi (1453)",
+      "score": 0.99,
+      "reason": "Ortak kavram: orta"
+    },
+    {
+      "id": "islam-fetih-636",
+      "title": "Yermük Savaşı",
+      "score": 0.99,
+      "reason": "Ortak kavram: orta"
+    },
+    {
+      "id": "mustafa-resid-pasa",
+      "title": "Mustafa Reşid Paşa",
+      "score": 0.99,
+      "reason": "Ortak kavram: ali"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "ii-mehmed-2",
+      "title": "II. Mehmed",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "istanbul-1453",
+      "title": "İstanbul'un Fethi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

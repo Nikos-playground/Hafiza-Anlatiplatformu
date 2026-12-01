@@ -1,0 +1,52 @@
+{
+  "id": "ukayliler",
+  "type": "E5_Event",
+  "title": "Ukayliler",
+  "time_span": {
+    "begin": "1000",
+    "end": "2002"
+  },
+  "actors": [],
+  "place": "Irak",
+  "discipline": "din",
+  "core_sentence": "Ukayliler, 10. yüzyılın sonu ile 11. yüzyılın sonu arasında Irak ve Suriye'nin kuzey taraflarına hakim olan Müslüman Arap hanedan.",
+  "detail_sentences": [
+    "Ukayliler, 10. yüzyılın sonu ile 11. yüzyılın sonu arasında Irak ve Suriye'nin kuzey taraflarına hakim olan Müslüman Arap hanedan.",
+    "Ceziretü'l-İbn Ömer (Cizre), Nusaybin ve Beled Kolu.",
+    "Ebu'd-Davud Muhammed (990-996) Cenâruddevle Ali (996-1000) Sinâruddevle el-Haram (1000-1003) Nûreddevle Mus'âb (1003) Musul’daki ve daha sonra Ceziretü'l-İbn Ömer, Nusaybin ve Beled’deki kolu.",
+    "Ebu'd-Davud Muhammed (992-996) Hüsâmüddevle el-Mukalled (996-1001) Mu'temidüddevleKırvâş (1001-1050) Zaîmüddevle Baraka (1050-1052) Âlemeddîn Kureyş (1052-1061) Şerefüddevle Müslim (1061-1085) İbrâhim (1085-1093) Ali (1093-1096) Tekrit’te Ma’n bin el-Mukalled Kolu.",
+    "Özel Genel Bosworth, Clifford Edmund.",
+    "The New Islamic Dynasties: A Chronological and Genealogical Manual.",
+    "Great Britain: Columbia University Press, 1996.",
+    "Die Renaissance der Städte in Nordsyrien und Nordmesopotamien.",
+    "Städtische Entwicklung und wirtschaftliche Bedingungen in ar-Raqqa und Harran von der Zeit der beduinischen Vorherrschaft bis zu den Seldschuken (Islamic History and Civilization.",
+    "Studies and Texts 40), Leiden (Brill) 2002.",
+    "Calcutta: Iran Society, 1964.*Richards, D.",
+    "S. The Annals of the Saljuq Turks: Selections from al-Kamil fi'l Ta'rikh of 'Izz al-Din Ibn al-Athir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Ukayliler?oldid=36488008",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T21:11:14Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Ukayliler](https://tr.wikipedia.org/wiki/Ukayliler?oldid=36488008) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Ukayliler",
+    "oldid": 36488008,
+    "revision_timestamp": "2025-12-06T18:41:21Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Ukayliler?oldid=36488008",
+    "redirected_from": "Ukayliler",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Ukayliler",
+        "oldid": 36488008,
+        "permalink": "https://tr.wikipedia.org/wiki/Ukayliler?oldid=36488008"
+      }
+    ],
+    "record_id": "ukayliler"
+  }
+}

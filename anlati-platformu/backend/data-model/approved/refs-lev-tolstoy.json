@@ -1,0 +1,50 @@
+{
+  "record_id": "lev-tolstoy",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "aleksey-konstantinovic-tolstoy",
+      "title": "Aleksey Konstantinoviç Tolstoy",
+      "score": 0.99,
+      "reason": "Ortak kavram: tolstoy"
+    },
+    {
+      "id": "senfonik-siir",
+      "title": "Senfonik şiir",
+      "score": 0.99,
+      "reason": "Ortak kavram: adlı"
+    },
+    {
+      "id": "kant-1781",
+      "title": "Kant'ın Eleştiri'si",
+      "score": 0.98,
+      "reason": "Ortak kavram: eseri"
+    },
+    {
+      "id": "george-orwell",
+      "title": "George Orwell",
+      "score": 0.96,
+      "reason": "Ortak kavram: adlı"
+    },
+    {
+      "id": "ikinci-mesrutiyet",
+      "title": "İkinci Meşrutiyet",
+      "score": 0.94,
+      "reason": "Ortak kavram: yol"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "kuzey-hacli-seferleri",
+      "title": "Kuzey Haçlı Seferleri",
+      "score": 0.93,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "gaius-cassius-longinus",
+      "title": "Gaius Cassius Longinus",
+      "score": 0.91,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

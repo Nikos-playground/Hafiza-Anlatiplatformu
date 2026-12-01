@@ -1,0 +1,54 @@
+{
+  "id": "1800-ler",
+  "type": "E5_Event",
+  "title": "1800'ler",
+  "time_span": {
+    "begin": "1792",
+    "end": "2006"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "tarih",
+  "core_sentence": "Son 30 yıldaki teknolojik gelişmeler Sanayi Devrimini küresel bir hareket olmasını sağladı.",
+  "detail_sentences": [
+    "Son 30 yıldaki teknolojik gelişmeler Sanayi Devrimini küresel bir hareket olmasını sağladı.",
+    "Bütün savaşların yeni geliştirilmiş silahlarla olması Afrika ve Asya'da daha sonra Latin Amerika'da süregelen Emperyalist kampanyalara bir ivme kazandırdı.",
+    "1801'de Jakar'ın İcadı 1801'de Morötesi radyasyonu Johann Wilhelm Ritter tarafından keşfedildi.",
+    "Semafor, dünyadaki birçok donanma tarafından kullanılmaya başlandı 1804 yılında Morfin, ilk defa afyondan ayrıştırıldı.",
+    "Nicolas François Appert, 1809 yılında yiyecekleri konserveleyerek saklayabilmenin yolunu keşfetti.",
+    "John Dalton, atom teorisini 1803 yılında yayınladı.",
+    "Bilinen ilk göktaşları bu onyılda keşfedildi: Ceres (1 Ocak 1801), Ceres 2006 yılında bir cüce gezegen olarak yeniden sınıflandırıldı Pallas (28 Mart 1802) Juno (9 Ocak 1804) Vesta (29 Mart 1807) Savaş, barış ve siyaset.",
+    "Amerika Birleşik Devletleri ile Kuzey Afrika'daki Berberi devletleri arasındaki Birinci Berberi Savaşı başladı.",
+    "1801 yılında Büyük Britanya Krallığı ve İrlanda Krallığı birleşti.",
+    "1803 yılında ABD, Fransa'dan Lousiana Topraklarını satın aldı.",
+    "Haiti 1 Ocak 1804 yılında Fransa'dan bağımsızlığını ilan eder ve ilk Siyahi Cumhuriyet olur.",
+    "1804 ve 1810 yılları arasında bugünkü Nijerya ve Kamerun'da Fulani Savaşı gerçekleşti.",
+    "1803 yılında İlk Sırp İsyanı başladı Fransız Devrim Savaşları (1792-1802) sona erer.",
+    "Rus İmparatorluğu ile Osmanlı İmparatorluğu arasında 93 Harbi veya Osmanlı-Rus Savaşı başlar."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/1800%27ler?oldid=32474865",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:17:01Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - 1800'ler](https://tr.wikipedia.org/wiki/1800%27ler?oldid=32474865) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "1800'ler",
+    "oldid": 32474865,
+    "revision_timestamp": "2024-04-12T19:40:08Z",
+    "permalink": "https://tr.wikipedia.org/wiki/1800%27ler?oldid=32474865",
+    "redirected_from": "1800'ler",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "1800'ler",
+        "oldid": 32474865,
+        "permalink": "https://tr.wikipedia.org/wiki/1800%27ler?oldid=32474865"
+      }
+    ],
+    "record_id": "1800-ler"
+  }
+}

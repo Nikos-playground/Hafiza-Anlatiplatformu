@@ -1,0 +1,50 @@
+{
+  "record_id": "sputnik-krizi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "sputnik-programi",
+      "title": "Sputnik programı",
+      "score": 0.99,
+      "reason": "Ortak kavram: kasım"
+    },
+    {
+      "id": "sputnik-1957",
+      "title": "Sputnik: uzay çağının başlangıcı",
+      "score": 0.99,
+      "reason": "Ortak kavram: ekim"
+    },
+    {
+      "id": "vietnam-1955",
+      "title": "Vietnam Savaşı",
+      "score": 0.99,
+      "reason": "Ortak kavram: kasım"
+    },
+    {
+      "id": "berlin-duvari-nin-yikilisi",
+      "title": "Berlin Duvarı'nın Yıkılışı",
+      "score": 0.99,
+      "reason": "Ortak kavram: kasım"
+    },
+    {
+      "id": "bilim-uzay-1969",
+      "title": "Ay'a İniş: Apollo 11",
+      "score": 0.99,
+      "reason": "Ortak kavram: sovyetler"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "soguk-1947",
+      "title": "Soğuk Savaş",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "amerika-birlesik-devletleri",
+      "title": "Amerika Birleşik Devletleri",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

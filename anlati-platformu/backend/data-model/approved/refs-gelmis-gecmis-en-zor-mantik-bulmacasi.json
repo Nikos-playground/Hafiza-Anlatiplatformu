@@ -1,0 +1,49 @@
+{
+  "record_id": "gelmis-gecmis-en-zor-mantik-bulmacasi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "bulanik-kume",
+      "title": "Bulanık küme",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "gettier-problemi",
+      "title": "Gettier Problemi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "godel-in-eksiklik-teoremi",
+      "title": "Gödel'in eksiklik teoremi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ikilem",
+      "title": "İkilem",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "rubik-kupu",
+      "title": "Rubik Küpü",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "saklayacak-bir-sey-yok",
+      "title": "Saklayacak bir şey yok",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "sistem-f",
+      "title": "Sistem F",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

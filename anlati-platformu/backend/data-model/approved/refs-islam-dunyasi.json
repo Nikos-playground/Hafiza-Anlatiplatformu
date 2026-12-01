@@ -1,0 +1,50 @@
+{
+  "record_id": "islam-dunyasi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "istanbul-fetih-1453",
+      "title": "İstanbul'un Fethi (1453)",
+      "score": 0.99,
+      "reason": "Ortak kavram: modern"
+    },
+    {
+      "id": "ramazan",
+      "title": "Ramazan",
+      "score": 0.99,
+      "reason": "Ortak kavram: müslüman"
+    },
+    {
+      "id": "islam-mitolojisi",
+      "title": "İslam mitolojisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: slam"
+    },
+    {
+      "id": "istanbul-1453",
+      "title": "İstanbul'un Fethi",
+      "score": 0.99,
+      "reason": "Ortak kavram: modern"
+    },
+    {
+      "id": "irtidad",
+      "title": "İrtidad",
+      "score": 0.99,
+      "reason": "Ortak kavram: slam"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "arap-kisi",
+      "title": "Arap Kışı",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "mana",
+      "title": "Mana",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "record_id": "kimya-felsefesi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "aeronomi",
+      "title": "Aeronomi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "astronot",
+      "title": "Astronot",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bilim-felsefesi",
+      "title": "Bilim felsefesi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "biyomedikal-bilimler",
+      "title": "Biyomedikal bilimler",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "fizik-yasasi",
+      "title": "Fizik yasası",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "is-birligi-ilkesi",
+      "title": "İş birliği ilkesi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "merkezi-bilim",
+      "title": "Merkezî bilim",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

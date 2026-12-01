@@ -1,0 +1,50 @@
+{
+  "record_id": "latin-amerika-daki-yahudilerin-tarihi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "libya-daki-yahudilerin-tarihi",
+      "title": "Libya'daki Yahudilerin tarihi",
+      "score": 0.99,
+      "reason": "Ortak kavram: varlığı"
+    },
+    {
+      "id": "amerika-1492",
+      "title": "Amerika'nın keşfi ve Kolomb",
+      "score": 0.99,
+      "reason": "Ortak kavram: tarih"
+    },
+    {
+      "id": "istanbul-tarihi",
+      "title": "İstanbul tarihi",
+      "score": 0.99,
+      "reason": "Ortak kavram: dan"
+    },
+    {
+      "id": "johannes-gutenberg",
+      "title": "Johannes Gutenberg",
+      "score": 0.99,
+      "reason": "Ortak kavram: bulunmaktadır"
+    },
+    {
+      "id": "birlesik-arap-emirlikleri-ndeki-yahudilerin-tarihi",
+      "title": "Birleşik Arap Emirlikleri'ndeki Yahudilerin tarihi",
+      "score": 0.99,
+      "reason": "Ortak kavram: bulunmaktadır"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "feminist-felsefe",
+      "title": "Feminist felsefe",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "tubitak-bilim-odulu",
+      "title": "TÜBİTAK Bilim Ödülü",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

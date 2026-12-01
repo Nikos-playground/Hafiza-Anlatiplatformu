@@ -1,0 +1,11 @@
+discipline: antropoloji
+tone: "kültürel bağlamı saygıyla aktaran, tanımlayıcı"
+lead: "{title}: toplumsal bellek ve mekân"
+core_pattern: "{core_sentence}"
+detail_intro: "Mekân, topluluk ve pratik"
+detail_pattern: "{sentence}"
+closing: "Yorum, arkeolojik bulgu ve kaynak bağlamı ayrıştırılır."
+citation_required: true
+forbidden:
+  - "Kesin olmayan yorumları olgu gibi yazma"
+  - "Canlı topluluklara atıf yaparken kimlik ifşası"

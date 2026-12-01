@@ -1,0 +1,31 @@
+{
+  "record_id": "bibliyofili-kitapsever",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "dunya-kitap-gunu",
+      "title": "Dünya Kitap Günü",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "homunculus",
+      "title": "Homunculus",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "hypnerotomachia-poliphili",
+      "title": "Hypnerotomachia Poliphili",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kont-drakula",
+      "title": "Kont Drakula",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

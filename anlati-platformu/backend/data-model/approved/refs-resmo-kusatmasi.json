@@ -1,0 +1,37 @@
+{
+  "record_id": "resmo-kusatmasi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "nizam-i-cedid",
+      "title": "Nizâm-ı Cedîd",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "solakzade-mehmed-hemdemi",
+      "title": "Solakzade Mehmed Hemdemî",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "tayyar-mehmed-pasa",
+      "title": "Tayyâr Mehmed Paşa",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "vakanuvis",
+      "title": "Vakanüvis",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "zurnazen-mustafa-pasa",
+      "title": "Zurnazen Mustafa Paşa",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

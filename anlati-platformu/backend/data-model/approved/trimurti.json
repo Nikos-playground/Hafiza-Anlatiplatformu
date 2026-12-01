@@ -1,0 +1,54 @@
+{
+  "id": "trimurti",
+  "type": "E5_Event",
+  "title": "Trimurti",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "felsefe",
+  "core_sentence": "Trimurti, yeryüzündeki birçok inanç, gelenek ve mitolojide bulunan üçlü ilah grubuna (üçlemeye) Hinduizm ve Hint mitolojisinin çeşitli ekollerinde verilen addır.",
+  "detail_sentences": [
+    "Trimurti, yeryüzündeki birçok inanç, gelenek ve mitolojide bulunan üçlü ilah grubuna (üçlemeye) Hinduizm ve Hint mitolojisinin çeşitli ekollerinde verilen addır.",
+    "Bu üçlü ilah grubu Hindu geleneğinde Brahma, Vişnu ve Şiva.",
+    "Aslında Trimurti sözcüğü \"üç yüzlü ilah\" anlamına gelir.",
+    "Yani üç ayrı fonksiyonu olan tek bir ilah sözkonudur: Brahma olarak yaratır, Vişnu olarak hükmeder, Şiva olarak yok eder.",
+    "Bir başka deyişle üç ayrı ilah yoktur; tek bir birimin üç ayrı fonksiyonunu gösteren üç tezahür söz konusudur.",
+    "Her ne kadar adı geçen üç ilah eril olsa da, Trimurtinin ve genel olarak tanrısal gücün dişil bir yönü de bulunur.",
+    "Bu dişil yön üç ilahın ilâhi eşleri olarak sunulan üç tanrıça ile vurgulanır ve betimlenir.",
+    "Bunlar sırasıyla: Saraswati, Lakşmi ve Durga'dır.",
+    "Hint geleneğinde üçgen tarafından çevrili daire ise kimi sembolizmlerde Trimurtiyi simgeler.",
+    "Trimurti sık sık üç yüze sahip insan figürleriyle de betimlenmiştir.",
+    "Hindular üç ilâhî fonksiyonu göstermek üzere kimi zaman elin üç parmağını kullanırlar ki, bu işarete Trikala denir.",
+    "Bu üç parmak işareti Proto-Türkler'den kalma çok eski bir yazıt olan Tamgalı Say yazıtında da görülür.",
+    "Kimi yazarlar bu üçlü ilah grubunun sembolik anlamlarından birinin Sirius Sistemi'ndeki üç yıldızla ilgili olduğunu belirtmişlerdir.",
+    "Dharma Ansiklopedi: Sayfa-452,453 Semboller Ansiklopedisi: Sayfa-264,341,342,343,344,345"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Trimurti?oldid=34770651",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:06:05Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Trimurti](https://tr.wikipedia.org/wiki/Trimurti?oldid=34770651) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Trimurti",
+    "oldid": 34770651,
+    "revision_timestamp": "2025-02-09T13:11:32Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Trimurti?oldid=34770651",
+    "redirected_from": "Trimurti",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Trimurti",
+        "oldid": 34770651,
+        "permalink": "https://tr.wikipedia.org/wiki/Trimurti?oldid=34770651"
+      }
+    ],
+    "record_id": "trimurti"
+  }
+}

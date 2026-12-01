@@ -1,0 +1,50 @@
+{
+  "record_id": "1965-turkiye-genel-secimleri",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "turkiye-de-tek-partili-donem",
+      "title": "Türkiye'de tek partili dönem",
+      "score": 0.99,
+      "reason": "Ortak kavram: tek"
+    },
+    {
+      "id": "turkiye-buyuk-millet-meclisi",
+      "title": "Türkiye Büyük Millet Meclisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: kurulan"
+    },
+    {
+      "id": "cokparti-1946",
+      "title": "Çok partili hayata geçiş",
+      "score": 0.99,
+      "reason": "Ortak kavram: yapılan"
+    },
+    {
+      "id": "turkiye-siyasi-tarihi",
+      "title": "Türkiye siyasi tarihi",
+      "score": 0.99,
+      "reason": "Ortak kavram: etmesine"
+    },
+    {
+      "id": "carlos-veiga",
+      "title": "Carlos Veiga",
+      "score": 0.99,
+      "reason": "Ortak kavram: genel"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "nazi-almanyasi",
+      "title": "Nazi Almanyası",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "turkiye-de-kadinlara-secme-ve-secilme-hakkinin-taninmasi",
+      "title": "Türkiye'de kadınlara seçme ve seçilme hakkının tanınması",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

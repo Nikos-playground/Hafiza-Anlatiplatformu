@@ -1,0 +1,50 @@
+{
+  "record_id": "sosyal-bilimler",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "sosyal-hareket-teorisi",
+      "title": "Sosyal hareket teorisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: genellikle"
+    },
+    {
+      "id": "formal-bilim",
+      "title": "Formal bilim",
+      "score": 0.99,
+      "reason": "Ortak kavram: arasındaki"
+    },
+    {
+      "id": "askeri-sosyoloji",
+      "title": "Askerî sosyoloji",
+      "score": 0.99,
+      "reason": "Ortak kavram: arasındaki"
+    },
+    {
+      "id": "evrimsel-antropoloji",
+      "title": "Evrimsel antropoloji",
+      "score": 0.99,
+      "reason": "Ortak kavram: arasındaki"
+    },
+    {
+      "id": "tarihsel-sosyoloji",
+      "title": "Tarihsel sosyoloji",
+      "score": 0.99,
+      "reason": "Ortak kavram: arasındaki"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "dunya-siyasi-tarihi",
+      "title": "Dünya siyasi tarihi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "antropoloji",
+      "title": "Antropoloji",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "ince-film-transistor",
+  "type": "E5_Event",
+  "title": "İnce film transistör",
+  "time_span": {
+    "begin": "2000",
+    "end": "2000"
+  },
+  "actors": [],
+  "place": "Çin",
+  "discipline": "bilim",
+  "core_sentence": "İnce tabakalı transistör (İngilizce: thin-film transistor, kısaca TFT) aktif bir yarı iletken katmanın ince filmlerini biriktirerek yapılmış özel bir tür alan etkili transistördür.",
+  "detail_sentences": [
+    "İnce tabakalı transistör (İngilizce: thin-film transistor, kısaca TFT) aktif bir yarı iletken katmanın ince filmlerini biriktirerek yapılmış özel bir tür alan etkili transistördür.",
+    "İnce film transistörlerin en bilinen uygulaması LCD teknolojisinin bir uygulaması olan TFT LCD'lerdedir.",
+    "Alt tabaka (ince film kaplama teknikleri) üzerindeki dielektrik tabaka ve metalik kontakları içerir.",
+    "TFT teknolojisinin en faydalı yönü, ekrandaki her piksel için ayrı bir transistör kullanılmasıdır.",
+    "Çinko oksit esaslı ilk çözelti ile işlenmiş TTFT'ler, 2003 yılında Oregon Devlet Üniversitesi'ndeki araştırmacılar tarafından rapor edildi. Lizbon Yeni Üniversite'deki Portekizli laboratuvar CENIMAT, oda sıcaklığında dünyanın ilk tamamen şeffaf TFT'sini üretti.",
+    "2008 yılı itibarıyla, birçok renkli LCD TV ve monitör bu teknolojiyi kullanmaktadır.",
+    "Her transistör küçük olduğundan, kontrol etmek için gereken şarj miktarı da azdır.",
+    "Ortak bir alt tabaka camdır, çünkü TFT'lerin birincil uygulaması sıvı kristal ekranlardadır.",
+    "Bu, yarıiletken malzemenin tipik olarak bir Silikon Wafer gibi alt tabaka olduğu geleneksel transistörden farklıdır.",
+    "Bir silikon tabanlı TFT'nin özellikleri, silikonun kristal haline bağlıdır; yani, yarıiletken tabaka ya amorf silikon, nanokristalin silikon olabilir ya da polikristalin silikon içerisine tavlanabilir.",
+    "TFT'lerde yarı iletken olarak kullanılan diğer malzemeler, kadmiyum selenit gibi bileşik yarı iletkenleri, çinko oksit gibi metal oksitleri veya hafniyum(IV) oksit-dir.",
+    "TFT'ler ayrıca, organik alan etkili transistörler veya OTFT olarak anılan organik materyalleri kullanarak yapılmıştır.",
+    "İndiyum kalay oksit (ITO) gibi saydam yarı iletkenleri ve şeffaf elektrotları kullanarak bazı TFT cihazları tamamen şeffaf hale getirilebilir.",
+    "Geleneksel substratlar yüksek tavlama sıcaklıklarına dayanamayacağından, çökelme işlemi nispeten düşük sıcaklıklarda tamamlanmalıdır. Kimyasal buhar biriktirme ve fiziksel buhar biriktirme (genellikle püskürtme) uygulanır.",
+    "CENIMAT ayrıca dergiler ve günlükli sayfalar gibi hareketli görüntülere sahip olabilecek ilk kağıt transistörünü geliştirdi.",
+    "Transistörler panelin kendisi içine gömülür, pikseller arasındaki karışma oranını düşürür ve görüntü sabitliğini geliştirir.",
+    "TFT paneller genel radyografide sayısal radyografi uygulamalarında sıklıkla kullanılmaktadır.",
+    "Bir TFT, tıbbi radyografide görüntü reseptörü için bir taban olarak doğrudan ve dolaylı yakalama olarak kullanılır. AMOLED ve OLED (aktif matrisli organik ışık yayan diyot) ekranlar ayrıca bir TFT katmanı içerir.",
+    "TFT'ler çok çeşitli yarı iletken malzemeler kullanılarak yapılabilir.",
+    "Hafniyum oksit için bir uygulama, yüksek κ dielektriktir.",
+    "Bu şeffaf TFT'ler, video ekran panellerinin yapımı için kullanılabilir.",
+    "Bu resim, gerçek ışık kaynağı (genellikle soğuk katotlu floresan lambalar veya beyaz LED'ler), sadece TFT ekran matrisi içermez."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/%C4%B0nce_film_transist%C3%B6r?oldid=37913492",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - İnce film transistör](https://tr.wikipedia.org/wiki/%C4%B0nce_film_transist%C3%B6r?oldid=37913492) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "İnce film transistör",
+    "oldid": 37913492,
+    "revision_timestamp": "2026-09-08T08:17:23Z",
+    "permalink": "https://tr.wikipedia.org/wiki/%C4%B0nce_film_transist%C3%B6r?oldid=37913492",
+    "redirected_from": "İnce film transistör",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "İnce film transistör",
+        "oldid": 37913492,
+        "permalink": "https://tr.wikipedia.org/wiki/%C4%B0nce_film_transist%C3%B6r?oldid=37913492"
+      }
+    ]
+  }
+}

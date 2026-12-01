@@ -1,0 +1,57 @@
+{
+  "id": "paleontoloji",
+  "type": "E5_Event",
+  "title": "Paleontoloji",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "Mısır",
+  "discipline": "bilim",
+  "core_sentence": "Paleontoloji, palaeontoloji yahut taşıl bilim, fosilleri veri olarak kullanarak dünyada yaşamın tarihini inceleyen bilim dalıdır.",
+  "detail_sentences": [
+    "Paleontoloji, palaeontoloji yahut taşıl bilim, fosilleri veri olarak kullanarak dünyada yaşamın tarihini inceleyen bilim dalıdır.",
+    "Yunanca palaios (eski), onto (varlık) ve logos (bilim) kelimelerinden türemiştir.",
+    "Eski varlık bilimi olan paleontoloji; Stratigrafi, Sedimantoloji, Tarihsel jeoloji, Biyoloji, Ekoloji, Coğrafya, Klimatoloji ve Evrim ile yakın ilişkilidir.",
+    "Bir başka tanımlamayla, taşılların şekilleri ve yapıları, evrimsel kalıpları, birbirleriyle ve modern canlı türleriyle taksonomik ilişkileri, coğrafi dağılımı ve çevre ile ilişkisini inceler.",
+    "İlk paleontoloji araştırmaları Leonardo da Vinci tarafından, Mısır'dan getirilmiş kireç taşında nummulitleri görmesiyle yapılmaya başlanmıştır.",
+    "Da Vinci nummulitlerin bir organizma kalıntısı olduğunu anlamıştır.",
+    "Arkeolojiden farklı olarak taşıl bilimi, insan yapılarını ve salt insanlığı değil bir bütün olarak doğayı inceler.",
+    "Jeolojiden farklı olarak biyolojik sorular da sorduğu için jeolojiden farklı bir türdür.",
+    "Taşılbiliminin amaçları, yüzyıllar boyunca, jeolojik zaman ölçeğinin gelişimi gibi jeolojik soruları yanıtlamaya odaklanmaktan, makroevrimsel süreçleri aydınlatmak gibi biyolojik soruları yanıtlamaya kadar çeşitlilik göstermiştir.",
+    "Taşıl bilim zamanla gelişerek bazı alt bölümlere ayrılmıştır.",
+    "Bu bölümler şunlardır: Mikropaleontoloji: Ait oldukları gruba bakılmaksızın genel olarak mikroskobik taşılların incelenmesi Paleobotanik: Taşıl bitkilerin incelenmesi; geleneksel olarak kara bitkilerine ek olarak fosil algler ve mantarların incelenmesini içerir.",
+    "Paleoekoloji: Hem fosiller hem de diğer yöntemlerle ortaya konan geçmişin ekolojisi ve ikliminin incelenmesi.",
+    "Omurgalı Paleontoloji: İlkel balıklardan memelilere kadar omurgalı fosillerinin incelenmesi.",
+    "Omurgasız Paleontoloji: Yumuşakçalar, ekinodermler ve diğerleri gibi omurgasız hayvan fosillerinin incelenmesi.",
+    "Taşıl biliminin başat kaynağı taşıllardır.",
+    "Taşıllar, geçmişteki bir yaşam formunun bir izi, kalıntısı olarak nitelendirilebilir.",
+    "Taşıllar, bitki, hayvan, mantar, bakteri ve tek hücreli canlıların yerlerini kayadaki kalıntılarına bıraktığı biçimlerdir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Paleontoloji?oldid=37629401",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:18:03Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Paleontoloji](https://tr.wikipedia.org/wiki/Paleontoloji?oldid=37629401) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Paleontoloji",
+    "oldid": 37629401,
+    "revision_timestamp": "2026-07-30T05:51:57Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Paleontoloji?oldid=37629401",
+    "redirected_from": "Paleontoloji",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Paleontoloji",
+        "oldid": 37629401,
+        "permalink": "https://tr.wikipedia.org/wiki/Paleontoloji?oldid=37629401"
+      }
+    ],
+    "record_id": "paleontoloji"
+  }
+}

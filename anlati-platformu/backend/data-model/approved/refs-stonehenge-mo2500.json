@@ -1,0 +1,21 @@
+{
+  "record_id": "stonehenge-mo2500",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "piramitler-mo2600",
+      "type": "E5_Event",
+      "title": "Gize Piramitleri: Mısır'ın taş anıtları",
+      "score": 0.6,
+      "reason": "Anıtsal megalit yapılar ve astronomi/ritüel"
+    },
+    {
+      "id": "nile-mo3100",
+      "type": "E5_Event",
+      "title": "Mısır'ın birleşmesi (Narmer)",
+      "score": 0.6,
+      "reason": "Antik uygarlıklar"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

@@ -1,0 +1,50 @@
+{
+  "record_id": "hadis",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "islam-ms610",
+      "title": "İslam'ın ortaya çıkışı",
+      "score": 0.99,
+      "reason": "Ortak kavram: muhammed"
+    },
+    {
+      "id": "sunnilik",
+      "title": "Sünnilik",
+      "score": 0.99,
+      "reason": "Ortak kavram: adlı"
+    },
+    {
+      "id": "cernobil-faciasi",
+      "title": "Çernobil Faciası",
+      "score": 0.99,
+      "reason": "Ortak kavram: şekilde"
+    },
+    {
+      "id": "islam-devleti-2",
+      "title": "İslam devleti",
+      "score": 0.99,
+      "reason": "Ortak kavram: muhammed"
+    },
+    {
+      "id": "islam-devleti",
+      "title": "İslam devleti",
+      "score": 0.99,
+      "reason": "Ortak kavram: muhammed"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "escinsel-edebiyati",
+      "title": "Eşcinsel edebiyatı",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "makroekonomi",
+      "title": "Makroekonomi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

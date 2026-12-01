@@ -1,0 +1,59 @@
+{
+  "id": "rudyard-kipling",
+  "type": "E5_Event",
+  "title": "Rudyard Kipling",
+  "time_span": {
+    "begin": "1865",
+    "end": "1936"
+  },
+  "actors": [],
+  "place": "İngiltere",
+  "discipline": "edebiyat",
+  "core_sentence": "30 Aralık 1865, Mumbai, Hindistan – ö.",
+  "detail_sentences": [
+    "30 Aralık 1865, Mumbai, Hindistan – ö.",
+    "18 Ocak 1936, Londra), İngiliz şair, roman ve hikâye yazarı.",
+    "Altı yaşına geldiği zaman, Hindistan'ın ikliminin İngiliz çocuklarının sağlığına iyi gelmeyeceğini düşünen anne ve babası onu İngiltere’de yaşayan bir ailenin yanına gönderdi.",
+    "Küçük Kipling'in bu ailenin yanında geçirdiği altı yıl, bedensel ve zihinsel baskılarla doluydu.",
+    "Sonunda gerçek anne ve babası onu bu eziyetli yaşamdan kurtarıp, Devon'daki bir yatılı okula gönderdi.",
+    "İlk tahsilini İngiltere'de yaptıktan sonra Hindistan'a döndü.",
+    "Lahor'da gazeteciliğe başlayıp, genç yaşta yazıları ile kendini kabul ettirdi.",
+    "1889'da İngiltere'ye dönüp Londra'ya yerleşti.",
+    "İngiliz dilini ustalıkla kullanması, Hindistan'daki hayatı yazılarında konu alması, romantizmle, realizmi birleştirmeyi başarması ona 1907 yılında Nobel Edebiyat Ödülü'nü kazandırdı.",
+    "İki kez şövalyelik ödülüne layık görüldüğü halde kabul etmedi.",
+    "Kipling çocuklar için birçok kitap yazdı.",
+    "Tüm yazılarında hayata ve insanlara duyduğu bağlılık ve hayranlığı hissettirmeyi bildi.",
+    "Yarattığı karakterler ve öyküleri sayesinde, insan yaşamının en derin öğelerini bir portre gibi betimlemeyi başardı.",
+    "Bir yıl sonra da öykünün devamı geldi.",
+    "Bu kitaplar \"Maugli\" karakterini ve maceralarını günümüze değin en güzel şekilde taşıyan örnekler olarak kabul edilir.",
+    "Fil Tomai, Ayı Balo, Kara Panter Bagera, Kaplan Sirhan ve Hint Faresi Riki-Tiki-Tavi unutulmaz karakterlerinden birkaçıdır.",
+    "Şiir ve romanlarının yanında zamanın en usta hikâyecisi olarak tanınan Kipling, hikâye sanatını çok iyi biliyordu.",
+    "Hayatını yazı yazmakla geçiren İngiliz yazar, 1936 yılında Londra'da öldü.",
+    "Rudyard Kipling Nobel Edebiyat Ödülü'nü kazanan en genç yazardır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Rudyard_Kipling?oldid=37704849",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:32:02Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Rudyard Kipling](https://tr.wikipedia.org/wiki/Rudyard_Kipling?oldid=37704849) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Rudyard Kipling",
+    "oldid": 37704849,
+    "revision_timestamp": "2026-08-07T14:59:15Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Rudyard_Kipling?oldid=37704849",
+    "redirected_from": "Rudyard Kipling",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Rudyard Kipling",
+        "oldid": 37704849,
+        "permalink": "https://tr.wikipedia.org/wiki/Rudyard_Kipling?oldid=37704849"
+      }
+    ],
+    "record_id": "rudyard-kipling"
+  }
+}

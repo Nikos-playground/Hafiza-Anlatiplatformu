@@ -1,0 +1,50 @@
+{
+  "record_id": "bilim-kurgudaki-bilim-imkansizin-ardindaki-fizik",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "irak-2003",
+      "title": "Irak Savaşı",
+      "score": 0.99,
+      "reason": "Ortak kavram: mart"
+    },
+    {
+      "id": "dizi-televizyon",
+      "title": "Dizi (televizyon)",
+      "score": 0.99,
+      "reason": "Ortak kavram: oluşan"
+    },
+    {
+      "id": "lale-devri-dizi",
+      "title": "Lale Devri (dizi)",
+      "score": 0.99,
+      "reason": "Ortak kavram: adıyla"
+    },
+    {
+      "id": "thomas-jefferson",
+      "title": "Thomas Jefferson",
+      "score": 0.99,
+      "reason": "Ortak kavram: ikinci"
+    },
+    {
+      "id": "japonya",
+      "title": "Japonya",
+      "score": 0.97,
+      "reason": "Ortak kavram: adıyla"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "kongre",
+      "title": "Kongre",
+      "score": 0.89,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bagimsizlik-1776",
+      "title": "Amerikan Bağımsızlık Bildirgesi",
+      "score": 0.81,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

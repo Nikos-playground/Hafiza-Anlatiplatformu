@@ -1,0 +1,57 @@
+{
+  "id": "ekonomi-bilim-dali",
+  "type": "E5_Event",
+  "title": "Ekonomi (bilim dalı)",
+  "time_span": {
+    "begin": "2000",
+    "end": "2000"
+  },
+  "actors": [],
+  "place": "Çin",
+  "discipline": "sosyoloji",
+  "core_sentence": "Ekonomi veya İktisat, mal ve hizmetlerin üretim, dağıtım ve tüketimini inceleyen sosyal bilimdir.",
+  "detail_sentences": [
+    "Ekonomi veya İktisat, mal ve hizmetlerin üretim, dağıtım ve tüketimini inceleyen sosyal bilimdir.",
+    "Ekonomi, ekonomik aktörlerin davranış ve etkileşimlerine ve ekonomilerin nasıl işlediğine odaklanır. Mikroekonomi, bireysel ajanlar ve piyasalar, bunların etkileşimleri ve etkileşimlerin sonuçları da dahil olmak üzere ekonomideki temel unsurlar olarak görülen şeyleri analiz eden bir alandır.",
+    "Bireysel aracılar arasında örneğin hane halkı, firmalar, alıcılar ve satıcılar yer alabilir. Makroekonomi, üretim, tüketim, tasarruf ve yatırımın etkileşim içinde olduğu bir sistem olarak ekonomi ve emek, sermaye ve toprak kaynaklarının istihdamı, para birimi enflasyonu, ekonomik büyüme ve bu unsurlara etkisi olan kamu politikaları gibi ekonomiyi etkileyen faktörleri analiz eder.",
+    "Ekonomideki diğer geniş ayrımlar arasında \"olanı\" tanımlayan pozitif ekonomi ile \"olması gerekeni\" savunan normatif ekonomi, ekonomi teorisi ile uygulamalı ekonomi, rasyonel ekonomi ile davranışsal ekonomi ve ana akım ekonomi ile heterodoks ekonomi arasındaki ayrımlar yer alır.",
+    "Ana akım ekonomi teorisi, çeşitli kavramları kullanan a priori nicel ekonomik modellere dayanır.",
+    "En azından 1960'lardan bu yana makroekonomi, oyuncuların rasyonelliği, piyasa bilgilerinin verimli kullanımı ve eksik rekabet dahil olmak üzere sektörlerin mikro tabanlı modellemesine ilişkin daha çok bütünleşmeyle tanımlandı.",
+    "Teori tipik olarak ceteris paribus varsayımıyla ilerler, bu da söz konusu değişken dışındaki açıklayıcı değişkenlerin sabit tutulması anlamına gelir.",
+    "Teoriler oluşturulurken amaç, en azından bilgi gereksinimleri açısından basit, tahminler açısından daha kesin ve önceki teorilere kıyasla ek araştırma üretme açısından daha verimli olan teoriler bulmaktır.",
+    "Ekonomik teoriler, büyük ölçüde ekonomik veriler kullanılarak ekonometri yoluyla sıklıkla ampirik olarak test edilir.",
+    "Mikroekonomi, bir pazar yapısını oluşturan varlıkların pazar sistemi oluşturmak için pazarda nasıl etkileşime girdiğini inceler.",
+    "Bu kuruluşlar, genellikle ticarete konu olan birimlerin kıtlığı ve düzenleme altında faaliyet gösteren, çeşitli sınıflandırmalara sahip özel ve kamuya açık oyuncuları içerir.",
+    "Ticareti yapılan ürün, elma gibi somut bir ürün veya onarım hizmeti, hukuk danışmanlığı veya eğlence gibi bir hizmet olabilir.",
+    "Makroekonomi, genel denge teorisinin basitleştirilmiş biçimini kullanarak, büyük toplamları ve bunların etkileşimlerini \"yukarıdan aşağıya\" açıklamak için ekonomiyi bütün olarak inceler.",
+    "Bu tür toplamlar, milli gelir ve çıktıyı, işsizlik oranı ve fiyat enflasyonu ve toplam tüketim ve yatırım harcamalarını ve bunların bileşenleri gibi alt kümeleri içerir.",
+    "Bu, aynı konudaki tutarsız gelişmeler hakkında uzun süredir devam eden bir endişeyi ele almıştır.",
+    "Makroekonomik analiz, milli gelirin uzun vadeli seviyesini ve büyümesini etkileyen faktörleri de dikkate alır.",
+    "Bu tür faktörler arasında sermaye birikimi, teknolojik değişim ve işgücü büyümesi vardır.",
+    "Ayrıca para politikası ve maliye politikası'nın etkilerini de inceler."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Ekonomi_(bilim_dal%C4%B1)?oldid=38618006",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Ekonomi (bilim dalı)](https://tr.wikipedia.org/wiki/Ekonomi_(bilim_dal%C4%B1)?oldid=38618006) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Ekonomi (bilim dalı)",
+    "oldid": 38618006,
+    "revision_timestamp": "2026-11-17T22:50:00Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Ekonomi_(bilim_dal%C4%B1)?oldid=38618006",
+    "redirected_from": "Ekonomi (bilim dalı)",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Ekonomi (bilim dalı)",
+        "oldid": 38618006,
+        "permalink": "https://tr.wikipedia.org/wiki/Ekonomi_(bilim_dal%C4%B1)?oldid=38618006"
+      }
+    ]
+  }
+}

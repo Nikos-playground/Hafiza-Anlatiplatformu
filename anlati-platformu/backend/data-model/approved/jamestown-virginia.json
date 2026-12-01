@@ -1,0 +1,54 @@
+{
+  "id": "jamestown-virginia",
+  "type": "E5_Event",
+  "title": "Jamestown, Virginia",
+  "time_span": {
+    "begin": "1585",
+    "end": "2000"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "tarih",
+  "core_sentence": "Virginia Kolonisi'ndeki Jamestown yerleşimi, Amerika kıtasındaki ilk kalıcı İngiliz yerleşmesiydi.",
+  "detail_sentences": [
+    "Virginia Kolonisi'ndeki Jamestown yerleşimi, Amerika kıtasındaki ilk kalıcı İngiliz yerleşmesiydi.",
+    "Powhatan Nehri'nin kuzeydoğu kıyısında, günümüz Williamsburg merkezinin yaklaşık 2.4 mil (4&nbsp;km) güneybatısında yer almaktadır.",
+    "4 Mayıs 1607'de, Virginia Sömürge Başkanlığı tarafından \"James Fort\" olarak kuruldu.",
+    "1610'da kısa bir terkin ardından resmi olarak kuruluşu kayıt edildi.",
+    "1585 yılında Roanoke Adası'nda kurulan Kaptan Roanoke Kolonisi de dahil olmak üzere birkaç başarısız yerleşke girişimi izledi.",
+    "Jamestown, 1616'dan 1699'a kadar sömürge başkenti (merkezüssü) olarak hizmet etti.",
+    "Yerleşim, Powhatan Konfederasyonuna ait olan kızılderili yerleşkesinde ve Paspahegh havzasında yer alıyordu.",
+    "Yerliler başlangıçta tarımsal becerisi iyi olmayan sömürgeciler'e önemli düzeyde destek sağladılar.",
+    "İlk başta 8 Polonyalı, 9 Alman ve 1608 İngiliz’in gelişi ve sonradan gelen birçok Avrupalı yerleşimcilere ve yatırım sevkine rağmen, kolonistlerin %80'den fazlası 1609–10'da özellikle hastalıktan öldü.",
+    "1610'un ortalarında hayatta kalanlar ise bölgedeki hastalık ve diğer tehlikelerden dolayı Jamestown'u terk ettiler.",
+    "Ağustos 1619'da, Afrika'dan İngiliz Kuzey Amerika'sına gelen ilk kaydedilen köleler, Hollanda bayrağı ile yüzen bir İngiliz özel-taşıma gemisiyle Jamestown kolonisinin yakınındaki Old Point Comfort'a getirildiler.",
+    "Bugünkü Angola'dan, ~2000 Afrikalı zenci köle, İngiliz Koloni Şirketi tarafından Portekizli bir köle gemisi \"São João Bautista\" ile Amerika'ya indirildi.",
+    "Bu köleler, muhtemelen tütün tarlalarında ırk temelli bir kölelik sistemi altında çalıştılar.",
+    "Kuzey Amerika'daki modern kölelik anlayışı 1640'ta resmîleştirildi (John Punch duruşması ile) ve 1660'ta Virginia'ya uygulandı."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Jamestown%2C_Virginia?oldid=35858676",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:23:13Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Jamestown, Virginia](https://tr.wikipedia.org/wiki/Jamestown%2C_Virginia?oldid=35858676) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Jamestown, Virginia",
+    "oldid": 35858676,
+    "revision_timestamp": "2025-08-18T14:50:25Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Jamestown%2C_Virginia?oldid=35858676",
+    "redirected_from": "Jamestown, Virginia",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Jamestown, Virginia",
+        "oldid": 35858676,
+        "permalink": "https://tr.wikipedia.org/wiki/Jamestown%2C_Virginia?oldid=35858676"
+      }
+    ],
+    "record_id": "jamestown-virginia"
+  }
+}

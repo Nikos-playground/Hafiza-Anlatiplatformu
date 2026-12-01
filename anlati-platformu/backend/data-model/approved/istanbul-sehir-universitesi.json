@@ -1,0 +1,71 @@
+{
+  "id": "istanbul-sehir-universitesi",
+  "type": "E5_Event",
+  "title": "İstanbul Şehir Üniversitesi",
+  "time_span": {
+    "begin": "2008",
+    "end": "2020"
+  },
+  "actors": [],
+  "place": "İstanbul",
+  "discipline": "sosyoloji",
+  "core_sentence": "İstanbul Şehir Üniversitesi, 2008'de Bilim ve Sanat Vakfı tarafından kurulan ve 30 Haziran 2020'de faaliyetlerine son verilen bir vakıf üniversitesidir.",
+  "detail_sentences": [
+    "İstanbul Şehir Üniversitesi, 2008'de Bilim ve Sanat Vakfı tarafından kurulan ve 30 Haziran 2020'de faaliyetlerine son verilen bir vakıf üniversitesidir.",
+    "Üniversite, ilk öğrencilerini 2010-2011 eğitim-öğretim yılında kabul ederek, 5 Ekim 2010 Salı günü Cumhurbaşkanı Abdullah Gül ve Başbakan Recep Tayyip Erdoğan'ın ortak katılımıyla gerçekleştirilen açılış töreniyle akademik hayatına başlamıştır.",
+    "19 Aralık 2019'da idaresi ve öğrencileri garantör üniversite olan Marmara Üniversitesi'ne devredildi.",
+    "Kartal semtindeki TEKEL fabrikasının arazisi üniversiteye bedelsiz tahsis edilmişti.",
+    "30 Haziran 2020'de Cumhurbaşkanı Recep Tayyip Erdoğan'ın imzasıyla Resmi Gazete'de yayımlanan bir kararla üniversitenin faaliyet izni kaldırıldı.",
+    "Kartal semtindeki Dragos kampüsü ise daha sonrasında Marmara Üniversitesine tahsis edildi.",
+    "Garantör üniversite olan Marmara Üniversitesi bu kampüste MYO (meslek yüksekokulu) bölümleriyle eğitim vermeye devam etmektedir.",
+    "Üniversite 2017-2018 eğitim-öğretim yılında taşınılan ve Kartal'da bulunan Dragos Kampüsü'nde eğitim verdi.",
+    "Dragos Kampüsü'nde yer alan 7'li fakülte binalarında farklı kapasitelerde toplam 100 sınıf bulunmaktaydı.",
+    "Dragos Kampüsü'nde ayrıca iki adet konferans salonu bulunuyordu.",
+    "ŞEHİR'de mevcut ve yeni açılan programların araştırma ve proje çıktılarını artırmak için gereken teknik imkânlar, sağlık ve mühendislik laboratuvarları, teknik laboratuvarlar, stüdyolar ve atölyeleri kapsayan çeşitli mekânlar bulunuyordu.",
+    "Önce İstanbul Şehir Üniversitesi'ne, ardından üniversitenin kurucusu olan Bilim ve Sanat Vakfına kayyum atanmıştır.",
+    "Vakıflar Genel Müdürlüğü'nden üç kişilik geçici kayyum heyetinin Bilim ve Sanat Vakfı'na giderek kendilerinin vakfa kayyum atandığını bildirdiği belirtilmiştir.",
+    "AK Parti’den istifa ederek Gelecek Partisi’ni kuran eski Başbakan Ahmet Davutoğlu vakfın kurucuları arasında bulunuyordu.",
+    "Kayyum atanmasına muhafazakâr camiadan önemli tepkiler geldi.",
+    "Kararın gayrihukuki olduğu ve intikam hissiyle hareket edildiği söylenirken bu durumun camia içinde bölünmelere yol açacağı ve Erdoğan'ın Pelikancılar'ın oyuncağı hâline geldiği söylendi.",
+    "Pelikancıların, daha önce Ahmet Davutoğlu'nun altının oyulmasında ve başbakanlıktan istifasında önemli rol oynadığı iddia edilmektedir.",
+    "Davutoğlu'na yakın Karar gazetesinde yer alan habere göre, vakıf yönetiminin kayyum kararına itiraz edeceği belirtildi.",
+    "YÖK, 19 Aralık’ta Şehir Üniversitesi'nin faaliyet izninin geçici olarak durdurulduğunu ve yönetiminin Marmara Üniversitesi'ne devredildiğini açıklamıştır.",
+    "Resmî Gazete’de yayımlanan 30 Haziran 2020 tarihli 2708 sayılı Cumhurbaşkanı Kararı ile faaliyet izni kaldırılmıştır.",
+    "Bilinmelidir ki öğrencilerimizin eğitim ve öğretimi önceliğimizdir.",
+    "Bu hususta öğrencilerimizin, eğitim ve öğretimlerine dün olduğu gibi bundan sonra da en uygun şartlarda devam etmeleri için gerekli her türlü tedbirin vakit geçirmeksizin alınacağını bilmelerini isteriz.",
+    "Öğrencilerimizin herhangi bir mağduriyet yaşamaması için azami hassasiyetin gösterileceği hususu başta öğrencilerimiz ve aileleri olmak üzere kamuoyuna duyurulur.\" ifadelerine yer verilmiştir.",
+    "2008-2011 yılları arasında rektörlüğünü Gökhan Çetinsaya'nın yaptığı üniversitenin rektörü daha sonra Ahmet Ademoğlu oldu, 2015 yılında yapılan değişiklikle rektörlüğe önce Ali Atıf Bir, sonra Cengiz Kallek atandı.",
+    "Cengiz Kallek, rektörlük görevini 2017'de Peyami Çelikcan'a devretti.",
+    "2019'da üniversitenin son rektörü Bülent Ekici oldu.",
+    "İstanbul Şehir Üniversitesi bünyesinde üç enstitü, sekiz fakülte ve bir meslek yüksekokulu yer almaktaydı.",
+    "Fakültelere bağlı 27 bölüm bulunmaktaydı.",
+    "Enstitülerde, 18 yüksek lisans ve dört doktora programı sunulmaktaydı.",
+    "Meslek Yüksekokulunda ise 10 ön lisans programı bulunmaktaydı.",
+    "İşletme Enstitüsü altında yer MBA programlarında dokuz farklı alanda uzmanlaşma imkânı sunulmaktaydı."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/%C4%B0stanbul_%C5%9Eehir_%C3%9Cniversitesi?oldid=38511766",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:39:39Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - İstanbul Şehir Üniversitesi](https://tr.wikipedia.org/wiki/%C4%B0stanbul_%C5%9Eehir_%C3%9Cniversitesi?oldid=38511766) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "İstanbul Şehir Üniversitesi",
+    "oldid": 38511766,
+    "revision_timestamp": "2026-11-07T16:40:14Z",
+    "permalink": "https://tr.wikipedia.org/wiki/%C4%B0stanbul_%C5%9Eehir_%C3%9Cniversitesi?oldid=38511766",
+    "redirected_from": "İstanbul Şehir Üniversitesi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "İstanbul Şehir Üniversitesi",
+        "oldid": 38511766,
+        "permalink": "https://tr.wikipedia.org/wiki/%C4%B0stanbul_%C5%9Eehir_%C3%9Cniversitesi?oldid=38511766"
+      }
+    ],
+    "record_id": "istanbul-sehir-universitesi"
+  }
+}

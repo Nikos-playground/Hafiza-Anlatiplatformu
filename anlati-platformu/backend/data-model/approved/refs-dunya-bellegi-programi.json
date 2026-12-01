@@ -1,0 +1,50 @@
+{
+  "record_id": "dunya-bellegi-programi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "kathy-reichs",
+      "title": "Kathy Reichs",
+      "score": 0.99,
+      "reason": "Ortak kavram: üzere"
+    },
+    {
+      "id": "birlesmis-milletler-anit-mezarligi",
+      "title": "Birleşmiş Milletler Anıt Mezarlığı",
+      "score": 0.99,
+      "reason": "Ortak kavram: bulunan"
+    },
+    {
+      "id": "egitim-kultur-spor-bilim-ve-teknoloji-bakanligi",
+      "title": "Eğitim, Kültür, Spor, Bilim ve Teknoloji Bakanlığı",
+      "score": 0.99,
+      "reason": "Ortak kavram: üzere"
+    },
+    {
+      "id": "kadin-haklari",
+      "title": "Kadın hakları",
+      "score": 0.99,
+      "reason": "Ortak kavram: yana"
+    },
+    {
+      "id": "tubitak-bilim-odulu",
+      "title": "TÜBİTAK Bilim Ödülü",
+      "score": 0.99,
+      "reason": "Ortak kavram: üzere"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "dunya-mirasi",
+      "title": "Dünya Mirası",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kuzey-kore",
+      "title": "Kuzey Kore",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

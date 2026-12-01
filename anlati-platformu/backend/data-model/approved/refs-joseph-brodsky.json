@@ -1,0 +1,25 @@
+{
+  "record_id": "joseph-brodsky",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "cevat-capan",
+      "title": "Cevat Çapan",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "harold-pinter",
+      "title": "Harold Pinter",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "paddington-ayisi",
+      "title": "Paddington Ayısı",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

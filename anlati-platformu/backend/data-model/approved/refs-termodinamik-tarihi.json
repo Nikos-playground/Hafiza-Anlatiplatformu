@@ -1,0 +1,50 @@
+{
+  "record_id": "termodinamik-tarihi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "annus-mirabilis-makaleleri",
+      "title": "Annus Mirabilis makaleleri",
+      "score": 0.99,
+      "reason": "Ortak kavram: özellikle"
+    },
+    {
+      "id": "termodinamik-yasalari",
+      "title": "Termodinamik yasaları",
+      "score": 0.99,
+      "reason": "Ortak kavram: genel"
+    },
+    {
+      "id": "bilim-elektromanyetizma-1865",
+      "title": "Elektromanyetizma: Maxwell",
+      "score": 0.99,
+      "reason": "Ortak kavram: clerk"
+    },
+    {
+      "id": "bilim-tarihi",
+      "title": "Bilim tarihi",
+      "score": 0.99,
+      "reason": "Ortak kavram: tarihi"
+    },
+    {
+      "id": "john-bardeen",
+      "title": "John Bardeen",
+      "score": 0.99,
+      "reason": "Ortak kavram: temel"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "sayilar-teorisi",
+      "title": "Sayılar teorisi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "makroekonomi",
+      "title": "Makroekonomi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

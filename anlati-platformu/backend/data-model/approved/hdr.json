@@ -1,0 +1,56 @@
+{
+  "id": "hdr",
+  "type": "E5_Event",
+  "title": "HDR",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "mantik",
+  "core_sentence": "HDR (High Dynamic Range) ya da yüksek dinamik aralık, fotoğraf sanatında çekilmiş fotoğrafa uygulanan bir tekniktir.",
+  "detail_sentences": [
+    "HDR (High Dynamic Range) ya da yüksek dinamik aralık, fotoğraf sanatında çekilmiş fotoğrafa uygulanan bir tekniktir.",
+    "En az üç adet çekilmiş aynı kadraja ait farklı pozlanmış fotoğraflar yazılım sayesinde karanlık ve aydınlık yerleri belli bir mantık dahilinde yeniden değerlendirilerek dördüncü ve göze hitap eden bir fotoğraf oluşturulur.",
+    "0 poz değerinde; karanlık çıkan yerler + pozlanmış kareden, aydınlık çıkan yerler - pozlanmış kareden alınır.",
+    "Böylece ışık dengesizliklerinin olduğu ve detayların kaybolduğu fotoğraflardan tüm detayları barındıran HDR uygulanmış kare elde edilir.",
+    "Üç kareden HDR uygulanacaksa fotoğraf örneğin 0 +2, -2 pozlama değerleri ile üç kare çekilir.",
+    "Makinenin düşük gürültü oluşturduğu ASA değerlerinde çekilmesi oluşacak fotoğrafın kalitesini etkileyecektir.",
+    "İyi bir sonuç için doğru çekilmiş fotoğraflara, doğru şekilde bu teknik uygulanmalıdır.",
+    "Çekilen fotoğraflar bilgisayarda HDR hazırlamakta kullanılan yazılımlara aktarılarak HDR görüntü oluşturulabilir.",
+    "Fotoğrafta hareketli alanların olduğu durumlarda, tripod gibi sabitleyici olmadığı gibi durumlarda HDR uygulanacak kompozisyon tek bir fotoğraftan oluşabilir.",
+    "Tek bir fotoğrafa HDR uygulanmasına RAW'dan yapılan HDR denir.",
+    "RAW formatında çekilen fotoğraflarda tek kareden HDR yapmak mümkündür.",
+    "Bu uygulamada karlanma problemi ortaya çıkabilir.",
+    "Özellikle bulutlu havalarda veya iç mekanda çekilen fotoğraflarda iyi sonuç verecektir.",
+    "İyi bir HDR için uzun pozlama ile çalışılıyorsa üç ayak, düşük asalı ve üç tane (0, +Poz, -Poz) çekilmiş fotoğraf ve bunlardan HDR'yi oluşturmak için yazılım gerekmektedir.",
+    "Günümüzde gelişmiş bazı DSLR'lerde ve kimi akıllı cep telefonlarında (Örn: Oppo Find 5 ) makine içinden fotoğraf çekilirken veya çekim sonrasında(Pentax K20D) yazılımla HDR yapılabilmektedir.",
+    "Luminance HDR (Özgür yazılım) SilverFast HDR Photomatix Dynamic Photo HDR"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/HDR?oldid=32663574",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:30:28Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - HDR](https://tr.wikipedia.org/wiki/HDR?oldid=32663574) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "HDR",
+    "oldid": 32663574,
+    "revision_timestamp": "2024-05-01T20:57:29Z",
+    "permalink": "https://tr.wikipedia.org/wiki/HDR?oldid=32663574",
+    "redirected_from": "HDR",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "HDR",
+        "oldid": 32663574,
+        "permalink": "https://tr.wikipedia.org/wiki/HDR?oldid=32663574"
+      }
+    ],
+    "record_id": "hdr"
+  }
+}

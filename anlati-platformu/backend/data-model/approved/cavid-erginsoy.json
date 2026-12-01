@@ -1,0 +1,53 @@
+{
+  "id": "cavid-erginsoy",
+  "type": "E5_Event",
+  "title": "Cavid Erginsoy",
+  "time_span": {
+    "begin": "1924",
+    "end": "1967"
+  },
+  "actors": [],
+  "place": "Türkiye",
+  "discipline": "bilim",
+  "core_sentence": "Hüseyin Cavid Erginsoy (20 Mayıs 1924, Ankara - 6 Aralık 1967, Ankara), Türk fizikçi ve bilim insanı.",
+  "detail_sentences": [
+    "Hüseyin Cavid Erginsoy (20 Mayıs 1924, Ankara - 6 Aralık 1967, Ankara), Türk fizikçi ve bilim insanı.",
+    "Ortaöğrenim ve liseyi Galatasaray Lisesi'nde tamamladı.",
+    "Yüksek öğrenimini Elektrik Mühendisliği üzerine Londra Üniversitesi'nde Türkiye hükûmeti bursuyla yaptı.",
+    "1947-1949 yılları arasında İngiltere'de mühendislik stajını bitirdi.",
+    "1952 yılında Londra Üniversitesi Queen Mary College'de doktorasını tamamladı.",
+    "1956-1957 yıllarında Atom Enerjisi Komisyonu üyesi oldu ve İstanbul Teknik Üniversitesi öğretim görevlisi olarak çalışmalarına başladı.",
+    "1957-1958'de Nato Bilim Heyeti Temsilcisi ve Orta Doğu Teknik Üniversitesi'nde öğretim görevlisi olarak çalıştı.",
+    "1958-1962 yılları arasında IAEA, Viyana'daki uluslararası enerji teşkilatına üyeliğini, 1962-1965 yılları arasında ise Brookhaven Ulusal Laboratuvar'ında ziyaretçi üyeliğini gerçekleştirdi.",
+    "Aynı laboratuvarın fizik bölümünde 1965-1967 yılları arasında asli üye olarak çalışmalarını sürdürdü.",
+    "1967'de Orta Doğu Teknik Üniversitesi'nde fizik profesörlüğü ve Fen-Edebiyat Fakültesi Dekanlığı görevlerinde bulundu.",
+    "Aynı yıl Tübitak Bilim Kurulu üyesi oldu ve Tübitak Bilim Ödülü'ne layık görüldü.",
+    "1967 senesinde, genç sayılabilecek bir yaşta, henüz kırk yaşında iken, meslektaşlarından Erdal İnönü'nün bir yemek davetinde, geçirdiği kalp krizi sonucu hayata gözlerini kapadı.",
+    "Yarı İletkenlerde Direnç Teorisi Reaktör Fiziği Kristallerde Radyasyon Hasarı Teorisi Kristallerde Kanallaşma Olayı Bazı yayınları."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Cavid_Erginsoy?oldid=38604914",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:14:41Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Cavid Erginsoy](https://tr.wikipedia.org/wiki/Cavid_Erginsoy?oldid=38604914) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Cavid Erginsoy",
+    "oldid": 38604914,
+    "revision_timestamp": "2026-11-15T15:31:05Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Cavid_Erginsoy?oldid=38604914",
+    "redirected_from": "Cavid Erginsoy",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Cavid Erginsoy",
+        "oldid": 38604914,
+        "permalink": "https://tr.wikipedia.org/wiki/Cavid_Erginsoy?oldid=38604914"
+      }
+    ],
+    "record_id": "cavid-erginsoy"
+  }
+}

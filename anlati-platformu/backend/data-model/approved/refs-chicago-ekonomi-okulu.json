@@ -1,0 +1,50 @@
+{
+  "record_id": "chicago-ekonomi-okulu",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "londra-ekonomi-okulu",
+      "title": "Londra Ekonomi Okulu",
+      "score": 0.99,
+      "reason": "Ortak kavram: bilinen"
+    },
+    {
+      "id": "istanbul-universitesi-felsefe-bolumu",
+      "title": "İstanbul Üniversitesi Felsefe Bölümü",
+      "score": 0.99,
+      "reason": "Ortak kavram: üniversitesi"
+    },
+    {
+      "id": "klasik-ekonomi",
+      "title": "Klasik ekonomi",
+      "score": 0.99,
+      "reason": "Ortak kavram: önceki"
+    },
+    {
+      "id": "hukuk-ve-ekonomi",
+      "title": "Hukuk ve ekonomi",
+      "score": 0.99,
+      "reason": "Ortak kavram: eski"
+    },
+    {
+      "id": "keynesyen-ekonomi",
+      "title": "Keynesyen ekonomi",
+      "score": 0.99,
+      "reason": "Ortak kavram: bilinen"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "kaliforniya-universitesi-los-angeles",
+      "title": "Kaliforniya Üniversitesi (Los Angeles)",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "programlama-dili-teorisi",
+      "title": "Programlama dili teorisi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

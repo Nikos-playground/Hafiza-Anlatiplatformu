@@ -1,0 +1,25 @@
+{
+  "record_id": "katil-maymun-teorisi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "insanin-evrimi",
+      "title": "İnsanın evrimi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "toplumsal-sinif",
+      "title": "Toplumsal sınıf",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "trifonksiyonel-hipotez",
+      "title": "Trifonksiyonel hipotez",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

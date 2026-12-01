@@ -1,0 +1,37 @@
+{
+  "record_id": "vinland",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "biruni",
+      "title": "Bîrûnî",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "deneler",
+      "title": "Deneler",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "homo",
+      "title": "Homo",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kolomb-oncesi-okyanus-otesi-temas",
+      "title": "Kolomb öncesi okyanus ötesi temas",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "l-anse-aux-meadows",
+      "title": "L'Anse aux Meadows",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

@@ -1,0 +1,37 @@
+{
+  "record_id": "prag",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "arnavutluk-taki-yahudilerin-tarihi",
+      "title": "Arnavutluk'taki Yahudilerin tarihi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bulgaristan-daki-yahudilerin-tarihi",
+      "title": "Bulgaristan'daki Yahudilerin tarihi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "cebelitarik-taki-yahudilerin-tarihi",
+      "title": "Cebelitarık'taki Yahudilerin tarihi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ii-mursili",
+      "title": "II. Murşili",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "v-muhammed-girnata-emiri",
+      "title": "V. Muhammed (Gırnata emiri)",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

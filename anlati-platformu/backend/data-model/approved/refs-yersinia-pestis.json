@@ -1,0 +1,50 @@
+{
+  "record_id": "yersinia-pestis",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "kara-veba-1347",
+      "title": "Kara Veba salgını",
+      "score": 0.99,
+      "reason": "Ortak kavram: yol"
+    },
+    {
+      "id": "ikinci-veba-salgini",
+      "title": "İkinci veba salgını",
+      "score": 0.99,
+      "reason": "Ortak kavram: yol"
+    },
+    {
+      "id": "islam-tarihi",
+      "title": "İslam tarihi",
+      "score": 0.86,
+      "reason": "Ortak kavram: nden"
+    },
+    {
+      "id": "viking-ms793",
+      "title": "Viking çağı: Lindisfarne baskını",
+      "score": 0.79,
+      "reason": "Ortak kavram: boyunca"
+    },
+    {
+      "id": "osmanli-imparatorlugu",
+      "title": "Osmanlı İmparatorluğu",
+      "score": 0.79,
+      "reason": "Ortak kavram: birçok"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "akiskanlar-mekanigi-tarihi",
+      "title": "Akışkanlar mekaniği tarihi",
+      "score": 0.67,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "tarihsel-sosyoloji",
+      "title": "Tarihsel sosyoloji",
+      "score": 0.66,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

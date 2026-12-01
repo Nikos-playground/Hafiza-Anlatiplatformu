@@ -1,0 +1,56 @@
+{
+  "id": "vedanta",
+  "type": "E5_Event",
+  "title": "Vedanta",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "felsefe",
+  "core_sentence": "Vedanta (; , IAST: Vedānta) Uttara Mīmāṃsā olarak da bilinen, Hindu felsefesinin altı ortodoks (āstika) okulundan biri olarak kabul edilen bir Hindu felsefi geleneğidir.",
+  "detail_sentences": [
+    "Vedanta (; , IAST: Vedānta) Uttara Mīmāṃsā olarak da bilinen, Hindu felsefesinin altı ortodoks (āstika) okulundan biri olarak kabul edilen bir Hindu felsefi geleneğidir.",
+    "Vedanta birçok alt geleneğe dönüşmüş ve bunların tümü fikirlerini Prasthānatrayī adı verilen ve \"üç kaynak\" olarak tercüme edilen ortak bir metin grubunun otoritesine dayandırmıştır.",
+    "Bunlar; Upanişad'lar, Brahma Sutra'lar ve Bhagavad Gita'dır.",
+    "Çeşitli okullar arasında pek çok anlaşmazlık olmasına rağmen tüm Vedanta gelenekleri ontoloji, Soteryoloji ve epistemoloji üzerine kapsamlı tartışmalar içerirler.",
+    "Bağımsız olarak düşünüldüğünde düşünce ve muhakemedeki belirgin farklılıklar nedeniyle tamamen farklı görünebilirler.",
+    "Vedanta'nın ana gelenekleri şunlardır: Advaita (düalizmsizlik), Bhedabheda (farklılık ve farksızlık), Vishishtadvaita (nitelikli dualizmsizlik), Tattvavada (Dvaita) (dualizm) ve Suddhadvaita (saf dualizmsizlik).",
+    "Vedanta'daki modern gelişmeler Neo-Vedanta, ve Swaminarayan Sampradaya felsefesini içerir.",
+    "Advaita Vedanta ve Neo-Vedanta dışındaki çoğu büyük Vedanta okulu, Vaishnavizm ile ilgilidir ve Vişnu veya ilgili bir tezahür olarak anlaşılan Tanrı'ya bağlılığı (Bhakti Yoga) vurgular.",
+    "Öte yandan Advaita Vedanta, teistik adanmışlık yerine Jñana (bilgi) ve Jñana Yoga'yı vurgular.",
+    "Advaita'nın monizmi, Swami Vivekananda ve Ramana Maharshi gibi modern Hinduların etkisiyle Batı'da büyük ilgi görürken, diğer Vedanta geleneklerinin çoğu Vaishnava teolojisine odaklanır.",
+    "Vedanta kelimesi iki kelimeden oluşur: Veda (वेद) - dört kutsal vedik metni ifade eder.",
+    "Anta (अंत) - bu kelime \"Son\" anlamına gelir.",
+    "Vedanta kelimesi kelimenin tam anlamıyla Vedaların sonu anlamına gelir ve başlangıçta Upanişads'a atıfta bulunur.",
+    "Vedanta, veya vedaların Upanişad olarak adlandırılan bilgi bölümü ile ilgilidir.",
+    "Vedanta'nın anlamı daha sonra Prasthanatrayi'ye dayanan farklı felsefi gelenekleri kapsayacak şekilde genişlemiştir.",
+    "Comparative analysis of commentaries on Vedanta Sutras."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Vedanta?oldid=35959654",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:05:05Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Vedanta](https://tr.wikipedia.org/wiki/Vedanta?oldid=35959654) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Vedanta",
+    "oldid": 35959654,
+    "revision_timestamp": "2025-09-01T11:41:42Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Vedanta?oldid=35959654",
+    "redirected_from": "Vedanta",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Vedanta",
+        "oldid": 35959654,
+        "permalink": "https://tr.wikipedia.org/wiki/Vedanta?oldid=35959654"
+      }
+    ],
+    "record_id": "vedanta"
+  }
+}

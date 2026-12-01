@@ -1,0 +1,62 @@
+{
+  "id": "meroitik-yazi",
+  "type": "E5_Event",
+  "title": "Meroitik yazı",
+  "time_span": {
+    "begin": "MÖ 200",
+    "end": "1909"
+  },
+  "actors": [],
+  "place": "Mısır",
+  "discipline": "mantik",
+  "core_sentence": "Meroitik yazı, Meroë Krallığı'nın Meroitik dili yazmak için en azından MÖ 200 yılında kullandığı Mısır hiyeroglif ve Demotik kökenli bir alfabedir, ayrıca bir olasılıkla onu izleyen Nübye krallıklarının dilini yazmak için de kullanılmıştır.",
+  "detail_sentences": [
+    "Meroitik yazı, Meroë Krallığı'nın Meroitik dili yazmak için en azından MÖ 200 yılında kullandığı Mısır hiyeroglif ve Demotik kökenli bir alfabedir, ayrıca bir olasılıkla onu izleyen Nübye krallıklarının dilini yazmak için de kullanılmıştır.",
+    "Eski Eski Nübyece daha sonraları Yunan uncial alfabesi ile yazıldığında bu alfabeye üç tane Meroitik glif (karakter) de dahil edilmiştir.",
+    "Meroitik yazı öncelikle alfabetik olduğundan Mısır hiyerogliflerinden tamamen farklı kuralları vardır.",
+    "Bazı uzmanlar (Haarmann gibi) Yunan alfabesinin Meroitik yazının gelişiminde etkisinin olduğunu düşünmektedirler, buna neden olarak Meroitik yazıda sesli harflerin bulunmasını gösterirler fakat diğer bakımlardan bu harfler Yunanca gibi işlev göstermezler.",
+    "Meroitik yazı esasen alfabetiktir, fakat herhangi bir sesli harf yazılmadığı zaman /a/ seslisi varmış gibi varsayılır.",
+    "Bir sessiz, o sembolün ardına /e/ (fonetik olarak schwa) eklenerek gösteriliyordu.",
+    "Yani, iki harflik me /me/ hecesi ve yalnız /m/ sessizi ile gösterilebilmekteydi, ma hecesi ise tek harfle ve mi ise iki harfle gösterilmekteydi.",
+    "Diğer bazı hecelerin özel glifleri vardı.",
+    "Bu bağlamda tam anlamıyla 'yarı-hecesel' bir yazı olduğu ve sadece yaklaşık aynı zamanlarda ortaya çıkan Hint hecesel (abugida) alfabelerini uzaktan anımsattığı söylenebilir. /n/ ve /s/ gibi çeşitli hece sonu sessiz harfleri çoğu kez koyulmuyordu.",
+    "Bunlara dört sesli de dahildir: a (yalnızca kelime başlarında; diğer durumlarda /a/ varsayılıyordu), e (veya schwa), i, o (veya u); on dört kadar sessiz, herhangi bir sessiz belirtilmedikçe /a/ seslisi varsayılırdı: y(a), w(a), b(a), p(a), m(a), n(a), r(a), l(a), ch(a) (belki damaksal, Almanca ich veya küçükdil, Hollandaca dag gibi), kh(a) (artdamaksıl, Almanca Bach gibi), k(a), q(a), s(a) or sh(a), d(a); ve çeşitli heceler: ne veya ny(a), se or s(a), te, to, t(a) veya ti.",
+    "Bazı hecesel seslerin gösterimi ile ilgili tartışmalar sürmektedir: se bir hece miydi yoksa /š/ gibi okunan s 'den farklı bir sessiz miydi; benzer şekilde ne bir hece miydi yoksa /ñ/ sessizi miydi; ve yine t hecesel ti olabilir miydi.",
+    "Bazı sesler için hecelerin alfabedeki harflerin yerine kullanılmış olmasının, Mereoitik lehçesel değişimlerinin tek bir yazıda birleştirilmesi amacıyla olabileceği öne sürülmüştür.",
+    "Meroitik alfabenin iki grafik formu vardır: Mısır hiyerogliflerinden alınmış anıtsal oyma formu ve yine eski Mısır'da kullanılan Demotikten türemiş el yazısı formu.",
+    "Metinlerin çoğunluğu el yazısı şeklindedir.",
+    "Mısır yazılarının farklı olarak, Meroitik'in iki formu arasında basit birebir uyuşma vardır, yalnız el yazısı formunda sessiz harfi izleyen i harfi bir bağ ile birleştiriliyordu.",
+    "Yazma yönü ya sağdan sola ve yukarıdan aşağıyaydı (el yazısı); veya sütunlarda yukarıdan aşağıya, sağdan sola şeklindedir (hiyeroglifsel form).",
+    "Anıtsal işaretler Mısır hiyeroglifsel kaynaklarında olduğu gibi metnin başına doğru dönük oluyorlardı.",
+    "Ayrıca kelimeleri veya cümle parçaları ayırmak için kullanılan üç yatay veya dikey nokta işareti vardı; bu kullanılan tek noktalama işaretiydi.",
+    "Meroitik yazı eğer gerçekten Nübye krallıkları tarafından kullanılmışsa, altıncı yüzyılda Nübye'ye Hristiyanlığın gelmesinin ardından yerini Koptik alfabesi almış olmalıdır.",
+    "Yazı 1909 yılında Britanyalı Mısır bilimci Francis Llewellyn Griffith tarafından çözülerek okunmuştur.",
+    "Ancak, dilin kendisi hâlâ tam olarak anlaşılamamıştır.",
+    "Meroitik - AncientScripts Omniglot'da Meroitik Meroitik yazı tipi Meroitik'in unicode olarak kodlanması için öneri Meroitik yazısı ile ilgili örnekler"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Meroitik_yaz%C4%B1?oldid=35969854",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:09:27Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Meroitik yazı](https://tr.wikipedia.org/wiki/Meroitik_yaz%C4%B1?oldid=35969854) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Meroitik yazı",
+    "oldid": 35969854,
+    "revision_timestamp": "2025-09-03T16:16:33Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Meroitik_yaz%C4%B1?oldid=35969854",
+    "redirected_from": "Meroitik yazı",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Meroitik yazı",
+        "oldid": 35969854,
+        "permalink": "https://tr.wikipedia.org/wiki/Meroitik_yaz%C4%B1?oldid=35969854"
+      }
+    ],
+    "record_id": "meroitik-yazi"
+  }
+}

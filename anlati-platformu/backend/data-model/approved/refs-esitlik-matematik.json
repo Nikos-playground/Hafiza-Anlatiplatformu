@@ -1,0 +1,19 @@
+{
+  "record_id": "esitlik-matematik",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "bertrand-russell",
+      "title": "Bertrand Russell",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "sematik-akil-yurutme",
+      "title": "Şematik akıl yürütme",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

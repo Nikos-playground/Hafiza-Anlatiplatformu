@@ -1,0 +1,64 @@
+{
+  "id": "nikah",
+  "type": "E5_Event",
+  "title": "Nikâh",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "Türkiye",
+  "discipline": "antropoloji",
+  "core_sentence": "Nikâh (Arapça: نكاح) veya evlenme, evlilik amacıyla bir araya gelmiş bir çiftin, nikâh memuru önünde, kamuya açık olarak evlenmeyi kabul etmesi ve bunun belgelenmesidir.",
+  "detail_sentences": [
+    "Nikâh (Arapça: نكاح) veya evlenme, evlilik amacıyla bir araya gelmiş bir çiftin, nikâh memuru önünde, kamuya açık olarak evlenmeyi kabul etmesi ve bunun belgelenmesidir.",
+    "Nikâh, Medeni hukuk ile ilgili bir husustur.",
+    "Nüfus cüzdanındaki medeni durumu hanesine evli yazılır.",
+    "Nikâh törenini genellikle düğün resepsiyonu veya düğün kahvaltısı takip eder.",
+    "Türkiye'de sadece Türk Medeni Kanunu'na göre kıyılan resmî nikâh kanunen geçerlidir.",
+    "Resmî nikâhta evlenecek çift, nikâh/evlendirme memuru ve iki şahit hazır bulunmak zorundadır.",
+    "Türkiye kanunları, nikâh memuru önünde yapılmayan evlendirmeyi geçersiz saymaktadır.",
+    "Dinî nikâha ise ancak resmî nikâhtan sonra ve eğer taraflar isterse cevaz verilmektedir.",
+    "Dinî nikâhın kıyılabilmesi için evlilik cüzdanının ibrazı kanunen zorunludur.",
+    "Nikâh, İslâm hukukunda bir sözleşmedir.",
+    "Muta yahut müta nikâhı, Ehl-i Sünnet ve Alevîlerde uygulanmayan, Şiiliğin bazı mezheplerinde uygulanan, bir kadınla bir ücret karşılığında belli bir zaman diliminde geçerli olan bir nikâh çeşididir.",
+    "Bu anlaşmanın süresi bir cinsel ilişki için yeterli olacak kadar kısa da olabilir.",
+    "İslamiyet'in ilk yıllarında özellikle uzun süre savaşlara katılmış askerlerin cinsel ihtiyaçlarını karşılamaları için para karşılığı muta nikâhı yapmalarına izin verilmiştir.",
+    "Kur'an'da Nisâ Sûresi 24. ayetinde muta nikâhına izin verilmiş olmakla beraber, Ömer muta nikâhının zinadan farksız olduğunu söyleyerek yasaklamıştır.",
+    "Kimi sünni alimler, ayetin hadisle neshedildiğini, peygamberin Hayber seferi sırasında bundan sonra muta nikâhı yapmayı haram kıldığını öne sürmektedir.",
+    "Buna karşın şii alimler Allah'ın hükmünün ancak yine Allah tarafından ayetle kaldırılabileceğini söyleyerek nesh iddiasını reddetmişlerdir.",
+    "Günümüzde İran'da muta nikâhı uygulaması devam etmektedir.",
+    "Birçok batılı devlette, özellikle Hristiyan toplumlarında, din adamlarının dinî nikâhın yanı sıra resmî nikâhı da yapma yetkisi vardır.",
+    "Birleşik Krallık'ta, nikâh dairesinde gerçekleşen törenlerde dinî müzik çalınması ya da kilise törenlerini çağrıştıran herhangi bir müzik çalınması kanunen yasaktır.",
+    "Bununla birlikte kilise törenleri kanunen geçerli olduğundan dileyen dini nikâh yaptırabilir.",
+    "Başta Amerika Birleşik Devletleri olmak üzere bazı ülkelerde internet üzerinden başvuru yapılarak çok kısa sürede dinî nikâh kıyma yetkisi alınabilir.",
+    "Bazı kiliselere kayıt yaptırmak usulü ile alınan bu yetki kanunen de geçerlidir.",
+    "Bazı devletlerde eşcinsel nikâha izin verilmektedir.",
+    "Bazı ülkelerde ise sadece eşcinsel medeni birlikteliğe izin verilir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Nik%C3%A2h?oldid=37857378",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:15:28Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Nikâh](https://tr.wikipedia.org/wiki/Nik%C3%A2h?oldid=37857378) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Nikâh",
+    "oldid": 37857378,
+    "revision_timestamp": "2026-08-31T05:43:00Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Nik%C3%A2h?oldid=37857378",
+    "redirected_from": "Nikâh",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Nikâh",
+        "oldid": 37857378,
+        "permalink": "https://tr.wikipedia.org/wiki/Nik%C3%A2h?oldid=37857378"
+      }
+    ],
+    "record_id": "nikah"
+  }
+}

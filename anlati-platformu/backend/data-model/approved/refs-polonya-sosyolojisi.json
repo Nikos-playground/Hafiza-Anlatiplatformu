@@ -1,0 +1,50 @@
+{
+  "record_id": "polonya-sosyolojisi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "humanistik-sosyoloji",
+      "title": "Hümanistik sosyoloji",
+      "score": 0.99,
+      "reason": "Ortak kavram: araştırma"
+    },
+    {
+      "id": "sosyal-grup",
+      "title": "Sosyal grup",
+      "score": 0.99,
+      "reason": "Ortak kavram: yıllardan"
+    },
+    {
+      "id": "antropoloji",
+      "title": "Antropoloji",
+      "score": 0.99,
+      "reason": "Ortak kavram: hem"
+    },
+    {
+      "id": "ekonomik-sosyoloji",
+      "title": "Ekonomik sosyoloji",
+      "score": 0.99,
+      "reason": "Ortak kavram: içinde"
+    },
+    {
+      "id": "sanat-sosyolojisi",
+      "title": "Sanat sosyolojisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: içinde"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "felsefe-sosyolojisi",
+      "title": "Felsefe sosyolojisi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "jakobenler",
+      "title": "Jakobenler",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "record_id": "mario-suarez-mata",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "ardisik-devre",
+      "title": "Ardışık devre",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "berber-paradoksu",
+      "title": "Berber paradoksu",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "birlesik-devre",
+      "title": "Birleşik devre",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bulanik-kume",
+      "title": "Bulanık küme",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "buyulu-gercekcilik",
+      "title": "Büyülü gerçekçilik",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "diyot-transistor-mantigi",
+      "title": "Diyot-transistör mantığı",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "espresso-sezgisel-mantik-sadelestiricisi",
+      "title": "Espresso sezgisel mantık sadeleştiricisi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

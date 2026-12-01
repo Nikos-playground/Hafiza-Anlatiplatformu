@@ -1,0 +1,56 @@
+{
+  "id": "ezop-masallari",
+  "type": "E5_Event",
+  "title": "Ezop Masalları",
+  "time_span": {
+    "begin": "MÖ 620",
+    "end": "1921"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "edebiyat",
+  "core_sentence": "Ezop Masalları veya Aisopos Fablları, MÖ 620 ile 564 yılları arasınsa Antik Yunan'da yaşamış olan hikâye anlatıcısı Ezop (Aisopos) tarafından yazıldığı kabul edilen masalların derlemesidir.",
+  "detail_sentences": [
+    "Ezop Masalları veya Aisopos Fablları, MÖ 620 ile 564 yılları arasınsa Antik Yunan'da yaşamış olan hikâye anlatıcısı Ezop (Aisopos) tarafından yazıldığı kabul edilen masalların derlemesidir.",
+    "Bu hikâyeler başlangıçta sözlü gelenek yoluyla aktarılmış olup Ezop'un ölümünden yaklaşık üç yüzyıl sonra, MÖ 4. yüzyılda, yazılı hale getirilmeye başlanmıştır.",
+    "Bilinen en eski yazılı derlemelerden biri MÖ 3. yüzyılda yaşamış Yunan şair Babrios tarafından Yunanca olarak yapılmıştır.",
+    "Daha sonra, MS 1. yüzyılda Romalı yazar Phaedrus, bu fablları Latince şiir formunda derlemiştir.",
+    "Orta Çağ boyunca ve sonrasında da farklı yazarlar tarafından yeni eklemeler yapılarak Ezop Masalları yazılı hale getirilmeye ve gelişmeye devam etmiştir.",
+    "İnsanlık kültürünün ortak malı haline gelmiş bu masallarda hayvanlar, bitkiler ya da cansız varlıklar insanlar gibi düşünüp konuşur, tanrılarla insanlar bir araya gelirler ve bu masalların özünde halk kitlelerinin yöneticilere üstü kapalı eleştiri ve itirazları saklıdır.",
+    "4. yüzyılda ortaya çıkan Jataka masalları ve M.Ö 300- M.Ö 100 yılları arasında ortaya çıkan Pança-Tantra hayvan masalları ile benzerlikler gösterir.",
+    "En ünlü ardılı, La Fontaine masallarıdır.",
+    "Ezop masallarında adalet, dostluk, doğruluk, bağışlamak, cömertlik, alçakgönüllülük, kanaat, sadakat, kendini bilme gibi değerler yüceltilir, zalimlik, düşmanlık, hainlik, kendini beğenmişlik, cimrilik, aç gözlülük, cahillik, kadir bilmezlik, yalancılık, bencillik gibi tutum ve davranışlar yerilir.",
+    "6. yüzyılda Ezop'un anlattığı masalların kulaktan kulağa aktarılarak Sokrates'a kadar uzandığı; Sokrates'in bazılarını nazım hale dönüştürdüğü söylenir.",
+    "300 yılında Atinalı filozof Demetrios Phalereus tarafından kağıda geçirildiği düşünülür.",
+    "Demetrios Phalereus'un eserinden günümüze iz kalmamıştır.",
+    "Anadolu'da yaşadığı sanılan Babrios adlı bir şair, çoğu Ezop kaynaklı fablleri M.S. 100 yılında “Mythiamboi Aisopeioi” adlı eserinde ikinci kez bir araya toplamış ve bazı ilaveler de yapmıştır.",
+    "La Fontaine, 12 kitapta topladığı 238 masaldan 124'ünde büyük oranda Ezop masallarından esinlenmiştir.",
+    "Ezop masalları Nâzım Hikmet, Orhan Veli Kanık, Nurullah Ataç, Sabahattin Eyüboğlu, Ülkü Tamer, Olcay Göçmen, Türkan Uzel gibi Türk edebiyatçıları tarafından Türkçeye çevrilmiştir.",
+    "Ezop masalları, ilk kez Amerikalı çizgi filmci Paul Terry tarafından 1921 yılında çizgi film haline getirilmiştir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında. Artık cümleler denetimde kaldırıldı.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Ezop_Masallar%C4%B1?oldid=37423924",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:20:27Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Ezop Masalları](https://tr.wikipedia.org/wiki/Ezop_Masallar%C4%B1?oldid=37423924) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Ezop Masalları",
+    "oldid": 37423924,
+    "revision_timestamp": "2026-07-03T07:00:35Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Ezop_Masallar%C4%B1?oldid=37423924",
+    "redirected_from": "Ezop Masalları",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Ezop Masalları",
+        "oldid": 37423924,
+        "permalink": "https://tr.wikipedia.org/wiki/Ezop_Masallar%C4%B1?oldid=37423924"
+      }
+    ],
+    "record_id": "ezop-masallari"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "gri-aseksuellik",
+  "type": "E5_Event",
+  "title": "Gri aseksüellik",
+  "time_span": {
+    "begin": "2008",
+    "end": "2008"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "sosyoloji",
+  "core_sentence": "Gri aseksüellik veya gri seksüellik, aseksüellik ile seksüelik arasındaki bir cinsel spektrumdur.",
+  "detail_sentences": [
+    "Gri aseksüellik veya gri seksüellik, aseksüellik ile seksüelik arasındaki bir cinsel spektrumdur.",
+    "Bu kişiler demiseksüel, semiseksüel veya Gri-A olarak tanımlanabilir.",
+    "Gri aseksüellik, aseksüellik ve cinsellik arasındaki gri alan olarak kabul edilir ve bu alanda bir kişi yalnızca ara sıra cinsel çekicilik yaşayabilir.",
+    "Demiseksüellik terimi 2008'de Aseksüel Görünürlük ve Eğitim Ağı (AVEN) tarafından icat edildi.",
+    "Bu Latince dimidium yani yarıya bölünmüş sözcüğünden türetilmişti.",
+    "Demiseksüeller kendilerinin seksüellik ve aseksüellik arasında bir yarı yolda olduklarını söylerler.",
+    "Gri-A terimi, aseksüel spektrum altında demiseksüellik de dahil olmak üzere bir dizi kimliği kapsar.",
+    "Gri-A spektrumu genellikle çok nadiren cinsel çekim yaşayan bireyleri içerir.",
+    "Bunu yalnızca belirli koşullar altında yaşarlar.",
+    "Bir Gri-A romantik yönelime sahip olabilir çünkü romantik ve cinsel kimlikler birbirinden ayrıdır.",
+    "Demiseksüel bir kişi, muhtemel bir partnerle güçlü bir duygusal bağ kurana kadar cinsel çekicilik yaşamaz.",
+    "Demiseksüeller romantik yönelime sahip olabilir.",
+    "Aseksüel spektrumdaki insanlar genellikle yaşamları boyunca kendilerini tanımlama biçimlerini değiştirirler.",
+    "Demiseksüeller bu anlamda daha akışkandır denebilir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında. Artık cümleler denetimde kaldırıldı.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Gri_aseks%C3%BCellik?oldid=38639322",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:35:49Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Gri aseksüellik](https://tr.wikipedia.org/wiki/Gri_aseks%C3%BCellik?oldid=38639322) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Gri aseksüellik",
+    "oldid": 38639322,
+    "revision_timestamp": "2026-11-20T14:28:54Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Gri_aseks%C3%BCellik?oldid=38639322",
+    "redirected_from": "Gri aseksüellik",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Gri aseksüellik",
+        "oldid": 38639322,
+        "permalink": "https://tr.wikipedia.org/wiki/Gri_aseks%C3%BCellik?oldid=38639322"
+      }
+    ],
+    "record_id": "gri-aseksuellik"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "record_id": "bagimsizlik-1776",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "sanayi-1760",
+      "type": "E5_Event",
+      "title": "Sanayi Devrimi: makine çağı",
+      "score": 0.6,
+      "reason": "Sanayi ve bağımsızlık"
+    },
+    {
+      "id": "fransiz-1789",
+      "type": "E5_Event",
+      "title": "Fransız Devrimi",
+      "score": 0.6,
+      "reason": "Devrimler"
+    },
+    {
+      "id": "abolisyon-1833",
+      "type": "E5_Event",
+      "title": "Köleliğin kaldırılması (İngiltere)",
+      "score": 0.6,
+      "reason": "Özgürlük ve haklar"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

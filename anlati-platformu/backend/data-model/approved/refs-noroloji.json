@@ -1,0 +1,49 @@
+{
+  "record_id": "noroloji",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "2023-te-bilim",
+      "title": "2023'te bilim",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "asi-karsitligi",
+      "title": "Aşı karşıtlığı",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "astral-seyahat",
+      "title": "Astral seyahat",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "astroloji",
+      "title": "Astroloji",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ataturk-stratejik-arastirmalar-ve-lisansustu-egitim-enstitusu",
+      "title": "Atatürk Stratejik Araştırmalar ve Lisansüstü Eğitim Enstitüsü",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bilginin-islamlasmasi",
+      "title": "Bilginin İslamlaşması",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bilim-arastirma-vakfi",
+      "title": "Bilim Araştırma Vakfı",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

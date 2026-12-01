@@ -1,0 +1,67 @@
+{
+  "id": "insan-evrimi-zaman-cizelgesi",
+  "type": "E5_Event",
+  "title": "İnsan evrimi zaman çizelgesi",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "antropoloji",
+  "core_sentence": "İnsan evrimi zaman çizelgesi, insan türlerinin evrimindeki belli başlı önemli olayları ve insan atalarının evrimsel tarihlerini özetlemektedir.",
+  "detail_sentences": [
+    "İnsan evrimi zaman çizelgesi, insan türlerinin evrimindeki belli başlı önemli olayları ve insan atalarının evrimsel tarihlerini özetlemektedir.",
+    "Bunun yanında Homo sapiens türünün atası olabilecek canlıların, tür ve cinslerin kısa bir açıklamasını içerir.",
+    "Temel olarak Abiyogenez'in konusu olan yaşamın kökeni bu zaman çizelgesinde konu edinmemiş olup insanın oluşumuna götüren ön ataların olası bir soy çizgisi ele alınmıştır.",
+    "Bu zaman çizelgesi, paleontoloji, gelişim biyolojisi ve morfoloji alanında elde edilen verilerin yanında anatomik ve genetik veri çalışmalarına da dayanır.",
+    "İnsan evriminin tüm yönleriyle araştırılması antropolojinin önemli bir bileşenidir.",
+    "Modern insan Homo sapiens'in ve onun ön atalarının kladistik soy çizgisi (taksonomik sıralaması) aşağıdaki gibidir: Zaman çizelgesi.",
+    "590-535 milyon yıl önce ikincil ağızlı atalardan geliştiler.",
+    "535-520 milyon yıl önce ortaya çıktılar.",
+    "450 milyon yıl önce ilk çeneliler gelişti.",
+    "Bunlar 440 milyon yıl önce iki gruba ayrıldılar: Kemikli balıklar, Kıkırdaklı balıklar.",
+    "Devoniyen sonunda, et yüzgeçli balıklardan geliştiler.",
+    "Bazal formların hepsinin ayaklarında 5 parmak vardı.",
+    "Yaklaşık 340 milyon yıl önce Bathrachomorpha ve Amniota olarak ikiye ayrıldılar.",
+    "Dik bacakları ve kılları bu atalardan miras aldıkları özelliklerdir.",
+    "Paleosen'de primat benzeri plesiadapiformlar gelişip Kuzey Amerika ve Avrasya'da yayıldı.",
+    "İlk gerçek primatlar 55 milyon yıl önce ortaya çıktı.",
+    "Primatların ortaya çıkışı ile birlikte plesiadapiformlar yok oldular.",
+    "Erken primatlar omomyoidler ve adapoidler olarak ikiye ayrılır.",
+    "Omomyoidlerin kuru burunlu maymunlara, adapoidlerin nemli burunlu maymunlara yol açtığı düşünülmektedir.",
+    "İlk simiyenlerin (Eosimiidae) 45 milyon yıl önce ortaya çıktığı bilinmektedir.",
+    "Bu erken simiyenler oldukça küçüklerdi ve bazılarının omomyoid atalara sahip olduklarını kanıtlayan özellikleri vardı.",
+    "İlk hominidler Orta Miyosen'de hem Afrika hem Avrasya'da ortaya çıktılar.",
+    "Bunlar Üst Miyosen'den önce iki ana gruba ayrıldılar: Ponginae (orangutan ve soyu tükenmiş yakın akrabaları) ve Homininae (insan, şempanze, goril ve soyu tükenmiş akrabaları) Homo.",
+    "İnsanlara (Homo) ilk olarak Alt Paleolitik'te rastlandı.",
+    "Australopithecinelerden farklı olarak, uzun yolculuklara uyarlanmış bacaklara ve kısa kollara sahiplerdi.",
+    "Kesici taş aletler geliştirdiler, ateşi kontrolü ettiler ve Üst Pleyistosen'de Dünya geneline yayılmaya başladılar.",
+    "Palaeos İnsansılar zaman çizelgesi Berkeley Üniversitesi Evrim sayfası Tree of Life Web Project - interaktif biçimde tüm filogenetik ağacı keşfedebileceğiniz bir sayfa Hayvanlar alemimin evrim tarihçesi Smithsonian Enstitüsü tarafından hazırlanan İnsan Kökenleri Programı İnteraktif İnsan Evrimi Zaman Çizelgesi"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/%C4%B0nsan_evrimi_zaman_%C3%A7izelgesi?oldid=38375878",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:26:32Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - İnsan evrimi zaman çizelgesi](https://tr.wikipedia.org/wiki/%C4%B0nsan_evrimi_zaman_%C3%A7izelgesi?oldid=38375878) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "İnsan evrimi zaman çizelgesi",
+    "oldid": 38375878,
+    "revision_timestamp": "2026-10-30T22:30:15Z",
+    "permalink": "https://tr.wikipedia.org/wiki/%C4%B0nsan_evrimi_zaman_%C3%A7izelgesi?oldid=38375878",
+    "redirected_from": "İnsan evrimi zaman çizelgesi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "İnsan evrimi zaman çizelgesi",
+        "oldid": 38375878,
+        "permalink": "https://tr.wikipedia.org/wiki/%C4%B0nsan_evrimi_zaman_%C3%A7izelgesi?oldid=38375878"
+      }
+    ],
+    "record_id": "insan-evrimi-zaman-cizelgesi"
+  }
+}

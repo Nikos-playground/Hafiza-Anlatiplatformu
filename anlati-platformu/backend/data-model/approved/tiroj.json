@@ -1,0 +1,52 @@
+{
+  "id": "tiroj",
+  "type": "E5_Event",
+  "title": "Tîroj",
+  "time_span": {
+    "begin": "2003",
+    "end": "2016"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "edebiyat",
+  "core_sentence": "Tîroj, Evrensel Basım Yayın tarafından Türkçe ve Kürtçe olarak iki dilde iki ayda bir yayınlanan kültür, sanat, edebiyat ve siyaset dergisi.",
+  "detail_sentences": [
+    "Tîroj, Evrensel Basım Yayın tarafından Türkçe ve Kürtçe olarak iki dilde iki ayda bir yayınlanan kültür, sanat, edebiyat ve siyaset dergisi.",
+    "Hakkında. 'Işık hüzmesi' anlamına gelen 'tiroj'un ilk sayısı 2003 Nevruz'unda yayımlanmaya başlandı.",
+    "İki aylık periyodlarla Kürtçe ve Türkçe olarak yayımlandı.",
+    "Dergi yazarlarından Berken Bereh ilk sayıda kültür ve sanat dergisi olarak yayına başladıklarını ve ağırlıkla Kürt halk kültürünün yayın organı olacaklarını, \"emperyalist kültür kuşatmasına karşı ulusal ve demokratik halkçı kültürü\" savunacaklarını, evrensel ve yerel düzeydeki ilişkinin ilerletilmesini hedeflediklerini açıkladı.",
+    "Nisan 2016 itibarıyla 79 sayı yayımlanan dergide tarih tartışmalarının yanı sıra şiirler, öyküler, gezi, sergi, sinema-belgesel, mimari yazıları, tarih okumaları, resim, fotoğraf ve karikatürler de yer almaktadır.",
+    "Derginin dosyalarında Selim Temo, Ayşe Hür, Sezai Sarıoğlu, Fehim Işık, Amed Dicle gibi isimlerin yazıları, Arjen Arî gibi şairlerin şiirleri yer alır.",
+    "Dergi, Evrensel Kültür ile birlikte barış temalı öykü yarışması düzenledi.",
+    "Türkçe ve Kürtçe dillerinde düzenlenen \"Barış ve Kardeşlik\" konulu öykü yarışmasına Türkçenin yanı sıra sadece Kurmanci lehçesi ile yazılan öyküler kabul edildi.",
+    "Yarışmanın Türkçe öykü jürisi, Aydın Çubukçu, Adnan Özyalçıner, Sennur Sezer, Özcan Karabulut, Gökhan Cengizhan ve Zeynep Aliye'den oluşurken, Kürtçe öykü jürisi; Hasan Kaya, Receb Dildar, Ayhan Geveri, Fevzi Bilge, Fehim Işık oldu.",
+    "29 Ekim 2016'da çıkarılan kanun hükmünde kararname ile aralarında çeşitli dergi, gazete ve haber ajansı ile birlikte kapatılmasına karar verildi.",
+    "Evrensel Kültür, Özgürlük Dünyası ve Tîroj'un bulunduğu binaya özel timler eşliğinde maliye ekipleri geldi ve dergi mühürlendi.",
+    "Dergi yönetimi karara yönelik bir açıklama yaptı: “Ülkenin yüz yıllık sorununun çözümüne kültür ve sanat mecrasından katkı sunmaya çalışan Tîroj, ‘terör’ parantezine alınmaya çalışılan ‘Kürt’ algısının, muazzam bir kültürel, sanatsal ve elbette politik realite olduğu gerçeğini yansıtmaya çalıştı."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/T%C3%AEroj?oldid=37415690",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:23:27Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Tîroj](https://tr.wikipedia.org/wiki/T%C3%AEroj?oldid=37415690) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Tîroj",
+    "oldid": 37415690,
+    "revision_timestamp": "2026-07-01T08:54:28Z",
+    "permalink": "https://tr.wikipedia.org/wiki/T%C3%AEroj?oldid=37415690",
+    "redirected_from": "Tîroj",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Tîroj",
+        "oldid": 37415690,
+        "permalink": "https://tr.wikipedia.org/wiki/T%C3%AEroj?oldid=37415690"
+      }
+    ],
+    "record_id": "tiroj"
+  }
+}

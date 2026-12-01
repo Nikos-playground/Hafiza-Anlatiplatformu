@@ -1,0 +1,56 @@
+{
+  "id": "avrupa-da-siyaset",
+  "type": "E5_Event",
+  "title": "Avrupa'da siyaset",
+  "time_span": {
+    "begin": "1992",
+    "end": "2013"
+  },
+  "actors": [],
+  "place": "Berlin",
+  "discipline": "tarih",
+  "core_sentence": "Avrupa'da siyaset, Avrupa'da devam eden ve sürekli değişim gösteren siyasi konularla ilgilenir.",
+  "detail_sentences": [
+    "Avrupa'da siyaset, Avrupa'da devam eden ve sürekli değişim gösteren siyasi konularla ilgilenir.",
+    "Bu kıtanın siyasi problemleri diğer kıtalara göre daha detaylı ve karmaşıktır çünkü mevcut problemlerin geçmişi görece daha uzundur; ayrıca Birleşik Avrupa için politik birliğin sağlanmasına yönelik çalışmalar da mevcut siyasi sorunların boyutunu daha da karmaşıklaştırmaktadır.",
+    "Soğuk Savaş'ın sona ermesinden ve Berlin Duvarı'nın yıkılmasından beri Modern Avrupa'daki siyaset ağırlıklı olarak Avrupa Birliği'nin hakimiyetindedir.",
+    "Demir Perde'nin inmesinden beri Avrupa Birliği doğuya doğru genişlemiş ve eski komünist devletlerin çoğuna üyelik hakkını sağlamıştır.",
+    "2013 itibarıyla Avrupa Birliği'ne üye devlet sayısı 28'dir.",
+    "Üyeliğe adaylık müzakeresine başlamış ülkeler Kuzey Makedonya ve Türkiye'dir.",
+    "Arnavutluk, Bosna-Hersek, Karadağ, Sırbistan, İzlanda ve Kosova'nın da yakın gelecekte üyelik görüşmelerine başlaması beklenmektedir.",
+    "Her ne kadar Rusya ile Avrupa Birliği arasındaki ilişkiler Soğuk Savaş'ın sona ermesinden beri oldukça gelişme göstermiştir.",
+    "Ancak eski Sovyetler Birliği ve Varşova Paktı ülkelerinin, başta NATO ve Avrupa Birliği olmak üzere, Avrupa'daki politik oluşumlara katılması sebebiyle Rusya ile Avrupa Birliği arasından zaman zaman siyasi gerginlikler yaşanmaktadır.",
+    "Avrupa'daki ülkelerin çoğunluğu ya Avrupa Birliği'ne katılmıştır ya da katılma arzusundadır.",
+    "Referandumlarından hayır cevabı nedeniyle İsviçre 1992 yılından beri Norveç de 1994 yılından beri birlik ile görüşmelerini askıya almıştır.",
+    "Andorra, Lihtenştayn, Monako, San Marino ve Vatikan'nın Avrupa Birliği ile çok sıkı bağlantıları vardır ve birliğe üye olabilmeleri mümkün olduğu halde üyelik süreçleri gündemde değildir.",
+    "Azerbaycan, Belarus, Ermenistan, Gürcistan, Moldova, Rusya ve Ukrayna'nın birlik ile ilişkileri gelişmektedir ama üyelik görüşmeleri henüz gündemde değildir.",
+    "Avrupa'da hâlen çözülememiş birçok problem vardır ancak en önemlileri Balkanlar'da, Kafkasya bölgesinde, Kuzey İrlanda'da ve İspanya'nın Bask bölgesindedir.",
+    "Freedom House adlı kuruluşun 2008'de yayınladığı rapora göre liberal demokrasiye henüz sahip olmayan Avrupa ülkeleri Ermenistan, Azerbaycan, Belarus, Bosna, Kosova ve Rusya'dır.",
+    "Avrupa Güvenlik ve İşbirliği Teşkilatı."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Avrupa%27da_siyaset?oldid=33850575",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:19:31Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Avrupa'da siyaset](https://tr.wikipedia.org/wiki/Avrupa%27da_siyaset?oldid=33850575) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Avrupa'da siyaset",
+    "oldid": 33850575,
+    "revision_timestamp": "2024-09-22T09:37:20Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Avrupa%27da_siyaset?oldid=33850575",
+    "redirected_from": "Avrupa'da siyaset",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Avrupa'da siyaset",
+        "oldid": 33850575,
+        "permalink": "https://tr.wikipedia.org/wiki/Avrupa%27da_siyaset?oldid=33850575"
+      }
+    ],
+    "record_id": "avrupa-da-siyaset"
+  }
+}

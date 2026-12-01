@@ -1,0 +1,50 @@
+{
+  "record_id": "teknoloji",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "t3-vakfi",
+      "title": "T3 Vakfı",
+      "score": 0.99,
+      "reason": "Ortak kavram: içinde"
+    },
+    {
+      "id": "bilim-ve-teknoloji-tarihi",
+      "title": "Bilim ve teknoloji tarihi",
+      "score": 0.99,
+      "reason": "Ortak kavram: teknoloji"
+    },
+    {
+      "id": "uygulamali-sosyoloji",
+      "title": "Uygulamalı sosyoloji",
+      "score": 0.99,
+      "reason": "Ortak kavram: bilimsel"
+    },
+    {
+      "id": "siir",
+      "title": "Şiir",
+      "score": 0.97,
+      "reason": "Ortak kavram: etkisi"
+    },
+    {
+      "id": "bilim-climate-2023",
+      "title": "İklim Krizi: Küresel Isınma",
+      "score": 0.94,
+      "reason": "Ortak kavram: etkisi"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "sik-halk-edebiyati",
+      "title": "Âşık halk edebiyatı",
+      "score": 0.93,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "antik-teknoloji",
+      "title": "Antik teknoloji",
+      "score": 0.91,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "record_id": "royal-society",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "nobel-ekonomi-odulu",
+      "title": "Nobel Ekonomi Ödülü",
+      "score": 0.99,
+      "reason": "Ortak kavram: verilen"
+    },
+    {
+      "id": "nobel-ekonomi-odulu-sahipleri-listesi",
+      "title": "Nobel Ekonomi Ödülü sahipleri listesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: yıl"
+    },
+    {
+      "id": "turkiye-de-tek-partili-donem",
+      "title": "Türkiye'de tek partili dönem",
+      "score": 0.95,
+      "reason": "Ortak kavram: yıl"
+    },
+    {
+      "id": "kathy-reichs",
+      "title": "Kathy Reichs",
+      "score": 0.91,
+      "reason": "Ortak kavram: topluluğu"
+    },
+    {
+      "id": "james-dewey-watson",
+      "title": "James Dewey Watson",
+      "score": 0.9,
+      "reason": "Ortak kavram: the"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "dunya-mirasi",
+      "title": "Dünya Mirası",
+      "score": 0.84,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "platon-akademisi",
+      "title": "Platon Akademisi",
+      "score": 0.76,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

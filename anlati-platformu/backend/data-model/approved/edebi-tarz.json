@@ -1,0 +1,55 @@
+{
+  "id": "edebi-tarz",
+  "type": "E5_Event",
+  "title": "Edebî tarz",
+  "time_span": {
+    "begin": "2000",
+    "end": "2000"
+  },
+  "actors": [],
+  "place": "Dünya",
+  "discipline": "edebiyat",
+  "core_sentence": "Edebî tarzlar (veya edebî türler), edebî eserlerin bir kategorilendirme biçimidir.",
+  "detail_sentences": [
+    "Edebî tarzlar (veya edebî türler), edebî eserlerin bir kategorilendirme biçimidir.",
+    "Tarzlar edebî teknikler, ses, içerik ve kurgusal eserler söz konusu olduğunda eserin uzunluğu ile belirlenebilir.",
+    "\"Tarz\" kavramı Jacques Derrida tarafından eleştirilmiştir.",
+    "Tarzlar eserlerin yetişkin, gençlik ve çocuk olarak sınıflandırılabileceği yaş kategorileri ile karıştırılmamalıdır.",
+    "Bunun yanı sıra çizgi roman gibi kategorileri kapsayan format ile de karıştırılmamalıdır.",
+    "Tarzlar arasında ayrımlar genellikle esnektir ve pek çok tarzın alt tarzları bulunur.",
+    "Nesir ise edebiyatın şiir dışındaki tüm biçimlerini. Roman, öykü, tiyatro, deneme gibi.",
+    "Bir eserin düz yazı veya şiir şeklinde olması onun tarzını etkilemez.",
+    "Tarzların karışımlarından oluşan eserler de mevcuttur.",
+    "Yazıldıkları döneme dayanılarak da bir eserin tarzı sınıflandırılabilir.",
+    "Edebiyat türlerini önce ikiye ayırmak mümkündür.",
+    "Nazım belli bir ölçü ve kalıp esas alınarak üretilmiş edebiyat ürünleridir.",
+    "Ya da kısaca bütün şiir ve şiirsel metinlerdir.",
+    "Hece vezni gibi belli bir kalıp ve ölçü kaygısı güdülerek yazılır.",
+    "Nesir ise serbest, ölçüsüz düz yazıdır.",
+    "Nazım genel olarak bütün şiir türlerini kapsar."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Edeb%C3%AE_tarz?oldid=35113187",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Edebî tarz](https://tr.wikipedia.org/wiki/Edeb%C3%AE_tarz?oldid=35113187) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Edebî tarz",
+    "oldid": 35113187,
+    "revision_timestamp": "2025-03-15T04:13:09Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Edeb%C3%AE_tarz?oldid=35113187",
+    "redirected_from": "Edebî tarz",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Edebî tarz",
+        "oldid": 35113187,
+        "permalink": "https://tr.wikipedia.org/wiki/Edeb%C3%AE_tarz?oldid=35113187"
+      }
+    ]
+  }
+}

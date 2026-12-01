@@ -1,0 +1,50 @@
+{
+  "record_id": "mustafa-kemal-ataturk-3",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "mustafa-kemal-ataturk",
+      "title": "Mustafa Kemal Atatürk",
+      "score": 0.99,
+      "reason": "Ortak kavram: adlı"
+    },
+    {
+      "id": "islam-da-kurban",
+      "title": "İslam'da kurban",
+      "score": 0.99,
+      "reason": "Ortak kavram: arapça"
+    },
+    {
+      "id": "ikinci-mesrutiyet",
+      "title": "İkinci Meşrutiyet",
+      "score": 0.99,
+      "reason": "Ortak kavram: ttihat"
+    },
+    {
+      "id": "katalonya-ya-selam",
+      "title": "Katalonya'ya Selam",
+      "score": 0.99,
+      "reason": "Ortak kavram: ilgili"
+    },
+    {
+      "id": "izmir-arkeoloji-muzesi",
+      "title": "İzmir Arkeoloji Müzesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: mustafa"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "george-orwell",
+      "title": "George Orwell",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "muzaffer-senyurek",
+      "title": "Muzaffer Şenyürek",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

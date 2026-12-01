@@ -1,0 +1,57 @@
+{
+  "id": "omer-hulusi-efendi",
+  "type": "E5_Event",
+  "title": "Ömer Hulusi Efendi",
+  "time_span": {
+    "begin": "1855",
+    "end": "2007"
+  },
+  "actors": [],
+  "place": "İstanbul",
+  "discipline": "din",
+  "core_sentence": "1858- ö.1920(?)) öğretmenlik, şeriye yargıçlığı ve Osmanlı Devleti'nin son yıllarında şeyhülislamlık ve Evkaf Nazırlığı görevlerinde bulunmuş bir devlet adamıdır.",
+  "detail_sentences": [
+    "1858- ö.1920(?)) öğretmenlik, şeriye yargıçlığı ve Osmanlı Devleti'nin son yıllarında şeyhülislamlık ve Evkaf Nazırlığı görevlerinde bulunmuş bir devlet adamıdır.",
+    "Ömer Hulusi Efendi 1855 yılında Dağıstan'da doğdu.",
+    "Dağıstan Lezgi ulemâsından Mehmed Ali Efendi'nin oğludur.",
+    "İlk öğrenimini Dağıstan'da gördü.Burada Arapça öğrendi.",
+    "Sonra İstanbul'a gelerek medresede fıkıh eğitimi yaparak icazet aldı.",
+    "Sonra \"Bursa Muallim Mektebi (Öğretmen Okulu)\"'na girip buradan diploma aldı.",
+    "Daha sonra \"Mekteb-i Nüvab (Yargıç Okulu)\"'na devam ederek buradan da diploma aldı.",
+    "Bu diplomalarına uygun olarak öğretmenlik ve şeriyye yargıçlığı görevleri ile devlet memurluğu yaptı.",
+    "1912'de \"Meclis-i Tetkikat-i Şer'iyye (Din İşleri İnceleme Komisyonu)\" Başkanlığı görevine terfi ettirildi.",
+    "Sonra \"Anadolu Kazaskeri\" görevi verildi.",
+    "Bu görevden sonra 1917'de \"Temyiz Mahkemesi\"'ne atanarak \"Şer'iyye Dairesi\" Başkanı oldu.",
+    "14 Ekim 1918'de İstanbul'da Sadrazam olan Ahmet İzzet Paşa hükûmetinde Şeyhülislamlık görevi verildi.",
+    "Bu hükûmet 8 Kasım 1918'e kadar görev yaptı.",
+    "2 Mart 1920'de İstanbul'da yeni sadrazam olan Salih Hulusi Paşa hükûmetinde Evkaf Nazırlığı görevi aldı.",
+    "3 Nisan 1920'de Salih Hulusi Paşa'nın istifası üzerine kendisi de bu görevden ayrıldı.",
+    "Bu tarihten sonra hakkında bilgi bulunmayan Ömer Hulusi Efendi' nin 1922'den önce hayatını kaybettiği düşünülmektedir.",
+    "Özcan, Tahsin (2007) \"Ömer Hulûsi Efendi, Dağıstanlı\" Maddesi, DİA, Türkiye Diyanet Vakfı İslâm Ansiklopedisi İstanbul: Türkiye Diyanet Vakfı İslâm Ansiklopedisi, C.34, s.71-72."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/%C3%96mer_Hulusi_Efendi?oldid=37907932",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:30:38Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Ömer Hulusi Efendi](https://tr.wikipedia.org/wiki/%C3%96mer_Hulusi_Efendi?oldid=37907932) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Ömer Hulusi Efendi",
+    "oldid": 37907932,
+    "revision_timestamp": "2026-09-06T23:58:22Z",
+    "permalink": "https://tr.wikipedia.org/wiki/%C3%96mer_Hulusi_Efendi?oldid=37907932",
+    "redirected_from": "Ömer Hulusi Efendi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Ömer Hulusi Efendi",
+        "oldid": 37907932,
+        "permalink": "https://tr.wikipedia.org/wiki/%C3%96mer_Hulusi_Efendi?oldid=37907932"
+      }
+    ],
+    "record_id": "omer-hulusi-efendi"
+  }
+}

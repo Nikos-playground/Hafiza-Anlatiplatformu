@@ -1,0 +1,57 @@
+{
+  "id": "iskenderiye-okulu",
+  "type": "E5_Event",
+  "title": "İskenderiye okulu",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "Roma",
+  "discipline": "felsefe",
+  "core_sentence": "İskenderiye okulu, Büyük İskender'in ölümünden (MÖ.",
+  "detail_sentences": [
+    "İskenderiye okulu, Büyük İskender'in ölümünden (MÖ.",
+    "323), bu kentin Araplar tarafından ele geçirilişine (MS.",
+    "642) kadar dokuz yüzyılı aşkın bir süre Mısır'ın İskenderiye kentinde etkinlik gösteren felsefe okulu.",
+    "İskenderiye, 2. yüzyılın sonunda İmparatorluğun başkenti olan Roma'dan sonra bölgenin en önemli kenti idi.",
+    "Avrupa'yı Asya'ya bağlayan büyük deniz ve karayollarını kavşağında bulunan, önemli bir ekonomi ve ticaret merkezi olan İskenderiye, aynı zamanda tüm felsefe ve dinlerinin bir araya geldikleri antik çağın en canlı aydın merkezi idi.",
+    "İskender’in ölümünün ardından bu şehrin yöneticisi olan Ptolemaios ailesinin çabalarıyla şehir zamanla güçlü bilim merkezlerinden biri hâline geldi.",
+    "Bu şehirde kurulan kütüphane ve müze dönemin pek çok önemli bilim insanı ve düşünürünün buraya gelmesiyle ‘İskenderiye Okulu’ olarak adlandırılan önemli bir eğitim kurumuna dönüşmüştür.",
+    "Büyük İskender'in Aristoteles'in öğrencisi olması nedeniyle İskenderiye Okulunun ilk önde gelen felsefe ve mantıkçıları Peripatetikler (Antik dönem Aristoteles yorumcuları) olmuştur.",
+    "Aynı zamanda Yunan edebiyatını ve özet halinde de olsa, yabancı edebiyatı bir araya toplamak için yapılan ilk kütüphane girişimi olup, hem Helen hem de Mezopotamya geleneklerinin anlaşılmasını sağlamıştır.",
+    "Başından beri amacı, dünya üzerinde yazılmış her şeyi kapsamaktı.",
+    "Babil ve Mısır uygarlıklarının kadim bilgilerine ulaşmakta rakipsiz olup, buradaki müze de dahil herhangi bir felsefi okula ya da öğretiye bağlı değildi.",
+    "Krala sorumluluğu olmakla birlikte, liberal eleştirel bilimin temelinin burada atıldığına inanılmaktadır.",
+    "İnsan bedeninin bilimsel araştırmaya açılması Ptolemaios Hanedanı döneminde gerçekleşmiş, Hellence (eski Yunanca) son şeklini İskenderiye Okulu'nda almıştır.",
+    "Hollandalı klasik filolog Desiderius Erasmus eski Yunancayı İskenderiye Okulu'nun saptadığı kurallara uygun kullanmıştır.",
+    "Avrupa'daki klasik liselerde hala İskenderiye ve Erasmus okullarının ilkeleri uygulanmaktadır.",
+    "Urfa Okulu, Cündişapur Okulu, Antakya Okulu, Nusaybin Okulu, Kınnesrin Okulu İskenderiye okulunun Süryaniler tarafından İslam coğrafyasında oluşturulmuş temsilcileridir.",
+    "Yunanca ve Süryanice yapıtlar bölgenin Müslümanlar tarafından fethinden sonra Arapçaya çevrilmeye başlanmıştır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/%C4%B0skenderiye_okulu?oldid=38507497",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:15:31Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - İskenderiye okulu](https://tr.wikipedia.org/wiki/%C4%B0skenderiye_okulu?oldid=38507497) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "İskenderiye okulu",
+    "oldid": 38507497,
+    "revision_timestamp": "2026-11-07T09:29:21Z",
+    "permalink": "https://tr.wikipedia.org/wiki/%C4%B0skenderiye_okulu?oldid=38507497",
+    "redirected_from": "İskenderiye okulu",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "İskenderiye okulu",
+        "oldid": 38507497,
+        "permalink": "https://tr.wikipedia.org/wiki/%C4%B0skenderiye_okulu?oldid=38507497"
+      }
+    ],
+    "record_id": "iskenderiye-okulu"
+  }
+}

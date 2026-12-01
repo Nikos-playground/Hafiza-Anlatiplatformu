@@ -1,0 +1,43 @@
+{
+  "record_id": "havasupai",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "anarko-ilkelcilik",
+      "title": "Anarko-ilkelcilik",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bes-uygar-kabile",
+      "title": "Beş Uygar Kabile",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "g-stanley-hall",
+      "title": "G. Stanley Hall",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kefir",
+      "title": "Kefir",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "m-n-srinivas",
+      "title": "M. N. Srinivas",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "vilma-rose-hunt",
+      "title": "Vilma Rose Hunt",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

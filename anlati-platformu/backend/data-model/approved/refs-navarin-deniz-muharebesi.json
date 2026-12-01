@@ -1,0 +1,49 @@
+{
+  "record_id": "navarin-deniz-muharebesi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "deli-abdullah-pasa",
+      "title": "Deli Abdullah Paşa",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "fezleke-i-tarih-i-osmani",
+      "title": "Fezleke-i Tarih-i Osmânî",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "irak-in-posta-tarihi-ve-posta-pullari",
+      "title": "Irak'ın posta tarihi ve posta pulları",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "iran-sefaretnamesi",
+      "title": "İran Sefaretnâmesi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kabakci-mustafa-isyani",
+      "title": "Kabakçı Mustafa İsyanı",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kibris-tarihi-1878-gunumuz",
+      "title": "Kıbrıs tarihi (1878-günümüz)",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "tarih-i-devlet-i-aliyye-i-osmaniyye",
+      "title": "Târîh-i Devlet-i Aliyye-i Osmâniyye",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

@@ -1,0 +1,53 @@
+{
+  "id": "insansiz-hava-araci-saldirisi",
+  "type": "E5_Event",
+  "title": "İnsansız hava aracı saldırısı",
+  "time_span": {
+    "begin": "2019",
+    "end": "2022"
+  },
+  "actors": [],
+  "place": "Türkiye",
+  "discipline": "bilim",
+  "core_sentence": "Drone saldırısı ya da insansız hava aracı saldırısı, bir veya daha fazla insansız hava muharebe aracı veya silahlı hale getirilmiş ticarî insansız hava aracı (İHA) tarafından yapılan saldırıdır.",
+  "detail_sentences": [
+    "Drone saldırısı ya da insansız hava aracı saldırısı, bir veya daha fazla insansız hava muharebe aracı veya silahlı hale getirilmiş ticarî insansız hava aracı (İHA) tarafından yapılan saldırıdır.",
+    "Bu saldırı şekli, genellikle hedefe füze veya bomba atarak gerçekleşir.",
+    "Drone, güdümlü bombalar, misket bombaları, yangın bombaları, havadan karaya füzeler, havadan havaya füzeler, güdümlü tanksavar füzeleri, diğer hassas güdümlü mühimmat türleri, otomatik toplar ve makineli tüfekler gibi silahlarla donatılabilir.",
+    "Amerika Birleşik Devletleri, 11 Eylül sonrası dönemden bu yana, Afganistan, Pakistan, Suriye, Irak, Somali ve Yemen gibi ülkelerde havadan karaya füzeler kullanarak drone saldırıları düzenledi.",
+    "Ayrıca Türkiye'de terörle mücadele için Silahlı İnsansız Hava Araçları ile saldırılar düzenlemektedir.",
+    "2022 Ukrayna-Rusya savaşında da Ukrayna ordusu Türkiye'den satın aldığı Bayraktar TB2'leri kullanmaktadır.",
+    "Drone saldırıları, birkaç ülke tarafından hedefe yönelik cinayetler için kullanılmaktadır.",
+    "Drone saldırıları genellikle teröristleri öldürmek için yapılmaktadır.",
+    "İnsansız hava araçları el bombası veya diğer mühimmatları da bırakabilirler.",
+    "Yükler; patlayıcı, şarapnel, kimyasal, radyolojik veya biyolojik tehlikeleri içerebilir.",
+    "Birden fazla insansız hava aracı aynı anda \"drone sürüsü saldırısı\" olarak adlandırılan bir saldırı gerçekleştirebilir.",
+    "Drone saldırıları tehdidine karşı koymak için devletler tarafından anti-İHA sistemleri geliştirilmektedir.",
+    "2019 yılı itibarıyla Amerika Birleşik Devletleri, İsrail, Çin, İran, İtalya, Hindistan, Pakistan, Rusya, Türkiye ve Polonya'nın operasyonel insansız hava muharebe araçları (UCAV) ürettiği bilinmektedir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/%C4%B0nsans%C4%B1z_hava_arac%C4%B1_sald%C4%B1r%C4%B1s%C4%B1?oldid=37417955",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:35:21Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - İnsansız hava aracı saldırısı](https://tr.wikipedia.org/wiki/%C4%B0nsans%C4%B1z_hava_arac%C4%B1_sald%C4%B1r%C4%B1s%C4%B1?oldid=37417955) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "İnsansız hava aracı saldırısı",
+    "oldid": 37417955,
+    "revision_timestamp": "2026-07-01T19:42:28Z",
+    "permalink": "https://tr.wikipedia.org/wiki/%C4%B0nsans%C4%B1z_hava_arac%C4%B1_sald%C4%B1r%C4%B1s%C4%B1?oldid=37417955",
+    "redirected_from": "İnsansız hava aracı saldırısı",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "İnsansız hava aracı saldırısı",
+        "oldid": 37417955,
+        "permalink": "https://tr.wikipedia.org/wiki/%C4%B0nsans%C4%B1z_hava_arac%C4%B1_sald%C4%B1r%C4%B1s%C4%B1?oldid=37417955"
+      }
+    ],
+    "record_id": "insansiz-hava-araci-saldirisi"
+  }
+}

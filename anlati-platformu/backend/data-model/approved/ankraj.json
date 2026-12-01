@@ -1,0 +1,73 @@
+{
+  "id": "ankraj",
+  "type": "E5_Event",
+  "title": "Ankraj",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "tarih",
+  "core_sentence": "Ankraj plakası, zemin plakası veya duvar pulu, bir bağlantı çubuğuna veya cıvataya bağlı büyük bir plaka veya rondeladır.",
+  "detail_sentences": [
+    "Ankraj plakası, zemin plakası veya duvar pulu, bir bağlantı çubuğuna veya cıvataya bağlı büyük bir plaka veya rondeladır.",
+    "Yığma yapıların dış duvarlarında yapısal güçlendirme amacıyla ankraj plakaları kullanılmaktadır.",
+    "Görünür olduğu için birçok ankraj plakası dekoratif bir tarzda yapılmıştır.",
+    "Popüler stillerden biri yıldız çapadır - beş köşeli yıldız şeklinde dökülen veya dövülen bir çapa plakasıdır.",
+    "Ankraj plakasının diğer isimleri ve stilleri deprem rondelası, üçgen rondela, S-demir ve T-kafasını içermektedir.",
+    "Birleşik Krallık'ta, yay plakası dairesel sınırlamalar için kullanılan bir terimdir.",
+    "Bağlantı çubuğu ise dikdörtgen sınırlamalar için alternatif bir terimdir.",
+    "Ankraj plakaları, bazen dövme demir veya çelik olmak üzere dökme demirden yapılmaktadır.",
+    "Genellikle tuğla veya diğer duvar temelli binalarda kullanılmaktadır.",
+    "Avrupa'daki birçok eski şehir, kasaba ve köyde ve New York, Philadelphia, St. Louis, Cincinnati ve Charleston, Güney Carolina gibi 18. ve 19. yüzyıl tuğla yapımının önemli mirasına sahip daha yeni şehirlerde bulunmaktadır.",
+    "Bağlantı çubuğu ve plaka tertibatı, duvar duvarını yanal eğilmeye karşı desteklemektedir.",
+    "Dış duvar pulu çoğunlukla dökme demir yıldızdan veya yassı çelik levhadan yapılmaktadır.",
+    "Roma teknolojisinde, kemerler arasındaki dışa doğru yatay kuvvetleri ortadan kaldırmak için kemerler arasında ahşap bağlantı kirişleri (veya bağlantı çubukları) kullanılmıştır.",
+    "Modern çağda, bağlantı çubukları demir veya çelikten yapılır ve tonozları, kemerleri ve genel olarak duvar yapılarını güçlendirmeye hizmet etmektedir.",
+    "Takviyeli yığma duvarlar, zemin seviyesinde paralel duvarlar arasında bağlanan bir bağlantı çubuğu ile güçlendirilmektedir.",
+    "Bu da yatay bir sıkıştırma durumu yaratmaktadır.",
+    "Böylece duvarın kesme mukavemetini artırmaktadır.",
+    "Mevcut literatür çok zayıf olmakla birlikte, ankraj plakalarının ve bağlantı çubuklarının analizi üzerine bazı çalışmalar yapılmıştır.",
+    "İnce bir kaplama olmasına rağmen duvarın stabilize edilmesine yardımcı olmak için ankraj plakalarına ihtiyaç duyan beton panellerle ilgili bir çalışma buna örnek olarak verilmektedir.",
+    "Bir ankraj plakasının sağladığı basınç sürekli olarak serttir.",
+    "Bir çalışma, genişlikler 100 milimetreyi (3,9 inç) aştığında, daha geniş bir plakaya sahip olmanın avantajının azaldığını ve bu da optimum destek için bir genişlik eşiğini gösterdiğini ortaya çıkarmıştır.",
+    "Bir ahır yıldızı (veya ahır yıldızı, ilkel yıldız veya Pennsylvania yıldızı), bazı kısımlarda bir ahırı süslemek için kullanılan, genellikle beş köşeli bir yıldız şeklinde ancak bazen dairesel bir \"vagon tekerleği\" tarzında boyanmış bir nesne veya görüntüdür.",
+    "Ancak bir kapı eşiğine monte edilmiş bir at nalı gibi şanslı kabul edilmektedirler.",
+    "Sıklıkla Alman-Amerikan çiftçi topluluklarında görülmektedirler.",
+    "Ayrıca Kanada'da, özellikle Ontario eyaletinde bulunmaktadırlar.",
+    "Kavite duvarlarında dahili olarak kullanılan bağ (boşluk duvarı).",
+    "Boşluklu duvardaki bağ, tuğla veya çimento bloklardan yapılmış iç ve dış duvarları (veya yaprakları) birbirine bağlamak için kullanılan ve iki parçanın homojen bir birim olarak hareket etmesini sağlayan bir bileşendir.",
+    "İnşaat sırasında boşluk duvarına yerleştirilir ve boşluğu kaplamaktadır.",
+    "Kravatın uçları harca kilitlenecek şekilde tasarlanmıştır.",
+    "Ayrıca bağın tasarımına, dış yapraklardan iç yapraklara su transferini önleme araçları da dahil edilmiştir.",
+    "Düz bağlarda bu bir bükülme olabilmektedir.",
+    "Tel bağlarında bu, telde oluşan oluklar veya yine bir büküm olabilmektediri Duvar ankrajları.",
+    "Bu kategori, aşağıdaki 3 alt kategoriye sahiptir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Ankraj?oldid=33760567",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:54:30Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Ankraj](https://tr.wikipedia.org/wiki/Ankraj?oldid=33760567) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Ankraj",
+    "oldid": 33760567,
+    "revision_timestamp": "2024-09-06T16:59:24Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Ankraj?oldid=33760567",
+    "redirected_from": "Ankraj",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Ankraj",
+        "oldid": 33760567,
+        "permalink": "https://tr.wikipedia.org/wiki/Ankraj?oldid=33760567"
+      }
+    ],
+    "record_id": "ankraj"
+  }
+}

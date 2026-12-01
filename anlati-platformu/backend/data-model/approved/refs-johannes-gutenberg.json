@@ -1,0 +1,50 @@
+{
+  "record_id": "johannes-gutenberg",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "gutenberg-bible-1455",
+      "title": "Gutenberg Kutsal Kitabı (1455)",
+      "score": 0.99,
+      "reason": "Ortak kavram: erken"
+    },
+    {
+      "id": "astronom-kopernik-veya-tanri-ile-sohbetler",
+      "title": "Astronom Kopernik veya Tanrı ile Sohbetler",
+      "score": 0.99,
+      "reason": "Ortak kavram: bulunmaktadır"
+    },
+    {
+      "id": "bi-sheng-1040",
+      "title": "Bi Sheng'in dökme harfleri (1040)",
+      "score": 0.99,
+      "reason": "Ortak kavram: erken"
+    },
+    {
+      "id": "nazi-almanyasi",
+      "title": "Nazi Almanyası",
+      "score": 0.99,
+      "reason": "Ortak kavram: olmak"
+    },
+    {
+      "id": "stuttgart-bilimsel-illustratorler-veritabani-1450-1950",
+      "title": "Stuttgart Bilimsel İllüstratörler Veritabanı 1450-1950",
+      "score": 0.99,
+      "reason": "Ortak kavram: den"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "latin-amerika-daki-yahudilerin-tarihi",
+      "title": "Latin Amerika'daki Yahudilerin tarihi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "penn-muzesi",
+      "title": "Penn Müzesi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

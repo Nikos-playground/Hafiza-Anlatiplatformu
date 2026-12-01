@@ -1,0 +1,50 @@
+{
+  "record_id": "truva-savasi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "homeros-mo800",
+      "title": "Homeros ve epik şiir",
+      "score": 0.99,
+      "reason": "Ortak kavram: biri"
+    },
+    {
+      "id": "troya-mo1200",
+      "title": "Troya Savaşı: efsane ve arkeoloji",
+      "score": 0.99,
+      "reason": "Ortak kavram: savaşı"
+    },
+    {
+      "id": "epik-dongu",
+      "title": "Epik Döngü",
+      "score": 0.99,
+      "reason": "Ortak kavram: savaşı"
+    },
+    {
+      "id": "seksen-yil-savasi",
+      "title": "Seksen Yıl Savaşı",
+      "score": 0.99,
+      "reason": "Ortak kavram: yıl"
+    },
+    {
+      "id": "ilahi-komedya-1321",
+      "title": "İlahi Komedya: yüz kantoluk yolculuk (1321)",
+      "score": 0.99,
+      "reason": "Ortak kavram: biri"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "ww2-1939",
+      "title": "İkinci Dünya Savaşı",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kudus",
+      "title": "Kudüs",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "richard-henderson",
+  "type": "E5_Event",
+  "title": "Richard Henderson",
+  "time_span": {
+    "begin": "1945",
+    "end": "2017"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "bilim",
+  "core_sentence": "19 Temmuz 1945, Edinburgh ), İskoç moleküler biyolog ve biyofizikçi, ayrıca biyomolekül, elektron mikroskobunda öncü bilim insanı.",
+  "detail_sentences": [
+    "19 Temmuz 1945, Edinburgh ), İskoç moleküler biyolog ve biyofizikçi, ayrıca biyomolekül, elektron mikroskobunda öncü bilim insanı.",
+    "Henderson, 2017 yılında Jacques Dubochet ve Joachim Frank ile birlikte Nobel Kimya Ödülü almıştır.",
+    "Henderson, Newcastleton ilkokulu, ve 'nde eğitim gördü.",
+    "Edinburgh Üniversitesi Fizik Bölümü'nden 1966 yılında mezun oldu.",
+    "Daha sonra Corpus Christi College, Cambridge'de yüksek lisans eğitimine başladı ve doktorasını 1969'da Cambridge Üniversitesi'nde tamamladı.",
+    "Henderson, 'nda David Mervyn Blow'un gözetiminde doktora için kimotripsin yapısı ve mekanizması alanında araştırma ve çalışmalar yaptı.",
+    "Henderson'un Membran proteinlerine olan ilgisi, Yale Üniversitesi'nde doktora sonrası araştırmacı olarak voltajlı sodyum kanalları üzerinde çalışmasına neden oldu.",
+    "1975 yılında MRC Moleküler Biyoloji Laboratuvarı'na geri dönen Henderson, Nigel Unwin ile birlikte membran protein bakterhodopsin'in yapısını elektron mikroskobu ile inceledi.",
+    "1975'ten sonra Henderson çalışmalarına Unwin olmadan bakterhodopsin yapısı üzerinde çalışmaya devam etti.",
+    "1990'da Henderson, Moleküler Biyoloji Dergisi'nde elektron kristalografisi ile atomik bir bacteriorhodopsin modelini tanıttı.",
+    "Bu model, bir zar proteininin ikinci atom modeliydi.",
+    "Henderson'ın elektron kristalografisi için geliştirdiği teknikler günümüzde hala kullanılmaktadır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Richard_Henderson?oldid=36258344",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:14:43Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Richard Henderson](https://tr.wikipedia.org/wiki/Richard_Henderson?oldid=36258344) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Richard Henderson",
+    "oldid": 36258344,
+    "revision_timestamp": "2025-10-25T15:49:21Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Richard_Henderson?oldid=36258344",
+    "redirected_from": "Richard Henderson",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Richard Henderson",
+        "oldid": 36258344,
+        "permalink": "https://tr.wikipedia.org/wiki/Richard_Henderson?oldid=36258344"
+      }
+    ],
+    "record_id": "richard-henderson"
+  }
+}

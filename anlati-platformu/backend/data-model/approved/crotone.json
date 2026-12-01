@@ -1,0 +1,72 @@
+{
+  "id": "crotone",
+  "type": "E5_Event",
+  "title": "Crotone",
+  "time_span": {
+    "begin": "1928",
+    "end": "1994"
+  },
+  "actors": [],
+  "place": "Dünya",
+  "discipline": "felsefe",
+  "core_sentence": "Antik ismi Grekce: Κρότων; Latince: Crotona ve Orta Çağlardan 1928'e kadar \"Cotrone\" idi ve 1928'de ismi günümüzde de kullanılan Crotone'ye çevrilmiştir.",
+  "detail_sentences": [
+    "Antik ismi Grekce: Κρότων; Latince: Crotona ve Orta Çağlardan 1928'e kadar \"Cotrone\" idi ve 1928'de ismi günümüzde de kullanılan Crotone'ye çevrilmiştir.",
+    "Crotone şehrinin komün belediye sınırları içindeki nüfusu (31.10.2010 tahminlerine gore) 61.689 kişidir ve nüfus yoğunluğu 343,04 kişi/km² olur.",
+    "1994'te o yıl yeni kurulan Crotone ili merkez şehri olmuştur.",
+    "Crotone Güney İtalya'da Calabria bölgesinde aynı ismi taşıyan Crotone ili'nin merkez şehridir ve bir komündür.",
+    "ScaleMinor = gridcolor:lightgrey increment:1000 start:0",
+    "bar:1861 at: 5945 fontsize:S text:5.945 shift:(-8,5)",
+    "bar:1871 at: 7100 fontsize:S text:7.100 shift:(-10,5)",
+    "bar:1881 at: 8642 fontsize:S text:8.642 shift:(-10,5)",
+    "bar:1901 at: 9545 fontsize:S text:9.545 shift:(-10,5)",
+    "bar:1911 at: 10162 fontsize:S text:10.162 shift:(-10,5)",
+    "bar:1921 at: 11600 fontsize:S text:11.600 shift:(-10,5)",
+    "bar:1931 at: 18721 fontsize:S text:18.721 shift:(-10,5)",
+    "bar:1936 at: 21496 fontsize:S text:21.496 shift:(-10,5)",
+    "bar:1951 at: 31928 fontsize:S text:31.928 shift:(-10,5)",
+    "bar:1961 at: 43256 fontsize:S text:43.256 shift:(-10,5)",
+    "bar:1971 at: 50970 fontsize:S text:50.970 shift:(-10,5)",
+    "Crotone Serie B'de oynayan futbol kulübüdür.",
+    "Rino Gaetano (Crotone doğumlu - şarkıcı)",
+    "Vincenzo Iaquinta (Crotone doğumlu - futbolcu)",
+    "Crotone panorama 2.jpg |Crotone - denizden goruntu",
+    "Porto di Crotone.JPG|Crotone - liman",
+    "CastelloCrotone.jpg |Crotone - Sarlkent Kalesi",
+    "Piazza Ghandi.jpg |Crotone - Sehrin yeni mahallesinde Piazza Ghandi",
+    "bar:1981 at: 58262 fontsize:S text:58.262 shift:(-10,5)",
+    "bar:1991 at: 59001 fontsize:S text:59.001 shift:(-10,5)",
+    "bar:2001 at: 60010 fontsize:S text:60.010 shift:(-10,5)",
+    "Yaklaşık MÖ 710'da antik Yunan kolonisi olarak kurulmuştur.",
+    "Catanzaro komününün belediye sınırları içinde nüfusunun 19.",
+    "PlotArea = left:50 bottom:50 top:30 right:30",
+    "ScaleMajor = gridcolor:darkgrey increment:5000 start:0",
+    "Cutro, Isola di Capo Rizzuto, Rocca di Neto, Scandale, Strongoli",
+    "Alkmaiōn (Krotōnlu) (M.Ö. 5.yüzyıl - filozof)",
+    "Pisagor (M.Ö. 530 - matematikçi/filozof)"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Crotone?oldid=38597528",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Crotone](https://tr.wikipedia.org/wiki/Crotone?oldid=38597528) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Crotone",
+    "oldid": 38597528,
+    "revision_timestamp": "2026-11-14T16:04:24Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Crotone?oldid=38597528",
+    "redirected_from": "Crotone",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Crotone",
+        "oldid": 38597528,
+        "permalink": "https://tr.wikipedia.org/wiki/Crotone?oldid=38597528"
+      }
+    ]
+  }
+}

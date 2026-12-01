@@ -1,0 +1,50 @@
+{
+  "record_id": "versay-baris-antlasmasi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "vestfalya-antlasmasi",
+      "title": "Vestfalya Antlaşması",
+      "score": 0.99,
+      "reason": "Ortak kavram: mayıs"
+    },
+    {
+      "id": "westphalia-1648",
+      "title": "Westphalia Barışı: modern devletler",
+      "score": 0.99,
+      "reason": "Ortak kavram: mayıs"
+    },
+    {
+      "id": "hammurabi",
+      "title": "Hammurabi",
+      "score": 0.99,
+      "reason": "Ortak kavram: ocak"
+    },
+    {
+      "id": "dunya-savasi",
+      "title": "Dünya savaşı",
+      "score": 0.99,
+      "reason": "Ortak kavram: avrupa"
+    },
+    {
+      "id": "birlesmis-milletler",
+      "title": "Birleşmiş Milletler",
+      "score": 0.99,
+      "reason": "Ortak kavram: haziran"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "kadin-haklari",
+      "title": "Kadın hakları",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "medeni-1926",
+      "title": "Medeni Kanun (1926)",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

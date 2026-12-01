@@ -1,0 +1,66 @@
+{
+  "id": "felsefe-ve-edebiyat",
+  "type": "E5_Event",
+  "title": "Felsefe ve edebiyat",
+  "time_span": {
+    "begin": "2000",
+    "end": "2000"
+  },
+  "actors": [],
+  "place": "Çin",
+  "discipline": "edebiyat",
+  "core_sentence": "Felsefe ve edebiyat, filozofların ve felsefi konuların edebiyat ile ilişkilerini (felsefenin edebiyatı) ve edebiyat tarafından ortaya atılan konuların felsefe ile ilişkilerini içeren daldır.",
+  "detail_sentences": [
+    "Felsefe ve edebiyat, filozofların ve felsefi konuların edebiyat ile ilişkilerini (felsefenin edebiyatı) ve edebiyat tarafından ortaya atılan konuların felsefe ile ilişkilerini içeren daldır.",
+    "Felsefe ve edebiyat arasındaki ilişkiler çok yönlü, karmaşık ve etkileşim içindedir.",
+    "Her ikisi de anlatısını kurabilmek için ortak dili kullanır, hem felsefe hem de edebiyat metinleri dil yapıtlarıdır.",
+    "Felsefe daha ziyade genel ve kapsayıcı olanla ilgilenirken, edebiyat özel ve farklı olanın peşindedir.",
+    "Felsefi düşünceleri aktarmak edebi eserler ile mümkündür ve edebiyat eserlerinde felsefi içeriklere düşünceler, sorular ve eser karakterlerinin diyalogları şeklinde yer verilir.",
+    "Felsefe bir dünya görüşü, düşünce, duygu, varoluş ve hayata dair fikirlerin düşünülmesi, geliştirilmesi olabilir ama genel kanının aksine kavranması zor, gizemli ve çelişkili değildir.",
+    "Edebiyat ise epey kaba bir tarifle duygu, düşünce ve hayata dair fikirlerin estetik ve sanatsal bir biçimde ifade edilmesidir.",
+    "Jacques Derrida'nın ifade ettiği gibi edebiyatı \"insanın her şekilde her şeyi söylemesine olanak tanıyan kurgusal bir kurum\" olarak düşünüldüğünde, felsefenin zorunluklarının edebiyat için geçerli olmadığı sonucuna varılabilir.",
+    "Edebiyat, dili yalnızca estetik bir kaygıyla, çağrışımlarla, betimlemelerle kullanma özgürlüğüne sahiptir.",
+    "Felsefecilerin ve edebiyatçıların iki alan arasında edebiyat eleştirisinden bağımsız bir ilişki kurma ve onu anlamlandırma çabaları yıllardır devam ediyor.",
+    "Felsefe denince akla gelen yazarlar arasında Jean-Paul Sartre, Albert Camus, Franz Kafka, William Faulkner, Fyodor Dostoyevski, Iris Murdoch, Ahmet Hamdi Tanpınar, David Foster Wallace, Lars Iyer ve David Markson'ı saymak mümkündür.",
+    "The Oxford Companion to Philosophy, Ted Honderich, ed., (Oxford University Press, 1995)",
+    "Magee, Bryan, The Philosophy of Schopenhauer (Oxford University Press, revised edition, 1977) .",
+    "Andrew Miller, The Truth Value of Statements Containing Names of Literary Characters as Subjects (2002 thesis)",
+    "Ele aldıkları konu bakımından benzer ve uyumlu tarafları olduğu gibi amaç ve araçlar yönünden (edebiyatın estetik, felsefenin ise göndergesel bir işlevi olması gibi) farklılaştıkları taraflar da vardır.",
+    "Yazarların belirli bir konuyu eserlerinde aktarmasıyla dönemin filozoflarının o konu/problem üzerine tartışmaya başlamış olmaları gibi örnekler felsefenin de edebiyattan etkilendiğini, kaynaklık ettiğini gösterir.",
+    "Her ikisi de müşterek kaynaklardan, hayattan, varlıktan, doğa ve evrenden, insandan, iletişimden, bireyin ya da toplumun deneyimlerinden, bilinçten, tarihten ve bunların yansımasıyla ortaya çıkan soyut meselelerden beslenseler ve ifade aracı olarak ortak bir dili sistemli bir şekilde kullansalar da yöntem olarak farklılaşırlar.",
+    "Felsefenin amacı bir konu/problemde sistematik bir düşünce ortaya koymak iken ve dilin göndergesel işlevi kullanılırken; ebediyatın amacı okuyucuda estetik duygusu uyandırmaktır ve dilin sanatsal işlevi kullanılır.",
+    "Bilhassa kurmaca söz konusu olduğunda felsefenin gerektirdiği akıl işin içinden tamamen sıyrılarak, yerini hayal gücüne ve bunun sağladığı özgürlüğe bırakır.",
+    "Şimdilik edebiyatın bilindik felsefi tartışmalar aracılığıyla elde edebileceğimiz kavrayışı sağlayıp sağlayamayacağı, dahası böyle bir yükümlülüğünün olup olmadığı konusunda bir uzlaşmaya varamamış olsalar da, edebiyatın okura olasılıklar üzerine düşündürerek ve hayal gücünü teşvik ederek felsefi bir bakış açısı sağladığı konusunda hemfikirlerdir.",
+    "Amerikalı felsefeci Martha Nussbaum, edebi eserlerin toplumsal kavrayışı ve anlayışı geliştirdikleri için ahlak felsefesinin ürünleri olarak görülebileceğini savunmasına rağmen edebiyatın bizi daha duyarlı, daha yeterli insanlara dönüştürmek için yeterli olmayacağını söylemektedir.",
+    "Felsefi kurmaca, tanımı üzerinde mutabakat sağlanmamış bir edebi tür olmasına rağmen, felsefi görüşleri konu edinen kurgu eserler genellikle bu kategoride değerlendiriyor.",
+    "Bunlar felsefeyi edebiyatın konusu olarak görenler ve edebiyatı felsefenin bir yöntemi olarak benimseyerdirler.",
+    "Bunu da pek çok alt türe ayırmak mümkün elbette, ama temelde ikiye ayrılabilir.",
+    "Bunların arasında Sartre, Camus, Iyer gibileri felsefi sorulara yanıt aramak için edebiyatın betimleyici ve canlı dilini kullanarak kurmacayı bir araç gibi gören yazarlar da varDavid Markson, r; Murdoch, Tanpınar, Wallace gibi kurduğu metne felsefi dokunuşlarla yeni katmanlar ekleyenler, hatta kurguyu felsefi bir soru haline getirenler de vardır.",
+    "Philosophy and Literature at Stanford , yöneticileri R.",
+    "Duke's Center for Philosophy, Arts, and Literature, yöneticisi Toril Moi."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Felsefe_ve_edebiyat?oldid=38627758",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Felsefe ve edebiyat](https://tr.wikipedia.org/wiki/Felsefe_ve_edebiyat?oldid=38627758) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Felsefe ve edebiyat",
+    "oldid": 38627758,
+    "revision_timestamp": "2026-11-19T05:49:37Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Felsefe_ve_edebiyat?oldid=38627758",
+    "redirected_from": "Felsefe ve edebiyat",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Felsefe ve edebiyat",
+        "oldid": 38627758,
+        "permalink": "https://tr.wikipedia.org/wiki/Felsefe_ve_edebiyat?oldid=38627758"
+      }
+    ]
+  }
+}

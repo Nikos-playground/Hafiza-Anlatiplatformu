@@ -1,0 +1,57 @@
+{
+  "id": "gaetano-mosca",
+  "type": "E5_Event",
+  "title": "Gaetano Mosca",
+  "time_span": {
+    "begin": "1858",
+    "end": "1941"
+  },
+  "actors": [],
+  "place": "Roma",
+  "discipline": "sosyoloji",
+  "core_sentence": "Gaetano Mosca (1 Nisan 1858, Palermo, İtalya – 8 Kasım 1941, Roma, İtalya), İtalyan siyaset bilimci, gazeteci ve bürokrat.",
+  "detail_sentences": [
+    "Gaetano Mosca (1 Nisan 1858, Palermo, İtalya – 8 Kasım 1941, Roma, İtalya), İtalyan siyaset bilimci, gazeteci ve bürokrat.",
+    "Yönetici Sınıflar (Political Class) teziyle elitizm teorisinin gelişmesine yardımcı olmuştur.",
+    "Vilfredo Pareto ve Robert Michels ile birlikte elitizmin İtalya'da savunucularından biridir.",
+    "Palermo Üniversitesi'nde hukuk öğrenimi gördü.",
+    "Sonra Roma ve Torino Üniversitelerinde anayasa hukuku öğretim üyeliği yaptı.",
+    "1908-1919 arasında milletvekilliği yapan Mosca, 1919'da kral tarafından ömür boyu senatörlüğe yükseltildi.",
+    "1926'ya kadar bu görevi aktif olarak sürdürdü.",
+    "Faşizmin yükselişi sırasında emekli oldu ve 1936'ya kadar Roma Üniversitesi'nde siyasal kuramlar tarihi üzerine dersler verdi.",
+    "Mosca, elit sözcüğünü kullanmamakla birlikte, elitlerle kitle arasında ilk kez sistemli bir ayrım yapan düşünürdür.",
+    "Mosca, siyaset bilimini bu ayrım üzerinden yeni bir temele oturtmaya çalışmıştır.",
+    "Bu ayrımı yaptığı eserine de \"Yönetici Sınıf\" (The Ruling Class, 1896) adını vermiş ve bu kavram yerine sıklıkla \"siyasal sınıf\" deyimini de kullanmıştır.",
+    "Mosca'ya göre bütün düzenli toplumlarda \"hükümet\" denilen bir otorite vardır.",
+    "Toplumlar \"yönetici sınıf\" ve \"yönetilen sınıf\" olmak üzere ikiye ayrılır.",
+    "Yönetici sınıflar azınlıkta olmalarına karşın örgütlü oldukları için ve daha üstün bireylerden oluştuğu için toplumu yönetebilmektedir.",
+    "Elitler toplumu sadece kaba güç ve aldatmaca ile yönetmezler, tersine toplumdaki önemli nüfuz kümelerinin temsilciliğini de yaparlar.",
+    "Toplumun bütünü ile, devlet görevlileri, yöneticiler ve beyaz yakalı işçiler, bilim adamları, mühendisler, bilginler ve aydınlar gibi yeni orta sınıfın tümünü kapsayan bir alt-seçkinler tabakası aracılığıyla güçlü ilişkiler kurarlar.",
+    "Bu orta sınıf hem \"yönetici sınıf\"a yeni üyeler sağlar, hem de bizzat toplumun yönetimine katılır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Gaetano_Mosca?oldid=38304339",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:56:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Gaetano Mosca](https://tr.wikipedia.org/wiki/Gaetano_Mosca?oldid=38304339) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Gaetano Mosca",
+    "oldid": 38304339,
+    "revision_timestamp": "2026-10-21T05:44:33Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Gaetano_Mosca?oldid=38304339",
+    "redirected_from": "Gaetano Mosca",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Gaetano Mosca",
+        "oldid": 38304339,
+        "permalink": "https://tr.wikipedia.org/wiki/Gaetano_Mosca?oldid=38304339"
+      }
+    ],
+    "record_id": "gaetano-mosca"
+  }
+}

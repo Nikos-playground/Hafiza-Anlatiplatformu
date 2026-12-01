@@ -1,0 +1,58 @@
+{
+  "id": "molla",
+  "type": "E5_Event",
+  "title": "Molla",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "İran",
+  "discipline": "din",
+  "core_sentence": "Molla (Farsça:ملا), İslami ilahiyat ve dinî yasa (fıkıh) üzerine eğitim almış din bilginidir.",
+  "detail_sentences": [
+    "Molla (Farsça:ملا), İslami ilahiyat ve dinî yasa (fıkıh) üzerine eğitim almış din bilginidir.",
+    "Arapçada efendi, sahip gibi anlamlara gelen mevla (Arapça:مولی) kelimesinden türetilmiştir.",
+    "İslam dünyasının büyük bölümlerinde, İran, Bosna-Hersek, Afganistan, Orta Asya ve Hindistan'da, molla adı yerel İslami dinî liderlere ve cemaat liderlerine verilir.",
+    "Molla terimi, İslam Dünyasında öncelikle din alimlerine ait bir saygı terimi olarak anlaşılır.",
+    "Eğitimli bir molla İslami Eğitimleri ve İslami kanun ilmini, yani fıkıh ilmini almalıdır.",
+    "Dinî eğitim, mollalık mevkiinin temel prensibidir.",
+    "Osmanlı Devleti'nde mollalar medreselerde eğitim almışlardı.",
+    "Tasavvufi konular çevresinde toplanmış tarikatlarda mollalar yetiştirmiştir.",
+    "Türkiye Cumhuriyeti kurulduktan sonra medreseler kapanmış, mollalık ünvanı kaldırılmıştır.",
+    "İran'da ise mollalık Şii mezhebi üzerine verilen eğitimle sürdürülmektedir.",
+    "Molla ünvanı almış birçok insan, Osmanlı Devleti'nde önemli görevler almıştır.",
+    "Bu görevlerin en başında Şeyhülislamlık gelir.",
+    "Molla Gürâni, Molla Hüsrev, Molla Yegan, Molla Şemsettin Fenari gibi molla ünvanına sahip kişiler, Osmanlı Devleti'nde şeyhülislamlık görevini üstlenmişlerdir.",
+    "Sait Molla ise Şûrâ-yı Devlet üyesi, Adalet Bakanlığı Müsteşarı görevini almıştır.",
+    "Mollalar, İslam Hukuku (fıkıh), kelam, tasavvuf, sünnet, hadis, şeriye gibi ilimler üzerine fetva verebilirler.",
+    "Birçok tarikatın kurucusu ve liderleri mollalar olmuştur.",
+    "Günümüzde mollalık, İran, Afganistan, Pakistan, Hindistan gibi ülkeler devam ettirilmektedir.",
+    "Türkiye'de ise Lâkap ve Ünvanların Kaldırılması Hakkındaki Kanun ile mollalık ünvanı resmi olarak kaldırılmıştır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Molla?oldid=38614595",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:38:55Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Molla](https://tr.wikipedia.org/wiki/Molla?oldid=38614595) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Molla",
+    "oldid": 38614595,
+    "revision_timestamp": "2026-11-17T08:12:40Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Molla?oldid=38614595",
+    "redirected_from": "Molla",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Molla",
+        "oldid": 38614595,
+        "permalink": "https://tr.wikipedia.org/wiki/Molla?oldid=38614595"
+      }
+    ],
+    "record_id": "molla"
+  }
+}

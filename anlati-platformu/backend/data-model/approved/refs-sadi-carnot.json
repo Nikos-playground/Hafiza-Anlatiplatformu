@@ -1,0 +1,50 @@
+{
+  "record_id": "sadi-carnot",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "sophie-freud",
+      "title": "Sophie Freud",
+      "score": 0.99,
+      "reason": "Ortak kavram: babası"
+    },
+    {
+      "id": "james-watt",
+      "title": "James Watt",
+      "score": 0.99,
+      "reason": "Ortak kavram: oğlu"
+    },
+    {
+      "id": "svante-p-bo",
+      "title": "Svante Pääbo",
+      "score": 0.99,
+      "reason": "Ortak kavram: babası"
+    },
+    {
+      "id": "john-locke",
+      "title": "John Locke",
+      "score": 0.99,
+      "reason": "Ortak kavram: babası"
+    },
+    {
+      "id": "marie-curie",
+      "title": "Marie Curie",
+      "score": 0.99,
+      "reason": "Ortak kavram: kasım"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "neil-armstrong",
+      "title": "Neil Armstrong",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "jakobenler",
+      "title": "Jakobenler",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

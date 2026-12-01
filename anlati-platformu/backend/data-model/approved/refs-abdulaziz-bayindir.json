@@ -1,0 +1,25 @@
+{
+  "record_id": "abdulaziz-bayindir",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "arif-ahmet-denizolgun",
+      "title": "Arif Ahmet Denizolgun",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "caner-taslaman",
+      "title": "Caner Taslaman",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ismail-kara",
+      "title": "İsmail Kara",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

@@ -1,0 +1,21 @@
+{
+  "record_id": "avicenna-1025",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "marcus-161",
+      "type": "E5_Event",
+      "title": "Marcus Aurelius ve Stoacılık",
+      "score": 0.6,
+      "reason": "Felsefe ve tıp"
+    },
+    {
+      "id": "descartes-1637",
+      "type": "E5_Event",
+      "title": "Descartes: 'Düşünüyorum, öyleyse varım'",
+      "score": 0.6,
+      "reason": "Felsefe"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

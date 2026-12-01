@@ -1,0 +1,48 @@
+{
+  "id": "sayilar-teorisi",
+  "type": "E5_Event",
+  "title": "Sayılar teorisi",
+  "time_span": {
+    "begin": "2000",
+    "end": "2000"
+  },
+  "actors": [],
+  "place": "Dünya",
+  "discipline": "mantik",
+  "core_sentence": "Sayılar teorisi (ya da aritmetik), tamsayılar ve bunlarla ilgili işlemleri inceleyen bilim dalıdır.",
+  "detail_sentences": [
+    "Sayılar teorisi (ya da aritmetik), tamsayılar ve bunlarla ilgili işlemleri inceleyen bilim dalıdır.",
+    "Sayılar teorisi, tam sayıların (özellikle pozitif) özelliklerini inceleyen matematiğin bir alanıdır.",
+    "Sayılar teorisinin temel konularından olan kongrüans teorisi (modüler aritmetik) özellikle günümüzde takvim hesaplamaları, iletişim sistemlerinin ağ tasarımları, yüksek hızlı bilgisayar mimarisi ve güvenilir şifreleme sistemlerinin oluşturulması alanlarında bolca uygulanmaktadır.",
+    "Sayılar teorisinin diğer uygulama alanları arasında Fizik, Kimya, Biyoloji, Müzik (nota sistemleri), Kriptografi, dijital iletişim, ekonomi ve iş dünyası vardır.",
+    "Matematiğin en eski alanlarından biri olan bu alanda, uzun yıllar uygulama sahası çok az bulunmuştur.",
+    "Fakat son yıllarda teknolojik gelişmelerin ve bilgisayar sistemlerinin temelinin sonlu sayıda işlem yapan makinelere dayanması bu alanı uygulama bulur hale getirmiştir.",
+    "Aslen, matematiğin ihtiyaçtan değil de felsefi temellerden oluştuğunun bir kanıtıdır.",
+    "Bilgisayarların donanımsal temelleri de göz önünde bulundurulduğunda kongrüans teorisinin uygulamalarının çok uygun olduğu düşünülmektedir.",
+    "Alanda öne çıkmış matematikçiler Euclid, Fermat, Euler, Lagrange, Diophantus, Gauss olarak sayılabilir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Say%C4%B1lar_teorisi?oldid=33146068",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Sayılar teorisi](https://tr.wikipedia.org/wiki/Say%C4%B1lar_teorisi?oldid=33146068) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Sayılar teorisi",
+    "oldid": 33146068,
+    "revision_timestamp": "2024-06-14T19:26:18Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Say%C4%B1lar_teorisi?oldid=33146068",
+    "redirected_from": "Sayılar teorisi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Sayılar teorisi",
+        "oldid": 33146068,
+        "permalink": "https://tr.wikipedia.org/wiki/Say%C4%B1lar_teorisi?oldid=33146068"
+      }
+    ]
+  }
+}

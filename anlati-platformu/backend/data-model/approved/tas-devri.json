@@ -1,0 +1,66 @@
+{
+  "id": "tas-devri",
+  "type": "E5_Event",
+  "title": "Taş Devri",
+  "time_span": {
+    "begin": "MÖ 4000",
+    "end": "MÖ 2000"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "tarih",
+  "core_sentence": "Taş Devri, insansıların taştan araçlar yapmasından başlayarak kalkolitiğin sonuna kadar geçen tarih öncesi dönemdir.",
+  "detail_sentences": [
+    "Taş Devri, insansıların taştan araçlar yapmasından başlayarak kalkolitiğin sonuna kadar geçen tarih öncesi dönemdir.",
+    "Taş devri yaklaşık 3.4 milyon yıl sürmüş ve MÖ 4000 ile MÖ 2000 yılları arasında metal işçiliğinin öne çıkmasıyla bitmiştir.",
+    "Bu süreç, insanlık tarihinin %99'una denk gelmektedir.",
+    "Yontma Taş Devri (Paleolitik Devir).",
+    "Paleolitik Devrin diğer adı Yontma Taş Devri'dir.",
+    "Paleolitik Devir, tarihöncesi uygarlığının gelişme sürecinde, kültürel evrelerin en uzunu (insanlık tarihinin %99'u) ve Buzul Çağlarının kültürel karşılığı olan; insanlığın ilk ortaya çıkışından, MÖ yaklaşık 10.000 yıl öncesinde Neolitik Devrin başlamasına kadar süren arkeolojik devirdir.",
+    "Bu devirde çaytaşı, çakmak taşı, hayvan kemikleri ve ağaç gibi doğal maddelerden besinler pişirilmeye ve ısınmaya başlanmıştır.",
+    "Mağara ve kaya sığınaklarının duvarlarına çizilen resimler yine bu çağın belirgin özelliklerindendir.",
+    "Paleolitik Devir Alt Paleolitik, Orta Paleolitik ve Üst Paleolitik Devir olmak üzere üç alt döneme ayrılmıştır.",
+    "Orta Taş Çağı'nın bilinen diğer adı Mezolitik Devir'dir.",
+    "Dönem: MÖ 10000-MÖ 6000 İnsanların taşları yontmaya başladığı, taşları kendilerini savunmak ve avlanmak için kullandıkları devirdir.",
+    "İnsanlar mağara duvarlarına resimler yapmaya başlamışlardır.",
+    "Bu dönemde insanlar yaşamlarını avcılık ve toplayıcılıkla sürdürmüşlerdir.",
+    "İnsanlar bu çağda doğal sığınaklar sayesinde vahşi hayvanlardan korunmuşlardır.",
+    "Yeni Taş Devri'nin bilinen diğer isimleri Cilalı Taş Devri ve Neolitik Devir'dir.",
+    "Gezegende yaşanan son buzul çağının sona ermesi ardından insan topluluklarının yayılma eğilimi gösterdikleri ılıman iklim kuşaklarında yepyeni bir evrimsel açılım yaşanmaya başlanmıştır.",
+    "Buzulların çekilmesiyle ılıman iklim kuşağında gerek fauna gerekse flora, hem çeşitlilik hem de popülasyon olarak belirgin gelişmeler göstermiştir.",
+    "Bu mevsimsel farklılıkların oldukça belirgin olduğu ve genellikle kurak sayılabilecek yaşam alanlarında ortaya çıkan ve yayılabilen türler, kaçınılmaz olarak dayanıklı, uyum sağlama ve üreme yetenekleri geniş, görece daha küçük cüsseli türlerdi.",
+    "İşte bu ortam, insan topluluklarına geniş olanaklar sunmuştur.",
+    "Buğday ve arpa gibi yaygın ve kurak iklime uyumlu bitki türlerinin ve koyun, keçi, sığır gibi otçul türlerin ortaya çıkması ve yaygınlaşmasıyla insan topluluklarının yaşam biçimi de değişmeye başlamıştır.",
+    "Tabiata doğrudan müdahale ederek gıda olarak kullanılabilecek bitki türlerini yetiştirme ve bazı hayvan türlerini evcilleştirerek sürüler oluşturmak, bu dönemin belirgin özelliği olmuştur.",
+    "İnsan toplulukları bu yeni yaşam tarzında iki ana kolda gelişme göstermişlerdi.",
+    "Bazı topluluklar evcilleştirdikleri hayvanlardan oluşan sürüleri temel gıda kaynağı olarak kullanırken bazı topluluklar ise sınırlı ölçüde de olsa bahçe tarımına başlamışlardır.",
+    "Her iki ana kol da avcı-toplayıcı topluluklar olmaktan zamanla çıkmış, bir anlamda besin üreten topluluklar haline dönüşmeye başlamışlardır.",
+    "Kuşkusuz ağırlıklı olarak tarımla uğraşan topluluklar, avcı-toplayıcı toplulukların yaşam tarzını bırakarak yerleşik düzene geçmek zorunda kalmışlardır.",
+    "Ağırlıklı olarak hayvan sürülerini kullanan topluluklar ise göçebe ya da yarı göçebe topluluklar hâline gelmişlerdir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Ta%C5%9F_Devri?oldid=37419829",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:34:47Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Taş Devri](https://tr.wikipedia.org/wiki/Ta%C5%9F_Devri?oldid=37419829) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Taş Devri",
+    "oldid": 37419829,
+    "revision_timestamp": "2026-07-02T06:24:04Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Ta%C5%9F_Devri?oldid=37419829",
+    "redirected_from": "Taş Devri",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Taş Devri",
+        "oldid": 37419829,
+        "permalink": "https://tr.wikipedia.org/wiki/Ta%C5%9F_Devri?oldid=37419829"
+      }
+    ],
+    "record_id": "tas-devri"
+  }
+}

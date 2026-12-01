@@ -1,0 +1,50 @@
+{
+  "record_id": "mantik-baglaci",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "marx-in-yabancilasma-teorisi",
+      "title": "Marx'ın yabancılaşma teorisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: sahiptir"
+    },
+    {
+      "id": "cumle-mantik",
+      "title": "Cümle (mantık)",
+      "score": 0.99,
+      "reason": "Ortak kavram: kullanılan"
+    },
+    {
+      "id": "analiz-matematik",
+      "title": "Analiz (matematik)",
+      "score": 0.99,
+      "reason": "Ortak kavram: ana"
+    },
+    {
+      "id": "bilim-ve-utopya",
+      "title": "Bilim ve Ütopya",
+      "score": 0.94,
+      "reason": "Ortak kavram: ifade"
+    },
+    {
+      "id": "aritmetik-mantik-birimi",
+      "title": "Aritmetik mantık birimi",
+      "score": 0.9,
+      "reason": "Ortak kavram: mantık"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "escinsel-edebiyati",
+      "title": "Eşcinsel edebiyatı",
+      "score": 0.84,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "harf-1928",
+      "title": "Harf Devrimi",
+      "score": 0.8,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

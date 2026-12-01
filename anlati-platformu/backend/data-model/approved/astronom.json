@@ -1,0 +1,54 @@
+{
+  "id": "astronom",
+  "type": "E5_Event",
+  "title": "Astronom",
+  "time_span": {
+    "begin": "1750",
+    "end": "1750"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "bilim",
+  "core_sentence": "Astronom, astrofizikçi ya da gök bilimci, Dünya'nın kapsamı dışındaki belirli bir soru veya alan üzerine çalışan astronomi alanında uzmanlaşmış bir bilim insanıdır.",
+  "detail_sentences": [
+    "Astronom, astrofizikçi ya da gök bilimci, Dünya'nın kapsamı dışındaki belirli bir soru veya alan üzerine çalışan astronomi alanında uzmanlaşmış bir bilim insanıdır.",
+    "Gözlemsel (verileri analiz ederek) veya teorik astronomide yıldızlar, gezegenler, uydular, kuyruklu yıldızlar ve gökadalar gibi astronomik nesneleri gözlemlerler.",
+    "Astronomların çalıştığı konular veya alanlar arasında gezegen bilimi, güneş astronomisi, yıldızların kökeni veya evrimi ile gökadaların oluşumu gibi konular yer alır.",
+    "İlgili ancak farklı bir konu olan fiziksel kozmoloji ise Evren'i bir bütün olarak inceler.",
+    "Tarih öncesi çağlardan bu yana gökyüzü dünyanın her yerindeki kültürlerden insanların ilgisini çekmiştir.",
+    "Bu kültürlerden bazıları, birbirinden bağımsız olarak, gökyüzündeki cisimlerin gözlemlenmesine kendini adamış olan kâtip veya rahiplere destek vermeye başlamışlardır.",
+    "Gezegenlerin hareketlerinin gözlemlenmesi ve gelecekteki hareketlerinin tahmini antik astronominin başlıca uğraşı olmuştur.",
+    "Batıda, astronominin antik Mezopotamya'da ortaya çıktığı düşünülmektedir.",
+    "Babil kayıtları üzerine yakın zamanda yapılan araştırmalar, bunların kusursuz olduğunu göstermektedir.",
+    "Yaklaşık 1750'lerden önce, astroloji ile astronominin birbirine çok yakın kabul edildiğinin anlaşılması önemlidir.",
+    "Kimi yer ve zamanlarda, bu ikisine aynı gözüyle bakılmıştır.",
+    "Diğer pek çok bilim alanında çalışan kimselerden farklı olarak astronomlar, üzerinde çalıştıkları cisimlerle temas kuramaz.",
+    "Bunun yerine, keşif yapmak için detaylı gözlemlere başvururlar.",
+    "Genel olarak astronomlar, gözlem yapmak için teleskop ya da diğer görüntüleme ekipmanları kullanmaktadırlar."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Astronom?oldid=38547178",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:17:29Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Astronom](https://tr.wikipedia.org/wiki/Astronom?oldid=38547178) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Astronom",
+    "oldid": 38547178,
+    "revision_timestamp": "2026-11-10T08:02:55Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Astronom?oldid=38547178",
+    "redirected_from": "Astronom",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Astronom",
+        "oldid": 38547178,
+        "permalink": "https://tr.wikipedia.org/wiki/Astronom?oldid=38547178"
+      }
+    ],
+    "record_id": "astronom"
+  }
+}

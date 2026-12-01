@@ -1,0 +1,55 @@
+{
+  "id": "evsizlik",
+  "type": "E5_Event",
+  "title": "Evsizlik",
+  "time_span": {
+    "begin": "1980",
+    "end": "2000"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "sosyoloji",
+  "core_sentence": "Evsizlik, düzenli bir barınma mekânına sahip olmama ya da olamama, yaşamını sokaklarda sürdüren durumudur.",
+  "detail_sentences": [
+    "Evsizlik, düzenli bir barınma mekânına sahip olmama ya da olamama, yaşamını sokaklarda sürdüren durumudur.",
+    "Sokaklar, terk edilmiş mekânlar, şehir içinde az kullanılan, ücra köşeler, alanlar genellikle evsizlerin barınma alanlarıdır.",
+    "Toplumsal ve ekonomik bir sorun teşkil eden evsizlik, bireyin ödeme gücünün yetersizliği, zihinsel ya da ruhsal sorunları (şizofreni vs.), toplumsal dışlanma, savaşlar, devletlerin parçalanması ve ülkenin ya da bireyin yaşadığı maddî sıkıntılar gibi çok farklı nedenlerden kaynaklanabilir.",
+    "Evsizlik olgusunu yaşayan bireye evsiz denilmektedir.",
+    "Günümüzde dünya çapında yüz milyondan fazla evsiz yaşamaktadır.",
+    "Özellikle 1980 sonrası küresel ölçekte yaşanan krizler ve 2000'li yıllarda meydana gelen ekonomik krizler ile ortaya çıkan işsizlik, büyük oranda evsiz nüfusun artışına kaynaklık etmiştir.",
+    "Plansız ve çarpık kentleşme, özellikle yoksul kesim üzerinde büyük bir evsizlik riski yaratmaktadır.",
+    "Göç ve kentleşmenin birlikte artışı ile farklı ekonomik koşullardan, farklı sosyo-kültürel yapılardan gelen insanların bir arada bulunması, uyum sorununu da beraberinde getirmektedir.",
+    "Evsizlik, kişinin psikolojik sorunlar yaşaması, ruh sağlığının bozulması, aile içi şiddet gibi nedenlerle doğrudan ilintilidir.",
+    "Doğal afetler gibi savaşların ve çatışmaların sürekliliği de evsizlik olgusunu tetikleyen etmenlerdendir.",
+    "Sivillerin barınma ihtiyacını ortadan kaldıran yerleşim yerlerine müdahaleler, pek çok insanın evsiz kalmasına neden olmaktadır.",
+    "Herhangi bir sosyal topluluğa mensup olamama ve bu bağın kaybedilmiş olması, içinde bulunulan evsizlik olgusundan kurtuluş için gerekli dayanışmaya ulaşılamamasını da beraberinde getirmektedir.",
+    "Kamu hizmetlerinden yoksunluk, yasalarla tanımlanmış sosyal ve ekonomik haklara erişimemeyi de bünyesinde taşımaktadır.",
+    "Çünkü evsiz kimseye mekansal açıdan erişimin zorluğu, sağlıklı bir kayıt ve veritabanı için imkân sağlamamaktadır.",
+    "Evsilerin, toplum tarafından tehlikeli, muhtemel bir tehdit olarak algılanması da, bu olumsuz dışlanmayı pekiştirmekte ve evsiz kişi için kalıcı hâle getirmektedir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Evsizlik?oldid=38645510",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:55:01Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Evsizlik](https://tr.wikipedia.org/wiki/Evsizlik?oldid=38645510) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Evsizlik",
+    "oldid": 38645510,
+    "revision_timestamp": "2026-11-21T07:21:10Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Evsizlik?oldid=38645510",
+    "redirected_from": "Evsizlik",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Evsizlik",
+        "oldid": 38645510,
+        "permalink": "https://tr.wikipedia.org/wiki/Evsizlik?oldid=38645510"
+      }
+    ],
+    "record_id": "evsizlik"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "record_id": "kentsel-roman",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "kokserek",
+      "title": "Kökserek",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "komedi-romani",
+      "title": "Komedi romanı",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kurgusal-olmayan-roman",
+      "title": "Kurgusal olmayan roman",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "son-soru",
+      "title": "Son Soru",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "tefrika",
+      "title": "Tefrika",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ukrayna-kitap-enstitusu",
+      "title": "Ukrayna Kitap Enstitüsü",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

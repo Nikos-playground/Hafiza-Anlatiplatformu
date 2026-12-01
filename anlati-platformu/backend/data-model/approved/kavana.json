@@ -1,0 +1,54 @@
+{
+  "id": "kavana",
+  "type": "E5_Event",
+  "title": "Kavana",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "din",
+  "core_sentence": "Kavana (İbranice: כַּוָּנָה), Kabalist açıklamaya göre; tek noktada yoğunlaşmak, konsantre olmak.",
+  "detail_sentences": [
+    "Kavana (İbranice: כַּוָּנָה), Kabalist açıklamaya göre; tek noktada yoğunlaşmak, konsantre olmak.",
+    "Kavana 'nın kelime anlamı \"niyet\" veya \"yönlenme\"dir.",
+    "Kavana, aynı zamanda Yahudilik'te Tanrı'ya dua ederken gönülden yoğunlaşma ve manevi yönlenme şeklinde olması gerekli ruh halini de açıklar.",
+    "Bu durum Tora'da: \" Efendin Tanrı'yı tüm kalbinle ve ruhunla ve tüm gücünle seveceksin\" (Tesniye, 6:5) şeklinde ima edilmiştir.",
+    "Rabilere göre, duada Kavana gereklidir (Yeruşalayim Talmudu, Berahot, 4:1).",
+    "Kavana, Şema'nın söylenişinde (Berahot, 16a) gereklidir.",
+    "Amida, ciddi bir ruh hali içinde söylenmelidir (Berahot, 5.1) Kafası karışık bir kişi dua etmemelidir: \"Dua ettiğiniz zaman, Kim'in önünde durduğunuzu biliniz!\" (Berahot, 28b) Keza Maimonides'te: \"Şema'yı ve Tefilla'yı söylediğinizde düşüncelerinizi her şeyden arındırmalısınız.",
+    "Buna alıştığınızda, herhangi bir berahayı söylediğinizde de aklınızı yalnız yaptığınız duaya veriniz\" (Yad, 3.51) demiştir.",
+    "Simeon'a göre: Şema ve Tefila'yı söylerken dikkat ediniz: dua ederken duanıza mekanik bir zorunluluk gözüyle bakmayınız\" (Avot, 2.18), Başka bir deyimle Kavana'sız bir dua bilgelere göre dua değildir.",
+    "Ayrıca Şofar'ı dinlerken veya bir Megilla'nın okunuşunu izlerken ele Kavana'nın gerektiği tartışılmıştır.",
+    "Kavana'nın Yahudi mistisizmindeki rolü, kişinin ruhunu yaşamın kaynağı olan Tanrısal kaynağa yaklaştırır.",
+    "Kabalist uygulamada duadaki belirli kelimeler ve harfler üzerinde yoğunlaşarak Kavana gizli anlamları çözmeye yarar.",
+    "Şema'yı söylerken ilk mısrada dindar bir Yahudi gözlerini yumarak konsantre olmaya çalışır.",
+    "Hasidim için Kavana duada bir gereksinmenin ötesinde duaya bir hazırlık olarak da kabul edilir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Kavana?oldid=36516005",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:19:16Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Kavana](https://tr.wikipedia.org/wiki/Kavana?oldid=36516005) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Kavana",
+    "oldid": 36516005,
+    "revision_timestamp": "2025-12-13T16:30:47Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Kavana?oldid=36516005",
+    "redirected_from": "Kavana",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Kavana",
+        "oldid": 36516005,
+        "permalink": "https://tr.wikipedia.org/wiki/Kavana?oldid=36516005"
+      }
+    ],
+    "record_id": "kavana"
+  }
+}

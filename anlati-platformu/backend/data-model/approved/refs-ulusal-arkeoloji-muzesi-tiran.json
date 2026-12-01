@@ -1,0 +1,50 @@
+{
+  "record_id": "ulusal-arkeoloji-muzesi-tiran",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "dirac-arkeoloji-muzesi",
+      "title": "Dıraç Arkeoloji Müzesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: bulunan"
+    },
+    {
+      "id": "ulusal-antropoloji-muzesi-ispanya",
+      "title": "Ulusal Antropoloji Müzesi (İspanya)",
+      "score": 0.99,
+      "reason": "Ortak kavram: bulunan"
+    },
+    {
+      "id": "makedonya-ulusal-arkeoloji-muzesi",
+      "title": "Makedonya Ulusal Arkeoloji Müzesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: orta"
+    },
+    {
+      "id": "kocaeli-arkeoloji-muzesi",
+      "title": "Kocaeli Arkeoloji Müzesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: bulunan"
+    },
+    {
+      "id": "chapultepec",
+      "title": "Chapultepec",
+      "score": 0.99,
+      "reason": "Ortak kavram: modern"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "antik-teknoloji",
+      "title": "Antik teknoloji",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "oyun-teorisi",
+      "title": "Oyun teorisi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

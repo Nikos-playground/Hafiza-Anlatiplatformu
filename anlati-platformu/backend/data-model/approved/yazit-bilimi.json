@@ -1,0 +1,55 @@
+{
+  "id": "yazit-bilimi",
+  "type": "E5_Event",
+  "title": "Yazıt bilimi",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "tarih",
+  "core_sentence": "Epigrafi; yazıtları, kitabeleri ve tarihi yapıtlardaki yazıları inceleyen bilim dalıdır.",
+  "detail_sentences": [
+    "Epigrafi; yazıtları, kitabeleri ve tarihi yapıtlardaki yazıları inceleyen bilim dalıdır.",
+    "Yazıt bilimi, tarihe yardımcı bilim dalıdır.",
+    "Bu bilimle uğraşan kişilere yazıt bilimci veya epigrafist denir.",
+    "Üzerine yazmak, kaydetmek anlamına gelen 'Epigraphein' fiiliyle yazıt anlamına gelen 'Epigraphe' sözcüklerinden gelir.",
+    "Türkçeye yazıt bilimi olarak çevrilmiş olan epigrafi taş, metal, tahta, mermer, seramik gibi kalıcı ve sert maddeler üzerine eski Yunan ve Latin dillerinden birisi ya da ikisiyle yazılan yazılarla -sikke hariç- uğraşan bir bilim dalının adıdır.",
+    "Epigrafi, anıtlar üzerindeki kitabeleri ve yazıları inceleyen bilim dalıdır.",
+    "Filoloji ve paleografi bilimleri ile iş birliği içerisinde çalışır.",
+    "Anıtlar üzerindeki kitabeler ait olduğu dönem hakkında önemli bilgiler verir.",
+    "Yazıtların birçoğu kırık, eksik ya da zedelenmiş olarak ele geçer.",
+    "Bu yazıtlar üzerine çalışan kişi, söz konusu eksiklikleri tamamlar ve metinleri orijinal durumuna yaklaştırmaya çalışır.",
+    "Yazıt üzerinde isabetli tamamlamalar yapılabilmesi, ilk önce yazıttaki eksikliklerin boyutuna ve bu işi yapan kişinin deneyimine bağlıdır.",
+    "Restore edilecek yazıt hakkında düşünülmesi gereken ilk nokta yazının ait olduğu türdür.",
+    "Örneğin elimizdeki parça bir mazoz yazıtıysa, o şehir ya da o yörede kullanılan genel formüller incelenmelidir.",
+    "İkinci nokta da satır uzunluklarının isabetli tahmin edilmesi ve tamamlanması gereken boşluktaki muhtemel harf sayısının hesaplanmasıdır.",
+    "Şüphesiz yapılan her tamamlamada göz önüne alınan tüm örnekler sıralanarak, yapılan tamamlamanın inandırıcı olmasına çalışılmalıdır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Yaz%C4%B1t_bilimi?oldid=36907647",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:34:52Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Yazıt bilimi](https://tr.wikipedia.org/wiki/Yaz%C4%B1t_bilimi?oldid=36907647) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Yazıt bilimi",
+    "oldid": 36907647,
+    "revision_timestamp": "2026-03-15T04:39:34Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Yaz%C4%B1t_bilimi?oldid=36907647",
+    "redirected_from": "Yazıt bilimi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Yazıt bilimi",
+        "oldid": 36907647,
+        "permalink": "https://tr.wikipedia.org/wiki/Yaz%C4%B1t_bilimi?oldid=36907647"
+      }
+    ],
+    "record_id": "yazit-bilimi"
+  }
+}

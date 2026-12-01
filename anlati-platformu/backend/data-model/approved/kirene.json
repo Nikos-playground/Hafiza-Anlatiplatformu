@@ -1,0 +1,50 @@
+{
+  "id": "kirene",
+  "type": "E5_Event",
+  "title": "Kirene",
+  "time_span": {
+    "begin": "2000",
+    "end": "2000"
+  },
+  "actors": [],
+  "place": "Dünya",
+  "discipline": "felsefe",
+  "core_sentence": "Kirene ( ; ), Kuzey Afrika'da, günümüz Libya'sının kuzeydoğusunda yer alan Shahhat yakınlarında kurulmuş antik bir Yunan kolonisi ve sonrasında Roma kenti idi.",
+  "detail_sentences": [
+    "Kirene ( ; ), Kuzey Afrika'da, günümüz Libya'sının kuzeydoğusunda yer alan Shahhat yakınlarında kurulmuş antik bir Yunan kolonisi ve sonrasında Roma kenti idi.",
+    "Aristippos (MÖ 435 - MÖ 356 civarı), filozof ve Kirene Okulu'nun kurucusu",
+    "Bölgedeki beş önemli kentten oluşan Pentapolis'in bir parçasıydı ve bu beşli şehir grubu, hem Antik Çağ'da hem de erken modern dönemde bölgeye adını veren Sirenayka'nın merkezini oluşturuyordu.",
+    "Kallimahos (MÖ 310/305 - 240), şair, eleştirmen ve İskenderiye Kütüphanesi bilgini",
+    "Eratosthenes (MÖ 276 - 194), matematikçi, coğrafyacı, astronom; İskenderiye Kütüphanesi kütüphanecisi.",
+    "Kireneli Kratisthenes, araba yarışında Olimpiyat şampiyonu.",
+    "Pisagor tarafından yapılmış bir heykeli Olympia'da bulunuyordu.",
+    "Dünya'nın çevresini ilk hesaplayan kişi",
+    "Kireneli İdaeus, eski bir Olimpiyat koşusunda koşu şampiyonu.",
+    "Simon, İsa'nın haçını taşımaya yardım eden adam",
+    "Sinesios (MS 373 - MS 414), yazar ve Ptolemais piskoposu"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Kirene?oldid=38150373",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Kirene](https://tr.wikipedia.org/wiki/Kirene?oldid=38150373) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Kirene",
+    "oldid": 38150373,
+    "revision_timestamp": "2026-10-04T18:55:46Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Kirene?oldid=38150373",
+    "redirected_from": "Kirene",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Kirene",
+        "oldid": 38150373,
+        "permalink": "https://tr.wikipedia.org/wiki/Kirene?oldid=38150373"
+      }
+    ]
+  }
+}

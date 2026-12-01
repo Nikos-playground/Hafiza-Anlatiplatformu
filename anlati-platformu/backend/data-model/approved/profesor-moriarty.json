@@ -1,0 +1,63 @@
+{
+  "id": "profesor-moriarty",
+  "type": "E5_Event",
+  "title": "Profesör Moriarty",
+  "time_span": {
+    "begin": "1893",
+    "end": "2011"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "edebiyat",
+  "core_sentence": "Profesör James Moriarty, ilk olarak Arthur Conan Doyle tarafından yazılan ve 1893 yılı sonlarında basılan The Memoirs of Sherlock Holmes seçkisi içinde basılan bir Sherlock Holmes öyküsü olan The Final Problem macerasında ortaya çıkan kurgusal bir karakterdir.",
+  "detail_sentences": [
+    "Profesör James Moriarty, ilk olarak Arthur Conan Doyle tarafından yazılan ve 1893 yılı sonlarında basılan The Memoirs of Sherlock Holmes seçkisi içinde basılan bir Sherlock Holmes öyküsü olan The Final Problem macerasında ortaya çıkan kurgusal bir karakterdir.",
+    "Moriarty'nın adı, dördüncü ve son Sherlock Holmes romanı olan The Valley of Fear macerasında da geçmesine rağmen, kendisi gözükmez.",
+    "Bu iki örneğin dışında beş ayrı macerada Holmes ondan bahseder; The Adventure of the Empty House, The Adventure of the Norwood Builder, The Adventure of the Missing Three-Quarter, The Adventure of the Illustrious Client ve His Last Bow: The War Service of Sherlock Holmes.",
+    "Moriarty karakteri, yazar Doyle tarafından Sherlock Holmes'ü öldürmek için ortaya çıkartılmıştır.",
+    "Moriarty'nin adı The Final Problem macerasında verilmezken, adının James olduğu The Adventure of the Empty House macerasında ortaya çıkar.",
+    "Kendisi suç işlemez ancak olağanüstü zeki olduğu için yetilerini, suç çevrelerinin lehine olacak şekilde kullanır.",
+    "Stratejilerini belirler, yasaların yaptırımlarından korunmalarını sağlar, bunun karşılığında belirli bir ücret veya kârdan pay alır.",
+    "Holmes onu bir ağ sisteminin merkezindeki örümceğe benzeterek, \"Suçun Napolyonu\" olarak nitelendirir.",
+    "Moriarty, Sherlock Holmes öykülerinde sadece iki kez ortaya çıkıyor olmasına rağmen daha sonraki çeşitli adaptasyonlarda öykülerdekinden daha çok öne çıkartılmış ve Holmes'ün baş düşmanı halinde işlenmiştir.",
+    "Moriarty son derece acımasızdır ve Sherlock Holmes'a \"eğer beni yıkıma uğratacak kadar zekiyseniz, emin olun ki size de aynı şeyi yapacağım\" diyerek yemin etmiştir.",
+    "Moriarty, Sherlock Holmes tarafından, herhangi bir kötülüğü mükemmele götürmekte tamamen usta olan son derece güçlü bir suç dehası olarak bahsedilmiştir.",
+    "Moriarty'yi bu kadar tehlikeli yapan şey, son derece kurnaz zekasıdır.",
+    "Moriarty, Holmes'un zekasına saygı duyar ve \"Sizin [Holmes] bu davayla ne şekilde uğraştığınızı görmek benim için entelektüel bir muamele oldu\" demiştir.",
+    "Yine de, ajanları aracılığıyla Holmes'un hayatına sayısız girişimde bulunur.",
+    "Ateşli bir mizaç gösterir, planları aksayınca öfkelenir ve \"özgürlüğümü kaybetme tehlikesiyle karşı karşıya kaldım\" diyerek, kılık değiştirmiş bir şekilde Holmes'un peşine düşüp, tren istasyonundaki yolcuları öfkeyle bir kenara iter.",
+    "Moriarty ayrıca, Holmes'u tek başına İsviçre'ye kadar takip etmiş, Sherlock Holmes ise Watson'ı gittiği her yere götürmüştür.",
+    "Doyle'un Moriarty'yi yaratmasındaki asıl nedeni, Sherlock Holmes'u öldürme niyetiydi.",
+    "Ancak nihayetinde kamuoyu baskısı ve mali sorunlar Doyle'u Holmes'u geri getirmeye itti.",
+    "ITV Granada şirketi tarafından çekilen Sherlock Holmes dizisi kapsamında televizyona başarıyla adapte edilmiştir.",
+    "Başrolde Jeremy Brett'in yer aldığı maceralarda Profesör Moriarty karakterini Eric Porter canlandırmıştır.",
+    "The Final Problem macerasının adaptasyonu ldığı macera 1985 yılında yayınlanmıştır.",
+    "2011 yapımı Sherlock Holmes: Gölge Oyunları adlı sinema filminde Moriarty, Jared Harris tarafından canlandırılmıştır.",
+    "2010 yılında başlayan Sherlock adlı televizyon dizisinde Andrew Scott (oyuncu) tarafından canlandırılmıştır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Profes%C3%B6r_Moriarty?oldid=37966314",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:03:26Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Profesör Moriarty](https://tr.wikipedia.org/wiki/Profes%C3%B6r_Moriarty?oldid=37966314) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Profesör Moriarty",
+    "oldid": 37966314,
+    "revision_timestamp": "2026-09-15T14:13:51Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Profes%C3%B6r_Moriarty?oldid=37966314",
+    "redirected_from": "Profesör Moriarty",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Profesör Moriarty",
+        "oldid": 37966314,
+        "permalink": "https://tr.wikipedia.org/wiki/Profes%C3%B6r_Moriarty?oldid=37966314"
+      }
+    ],
+    "record_id": "profesor-moriarty"
+  }
+}

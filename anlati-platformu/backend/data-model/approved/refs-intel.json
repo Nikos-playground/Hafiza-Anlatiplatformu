@@ -1,0 +1,50 @@
+{
+  "record_id": "intel",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "teknoloji-transferi",
+      "title": "Teknoloji transferi",
+      "score": 0.99,
+      "reason": "Ortak kavram: itibarıyla"
+    },
+    {
+      "id": "mikroislemci",
+      "title": "Mikroişlemci",
+      "score": 0.99,
+      "reason": "Ortak kavram: mikroişlemci"
+    },
+    {
+      "id": "bilim-mikroislemci-1971",
+      "title": "Mikroişlemci: Intel 4004",
+      "score": 0.94,
+      "reason": "Ortak kavram: mikroişlemci"
+    },
+    {
+      "id": "stuttgart-bilimsel-illustratorler-veritabani-1450-1950",
+      "title": "Stuttgart Bilimsel İllüstratörler Veritabanı 1450-1950",
+      "score": 0.93,
+      "reason": "Ortak kavram: yaklaşık"
+    },
+    {
+      "id": "yedinci-hacli-seferi",
+      "title": "Yedinci Haçlı Seferi",
+      "score": 0.93,
+      "reason": "Ortak kavram: gelirlerinin"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "insan-genom-projesi",
+      "title": "İnsan Genom Projesi",
+      "score": 0.93,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "tubitak-bilim-odulu",
+      "title": "TÜBİTAK Bilim Ödülü",
+      "score": 0.9,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

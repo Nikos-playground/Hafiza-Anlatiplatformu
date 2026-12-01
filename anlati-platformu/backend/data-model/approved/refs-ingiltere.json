@@ -1,0 +1,50 @@
+{
+  "record_id": "ingiltere",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "armada-1588",
+      "title": "İspanyol Armadası'nın yenilgisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: komutasındaki"
+    },
+    {
+      "id": "yedinci-hacli-seferi",
+      "title": "Yedinci Haçlı Seferi",
+      "score": 0.99,
+      "reason": "Ortak kavram: geri"
+    },
+    {
+      "id": "mogollar-in-harezmsahlar-i-istilasi",
+      "title": "Moğollar'ın Harezmşahlar'ı istilası",
+      "score": 0.99,
+      "reason": "Ortak kavram: etti"
+    },
+    {
+      "id": "eyyubiler",
+      "title": "Eyyûbîler",
+      "score": 0.99,
+      "reason": "Ortak kavram: geri"
+    },
+    {
+      "id": "arap-bizans-savaslari",
+      "title": "Arap-Bizans savaşları",
+      "score": 0.99,
+      "reason": "Ortak kavram: krallığı"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "ikinci-veba-salgini",
+      "title": "İkinci veba salgını",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "alfred-radcliffe-brown",
+      "title": "Alfred Radcliffe-Brown",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

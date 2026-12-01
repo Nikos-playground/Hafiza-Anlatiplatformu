@@ -1,0 +1,25 @@
+{
+  "record_id": "tokadizade-sekib-bey",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "ahmet-bican-ercilasun",
+      "title": "Ahmet Bican Ercilasun",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "huseyin-yurttas",
+      "title": "Hüseyin Yurttaş",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "veysel-colak",
+      "title": "Veysel Çolak",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

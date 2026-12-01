@@ -1,0 +1,50 @@
+{
+  "record_id": "ispanya",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "turkiye-de-tek-partili-donem",
+      "title": "Türkiye'de tek partili dönem",
+      "score": 0.99,
+      "reason": "Ortak kavram: yıl"
+    },
+    {
+      "id": "armada-1588",
+      "title": "İspanyol Armadası'nın yenilgisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: spanya"
+    },
+    {
+      "id": "1515-1577-osmanli-ispanya-savasi",
+      "title": "1515-1577 Osmanlı-İspanya Savaşı",
+      "score": 0.99,
+      "reason": "Ortak kavram: spanya"
+    },
+    {
+      "id": "seksen-yil-savasi",
+      "title": "Seksen Yıl Savaşı",
+      "score": 0.99,
+      "reason": "Ortak kavram: yıl"
+    },
+    {
+      "id": "ingiltere",
+      "title": "İngiltere",
+      "score": 0.99,
+      "reason": "Ortak kavram: yıl"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "fifa-dunya-kupasi",
+      "title": "FIFA Dünya Kupası",
+      "score": 0.97,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "buhara",
+      "title": "Buhara",
+      "score": 0.97,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

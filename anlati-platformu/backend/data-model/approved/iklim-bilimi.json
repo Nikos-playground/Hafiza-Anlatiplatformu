@@ -1,0 +1,62 @@
+{
+  "id": "iklim-bilimi",
+  "type": "E5_Event",
+  "title": "İklim bilimi",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "bilim",
+  "core_sentence": "İklim bilimi ya da klimatoloji, atmosfer içerisinde meydana gelen hava olayları ile yeryüzünde görülen iklim tiplerini inceleyen bilim dalı.",
+  "detail_sentences": [
+    "İklim bilimi ya da klimatoloji, atmosfer içerisinde meydana gelen hava olayları ile yeryüzünde görülen iklim tiplerini inceleyen bilim dalı.",
+    "Klimatoloji ile ilgilenen bilim insanlarına klimatolog denir.",
+    "İklim biliminin konusu olan iklim, geniş bir sahada uzun yıllar boyunca görülen atmosfer olaylarının ortalama hâlidir.",
+    "İklim coğrafi yeryüzünün şekillenmesi ve tüm yaşamı çok yakından kontrol etmektedir.",
+    "İklim bilimi, hava olaylarını yakından tanımak için fiziğin bir alt dalı olan meteorolojinin verilerinden geniş ölçüde yararlanır.",
+    "Meteorolojinin yaptığı gözlemleri alır ve insan, canlı yaşamı açısından inceleyerek açıklamaya çalışır.İklim araştırmalarında uydu ve yer ölçümlerinin yanı sıra geçmiş iklimleri incelemek için buz karotları ve ağaç halkaları gibi dolaylı kayıtlardan da yararlanılır.",
+    "İklim araştırmalarında, atmosfer, okyanus ve kara yüzeyindeki etkileşimleri matematiksel olarak temsil eden iklim modellerinden de yararlanılır.",
+    "Yeryüzünde görülen başlıca iklim tiplerini, oluşum nedenlerini, özelliklerini ve insan yaşamı üzerine etkilerini, iklim elemanlarını (sıcaklık, basınç ve rüzgârlar, nemlilik ve yağış) konularını inceleyen fiziki coğrafya alt dalıdır.",
+    "İklim normalleri, karşılaştırma amacıyla genellikle 30 yıllık dönemler üzerinden hesaplanır.",
+    "Atmosfer (Havaküre): Yer çekiminin etkisiyle yer küreyi çepeçevre saran ve çeşitli gazlardan oluşan doğal bir ortamdır.",
+    "İklim olayları bu katmanda gerçekleşir.",
+    "Bu katmanda meydana gelen olaylar Klimatoloji tarafından incelenir.",
+    "Bu bilim dalıyla ilgilenen her kimseye Klimatolog denir.",
+    "Litosfer (Taşküre): Dünya'nın kabuklaşmış ve tamamen soğumasıyla katılaşmış dış yüzeydir.",
+    "Dağ, plato, ova ve vadi gibi yer şekilleri kayaç ve toprakları oluşturan unsurlardır.",
+    "Litosferde meydana gelen olaylar Jeomorfoloji' 'tarafından incelenir.",
+    "Bu bilim dalıyla ilgilenen her kimseye Jeomorfolog denir.",
+    "Hidrosfer (Suküre): Okyanus, deniz, göl, akarsu, kaynak suları, buzullar ve yer altı sularının hepsine verilen isimdir.",
+    "Yer üstündeki su kaynakları Hidrografya tarafından incelenir.",
+    "Biyosfer (Canlı Küre): Taş küre, hava küre ve su küre içinde yaşayan canlılardan oluşur.",
+    "İnsanlar, hayvanlar, bitkiler ve çeşitli mikroorganizmalar biyosferi oluşturan başlıca unsurlardır.",
+    "Biyosferdeki canlılar Biyocoğrafya tarafından incelenir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/%C4%B0klim_bilimi?oldid=38679304",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:14:31Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - İklim bilimi](https://tr.wikipedia.org/wiki/%C4%B0klim_bilimi?oldid=38679304) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "İklim bilimi",
+    "oldid": 38679304,
+    "revision_timestamp": "2026-11-23T23:31:04Z",
+    "permalink": "https://tr.wikipedia.org/wiki/%C4%B0klim_bilimi?oldid=38679304",
+    "redirected_from": "İklim bilimi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "İklim bilimi",
+        "oldid": 38679304,
+        "permalink": "https://tr.wikipedia.org/wiki/%C4%B0klim_bilimi?oldid=38679304"
+      }
+    ],
+    "record_id": "iklim-bilimi"
+  }
+}

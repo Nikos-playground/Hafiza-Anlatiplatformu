@@ -1,0 +1,68 @@
+{
+  "id": "roportaj",
+  "type": "E5_Event",
+  "title": "Röportaj",
+  "time_span": {
+    "begin": "1980",
+    "end": "2000"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "tarih",
+  "core_sentence": "Röportaj, bir gazete yazarının ünlü, tanınmış kişiler, yerler ve olaylarla ilgili inceleme ve araştırmalarına kendi görüşlerini de ekleyerek oluşturduğu yazı türüdür.",
+  "detail_sentences": [
+    "Röportaj, bir gazete yazarının ünlü, tanınmış kişiler, yerler ve olaylarla ilgili inceleme ve araştırmalarına kendi görüşlerini de ekleyerek oluşturduğu yazı türüdür.",
+    "Röportaj kelimesinin kökeni, Latincede 'toplamak', 'getirmek' anlamlarında kullanılan reportare fiiline dayanır.",
+    "Türkçeye, Fransızca \"reportage\" isminden geçmiştir.",
+    "Röportaj, bir gazete yazısı olmasına karşın, gezi türüyle iç içe olması, bazen sanatsal kaygılarla kaleme alınması, sıradan bir aktarma değil de özel bir yorum değerlendirme değeri taşıması gibi özellikleriyle, edebiyat türü olarak da kabul edilmektedir.",
+    "Röportaj, başlangıçta \"sorular\" ve \"yanıtlar\"dan oluşan \"mülakat\"tan farklı değilken gazeteciliğin gelişmesi ve ünlü edebiyatçıların röportaj türünde de yapıtlar ortaya koymaya başlamasıyla, daha çok araştırma, inceleme, soruşturmaya dayanan ve bazı gerçeklerin ortaya çıkmasına yardımcı olan bir dal haline gelmiştir.",
+    "Röportajlar, yurt içi ya da yurt dışı siyasal, toplumsal, ekonomik, kültürel, vb. birçok konuda olabilir.",
+    "İyi bir röportaj yazarının ele aldığı konuyu enine boyuna araştırması, incelemesi, ilgililerle görüşmesi, konuyla ilgili yerleri gezip görmesi, gerekli belgeleri toplaması gerekir.",
+    "Yani röportaj, yalnızca gözlemlerin, izlenimlerin ya da konuşmaların aktarılması değil, bunların ötesinde bir yorum ve değerlendirme yazısıdır.",
+    "Röportaj, gazete ve gazetecilikle birlikte gelişen bir türdür.",
+    "Dünyadaki aşağı yukarı bütün gazete ve dergilerde görülen röportajlar, konuyla ilgili olarak çekilen fotoğraflarla bütünlenmekte, fotoğraf röportaja belgesellik, gerçekçilik ve görsellik sağlamaktadır.",
+    "Röportaj hangi konuyla ilgiliyse önceden yapılmış örnek röportajlardan yardım alınmalıdır ve çok fazla özel olmadan tüm sorular - konuyla ilgili- merak edilenler sorulmalıdır.",
+    "Dünyada pek çok ünlü edebiyatçı, aynı zamanda röportaj yazarlığı da yapmıştır.",
+    "Bunlar arasında Jack London, Ernest Hemingway, İlya Ehrenburg, Mihail Şolohov, Jean-Paul Sartre vb. anılabilir.",
+    "Curzio Malaparte ile Raymond Cartier de, gazetecilikten yetişme röportaj yazarlarındandır.",
+    "Foto röportaj, yazıya ve başka bir elemana gerek duymadan, bir olayı anlatabilmektir.",
+    "1980'lerin başında yükselişe geçen, 80'lerin sonundan 2000'lerin ortalarına kadar duraklama dönemini yaşayan, dijital ortamda çokça ilgi gören foto röportaj aynı zaman belgesel niteliği taşır ve oldukça önemlidir.",
+    "Bu işle ilgilenen fotoğrafçı sayısı gün geçtikçe artmaktadır.",
+    "Foto röportaj aynı zamanda uzun soluklu bir çalışmayı beraberinde getirir.",
+    "Bir olayın (bir yerin, kişinin vb.) foto röportajını yapmaya gitmeden önce bir dizi ön hazırlık yapılması gerekir ve her şey en ince ayrıntısına kadar düşünülmelidir.",
+    "Foto röportaj betimleyicidir, fotoğrafları inceleyen insanlar fotoğrafçının ne dediğini anlamalıdır, bu yüzden konuyu düzgün seçmek ve konu hakkında bilgi toplamak ciddi önem taşımaktadır.",
+    "Foto röportaj, senaryolu olmadığı için, konunun tekrar edilebilir olması önem taşımaktadır.",
+    "Bir yazarın düşünmeye zamanı, bir fotoğrafçıya oranla daha fazladır.",
+    "Yazar aldığı notlarla, daha sonra yapacağı işi tekrarlayabilir.",
+    "Bir fotoğrafçı için bu olanak yoktur.",
+    "Bresson bu konu hakkında şöyle söylemiştir: \"Röportaj, bir sorunu, bir olayı ya da izlenimleri saptamak için aklın, gözün ve yüreğin de katılmış olduğu bir süreçtir.\" Diğer bir konu da flaş kullanma sorunudur.",
+    "Tanınan birçok foto röportajcı flaş kullanmamaktadır.",
+    "Flaş kullanılmanın kaçınılmaz olduğu durumlar olsa da kullanmamak, çekimi yapılan olayı kendi ışığı ile çekmek önemlidir.",
+    "Fotoğrafçılar genel olarak flaş kullanımına kaşıdırlar çünkü fotoğrafın gerçekliğini yok ettiğini düşünürler."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/R%C3%B6portaj?oldid=34767696",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:58:29Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Röportaj](https://tr.wikipedia.org/wiki/R%C3%B6portaj?oldid=34767696) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Röportaj",
+    "oldid": 34767696,
+    "revision_timestamp": "2025-02-09T11:13:34Z",
+    "permalink": "https://tr.wikipedia.org/wiki/R%C3%B6portaj?oldid=34767696",
+    "redirected_from": "Röportaj",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Röportaj",
+        "oldid": 34767696,
+        "permalink": "https://tr.wikipedia.org/wiki/R%C3%B6portaj?oldid=34767696"
+      }
+    ],
+    "record_id": "roportaj"
+  }
+}

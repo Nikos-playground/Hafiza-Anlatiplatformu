@@ -1,0 +1,50 @@
+{
+  "record_id": "issos",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "arap-bizans-savaslari",
+      "title": "Arap-Bizans savaşları",
+      "score": 0.99,
+      "reason": "Ortak kavram: muharebesi"
+    },
+    {
+      "id": "issos-muharebesi",
+      "title": "İssos Muharebesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: muharebesi"
+    },
+    {
+      "id": "kirene",
+      "title": "Kirene",
+      "score": 0.99,
+      "reason": "Ortak kavram: çağ"
+    },
+    {
+      "id": "istanbul-1453",
+      "title": "İstanbul'un Fethi",
+      "score": 0.99,
+      "reason": "Ortak kavram: çağ"
+    },
+    {
+      "id": "istanbul-fetih-1453",
+      "title": "İstanbul'un Fethi (1453)",
+      "score": 0.99,
+      "reason": "Ortak kavram: çağ"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "anadolu-selcuklu-devleti",
+      "title": "Anadolu Selçuklu Devleti",
+      "score": 0.96,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "hatay-arkeoloji-muzesi",
+      "title": "Hatay Arkeoloji Müzesi",
+      "score": 0.93,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

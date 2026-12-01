@@ -1,0 +1,43 @@
+{
+  "record_id": "mayalar",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "alexander-bain-filozof",
+      "title": "Alexander Bain (filozof)",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "argumentum-ad-misericordiam",
+      "title": "Argumentum ad misericordiam",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "cantor-teoremi",
+      "title": "Cantor teoremi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "giyinik-maya",
+      "title": "Giyinik Maya",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "icerik-analizi",
+      "title": "İçerik analizi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kuralli-bicim",
+      "title": "Kurallı biçim",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

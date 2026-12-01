@@ -1,0 +1,58 @@
+{
+  "id": "malezya-da-din",
+  "type": "E5_Event",
+  "title": "Malezya'da din",
+  "time_span": {
+    "begin": "2020",
+    "end": "2020"
+  },
+  "actors": [],
+  "place": "Çin",
+  "discipline": "din",
+  "core_sentence": "Malezya, resmi dini İslâm olan çok kültürlü ve çok dinli bir ülkedir.",
+  "detail_sentences": [
+    "Malezya, resmi dini İslâm olan çok kültürlü ve çok dinli bir ülkedir.",
+    "2020 Nüfus ve Konaklama Sayımı'na göre nüfusun %63,5'ü İslâm'a, %18,7'i Budizm'e, %9,1'si Hristiyanlığa, %6,1'i Hinduizm'e ve %1'i Çin geleneksel dinine mensuptur.",
+    "Geri kalanlar da diğer dinleri oluşturmaktadır: Animizm, halk inançları, Sihizm, Bahailik...",
+    "Kendini ateist olarak tanımlayanların sayısı ise azdır; insan hakları örgütleri, devletin ateistlere karşı uyguladığı ayrımcılığı eleştirmektedir.",
+    "Malezya'da İslam, Ehlisünnet'in Şafii fıkıh mezhebiyle temsil edilir.",
+    "Malezya; ilk kez Arabistan, Çin ve Hindistan'dan gelen tüccarlar sayesinde İslâm'la tanıştı.",
+    "15. yüzyılda Müslümanlar, Malezya halkının çoğunu oluşturdu.",
+    "Yüce Hukuk olarak Federal Anayasa, İslâm'ı \"federasyonun dini\" olarak tanımlar.",
+    "Kral, ülkede İslâm'ın koruyucusudur ve kraliyet ailesi üyeleri İslâm'ı bırakıp başka bir dine geçtikleri durumda bazı imtiyazlarını kaybedebilirler.",
+    "Malezya Çinlileri çeşitli dinlere mensuptur: Mahayana Budizmi ve Çin geleneksel dinleri (Taoizm dahil).",
+    "Malezya Hintleri'nin çoğu ise Hinduizm'e mensuptur.",
+    "Hristiyanlık, bilhassa Doğu Malezya'daki bazı topluluklar arasındaki en yaygın din hâline gelmiştir ve herhangi spesifik bir etnik grupla bağdaşlaştırılmamaktadır.",
+    "Bahailik ve Sihizm dinlerine üye olan fertler de Malezya'da bulunmaktadır.",
+    "Farklı dinî grupların arasındaki ilişkiler genellikle hoşgörülüdür.",
+    "Doğuş Bayramı (Noel), Çin Yeni Yılı ve Divali; Mevlid Kandili gibi İslam bayramlarıyla beraber millî bayram olarak ilan edilmiştir.",
+    "Dinler arası uyumun Malezya siyasetçileri tarafından önemli bir öncelik olarak algılanmasıyla farklı gruplar arasındaki karşılıklı anlayışı arttırmayı amaçlayan çeşitli gruplar kurulmuştur.",
+    "Ancak anayasanın 11. maddesinde din hürriyeti ilanına rağmen Müslümanların başka dinlere geçmesi kanunen yasaktır.",
+    "Bazı din hürriyeti kısıtlamaları mevcuttur ve başka dinlere geçmeye çalışan Müslümanlar rehabilitasyon kamplarına götürülmüştür."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Malezya%27da_din?oldid=36416881",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:14:09Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Malezya'da din](https://tr.wikipedia.org/wiki/Malezya%27da_din?oldid=36416881) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Malezya'da din",
+    "oldid": 36416881,
+    "revision_timestamp": "2025-11-19T19:14:25Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Malezya%27da_din?oldid=36416881",
+    "redirected_from": "Malezya'da din",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Malezya'da din",
+        "oldid": 36416881,
+        "permalink": "https://tr.wikipedia.org/wiki/Malezya%27da_din?oldid=36416881"
+      }
+    ],
+    "record_id": "malezya-da-din"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "bilim-agaci",
+  "type": "E5_Event",
+  "title": "Bilim Ağacı",
+  "time_span": {
+    "begin": "2000",
+    "end": "2000"
+  },
+  "actors": [],
+  "place": "Dünya",
+  "discipline": "bilim",
+  "core_sentence": "ODTÜ Bilim Ağacı, Orta Doğu Teknik Üniversitesi'nin Ankara'daki ana yerleşkesinin Eskişehir Yolu kapısında (A1 Girişi) bulunan üniversitenin simgesi olmuş anıt.",
+  "detail_sentences": [
+    "ODTÜ Bilim Ağacı, Orta Doğu Teknik Üniversitesi'nin Ankara'daki ana yerleşkesinin Eskişehir Yolu kapısında (A1 Girişi) bulunan üniversitenin simgesi olmuş anıt.",
+    "Rektör Kemal Kurdaş, heykel yerine koyulurken ODTÜ'nün bütünüyle bir bilim ağacı olduğunu belirterek Türkiye'de modern anlamda bilimin, teknolojinin ve yeni bir zihniyetin başladığını anlattığı için esere \"Bilim Ağacı\" adının verilmesini önermiştir ve anıt o günden bu yana \"Bilim Ağacı\" olarak anılmaktadır.",
+    "Rektör Kemal Kurdaş'ın önerisi ile \"Bilim Ağacı\" adını almıştır.",
+    "ODTÜ KKK Bilim Ağacı.jpg| ODTÜ Kuzey Kıbrıs kampüsündeki replikası",
+    "1965 yılında yerleşkeye konulmak üzere açılan Atatürk Anıtı Yarışması'nda Tamer Başoğlu ve Ersen Gürsel'in projesi ikinci gelmiştir.",
+    "Yarışmada birinci gelen Şadi Çalık’ın eseri, Fizik Bölümü önündeki “Fizik Çimleri” şeklinde anılan yerde uygulanır ve ODTÜ Atatürk Anıtı adını alırken, ikinci gelen proje ise rektör Kemal Kurdaş'ın isteği üzerine ODTÜ ana kapısının yanında sergilenmek üzere yeniden projelendirilmiştir.",
+    "Anıt, ilk önce kampüs girişinin sağındaki tepenin doruğuna yerleştirilmiş; ancak çevresindeki ağaçların büyüyüp anıtı, uzaktan görünemez kılmaları üzerine giriş kapısının yanında bulunan mevcut yerine aktarılmıştır.",
+    "Atatürk devrimlerini anlatan soyut bir heykeldir.",
+    "Heykeltıraş Tamer Başoğlu ve mimar Ersen Gürsel'in eseridir.",
+    "ODTÜ Kuzey Kıbrıs Kampüsü'nde bir replikası bulunur."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Bilim_A%C4%9Fac%C4%B1?oldid=37323134",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Bilim Ağacı](https://tr.wikipedia.org/wiki/Bilim_A%C4%9Fac%C4%B1?oldid=37323134) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Bilim Ağacı",
+    "oldid": 37323134,
+    "revision_timestamp": "2026-06-15T08:21:35Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Bilim_A%C4%9Fac%C4%B1?oldid=37323134",
+    "redirected_from": "Bilim Ağacı",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Bilim Ağacı",
+        "oldid": 37323134,
+        "permalink": "https://tr.wikipedia.org/wiki/Bilim_A%C4%9Fac%C4%B1?oldid=37323134"
+      }
+    ]
+  }
+}

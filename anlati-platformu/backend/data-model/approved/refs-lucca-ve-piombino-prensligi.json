@@ -1,0 +1,25 @@
+{
+  "record_id": "lucca-ve-piombino-prensligi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "1800-ler",
+      "title": "1800'ler",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "aden-protektorasi",
+      "title": "Aden Protektorası",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "devrim",
+      "title": "Devrim",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

@@ -1,0 +1,50 @@
+{
+  "record_id": "james-watt",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "sadi-carnot",
+      "title": "Sadi Carnot",
+      "score": 0.99,
+      "reason": "Ortak kavram: oğlu"
+    },
+    {
+      "id": "meiji-imparator",
+      "title": "Meiji (imparator)",
+      "score": 0.99,
+      "reason": "Ortak kavram: dünyaya"
+    },
+    {
+      "id": "sanayi-1760",
+      "title": "Sanayi Devrimi: makine çağı",
+      "score": 0.99,
+      "reason": "Ortak kavram: devrimi"
+    },
+    {
+      "id": "bilim-ucak-1903",
+      "title": "Uçak: Wright Kardeşler",
+      "score": 0.91,
+      "reason": "Ortak kavram: ocak"
+    },
+    {
+      "id": "bilim-radyo-1895",
+      "title": "Radyo: Marconi",
+      "score": 0.9,
+      "reason": "Ortak kavram: gelen"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "imhotep",
+      "title": "İmhotep",
+      "score": 0.81,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kaliforniya-universitesi-los-angeles",
+      "title": "Kaliforniya Üniversitesi (Los Angeles)",
+      "score": 0.77,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

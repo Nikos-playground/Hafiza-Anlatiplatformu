@@ -1,0 +1,31 @@
+{
+  "record_id": "muhayyelat",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "ahmed-midhat",
+      "title": "Ahmed Midhat",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ahmet-hamdi-tanpinar-edebiyat-muze-kutuphanesi",
+      "title": "Ahmet Hamdi Tanpınar Edebiyat Müze Kütüphanesi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "recaizade-mahmud-ekrem",
+      "title": "Recaizade Mahmud Ekrem",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "sinasi",
+      "title": "Şinâsi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

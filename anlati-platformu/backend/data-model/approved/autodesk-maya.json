@@ -1,0 +1,45 @@
+{
+  "id": "autodesk-maya",
+  "type": "E5_Event",
+  "title": "Autodesk Maya",
+  "time_span": {
+    "begin": "2006",
+    "end": "2006"
+  },
+  "actors": [],
+  "place": "Çin",
+  "discipline": "mantik",
+  "core_sentence": "Maya, Alias firmasınca uzun yıllar geliştirildikten sonra 2006 yılında 7.0 sürümü sonrası Alias firmasına ait diğer tüm yazılım ürünleriyle birlikte Autodesk firmasınca satın alınan komple çözüm sunan bir modelleme paketidir.",
+  "detail_sentences": [
+    "Maya, Alias firmasınca uzun yıllar geliştirildikten sonra 2006 yılında 7.0 sürümü sonrası Alias firmasına ait diğer tüm yazılım ürünleriyle birlikte Autodesk firmasınca satın alınan komple çözüm sunan bir modelleme paketidir.",
+    "Profesyoneller genelde projeye göre hazırladıkları script ve pluginleri Maya'nın açık yapısı sayesinde çok kolayca kullanabilmektedirler.",
+    "Maya için birçok özel şirket ve kişi öğrenimi ve eğitimi alanında da etkileşimli ortamda çalışan multimedya ürünleri geliştirmişlerdir.",
+    "Tasarım ve görsel efekt iş ve işlemleriyle uğraşan tüm dünya profesyonellerinin tercih ettiği bir yazılım olmasıyla da bilinir.",
+    "Yazılım sektöründe üzerine yeryüzünde en fazla eğitim desteği verilen bir yazılım olması da önemini anlamak açısından önemlidir.",
+    "Tercih edilmesinin bir sebebi de, açık script yapısıdır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Autodesk_Maya?oldid=37992678",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Autodesk Maya](https://tr.wikipedia.org/wiki/Autodesk_Maya?oldid=37992678) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Autodesk Maya",
+    "oldid": 37992678,
+    "revision_timestamp": "2026-09-18T11:18:00Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Autodesk_Maya?oldid=37992678",
+    "redirected_from": "Autodesk Maya",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Autodesk Maya",
+        "oldid": 37992678,
+        "permalink": "https://tr.wikipedia.org/wiki/Autodesk_Maya?oldid=37992678"
+      }
+    ]
+  }
+}

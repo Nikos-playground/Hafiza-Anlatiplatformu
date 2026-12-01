@@ -1,0 +1,37 @@
+{
+  "record_id": "ziya-somar",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "afsar-timucin",
+      "title": "Afşar Timuçin",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "nurettin-topcu",
+      "title": "Nurettin Topçu",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "nusret-hizir",
+      "title": "Nusret Hızır",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "riza-tevfik-bolukbasi",
+      "title": "Rıza Tevfik Bölükbaşı",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "selahattin-hilav",
+      "title": "Selahattin Hilav",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

@@ -1,0 +1,50 @@
+{
+  "record_id": "babil-in-dususu",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "misir-tarihi",
+      "title": "Mısır tarihi",
+      "score": 0.99,
+      "reason": "Ortak kavram: eski"
+    },
+    {
+      "id": "ninova-muharebesi-mo-612",
+      "title": "Ninova Muharebesi (MÖ 612)",
+      "score": 0.99,
+      "reason": "Ortak kavram: mparatorluğu"
+    },
+    {
+      "id": "babil-mo539",
+      "title": "Babil'in düşüşü",
+      "score": 0.99,
+      "reason": "Ortak kavram: mparatorluğu"
+    },
+    {
+      "id": "kuantum-kutlecekimi",
+      "title": "Kuantum kütleçekimi",
+      "score": 0.95,
+      "reason": "Ortak kavram: pek"
+    },
+    {
+      "id": "matematiksel-sosyoloji",
+      "title": "Matematiksel sosyoloji",
+      "score": 0.93,
+      "reason": "Ortak kavram: olmak"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "karolenj-imparatorlugu",
+      "title": "Karolenj İmparatorluğu",
+      "score": 0.9,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "fars-edebiyati",
+      "title": "Fars edebiyatı",
+      "score": 0.89,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

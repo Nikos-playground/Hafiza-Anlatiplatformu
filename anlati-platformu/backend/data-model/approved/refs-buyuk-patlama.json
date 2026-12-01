@@ -1,0 +1,25 @@
+{
+  "record_id": "buyuk-patlama",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "alaiye-beyligi",
+      "title": "Alâiye Beyliği",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "aztekler",
+      "title": "Aztekler",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "resuliler",
+      "title": "Resûlîler",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

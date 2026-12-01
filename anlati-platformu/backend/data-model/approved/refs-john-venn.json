@@ -1,0 +1,50 @@
+{
+  "record_id": "john-venn",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "oyun-teorisi",
+      "title": "Oyun teorisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: kullanılan"
+    },
+    {
+      "id": "gyula-k-nig",
+      "title": "Gyula Kőnig",
+      "score": 0.99,
+      "reason": "Ortak kavram: mantık"
+    },
+    {
+      "id": "thoralf-skolem",
+      "title": "Thoralf Skolem",
+      "score": 0.94,
+      "reason": "Ortak kavram: mantık"
+    },
+    {
+      "id": "dorothy-e-smith",
+      "title": "Dorothy E. Smith",
+      "score": 0.92,
+      "reason": "Ortak kavram: öldü"
+    },
+    {
+      "id": "ernst-boris-chain",
+      "title": "Ernst Boris Chain",
+      "score": 0.92,
+      "reason": "Ortak kavram: nisan"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "john-cornforth",
+      "title": "John Cornforth",
+      "score": 0.9,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "aleksey-konstantinovic-tolstoy",
+      "title": "Aleksey Konstantinoviç Tolstoy",
+      "score": 0.83,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

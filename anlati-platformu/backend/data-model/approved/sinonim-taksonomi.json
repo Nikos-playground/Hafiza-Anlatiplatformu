@@ -1,0 +1,54 @@
+{
+  "id": "sinonim-taksonomi",
+  "type": "E5_Event",
+  "title": "Sinonim (taksonomi)",
+  "time_span": {
+    "begin": "1775",
+    "end": "1950"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "bilim",
+  "core_sentence": "Sinonim veya eş anlamlılık, canlıların latince isimlerinin birden fazla olması.",
+  "detail_sentences": [
+    "Sinonim veya eş anlamlılık, canlıların latince isimlerinin birden fazla olması.",
+    "Tabiattaki taksonlar bilim alemi içinde ilk defa tespit edildikleri zaman elde edilen ilk örneklere dayanarak morfolojik özellikleri tanımlanır ve takson nomenklatür kurallarına uygun biçimde isimlendirilir.",
+    "Verilen ismin binominal olmasının yanı sıra, bir tanıma sahip olması da şarttır.",
+    "Örneğin: Aricia agestis Schiffermüller, 1775 Aricia asiatica Obraztsov, 1900 Aricia anatolica Watson, 1910 Eumedonia afghana Brulle, 1950 Daha sonraki bir tarihte herhangi bir yazar, bu taksonlar hakkında yeni bilgiler eder ve hepsinin tek bir türe ait olduklarını ortaya çıkarır ise, bu yeni türün, mevcut 4 isimden hangisiyle çağrılacağı sorusunun cevabı, kurallara uygun biçimde teklif edilmiş isimlerin öncelik kuralları da dikkate alınarak değerlendirilmesiyle bulunabilir.",
+    "Ortaya çıkan bu yeni durumda, önceden 4 ayrı tür imiş gibi tanımlanan taksonlar, eğer birbirlerinden taksonomik açıdan farklı değilseler, o zaman birbirleriyle sinonim sayılırlar.",
+    "Yayın tarihleri dikkate alınarak genç ve yaşlı sinonimler olarak sınıflanırlar.",
+    "Ortaya çıkan yeni durumda, önceden 4 ayrı tür imiş gibi tanımlanan taksonlar eğer birbirlerinden alt tür seviyesinde farklı olsalardı ve aralarındaki coğrafik bölgelerde melez populasyonlarına rastlansaydı, o zaman bunlar yeni bir taksonomik kategoriye (alt tür) transfer edilirdi.",
+    "Tür olarak tanımlanıp, sonradan farklı bir kategoriye transfer edildiğinde yeni oluşturulan durum “status novum” olarak bir defaya mahsus olarak bunu yapan yazar tarafında çalışmasında belirtilerek yayınlanır.",
+    "Aricia agestis Schiff., 1775 A- Aricia agestis ssp.",
+    "Bu arada (D) taksonu transfer olurken farklı isim kombinasyonu da değişmiştir.",
+    "Ilk defa tanımlanırken kullanıldığı cinsten başka bir cinse transfer olursa bu yeni kombinasyon da bir defalık belirtilir.",
+    "Tabii olarak, bu türe, sonradan bulunan yeni alttürler tanımlanmak şartıyla ilave edilebilir (E).",
+    "Tür kategorisinde bir takson, orijinalde tanımlandığı cinsten alınarak bir başka cinse transfer edilirse, o taksonun yazarı ve yayın tarihi, bundan sonraki yayınlarda parantez içinde yazılır.",
+    "Ancak, tekrar orijinal cinse transfer edildiği takdirde, söz konusu taksonun yazar ve yayın tarihi parantezden çıkartılır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Sinonim_%28taksonomi%29?oldid=31401277",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:23:19Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Sinonim (taksonomi)](https://tr.wikipedia.org/wiki/Sinonim_%28taksonomi%29?oldid=31401277) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Sinonim (taksonomi)",
+    "oldid": 31401277,
+    "revision_timestamp": "2024-01-28T23:42:51Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Sinonim_%28taksonomi%29?oldid=31401277",
+    "redirected_from": "Sinonim (taksonomi)",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Sinonim (taksonomi)",
+        "oldid": 31401277,
+        "permalink": "https://tr.wikipedia.org/wiki/Sinonim_%28taksonomi%29?oldid=31401277"
+      }
+    ],
+    "record_id": "sinonim-taksonomi"
+  }
+}

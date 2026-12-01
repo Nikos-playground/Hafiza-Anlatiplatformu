@@ -1,0 +1,49 @@
+{
+  "record_id": "bilbo-baggins",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "arzi-kiz-efsanesi",
+      "title": "Arzı Kız Efsanesi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "behzat-c-karakter",
+      "title": "Behzat Ç. (karakter)",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bernie-rhodenbarr",
+      "title": "Bernie Rhodenbarr",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "danabas-koyunun-hikayeleri",
+      "title": "Danabaş Köyünün Hikayeleri",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "guvenilmez-anlatici",
+      "title": "Güvenilmez anlatıcı",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kentsel-roman",
+      "title": "Kentsel roman",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kokserek",
+      "title": "Kökserek",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

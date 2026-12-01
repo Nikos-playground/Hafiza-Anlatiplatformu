@@ -1,0 +1,50 @@
+{
+  "record_id": "kathy-reichs",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "dunya-bellegi-programi",
+      "title": "Dünya Belleği Programı",
+      "score": 0.99,
+      "reason": "Ortak kavram: üzere"
+    },
+    {
+      "id": "birlesmis-milletler",
+      "title": "Birleşmiş Milletler",
+      "score": 0.99,
+      "reason": "Ortak kavram: merkezi"
+    },
+    {
+      "id": "katharine-elizabeth-dopp",
+      "title": "Katharine Elizabeth Dopp",
+      "score": 0.99,
+      "reason": "Ortak kavram: antropoloji"
+    },
+    {
+      "id": "izmir-ekonomi-universitesi",
+      "title": "İzmir Ekonomi Üniversitesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: üniversitesi"
+    },
+    {
+      "id": "nancy-cartwright-filozof",
+      "title": "Nancy Cartwright (filozof)",
+      "score": 0.99,
+      "reason": "Ortak kavram: üzere"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "theodore-maiman",
+      "title": "Theodore Maiman",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "el-kaide",
+      "title": "El-Kaide",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

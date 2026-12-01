@@ -1,0 +1,55 @@
+{
+  "id": "joseph-henry",
+  "type": "E5_Event",
+  "title": "Joseph Henry",
+  "time_span": {
+    "begin": "1797",
+    "end": "2008"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "bilim",
+  "core_sentence": "Joseph Henry (17 Aralık 1797 - 13 Mayıs 1878), Smithsonian Enstitüsü'nün ilk yazmanı olarak görev yapan Amerikalı bilim insanı.",
+  "detail_sentences": [
+    "Joseph Henry (17 Aralık 1797 - 13 Mayıs 1878), Smithsonian Enstitüsü'nün ilk yazmanı olarak görev yapan Amerikalı bilim insanı.",
+    "Smithsonian Enstitüsü'nün öncüsü olan Ulusal Bilimi Geliştirme Enstitüsü'nün yazmanıydı.",
+    "Elektromıknatıslar yaparken, Henry kendi kendine indüktansın elektromanyetik olayını keşfetti.",
+    "Ayrıca Michael Faraday'dan bağımsız olarak karşılıklı indüktansı keşfetti, ancak keşfi yapan ve sonuçlarını yayınlayan ilk kişi Faraday oldu.",
+    "Henry, elektromıknatısı kullanışlı bir aygıta dönüştürdü.",
+    "Elektrikli kapı zili (özellikle bir elektrik kablosuyla uzaktan çalınabilen bir zil, 1831) ve elektrik rölesi (1835) için bir öncü icat etti.",
+    "Elektromanyetik röle üzerindeki çalışması, Samuel FB Morse ve Sir Charles Wheatstone tarafından ayrı ayrı geliştirilen kullanışlı elektrikli telgrafın temelini oluşturdu.",
+    "Ames, Joseph Sweetman (Ed.), İndüklenen elektrik akımlarının keşfi, Cilt.",
+    "New York, Cincinnati [vb. ] Amerikan kitap şirketi [c1900] LCCN 00005889 Coulson, Thomas, Joseph Henry: Hayatı ve Çalışması, Princeton, Princeton University Press, 1950 Dorman, Kathleen W.",
+    "Shoenfeld (derlemeler.), Joseph Henry'nin Kağıtları.",
+    "Cilt 12: Kümülatif Dizin, Bilim Tarihi Yayınları, 2008 Henry, Joseph, Joseph Henry'nin Bilimsel Yazıları.",
+    "Cilt 1 ve 2, Smithsonian Enstitüsü, 1886 Moyer, Albert E., Joseph Henry: The Rise of an American Scientist , Washington, Smithsonian Institution Press, 1997.",
+    "Cilt 1-5, Washington, Smithsonian Institution Press, 1972-1988 Rothenberg, Marc ve diğerleri, (eds.), Joseph Henry'nin Kağıtları.",
+    "Pennsylvania Üniversitesi Kütüphanelerinde Joseph Henry koleksiyonuna yardım bulma Joseph Henry Belgeleri Projesi Joseph Henry Koleksiyonuna Yardım Bulma Biyografik ayrıntılar — Proceedings of the National Academy of Sciences (1967), 58(1), s.&nbsp;1-10.",
+    "Henry heykeli için ithaf töreni (1883) Yayınlanmış fizik makaleleri — Manyetizmadan Elektrik Akımlarının ve Kıvılcımlarının Üretimi ve Elektro-Dinamik İndüksiyon Üzerine (öz) Joseph Henry Koleksiyonu, Smithsonian Enstitüsü Ulusal Bilimler Akademisi Biyografik Anı"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Joseph_Henry?oldid=38213373",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:27:24Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Joseph Henry](https://tr.wikipedia.org/wiki/Joseph_Henry?oldid=38213373) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Joseph Henry",
+    "oldid": 38213373,
+    "revision_timestamp": "2026-10-09T06:38:28Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Joseph_Henry?oldid=38213373",
+    "redirected_from": "Joseph Henry",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Joseph Henry",
+        "oldid": 38213373,
+        "permalink": "https://tr.wikipedia.org/wiki/Joseph_Henry?oldid=38213373"
+      }
+    ],
+    "record_id": "joseph-henry"
+  }
+}

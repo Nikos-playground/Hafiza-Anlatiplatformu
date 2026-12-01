@@ -1,0 +1,50 @@
+{
+  "record_id": "bodrum-kalesi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "chapultepec",
+      "title": "Chapultepec",
+      "score": 0.99,
+      "reason": "Ortak kavram: üzerinde"
+    },
+    {
+      "id": "troya-muzesi",
+      "title": "Troya Müzesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: edilmiş"
+    },
+    {
+      "id": "diyarbakir-arkeoloji-muzesi",
+      "title": "Diyarbakır Arkeoloji Müzesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: bulunan"
+    },
+    {
+      "id": "tekkekoy-magaralari-arkeoloji-vadisi",
+      "title": "Tekkeköy Mağaraları Arkeoloji Vadisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: kalesi"
+    },
+    {
+      "id": "bafra-arkeoloji-ve-etnografya-muzesi",
+      "title": "Bafra Arkeoloji ve Etnografya Müzesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: arkeoloji"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "mta-sehit-cuma-dag-tabiat-tarihi-muzesi",
+      "title": "MTA Şehit Cuma Dağ Tabiat Tarihi Müzesi",
+      "score": 0.94,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ahmet-arif-edebiyat-muzesi",
+      "title": "Ahmet Arif Edebiyat Müzesi",
+      "score": 0.75,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

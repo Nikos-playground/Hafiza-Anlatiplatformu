@@ -1,0 +1,47 @@
+{
+  "id": "askeri-sosyoloji",
+  "type": "E5_Event",
+  "title": "Askerî sosyoloji",
+  "time_span": {
+    "begin": "2000",
+    "end": "2000"
+  },
+  "actors": [],
+  "place": "Çin",
+  "discipline": "sosyoloji",
+  "core_sentence": "Askerî sosyoloji, askerî bir kurum içindeki bireyi ve askerlik mesleğini inceleyen akademik alanı tanımlamak için kullanılan terimdir. Savaş, askerlik ve silahlı kuvvetler ile toplum arasındaki karşılıklı ilişkileri ve etkileşimleri mercek altına alıp sistemli bir biçimde inceler.",
+  "detail_sentences": [
+    "Askerî sosyoloji, askerî bir kurum içindeki bireyi ve askerlik mesleğini inceleyen akademik alanı tanımlamak için kullanılan terimdir. Savaş, askerlik ve silahlı kuvvetler ile toplum arasındaki karşılıklı ilişkileri ve etkileşimleri mercek altına alıp sistemli bir biçimde inceler.",
+    "Askerî sosyoloji, silahlı kuvvetlerin iç hallerini, uygulamalarını ve ayrıca ordunun diğer sosyal kurumlarla arasındaki ilişkilerini analiz etmek için sosyolojik kavramları, teorileri ve yöntemleri kullanan disiplinler arası bir sosyoloji alt dalıdır.",
+    "Askerî sosyoloji günümüzde Avrupa ve Amerika orduları içerisinde sosyolojik yöntemler kullanılan uygulamalı bir alan olmasıyla birlikte, ordunun toplumsal boyutunu inceler.",
+    "Askerî sosyolojinin tarihsel kaynaklarına katkıda bulunan diğer unsur ise sosyoloji disiplinin bizzat kendisidir.",
+    "Türkçe literatürde askerî sosyoloji adına yapılmış çalışmalar yok denecek kadar azdır.",
+    "Askerî sosyoloji, ordu kavramını bir kurum ve yapı olarak ele alır.",
+    "Askerî sosyolojiye katkısı olan sosyologlar vardır.",
+    "Politikacıların ve savaş tekelinde bulunanların aydınlatıcısı olmuş ve günümüzdeki haline gelmiştir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Asker%C3%AE_sosyoloji?oldid=32723068",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Askerî sosyoloji](https://tr.wikipedia.org/wiki/Asker%C3%AE_sosyoloji?oldid=32723068) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Askerî sosyoloji",
+    "oldid": 32723068,
+    "revision_timestamp": "2024-05-09T19:15:55Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Asker%C3%AE_sosyoloji?oldid=32723068",
+    "redirected_from": "Askerî sosyoloji",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Askerî sosyoloji",
+        "oldid": 32723068,
+        "permalink": "https://tr.wikipedia.org/wiki/Asker%C3%AE_sosyoloji?oldid=32723068"
+      }
+    ]
+  }
+}

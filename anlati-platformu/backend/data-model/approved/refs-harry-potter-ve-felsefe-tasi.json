@@ -1,0 +1,50 @@
+{
+  "record_id": "harry-potter-ve-felsefe-tasi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "harry-potter-ve-felsefe-tasi-film",
+      "title": "Harry Potter ve Felsefe Taşı (film)",
+      "score": 0.99,
+      "reason": "Ortak kavram: felsefe"
+    },
+    {
+      "id": "felsefe-tasi",
+      "title": "Felsefe taşı",
+      "score": 0.95,
+      "reason": "Ortak kavram: felsefe"
+    },
+    {
+      "id": "s-ren-kierkegaard",
+      "title": "Søren Kierkegaard",
+      "score": 0.91,
+      "reason": "Ortak kavram: felsefe"
+    },
+    {
+      "id": "filolaos",
+      "title": "Filolaos",
+      "score": 0.91,
+      "reason": "Ortak kavram: içinde"
+    },
+    {
+      "id": "felsefe-ve-edebiyat",
+      "title": "Felsefe ve edebiyat",
+      "score": 0.9,
+      "reason": "Ortak kavram: felsefe"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "lil-mama",
+      "title": "Lil Mama",
+      "score": 0.84,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "escinsel-edebiyati",
+      "title": "Eşcinsel edebiyatı",
+      "score": 0.79,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

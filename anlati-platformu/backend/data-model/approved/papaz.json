@@ -1,0 +1,63 @@
+{
+  "id": "papaz",
+  "type": "E5_Event",
+  "title": "Papaz",
+  "time_span": {
+    "begin": "1300",
+    "end": "1300"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "din",
+  "core_sentence": "Papaz, Hristiyan din adamları için kullanılan sözcük.",
+  "detail_sentences": [
+    "Papaz, Hristiyan din adamları için kullanılan sözcük.",
+    "Türkçeye 1300'lü yıllarda Rumca papas sözcüğünden geçmiştir.",
+    "Türkçede rahip sözcüğü de bazen papaz anlamında kullanılır ancak her rahip bir papaz değildir.",
+    "Rahip sözcüğü zaman zaman İslam dışındaki dinlerdeki din adamları için de kullanılır.",
+    "Farsça kökenli peder sözcüğü de Türkçede zaman zaman papaz anlamında kullanılır.",
+    "Papaz kelimesinin diğer dillerdeki kökü Yunanca büyük, ileri gelen mânâsındaki presbustan gelir.",
+    "Rahip sözcüğü Arapça rahab (korku, hürmet) kökünden gelir.",
+    "Peder sözcüğü ise \"baba\" anlamına gelir.",
+    "Papaz bazı Hristiyan kiliselerinde episkopos ile diyakoz arasında yer alan din adamıdır.",
+    "Temel görevleri sakramentleri idare etmektir.",
+    "Ortodoks Kilisesi'nde papaz, kutsal merasimleri ya da ibadetleri yerine getiren kişidir.",
+    "Kutsal Yağ Sürme ayini, nişan töreni veya klasik ayinleri gerçekleştirir.",
+    "Episkoposun aksine papaz, diyakozlar gibi evlenebilir ancak evlilik papaz olarak atanmasından önce gerçekleşmelidir.",
+    "Ortodoks Kilisesinde papazlar sonradan evlenemezler.",
+    "Roma Katolik Kilisesi'nde papazlar 6-7 yıllık bir eğitimden sonra episkopos tarafından bu rütbeye çıkarılırlar.",
+    "Papazlığa adım atma ayini ile beraber bu kişi vaaz etme ve sakramentleri yönetme yetkisini alır.",
+    "En önemli görevlerinden birisi ayin sırasında Efkaristiyayı yerine getirmektir.",
+    "Katolik inanca göre Efkaristiya, İsa'nın gerçek bedeni ve gerçek kanıdır.",
+    "Ayin sırasında şarap, kana ve ekmek de bedene dönüşür.",
+    "Papazlığın Ahit'te yer almasına karşın bunun tamamıyla ifade bulması 2. yüzyılı bulmuştur.",
+    "O zamana kadar bütün cemaatler bir episkopos veya presbiter (ileri gelen, rahip) tarafından yönlendirilmiştir.",
+    "Cemaatler büyüyüp daha çok ruhbana ihtiyaç duyunca episkoposlar daha yüksek seviyeli ruhbanlar haline gelerek yanlarına her şehirde birden fazla cemaatle yapılan Efkaristya sırasında yardım eden yardımcı rahipler (papazlar) almışlardır.",
+    "Diyakoz (hizmetli) da kiliselere ait varlıkları ve yoksullara yardım işlerini idare eden kişiler olarak zaman içinde bu şekilde ortaya çıkmıştır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Papaz?oldid=38200802",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:15:57Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Papaz](https://tr.wikipedia.org/wiki/Papaz?oldid=38200802) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Papaz",
+    "oldid": 38200802,
+    "revision_timestamp": "2026-10-06T17:34:12Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Papaz?oldid=38200802",
+    "redirected_from": "Papaz",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Papaz",
+        "oldid": 38200802,
+        "permalink": "https://tr.wikipedia.org/wiki/Papaz?oldid=38200802"
+      }
+    ],
+    "record_id": "papaz"
+  }
+}

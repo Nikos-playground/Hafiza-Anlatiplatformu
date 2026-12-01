@@ -1,0 +1,50 @@
+{
+  "record_id": "cocuk-siirleri",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "sik-halk-edebiyati",
+      "title": "Âşık halk edebiyatı",
+      "score": 0.99,
+      "reason": "Ortak kavram: türk"
+    },
+    {
+      "id": "arkadas-z-ozger-siir-odulu",
+      "title": "Arkadaş Z. Özger Şiir Ödülü",
+      "score": 0.99,
+      "reason": "Ortak kavram: oluşan"
+    },
+    {
+      "id": "turk-edebiyati",
+      "title": "Türk edebiyatı",
+      "score": 0.99,
+      "reason": "Ortak kavram: stanbul"
+    },
+    {
+      "id": "kanun-i-esasi",
+      "title": "Kânûn-ı Esâsî",
+      "score": 0.96,
+      "reason": "Ortak kavram: temel"
+    },
+    {
+      "id": "mustafa-kemal-ataturk-2",
+      "title": "Mustafa Kemal Atatürk",
+      "score": 0.96,
+      "reason": "Ortak kavram: stanbul"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "turk-askeri-tarihi",
+      "title": "Türk askerî tarihi",
+      "score": 0.95,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "maya-dilleri",
+      "title": "Maya dilleri",
+      "score": 0.8,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

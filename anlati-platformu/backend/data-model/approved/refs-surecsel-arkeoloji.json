@@ -1,0 +1,50 @@
+{
+  "record_id": "surecsel-arkeoloji",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "yorumsal-arkeoloji",
+      "title": "Yorumsal arkeoloji",
+      "score": 0.99,
+      "reason": "Ortak kavram: ileri"
+    },
+    {
+      "id": "dilci-felsefe",
+      "title": "Dilci felsefe",
+      "score": 0.99,
+      "reason": "Ortak kavram: olduğunu"
+    },
+    {
+      "id": "arkeoloji",
+      "title": "Arkeoloji",
+      "score": 0.99,
+      "reason": "Ortak kavram: bilgi"
+    },
+    {
+      "id": "evrim",
+      "title": "Evrim",
+      "score": 0.99,
+      "reason": "Ortak kavram: araştırma"
+    },
+    {
+      "id": "arkeoloji-felsefesi",
+      "title": "Arkeoloji felsefesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: arkeolojik"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "feminist-felsefe",
+      "title": "Feminist felsefe",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "monizm",
+      "title": "Monizm",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

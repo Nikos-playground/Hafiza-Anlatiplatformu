@@ -1,0 +1,50 @@
+{
+  "record_id": "eurovision-sarki-yarismasi-nda-turkiye",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "cemal-sureya-siir-odulu",
+      "title": "Cemal Süreya Şiir Ödülü",
+      "score": 0.99,
+      "reason": "Ortak kavram: devam"
+    },
+    {
+      "id": "fifa-dunya-kupasi",
+      "title": "FIFA Dünya Kupası",
+      "score": 0.99,
+      "reason": "Ortak kavram: nda"
+    },
+    {
+      "id": "selahaddin-eyyubi",
+      "title": "Selahaddin Eyyûbî",
+      "score": 0.99,
+      "reason": "Ortak kavram: devam"
+    },
+    {
+      "id": "turkiye-milli-futbol-takimi",
+      "title": "Türkiye millî futbol takımı",
+      "score": 0.99,
+      "reason": "Ortak kavram: kalan"
+    },
+    {
+      "id": "fil-ayagi-cernobil",
+      "title": "Fil Ayağı (Çernobil)",
+      "score": 0.99,
+      "reason": "Ortak kavram: çekildi"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "kadin-haklari",
+      "title": "Kadın hakları",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "vladimir-lenin",
+      "title": "Vladimir Lenin",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

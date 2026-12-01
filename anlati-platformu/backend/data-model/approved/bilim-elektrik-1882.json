@@ -1,0 +1,101 @@
+{
+  "id": "bilim-elektrik-1882",
+  "type": "E5_Event",
+  "title": "Elektrik: Edison ve Tesla",
+  "time_span": {
+    "begin": "1882",
+    "end": "1893"
+  },
+  "actors": [
+    "Thomas Edison",
+    "Nikola Tesla"
+  ],
+  "place": "ABD",
+  "discipline": "bilim",
+  "core_sentence": "Edison ve Tesla, elektriğin pratik kullanımını ve dağıtımını geliştirdi.",
+  "detail_sentences": [
+    "Hatta bundan sonra bile, pratik uygulamalar çok az miktarda kalmıştır ve elektriğin endüstride ve yaygın kullanımı için uygun hale gelmesi ancak on dokuzuncu yüzyılda olmuştur.",
+    "Elektriğin akıl almaz bir yaygınlığı vardır yani diğer bir deyişle ulaşım, ısıtma, aydınlatma, iletişim ve teknolojik aletlerde elektrik yaygın olarak kullanılmaktadır.",
+    "Miletli Thales, MÖ 600 civarında statik elektrik üzerine bir dizi gözlem yaptı.",
+    "Tartışmaya açık bir kurama göre, 1936'da galvanik bir pile benzeyen Bağdat pili'nın keşfine dayanarak Partlar'ın elektrokaplama bilgisine sahip olabileceği düşünülse de, eserin doğası gereği elektriksel olup olmadığı belirsizdir.",
+    "Georg Ohm, matematiksel olarak elektriksel devrelerini 1827 yılında açıkladı.",
+    "On dokuzuncu yüzyılın başlarında, elektrikte ani bir gelişim meydana geldi ve on dokuzuncu yüzyılın sonunda, elektrik mühendisliğinin en büyük keşifleri yapıldı. Alexander Graham Bell, Ottó Bláthy, Thomas Edison, Galileo Ferraris, Oliver Heaviside, Ányos Jedlik, Lord Kelvin, Sir Charles Parsons, Ernst Werner von Siemens, Joseph Swan, Nikola Tesla ve George Westinghouse elektriği inanılmaz bir bilimsel meraka çevirdi ve bunu modern hayata uyguladılar.",
+    "1887'de, Heinrich Hertz elektrotların, morötesi ışıklar ile yaratılan elektrik kıvılcımları ile daha kolay aydınlatıldığını keşfetti.",
+    "1905'te Albert Einstein, elektriğin kuantlar halinde küçük paketler olarak taşındığını açıkladığı Fotoelektrik olayın deneysel verilerini incelediği bir kâğıt yayınladı.",
+    "Einstein, 1921 yılında \"fotoelektrik yasasını keşfi\" nedeniyle, Nobel Ödülü'nü kazandı.",
+    "Örneğin su, elektrik akımı ile galvanik pillerin 1800 yılında Nicholson ve Carlisle tarafından bulunmasını sağlamıştır.",
+    "Üzerinden akım geçen bir direnç tarafından üretilen elektrik 1840 yılında James Prescott Joule tarafından matematiksel olarak ispat edilmiştir.",
+    "Elektrik akımı ile ilgili en önemli keşiflerden bir tanesi 1820 yılında Hans Christian Orsted tarafından kazara yapılmıştır.",
+    "Michael Faraday 1821 yılında bu ilişkiyi kullanarak elektrik motorunu icat etmiştir.",
+    "Bu keşif, 1831 yılında ilk elektrik jeneratörünün yapılmasına olanak sağlamıştır.",
+    "1870'lerde pratik akkor ampulün icadı, aydınlatmanın halka açık ilk elektrik gücü uygulamalarından biri olmasına yol açtı.",
+    "Elektrik, telekomünikasyonda kullanılır ve aslında 1837'de Cooke ve Wheatstone tarafından ticari olarak tanıtılan elektrikli telgraf, bunun en eski uygulamalarındandı.",
+    "1860'larda önce kıtalararası, sonra da transatlantik telgraf sistemlerinin inşasıyla elektrik, dünya çapında dakikalar içinde iletişimi mümkün kılmıştı. Optik fiber ve uydu iletişimi, iletişim sistemleri pazarından pay aldı ancak elektriğin sürecin önemli bir parçası olarak kalması beklenebilir.",
+    "Belli kristaller, kuartzlar ve hatta şeker bile dış baskıya maruz kaldığında, yüzleri arasında fark oluşturur. Piezoelektrik, 1880 yılında Pierre ve Jacques Curie tarafından keşfedilmiştir.",
+    "1850 yılında William Ewart Gladstone, bilim insanı Faraday'a \"Elektrik neden bu kadar değerli?\" diye sordu.",
+    "Thomas Alva Edison (11 Şubat 1847 - 18 Ekim 1931), 20.",
+    "Elektrik enerjisi üretimi, kitle iletişimi, ses kaydı, pizza dilimleyici gibi birçok alanda cihazlar geliştirdi.",
+    "Nikola Tesla (Sırpça telaffuz: [nǐkola têsla]; Sırpça: Никола Тесла; 10 Temmuz 1856 - 7 Ocak 1943), Sırp-Amerikalı mucit, elektrik mühendisi, makine mühendisi ve fütüristti.",
+    "Avusturya İmparatorluğu'nda doğup büyüyen Tesla, 1870'lerde mühendislik ve fizik alanında ileri bir eğitim aldı ve 1880'lerin başında telefonculukta ve Continental Edison'da yeni elektrik enerjisi endüstrisinde çalışırken uygulamalı deneyim kazandı.",
+    "Ortaklarının fikirlerini finanse etmeleri ve pazarlamaları için Tesla, New York'ta çeşitli elektrikli ve mekanik cihazlar geliştirmek için laboratuvarlar ve şirketler kurdu.",
+    "Patentini alabileceği ve pazarlayabileceği icatlar geliştirmeye çalışan Tesla, mekanik osilatörler /jeneratörler, elektriksel deşarj tüpleri ve erken X-ışını görüntüleme ile ilgili çeşitli deneyler yaptı.",
+    "1890'lar boyunca New York ve Colorado Springs'teki yüksek voltajlı, yüksek frekanslı güç deneylerinde kablosuz aydınlatma ve dünya çapında kablosuz elektrik enerjisi dağıtımı konusundaki fikirlerini sürdürdü.",
+    "Tesla, bu fikirleri kıtalararası bir kablosuz iletişim ve güç ileticisi olan bitmemiş Wardenclyffe Kulesi projesinde pratik kullanıma sunmaya çalıştı, ancak bunu tamamlamadan önce parası tükendi.",
+    "Wardenclyffe'tan sonra Tesla, 1910'larda ve 1920'lerde çeşitli derecelerde başarıya sahip bir dizi icatla çalıştı.",
+    "Tesla'nın çalışması, onun ölümünden sonra 1960'larda Ağırlıklar ve Ölçüler Genel Konferansı'nda SI birimi olarak manyetik akı yoğunluğuna tesla adı verilene kadar göreceli belirsizliğin içine düştü.",
+    "Bu durum 1990'lı yıllardan beri Tesla'ya duyulan ilginin yeniden ortaya çıkmasını sağladı.",
+    "(1898). Bir tarihin elektrik (entelektüel artış elektrik) antik günleri Benjamin Franklin .",
+    "Elektrik, elektrik yüküne sahip maddenin varlığı ve hareketiyle ilişkili fiziksel olaylar bütünüdür.",
+    "Elektrik, manyetizma ile yakından ilişkilidir; her ikisi de Maxwell denklemleri ile açıklanan elektromanyetizma olgusunun bir parçasıdır. Yıldırım, statik elektrik, elektrikli ısıtma, elektrik boşalmaları ve daha birçok olay elektrikle ilişkilidir.",
+    "Elektrikte, elektrik yükleri diğerleri ile de etkileşime giren Elektromanyetik alanlar yaratır.",
+    "Elektrik yükü: Atom altı parçacık, çeşitli elektromanyetik etkileşimlerinden kaynaklanarak ortaya çıkar.",
+    "Elektrik alan (Elektrostatik): elektrik yükleri tarafından (hareket etmeseler bile) oluşturulan elektromanyetik alanın özel bir şeklidir",
+    "Elektrik potansiyeli: Bir elektrik alanın, elektrik yükü üzerinde yapabildiği iş kapasitesi olarak tanımlanır ve genelde volt olarak ölçülür.",
+    "Elektrik akımı: Elektrikle yüklenmiş parçacıkların hareketi ya da akışı denebilir, genelde amper olarak ölçülür.",
+    "Elektrik akımı da manyetik alan yaratabilir ve değişken manyetik alanlar da elektrik akımları oluşturabilir.",
+    "Elektrik olayı, antik çağlardan beri araştırılmaktadır, teorik anlaşılması ise yaklaşık on yedinci ve on sekizinci yüzyıla kadar uzamıştır.",
+    "Elektrikli balıklar, binlerce yıl sonra eski Yunan, Roma ve Arap doğa bilimcileri ve doktorları tarafından yeniden bahsedildi. Yaşlı Plinius ve Scribonius Largus gibi bazı eski yazarlar, elektrikli yayın balığı ve elektrik vatozlarılarının yaptığı elektrik çarpmasının uyuşturucu etkisini doğruladılar ve bu tür şokların iletken nesnelerde ilerleyebileceğini biliyorlardı.",
+    "yüzyıl) bilim manyetizma ve elektrik arasında bir bağlantı olduğu kanıtlanacaktı.",
+    "Elektrik kelimesi Türkçeye, Fransızcada da aynı anlama gelen électrique kelimesinden geçti.",
+    "On sekizinci yüzyılda Benjamin Franklin, elektrik hakkında çok geniş bir çalışma yaptı.",
+    "Elektrik yüklerinin varlığı, elektrostatik kuvvetin oluşmasını sağlamıştır: yükler birbirlerine bir kuvvet uygularlar ve bu etki (tamamen anlaşıldığı düşünülmüyor) antik çağlarda da biliniyordu.",
+    "Çalışmalar belli atom altı parçacıkların, elektrik yükleri gibi davranabildiğini gösterdi.",
+    "Elektrik yükleri, elektromanyetik kuvvetle etkileşir ve bu doğanın dört temel kuvvetinden Bizim en aşina olduğumuz elektrik taşıyıcıları proton ve elektrondur.",
+    "Elektrik yüklerinin hareketi, elektrik akımı olarak bilinir ve niceliği genelde Amper ile ifade edilir.",
+    "Bu davranışa sahip akıma, varsayımsal akım denir. Elektrik devresindeki negatif yüklü elektronların hareketi ki bu akımın en yaygın şeklidir, elektronların akış yönünün tersi yönde olunca pozitif kabul edilir.",
+    "Fakat, şartlara bağlı olarak, bir elektrik akımı iki yönde hatta ve hatta bir anda iki yönde birden olabilir."
+  ],
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Elektrik?oldid=38618427",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-23T18:53:14Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Elektrik](https://tr.wikipedia.org/wiki/Elektrik?oldid=38618427), [Vikipedi - Thomas Edison](https://tr.wikipedia.org/wiki/Thomas_Edison?oldid=38376802) ve [Vikipedi - Nikola Tesla](https://tr.wikipedia.org/wiki/Nikola_Tesla?oldid=38223559) sayfalarından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Elektrik",
+    "oldid": 38618427,
+    "revision_timestamp": "2026-11-23T18:53:14Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Elektrik?oldid=38618427",
+    "redirected_from": "Elektrik",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Elektrik",
+        "oldid": 38618427,
+        "permalink": "https://tr.wikipedia.org/wiki/Elektrik?oldid=38618427"
+      },
+      {
+        "article": "Thomas Edison",
+        "oldid": 38376802,
+        "permalink": "https://tr.wikipedia.org/wiki/Thomas_Edison?oldid=38376802"
+      },
+      {
+        "article": "Nikola Tesla",
+        "oldid": 38223559,
+        "permalink": "https://tr.wikipedia.org/wiki/Nikola_Tesla?oldid=38223559"
+      }
+    ]
+  }
+}

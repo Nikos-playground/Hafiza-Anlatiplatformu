@@ -1,0 +1,63 @@
+{
+  "id": "nesri",
+  "type": "E5_Event",
+  "title": "Neşrî",
+  "time_span": {
+    "begin": "1481",
+    "end": "1999"
+  },
+  "actors": [],
+  "place": "Osmanlı",
+  "discipline": "tarih",
+  "core_sentence": "Mehmed Neşrî (Osmanlı Türkçesi: محمد نشرى; ö.",
+  "detail_sentences": [
+    "Mehmed Neşrî (Osmanlı Türkçesi: محمد نشرى; ö.",
+    "Kitab-ı Cihannüma adlı tarih kitabının yazarıdır.",
+    "Cihannüma adlı eseri dışında, kendisi hakkında bilinenler pek azdır ve tartışmalıdır.",
+    "Neşrî mahlası olup asıl ismi kesin olarak bilinmemektedir.",
+    "Halil İnalcık Bursa şer'iyye sicillerine dayanarak tam adının Hüseyin bin Eyne Bey olabileceğini belirtmiştir.",
+    "Şuarâ tezkirelerinde ismi sadece Neşrî olarak geçmekte, bazı kaynaklarda ise Mevlânâ Neşrî ismi geçmektedir.",
+    "19. yüzyıldan itibaren kaynaklarda yazarın ismi Mehmet Neşrî olarak geçmektedir.",
+    "Kendisinin Bursalı olması Bursa'ya olan ilgisini açıklasa da Karaman'a olan ilgisinin nedeni bilinmemektedir.",
+    "Bursa'da tahsilini tamamlamış ve uzun süre Bursa'da yaşamıştır.",
+    "Mevlânâ sıfatı kendisinin ulemadan olduğunu göstermektedir.",
+    "Bursalı Mehmet Tahir Bey'e göre mezarı yol genişletme çalışmaları sırasında harap olmuştur.",
+    "En önemli eseri olan Cihannüma, evrensel bir tarih kitabı olacak şekilde kaleme alındı.",
+    "Yaratılıştan başlayıp kendi dönemine kadar getirdiği 8 bölümden oluşan eserini 1493 tarihinde Sultan II.",
+    "Eserin sadece 6. bölümü günümüze ulaşabilmiştir.",
+    "Bu bölümde Osmanlı öncesi Türk Tarihi kısaca yer almakta ve Osmanlı Tarihi II.",
+    "Kendi hayatı ile ilgili bilinen olaylar, Cihannüma'da kendisi tarafından yazmıştır.",
+    "Eserinden elde edilen bilgilere göre, Neşrî'nin 3 Mayıs 1481'de II.",
+    "Mehmed'in vefatında Gebze'deki Osmanlı ordugâhında bulunduğu, Padişah'ın vefatından sonra İstanbul'da çıkan olaylara şahit olduğu anlaşılmaktadır.",
+    "Neşri, Cihannüma'da çoğunlukla başka tarihî kaynakları sistemli bir şekilde derlemiş ve olayları sebep - sonuç ilişkisi içerisinde yazmaya çalışmıştır.",
+    "Ayrıca Bursa ve Karaman'a has çeşitli kaynakları ilk defa kullanmıştır.",
+    "Neşri olayları kronolojik sıralarına göre kaleme almış ve kullandığı kaynakların doğruluğuna önem vermiştir.",
+    "Neşri, kendi dönemindeki ve kendinden sonraki tarihçiler üzerinde çok etkili olmuş ve eseri sıkça Solakzade Mehmet Hemdemi Efendi ve Münecimbaşı Ahmet gibi sonraki dönem tarihçileri tarafından kaynak olarak gösterilmiştir.",
+    "Türkiye Diyanet Vakfı İslam Ansiklopedisi C. 33 s.20-22 Toksoy, Cemal (1999), Yaşamlarıyla ve Yapıtlarıyla Osmanlılar Ansiklopedisi C.2 s.363-364 İstanbul:Yapı Kredi Kültür Sanat Yayıncılık A.Ş."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Ne%C5%9Fr%C3%AE?oldid=35549100",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:48:06Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Neşrî](https://tr.wikipedia.org/wiki/Ne%C5%9Fr%C3%AE?oldid=35549100) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Neşrî",
+    "oldid": 35549100,
+    "revision_timestamp": "2025-06-21T11:45:47Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Ne%C5%9Fr%C3%AE?oldid=35549100",
+    "redirected_from": "Neşrî",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Neşrî",
+        "oldid": 35549100,
+        "permalink": "https://tr.wikipedia.org/wiki/Ne%C5%9Fr%C3%AE?oldid=35549100"
+      }
+    ],
+    "record_id": "nesri"
+  }
+}

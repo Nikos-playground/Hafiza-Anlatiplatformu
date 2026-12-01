@@ -1,0 +1,53 @@
+{
+  "id": "komedi-romani",
+  "type": "E5_Event",
+  "title": "Komedi romanı",
+  "time_span": {
+    "begin": "2007",
+    "end": "2011"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "edebiyat",
+  "core_sentence": "Komedi romanı veya güldürü romanı, edebiyatta bir roman tarzıdır.",
+  "detail_sentences": [
+    "Komedi romanı veya güldürü romanı, edebiyatta bir roman tarzıdır.",
+    "Bu tür romanların kahramanları adeta sıradan insanlardır.",
+    "Birçok hallerde onlar eğitim görmemiş ya da sonradan görme kişilerdir.",
+    "Komedi romanlarını 3 türe (veya daha fazla) ayırmak olar: Karakter komedi romanları — bu tür romanlarda insan karakterinin ilginç ve gülünç yanları anlatılır; Töre komedi romanları — bu tür romanlarda ilginç ve gülünç yanlarını anlatılır; Entrika komedi romanları — bu tür romanlarda olaylar merak uyandırıcı şekilde işlenir.",
+    "Melvin Helitzer ve Mark Shatz göre komedi romanı yazmak için için altı temel öğe vardır.",
+    "Onların \"Comedy writing secrets\" kitabında şöyle sıralanmıştır: Hedef, düşmanlık, gerçekçilik, abartı, duygu, sürpriz.",
+    "Bazı Amerikalı komedi romancılarına örnek olarak John Kennedy Toole, Robert Clark Young, James Wilcox, John Swartzwelder, Carl Hiaasen, Joseph Heller, Peter De Vries, Flannery O'Connor ve Terry Southern isimleri verilebilir.",
+    "En iyi komedi romanı yazarlarına, 37 yaşında ölmüş Melissa Nathan'ın anısına, 2007 yılından beri Melissa Nathan Award (Melissa Nathan Ödülü) adıyla bir edebiyat ödülü verilmektedir.",
+    "İlk Melissa Nathan Komedi Roman Ödülü'nü 13 Haziran 2007′de \"Anybody Out There\" romanıyla Marian Keyes almıştır.",
+    "Ardından 2008′de Lisa Jewell \"31 Dream Street\" ile, 2009′da ise Farahad Zama \"The Marriage Bureau for Rich People\" romanıyla bu ödüle sahip olmuştur.",
+    "Son 2010 yılındaki ödülün sahibi ise Janet Skeslien Charles olmuştur.",
+    "Charles, bu ödülü \"Moon Light in Odessa\" romanıyla kazanmıştır.",
+    "2011 yılının Komedi Roman Ödülü ise 15 Haziran′da Londra'da verilecektir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Komedi_roman%C4%B1?oldid=35327511",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:27:25Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Komedi romanı](https://tr.wikipedia.org/wiki/Komedi_roman%C4%B1?oldid=35327511) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Komedi romanı",
+    "oldid": 35327511,
+    "revision_timestamp": "2025-05-07T17:13:05Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Komedi_roman%C4%B1?oldid=35327511",
+    "redirected_from": "Komedi romanı",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Komedi romanı",
+        "oldid": 35327511,
+        "permalink": "https://tr.wikipedia.org/wiki/Komedi_roman%C4%B1?oldid=35327511"
+      }
+    ],
+    "record_id": "komedi-romani"
+  }
+}

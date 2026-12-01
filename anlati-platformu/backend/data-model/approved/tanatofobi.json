@@ -1,0 +1,55 @@
+{
+  "id": "tanatofobi",
+  "type": "E5_Event",
+  "title": "Tanatofobi",
+  "time_span": {
+    "begin": "1928",
+    "end": "2014"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "felsefe",
+  "core_sentence": "Tanatofobi (Ölüm korkusu), kişinin kendi ölümüyle ilgili düşüncelerden kaynaklanan korkudur ve aynı zamanda (Ölüm kaygısı) olarak da bilinir.",
+  "detail_sentences": [
+    "Tanatofobi (Ölüm korkusu), kişinin kendi ölümüyle ilgili düşüncelerden kaynaklanan korkudur ve aynı zamanda (Ölüm kaygısı) olarak da bilinir.",
+    "Bu tür korku ve kaygıdan etkilenen kişiler, hayatlarının birçok alanında zorluklar ve olumsuzluklar yaşarlar.",
+    "Ölüm kaygısı, ölü bedenlerden veya ölümle ilişkili herhangi bir şeyden mantıksız veya orantısız bir şekilde korkmayı ifade eden nekrofobiden farklıdır.",
+    "Ölüm kaygısının, erkekler ve kadınlar, gençler ve yaşlılar vb. gibi farklı demografik gruplardaki insanları da etkilediği bulunmuştur.",
+    "Farklı kültürler, ölüm kaygısının yönlerini farklı derecelerde gösterebilir.",
+    "Psikoterapist Robert Langs (1928–2014) ölüm kaygısının üç farklı nedenini öne sürmüştür: yırtıcı, yağmacı ve varoluşsal.",
+    "Araştırmalarına ek olarak, Sigmund Freud, Erik Erikson ve Ernest Becker gibi birçok teorisyen ölüm kaygısını ve bilişsel işleme üzerindeki etkisini incelemiştir.",
+    "Ölümle ilgili son düşünce içeriğinin neden olduğu kaygı bazen bir psikiyatrist tarafından klinik bir ortamda hastalıklı veya anormal veya ikisinin bir kombinasyonu olarak sınıflandırılır.",
+    "Bu sınıflandırma, kalıcı olan ve günlük işleyişe müdahale eden bir kaygı derecesini önceden gerektirir.",
+    "Yaşlılarda bu yüksek düzeydeki ölüm kaygısı, daha düşük ego bütünlüğüne ve fiziksel ve psikolojik sorunlarda artışa neden olabilir.",
+    "Araştırmacılar ölüm kaygısını çeşitli ruh sağlığı koşullarıyla ilişkilendirmiştir.",
+    "Çeşitli ruh sağlığı koşullarını tedavi etmek için kullanılan yaygın terapiler arasında psikoterapi ve psikanaliz yer alır.",
+    "Bu terapilerin kullanıcıları, hastaların psikoterapi deneyimi ve zihinlerinin hayatlarında yaşadıkları duygusal olarak etkilenen deneyimlere nasıl evrildiği yoluyla duygusal işleme ve adaptasyonları araştırır.",
+    "Psikoterapiler ve psikanaliz, yırtıcı ölüm kaygısının yanı sıra varoluşsal ve yağmacı ölüm kaygısını araştırmak için kullanılmıştır.",
+    "Ölüm kaygısını hedef alan psikolojik müdahalelere ilişkin bir meta-analiz, bilişsel davranışçı terapinin ölüm kaygısını azaltabileceğini göstermiştir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Tanatofobi?oldid=37859863",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:09:48Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Tanatofobi](https://tr.wikipedia.org/wiki/Tanatofobi?oldid=37859863) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Tanatofobi",
+    "oldid": 37859863,
+    "revision_timestamp": "2026-08-31T14:19:22Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Tanatofobi?oldid=37859863",
+    "redirected_from": "Tanatofobi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Tanatofobi",
+        "oldid": 37859863,
+        "permalink": "https://tr.wikipedia.org/wiki/Tanatofobi?oldid=37859863"
+      }
+    ],
+    "record_id": "tanatofobi"
+  }
+}

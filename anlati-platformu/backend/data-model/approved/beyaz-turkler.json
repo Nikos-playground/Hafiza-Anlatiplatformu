@@ -1,0 +1,55 @@
+{
+  "id": "beyaz-turkler",
+  "type": "E5_Event",
+  "title": "Beyaz Türkler",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "Türkiye",
+  "discipline": "sosyoloji",
+  "core_sentence": "Beyaz Türkler, Türkiye'deki şehirli seçkin sınıfı tanımlamak için kullanılan bir kavramdır.",
+  "detail_sentences": [
+    "Beyaz Türkler, Türkiye'deki şehirli seçkin sınıfı tanımlamak için kullanılan bir kavramdır.",
+    "Beyaz Türkler, kendisini ilerici olarak tanımlayan bir kısım asker-sivil bürokrat ve aydındır.",
+    "20. yüzyıl sonlarından başlatabileceğimiz süreçte bir orta sınıf oluşumundan söz edilebilir ve bu süreç seçkinci bir söylemi de beraberinde getirmiştir.",
+    "Toplumun “geri kalmış” olarak görülen bir kesiminin ve bu kesimin değerlerinin aşağılanması örneklerine, özellikle medya gibi söz konusu kesimin yoğun olarak meşgul olduğu pek çok alanda rastlanabilir.",
+    "Her 10 metrekarede, bu manzara tekrarlanmakta, kara halkımız kıçını döndüğü deniz kenarında mutlaka et pişirip yemektedir.",
+    "Aralarında, mangalında balık pişiren tek bir aileye rastlayamazsınız.",
+    "Belki balık sevseler, pişirmeyi bilseler, kirli beyaz atletleri ve paçalı donlarıyla yatmazlar, hart hart kaşınmazlar, geviş getirip geğirmezler, zaten bu kadar kalın, bu kadar kısa bacaklı, bu kadar uzun kollu ve kıllarla kaplı da olmazlardı!” Beyaz Türkler, Batılı ve seküler hayat tarzını benimsemiş, ekonomik düzeyi yüksek, eğitim hayatının tümünü veya bir bölümünü yurt dışında tamamlamış güçlü azınlığı ifade eder.",
+    "Bu azınlık ülkenin ekonomik kaynaklarını doğrudan (yönetim veya sahiplik ilişkisi üzerinden) veya dolaylı (siyasi ilişkiler ve bağlantılar) olarak elinde bulundurur.",
+    "Politik alanda etkinliği AK Parti döneminden bu yana zayıflamış olsa da, entelektüel camiada gündemi belirleme gücüne sahiptirler.",
+    "Siyah Türkler kavramı esasen şehirlilik-taşralılık ikilemi üzerinden şekillenir ve sınıfsal bir zemine oturur.",
+    "Geleneklerine sıkı sıkıya bağlı, mütedeyyin, taşrada ikamet eden, çoğunlukla işçi sınıfı, yükseköğrenim oranı oldukça düşük olan bu kesimin ekonomik gücü yerel anlamda önem arz etmesine rağmen ulusal çaptaki sıçrayışları yine son dönemde olmuştur.",
+    "Anadolu Kaplanları olarak bilinen, şirket merkezleri orta büyüklükteki şehirlerde bulunan firmaların yöneticileri Türkiye'deki muhafazakâr orta sınıf oluşumunda büyük pay sahibidir.",
+    "Gri Türkler ise Siyah Türklere nazaran eğitim düzeyi görece yüksek, dolayısıyla ekonomik anlamda güçlenmiş kesimdir.",
+    "Genellikle eğitim sektöründe aktif olup alt ve orta düzey yöneticilik, küçük ölçekli firma sahipliği gibi pozisyonlarda işgücüne katılırlar.",
+    "İnanç ve geleneklerine bağlılıkları nedeniyle \"beyazlaşamamış”lardır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Beyaz_T%C3%BCrkler?oldid=37372483",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:59:30Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Beyaz Türkler](https://tr.wikipedia.org/wiki/Beyaz_T%C3%BCrkler?oldid=37372483) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Beyaz Türkler",
+    "oldid": 37372483,
+    "revision_timestamp": "2026-06-22T19:24:24Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Beyaz_T%C3%BCrkler?oldid=37372483",
+    "redirected_from": "Beyaz Türkler",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Beyaz Türkler",
+        "oldid": 37372483,
+        "permalink": "https://tr.wikipedia.org/wiki/Beyaz_T%C3%BCrkler?oldid=37372483"
+      }
+    ],
+    "record_id": "beyaz-turkler"
+  }
+}

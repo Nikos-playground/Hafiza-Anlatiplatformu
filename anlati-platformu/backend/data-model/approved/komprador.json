@@ -1,0 +1,57 @@
+{
+  "id": "komprador",
+  "type": "E5_Event",
+  "title": "Komprador",
+  "time_span": {
+    "begin": "1862",
+    "end": "2018"
+  },
+  "actors": [],
+  "place": "Çin",
+  "discipline": "sosyoloji",
+  "core_sentence": "Komprador veya kompradore (); yatırım, ticaret veya ekonomi ya da siyasi sömürü yapan yabancı kuruluşlar için aracı olarak hareket eden kişidir.",
+  "detail_sentences": [
+    "Komprador veya kompradore (); yatırım, ticaret veya ekonomi ya da siyasi sömürü yapan yabancı kuruluşlar için aracı olarak hareket eden kişidir.",
+    "Aynı zamanda \"kompradore\" sözcüğü İspanyol sömürgecilerinin sömürgelerde kendilerinden yana iş yapmayı kabul etmiş yerlilere verdikleri addır.",
+    "Doğu ve Güney Doğu Asya'da Avrupalı bir şirket için çalışan yerli bir yönetici ve buna bağlı olarak dünyanın diğer bölgelerinde geniş ölçüde benzer roller oynayan sosyal gruplar kompradorlara örnek olarak verilebilir.",
+    "Kelimenin Doğu Asya'daki orijinal kullanımı, güney Çin'deki Guangzhou'da veya Portekiz'de Avrupalı hanelerde yerli halktan olan bir \"hizmetçi\"ye atıfta bulunmaktadır.",
+    "Makao'daki bu kişiler işverenlerinin mallarını takas etmek için pazara giderlerdi.",
+    "Bu terim daha sonra Doğu Asya'daki yabancı şirketler için çalışan sözleşmeli yerli tedarikçiler veya Doğu Asya'daki şirketlerin yerli yöneticileri anlamına gelecek şekilde evrilmiştir.",
+    "Kompradorlar, Güney Çin'de yabancı şirketler için çay, ipek, pamuk ve iplik alıp satarak ve yabancılara ait bankalarda çalışarak önemli görevlerde bulunmuşlardır.",
+    "Robert Hotung (1862-1956), on dokuzuncu yüzyılın sonlarında 'nin bir kompradoru olarak çalışmıştır (18-19. yüzyıllarda Çinli tüccarlara verilen isim Hong’du ve orada işleyen sistem Kanton Sistemiydi). 'nun sahibi iddiaya göre 35 yaşına geldiğinde \"İngiliz Hong Kongu\"'nun en zengin adamı oldu.",
+    "1906'da kurulan Li & Fung isimli Hong Kong firması, ilk dönemlerinde kısmen Canton kompradoru olarak faaliyet göstermiştir.",
+    "20'nci yüzyıldaki Marksist teorisyenler Doğu Asya dışındaki bölgelerdeki benzer ticaret sınıfları için \"komprador burjuvazi\" terimini kullanmışlardır.",
+    "Küreselleşmenin ortaya çıkması ve yayılması ile birlikte, \"komprador\" terimi, gelişmekte olan dünyadaki metropol sermayeye bağımlı ve karşılıklı çıkar ilişkileri içinde olan ticari grupları ve sınıfları ifade etmek için sözlüğe yeniden girmiştir.",
+    "Mısırlı Marksist Samir Amin (1931-2018) çalışmalarında çağdaş küresel ekonomide kompradorların rolünü tartışmıştır.",
+    "Buna ek olarak, Hint ekonomist Ashok Mitra (1928-2018) Hint yazılım endüstrisi ile bağlantılı firmaların sahiplerini ve yöneticilerini komprador olarak nitelendirmiştir.",
+    "Hindistan'daki yazılım endüstrisinin komprador \"nitelikleri\" ile giderek daha fazla özdeşleştirilmesi, sektörle ilişkili bazı kişilerin \"dot.compradors\" olarak etiketlenmesine yol açtığı iddia edilmiştir.",
+    "Marksist terminoloji, yabancı emperyal güçlerin çıkarlarına hizmet ettiği düşünülen bir \"komprador burjuvazisi\" ile yabancı emperyalizme karşı olduğu ve kendi ülkesinin bağımsızlığını desteklediği düşünülen (ve bu nedenle bazı koşullar altında sosyalist devrimcilerin kısa vadeli müttefiki olabilecek) bir \"ulusal burjuvazi\"yi karşı karşıya getirir.",
+    "Mikhail Delyagin 21. yüzyıl Rus devletini \"kapitalist komprador sistemli, kendi içinde bir komprador\" olarak nitelendirmiştir.",
+    "Çetin Altan, Onlar Uyanırken adlı kitabında komprador burjuvazisi için, \"İthalat, ihracat, yabancı firma temsilciliği ve sermaye ortaklığı, montaj sanayii biçimlerinde yürütülen bu kompradorluğun günümüzde en büyük koruyucusu Amerika'dır.\" diyerek Amerika'nın geri kalmış ülkelerdeki komprador burjuvalarının müttefiki olduğunu belirtmiştir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Komprador?oldid=35859050",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:32:08Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Komprador](https://tr.wikipedia.org/wiki/Komprador?oldid=35859050) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Komprador",
+    "oldid": 35859050,
+    "revision_timestamp": "2025-08-18T14:55:18Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Komprador?oldid=35859050",
+    "redirected_from": "Komprador",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Komprador",
+        "oldid": 35859050,
+        "permalink": "https://tr.wikipedia.org/wiki/Komprador?oldid=35859050"
+      }
+    ],
+    "record_id": "komprador"
+  }
+}

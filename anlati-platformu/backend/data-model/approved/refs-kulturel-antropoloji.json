@@ -1,0 +1,50 @@
+{
+  "record_id": "kulturel-antropoloji",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "antropoloji",
+      "title": "Antropoloji",
+      "score": 0.99,
+      "reason": "Ortak kavram: kültürel"
+    },
+    {
+      "id": "ekonomi-bilim-dali",
+      "title": "Ekonomi (bilim dalı)",
+      "score": 0.99,
+      "reason": "Ortak kavram: olmak"
+    },
+    {
+      "id": "bronis-aw-malinowski",
+      "title": "Bronisław Malinowski",
+      "score": 0.99,
+      "reason": "Ortak kavram: üzere"
+    },
+    {
+      "id": "kafatasi-olcumu",
+      "title": "Kafatası ölçümü",
+      "score": 0.99,
+      "reason": "Ortak kavram: yılları"
+    },
+    {
+      "id": "islevselcilik-sosyoloji",
+      "title": "İşlevselcilik (sosyoloji)",
+      "score": 0.99,
+      "reason": "Ortak kavram: ana"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "tip-sosyolojisi",
+      "title": "Tıp sosyolojisi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "siyaset-bilimi",
+      "title": "Siyaset bilimi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

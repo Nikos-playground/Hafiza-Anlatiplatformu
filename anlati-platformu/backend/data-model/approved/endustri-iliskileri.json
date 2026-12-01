@@ -1,0 +1,52 @@
+{
+  "id": "endustri-iliskileri",
+  "type": "E5_Event",
+  "title": "Endüstri ilişkileri",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "sosyoloji",
+  "core_sentence": "Üretime konu olan her yerde ortaya çıkan, sosyo-ekonomik çevreye bağlı olarak değişebilen, ücretli çalışanlar ile işverenler arasında yürütülen ve merkezinde ücret pazarlığı olan kurumsallaşmış ilişkiler bütünüdür.",
+  "detail_sentences": [
+    "Üretime konu olan her yerde ortaya çıkan, sosyo-ekonomik çevreye bağlı olarak değişebilen, ücretli çalışanlar ile işverenler arasında yürütülen ve merkezinde ücret pazarlığı olan kurumsallaşmış ilişkiler bütünüdür.",
+    "Burada “endüstri sektöründeki” işçi - işveren ilişkilerinin ve genel çalışma koşullarının belirlenmesi, düzenlenmesi ve daha iyiye yönlendirilmesi amaçlanırken, daha da “kurumsal” nitelikteki ilişkiler kastedilmektedir.",
+    "Kurumsal ilişkinin anlamı da en azından çalışan tarafın örgütlenmiş olması veya kendisi adına hareket edecek bir kuruma (sendika) sahip (üye) olmasıdır.",
+    "Kavram etimolojik olarak incelendiğinde de bu çerçevede kullanıldığı görülecektir.",
+    "Bu yaklaşım, literatürde endüstri ilişkilerinin dar anlamı olarak yerini almıştır.",
+    "Yani sadece “endüstri sektörü”ndeki kurumlaşmış işçi-işveren ilişkileri endüstri ilişkilerini dar anlamdaki tanımı olarak karşımıza çıkmaktadır.",
+    "İlk zamanlarda endüstri ilişkileri yalnızca endüstri sektörünü konu alsa da günümüzde gelişen yapısıyla çalışma hayatının tüm sektörlerini içine almaktadır.",
+    "Buna karşılık, endüstri ilişkileri sadece endüstri sektöründe değil, “tüm sektörlerde” çalışan ücretlilerin istihdam ilişkilerinden doğan her türlü “bireysel” ve “kolektif” ilişki ve bu ilişki çerçevesinde oluşan çalışma koşullarını inceleyen bir alan olarak geniş anlamda da kullanılmaktadır.",
+    "Geniş anlamdaki endüstri ilişkileri deyimi, ücretlilerin istihdam ilişkilerinden doğan çalışma hayatının hemen her konusunu ele aldığından “çalışma ilişkileri” veya “istihdam ilişkileri” yerine de kullanılmaktadır.",
+    "Endüstri ilişkileri kurumsallaşmış ilişkileri ifade ederken belli başlı ilkeleri göz önüne alır.",
+    "Kriz dönemlerinde yaşanan yeniliklerde doğrudan ekonomik anlamda etki yaratır.",
+    "İş, Güç Endüstri İlişkileri ve İnsan Kaynakları Dergisi"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/End%C3%BCstri_ili%C5%9Fkileri?oldid=34208085",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:52:19Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Endüstri ilişkileri](https://tr.wikipedia.org/wiki/End%C3%BCstri_ili%C5%9Fkileri?oldid=34208085) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Endüstri ilişkileri",
+    "oldid": 34208085,
+    "revision_timestamp": "2024-11-13T15:20:14Z",
+    "permalink": "https://tr.wikipedia.org/wiki/End%C3%BCstri_ili%C5%9Fkileri?oldid=34208085",
+    "redirected_from": "Endüstri ilişkileri",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Endüstri ilişkileri",
+        "oldid": 34208085,
+        "permalink": "https://tr.wikipedia.org/wiki/End%C3%BCstri_ili%C5%9Fkileri?oldid=34208085"
+      }
+    ],
+    "record_id": "endustri-iliskileri"
+  }
+}

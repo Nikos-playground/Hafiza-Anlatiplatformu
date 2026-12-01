@@ -1,0 +1,31 @@
+{
+  "record_id": "vinland-haritasi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "fra-mauro-haritasi",
+      "title": "Fra Mauro haritası",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "homo-rudolfensis",
+      "title": "Homo rudolfensis",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "joao-vaz-corte-real",
+      "title": "João Vaz Corte-Real",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "miguel-corte-real",
+      "title": "Miguel Corte-Real",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

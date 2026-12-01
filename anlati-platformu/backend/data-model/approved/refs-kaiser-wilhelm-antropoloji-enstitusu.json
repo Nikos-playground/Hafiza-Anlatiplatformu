@@ -1,0 +1,50 @@
+{
+  "record_id": "kaiser-wilhelm-antropoloji-enstitusu",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "erwin-schrodinger",
+      "title": "Erwin Schrödinger",
+      "score": 0.99,
+      "reason": "Ortak kavram: berlin"
+    },
+    {
+      "id": "hammurabi",
+      "title": "Hammurabi",
+      "score": 0.99,
+      "reason": "Ortak kavram: adlı"
+    },
+    {
+      "id": "emmanuelle-charpentier",
+      "title": "Emmanuelle Charpentier",
+      "score": 0.99,
+      "reason": "Ortak kavram: okudu"
+    },
+    {
+      "id": "bilim-tarihi-yaziciligi",
+      "title": "Bilim tarihi yazıcılığı",
+      "score": 0.99,
+      "reason": "Ortak kavram: erken"
+    },
+    {
+      "id": "turk-tarih-kurumu",
+      "title": "Türk Tarih Kurumu",
+      "score": 0.99,
+      "reason": "Ortak kavram: adıyla"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "holokost-1941",
+      "title": "Holokost",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kuantum-mekanigi-tarihi",
+      "title": "Kuantum mekaniği tarihi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

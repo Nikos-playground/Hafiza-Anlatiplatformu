@@ -1,0 +1,57 @@
+{
+  "id": "sudan-tarihi",
+  "type": "E5_Event",
+  "title": "Sudan tarihi",
+  "time_span": {
+    "begin": "1490",
+    "end": "2020"
+  },
+  "actors": [],
+  "place": "Mısır",
+  "discipline": "tarih",
+  "core_sentence": "Sudan tarihi, 2011'de bağımsız Güney Sudan devleti haline gelen devlet de dahil olmak üzere Sudan Cumhuriyeti topraklarını ifade eder.",
+  "detail_sentences": [
+    "Sudan tarihi, 2011'de bağımsız Güney Sudan devleti haline gelen devlet de dahil olmak üzere Sudan Cumhuriyeti topraklarını ifade eder.",
+    "Sudan toprakları coğrafi olarak daha geniş bir Afrika bölgesinin parçasıdır ve \"Sudan bölgesi\" terimiyle bilinir.",
+    "Terim Arapçadan türetilmiştir \"bilād as-sūdān veya \"siyahların ülkesi\" anlamına gelir.",
+    "Bazen Batı ve Orta Afrika'nın Sahel kuşağına atıfta bulunularak kullanılmıştır.",
+    "Modern Sudan Cumhuriyeti 1956'da kuruldu ve sınırlarını 1899'da kurulan İngiliz-Mısır Sudan'ından devraldı.",
+    "1899'dan önceki zamanlarda \"Sudan\" teriminin kullanımı esas olarak Türk Sudan'ı ve Mehdist Devleti ve Kuzey'de Mısır ile güneyde modern Uganda, Kenya ve Etiyopya'ya bitişik bölgeler arasında yer alan geniş ve değişen bir bölge için geçerliydi.",
+    "Kuzey Sudan'daki Nil bölgesi boyunca yer alan Kuş Krallığı'nın erken tarihi birkaç krallık döneminde siyasi olarak müttefik olduğu eski Mısır'ın tarihi ile iç içe geçmiş durumdadır.",
+    "Mısır'a yakınlığı sayesinde, Mısır'ın önemli 25. hanedanı ve altıncı yüzyılda üç Nübya krallığı Nobatia, Makuria ve Alodia Hıristiyanlaştırılmasıyla Yakın Doğu'nun daha geniş tarihine katılmıştır.",
+    "Hristiyanlaşmanın bir sonucu olarak, Eski Nübye dili, kaydedilen en eski Nil-Sahra dilidir (en eski kayıtlar Kıpti alfabesinin bir uyarlamasında sekizinci yüzyıla dayanır).",
+    "İslam, Sudan Kızıldeniz kıyılarında ve bitişik bölgelerde 7. yüzyıldan itibaren zaten mevcuttu.",
+    "Nil Vadisi, Hristiyan krallıklarının düşüşünün ardından 14.-15. yüzyıla kadar İslamlaşmaya uğramadı.",
+    "Bu krallıkların yerini 16. yüzyılın başlarında Nil Vadisi'nin ve Doğu Çölü'nün büyük bölümlerini kontrol eden Sennar Sultanlığı alırken, Darfur krallıkları Sudan'ın batı kısmını kontrol ediyordu.",
+    "Güney bölgelerde iki küçük krallık ortaya çıktı; 1490 yılında Shilluk Krallığı ve 1750 yılında Taqali.",
+    "Ancak hem kuzey hem de güney bölgeler 1820'lerde Mısırlı Muhammed Ali tarafından ele geçirildi.",
+    "Muhammed Ali ve haleflerinin baskıcı yönetimi, Türk-Mısır ve İngiliz yöneticilere karşı kin uyandırdı ve 1881'de Muhammed Ahmed tarafından kurulan Mehdist Devlet'in kurulmasına yol açtı.",
+    "1956'daki bağımsızlığından bu yana Sudan'da, Birinci Sudan İç Savaşı (1955–1972), İkinci Sudan İç Savaşı (1983–2005), Darfur Savaşı (2003–2010), 9 Temmuz 2011'de Güney Sudan'ın ayrılması yaşandı ve ardından başka bir iç savaş yaşandı (2013-2020).",
+    "Sudan'dan fotoğraflar LIFE, 1947'de Sudan'ı Ziyaret Etti Archived – Life dergisinden slayt gösterisi Güney Sudan: Bir Siyasi Hakimiyet Tarihi - Bir Kendi Kaderini Tayin Vakası, (Riek Machar) Sudan'da İç Savaş: Ekolojik Bozulmanın Etkisi Darfur Üzerine Multimedya Sunumu Bağımsız Sudan'ın tarihi Archived"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Sudan_tarihi?oldid=33803936",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:48:07Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Sudan tarihi](https://tr.wikipedia.org/wiki/Sudan_tarihi?oldid=33803936) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Sudan tarihi",
+    "oldid": 33803936,
+    "revision_timestamp": "2024-09-16T15:56:13Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Sudan_tarihi?oldid=33803936",
+    "redirected_from": "Sudan tarihi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Sudan tarihi",
+        "oldid": 33803936,
+        "permalink": "https://tr.wikipedia.org/wiki/Sudan_tarihi?oldid=33803936"
+      }
+    ],
+    "record_id": "sudan-tarihi"
+  }
+}

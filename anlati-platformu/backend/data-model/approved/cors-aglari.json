@@ -1,0 +1,55 @@
+{
+  "id": "cors-aglari",
+  "type": "E5_Event",
+  "title": "CORS Ağları",
+  "time_span": {
+    "begin": "1992",
+    "end": "2020"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "bilim",
+  "core_sentence": "CORS Ağları, Gerçek Zamanlı Ulusal Sabit GNSS Ağları veya Sürekli Çalışan Referans İstasyonları (), genellikle internet üzerinden gerçek zamanlı düzeltme verileri sağlayan küresel konumlandırma ağıdır.",
+  "detail_sentences": [
+    "CORS Ağları, Gerçek Zamanlı Ulusal Sabit GNSS Ağları veya Sürekli Çalışan Referans İstasyonları (), genellikle internet üzerinden gerçek zamanlı düzeltme verileri sağlayan küresel konumlandırma ağıdır.",
+    "Bu ağlar yapı ve çalışma sistemleri gereği sürekli aktiftir.",
+    "Çalışma prensibi elektronik ölçüm cihazlarının GNSS uydularından aldıkları ham veri üzerinde anlık hesaplamalar yaparak gerçek zamanlı düzeltme verilerini geri yollamasına dayalıdır.",
+    "Bu düzeltme verileri sayesinde GNSS yapıları ile belirlenen santimetre hassasiyet düzeyindeki konum belirleme işlemi milimetre düzeyine kadar daha hassas bir konum belirleme işlemine dönmektedir.",
+    "1992 yılında Ulusal Jeodezi Araştırma Kurumu tarafından deniz taşıtlarının konumlandırılması maksadıyla CORS ağı kurulmaya başlandı.",
+    "1996 yılında Amerika Birleşik Devleti'nde yaklaşık 50 istasyon hizmet veriyordu ve konumsal hassasiyetleri 3&nbsp;cm yatay ve 5&nbsp;cm dikey olarak belirlenmişti.",
+    "2020 itibarıyla Amerika Birleşik Devleti'nde çevrimiçi olarak yaklaşık 2000'den fazla Sürekli İşletim Referans İstasyonu bulunmaktadır.",
+    "Türkiye'de genel olarak istasyon hizmetini sağlayan TUSAGA-AKTİF projesi, Tapu ve Kadastro Genel Müdürlüğü ile Harita Genel Müdürlüğü ortak çalışma yürütmektedir.",
+    "Şu an Türkiye'de ve KKTC genelinde 158 adet CORS GNSS sabit istasyonu bulunmaktadır.",
+    "TUSAGA-Aktif (Türkiye Ulusal Gnnss Ağı Aktif) adıyla hizmet veren CORS sisteminde doğrulama bilgilerine ulaşabilmek için herhangi bir operatörün internete bağlı bir sim kartına ihtiyaç duyulmaktadır.",
+    "Sistem abonelik ücreti karşılığında hizmet vermektedir.",
+    "CORS teknolojisi daha çok harita ölçüm cihazlarında kullanılmaktadır.",
+    "GNSS / GPS yapılı cihazlarda yaygın olarak kullanılan bu teknoloji; GNSS teknolojisini kullanan cihazların almış oldukları koordinat bilgilerini GSM altyapısını kullanarak internet üzerinden CORS sabit istasyonlarına bağlanır.",
+    "Bu bağlanma sonrası cihaz tarafından yollanılan ham veriyi kendi referans bilgisine göre düzeltmesi ile sağlanır ve tekrar GNSS teknolojisini kullanan elektronik cihaza veriler düzeltilmiş halde geri yollanır.",
+    "Bu süreçten sonra ölçüm cihazı düzeltilmiş koordinatları kullanarak kullanıcısına daha hassas konum belirleme işlemi sağlamaktadır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/CORS_A%C4%9Flar%C4%B1?oldid=29621825",
+  "license": "CC-BY-SA-3.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:05:21Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - CORS Ağları](https://tr.wikipedia.org/wiki/CORS_A%C4%9Flar%C4%B1?oldid=29621825) sayfasından alınmış olup, CC-BY-SA-3.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "CORS Ağları",
+    "oldid": 29621825,
+    "revision_timestamp": "2023-04-21T14:35:51Z",
+    "permalink": "https://tr.wikipedia.org/wiki/CORS_A%C4%9Flar%C4%B1?oldid=29621825",
+    "redirected_from": "CORS Ağları",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "CORS Ağları",
+        "oldid": 29621825,
+        "permalink": "https://tr.wikipedia.org/wiki/CORS_A%C4%9Flar%C4%B1?oldid=29621825"
+      }
+    ],
+    "record_id": "cors-aglari"
+  }
+}

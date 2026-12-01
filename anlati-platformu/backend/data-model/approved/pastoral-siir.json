@@ -1,0 +1,53 @@
+{
+  "id": "pastoral-siir",
+  "type": "E5_Event",
+  "title": "Pastoral şiir",
+  "time_span": {
+    "begin": "2000",
+    "end": "2000"
+  },
+  "actors": [],
+  "place": "Çin",
+  "discipline": "edebiyat",
+  "core_sentence": "Türk edebiyatında ilk pastoral şiir Abdülhak Hamit Tarhan'ın 1878 yılında yazdığı Sahra adlı eseridir.",
+  "detail_sentences": [
+    "Türk edebiyatında ilk pastoral şiir Abdülhak Hamit Tarhan'ın 1878 yılında yazdığı Sahra adlı eseridir.",
+    "Şiir, roman, hikâye, tiyatro, mektup, makale, seyahat; fıkra; hayrat; sohbet gibi edebî türlerin hepsi pastoral bir görüşle yazılabilir.",
+    "Edebiyatımızda idil denilebilecek pastoral şiirler varsa da eglog tarzı şiir yoktur.",
+    "Bunu Tevfik Fikret denemiş ancak pek başarılı olamamıştır. Recaizade Mahmut Ekrem, Yahya Kemal, Behçet Necatigil, Cahit Külebi başarılı pastoral şiir örnekleri vermişlerdir.",
+    "Batıda, pastoral şiirlerden doğrudan doğruya tabiat manzaralarını canlandıran idil; karşılıklı konuşma tarzında yazılan pastoral manzumelere eglog denilir.",
+    "Kır, çoban hayatını, tabiat güzelliklerini tanıtıp sevdirmek gayesini taşıyan edebî eserlerdir.",
+    "Eglog: Şairin duygularını bir çobanla konuşuyormuş gibi anlatmasına Eglog denir.",
+    "Pastorale) doğa güzelliklerini anlatan şiirlerdir.",
+    "Doğaya karşı bir sevgi, bir imrenme söz konusudur.",
+    "Bu kelime için Türk Dil Kurumu çobanlama karşılığı önermektedir.",
+    "İdil: Şairin doğa karşısında duygulanmasını anlatmasına idil denir.",
+    "Yanık bir kaval sesi geliyordu uzaktan",
+    "Derdi dağlardan aşkın, ak abalı bir çobandan",
+    "İniyordu yemyeşil, dumanlı bir yamaçtan"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Pastoral_%C5%9Fiir?oldid=37065938",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Pastoral şiir](https://tr.wikipedia.org/wiki/Pastoral_%C5%9Fiir?oldid=37065938) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Pastoral şiir",
+    "oldid": 37065938,
+    "revision_timestamp": "2026-04-24T18:09:05Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Pastoral_%C5%9Fiir?oldid=37065938",
+    "redirected_from": "Pastoral şiir",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Pastoral şiir",
+        "oldid": 37065938,
+        "permalink": "https://tr.wikipedia.org/wiki/Pastoral_%C5%9Fiir?oldid=37065938"
+      }
+    ]
+  }
+}

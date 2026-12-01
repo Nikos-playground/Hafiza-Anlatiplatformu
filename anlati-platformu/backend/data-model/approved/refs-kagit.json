@@ -1,0 +1,50 @@
+{
+  "record_id": "kagit",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "versay-baris-antlasmasi",
+      "title": "Versay Barış Antlaşması",
+      "score": 0.99,
+      "reason": "Ortak kavram: avrupa"
+    },
+    {
+      "id": "dunya-savasi",
+      "title": "Dünya savaşı",
+      "score": 0.99,
+      "reason": "Ortak kavram: avrupa"
+    },
+    {
+      "id": "karlomayn-ms800",
+      "title": "Şarlman'ın taç giymesi",
+      "score": 0.97,
+      "reason": "Ortak kavram: avrupa"
+    },
+    {
+      "id": "apacik-radyo",
+      "title": "Apaçık Radyo",
+      "score": 0.93,
+      "reason": "Ortak kavram: ardından"
+    },
+    {
+      "id": "bilim-muzesi",
+      "title": "Bilim müzesi",
+      "score": 0.93,
+      "reason": "Ortak kavram: spanya"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "reform-1517",
+      "title": "Protestan Reformu: Luther'in 95 tezi",
+      "score": 0.92,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bilim-akademisi",
+      "title": "Bilim Akademisi",
+      "score": 0.85,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "record_id": "tanzimat-edebiyati",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "ara-nesil-edebiyat",
+      "title": "Ara nesil (edebiyat)",
+      "score": 0.99,
+      "reason": "Ortak kavram: görülen"
+    },
+    {
+      "id": "turk-edebiyatinda-siir",
+      "title": "Türk edebiyatında şiir",
+      "score": 0.99,
+      "reason": "Ortak kavram: uzun"
+    },
+    {
+      "id": "turk-edebiyati",
+      "title": "Türk edebiyatı",
+      "score": 0.99,
+      "reason": "Ortak kavram: halk"
+    },
+    {
+      "id": "milli-edebiyat-zevk-ve-anlayisini-surduren-siir",
+      "title": "Millî Edebiyat zevk ve anlayışını sürdüren şiir",
+      "score": 0.99,
+      "reason": "Ortak kavram: dönemde"
+    },
+    {
+      "id": "sik-halk-edebiyati",
+      "title": "Âşık halk edebiyatı",
+      "score": 0.99,
+      "reason": "Ortak kavram: kültürel"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "iii-ahmed",
+      "title": "III. Ahmed",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "tanzimat-1839",
+      "title": "Tanzimat Fermanı'nın okunması (1839)",
+      "score": 0.94,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

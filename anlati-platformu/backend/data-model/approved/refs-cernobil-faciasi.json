@@ -1,0 +1,50 @@
+{
+  "record_id": "cernobil-faciasi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "cernobil-1986",
+      "title": "Çernobil felaketi",
+      "score": 0.99,
+      "reason": "Ortak kavram: yakınlarındaki"
+    },
+    {
+      "id": "bilim-radyoaktivite-1896",
+      "title": "Radyoaktivite: Curie ve Becquerel",
+      "score": 0.99,
+      "reason": "Ortak kavram: gelen"
+    },
+    {
+      "id": "kazan-tataristan",
+      "title": "Kazan, Tataristan",
+      "score": 0.99,
+      "reason": "Ortak kavram: cumhuriyeti"
+    },
+    {
+      "id": "sovyetler-birligi-ulusal-ekonomi-yuksek-sovyeti",
+      "title": "Sovyetler Birliği Ulusal Ekonomi Yüksek Sovyeti",
+      "score": 0.99,
+      "reason": "Ortak kavram: şekilde"
+    },
+    {
+      "id": "turbofan",
+      "title": "Turbofan",
+      "score": 0.99,
+      "reason": "Ortak kavram: nedeniyle"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "hadis",
+      "title": "Hadis",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "semerkant",
+      "title": "Semerkant",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

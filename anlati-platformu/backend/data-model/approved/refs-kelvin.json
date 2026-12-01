@@ -1,0 +1,49 @@
+{
+  "record_id": "kelvin",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "aeronomi",
+      "title": "Aeronomi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "agir-silah",
+      "title": "Ağır silah",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "angela-n-h-creager",
+      "title": "Angela N. H. Creager",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "antroposofik-tip",
+      "title": "Antroposofik tıp",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "arthur-schawlow",
+      "title": "Arthur Schawlow",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "association-for-computing-machinery",
+      "title": "Association for Computing Machinery",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "astral-seyahat",
+      "title": "Astral seyahat",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

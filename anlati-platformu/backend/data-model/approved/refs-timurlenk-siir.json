@@ -1,0 +1,50 @@
+{
+  "record_id": "timurlenk-siir",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "kuzgun-siir",
+      "title": "Kuzgun (şiir)",
+      "score": 0.99,
+      "reason": "Ortak kavram: adıyla"
+    },
+    {
+      "id": "turk-edebiyatinda-siir",
+      "title": "Türk edebiyatında şiir",
+      "score": 0.99,
+      "reason": "Ortak kavram: bilinen"
+    },
+    {
+      "id": "han-duvarlari-siir",
+      "title": "Han Duvarları (şiir)",
+      "score": 0.91,
+      "reason": "Ortak kavram: türk"
+    },
+    {
+      "id": "epik-siir",
+      "title": "Epik şiir",
+      "score": 0.84,
+      "reason": "Ortak kavram: türk"
+    },
+    {
+      "id": "pastoral-siir",
+      "title": "Pastoral şiir",
+      "score": 0.84,
+      "reason": "Ortak kavram: türk"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "komunist-1848",
+      "title": "Komünist Manifesto",
+      "score": 0.74,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "timur-imparatorlugu",
+      "title": "Timur İmparatorluğu",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

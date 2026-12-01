@@ -1,0 +1,50 @@
+{
+  "record_id": "manken",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "crotone",
+      "title": "Crotone",
+      "score": 0.99,
+      "reason": "Ortak kavram: kişidir"
+    },
+    {
+      "id": "fil-ayagi-cernobil",
+      "title": "Fil Ayağı (Çernobil)",
+      "score": 0.78,
+      "reason": "Ortak kavram: rağmen"
+    },
+    {
+      "id": "turlerin-kokeni",
+      "title": "Türlerin Kökeni",
+      "score": 0.71,
+      "reason": "Ortak kavram: ancak"
+    },
+    {
+      "id": "troya-muzesi",
+      "title": "Troya Müzesi",
+      "score": 0.66,
+      "reason": "Ortak kavram: deki"
+    },
+    {
+      "id": "kriz-2008",
+      "title": "2008 Küresel Finans Krizi",
+      "score": 0.63,
+      "reason": "Ortak kavram: yüksek"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "istanbul-saglik-ve-teknoloji-universitesi",
+      "title": "İstanbul Sağlık ve Teknoloji Üniversitesi",
+      "score": 0.62,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "altinci-filo-protestolari",
+      "title": "Altıncı Filo protestoları",
+      "score": 0.61,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

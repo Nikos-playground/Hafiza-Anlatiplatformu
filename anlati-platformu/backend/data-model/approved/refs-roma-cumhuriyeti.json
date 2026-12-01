@@ -1,0 +1,50 @@
+{
+  "record_id": "roma-cumhuriyeti",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "platon-mo387",
+      "title": "Platon'un Akademia'sı",
+      "score": 0.99,
+      "reason": "Ortak kavram: avrupa"
+    },
+    {
+      "id": "jul-sezar-suikasti",
+      "title": "Jül Sezar suikastı",
+      "score": 0.99,
+      "reason": "Ortak kavram: karşı"
+    },
+    {
+      "id": "irtidad",
+      "title": "İrtidad",
+      "score": 0.99,
+      "reason": "Ortak kavram: örgütler"
+    },
+    {
+      "id": "marcus-junius-brutus",
+      "title": "Marcus Junius Brutus",
+      "score": 0.99,
+      "reason": "Ortak kavram: sonunda"
+    },
+    {
+      "id": "platon-akademisi",
+      "title": "Platon Akademisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: roma"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "sezar-mo44",
+      "title": "Sezar'ın öldürülmesi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "stoacilik",
+      "title": "Stoacılık",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

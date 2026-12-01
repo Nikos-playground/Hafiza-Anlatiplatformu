@@ -1,0 +1,37 @@
+{
+  "record_id": "meksika-devrimi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "aden-protektorasi",
+      "title": "Aden Protektorası",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "balikesir-hutbesi",
+      "title": "Balıkesir Hutbesi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "darulkurra",
+      "title": "Darülkurra",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "iki-savas-arasi-donem",
+      "title": "İki savaş arası dönem",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "imparatorluk-cagi-18751914",
+      "title": "İmparatorluk Çağı: 1875–1914",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

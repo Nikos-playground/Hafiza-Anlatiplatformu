@@ -1,0 +1,50 @@
+{
+  "record_id": "rekin-teksoy",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "ilahi-komedya-1321",
+      "title": "İlahi Komedya: yüz kantoluk yolculuk (1321)",
+      "score": 0.99,
+      "reason": "Ortak kavram: biri"
+    },
+    {
+      "id": "kral-john",
+      "title": "Kral John",
+      "score": 0.99,
+      "reason": "Ortak kavram: adlı"
+    },
+    {
+      "id": "mevlana-celaleddin-i-rumi",
+      "title": "Mevlânâ Celâleddîn-i Rûmî",
+      "score": 0.99,
+      "reason": "Ortak kavram: adlı"
+    },
+    {
+      "id": "servicen-efendi",
+      "title": "Serviçen Efendi",
+      "score": 0.99,
+      "reason": "Ortak kavram: adlı"
+    },
+    {
+      "id": "thomas-jefferson",
+      "title": "Thomas Jefferson",
+      "score": 0.99,
+      "reason": "Ortak kavram: biri"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "istanbul-fetih-1453",
+      "title": "İstanbul'un Fethi (1453)",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "nancy-cartwright-filozof",
+      "title": "Nancy Cartwright (filozof)",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

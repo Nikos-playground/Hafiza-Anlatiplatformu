@@ -1,0 +1,50 @@
+{
+  "record_id": "mansa-musa",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "hac-islam",
+      "title": "Hac (İslam)",
+      "score": 0.99,
+      "reason": "Ortak kavram: slam"
+    },
+    {
+      "id": "islam-fetih-636",
+      "title": "Yermük Savaşı",
+      "score": 0.88,
+      "reason": "Ortak kavram: slam"
+    },
+    {
+      "id": "islam-in-altin-cagi",
+      "title": "İslam'ın Altın Çağı",
+      "score": 0.86,
+      "reason": "Ortak kavram: altın"
+    },
+    {
+      "id": "ebu-bekir",
+      "title": "Ebû Bekir",
+      "score": 0.8,
+      "reason": "Ortak kavram: slam"
+    },
+    {
+      "id": "i-muaviye",
+      "title": "I. Muâviye",
+      "score": 0.8,
+      "reason": "Ortak kavram: slam"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "abbasiler",
+      "title": "Abbâsîler",
+      "score": 0.77,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "timur-imparatorlugu",
+      "title": "Timur İmparatorluğu",
+      "score": 0.75,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

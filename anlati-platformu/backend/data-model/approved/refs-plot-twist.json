@@ -1,0 +1,49 @@
+{
+  "record_id": "plot-twist",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "guvenilmez-anlatici",
+      "title": "Güvenilmez anlatıcı",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "hatali-baskahraman",
+      "title": "Hatalı başkahraman",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kentsel-roman",
+      "title": "Kentsel roman",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kokserek",
+      "title": "Kökserek",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "komedi-romani",
+      "title": "Komedi romanı",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kurgu-yazimi",
+      "title": "Kurgu yazımı",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kurgusal-olmayan-roman",
+      "title": "Kurgusal olmayan roman",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

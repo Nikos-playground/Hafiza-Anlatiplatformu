@@ -1,0 +1,50 @@
+{
+  "id": "mana",
+  "type": "E5_Event",
+  "title": "Mana",
+  "time_span": {
+    "begin": "2000",
+    "end": "2000"
+  },
+  "actors": [],
+  "place": "Dünya",
+  "discipline": "mantik",
+  "core_sentence": "Misyoner Robert Henry Codrington mana tanımını teferruatlı olarak ilk kez 1891 yılında The Melanesians: Studies in their Anthropology and Folk-Lore eserinde yapmıştır.",
+  "detail_sentences": [
+    "Misyoner Robert Henry Codrington mana tanımını teferruatlı olarak ilk kez 1891 yılında The Melanesians: Studies in their Anthropology and Folk-Lore eserinde yapmıştır.",
+    "Medeniyeti açıklarken, maddenin ötesinde; mana, insan-tabiat ilişkisi ve muayyen bir varlık tasavvurunu ifade eder ifadesi mevcuttur.",
+    "İslam dini mana kavramını açıklarken öz kriterlerini kullanırken Batı, Melanezya ve Polinezya mitolojisine göre ölçülendirir. Sihir, mistisizm, büyü, metafizik ve doğaüstü güçler kavramları ile manayı ilişkilendirir.",
+    "Mana; Codrington göre; fiziksel güçten tamamen farklı, her türlü iyilik ve kötülük için hareket eden ve sahip olmanın veya kontrol etmenin en büyük avantajı olan bir güç\" tür.",
+    "Mana (Arapça: المعنا), anlam, içyüz ve akla yakın sebep.",
+    "Mana, zahiri ve batıni diye iki çeşittir.",
+    "Mana, felsefe ile açıklanmaya çalışılsa dahi yeterli değildir.",
+    "1936'da Ian Hogbin ise mananın evrensel olmadığını iddia etmiştir.",
+    "Felsefenin evrelerinden kabul edilen teolojik bölümde adı bulunsa da diğer evrelerle açıklanamaz.",
+    "Bakıldığında ilk görülüp fark edilen cisim, nesnedir.",
+    "Dışarıdan görülmeyip kalbe doğmasıyla bilinir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Mana?oldid=35798735",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Mana](https://tr.wikipedia.org/wiki/Mana?oldid=35798735) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Mana",
+    "oldid": 35798735,
+    "revision_timestamp": "2025-08-09T09:32:42Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Mana?oldid=35798735",
+    "redirected_from": "Mana",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Mana",
+        "oldid": 35798735,
+        "permalink": "https://tr.wikipedia.org/wiki/Mana?oldid=35798735"
+      }
+    ]
+  }
+}

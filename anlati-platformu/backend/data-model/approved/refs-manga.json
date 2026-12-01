@@ -1,0 +1,50 @@
+{
+  "record_id": "manga",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "manga-2",
+      "title": "MaNga+",
+      "score": 0.99,
+      "reason": "Ortak kavram: adlı"
+    },
+    {
+      "id": "web-sunucusu",
+      "title": "Web sunucusu",
+      "score": 0.99,
+      "reason": "Ortak kavram: özel"
+    },
+    {
+      "id": "lil-mama",
+      "title": "Lil Mama",
+      "score": 0.99,
+      "reason": "Ortak kavram: adlı"
+    },
+    {
+      "id": "magna-carta-holy-grail",
+      "title": "Magna Carta... Holy Grail",
+      "score": 0.99,
+      "reason": "Ortak kavram: yerini"
+    },
+    {
+      "id": "mikroislemci",
+      "title": "Mikroişlemci",
+      "score": 0.99,
+      "reason": "Ortak kavram: adıyla"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "turkiye-de-anayasal-surec",
+      "title": "Türkiye'de anayasal süreç",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "openai",
+      "title": "OpenAI",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

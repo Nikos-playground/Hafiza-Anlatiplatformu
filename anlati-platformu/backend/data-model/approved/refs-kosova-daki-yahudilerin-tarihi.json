@@ -1,0 +1,31 @@
+{
+  "record_id": "kosova-daki-yahudilerin-tarihi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "abhazya-prensligi",
+      "title": "Abhazya Prensliği",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ace-sultanligi",
+      "title": "Açe Sultanlığı",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "i-mihail-eflak-voyvodasi",
+      "title": "I. Mihail (Eflak voyvodası)",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "orta-avrupa-mutfagi",
+      "title": "Orta Avrupa mutfağı",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

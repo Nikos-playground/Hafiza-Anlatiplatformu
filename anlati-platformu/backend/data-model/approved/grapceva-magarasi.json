@@ -1,0 +1,65 @@
+{
+  "id": "grapceva-magarasi",
+  "type": "E5_Event",
+  "title": "Grapčeva mağarası",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "tarih",
+  "core_sentence": "Grapčeva mağarası (Hırvatça : Grapčeva spilja), Neolitik ve Tunç Çağı arkeolojik sit alanıdır.",
+  "detail_sentences": [
+    "Grapčeva mağarası (Hırvatça : Grapčeva spilja), Neolitik ve Tunç Çağı arkeolojik sit alanıdır.",
+    "Mağarada üç farklı tarih öncesi kültür keşfedildi: Nakovan, Cetina ve Hvar kültürü.",
+    "İnsan yerleşiminin en eski izleri 2,5 metre derinlikte bulundu ve bu buluntular arasında Hvar kültürü çanak çömleklerinin kırmızı boyalı iki parçası da dahil olmak üzere az sayıda parçalanmış çanak çömlek buluntuları yer almaktadır.",
+    "Bu parçalar üzerinde yapılan radyokarbon tarihlemesi, mağaranın MÖ ~6000 yılları civarında kullanıldığını ortaya çıkardı.",
+    "2,5 ila 1,5 metre derinlikte klasik Hvar kültürünün izleri ile karşılaşıldı.",
+    "En yaygın buluntular çanak çömlek parçaları ve ağız ve gövde üzeri kırmızı boya ile süslenmiş yarım yuvarlak, siyah cilalı kaselerdi.",
+    "Kaba çanak çömlek parçaları da aynı şekilde siyah cilalıydı, ancak kırmızı boya yerine kesiklerle süslenmişti.",
+    "Tabakanın üst kısmında siyah cilalı yüzey üzerinde beyaz boya kullanıldığı görülmüştür.",
+    "Özellikle ilginç olan, orta Neolitik Vela Spila boyalı seramiklerine benzeyen, geometrik motifli, çok renkli boyalı ince seramik bir kasenin bulunmasıydı ve bu iki grup arasındaki ilişkiyi akla getiriyordu.",
+    "Kırmızı boyalı ince parçalar MÖ ~5000'e, beyaz boyalı seramikler ise MÖ ~4500'e tarihlendirilmiştir.",
+    "1,5 ila 1,4 metre derinlikte bulunan buluntular, karışık çanak çömlek parçalarını içermektedir.",
+    "Yukarıda bahsedilen beyaz ve kırmızı boyalı parçalar klasik Hvar kültürünü temsil etmektedir, ancak Nakovan kültürünün yivleriyle süslenmiş bikonik kaselerle karıştırılır.",
+    "Tabaka MÖ 4300-4200 arasına tarihlenebilir.",
+    "Nakovan ve Cetina kültürü buluntuları.",
+    "Ayırt edilebilen dördüncü katman 1.4 ile 1.1 metre derinlikte olup, saf Nakovan kültür çanak çömlek parçalarını içerir.",
+    "Bu parçalar yuvarlak omuzlu, silindirik boyunlu ve yivli bezemelere sahip çanaklar ile gövdesinin alt kısmında dikey yiv veya kesiklerle bezenmiş bikonik çanaklar ve plastik kaburgalar ile temsil edilmektedir.",
+    "Mutlak tarihleme bu tabakayı MÖ 4. binyılın ikinci kısmına yerleştirmektedir.",
+    "Erken Cetina kültürüne ait parçalı buluntular 1,1 ile 0,9 metre derinlikte bulunmuştur.",
+    "Çoğunlukla ince duvarlı ve kurdele benzeri süslemeli küçük kaselerle temsil edilmiştir.",
+    "4. binyılın ilk yarısına tarihlendirilmiştir.",
+    "MÖ ~2500 yıllarına tarihlenen Erken Tunç Çağı buluntuları iki tip kase ile temsil edilmektedir.",
+    "İlk tip, konik, hafif kavisli, düzleştirilmiş ağız kenarlı ve şerit benzeri kulplu kaselerdi.",
+    "İkinci tip, boyun ve omuzu birbirine bağlayan silindirik boyunlu ve kurdele benzeri kulplu küçük kaselerdi.",
+    "Her iki tip de neredeyse her zaman bezemesizdi.",
+    "Orta Tunç Çağı buluntuları parçalı ve bezemesizdir ve bulunduktan sonra yeniden yapılmamıştır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Grap%C4%8Deva_ma%C4%9Faras%C4%B1?oldid=38638855",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:51:57Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Grapčeva mağarası](https://tr.wikipedia.org/wiki/Grap%C4%8Deva_ma%C4%9Faras%C4%B1?oldid=38638855) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Grapčeva mağarası",
+    "oldid": 38638855,
+    "revision_timestamp": "2026-11-20T12:47:08Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Grap%C4%8Deva_ma%C4%9Faras%C4%B1?oldid=38638855",
+    "redirected_from": "Grapčeva mağarası",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Grapčeva mağarası",
+        "oldid": 38638855,
+        "permalink": "https://tr.wikipedia.org/wiki/Grap%C4%8Deva_ma%C4%9Faras%C4%B1?oldid=38638855"
+      }
+    ],
+    "record_id": "grapceva-magarasi"
+  }
+}

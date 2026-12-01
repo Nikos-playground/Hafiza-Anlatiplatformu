@@ -1,0 +1,50 @@
+{
+  "record_id": "dante-2",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "fransiz-1789",
+      "title": "Fransız Devrimi",
+      "score": 0.99,
+      "reason": "Ortak kavram: olmuştur"
+    },
+    {
+      "id": "bilim-yapayzekaderin-1956",
+      "title": "Yapay Zekâ: Dartmouth Konferansı",
+      "score": 0.9,
+      "reason": "Ortak kavram: çeşitli"
+    },
+    {
+      "id": "sik-halk-edebiyati",
+      "title": "Âşık halk edebiyatı",
+      "score": 0.88,
+      "reason": "Ortak kavram: kalan"
+    },
+    {
+      "id": "klasik-ekonomi",
+      "title": "Klasik ekonomi",
+      "score": 0.72,
+      "reason": "Ortak kavram: olsa"
+    },
+    {
+      "id": "karma-ekonomi",
+      "title": "Karma ekonomi",
+      "score": 0.66,
+      "reason": "Ortak kavram: çeşitli"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "wittgenstein-1921",
+      "title": "Wittgenstein: Tractatus",
+      "score": 0.66,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "radyo-galaksisi",
+      "title": "Radyo galaksisi",
+      "score": 0.64,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

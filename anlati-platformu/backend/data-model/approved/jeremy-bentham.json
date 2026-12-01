@@ -1,0 +1,54 @@
+{
+  "id": "jeremy-bentham",
+  "type": "E5_Event",
+  "title": "Jeremy Bentham",
+  "time_span": {
+    "begin": "1748",
+    "end": "1832"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "antropoloji",
+  "core_sentence": "Jeremy Bentham (15 Şubat 1748-6 Haziran 1832), İngiliz faydacı filozof, hukukçu ve toplum reformucusu.",
+  "detail_sentences": [
+    "Jeremy Bentham (15 Şubat 1748-6 Haziran 1832), İngiliz faydacı filozof, hukukçu ve toplum reformucusu.",
+    "İnsanları, rasyonel bir biçimde kendi çıkarlarını izleyen ve faydalarını en yüksek noktaya getirmeye çalışan canlılar olarak görüyordu.",
+    "Faydacılığın kurucusu olarak da bilinir.",
+    "Hayvan haklarının ilk savunucularındandır ve liberalizmin gelişiminde büyük katkıda bulunmuştur.",
+    "Medeni hukukun reform yoluyla herkese güvenlik, eşitlik ve huzur sağlayacağını düşünüyordu.",
+    "Ölümünden sonra mumyalanmayı ve kurulmasına yardımcı olduğu okulun bir salonunda cam bir kutuda sergilenmeyi vasiyet etti.",
+    "1791'de dünyanın en kaba adamı seçildi.",
+    "Az sayıda gardiyanın çok sayıda mahpusu gözetlemesini sağlamak üzere \"denetim evi\" anlamında panopticon adını verdiği daire planlı bir yapı tasarladı.",
+    "Bu tasarım birkaç katlık tek odalı hücrelerden oluşan bir halka üzerine kuruluydu.",
+    "Her hücre bu halkanın iç kısmına açıktı ve halkanın dış cephesindeki duvarda birer pencere vardı.",
+    "Halkanın ortasında mahpuslardan tamamen saklanmış konumdaki gözlemcilerin kaldığı bir nöbet kulesi yer almaktaydı.",
+    "Panopticon'un temelinde yatan ilke, tek odalı hücrenin içindeki sakine saklanacak hiçbir yer bırakmaması, buna karşılık dış cephedeki duvarın penceresinden gelen dış ışığın kuledeki nöbetçilere mahpusun her hareketinin iyi aydınlatılmış bir silüetini izleme olanağını sağlamasıydı.",
+    "Bentham'ın yaklaşımına göre, gözlemlenen her yanlış davranışının ceza getireceğini bilen, ama davranışlarının aslında ne zaman gözlemlendiğini bilmeyen mahpusun aklını başına toplayarak her zaman izleniyormuşçasına davranmaktan başka çaresi yoktu.",
+    "Böylece mahpus bizzat kendi hareketlerini kollamak durumunda kalacaktı."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Jeremy_Bentham?oldid=38694033",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:45:39Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Jeremy Bentham](https://tr.wikipedia.org/wiki/Jeremy_Bentham?oldid=38694033) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Jeremy Bentham",
+    "oldid": 38694033,
+    "revision_timestamp": "2026-11-24T22:14:18Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Jeremy_Bentham?oldid=38694033",
+    "redirected_from": "Jeremy Bentham",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Jeremy Bentham",
+        "oldid": 38694033,
+        "permalink": "https://tr.wikipedia.org/wiki/Jeremy_Bentham?oldid=38694033"
+      }
+    ],
+    "record_id": "jeremy-bentham"
+  }
+}

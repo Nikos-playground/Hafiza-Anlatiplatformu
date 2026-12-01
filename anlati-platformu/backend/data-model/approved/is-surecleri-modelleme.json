@@ -1,0 +1,67 @@
+{
+  "id": "is-surecleri-modelleme",
+  "type": "E5_Event",
+  "title": "İş süreçleri modelleme",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "sosyoloji",
+  "core_sentence": "İş süreci yönetimi ve sistem mühendisliği'ndeki iş süreci modellemesi (İSM), bir kuruluşun süreçleri temsil etme etkinliğidir.",
+  "detail_sentences": [
+    "İş süreci yönetimi ve sistem mühendisliği'ndeki iş süreci modellemesi (İSM), bir kuruluşun süreçleri temsil etme etkinliğidir.",
+    "Böylece mevcut iş süreçleri analiz edilebilir, iyileştirilebilir ve otomatikleştirilebilir.",
+    "İSM genellikle modelleme disiplininde uzmanlık sağlayan iş analistlerince, modellenen süreçler hakkında özel bilgili konu uzmanlarınca veya daha yaygını her ikisinin de olduğu bir ekip tarafından tarafından yapılır.",
+    "Alternatif şekilde süreç modeli, işlem madenciliği araçları kullanılarak doğrudan olay günlüklerinden türetilebilir.",
+    "İş hedefi, genellikle kaliteyi artırmak veya işçilik, malzeme, hurda veya sermaye maliyetleri gibi maliyetleri azaltmak için süreç hızını artırmak veya döngü süresini azaltmaktır.",
+    "Uygulamada, iş süreci modellemeye yatırım yapmak için bir yönetim kararı genellikle bir bilgi teknolojisi projesi için gereksinimleri belgeleme ihtiyacından kaynaklanır.",
+    "Değişim yönetimi programları, genellikle iyileştirilmiş herhangi bir iş sürecini uygulamaya koymak için kullanılır.",
+    "Yazılım tasarımındaki ilerlemelerle, İSM modelleri vizyonunun uygulanabilirliği (ve simülasyonlar ve gidiş-dönüş mühendislik yeteneği ile) gitgide gerçeğe yaklaşmaktadır.",
+    "İş modeli, ekonomik, sosyal ve/veya diğer değer biçimlerini yaratmak için bir çerçevedir.",
+    "Bu nedenle 'iş modeli' terimi, amaç, teklifler, stratejiler, altyapı, organizasyon yapıları, ticaret uygulamaları ve operasyonel süreçler ve politikalar dahil olmak üzere bir işletmenin temel konularını temsil eden çok çeşitli resmi ve gayri resmi açıklamalarda kullanılır.",
+    "En temel anlamda iş modeli, şirketin varlığını sürdürebilmesini yani gelir elde etmesini sağlayan iş yapma yöntemidir.",
+    "İş modeli, şirketin değer zincirinde nerede konumlandığını belirterek nasıl para kazandığını açıklar.",
+    "İş süreci, belirli bir müşteri veya müşteriler için belirli bir hizmet veya ürünü (belirli bir amaca hizmet eden) üreten ilgili, yapılandırılmış faaliyetler veya görevlerin toplamıdır.",
+    "Üç ana iş süreci türü vardır: Bir sistemin işleyişini yöneten yönetim süreçleri.",
+    "Tipik yönetim süreçleri arasında kurumsal yönetim ve stratejik yönetim yer alır.",
+    "Çekirdek iş'i ve birincil değer akışını oluşturan işletme süreçleri.",
+    "Tipik işletme süreçleri satın alma, üretim, pazarlama ve satış'tır.",
+    "Temel süreçleri destekleyen destekleyici süreçler.",
+    "Örnekler arasında muhasebe, işe alma ve teknik destek vardır.",
+    "İşleri analiz edip yapılışında herkes tarafından örnek alınabilecek metotlar geliştirilerek süreçlerin iyileştirilmesi ve modellenmesi çalışmalarıdır.",
+    "Çünkü aslında yaşantımız da bir sistemdir.",
+    "Sistem kavramı ise girdileri işlenerek çıktılara dönüştürülmesi olduğu için işleme aşaması tamamıyla bir süreç tanımını doğurur.",
+    "Sürecin tanımını yapacak olursak bir iç veya dış müşteriye değer üreten veya mevcut değerine değer katan faaliyettir.",
+    "Sistem ve süreç kavramlarını birleştirecek olursak sistem içindeki faaliyetlerin tümüne süreç dendiğini söyleyebiliriz.",
+    "İş süreçleri modelleme, herhangi bir süreçi yeniden veya geliştirerek belirli bir formatta ifade etme çalışmasıdır.",
+    "Bir süreç modeli geliştirmek için format aşağıdaki gibidir.",
+    "Sürecin amacı Sürecin kapsamı Sürecin sahibi Sürecin elemanları Sürecin girdileri Sürecin çıktıları Sürecin eylemleri Sürecin tedarikçileri Sürecin müşterileri Sürecin hedefleri Sürecin performans göstergeleri"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/%C4%B0%C5%9F_s%C3%BCre%C3%A7leri_modelleme?oldid=36959482",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:08:08Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - İş süreçleri modelleme](https://tr.wikipedia.org/wiki/%C4%B0%C5%9F_s%C3%BCre%C3%A7leri_modelleme?oldid=36959482) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "İş süreçleri modelleme",
+    "oldid": 36959482,
+    "revision_timestamp": "2026-03-21T14:42:07Z",
+    "permalink": "https://tr.wikipedia.org/wiki/%C4%B0%C5%9F_s%C3%BCre%C3%A7leri_modelleme?oldid=36959482",
+    "redirected_from": "İş süreçleri modelleme",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "İş süreçleri modelleme",
+        "oldid": 36959482,
+        "permalink": "https://tr.wikipedia.org/wiki/%C4%B0%C5%9F_s%C3%BCre%C3%A7leri_modelleme?oldid=36959482"
+      }
+    ],
+    "record_id": "is-surecleri-modelleme"
+  }
+}

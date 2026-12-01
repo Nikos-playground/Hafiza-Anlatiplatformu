@@ -1,0 +1,50 @@
+{
+  "record_id": "turk-tarihi-kronolojisi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "dunya-siyasi-tarihi",
+      "title": "Dünya siyasi tarihi",
+      "score": 0.99,
+      "reason": "Ortak kavram: var"
+    },
+    {
+      "id": "turk-askeri-tarihi",
+      "title": "Türk askerî tarihi",
+      "score": 0.99,
+      "reason": "Ortak kavram: stanbul"
+    },
+    {
+      "id": "turkiye-de-arkeoloji",
+      "title": "Türkiye'de arkeoloji",
+      "score": 0.99,
+      "reason": "Ortak kavram: stanbul"
+    },
+    {
+      "id": "mustafa-kemal-ataturk-2",
+      "title": "Mustafa Kemal Atatürk",
+      "score": 0.99,
+      "reason": "Ortak kavram: stanbul"
+    },
+    {
+      "id": "istanbul-tarihi",
+      "title": "İstanbul tarihi",
+      "score": 0.99,
+      "reason": "Ortak kavram: stanbul"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "rekin-teksoy",
+      "title": "Rekin Teksoy",
+      "score": 0.85,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "sunnilik",
+      "title": "Sünnilik",
+      "score": 0.77,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

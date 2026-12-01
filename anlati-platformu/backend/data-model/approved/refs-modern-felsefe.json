@@ -1,0 +1,50 @@
+{
+  "record_id": "modern-felsefe",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "perennial-felsefe",
+      "title": "Perennial felsefe",
+      "score": 0.99,
+      "reason": "Ortak kavram: felsefe"
+    },
+    {
+      "id": "orta-cag-felsefesi",
+      "title": "Orta Çağ felsefesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: modern"
+    },
+    {
+      "id": "dogruluk-felsefe",
+      "title": "Doğruluk (felsefe)",
+      "score": 0.99,
+      "reason": "Ortak kavram: felsefe"
+    },
+    {
+      "id": "analitik-felsefe",
+      "title": "Analitik felsefe",
+      "score": 0.99,
+      "reason": "Ortak kavram: felsefe"
+    },
+    {
+      "id": "naif-kume-teorisi",
+      "title": "Naif küme teorisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: değildir"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "kaiser-wilhelm-antropoloji-enstitusu",
+      "title": "Kaiser Wilhelm Antropoloji Enstitüsü",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "dunya-tarihi-alan",
+      "title": "Dünya tarihi (alan)",
+      "score": 0.98,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "record_id": "iki-savas-arasi-donem",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "balikesir-hutbesi",
+      "title": "Balıkesir Hutbesi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "colonia-dignidad",
+      "title": "Colonia Dignidad",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "darulkurra",
+      "title": "Darülkurra",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "dogu-pakistan",
+      "title": "Doğu Pakistan",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "imparatorluk-cagi-18751914",
+      "title": "İmparatorluk Çağı: 1875–1914",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

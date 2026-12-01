@@ -1,0 +1,50 @@
+{
+  "record_id": "matematigin-temelleri",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "matematik-konularinin-listesi",
+      "title": "Matematik konularının listesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: temel"
+    },
+    {
+      "id": "matematiksel-mantik",
+      "title": "Matematiksel mantık",
+      "score": 0.99,
+      "reason": "Ortak kavram: temel"
+    },
+    {
+      "id": "bilim-tarihi-yaziciligi",
+      "title": "Bilim tarihi yazıcılığı",
+      "score": 0.99,
+      "reason": "Ortak kavram: adlı"
+    },
+    {
+      "id": "fundamenta-mathematicae",
+      "title": "Fundamenta Mathematicae",
+      "score": 0.96,
+      "reason": "Ortak kavram: matematik"
+    },
+    {
+      "id": "oklid-mo300",
+      "title": "Öklid: Geometrinin temelleri",
+      "score": 0.93,
+      "reason": "Ortak kavram: adlı"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "makroekonomi",
+      "title": "Makroekonomi",
+      "score": 0.76,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ms-79-vezuv-yanardagi-patlamasi",
+      "title": "MS 79 Vezüv Yanardağı patlaması",
+      "score": 0.66,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

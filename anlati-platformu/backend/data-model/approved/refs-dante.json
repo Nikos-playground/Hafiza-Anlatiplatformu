@@ -1,0 +1,50 @@
+{
+  "record_id": "dante",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "michelangelo",
+      "title": "Michelangelo",
+      "score": 0.99,
+      "reason": "Ortak kavram: yaşında"
+    },
+    {
+      "id": "rekin-teksoy",
+      "title": "Rekin Teksoy",
+      "score": 0.83,
+      "reason": "Ortak kavram: talya"
+    },
+    {
+      "id": "yedinci-hacli-seferi",
+      "title": "Yedinci Haçlı Seferi",
+      "score": 0.8,
+      "reason": "Ortak kavram: bulunan"
+    },
+    {
+      "id": "seriat",
+      "title": "Şeriat",
+      "score": 0.79,
+      "reason": "Ortak kavram: karşı"
+    },
+    {
+      "id": "dunya-bellegi-programi",
+      "title": "Dünya Belleği Programı",
+      "score": 0.79,
+      "reason": "Ortak kavram: bulunan"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "londra-ekonomi-okulu",
+      "title": "Londra Ekonomi Okulu",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "galileo-1609",
+      "title": "Galileo'nun teleskopu",
+      "score": 0.65,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

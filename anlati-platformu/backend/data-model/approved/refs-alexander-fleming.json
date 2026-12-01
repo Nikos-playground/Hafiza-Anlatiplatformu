@@ -1,0 +1,50 @@
+{
+  "record_id": "alexander-fleming",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "kriz-2008",
+      "title": "2008 Küresel Finans Krizi",
+      "score": 0.99,
+      "reason": "Ortak kavram: yılının"
+    },
+    {
+      "id": "bilim-radyoaktivite-1896",
+      "title": "Radyoaktivite: Curie ve Becquerel",
+      "score": 0.99,
+      "reason": "Ortak kavram: zaman"
+    },
+    {
+      "id": "bilim-penisilin-1928",
+      "title": "Penisilin: Fleming'in Keşfi",
+      "score": 0.99,
+      "reason": "Ortak kavram: her"
+    },
+    {
+      "id": "mana",
+      "title": "Mana",
+      "score": 0.9,
+      "reason": "Ortak kavram: eden"
+    },
+    {
+      "id": "akiskanlar-mekanigi-tarihi",
+      "title": "Akışkanlar mekaniği tarihi",
+      "score": 0.82,
+      "reason": "Ortak kavram: den"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "tolstoy-1869",
+      "title": "Tolstoy: Savaş ve Barış",
+      "score": 0.78,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "irtidad",
+      "title": "İrtidad",
+      "score": 0.75,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "record_id": "oruc",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "dilci-felsefe",
+      "title": "Dilci felsefe",
+      "score": 0.99,
+      "reason": "Ortak kavram: olup"
+    },
+    {
+      "id": "aile-benzerligi",
+      "title": "Aile benzerliği",
+      "score": 0.91,
+      "reason": "Ortak kavram: zaman"
+    },
+    {
+      "id": "islam-da-kurban",
+      "title": "İslam'da kurban",
+      "score": 0.89,
+      "reason": "Ortak kavram: her"
+    },
+    {
+      "id": "holokost-1941",
+      "title": "Holokost",
+      "score": 0.86,
+      "reason": "Ortak kavram: döneminde"
+    },
+    {
+      "id": "turkiye-de-tek-partili-donem",
+      "title": "Türkiye'de tek partili dönem",
+      "score": 0.74,
+      "reason": "Ortak kavram: dışında"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "dizi-televizyon",
+      "title": "Dizi (televizyon)",
+      "score": 0.73,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ozel-gorelilik",
+      "title": "Özel görelilik",
+      "score": 0.71,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

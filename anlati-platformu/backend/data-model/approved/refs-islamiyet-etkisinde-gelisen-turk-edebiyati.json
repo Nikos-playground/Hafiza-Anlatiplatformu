@@ -1,0 +1,50 @@
+{
+  "record_id": "islamiyet-etkisinde-gelisen-turk-edebiyati",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "turk-halk-edebiyati",
+      "title": "Türk halk edebiyatı",
+      "score": 0.99,
+      "reason": "Ortak kavram: devam"
+    },
+    {
+      "id": "islamiyet-oncesi-turk-edebiyati",
+      "title": "İslamiyet öncesi Türk edebiyatı",
+      "score": 0.99,
+      "reason": "Ortak kavram: slamiyet"
+    },
+    {
+      "id": "turk-edebiyati",
+      "title": "Türk edebiyatı",
+      "score": 0.99,
+      "reason": "Ortak kavram: slam"
+    },
+    {
+      "id": "sovyetler-birligi-nde-edebiyat",
+      "title": "Sovyetler Birliği'nde edebiyat",
+      "score": 0.99,
+      "reason": "Ortak kavram: alanında"
+    },
+    {
+      "id": "musluman",
+      "title": "Müslüman",
+      "score": 0.99,
+      "reason": "Ortak kavram: slam"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "islam-kulturu",
+      "title": "İslam kültürü",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "jul-sezar-in-rubicon-u-gecisi",
+      "title": "Jül Sezar'ın Rubicon'u geçişi",
+      "score": 0.91,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "viyana-cevresi",
+  "type": "E5_Event",
+  "title": "Viyana Çevresi",
+  "time_span": {
+    "begin": "1922",
+    "end": "1936"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "bilim",
+  "core_sentence": "Viyana Çevresi, 1922'de Viyana Üniversitesi'nde profesör olarak görev yapan Moritz Schlick'in önderliğinde toplanan bir grup teorisyen, matematikçi ve filozof.",
+  "detail_sentences": [
+    "Viyana Çevresi, 1922'de Viyana Üniversitesi'nde profesör olarak görev yapan Moritz Schlick'in önderliğinde toplanan bir grup teorisyen, matematikçi ve filozof.",
+    "Gelişen felsefi yön, mantıksal pozitivizm veya mantıksal deneycilik olarak adlandırıldı.",
+    "Grubun ileri gelenleri Rudolf Carnap, Otto Neurath, Friedrich Waismann, Philipp Frank, Olga Hahn-Neurath, Hans Hahn, Richard von Mises, Victor Kraft ve Karl Menger'di.",
+    "1929'da grup Viyana Çevresi adı altında ortaya çıktı.",
+    "Moritz Schlick 1936'da kendi öğrencilerinden biri olan Hans Nelböck tarafından öldürüldüğünde, çevre dağıldı.",
+    "Viyana Çevresi, pozitivizm, önermeler mantığı ve anlambilim gibi konularla ilgilendi.",
+    "Ernst Mach, Henri Poincaré, Gottlob Frege, Bertrand Russell ve Ludwig Wittgenstein'ı düşünce öncüleri olarak kabul ettiler.",
+    "1930'ta Carnap, Neurath ve Hahn grubun manifestosunu yazdı.",
+    "Aynı yıl Erkenntnis adında bir dergiyi de çıkarmaya başladılar.",
+    "Analitik felsefe veya mantıksal pozitivizm, o zamanlar iki ana felsefe akımından biriydi.",
+    "Dolayısıyla grup, Hans Reichenbach, Carl Gustav Hempel, Alfred Tarski, Karl Popper ve W.V.O Quine tarafından ziyaret edildi.",
+    "Grup, analitik felsefe yapma tarzını İngilizce konuşan dünya dışına taşımayı başarmıştır.",
+    "Özellikle İskandinav ülkelerinde felsefenin bu tarzda yapılmasını sağlamıştır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Viyana_%C3%87evresi?oldid=32640856",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:23:21Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Viyana Çevresi](https://tr.wikipedia.org/wiki/Viyana_%C3%87evresi?oldid=32640856) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Viyana Çevresi",
+    "oldid": 32640856,
+    "revision_timestamp": "2024-05-01T04:23:46Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Viyana_%C3%87evresi?oldid=32640856",
+    "redirected_from": "Viyana Çevresi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Viyana Çevresi",
+        "oldid": 32640856,
+        "permalink": "https://tr.wikipedia.org/wiki/Viyana_%C3%87evresi?oldid=32640856"
+      }
+    ],
+    "record_id": "viyana-cevresi"
+  }
+}

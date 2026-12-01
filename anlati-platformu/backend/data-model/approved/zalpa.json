@@ -1,0 +1,55 @@
+{
+  "id": "zalpa",
+  "type": "E5_Event",
+  "title": "Zalpa",
+  "time_span": {
+    "begin": "MÖ 1700",
+    "end": "MÖ 1700"
+  },
+  "actors": [],
+  "place": "İstanbul",
+  "discipline": "tarih",
+  "core_sentence": "Zalpa, Karadeniz Bölgesinde yere alan Hitit antik kenti.",
+  "detail_sentences": [
+    "Zalpa, Karadeniz Bölgesinde yere alan Hitit antik kenti.",
+    "Zalpa, Hititlere ait bir şehir devleti.",
+    "Kızılırmak'ın Karadenize döküldüğü yerde yani bugünkü Bafra ilçesi sınırlarında olduğu tahmin edilen antik bir kent.",
+    "Zalpa'yı bulabilmek için İstanbul Üniversitesi Edebiyat Fakültesi 30 yıldır Bafra İkiztepe'de kazı yapmaktadır.",
+    "Çok önemli objelere rağmen bugün için bu antik kente ulaşılamadı.",
+    "Tahmin edilen odur ki, bu Hitit şehri, Bafra yakınlarındaki \"Asar Kale\" civarındadır.",
+    "Özellikle 'Paşaşeyh höyüğü'nde de bol miktarda bulunan Hitit keramikleri, bölgede olması gereken büyük bir Hitit yerleşkesini doğrular niteliktedir.",
+    "Hititler, şehirlerini Kızılırmak kavsi boyunca kurmuşlardır.",
+    "Zalpa MÖ 1700'lü yıllarda Anadolu'nun üç büyük şehrinden biri olduğunu söylemek mümkündür.",
+    "Anadolu'da iki ayrı Zalpa kenti olduğu düşünülmektedir.",
+    "Bazı tabletlerde zalpa halpa diye de yazılmıştır.",
+    "Tarihçiler bu durumu yanlışlıkla yazılmış diye yorumlamaktadırlar.",
+    "Bu durum gaziantep civarında aranan hitit kenti zalpa kentinin bazı dillerde halpa diye anıldığını düşündürmektedir.",
+    "Halpa kenti kummuh krallığının göller bölgesindedir.",
+    "Günümüzde Adıyaman ilinin Gölbaşı gölleri civarındadır..."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında. Artık cümleler denetimde kaldırıldı.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Zalpa?oldid=37220676",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:34:58Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Zalpa](https://tr.wikipedia.org/wiki/Zalpa?oldid=37220676) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Zalpa",
+    "oldid": 37220676,
+    "revision_timestamp": "2026-05-26T20:01:11Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Zalpa?oldid=37220676",
+    "redirected_from": "Zalpa",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Zalpa",
+        "oldid": 37220676,
+        "permalink": "https://tr.wikipedia.org/wiki/Zalpa?oldid=37220676"
+      }
+    ],
+    "record_id": "zalpa"
+  }
+}

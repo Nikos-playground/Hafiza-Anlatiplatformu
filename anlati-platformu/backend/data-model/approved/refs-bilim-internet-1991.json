@@ -1,0 +1,35 @@
+{
+  "record_id": "bilim-internet-1991",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "internet-1991",
+      "type": "E5_Event",
+      "title": "World Wide Web'in doğuşu",
+      "score": 0.6,
+      "reason": "İnternet ve WWW"
+    },
+    {
+      "id": "bilim-transistor-1947",
+      "type": "E5_Event",
+      "title": "Transistör: Bell Labs",
+      "score": 0.6,
+      "reason": "Elektronik ve dijital"
+    },
+    {
+      "id": "bilim-bilgisayar-1945",
+      "type": "E5_Event",
+      "title": "Bilgisayar: ENIAC",
+      "score": 0.6,
+      "reason": "Bilgisayar ve internet"
+    },
+    {
+      "id": "bilim-web-1991",
+      "type": "E5_Event",
+      "title": "World Wide Web: Tim Berners-Lee",
+      "score": 0.6,
+      "reason": "Web ve internet"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

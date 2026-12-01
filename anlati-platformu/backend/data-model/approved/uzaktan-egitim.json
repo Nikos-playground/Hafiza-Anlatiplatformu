@@ -1,0 +1,65 @@
+{
+  "id": "uzaktan-egitim",
+  "type": "E5_Event",
+  "title": "Uzaktan eğitim",
+  "time_span": {
+    "begin": "1700",
+    "end": "2022"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "sosyoloji",
+  "core_sentence": "Uzaktan eğitim öğrenenlerin zaman ve mekan bağlamında birbirlerinden ve öğrenme kaynaklarından uzak olduğu eğitim modelidir.",
+  "detail_sentences": [
+    "Uzaktan eğitim öğrenenlerin zaman ve mekan bağlamında birbirlerinden ve öğrenme kaynaklarından uzak olduğu eğitim modelidir.",
+    "Uzaktan eğitimin gelişim evreleri incelendiğinde geçmişinin sanıldığından daha eskiye dayandığı; içeriğin sunumu ve kullanılan teknolojilere beş ana döneme ayrıldığı görülmektedir.",
+    "Birinci dönem,1700'lü yılların ilk çeyreğinde ortaya çıkan yazışarak eğitimin sağlandığı ve özellikle posta hizmetlerinde yaşanan gelişmelerin önemli etkilerinin olduğu dönemdir.",
+    "İkinci dönem ise 1900'lü yılların ilk çeyreğinde radyo ve televizyonun yaygınlaşması ile kitlesel eğitimin öne çıktığı dönemdir.",
+    "Üçüncü dönem, 1960 ve 1970'li yıllarda açık üniversitelerin ortaya çıkmasıyla yaşanan gelişmeleri nitelemektedir.",
+    "Dördüncü dönem 1980'li yıllarla beraber ortaya çıkan telekonferans teknolojileriyle yaşanmıştır.",
+    "Son olarak beşinci dönem ise 1900'lü yıllarla başlayan ve bilgi ve iletişim teknolojilerinde yaşanan gelişmeler doğrultusunda özellikle bilgisayar, İnternet ve diğer iletişim araçlarının yaygın olarak kullanıldığı dönemi nitelemektedir.",
+    "Uzaktan eğitim, disiplinler arası bir alandır ve öğrenen, öğreten ve öğrenme kaynaklarının birbirinden uzakta olmasından dolayı ortaya çıkan sınırlılığı ortadan kaldırabilmek için farklı teknolojileri kullanır.",
+    "Uzaktan eğitimin bu özelliği kavramın bir çatı kavram olarak ortaya çıkmasına neden olmuş; yazışarak öğrenme, tele öğrenme, e-öğrenme, m-öğrenme, çevrimiçi öğrenme, esnek öğrenme gibi kavramları da nitelemek için kullanılmıştır.",
+    "Çoğu zaman uzaktan eğitin ile açık ve uzaktan öğrenme kavramları birbiri yerine kullanılsa da, uzaktan eğitim daha çok kurumsal ve yapısal organizasyona; açık ve uzaktan öğrenme ise bireysel özerklik, esneklik ve kuramsal paradigmaya odaklanan şemsiye bir kavramdır .",
+    "Günümüzde özellikle bilgisayar ve çevrimiçi teknolojilerle kullanılan hali en yaygın halidir ve sağladığı yaşam boyu öğrenme fırsatları ile eğitimde ana akımın bir parçası olmuştur.",
+    "Uzaktan eğitim sisteminde sanal üniversite, sanal sınıf, sanal sınıf, teleseminar gibi kavramlar yaygındır.",
+    "Teknolojik alt yapının yanı sıra açık ve uzaktan öğrenmede öğrenenin kendi kendine öğrenme becerileri, özerkliği ve süreç içerisindeki etkileşim örüntülerinin analizi (öğrenme analitikleri ) pedagojik tasarımın temel bileşenleri arasında yer alır .",
+    "Türkiye'de uzaktan eğitimin tarihi cumhuriyetin ilk yıllarına dayanmaktadır.",
+    "Uzaktan eğitim süreçlerinde kullanılan yaygın teknolojiler ve uzaktan eğitim alanında yaşanan gelişmeler dikkate alındığında Türkiye'de uzaktan eğitimin temelde 4 dönemde incelenebileceği görülmektedir.",
+    "Dönem -Tartışma ve öneriler: Kavramsal (1923-1955) II.",
+    "Dönem -Yazışarak: Mektupla (1956-1975) III.",
+    "Dönem - Görsel-işitsel araçlarla: Radyo-Televizyon (1976-1995) IV.",
+    "Dönem - Bilişim tabanlı: İnternet-Web (1996-…) V.",
+    "Dönem - Dijital Dönüşüm ve yapay zeka (2020-...): 1982 yılında Anadolu Üniversitesi, 2010 yılında ise Atatürk Üniversitesi ve İstanbul Üniversitesi'nde kurulan Açıköğretim fakülteleri uzaktan eğitimin Türkiye'de gelişmesine büyük katkı sağlanmış, farklı üniversitelerde kurulan uzaktan eğitim merkezleri ise bu gelişimi desteklemiştir.",
+    "Koronavirüs salgınında uzun süreli olarak zorunlu şekilde uzaktan eğitim uygulanmıştır.",
+    "Dönem COVID-19 pandemisiyle birlikte acil uzaktan öğretimden kurumsal dijitalleşmeye geçiş; kitlesel açık çevrimiçi dersler (MOOC), öğrenme analitikleri ve yapay zekâ tabanlı uyarlanabilir öğrenme ortamlarının entegrasyonu temsil eder .",
+    "Salgın sonrası dönemde ise, 2022 itibariyle üretken yapay zekânın hızla gelişmesi ve eğitime entegre olmasıyla birlikte, açık ve uzaktan öğrenme ortamlarında kişiselleştirilmiş öğrenme deneyimleri, içerik üretimi ve kurumsal süreçlerde yapay zekâ teknolojilerinin kullanımı yaygınlaşmıştır.",
+    "Artık makine öğrenmesi algoritmaları ile kitlesel verilerin analizi ve yüksek doğrulukta tahminlerle desteklene sistemlere geçilmektedir .",
+    "Uzaktan eğitim teorileri ve felsefesi Uzaktan eğitimin tarihsel gelişimi Uzaktan eğitimin ticari ortamlardaki uygulamaları Senkron uzaktan eğitim Asenkron uzaktan eğitim Açık Öğretim Lisesi Mesleki Açık Öğretim Lisesi Öğrenim Yönetim Sistemi Kitlesel Açık Çevrimiçi Ders E-MYO SCORM Transaksiyonel uzaklık"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Uzaktan_e%C4%9Fitim?oldid=38456398",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:41:27Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Uzaktan eğitim](https://tr.wikipedia.org/wiki/Uzaktan_e%C4%9Fitim?oldid=38456398) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Uzaktan eğitim",
+    "oldid": 38456398,
+    "revision_timestamp": "2026-11-04T05:10:00Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Uzaktan_e%C4%9Fitim?oldid=38456398",
+    "redirected_from": "Uzaktan eğitim",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Uzaktan eğitim",
+        "oldid": 38456398,
+        "permalink": "https://tr.wikipedia.org/wiki/Uzaktan_e%C4%9Fitim?oldid=38456398"
+      }
+    ],
+    "record_id": "uzaktan-egitim"
+  }
+}

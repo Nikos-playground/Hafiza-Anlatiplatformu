@@ -1,0 +1,52 @@
+{
+  "id": "ayetullah",
+  "type": "E5_Event",
+  "title": "Ayetullah",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "Irak",
+  "discipline": "din",
+  "core_sentence": "Ayetullah (Arapça: آية الله; Farsça: آيت&zwnj;الله Āyatollāh), İsnâaşeriyye'de Şii din adamlarının yüksek rütbeli olanları için kullanılan bir unvandır.",
+  "detail_sentences": [
+    "Ayetullah (Arapça: آية الله; Farsça: آيت&zwnj;الله Āyatollāh), İsnâaşeriyye'de Şii din adamlarının yüksek rütbeli olanları için kullanılan bir unvandır.",
+    "Yaygın olarak Usulî kolunda kullanılır.",
+    "İran ve Irak'ta Şiilik'te onur ünvanı olarak kullanılırken 20. yüzyılda geniş bir dağılıma sahip olmuştur.",
+    "İran'da dinî bir makam olarak da bilinir.",
+    "Ayetullah ünvanına sahip insanların fetva verme yetkisi vardır.",
+    "Tarihte ilk defa Allâme el-Hillî için ayetullah ünvanı kullanılmıştır.",
+    "Ayetullah, Allah'ın ayeti (delili) demektir.",
+    "Ayetullah ünvanı, ulema topluluğunun fikir birliğine dayanarak hocası tarafından verilir.",
+    "Ayetullah ünvanı kazananlar Kur'an, sünnet, icma ve akıl (Sünnilerdeki kıyas) başta olmak üzere fıkıh usulünden hareket ederek içtihat etme hakkına sahiplerdir.",
+    "Uzmanlık alanında havza ilmiye (houze-ye ilmi)'de öğretmenliği yapabilir ve istiftalara karşı fetva verebilir.",
+    "Günümüzde İran'da 1.000 civarında ayetullah vardır.",
+    "En önemli Ayetullahlar fıkıh usulü toplaması olan “Risale” (رسالة توضيح المسائل) yazmasıyla Büyük Ayetullah (Arapça: آية &zwnj;الله العظمی âyetullâhi'l-uzmâ) diğer tabirle merci-i taklid (مرجع تقليد / Marja Dini مرجع ديني Marja Taqlid) seçilebilirler."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Ayetullah?oldid=37643444",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:39:01Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Ayetullah](https://tr.wikipedia.org/wiki/Ayetullah?oldid=37643444) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Ayetullah",
+    "oldid": 37643444,
+    "revision_timestamp": "2026-07-30T21:02:52Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Ayetullah?oldid=37643444",
+    "redirected_from": "Ayetullah",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Ayetullah",
+        "oldid": 37643444,
+        "permalink": "https://tr.wikipedia.org/wiki/Ayetullah?oldid=37643444"
+      }
+    ],
+    "record_id": "ayetullah"
+  }
+}

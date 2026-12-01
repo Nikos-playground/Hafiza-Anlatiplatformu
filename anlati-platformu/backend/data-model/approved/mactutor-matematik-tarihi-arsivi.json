@@ -1,0 +1,67 @@
+{
+  "id": "mactutor-matematik-tarihi-arsivi",
+  "type": "E5_Event",
+  "title": "MacTutor Matematik Tarihi Arşivi",
+  "time_span": {
+    "begin": "1960",
+    "end": "2016"
+  },
+  "actors": [],
+  "place": "Londra",
+  "discipline": "tarih",
+  "core_sentence": "MacTutor Matematik Tarihi arşivi, John J.",
+  "detail_sentences": [
+    "MacTutor Matematik Tarihi arşivi, John J.",
+    "Robertson tarafından sağlanan ve İskoçya'daki St Andrews Üniversitesi tarafından barındırılan bir web sitesidir.",
+    "Birçok tarihsel ve çağdaş matematikçi hakkında ayrıntılı biyografilerin yanı sıra ünlü eğriler ve Matematik tarihindeki çeşitli konular hakkında bilgiler içerir.",
+    "Matematik Tarihi arşivi, aynı yazarların HyperCard veri tabanı olan Matematiksel MacTutor sisteminin bir sonucuydu ve yazarlara 1994'te Avrupa Akademik Yazılım ödülünü kazandırdı.",
+    "2015 yılında O'Connor ve Robertson, çalışmaları için Londra Matematik Derneği'nin Hirst Ödülü'nü kazandı.",
+    "Hirst Ödülü için yapılan alıntı arşivi \"matematik tarihinde en yaygın kullanılan ve etkili web tabanlı kaynak\" olarak adlandırılır.",
+    "Çok iyi organize edilmiş bir sitedir, esas olarak yaklaşık 3000 matematikçi ve bilim insanı şahsiyetin, genellikle çok doğru ve eksiksiz bir biyografi koleksiyonundan oluşmaktadır.",
+    "Bunlardan 140'tan fazlası Kadın Matematikçilere ait biyografilerdir.",
+    "Biyografilere çeşitli şekillerde erişilebilir: alfabetik bir listeden, 2016 itibarıyla eski Mısırdan 1960'lara kadar olan dönemi kapsayan 37 sayfa halinde düzenlenmiş ve yaklaşık 800 olayı bildiren bir kronolojiden, çok etkili zaman çizelgeleri ile, karakterlerin doğum yerlerini gösteren ve uygun bağlantılar aracılığıyla biyografilerine bakmanıza izin veren etkileşimli haritalardan SWISH adlı bir iç arama motoru kullanarak.",
+    "Biyografik koleksiyona eklenecek bu bölümlerden ilki, 60'ın üzerinde ünlü matematiksel eğriye adanmıştır.",
+    "Her bir eğri veya eğri ailesi, en az bir grafik, ifade ve diğer ilişkili eğrilere referanslar içeren bir sayfada işlenir.",
+    "Farklı parametre değerlerine karşılık gelen değişkenleri etkileşimli olarak incelemenizi sağlayan birkaç Java uygulaması da vardır.",
+    "Matematiksel nesneler, teoriler, problemler, dönemler, ülkeler, matematik tarihi ve bazı özel konular üzerine 100'den fazla tarihi makale dizisi oldukça önemlidir.",
+    "Bu makaleler aynı zamanda biyografilere erişimi de kolaylaştırır.",
+    "Bu sayfalar için MacTutor tarihsel sayfalarının KWIC (KeyWord In Context) dizinine bakın.",
+    "Zamanla eklenen bir başka ilginç bölüm ise 90'dan fazla matematik topluluğuna adanmış, alfabetik ve kronolojik bir listeden erişilebilen makalelerden oluşuyor (ikincisinden ilk ikisi Platon Akademisi ve Akademi dei Lincei'dir).",
+    "Bir bölüm, karakterlerden başlayarak (yaklaşık 300) veya bir arama alanına bir kelime veya kelime öbeği girerek bunları tanımlamanıza izin veren alıntılara ayrılmıştır.",
+    "Diğer bölümler, Paris sokakları ve kraterler ve matematikçilere adanmış diğer aycık yapıları gibi ilginç konuları kapsıyor.",
+    "Her makale (mümkün olduğunca) kişi hakkında doğum ve ölüm tarihi, bir portre, ayrıntılı bir biyografi ve bilim insanının temel başarıları dahil olmak üzere temel bilgileri içerir.",
+    "Makaleye ayrıca bir bibliyografik liste, bu matematikçinin çalışmaları hakkında makaleler, ek bağlantılar içerir.",
+    "Matematik tarihi ile ilgili bilgiler matematiğin farklı kültürlerdeki tarihini ve matematiğin farklı bölümlerinin tarihini içeren İngilizce olarak Tarih Konuları Dizini başlıklı ayrı bir bölümde yer almaktadır.",
+    "2016 itibarıyla Babil, Mısır, Yunanistan, Hindistan, Arap dünyası, Amerika, İskoçya'da ve ayrıca Maya matematiğinde matematik tarihi ile ilgili bölümler bulunmaktadır.",
+    "Bölüm indeksindeki matematiğin çeşitli bölümleri arasında cebir, analiz, geometri ve topoloji, sayılar ve sayılar teorisi, matematiksel fizik, matematiksel astronomi, matematik eğitimi ve bölümleri yer almaktadır.",
+    "Ek olarak, matematik tarihi ile ilgili makale, özellikle araştırma ve matematikle ilgili politik konular ve çatışmalarla da ilgilenir.",
+    "Arşiv, sürekli güncellenmeye devam etmekte olup yakın zamanda yapılan değişiklikler Son Değişiklikler (Recent Changes) sayfasında görüntülenebilmektedir.",
+    "Ten years of the History of Mathematics on the Web.",
+    "OCTOGON Mathematical Magazine, 2005, ss."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/MacTutor_Matematik_Tarihi_Ar%C5%9Fivi?oldid=38709830",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:19:18Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - MacTutor Matematik Tarihi Arşivi](https://tr.wikipedia.org/wiki/MacTutor_Matematik_Tarihi_Ar%C5%9Fivi?oldid=38709830) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "MacTutor Matematik Tarihi Arşivi",
+    "oldid": 38709830,
+    "revision_timestamp": "2026-11-27T02:46:58Z",
+    "permalink": "https://tr.wikipedia.org/wiki/MacTutor_Matematik_Tarihi_Ar%C5%9Fivi?oldid=38709830",
+    "redirected_from": "MacTutor Matematik Tarihi Arşivi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "MacTutor Matematik Tarihi Arşivi",
+        "oldid": 38709830,
+        "permalink": "https://tr.wikipedia.org/wiki/MacTutor_Matematik_Tarihi_Ar%C5%9Fivi?oldid=38709830"
+      }
+    ],
+    "record_id": "mactutor-matematik-tarihi-arsivi"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "record_id": "agah-sirri-levend",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "amerikan-kitap-odulleri",
+      "title": "Amerikan Kitap Ödülleri",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "arzi-kiz-efsanesi",
+      "title": "Arzı Kız Efsanesi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bilbo-baggins",
+      "title": "Bilbo Baggins",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "biyografik-roman",
+      "title": "Biyografik roman",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "buda-halala",
+      "title": "Buda Halala",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "chp-sanat-mukafati",
+      "title": "CHP Sanat Mükafatı",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "danabas-koyunun-hikayeleri",
+      "title": "Danabaş Köyünün Hikayeleri",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

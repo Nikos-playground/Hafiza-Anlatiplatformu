@@ -1,0 +1,55 @@
+{
+  "id": "acicilik",
+  "type": "E5_Event",
+  "title": "Acıcılık",
+  "time_span": {
+    "begin": "1935",
+    "end": "1936"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "felsefe",
+  "core_sentence": "Acıcılık veya Dolorizm (; ), acı kavramını yaşamın anlamına, ahlakın ve erdemin merkezine yerleştirerek hazcılık öğretisinin karşıtı olan düşünsel, manevi ve dini doktrinlerin genel adı; aynı zamanda edebî ve felsefi bir akımdır.",
+  "detail_sentences": [
+    "Acıcılık veya Dolorizm (; ), acı kavramını yaşamın anlamına, ahlakın ve erdemin merkezine yerleştirerek hazcılık öğretisinin karşıtı olan düşünsel, manevi ve dini doktrinlerin genel adı; aynı zamanda edebî ve felsefi bir akımdır.",
+    "Temelleri Antik Yunan felsefesine dayanan kinizm öğretisi ve acıyı yücelten diğer öğretiler, dolorizm kavramına girer.",
+    "Dolorizm, insanın özgür ve güçlü bir varlık olarak yaşamını sürdürebilmesi, gerçek mutluluğa ve erdeme ulaşabilmesi için hazdan uzaklaşıp, acıya katlanması ve onu yüceltmesi gerektiğini öngörür.",
+    "Fransızca sözcük olan \"dolorisme\" ve \"doloriste\" terimleri 20. yüzyılın ilk yarısında Latince \"dŏlŏr\", \"-ōris\" \"fiziksel acı, ıstırap\" anlamına gelen sözcüklerden türetilmiştir.",
+    "Terim, Türkçeye \"acıcılık\" olarak geçmiştir.",
+    "Hristiyanlıkta, özellikle Katoliklik'te ama aynı zamanda Kalvinizm'de de acı çekmek inananlar için Tanrı'ya yaklaşmanın bir aracı olarak görülür.",
+    "Bu bazen dolorizm olarak tanımlanır.",
+    "Bu tanımlama öncelikle Nasıralı İsa'nın çektiği acılardan sonra kurtuluşa ermesine, insanlığın günahlarından arınmasına hizmet ettiği inancına ve acı çekerek bu modeli takip etmeye davet edilen, dolayısıyla bu anlayışı eleştiren yazarların bakış açısına göre suçlu hissettirilen İsa'nın Çilesi'nin Hristiyanlıktaki temsiline ve yorumuna dayanmaktadır.",
+    "Pius, dolorizmin Hristiyanlar için ahlaki bir zorunluluk olmadığını ilan etmiştir.",
+    "Mesih'in acısının yüceltilmesi, oğlunun kaybından acı çeken bir anne olarak Meryem kültünün bazı yönlerine, örneğin \"Meryem Ananın Yakarışı\" (Latince: Beata Maria Virgo Perdolens) unvanına veya figürüne aktarılmıştır.",
+    "Bazı filozoflar, özellikle Baruch Spinoza ve Friedrich Nietzsche ya da son zamanlarda Michel Onfray, Hristiyan dolorizmine karşıt fikirler açıklamışlardır.",
+    "Nietzsche'nin çalışmaları, örneğin Genealogy of Morals ya da geliştirdiği üstinsan figürü, bu anlamda eleştirilerle doludur.",
+    "Ancak bazılarına göre Nietzsche, dolorizmin kurtarıcı olmayan başka bir biçimini savunur.",
+    "Dolorizm aynı zamanda varoluşçuluğa karşı çıkan ve acının değerini yücelten, Julian Teppe'nin öncülüğünü ve teorisyenliğini yaptığı 20. yüzyıl Fransız edebiyat akımına verilen isimdir.",
+    "Teppe ve arkadaşlarının yayımlamış olduğu Revue Doloriste adlı dergi ile Bir Olağandışılık Savunusu: Acıcılık Manifestosu (1935) ve Acının Buyurganlığı (1936) adlı yapıtlar yoluyla yayılmıştır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Ac%C4%B1c%C4%B1l%C4%B1k?oldid=36586570",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:18:28Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Acıcılık](https://tr.wikipedia.org/wiki/Ac%C4%B1c%C4%B1l%C4%B1k?oldid=36586570) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Acıcılık",
+    "oldid": 36586570,
+    "revision_timestamp": "2025-12-31T07:03:20Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Ac%C4%B1c%C4%B1l%C4%B1k?oldid=36586570",
+    "redirected_from": "Acıcılık",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Acıcılık",
+        "oldid": 36586570,
+        "permalink": "https://tr.wikipedia.org/wiki/Ac%C4%B1c%C4%B1l%C4%B1k?oldid=36586570"
+      }
+    ],
+    "record_id": "acicilik"
+  }
+}

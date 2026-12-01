@@ -1,0 +1,50 @@
+{
+  "record_id": "ay-a-aslinda-gidilmedigi-iddiasi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "apollo-ay-modulu",
+      "title": "Apollo Ay Modülü",
+      "score": 0.99,
+      "reason": "Ortak kavram: alır"
+    },
+    {
+      "id": "hammurabi-mo1750",
+      "title": "Hammurabi Kanunları: ilk yazılı hukuk",
+      "score": 0.99,
+      "reason": "Ortak kavram: çeşitli"
+    },
+    {
+      "id": "galileo-uzay-araci",
+      "title": "Galileo (uzay aracı)",
+      "score": 0.93,
+      "reason": "Ortak kavram: uzay"
+    },
+    {
+      "id": "bilim-uzay-1969",
+      "title": "Ay'a İniş: Apollo 11",
+      "score": 0.81,
+      "reason": "Ortak kavram: lerin"
+    },
+    {
+      "id": "dunya-bellegi-programi",
+      "title": "Dünya Belleği Programı",
+      "score": 0.79,
+      "reason": "Ortak kavram: yana"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "kur-an",
+      "title": "Kur'an",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "cin-ay-kesif-programi",
+      "title": "Çin Ay Keşif Programı",
+      "score": 0.68,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

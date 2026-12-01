@@ -1,0 +1,66 @@
+{
+  "id": "yapay-genel-zeka",
+  "type": "E5_Event",
+  "title": "Yapay genel zekâ",
+  "time_span": {
+    "begin": "2017",
+    "end": "2017"
+  },
+  "actors": [],
+  "place": "Çin",
+  "discipline": "bilim",
+  "core_sentence": "2017 yılı itibarıyla dünya genelinde kırktan fazla kuruluş yapay genel zekâ hakkında aktif araştırmalar yapmaktadır.",
+  "detail_sentences": [
+    "2017 yılı itibarıyla dünya genelinde kırktan fazla kuruluş yapay genel zekâ hakkında aktif araştırmalar yapmaktadır.",
+    "Yapay genel zekâ (YGZ), bir insanın yapabileceği herhangi bir zihinsel görevi başarıyla gerçekleştirebilecek bir makinenin zekasıdır.",
+    "Bazı araştırmacılar Yapay genel zekâyı \"güçlü yapay zekâ\", \"tam yapay zekâ\" veya bir makinenin \"genel akıllı eylem\" gerçekleştirme kabiliyeti olarak adlandırmaktadır; diğerleri ise sadece bilinci deneyimleyen makineler için \"güçlü yapay zekâ\" tabirini kullanmaktadır.",
+    "Bazı kaynaklar güçlü yapay zekâ ile \"uygulamalı yapay zekâ\" (\"dar yapay zekâ\" veya \"zayıf yapay zekâ\" olarak da bilinir) arasındaki ayrımı şöyle vurgular: yazılım kullanarak özel problem çözmek veya muhakeme görevlerini incelemek.",
+    "Zayıf yapay zekâ, güçlü yapay zekâ'nın aksine, insan bilişsel yeteneklerinin tamamını gerçekleştirmeye yönelik değildir.",
+    "Yapay genel zekanın yapılıp yapılamayacağı veya ne zaman meydana geleceği hakkında farklı görüşler vardır.",
+    "Günümüzdeki bazı yapay zeka araştırmalarının temel amacıdır ve bilimkurgu ve fütüroloji'de de ortak bir konudur.",
+    "Zekâ için çeşitli kriterler belirlenmiştir (bunlardan en önemlisi Turing testi) ancak bugüne kadar herkesi tatmin edecek bir tanım belirlenememiştir.",
+    "Zekâ konusundaki birçok disiplinlerarası yaklaşım (örneğin bilişsel bilim), hayal gücü (programlanamayan zihinsel imgeler ve kavramlar oluşturma kabiliyeti) ve otonomi gibi ek özellikleri göz önünde bulundurma ihtiyacını vurgulamaya meyillidir.",
+    "Ağustos 2020 itibarıyla, yapılabilirliği henüz ispatlanamadığından dolayı YGZ çok spekülatif kalmaktadır.",
+    "Bu görüşü savunmasıyla bilinen isimlerden en ünlüleri Elon Musk, Bill Gates ve Stephen hawking iken en önde gelen yapay zeka araştırmacısı ise 'dir.",
+    "Burada amaç sürekli biçimde kendini geliştiren yapay zekanın, süper-zeka seviyesine geldiğinde yıkıcı değil dostane davranma ihtimalini maksimize etmek için programcıların ne tür güvenlik önlemlerini, algoritmaları ve mimari yapıları uygulamaları gerektiği sorusuna yanıt bulmaktadır.",
+    "Gerekçe, strateji kullanmak, bulmacaları çözmek ve belirsizlik altında karar vermek;",
+    "Diğer önemli yetenekler arasında, Duyu ve hareket etme (örneğin nesneleri taşıma ve kullanma) yeteneği de bulunur.",
+    "Bu yeteneklerin çoğunu sergileyen bilgisayar tabanlı sistemler mevcuttur (örneğin hesaplamalı yaratıcılık, otomatik muhakeme, karar destek sistemi, robot, evrimsel hesaplama), ancak henüz hiçbiri insan seviyesinde değildir.",
+    "İkinci bir insana görünmeden bir makine ve bir insan konuşmalıdır, ikinci insan bu iki konuşundan hangisinin makine olduğunu anlamalıdır, eğer makine bu ikinci insanı kısıtlı süre içinde kandırıp kendini insan olarak düşündürürse testi geçer.",
+    "Not: Turing zeka için yeterli bir test değildir, ama akıllı bir makinenin geçmesi gerekli olduğu bir testtir.",
+    "Bir makine sıradan bir Amerikan evine girmek ve nasıl kahve yapılacağını bulması gereklidir: kahve makinesini bulmak, kahve bulmak, su eklemek, bir kupa bulmak ve uygun düğmelere basarak kahveyi demlemek.",
+    "Bir makine bir üniversiteye kaydolur, insanların alacağı aynı sınıfları alıp geçer ve bir derece alır.",
+    "Bir makine ekonomik olarak önemli bir işe girer ve o işi bir insan kadar iyi bir şekilde gerçekleştirir.",
+    "Tüm armatürleri doğru şekilde yerleştirerek talimatları okumalı ve ürünü tanımlandığı şekilde monte etmelidir.",
+    "Bu, tehlikeyi tespit etme ve bunlara müdahale etme yeteneğini de içerir.",
+    "Bir makine, mobilya paketini açmak ve bir araya getirmek zorundadır.",
+    "Günümüze değin herhangi bir YGZ örneği görülmemiş olup, halen teorik bir çalışma alanıdır.",
+    "Bu tez YGZ'nin varoluşsal bir tehdit oluşturduğunu ve bu tehdidin gereken ilgiyi görmediğini savunur.",
+    "Varoluşsal risk hakkında kaygılanan akademisyenlerin birçoğuna göre bu konuda mesafe almanın en iyi yolu ' ' çözmeye yönelik büyük çaplı araştırmalar yapmaktır.",
+    "Acı riskleri hakkında araştırma yapan bazı aktivistler, başıbozuk bir YGZ'nin galaksiyi kolonize etmek gibi hedeflerine ulaşmak amacıyla bilim ve mühendislik alanlarında bir dizi ilginç başarılar elde edeceğini fakat bunu yaparken kendinden daha zayıf varlıkların acı çekmelerini önlemek gibi insanı değerlere saygı duymayabileceğine dikkat çekmişlerdir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Yapay_genel_zek%C3%A2?oldid=36968290",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Yapay genel zekâ](https://tr.wikipedia.org/wiki/Yapay_genel_zek%C3%A2?oldid=36968290) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Yapay genel zekâ",
+    "oldid": 36968290,
+    "revision_timestamp": "2026-03-24T21:00:26Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Yapay_genel_zek%C3%A2?oldid=36968290",
+    "redirected_from": "Yapay genel zekâ",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Yapay genel zekâ",
+        "oldid": 36968290,
+        "permalink": "https://tr.wikipedia.org/wiki/Yapay_genel_zek%C3%A2?oldid=36968290"
+      }
+    ]
+  }
+}

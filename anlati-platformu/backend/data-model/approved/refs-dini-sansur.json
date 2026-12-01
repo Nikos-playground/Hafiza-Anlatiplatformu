@@ -1,0 +1,19 @@
+{
+  "record_id": "dini-sansur",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "nogay-ordasi",
+      "title": "Nogay Ordası",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "yeni-hristiyan",
+      "title": "Yeni Hristiyan",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

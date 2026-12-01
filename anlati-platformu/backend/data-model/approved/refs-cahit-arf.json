@@ -1,0 +1,25 @@
+{
+  "record_id": "cahit-arf",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "celal-sengor",
+      "title": "Celâl Şengör",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "fuat-sezgin",
+      "title": "Fuat Sezgin",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kazim-mirsan",
+      "title": "Kazım Mirşan",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

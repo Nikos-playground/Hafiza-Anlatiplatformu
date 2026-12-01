@@ -1,0 +1,53 @@
+{
+  "id": "mahlas",
+  "type": "E5_Event",
+  "title": "Mahlas",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "edebiyat",
+  "core_sentence": "Mahlas, müstear isim, tapşırma veya kalem adı; bazı şair ve yazarların gerçek isimleri yerine kullandıkları takma adlardır.",
+  "detail_sentences": [
+    "Mahlas, müstear isim, tapşırma veya kalem adı; bazı şair ve yazarların gerçek isimleri yerine kullandıkları takma adlardır.",
+    "Mahlas daha çok şairler, müstear yazarlar ve tapşırma da âşıklar için kullanılır.",
+    "Rumuz kavramının edebî literatürdeki karşılığı olarak da ifade edilebilir.",
+    "Şair ve yazarlar bazen cinsiyetlerini veya kendilerine dair diğer bilgileri saklamak istediklerinden, bazen de yazılarına karşılık (atışma) istemediklerinden kalem adı kullanırlar.",
+    "Yazarın adı bazen sadece yayımcı tarafından bilinebilir fakat herkes tarafından bilinen kalem adları da mevcuttur.",
+    "Geçmişte bazı sanat dallarında gerçek isim kullanmak ve dolayısıyla övgü almak olumlu karşılanmadığı için yazarlar kalem adı kullanmak zorunda kalmışlardır.",
+    "Bazı kalem adlarının ünü yazar veya şairin ününü aşar, gerçek kimliği bilinse dahi kişi mahlası ile anılmaya devam edilir.",
+    "Örneğin Alis Harikalar Diyarında kitabının yazarı Charles Lutwidge Dodgson'ın adı pek çok kimseye yabancı gelirken Lewis Carroll kalem adı oldukça tanıdıktır.",
+    "Benzer şekilde Gevheri ve Dadaloğlu'nun gerçek adları neredeyse unutulmuştur.",
+    "Halk edebiyatında mahlas alma yolları.",
+    "Yaşayışına ve sanatına uygun olarak kendi seçtiği herhangi bir ismi mahlas olarak kullanır.",
+    "Usta âşık çırağı sınava tabi tutar, durumuna göre bir mahlası uygun görür.",
+    "Şeyh ve pirin manevi tesiriyle mahlas alma."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Mahlas?oldid=36710651",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:07:50Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Mahlas](https://tr.wikipedia.org/wiki/Mahlas?oldid=36710651) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Mahlas",
+    "oldid": 36710651,
+    "revision_timestamp": "2026-01-25T22:49:10Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Mahlas?oldid=36710651",
+    "redirected_from": "Mahlas",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Mahlas",
+        "oldid": 36710651,
+        "permalink": "https://tr.wikipedia.org/wiki/Mahlas?oldid=36710651"
+      }
+    ],
+    "record_id": "mahlas"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "record_id": "internet-1991",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "sputnik-1957",
+      "type": "E5_Event",
+      "title": "Sputnik: uzay çağının başlangıcı",
+      "score": 0.6,
+      "reason": "Teknoloji ve uzay"
+    },
+    {
+      "id": "bilim-internet-1991",
+      "type": "E5_Event",
+      "title": "World Wide Web: Berners-Lee",
+      "score": 0.6,
+      "reason": "İnternet ve WWW"
+    },
+    {
+      "id": "bilim-yapayzeka-2022",
+      "type": "E5_Event",
+      "title": "Yapay Zekâ: ChatGPT ve LLM'ler",
+      "score": 0.6,
+      "reason": "Yapay zekâ ve internet"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

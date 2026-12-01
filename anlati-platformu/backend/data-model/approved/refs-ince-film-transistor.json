@@ -1,0 +1,50 @@
+{
+  "record_id": "ince-film-transistor",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "bilim-transistor-1947",
+      "title": "Transistör: Bell Labs",
+      "score": 0.99,
+      "reason": "Ortak kavram: yarı"
+    },
+    {
+      "id": "alan-etkili-transistor",
+      "title": "Alan etkili transistör",
+      "score": 0.99,
+      "reason": "Ortak kavram: etkili"
+    },
+    {
+      "id": "john-bardeen",
+      "title": "John Bardeen",
+      "score": 0.99,
+      "reason": "Ortak kavram: bilinen"
+    },
+    {
+      "id": "bilim-yapayzeka-2022",
+      "title": "Yapay Zekâ: ChatGPT ve LLM'ler",
+      "score": 0.97,
+      "reason": "Ortak kavram: yapılmış"
+    },
+    {
+      "id": "siyaset-bilimi",
+      "title": "Siyaset bilimi",
+      "score": 0.84,
+      "reason": "Ortak kavram: alt"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "cahiliye-donemi",
+      "title": "Cahiliye Dönemi",
+      "score": 0.78,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "islam-ve-bilim",
+      "title": "İslam ve bilim",
+      "score": 0.75,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

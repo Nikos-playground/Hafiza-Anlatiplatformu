@@ -1,0 +1,43 @@
+{
+  "record_id": "bhutan-tarihi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "1800-ler",
+      "title": "1800'ler",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "devrim",
+      "title": "Devrim",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "georg-decker",
+      "title": "Georg Decker",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kuveyt-tarihi",
+      "title": "Kuveyt tarihi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "lucca-ve-piombino-prensligi",
+      "title": "Lucca ve Piombino Prensliği",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "moskova-tarihi-camii",
+      "title": "Moskova Tarihi Camii",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

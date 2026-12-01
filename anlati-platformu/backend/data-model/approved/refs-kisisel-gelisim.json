@@ -1,0 +1,25 @@
+{
+  "record_id": "kisisel-gelisim",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "burokrasi",
+      "title": "Bürokrasi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "incel",
+      "title": "Incel",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "isgal",
+      "title": "İşgal",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

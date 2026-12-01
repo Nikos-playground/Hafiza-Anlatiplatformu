@@ -1,0 +1,21 @@
+{
+  "record_id": "bilim-yapayzeka-2022",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "internet-1991",
+      "type": "E5_Event",
+      "title": "World Wide Web'in doğuşu",
+      "score": 0.6,
+      "reason": "Yapay zekâ ve internet"
+    },
+    {
+      "id": "bilim-yapayzekaderin-1956",
+      "type": "E5_Event",
+      "title": "Yapay Zekâ: Dartmouth Konferansı",
+      "score": 0.6,
+      "reason": "Yapay zekâ tarihi"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

@@ -1,0 +1,64 @@
+{
+  "id": "euler-mascheroni-sabiti",
+  "type": "E5_Event",
+  "title": "Euler-Mascheroni sabiti",
+  "time_span": {
+    "begin": "1735",
+    "end": "2004"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "mantik",
+  "core_sentence": "Matematiksel analizin sayı teorisinde Euler–Mascheroni sabiti matematiksel sabit'tir.",
+  "detail_sentences": [
+    "Matematiksel analizin sayı teorisinde Euler–Mascheroni sabiti matematiksel sabit'tir.",
+    "Harmonik seri ile doğal logaritma arasındaki fark veya limit'tir. \\gamma = \\lim_{n \\rightarrow \\infty } \\left( \\sum_{k=1}^n \\frac{1}{k} - \\ln(n) \\right)=\\int_1^\\infty\\left({1\\over\\lfloor x\\rfloor}-{1\\over x}\\right)\\,dx.",
+    "Sabit 1735'te İsviçreli matematikçi Leonhard Euler, De Progressionibus harmonicis observationes başlığı (Eneström Index 43) açıklanmıştır.",
+    "Euler'in sabit için kullandığı notasyon C ve O dur.",
+    "1790'te, İtalyan matematikçi Lorenzo Mascheroni'nin sabit için kullandığı notasyon A ve a 'dır. γ gösterimine Euler veya Mascheroni sabiti dendi, daha sonra gama fonksiyonu ile ilişkisi anlaşıldı.",
+    "Mesela Carl Anton Bretschneider tarafından γ notasyonu 1835'te kullanıldı.",
+    "Euler-Mascheroni sabiti, diğer denklemler içerisinde görünür : üstel integral ifadelerinde.",
+    "Riemann zeta fonksiyonu'nun Taylor serisine açılımında ilk terim, burada Stieljes sabiti ilk terimdir.",
+    "Digama fonksiyonu hesaplamaları Gama fonksiyonu'ndan üretilen bir formül Euler totient fonksiyonu için bir eşitsizlik Bölen fonksiyonu'nun büyük kesri Meissel-Mertens sabiti için bir hesaplama Mertens'in üçüncü teoremi ikinci tür Bessel denklemi'nin çözümü.",
+    "Kuantum alan teorisi'nde Feynman diagram'larının Boyutsal düzenlenmesinde .",
+    "Bu tür için daha fazla bilgi, bkz: Gourdon ve Sebah (2004).",
+    "Hatta γ'nın irrasyonel sayı olup olmadığı da bilinmiyor sürekli kesir'le rasyonel, γ paydası 10 242080 'dan büyük olmalıdır.",
+    "Birçok denklemde ortaya çıkan γ'nın (pi/2e~0.5778) irrasyonalitesi?",
+    "Daha fazla bilgi için bakınız: Gourdon and Sebah (2002).",
+    "Gama fonksiyonu ile ilişkisi. γ digama fonksiyonu Ψ ile ilişkilidir, Ψ,gama fonksiyonu yani Γ 'unun türevidir.: \\ -\\gamma = \\Gamma'(1) = \\Psi(1).",
+    "Bu denklem harmonik sayılar'ın toplamını içermektedir., H n .",
+    "Hurwitz zeta fonksiyonu'nun açılımındaki bazı terimler: H_n = \\ln n + \\gamma + \\frac {1} {2n} - \\frac {1} {12n^2} + \\frac {1} {120n^4} - \\varepsilon , burada 0 Notlar.",
+    "Derives γ as sums over Riemann zeta functions.",
+    "Gourdon, Xavier, and Sebah, P. (2002) \"Collection of formulas for Euler's constant, γ.",
+    "Vacca (1926), \"Nuova serie per la costante di Eulero, C = 0,577…\".",
+    "Rendiconti, Accademia Nazionale dei Lincei, Roma, Classe di Scienze Fisiche, Matematiche e Naturali (6) 3, 19–20.",
+    "James Whitbread Lee Glaisher (1872), \"On the history of Euler's constant\".",
+    "Crelle Journal, vol.17, p.&nbsp;257-285 (submitted 1835) Lorenzo Mascheroni (1790).",
+    "In quibus nonnullae formulae ab Eulero propositae evolvuntur\"."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Euler-Mascheroni_sabiti?oldid=35610251",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T21:13:46Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Euler-Mascheroni sabiti](https://tr.wikipedia.org/wiki/Euler-Mascheroni_sabiti?oldid=35610251) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Euler-Mascheroni sabiti",
+    "oldid": 35610251,
+    "revision_timestamp": "2025-07-08T01:47:50Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Euler-Mascheroni_sabiti?oldid=35610251",
+    "redirected_from": "Euler-Mascheroni sabiti",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Euler-Mascheroni sabiti",
+        "oldid": 35610251,
+        "permalink": "https://tr.wikipedia.org/wiki/Euler-Mascheroni_sabiti?oldid=35610251"
+      }
+    ],
+    "record_id": "euler-mascheroni-sabiti"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "teknoloji-tarihi",
+  "type": "E5_Event",
+  "title": "Teknoloji tarihi",
+  "time_span": {
+    "begin": "1980",
+    "end": "1980"
+  },
+  "actors": [],
+  "place": "Çin",
+  "discipline": "bilim",
+  "core_sentence": "Teknoloji tarihi, aletlerin ve tekniklerin icat tarihidir ve dünya tarihinin kategorilerinden biridir. Teknoloji, taş aletler kadar basitten karmaşık genetik mühendisliğine ve 1980'lerden beri ortaya çıkan bilgi teknolojisine kadar uzanan yöntemlere atıfta bulunabilir.",
+  "detail_sentences": [
+    "Teknoloji tarihi, aletlerin ve tekniklerin icat tarihidir ve dünya tarihinin kategorilerinden biridir. Teknoloji, taş aletler kadar basitten karmaşık genetik mühendisliğine ve 1980'lerden beri ortaya çıkan bilgi teknolojisine kadar uzanan yöntemlere atıfta bulunabilir.",
+    "Teknoloji terimi, sanat ve zanaat anlamına gelen Yunanca techne kelimesinden ve kelime ve konuşma anlamına gelen logos kelimesinden gelir.",
+    "Teknolojinin çoğu uygulamalı bilim olduğu için teknik tarih bilim tarihi ile bağlantılıdır.",
+    "Teknoloji kaynakları kullandığından, teknik tarih ekonomi tarihine sıkı sıkıya bağlıdır.",
+    "Bu kaynaklardan teknoloji, günlük yaşamda kullanılan teknolojik eserler de dahil olmak üzere başka kaynaklar üretir.",
+    "İlk olarak uygulamalı sanatları tanımlamak için kullanıldı, ancak şimdi çevremizdeki çevreyi etkileyen gelişmeleri ve değişiklikleri tanımlamak için kullanılıyor.",
+    "Yeni bilgi, insanların yeni şeyler yaratmasını sağladı ve tersine pek çok bilimsel çaba insanlara daha önce ulaşamadıkları yerlere seyahat etmede yardımcı olan teknolojiler ve doğayı doğal duyulardan daha ayrıntılı olarak bilimsel araçlarla mümkün kıldı.",
+    "Teknolojik değişim, bir toplumun kültürel geleneklerini etkiler ve onlardan etkilenir. Ekonomik büyüme için bir güç ve ekonomik, politik, askerî güç ve refahı geliştirme ve projelendirme aracıdır.",
+    "From MIT OpenCourseWare, course materials (graduate level) for a course on the history of technology through a Thomas Kuhn-ian lens.",
+    "Electropaedia on the History of Technology",
+    "MIT 6.933J – The Structure of Engineering Revolutions.",
+    "From Jaroslaw Kessler, a chronology of \"civilizing events\".",
+    "Ancient and Medieval City Technology",
+    "Society for the History of Technology"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Teknoloji_tarihi?oldid=36154391",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Teknoloji tarihi](https://tr.wikipedia.org/wiki/Teknoloji_tarihi?oldid=36154391) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Teknoloji tarihi",
+    "oldid": 36154391,
+    "revision_timestamp": "2025-10-09T20:08:02Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Teknoloji_tarihi?oldid=36154391",
+    "redirected_from": "Teknoloji tarihi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Teknoloji tarihi",
+        "oldid": 36154391,
+        "permalink": "https://tr.wikipedia.org/wiki/Teknoloji_tarihi?oldid=36154391"
+      }
+    ]
+  }
+}

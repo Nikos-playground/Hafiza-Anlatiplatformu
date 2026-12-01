@@ -1,0 +1,50 @@
+{
+  "record_id": "diogenis-laertios",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "michelangelo",
+      "title": "Michelangelo",
+      "score": 0.99,
+      "reason": "Ortak kavram: antik"
+    },
+    {
+      "id": "marksist-ekonomi",
+      "title": "Marksist ekonomi",
+      "score": 0.99,
+      "reason": "Ortak kavram: birçok"
+    },
+    {
+      "id": "deksippos-filozof",
+      "title": "Deksippos (filozof)",
+      "score": 0.99,
+      "reason": "Ortak kavram: antik"
+    },
+    {
+      "id": "antik-cag-felsefesi",
+      "title": "Antik Çağ felsefesi",
+      "score": 0.98,
+      "reason": "Ortak kavram: antik"
+    },
+    {
+      "id": "hippasus",
+      "title": "Hippasus",
+      "score": 0.94,
+      "reason": "Ortak kavram: aksine"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "islam-ve-yahudilik",
+      "title": "İslam ve Yahudilik",
+      "score": 0.83,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bilim-tarihi",
+      "title": "Bilim tarihi",
+      "score": 0.78,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

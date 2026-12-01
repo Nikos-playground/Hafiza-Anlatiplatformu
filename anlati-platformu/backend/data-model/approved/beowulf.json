@@ -1,0 +1,65 @@
+{
+  "id": "beowulf",
+  "type": "E5_Event",
+  "title": "Beowulf",
+  "time_span": {
+    "begin": "1805",
+    "end": "2024"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "edebiyat",
+  "core_sentence": "Ancak Anglosaksonlardan değil, İskandinavyalılardan bahseder.",
+  "detail_sentences": [
+    "Ancak Anglosaksonlardan değil, İskandinavyalılardan bahseder.",
+    "İngilizler'in en eski destanı olarak bilinir.",
+    "Beowulf adındaki güçlü bir İskandinav (Geat) savaşçısını konu alır.",
+    "Şiirsel bir anlatım tercih edilmiştir.",
+    "Destan, 3,182 dizeden oluşur ve tüm Eski İngiliz şiirleri gibi adsızdır.",
+    "11. yüzyılda yazıya geçirilen Beowulf destanı, adını 1805 yılında almış ve 1815 yılında ilk kez basılmıştır.",
+    "Danimarkalılar, Grendel adında bir canavarla mücadele etmektedirler.",
+    "Grendel, gürültüye tahammül edemediğinden insanları öldürmektedir.",
+    "Grendel'i öldürebilecek bir kahraman aranmaktadır.",
+    "Geatler'in ünlü savaşçısı Beowulf, Grendel'in ününü duyar ve Danimarka'ya gider.",
+    "Beowulf onu da öldürmeye gider ve Beowulf ülkesi Geatland'a döndüğünde, oranın kralı olur.",
+    "1930'lu yıllarda İngiliz edebiyat tarihi Profesörü J.",
+    "Tolkien Beowulf destanı üstündeki çalışmalarıyla destanın İngiliz edebiyatı için önemini kanıtlar.",
+    "Destan üstüne olan çalışmasını Beowulf; Monsters and Critics adıyla yayınlar ve Beowulf'tan esinlenerek Hobbit'i yazar.",
+    "1981 yılında Avustralya'da Grendel, Grendel, Grendel isimli bir çizgi film uyarlaması çekildi.",
+    "1998 yılında başka bir çizgi film çekilir.",
+    "1998 yılında baş rolünü Christopher Lambert'ın oynadığı bir bilimkurgu versiyonu çekilir.",
+    "2004 yılında Başrolünü Gerard Butler ve Stellan Skarsgård'ın oynadığı İzlanda yapımı Beowulf & Grendel çekilir.2007 yılında yönetmen Robert Zemeckis, başrolünü Ray Winstone'a emanet ederek, motion capture tekniğiyle Beowulf: Ölümsüz Savaşçı'yı çeker.",
+    "2008 yılında Beowulf Geatlerin Prensi isimli başka bir uyarlama çekilir.",
+    "2024 yılında Beowulf the Musical isimli bir tiyatro oyunu olarak uyarlanır ve Edinburgh Fringe Festivalinde sergilenmektedir.",
+    "Beowulf Grendel'in annesinin büyüsüne kapılır ve ona bir oğul vererek isteğini yerine getirir.",
+    "50 yıl sonra Geatland'ın başına bir ejderha bela olur.",
+    "İşte bu ejderha, filme göre onun oğludur ama destanda değildir tabii ki.",
+    "Yaşlı Beowulf, ejderhayı öldürür ama kendi de ölür (yaklaşık MS 580 yılında).",
+    "Yerine akrabası olan Wiglaf Geatland kralı olur."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Beowulf?oldid=37198553",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:52:10Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Beowulf](https://tr.wikipedia.org/wiki/Beowulf?oldid=37198553) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Beowulf",
+    "oldid": 37198553,
+    "revision_timestamp": "2026-05-21T18:25:17Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Beowulf?oldid=37198553",
+    "redirected_from": "Beowulf",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Beowulf",
+        "oldid": 37198553,
+        "permalink": "https://tr.wikipedia.org/wiki/Beowulf?oldid=37198553"
+      }
+    ],
+    "record_id": "beowulf"
+  }
+}

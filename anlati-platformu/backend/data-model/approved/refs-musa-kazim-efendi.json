@@ -1,0 +1,31 @@
+{
+  "record_id": "musa-kazim-efendi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "kamil-miras",
+      "title": "Kâmil Miras",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "petre-hariscirasvili",
+      "title": "Petre Harisçiraşvili",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "suleyman-hilmi-tunahan",
+      "title": "Süleyman Hilmi Tunahan",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "uryanizade-ahmed-esad-efendi",
+      "title": "Uryanizade Ahmed Esad Efendi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

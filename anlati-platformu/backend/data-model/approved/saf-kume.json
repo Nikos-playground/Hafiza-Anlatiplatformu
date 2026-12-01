@@ -1,0 +1,48 @@
+{
+  "id": "saf-kume",
+  "type": "E5_Event",
+  "title": "Saf küme",
+  "time_span": {
+    "begin": "2000",
+    "end": "2000"
+  },
+  "actors": [],
+  "place": "Dünya",
+  "discipline": "mantik",
+  "core_sentence": "Küme teorisinde, bir saf küme (veya kalıtsal küme), öğelerinin tümü saf kümeler olan bir kümedir.",
+  "detail_sentences": [
+    "Küme teorisinde, bir saf küme (veya kalıtsal küme), öğelerinin tümü saf kümeler olan bir kümedir.",
+    "Örneğin, boş kümenin saf bir küme olduğu ve bu nedenle yalnızca boş Ø kümesini içeren {Ø} kümesinin saf bir küme olduğu tamamen doğrudur.",
+    "Benzer şekilde, iki öğe içeren bir {Ø,{Ø}} kümesi: boş küme ve yalnızca boş kümeyi içerir, saf bir kümedir. Von Neumann evreninde yorumlanması veya Zermelo-Fraenkel küme teorisinin içeriğini ifade etmesi amaçlanan küme teorisi formülasyonlarında, tüm kümeler saftır, çünkü bir nesnenin elemanı olmaya bile aday olan tek nesne türü başka bir kümedir.",
+    "Bu nedenle, saf küme kavramı, yalnızca öğelerin bulunabileceği bir bağlamda ilginçtir.",
+    "Saf kümelerin tümevarımsal tanımı, küme üyeliğinin sağlam temellere dayandığını (yani düzenlilik aksiyomu) varsayar, aksi takdirde yinelemenin benzersiz bir çözümü olmayabilir.",
+    "Bu şekilde, saf kümeler kavramı, kümelerin kendilerinin üyesi olabileceği, sağlam temelleri olmayan küme teorilerine de genişletilebilir.",
+    "Örneğin, yalnızca kendisini içeren bir küme saf bir kümedir.",
+    "Bununla birlikte, tümevarımsal olmayan bir şekilde şu şekilde yeniden ifade edilebilir: bir küme, ancak ve ancak geçişli kapanışı yalnızca kümeleri içeriyorsa saftır.",
+    "Yani, kümenin tüm öğeleri, öğelerin tüm öğeleri gibi kendileri de kümelerdir, vb."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Saf_k%C3%BCme?oldid=33470945",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Saf küme](https://tr.wikipedia.org/wiki/Saf_k%C3%BCme?oldid=33470945) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Saf küme",
+    "oldid": 33470945,
+    "revision_timestamp": "2024-07-09T21:48:37Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Saf_k%C3%BCme?oldid=33470945",
+    "redirected_from": "Saf küme",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Saf küme",
+        "oldid": 33470945,
+        "permalink": "https://tr.wikipedia.org/wiki/Saf_k%C3%BCme?oldid=33470945"
+      }
+    ]
+  }
+}

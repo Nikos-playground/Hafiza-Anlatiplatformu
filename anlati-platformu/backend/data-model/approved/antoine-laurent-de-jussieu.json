@@ -1,0 +1,55 @@
+{
+  "id": "antoine-laurent-de-jussieu",
+  "type": "E5_Event",
+  "title": "Antoine Laurent de Jussieu",
+  "time_span": {
+    "begin": "1748",
+    "end": "1836"
+  },
+  "actors": [],
+  "place": "Paris",
+  "discipline": "bilim",
+  "core_sentence": "Antoine Laurent de Jussieu (12 Nisan 1748, Lyon - 17 Eylül 1836, Paris), Fransız botanikçi.",
+  "detail_sentences": [
+    "Antoine Laurent de Jussieu (12 Nisan 1748, Lyon - 17 Eylül 1836, Paris), Fransız botanikçi.",
+    "Çiçekli bitkileri ilk defa sınıflandıran bilim insanıdır ve sınıflandırma sistemi günümüzde büyük ölçüde kullanılmaya devam etmektedir.",
+    "Sınıflandırması, amcası botanikçi Bernard de Jussieu'nun başladığı ancak yayımlamadığı bir çalışmanın genişletilmiş halidir.",
+    "Tıp okumak için Paris'e gitti ve oradan 1770 yılında mezun oldu.",
+    "1770'ten 1826'ya kadar Jardin des Plantes'de botanik profesörü olarak çalıştı.",
+    "Oğlu Adrien-Henri de Jussieu de babası gibi botanikçi oldu.",
+    "1788 yılında İsveç Kraliyet Bilimler Akademisi'ne yabancı üye olarak seçildi.",
+    "Aynı zamanda mason locası Les Neuf Sœurs'a da üyeydi.",
+    "Botanikte \"suprageneric isimlendirme sistemi\" resmi olarak Genera Plantarum'un yayımlandığı 4 Ağustos 1789'a tarihlenmektedir.",
+    "Juss., 1789 yılında yayımlandığı Genera plantarum ile L.'un ikili adlandırma sistemini korudu ve hatta bu eser ile bitkilerin sınıflandırılması önemli bir aşama kaydetti.",
+    "Principes de la méthode naturelle des végétaux.",
+    "1770 : An aeconomiam animalem inter et vegetalem analogiae ou Comparaison de la structure et des fonctions des organes végétaux avec les phénomènes de la vie animale (Thèse défendue devant la faculté de médecine de Paris) 1773 : Mémoire sur la famille des renonculacées In: Histoire de l'Académie Royale des Sciences.",
+    "1774 : Exposition d'un nouvel ordre de plantes adopté dans les démonstrations du Jardin royal In: Histoire de l'Académie Royale des Sciences.",
+    "Examen de la famille des Renoncules.",
+    "In: Histoire de l'Académie Royale des Sciences."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Antoine_Laurent_de_Jussieu?oldid=38661347",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:03:19Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Antoine Laurent de Jussieu](https://tr.wikipedia.org/wiki/Antoine_Laurent_de_Jussieu?oldid=38661347) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Antoine Laurent de Jussieu",
+    "oldid": 38661347,
+    "revision_timestamp": "2026-11-22T15:29:30Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Antoine_Laurent_de_Jussieu?oldid=38661347",
+    "redirected_from": "Antoine Laurent de Jussieu",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Antoine Laurent de Jussieu",
+        "oldid": 38661347,
+        "permalink": "https://tr.wikipedia.org/wiki/Antoine_Laurent_de_Jussieu?oldid=38661347"
+      }
+    ],
+    "record_id": "antoine-laurent-de-jussieu"
+  }
+}

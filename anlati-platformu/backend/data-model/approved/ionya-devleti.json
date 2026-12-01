@@ -1,0 +1,52 @@
+{
+  "id": "ionya-devleti",
+  "type": "E5_Event",
+  "title": "İonya Devleti",
+  "time_span": {
+    "begin": "1922",
+    "end": "1922"
+  },
+  "actors": [],
+  "place": "İstanbul",
+  "discipline": "tarih",
+  "core_sentence": "İyonya Devleti, 1922 Mayıs ayında kuruluş hazırlıkları başlayan, 30 Temmuz 1922’de İzmir’de bulunan Yunan Yüksek Komiseri Aristidis Steryadis tarafından ilan edilen kısa ömürlü bir idari yapılanmadır.",
+  "detail_sentences": [
+    "İyonya Devleti, 1922 Mayıs ayında kuruluş hazırlıkları başlayan, 30 Temmuz 1922’de İzmir’de bulunan Yunan Yüksek Komiseri Aristidis Steryadis tarafından ilan edilen kısa ömürlü bir idari yapılanmadır.",
+    "Ömrü yalnızca beş hafta süren İyonya Devleti’nin kuruluşunun uzun sayılabilecek bir geçmişi vardı.",
+    "Bu süreç, İstanbul’daki Osmanlı Hükûmeti’nin imzaladığı Sevr Antlaşması’na kadar uzanır.",
+    "Sevr’e göre, İzmir ve çevresi ile Manisa, Akhisar ve Ayvalık’a kadar uzanan yaklaşık 16 bin kilometrekarelik bölge ve 1 milyon nüfuslu alan Yunanistan’a bırakılmıştı.",
+    "Anadolu Türkleri, bu duruma razı olmayarak Mustafa Kemal Atatürk önderliğinde silahlı direnişe girişmişti.",
+    "Yunan ordusu ilerleyerek Afyonkarahisar,Kütahya,Eskişehir ve Bursa’yı da kapsayan geniş bir bölgeyi işgal etti.",
+    "Ancak Sakarya Meydan Muharebesi’nde 22 gün süren çarpışmalar sonunda Yunan ordusu geri çekilmek zorunda kaldı ve artık Türk ordusunu yenemeyeceği anlaşıldı.",
+    "Yunanistan, Batı Anadolu’yu topraklarına katmakta zorlanınca, Sevr Antlaşması ile aldığı İzmir bölgesinden biraz büyük bir alanda İyonya Devleti’nin kurulmasını çözüm olarak gördü.",
+    "Sakarya Meydan Muharebesi'ndeki yunan mağlubiyetinin ardında Yunan ordusunda moraller bozulmuş ve Batı Anadolu'daki hakimiyetin sürdürülebilirliği sorgulanmasına başlanmıştır.Bu süreçte,o bölgede bulunan Rumların mücadelesini kurumsallaştırmak ve resmiyete dökme amacıyla kurulan Mikrasiatiki Amina(Helen Anadolu Savunma) örgütü, bağımsız bir devlet fikrini yüksek sesle duyurmaya çalışılmıştır.",
+    "Yunanistan, Batı Anadolu'daki Türk ordusunun ilerleyişini durduramayacağını anlayınca,Yunanlar bölgedeki varlığını Sevr Antlaşması'na dayanarak resmîleştirme yoluna başvurmuşlardır.Bu doğrultuda 30 Temmuz 1922 tarihinde İzmir'de düzenlenen resmi bir tören ile İyonya Devleti ilan edilmiştir.Bu yeni kurulan teşkilatın,yapının başına daha önceki kariyerinde İzmir Yüksek Komutanlığını üstlenen Aristeidis Stergiadis getirilmiştir.",
+    "İyonya Devleti'nin siyasi ömrü yaklaşık beş hafta sürmüştür.",
+    "Kurulmasından kısa bir süre sonra, Mustafa Kemal Paşa komutasındaki Türk kuvvetlerinin 26 Ağustos 1922'de başlattığı Büyük Taarruz neticesinde bölgedeki Yunan askeri varlığı ve işgal yönetimi son bulmuştur."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/%C4%B0onya_Devleti?oldid=38505383",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:23:13Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - İonya Devleti](https://tr.wikipedia.org/wiki/%C4%B0onya_Devleti?oldid=38505383) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "İonya Devleti",
+    "oldid": 38505383,
+    "revision_timestamp": "2026-11-07T07:02:55Z",
+    "permalink": "https://tr.wikipedia.org/wiki/%C4%B0onya_Devleti?oldid=38505383",
+    "redirected_from": "İonya Devleti",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "İonya Devleti",
+        "oldid": 38505383,
+        "permalink": "https://tr.wikipedia.org/wiki/%C4%B0onya_Devleti?oldid=38505383"
+      }
+    ],
+    "record_id": "ionya-devleti"
+  }
+}

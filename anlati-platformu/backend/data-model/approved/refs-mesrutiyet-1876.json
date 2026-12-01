@@ -1,0 +1,21 @@
+{
+  "record_id": "mesrutiyet-1876",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "lale-1718",
+      "type": "E5_Event",
+      "title": "Lale Devri",
+      "score": 0.6,
+      "reason": "Osmanlı modernleşmesi"
+    },
+    {
+      "id": "ataturk-1919",
+      "type": "E5_Event",
+      "title": "Mustafa Kemal ve Kurtuluş Savaşı",
+      "score": 0.6,
+      "reason": "Anayasa ve cumhuriyet"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

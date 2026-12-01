@@ -1,0 +1,58 @@
+{
+  "id": "profesyonel-ordu",
+  "type": "E5_Event",
+  "title": "Profesyonel ordu",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "Fransa",
+  "discipline": "sosyoloji",
+  "core_sentence": "Profesyonel ordu, zorunlu askerlerin de içinde bulunduğu, genellikle gönüllü olarak asker olan ordu tipidir.",
+  "detail_sentences": [
+    "Profesyonel ordu, zorunlu askerlerin de içinde bulunduğu, genellikle gönüllü olarak asker olan ordu tipidir.",
+    "Günümüzde profesyonel ordu Birleşik Krallık, Güney Afrika Cumhuriyeti, Fransa, Almanya, Belçika, Hollanda, Amerika Birleşik Devletleri tarafından benimsendi.",
+    "Tarihte profesyonel askerlik kavramı 21. yüzyıl başlarında atıldı.",
+    "Bu fikirle savaş tiplerinin değişmesi ve bireysel asker başarının artması ayrıca kitle imha silahı silahlarının geliştirilmesi önemli rol oynamıştır.",
+    "Ordu maliyetlerinin artması ve savaş kavramının değişmesi düzenli ordunun varlığının gereksiz olduğu fikri ortaya çıktı.",
+    "Dünya Savaşı yıllarında milyonlara dayanıyordu.",
+    "Bu sayının fazla olması savaş esnasında düşmanın imha edilmesine dayandığı için bir ülkeyi zapt edebilecek bir sayıda olması gerekiyordu.",
+    "Günümüzde ise bir ülkeyi fethetmek yerine onu caydırmak veya politik çıkarlar elde etmek için ordu kullanılmıyor; siyasi ve diplomatik ya da ekonomik yollar kullanılıyor.",
+    "Günümüzde ülkelerin özel kuvvetler denilen deneyimli askerleri vardır.",
+    "Bu deneyimli asker standart bir erbaş sınıf askerin eğitiminin çok daha iyisini alıyor.",
+    "Bir deneyimli asker 3 ila 4 yıl eğitim alıyor.",
+    "Ayrıca bu askerleri ekipmanları standart ekipmanlardan farklı olarak geliştiriliyor.",
+    "Dünya Savaşı asker sayılarından az olmasının sebebi silahların çok daha fazla geliştirilip personel sayısının azaltılmasına ve maliyetlerinin azaltılması fikrinden dolayı gerçekleşmiştir.",
+    "Profesyonel askerler sayısı az olmasına rağmen oldukça tecrübelidir.",
+    "Belli olarak haftalık ya da aylık olarak ücret alırlar.",
+    "Ayrıca profesyonel askerler gönüllü olarak alınır; gönüllü olan bir asker istediği zaman ayrılabilir.",
+    "Gönüllü askerlik sisteminin belli bir zaman sınırı yoktur.",
+    "Günümüzde profesyonel askerlik olarak en iyi örnek Amerika Birleşik Devletleri örnek verilebilir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Profesyonel_ordu?oldid=28018549",
+  "license": "CC-BY-SA-3.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:35:54Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Profesyonel ordu](https://tr.wikipedia.org/wiki/Profesyonel_ordu?oldid=28018549) sayfasından alınmış olup, CC-BY-SA-3.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Profesyonel ordu",
+    "oldid": 28018549,
+    "revision_timestamp": "2022-06-24T20:21:58Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Profesyonel_ordu?oldid=28018549",
+    "redirected_from": "Profesyonel ordu",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Profesyonel ordu",
+        "oldid": 28018549,
+        "permalink": "https://tr.wikipedia.org/wiki/Profesyonel_ordu?oldid=28018549"
+      }
+    ],
+    "record_id": "profesyonel-ordu"
+  }
+}

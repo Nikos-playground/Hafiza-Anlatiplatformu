@@ -1,0 +1,25 @@
+{
+  "record_id": "claude-chappe",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "antoine-laurent-de-jussieu",
+      "title": "Antoine Laurent de Jussieu",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "henri-de-saint-simon",
+      "title": "Henri de Saint Simon",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "jacques-charles",
+      "title": "Jacques Charles",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

@@ -1,0 +1,50 @@
+{
+  "record_id": "cemal-sureya-siir-odulu",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "cevdet-kudret-edebiyat-odulu",
+      "title": "Cevdet Kudret Edebiyat Ödülü",
+      "score": 0.99,
+      "reason": "Ortak kavram: verilen"
+    },
+    {
+      "id": "nobel-edebiyat-odulu-sahipleri-listesi",
+      "title": "Nobel Edebiyat Ödülü sahipleri listesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: yıl"
+    },
+    {
+      "id": "nobel-ekonomi-odulu-sahipleri-listesi",
+      "title": "Nobel Ekonomi Ödülü sahipleri listesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: yıl"
+    },
+    {
+      "id": "arkadas-z-ozger-siir-odulu",
+      "title": "Arkadaş Z. Özger Şiir Ödülü",
+      "score": 0.99,
+      "reason": "Ortak kavram: kitap"
+    },
+    {
+      "id": "tubitak-bilim-odulu",
+      "title": "TÜBİTAK Bilim Ödülü",
+      "score": 0.99,
+      "reason": "Ortak kavram: verilen"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "eurovision-sarki-yarismasi-nda-turkiye",
+      "title": "Eurovision Şarkı Yarışması'nda Türkiye",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "matematiksel-sosyoloji",
+      "title": "Matematiksel sosyoloji",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

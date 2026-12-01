@@ -1,0 +1,50 @@
+{
+  "record_id": "bin-dokuz-yuz-seksen-dort",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "george-orwell",
+      "title": "George Orwell",
+      "score": 0.99,
+      "reason": "Ortak kavram: adlı"
+    },
+    {
+      "id": "korkuluk-mantik-hatasi",
+      "title": "Korkuluk mantık hatası",
+      "score": 0.99,
+      "reason": "Ortak kavram: kez"
+    },
+    {
+      "id": "avicenna-1025",
+      "title": "İbn Sina: Kanun (Tıp)",
+      "score": 0.99,
+      "reason": "Ortak kavram: temel"
+    },
+    {
+      "id": "kafka-1915",
+      "title": "Kafka: Dönüşüm",
+      "score": 0.99,
+      "reason": "Ortak kavram: haziran"
+    },
+    {
+      "id": "orwell-1949",
+      "title": "Orwell: 1984",
+      "score": 0.99,
+      "reason": "Ortak kavram: avrupa"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "web-sunucusu",
+      "title": "Web sunucusu",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "dunya-savasi",
+      "title": "Dünya savaşı",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

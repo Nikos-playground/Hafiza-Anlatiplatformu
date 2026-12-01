@@ -1,0 +1,55 @@
+{
+  "id": "naif-kume-teorisi",
+  "type": "E5_Event",
+  "title": "Naif küme teorisi",
+  "time_span": {
+    "begin": "1831",
+    "end": "1916"
+  },
+  "actors": [],
+  "place": "Çin",
+  "discipline": "mantik",
+  "core_sentence": "Richard Dedekind (1831-1916) bu durumu keşfetti ve 1888'de yeni bir küme teorisi başlattı.",
+  "detail_sentences": [
+    "Richard Dedekind (1831-1916) bu durumu keşfetti ve 1888'de yeni bir küme teorisi başlattı.",
+    "Saf küme teorisindeki ciddi kusurların (Russel paradoksu gibi) keşfine yanıt olarak geliştirilen aksiyomatik küme teorisi ile karıştırılmamalıdır.",
+    "yüzyılın sonlarında geliştirilen orijinal küme teorisidir.",
+    "1897'de keşfedilen Burali-Forti paradoksu nedeniyle tüm sıra sayıları kümesini oluşturmak mümkün değildir.",
+    "Kendilerini içermeyen tüm kümelerin kümesi, 1902'de keşfedilen Russell paradoksu'nu oluşturur.",
+    "Keşfettiği küme teorisinde kümeler hakkında aksiyomlar vardır.",
+    "Tüm sonlu ondalık sayılar kümesi, 1905'te keşfedilen Richard paradoksuna yol açar.",
+    "Sahip olmadıkları bir özelliği tanımlayan tüm kelimelerin kümesine, 1908'de keşfedilen Grelling-Nelson paradoksu denir.",
+    "Cantor paradoksunun ikincisinde gösterildiği gibi (1899'da keşfedildi).",
+    "Tüm sonlu doğal sayılar kümesi, 1908'de keşfedilen Berry paradoksunu gösterir.",
+    "Bu teori, bir kümenin bazı ortak özelliklerle birleştirilen farklı şeylerin bir koleksiyonu olarak düşünülmesini sağlar. Ayrık matematikten zaten bilinen örneğin, bir kümede hangi öğelerin bulunduğunu gösteren Venn diyagramları veya Boole cebiri gibi kavramların çoğu kullanılır.",
+    "Cantor paradoksu'nda gösterildiği gibi (Birinci Cantor paradoksu) tüm kardinal sayıların kümesini oluşturmak mümkün değildir.",
+    "Yukarıdaki tüm problemler ancak aksiyomlar, kümeleri ve özelliklerini tanımlamak için kullanılabildiğinde problem olarak gösterilebilir.",
+    "Çağdaş matematik ve mühendisliğin birçok alanı için yeterince güçlüdür.",
+    "Her şeyin veya kümelerin kümesini oluşturmak mümkün değildir.",
+    "Earliest Known Uses of Some of the Words of Mathematics (S)"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Naif_k%C3%BCme_teorisi?oldid=34270925",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Naif küme teorisi](https://tr.wikipedia.org/wiki/Naif_k%C3%BCme_teorisi?oldid=34270925) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Naif küme teorisi",
+    "oldid": 34270925,
+    "revision_timestamp": "2024-11-23T09:26:14Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Naif_k%C3%BCme_teorisi?oldid=34270925",
+    "redirected_from": "Naif küme teorisi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Naif küme teorisi",
+        "oldid": 34270925,
+        "permalink": "https://tr.wikipedia.org/wiki/Naif_k%C3%BCme_teorisi?oldid=34270925"
+      }
+    ]
+  }
+}

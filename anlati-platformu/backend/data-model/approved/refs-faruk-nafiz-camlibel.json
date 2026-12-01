@@ -1,0 +1,49 @@
+{
+  "record_id": "faruk-nafiz-camlibel",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "ahmet-hamdi-tanpinar",
+      "title": "Ahmet Hamdi Tanpınar",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "cevdet-kudret",
+      "title": "Cevdet Kudret",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "dogan-hizlan",
+      "title": "Doğan Hızlan",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "jale-parla",
+      "title": "Jale Parla",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "necmettin-halil-onan",
+      "title": "Necmettin Halil Onan",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "nesir",
+      "title": "Nesir",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "tahsin-yazici-akademisyen",
+      "title": "Tahsin Yazıcı (akademisyen)",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

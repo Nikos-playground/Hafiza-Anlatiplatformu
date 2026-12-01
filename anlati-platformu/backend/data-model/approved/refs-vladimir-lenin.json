@@ -1,0 +1,50 @@
+{
+  "record_id": "vladimir-lenin",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "rus-1917",
+      "title": "Rus Devrimi",
+      "score": 0.99,
+      "reason": "Ortak kavram: aldı"
+    },
+    {
+      "id": "aleksey-nikolayevic-tolstoy",
+      "title": "Aleksey Nikolayeviç Tolstoy",
+      "score": 0.99,
+      "reason": "Ortak kavram: gerçek"
+    },
+    {
+      "id": "sovyetler-birligi",
+      "title": "Sovyetler Birliği",
+      "score": 0.99,
+      "reason": "Ortak kavram: aldı"
+    },
+    {
+      "id": "eduard-bernstein",
+      "title": "Eduard Bernstein",
+      "score": 0.99,
+      "reason": "Ortak kavram: adlı"
+    },
+    {
+      "id": "dostoyevski-1866",
+      "title": "Dostoyevski: Suç ve Ceza",
+      "score": 0.99,
+      "reason": "Ortak kavram: ardından"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "katalonya-ya-selam",
+      "title": "Katalonya'ya Selam",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "1965-turkiye-genel-secimleri",
+      "title": "1965 Türkiye genel seçimleri",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "kimlik",
+  "type": "E5_Event",
+  "title": "Kimlik",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "felsefe",
+  "core_sentence": "Kimlik, sosyal psikolojide kendi gözünde ve başkalarının gözünde ne olduğundur.",
+  "detail_sentences": [
+    "Kimlik, sosyal psikolojide kendi gözünde ve başkalarının gözünde ne olduğundur.",
+    "Bu terim psikolojide ve sosyolojide gelişme göstermiş, ayrıca biyoloji ve felsefe ile de ilgilenmiştir.",
+    "Eric Ericson kimliği bir çeşit uyum olarak düşünmüştür.",
+    "İnsanın kimliği bir öznellik hissi ile oluşur ve bir kişisel bütünlüktür.",
+    "Psikanalizde kimlik kesintili bir yapı ve farklılıklar arası çatışmadır. (Ben, sen, o...) Jean Piaget ise sosyalleşme üzerinde durur.",
+    "İnsan sosyal olguları içselleştirerek kimliğini oluşturur.",
+    "Mesela cinsel kimlik oluşurken, çocuğun kız ya da erkek olması ona aynı zamanda bir rol kazandırır.",
+    "Yani hem bir biyolojik farklılık hem de bir kültürel farklılık vardır.",
+    "Sosyolojideki kimlik ortaklaşa olan ile kişisel olan, toplumun oluşturduğu ile kişinin oluşturduğu arasındaki ilişkiye odaklanmıştır.",
+    "Yani insanın bulunduğu statü gibi toplum tarafından belirlenen kimlikle insanın kendi oluşturduğu seçtiği kimlikler birbirinden farklıdır.",
+    "Bu durumda bireysel kimlikle sosyal kimliği birbirinden ayırmak gerekir.",
+    "Değişken bir kimlik türüdür çünkü kişinin kendisi bu kimliği oluşturur.",
+    "Bir gruba üye insanlarla paylaşılan bir kimlik türüdür."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Kimlik?oldid=30412062",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:32:35Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Kimlik](https://tr.wikipedia.org/wiki/Kimlik?oldid=30412062) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Kimlik",
+    "oldid": 30412062,
+    "revision_timestamp": "2023-10-21T13:27:12Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Kimlik?oldid=30412062",
+    "redirected_from": "Kimlik",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Kimlik",
+        "oldid": 30412062,
+        "permalink": "https://tr.wikipedia.org/wiki/Kimlik?oldid=30412062"
+      }
+    ],
+    "record_id": "kimlik"
+  }
+}

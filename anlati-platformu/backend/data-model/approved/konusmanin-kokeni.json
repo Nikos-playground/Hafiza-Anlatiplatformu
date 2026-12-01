@@ -1,0 +1,52 @@
+{
+  "id": "konusmanin-kokeni",
+  "type": "E5_Event",
+  "title": "Konuşmanın kökeni",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "antropoloji",
+  "core_sentence": "Konuşmanın kökeni, yazılı dil ve işaret dili ile de ifade edilen dilin kökeninden farklı olarak sesten meydana gelen konuşma eyleminin kökenidir.",
+  "detail_sentences": [
+    "Konuşmanın kökeni, yazılı dil ve işaret dili ile de ifade edilen dilin kökeninden farklı olarak sesten meydana gelen konuşma eyleminin kökenidir.",
+    "Konuşma, insan iletişiminin temel bir yönüdür ve insanların günlük yaşamlarında hayati bir rol oynar.",
+    "Konuşma kişilerin, düşünceleri, duyguları ve fikirleri aktarmalarına olanak tanır ve başkalarıyla bağlantı kurma ve kolektif gerçekliği şekillendirme becerisi sağlar.",
+    "Konuşmanın insanlarda nasıl ortaya çıktığını bilimsel olarak açıklamak için birçok girişimde bulunulmuştur, ancak bugüne kadar hiçbir teori üzerinde uzlaşma sağlanamamıştır.",
+    "İnsan olmayan primatlar, diğer birçok hayvan gibi, sosyal iletişim amacıyla ses üretmek için özel mekanizmalar geliştirmiştir.",
+    "Öte yandan, hiçbir maymun \"dilini\" konuşma amacı ile kullanmaz.",
+    "İnsan türünün dili, dudakları ve diğer hareketli parçaları daha önce görülmemiş bir şekilde kullanması, konuşmayı oldukça ayrı bir kategoriye yerleştiriyor gibi görünmektedir ve evrimsel olarak ortaya çıkışı birçok akademisyenin gözünde ilgi çekici teorik bir tartışma konusu haline gelmiştir.",
+    "Konuşma yeteneğinin bir grup içinde ortaya çıkıp diğer topluluklara mı yayıldığı yoksa farklı dönemlerde farklı topluluklarda ortaya çıkıp aşamalı olarak mı yayıldığı belli olmamakla birlikte ilerleyen birkaç bin yıl içinde birbirinden farklı dillerin geliştiği bilinmektedir.",
+    "Canlıların konuşmayı öğrenebilmesi için ilk önce ses organlarına, ardından da bu organlar ile anlamlı sesler oluşturmayı ve cümleler kurabilmeyi sağlamak için beyne sahip olmaları gerekir.",
+    "İnsanın evriminde konuşma olayı en son gelişen özelliktir.",
+    "Konuşmanın kökeni MÖ yaklaşık 300.000'e kadar uzansa da insanın anlamlı konuşmaya benzer sesler çıkarmaya başlaması MÖ yaklaşık 100.000'i bulmuştur.",
+    "Çeşitli bölgelerde bulunmuş ve MÖ 8000'li yıllara ait olan yazılı işaretler insanların konuşma ve dile ilişkin becerilerinin kesin kanıtıdır; dolayısıyla konuşma edimi MÖ 8000'den önce ortaya çıkmıştır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Konu%C5%9Fman%C4%B1n_k%C3%B6keni?oldid=32681832",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:07:52Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Konuşmanın kökeni](https://tr.wikipedia.org/wiki/Konu%C5%9Fman%C4%B1n_k%C3%B6keni?oldid=32681832) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Konuşmanın kökeni",
+    "oldid": 32681832,
+    "revision_timestamp": "2024-05-04T23:02:44Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Konu%C5%9Fman%C4%B1n_k%C3%B6keni?oldid=32681832",
+    "redirected_from": "Konuşmanın kökeni",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Konuşmanın kökeni",
+        "oldid": 32681832,
+        "permalink": "https://tr.wikipedia.org/wiki/Konu%C5%9Fman%C4%B1n_k%C3%B6keni?oldid=32681832"
+      }
+    ],
+    "record_id": "konusmanin-kokeni"
+  }
+}

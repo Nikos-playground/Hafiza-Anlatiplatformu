@@ -1,0 +1,55 @@
+{
+  "id": "isci-sinifi",
+  "type": "E5_Event",
+  "title": "İşçi sınıfı",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "Amerika Birleşik Devletleri",
+  "discipline": "sosyoloji",
+  "core_sentence": "İşçi sınıfı üyeleri, geçimlerini esas olarak ücretli emekten elde ettikleri gelirle sağlarlar.",
+  "detail_sentences": [
+    "İşçi sınıfı üyeleri, geçimlerini esas olarak ücretli emekten elde ettikleri gelirle sağlarlar.",
+    "Amerika Birleşik Devletleri'nde yaygın olarak kullanılan işçi sınıfı tanımları, genellikle bu sınıfı mavi yakalı ve pembe yakalı işlerde çalışanlarla, gelir düzeyleri orta sınıfa dâhil olmak için yetersiz kalan bireylerle sınırlar ya da her iki grubu da kapsar.",
+    "Buna karşılık, sosyalist yaklaşımlar işçi sınıfını bu tanıma uyan tüm çalışanları kapsayacak şekilde tanımlar; dolayısıyla bu bakış açısıyla, sanayileşmiş ekonomilerdeki çalışan nüfusun neredeyse tamamı işçi sınıfı olarak değerlendirilebilir.",
+    "Karl Marx, işçi sınıfını ya da proletaryayı, emek gücünü ücret karşılığında satan ve üretim araçlarına sahip olmayan bireyler olarak tanımladı.",
+    "Ona göre, toplumun zenginliğini üreten asıl kesim bu sınıftır.",
+    "Marx, köprüleri inşa eden, mobilyaları yapan, gıdayı yetiştiren ve çocuklara bakanların işçi sınıfı olduğunu, ancak bu insanların ne toprağa ne de fabrikalara sahip olduklarını savundu.",
+    "Proletaryanın bir alt kesimi olan lümpen proletarya, gündelik işçiler ve evsizler gibi aşırı yoksul ve işsizlerdir.",
+    "Marx, bunları sınıf bilincinden yoksun olarak değerlendirdi.",
+    "Marksist bakış açısına göre, ücretli emekle çalışanlar ve refah devleti yardımlarına bağımlı olanlar işçi sınıfına dâhildir; buna karşılık, birikmiş sermaye üzerinden geçimini sağlayanlar bu sınıfa ait değildir.",
+    "Bu temel ayrım, sınıf mücadelesinin özünü oluşturur.",
+    "Komünist Manifesto 'da Karl Marx ve Friedrich Engels, işçi sınıfının kaderinin kapitalist sistemi ortadan kaldırmak olduğunu savunurlar.",
+    "Buna göre, burjuvazinin diktatörlüğü yerine proletarya diktatörlüğü kurularak, sınıf sisteminin temelini oluşturan toplumsal ilişkiler ortadan kaldırılacak ve ardından, \"her birinin özgür gelişiminin, herkesin özgür gelişiminin koşulu olduğu\" komünist bir topluma geçilecektir.",
+    "Diğer tanımlarda, işçi sınıfına üyeliğinin tanımı yaptığı işin niteliğine göre ele alınır (beyaz yakalı/mavi yakalı), gelir ve eğitimin önemi göz önünde bulundurulur.",
+    "Fakat akademik sosyal sınıf çalışmalarında bu bireyler kategorilendirilirken işçi sınıfı üyesi olarak ele alınır; yüksek nitelikli işçi, vasıfsız işçi gibi.",
+    "Kapitalizmin, bürokrasi ve teknolojinin artan etkisiyle birlikte bir kişiyi işçi sınıfına hangi kriterlerin üye yaptığı günümüzde de tartışılmaktadır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/%C4%B0%C5%9F%C3%A7i_s%C4%B1n%C4%B1f%C4%B1?oldid=35897436",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:13:24Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - İşçi sınıfı](https://tr.wikipedia.org/wiki/%C4%B0%C5%9F%C3%A7i_s%C4%B1n%C4%B1f%C4%B1?oldid=35897436) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "İşçi sınıfı",
+    "oldid": 35897436,
+    "revision_timestamp": "2025-08-24T11:25:07Z",
+    "permalink": "https://tr.wikipedia.org/wiki/%C4%B0%C5%9F%C3%A7i_s%C4%B1n%C4%B1f%C4%B1?oldid=35897436",
+    "redirected_from": "İşçi sınıfı",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "İşçi sınıfı",
+        "oldid": 35897436,
+        "permalink": "https://tr.wikipedia.org/wiki/%C4%B0%C5%9F%C3%A7i_s%C4%B1n%C4%B1f%C4%B1?oldid=35897436"
+      }
+    ],
+    "record_id": "isci-sinifi"
+  }
+}

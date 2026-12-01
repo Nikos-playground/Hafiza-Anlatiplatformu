@@ -1,0 +1,53 @@
+{
+  "id": "nazim-birimi",
+  "type": "E5_Event",
+  "title": "Nazım birimi",
+  "time_span": {
+    "begin": "1940",
+    "end": "1940"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "edebiyat",
+  "core_sentence": "Nazım birimi, nazım şekillerinde ölçü olarak kullanılan parçaya denir.",
+  "detail_sentences": [
+    "Nazım birimi, nazım şekillerinde ölçü olarak kullanılan parçaya denir.",
+    "Mısraların kuruluşu, kümelenişi nazım birimini meydana getirir.",
+    "Türk şiirinde; halk şiirinde ayrı, divan şiirinde ayrı nazım birimleri kullanılmıştır.",
+    "1940'lı yıllardan sonra da serbest nazım şekilleri denenmiş, bentler nazım birimi olmuştur.",
+    "İslamiyet öncesi Türk edebiyatında bir ölünün ardından duyulan acıyı anlatmak için söylenen sagu isimli şiirlerde ve aşk, doğa sevgisi, kahramanlık temalı koşuk ismi verilen şiirlerde nazım birimi dörtlüktür.",
+    "İslamiyet etkisinde gelişen Türk halk edebiyatında dörtlük nazım birimi kullanılmaya devam edilmiştir.",
+    "Millî edebiyat döneminde ve cumhuriyetin ilk 10-15 yılında da dörtlükler kullanılmıştır.",
+    "İslamiyet etkisinde gelişen Türk edebiyatının ikinci kolu, divan edebiyatıdır.",
+    "Bu edebiyat Arap ve Fars edebiyatlarından etkilenmiş, zaman içinde millîlik kazanmış bir edebiyattır.",
+    "Divan edebiyatı, şekil, konu, dil bakımından halk edebiyatından farklıdır.",
+    "Bu edebiyatın nazım birimi beyittir.",
+    "Az da olsa dörtlüklerle kurulan, ancak yabancı kaynaklı (Murabba gibi) şiirlere de rastlanır.",
+    "Ayrıca nazım birimlerine bend, mısra, dize de girebilir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Naz%C4%B1m_birimi?oldid=37045847",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:07:53Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Nazım birimi](https://tr.wikipedia.org/wiki/Naz%C4%B1m_birimi?oldid=37045847) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Nazım birimi",
+    "oldid": 37045847,
+    "revision_timestamp": "2026-04-18T15:51:48Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Naz%C4%B1m_birimi?oldid=37045847",
+    "redirected_from": "Nazım birimi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Nazım birimi",
+        "oldid": 37045847,
+        "permalink": "https://tr.wikipedia.org/wiki/Naz%C4%B1m_birimi?oldid=37045847"
+      }
+    ],
+    "record_id": "nazim-birimi"
+  }
+}

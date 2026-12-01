@@ -1,0 +1,65 @@
+{
+  "id": "charles-babbage",
+  "type": "E5_Event",
+  "title": "Charles Babbage",
+  "time_span": {
+    "begin": "1822",
+    "end": "1991"
+  },
+  "actors": [],
+  "place": "Londra",
+  "discipline": "bilim",
+  "core_sentence": "18 Ekim 1871), İngiliz matematikçi, analitik filozof, makine mühendisi ve programlanabilir bilgisayar fikrini ortaya atan (proto-)bilgisayar bilimcisi mucit.",
+  "detail_sentences": [
+    "18 Ekim 1871), İngiliz matematikçi, analitik filozof, makine mühendisi ve programlanabilir bilgisayar fikrini ortaya atan (proto-)bilgisayar bilimcisi mucit.",
+    "Çalışmalarının bir kısmı Londra Bilim Müzesi'nde sergilenmektedir.",
+    "Mekanik olarak çalışabildiği sonradan kanıtlanmış bir hesap makinesi geliştirmiştir.",
+    "Yaptığı hesap makinesini günümüz bilgisayarlarının geliştirilmesinde en önemli katkılarda bulunduğu kabul edilir.",
+    "1991 yılında, Babbage'ın özgün çalışmalarına sadık kalarak onun fark makinesi diye adlandırdığı cihaz tamamlanmış ve işlevsel biçimde çalıştığı görülmüştür.",
+    "Babbage'ın zamanında, matematiksel tablolar çok yüksek oranda işlem hataları içeriyorlardı.",
+    "Cambridge'te iken insanlar tarafından hesaplanarak hazırlanan bu tabloların ne kadar hatalı yapıldığını görerek, kendini insandan kaynaklı hatalara engel olabileceği bir hesap makinesinin tasarımına adamıştır.",
+    "1822 yılında, polinom işlevlerin (fonksiyonların) değerlerinin hesaplanmasını olanaklı kılacak, fark makinesi adını verdiği aygıtın yapımına başladı.",
+    "Babbage 1830'ların ortalarında çözümleyici makine diye adlandırılan ve çağdaş sayısal (dijital) bilgisayarın öncüsü olan aygıtın tasarımını gerçekleştirdi.",
+    "Bu aygıtta delikli kartlardan gelen komutlar uyarınca herhangi bir aritmetik işlemin yapılabilmesi öngörülüyordu.",
+    "Ayrıca sayıların saklanabileceği bir bellek birimi, işlemlerin art arda ve sırasıyla yapılmasını sağlayacak ardışık kontrol ve bugünkü bilgisayarın daha birçok temel öğesi makinede yer alacaktı.",
+    "Ama çözümleyici makine hiçbir zaman tamamlanamadı.",
+    "Babbage'ın tasarımı 1937'de not defteri bulununcaya değin unutuldu.",
+    "Fark makinesi, bir değerler serisini otomatik olarak hesaplayabilmeyi öngörüyordu.",
+    "Sonlu farklar yönteminden yararlanarak, çarpma ve bölme işlemlerinden yararlanmaksızın hesaplama yapmak mümkündü.",
+    "Fark makinesi, projenin ilk haliyle, 2.5 m yüksekliğinde, 15 ton ağırlığında olacak ve 25,000 parçadan oluşacaktı.",
+    "Projesine mali kaynak bulabilmesine rağmen tamamlayamamıştır.",
+    "Daha sonra fark makinesinin geliştirilmiş bir modelini tasarlamasına rağmen bunun yapımına hiç başlayamamıştır.",
+    "Yüzyılın olanak tanıdığı ölçüsel toleranslarla 1989-1991 yılları arasında tamamlanan bu makine, Londra Bilim Müzesi'nde çalıştırıldığı zaman ortalama bir elektronik hesap makinesinden çok daha öteye giderek 31 basamağa kadar doğru hesap yapabildiği görülmüştür.",
+    "Babbage geliştirdiği ikinci fark makinesi ile birlikte çalışabilecek, değişken sütun ve satır özelliklerine sahip, çıktı formatı programlanabilmesi gibi şaşırtıcıdır.",
+    "Fark makinesinin tasarımından sonra Babbage, bundan çok daha karmaşık olan analitik makinenin tasarımına başlamıştır.",
+    "Öldüğü 1871 yılına kadar bu makinenin üzerinde çalışmıştır.",
+    "İki makine arasındaki önemli farklardan birisi, analitik makinenin, o zamana kadar henüz duyulmamış bir şey olan delikli kartları (punch card) kullanabilmesidir.",
+    "Kullanıcıların programları önceden yapabilmesinin bir ihtiyaç olduğunu ve programları makineye iletebilmek için de uygun ortamın delikli kartlar olduğu düşüncesine varmıştır.",
+    "Babbage, makineyi birden fazla işlevi ardışık olarak yapabilecek şekilde tasarlanmaya çalışmıştır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Charles_Babbage?oldid=38097997",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T21:07:58Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Charles Babbage](https://tr.wikipedia.org/wiki/Charles_Babbage?oldid=38097997) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Charles Babbage",
+    "oldid": 38097997,
+    "revision_timestamp": "2026-09-30T22:30:55Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Charles_Babbage?oldid=38097997",
+    "redirected_from": "Charles Babbage",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Charles Babbage",
+        "oldid": 38097997,
+        "permalink": "https://tr.wikipedia.org/wiki/Charles_Babbage?oldid=38097997"
+      }
+    ],
+    "record_id": "charles-babbage"
+  }
+}

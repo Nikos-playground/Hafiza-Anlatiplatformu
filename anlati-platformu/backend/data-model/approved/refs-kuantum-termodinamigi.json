@@ -1,0 +1,50 @@
+{
+  "record_id": "kuantum-termodinamigi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "sicim-teorisi",
+      "title": "Sicim teorisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: tek"
+    },
+    {
+      "id": "nesnel-cokus-teorisi",
+      "title": "Nesnel çöküş teorisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: vardır"
+    },
+    {
+      "id": "varsova-matematik-okulu",
+      "title": "Varşova Matematik Okulu",
+      "score": 0.99,
+      "reason": "Ortak kavram: yıl"
+    },
+    {
+      "id": "kuantum-kutlecekimi",
+      "title": "Kuantum kütleçekimi",
+      "score": 0.99,
+      "reason": "Ortak kavram: bağımsız"
+    },
+    {
+      "id": "kuantum-mekanigi-tarihi",
+      "title": "Kuantum mekaniği tarihi",
+      "score": 0.99,
+      "reason": "Ortak kavram: birkaç"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "kalkinma-teorisi",
+      "title": "Kalkınma teorisi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bilim-kuantum-1925",
+      "title": "Kuantum Mekaniği: Heisenberg ve Schrödinger",
+      "score": 0.92,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

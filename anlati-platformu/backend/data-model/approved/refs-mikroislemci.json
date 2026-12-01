@@ -1,0 +1,50 @@
+{
+  "record_id": "mikroislemci",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "bilim-mikroislemci-1971",
+      "title": "Mikroişlemci: Intel 4004",
+      "score": 0.99,
+      "reason": "Ortak kavram: tek"
+    },
+    {
+      "id": "aritmetik-mantik-birimi",
+      "title": "Aritmetik mantık birimi",
+      "score": 0.99,
+      "reason": "Ortak kavram: tek"
+    },
+    {
+      "id": "web-sunucusu",
+      "title": "Web sunucusu",
+      "score": 0.99,
+      "reason": "Ortak kavram: geliştirilen"
+    },
+    {
+      "id": "manga",
+      "title": "MaNga",
+      "score": 0.99,
+      "reason": "Ortak kavram: adıyla"
+    },
+    {
+      "id": "intel",
+      "title": "Intel",
+      "score": 0.99,
+      "reason": "Ortak kavram: mikroişlemci"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "tarih-vakfi",
+      "title": "Tarih Vakfı",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "goncourt-akademisi-edebiyat-odulu",
+      "title": "Goncourt Akademisi Edebiyat Ödülü",
+      "score": 0.86,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

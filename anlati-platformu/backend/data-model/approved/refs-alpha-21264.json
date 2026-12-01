@@ -1,0 +1,49 @@
+{
+  "record_id": "alpha-21264",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "ardisik-devre",
+      "title": "Ardışık devre",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bulanik-kume",
+      "title": "Bulanık küme",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "buyulu-gercekcilik",
+      "title": "Büyülü gerçekçilik",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "degil-kapisi",
+      "title": "DEĞİL kapısı",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "diyot-transistor-mantigi",
+      "title": "Diyot-transistör mantığı",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "espresso-sezgisel-mantik-sadelestiricisi",
+      "title": "Espresso sezgisel mantık sadeleştiricisi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "gelmis-gecmis-en-zor-mantik-bulmacasi",
+      "title": "Gelmiş geçmiş en zor mantık bulmacası",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

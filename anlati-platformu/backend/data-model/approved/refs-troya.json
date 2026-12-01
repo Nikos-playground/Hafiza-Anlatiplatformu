@@ -1,0 +1,50 @@
+{
+  "record_id": "troya",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "troya-mo1200",
+      "title": "Troya Savaşı: efsane ve arkeoloji",
+      "score": 0.99,
+      "reason": "Ortak kavram: savaşı"
+    },
+    {
+      "id": "troya-2",
+      "title": "Troya",
+      "score": 0.99,
+      "reason": "Ortak kavram: zaman"
+    },
+    {
+      "id": "dinozor",
+      "title": "Dinozor",
+      "score": 0.99,
+      "reason": "Ortak kavram: zaman"
+    },
+    {
+      "id": "cokparti-1946",
+      "title": "Çok partili hayata geçiş",
+      "score": 0.99,
+      "reason": "Ortak kavram: olmuştur"
+    },
+    {
+      "id": "kore-1950",
+      "title": "Kore Savaşı",
+      "score": 0.99,
+      "reason": "Ortak kavram: oluşturdu"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "birinci-mesrutiyet",
+      "title": "Birinci Meşrutiyet",
+      "score": 0.95,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "akiskanlar-mekanigi-tarihi",
+      "title": "Akışkanlar mekaniği tarihi",
+      "score": 0.89,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

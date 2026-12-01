@@ -1,0 +1,43 @@
+{
+  "record_id": "eyupsultan-mezarligi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "ismail-kara",
+      "title": "İsmail Kara",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kamil-miras",
+      "title": "Kâmil Miras",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "mahmud-esad-cosan",
+      "title": "Mahmud Esad Coşan",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "musa-kazim-efendi",
+      "title": "Musa Kazım Efendi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "omer-hulusi-efendi",
+      "title": "Ömer Hulusi Efendi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "suleyman-hilmi-tunahan",
+      "title": "Süleyman Hilmi Tunahan",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

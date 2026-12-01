@@ -1,0 +1,65 @@
+{
+  "id": "kazasker",
+  "type": "E5_Event",
+  "title": "Kazasker",
+  "time_span": {
+    "begin": "1480",
+    "end": "1988"
+  },
+  "actors": [],
+  "place": "Osmanlı",
+  "discipline": "din",
+  "core_sentence": "Kazasker ya da kadıasker, Osmanlı Devleti'nde şeri davalara bakan askeri hakim.",
+  "detail_sentences": [
+    "Kazasker ya da kadıasker, Osmanlı Devleti'nde şeri davalara bakan askeri hakim.",
+    "Yetkileri arasında kadı, müderris ve din görevlisi atamaları, kadı kararlarını bozma, değiştirme ve yeni kararlar oluşturma gibi maddeler vardır.",
+    "Yani kadı kararlarına itiraz kazaskerliğe yapılırdı.",
+    "Yetkilerinin çoğunu 16. yüzyıl'dan itibaren şeyhülislamlığa devretmiştir.",
+    "Kazasker Osmanlı devlet yapısında idari bir görev olup, kelime \"kadı\" ve \"asker\" kelimelerinin birleşmesinden oluşmaktadır.",
+    "Kazaskerlerin kıyafeti ilmiye kıyafeti olup, bu mesleğin en yüksek mertebelerinden biridir.",
+    "Kazaskerler Divan-ı Hümayun'un tabiî azasıydı.",
+    "Şeyhülislamlar divanda bulununcaya kadar divandaki şeri meseleler, kazaskerler tarafından idare edilirdi.",
+    "Divan toplantılarında veziriazamın sağında vezirler solunda da kazaskerler yer almaktaydı.",
+    "Kazaskerlik 1480 yılına kadar Anadolu Kazaskeri olarak tek bir merkezdeydi.",
+    "Bu tarihten sonra Rumeli Kazaskeri ve Anadolu Kazaskeri olarak ikiye ayrıldı.",
+    "Rumeli kazaskeri protokol ve rütbe olarak daha yüksekti.",
+    "Görevleri divanda şer-i meselelere bakmaktı.",
+    "Yavuz Sultan Selim'in İran seferinden sonra ise merkezi Diyarbakır olan üçüncü bir kazaskerlik oluşturularak doğu eyaletlerinin kontrolü sağlanmak istenmiştir.",
+    "Fakat sonrasında bu üçüncü kazaskerlik lağvedildi.",
+    "Kazaskerler, 16. yüzyılın ikinci yarısına kadar müderris ve kadıların tayininde sadrazama arz ve delalette bulunurlardı.",
+    "Sonraları bu görev şeyhülislamlara verildi.",
+    "Belirli maaşlı müderris ile kaza kadılarının tayinleri ise yine kazaskere bırakılmıştı.",
+    "Kazaskerlerin tayinleri, 17. yüzyıla kadar veziriazamların padişahlara arzı ile yapılırdı.",
+    "Şeyhülislamlar bu tarihten itibaren vezir-i azamların onayıyla, kazaskerlerin tayinlerini padişaha arz etmeye başladı.",
+    "Kazaskerlerin görev süreleri iki yıl iken, 17. yüzyıldan sonra bir yıla indirildi.",
+    "Buna ek olarak, kazasker olan biri aynı makama tekrar tayin edilebilirdi.",
+    "Kazaskerlik Osmanlı Devleti'nin yıkılışına kadar varlığını korudu.",
+    "Uzunçarşılı, İsmail Hakkı (1948), Osmanlı Devletinin Merkez ve Bahriye Teşkilatı, Ankara: Turk Tarih Kurumu Yayınlari (1988 3.",
+    "Osmanlı toplumu Osmanlı İmparatorluğu'nda din"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Kazasker?oldid=37870787",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:31:31Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Kazasker](https://tr.wikipedia.org/wiki/Kazasker?oldid=37870787) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Kazasker",
+    "oldid": 37870787,
+    "revision_timestamp": "2026-09-02T14:54:32Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Kazasker?oldid=37870787",
+    "redirected_from": "Kazasker",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Kazasker",
+        "oldid": 37870787,
+        "permalink": "https://tr.wikipedia.org/wiki/Kazasker?oldid=37870787"
+      }
+    ],
+    "record_id": "kazasker"
+  }
+}

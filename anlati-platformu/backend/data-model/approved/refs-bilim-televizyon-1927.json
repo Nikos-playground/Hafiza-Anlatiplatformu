@@ -1,0 +1,14 @@
+{
+  "record_id": "bilim-televizyon-1927",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "bilim-radyo-1895",
+      "type": "E5_Event",
+      "title": "Radyo: Marconi",
+      "score": 0.6,
+      "reason": "Televizyon ve radyo"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

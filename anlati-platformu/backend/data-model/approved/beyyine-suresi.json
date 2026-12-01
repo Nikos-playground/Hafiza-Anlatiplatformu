@@ -1,0 +1,53 @@
+{
+  "id": "beyyine-suresi",
+  "type": "E5_Event",
+  "title": "Beyyine Suresi",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "din",
+  "core_sentence": "Beyyine Suresi (Arapça: سورة البينة, Sūrat'ul Beyyine ), Kur'an'ın 98. suresidir.",
+  "detail_sentences": [
+    "Beyyine Suresi (Arapça: سورة البينة, Sūrat'ul Beyyine ), Kur'an'ın 98. suresidir.",
+    "Bismillâhirrahmânirrahîm. 1 – Gerek Ehl-i kitaptan olan kâfirler, gerek müşrikler kendilerine o açık ve kesin delil gelmedikçe, inkârlarından ayrılacak değillerdi.",
+    "2-3 – O kesin delil de: İçinde hak, hikmet ve adaletin ifadesi olan yazılar ihtiva eden tertemiz sayfaları okuyan ve Allah tarafından gönderilen bir Resuldür.",
+    "4 – Ehl-i kitap mensupları, o kesin delil gelinceye kadar bu konuda ihtilaf etmemişlerdi.",
+    "5 – Halbuki onlara, şirkten uzak olarak yalnız Allah’a ibadet etmeleri, namazı hakkıyla ifâ etmeleri, zekâtı vermeleri emredilmişti.",
+    "6 – Gerek Ehl-i kitaptan, gerek müşriklerden olan kâfirler, hem de devamlı kalmak üzere cehennem ateşindedirler.",
+    "Onlar bütün yaratıkların en şerlisidirler.",
+    "7 – Ama iman edip, yararlı işler yapanlar ise bütün yaratıkların en hayırlı olanlarıdır.",
+    "8 – Bunların Rab’leri nezdindeki ödülleri; içinden ırmaklar akan, hem de devamlı kalmak üzere girecekleri, Adn cennetleridir.",
+    "Allah onlardan, onlar da Allah’tan râzı olmuşlardır.",
+    "İşte bu rıza makamı da Rabbine saygı duyanlarındır.",
+    "Medine'de indirildiğine inanılan sure ismini açık delil manasına gelen ve ilk ayette geçen \"el-beyyine\" kelimesinden almıştır.",
+    "Surede inkârcıların durumundan, Allah'a inanıp kulluk görevini yerine getirenlerin ebedi cennette kalacaklarından bahseder."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Beyyine_Suresi?oldid=37198465",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:22:41Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Beyyine Suresi](https://tr.wikipedia.org/wiki/Beyyine_Suresi?oldid=37198465) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Beyyine Suresi",
+    "oldid": 37198465,
+    "revision_timestamp": "2026-05-21T17:50:42Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Beyyine_Suresi?oldid=37198465",
+    "redirected_from": "Beyyine Suresi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Beyyine Suresi",
+        "oldid": 37198465,
+        "permalink": "https://tr.wikipedia.org/wiki/Beyyine_Suresi?oldid=37198465"
+      }
+    ],
+    "record_id": "beyyine-suresi"
+  }
+}

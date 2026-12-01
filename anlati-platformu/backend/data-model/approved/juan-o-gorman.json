@@ -1,0 +1,52 @@
+{
+  "id": "juan-o-gorman",
+  "type": "E5_Event",
+  "title": "Juan O'Gorman",
+  "time_span": {
+    "begin": "1905",
+    "end": "1982"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "antropoloji",
+  "core_sentence": "Juan O'Gorman (6 Temmuz 1905 - 18 Ocak 1982), Meksikalı mimar ve duvar resmi sanatçısı.",
+  "detail_sentences": [
+    "Juan O'Gorman (6 Temmuz 1905 - 18 Ocak 1982), Meksikalı mimar ve duvar resmi sanatçısı.",
+    "Yapıtlarının cephelerine yaptığı mozaiklerle tanınmıştır.En önemli yapıtı 1950'de tasarlayıp uyguladığı Meksika Özerk Ulusal Üniversitesi'nin (UNAM) kütüphanesidir.",
+    "Bu yapının bir dikdörtgen prizma biçimindeki penceresiz depo bölümünün cephesi, doğal minerallerin de kullanıldığı bir mozaikle kaplıdır.",
+    "Bu figürlü soyut mozaik poano, Meksika kültürünün tarihsel gelişimini simgeler.",
+    "İlk resim derslerini, Meksika'ya yerleşmiş İrlandalı bir ressam olan babası Cecil Crawford O'Gorman'dan aldı.",
+    "1927'de Meksika Ulusal Üniversitesi Mimarlık Okulu'nu bitirdikten sonra Uluslararası Üslup doğrultusunda yapılar tasarlamaya başladı.",
+    "Le Corbusier'nin etkilerini taşıyan bu yapıları arasında, yakın iş arkadaşı olan duvar ressamı Diego Rivera'nın evi de vardı.",
+    "O'Gorman 1932'ye değin Meksiko'da, başta Carlos Santacilia olmak üzere çeşitli mimarların yanında çalıştı.Bu tarihte başkent belediyesinin İmar Dairesi'nin başına getirildi; aynı zamanda Ulusal Politeknik Enstitüsü'nün Mimarlık Bölümü'nde de profesör oldu.Kurduğu bir çalışma grubuyla Eğitim Bakanlığı için 30 kadar yapı gerçekleştirdi.Bunlar daha çok işlevci mimarlık anlayışı doğrultusunda yapıtlardı.",
+    "O'Gorman önde gelen yapıtları arasında Meksiko'daki Ulusal Antropoloji Müzesi'nin, havaalanının ve Chapultepec Kalesi'nde bulunan Ulusal Tarih Müzesi'nin duvar resimleri vardır.",
+    "Ayrıca Haberleşme ve Bayındırlık Bakanlığı (1952) ve Taxco'daki Posada de la Mision Hotel'in cephelerindeki mozaiklerde onundur.",
+    "Meksiko dışındaki kendi eviyse (1953-1956, 1969'da yıkıldı) en olağandışı yapıtı sayılır.",
+    "O'Gorman bu yapıyla işlevci yaklaşımdan ayrılarak çağdaş yapıt yöntemlerini Meksika'ya özgü bezemelerle birleştiren bir üsluba yönelmiştir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Juan_O%27Gorman?oldid=36547443",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:19:58Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Juan O'Gorman](https://tr.wikipedia.org/wiki/Juan_O%27Gorman?oldid=36547443) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Juan O'Gorman",
+    "oldid": 36547443,
+    "revision_timestamp": "2025-12-21T08:27:15Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Juan_O%27Gorman?oldid=36547443",
+    "redirected_from": "Juan O'Gorman",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Juan O'Gorman",
+        "oldid": 36547443,
+        "permalink": "https://tr.wikipedia.org/wiki/Juan_O%27Gorman?oldid=36547443"
+      }
+    ],
+    "record_id": "juan-o-gorman"
+  }
+}

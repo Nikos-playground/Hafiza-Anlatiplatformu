@@ -1,0 +1,54 @@
+{
+  "id": "avogadro-sayisi",
+  "type": "E5_Event",
+  "title": "Avogadro sayısı",
+  "time_span": {
+    "begin": "1776",
+    "end": "1926"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "bilim",
+  "core_sentence": "Avogadro sayısı veya Avogadro sabiti, bir elementin bir molündeki atom sayısı ya da bir bileşiğin bir molündeki molekül sayısıdır.",
+  "detail_sentences": [
+    "Avogadro sayısı veya Avogadro sabiti, bir elementin bir molündeki atom sayısı ya da bir bileşiğin bir molündeki molekül sayısıdır.",
+    "1&nbsp;mol yani 12 gr karbon 12 elementindeki atom sayısı deneysel olarak hesaplanarak 6,02214199x10 23 bulunmuştur.",
+    "Sayı, bu alandaki katkılarından dolayı İtalyan bir bilim insanı Amedeo Avogadro'nun (1776–1856) adı ile anılır.",
+    "1811 yılında Avogadro, aynı sıcaklık ve basınç koşulları altında eşit hacimdeki gazların, türleri ne olursa olsun aynı sayıda molekül içereceğini keşfetti.",
+    "Bu, atomların büyüklüğünü ve ağırlığını isabetli bir şekilde ölçmeyi sağlıyordu.",
+    "Herhangi bir maddedeki molekül sayısı ilk kez, Avusturyalı lise öğretmeni Johann Josef Loschmidt (1821–1895) tarafından hesaplanmıştır.",
+    "Loschmidt 1865 yılında, o zamanlar çok yeni olan kinetik moleküler teori yardımıyla, 1&nbsp;cm³ gaz içerisinde normal sıcaklık ve basınç şartlarında yaklaşık 2,6x10 19 molekül olduğunu hesaplamıştır.",
+    "Bu değer Loschmidt sabiti olarak bilinir.",
+    "Daha sonra, herhangi bir maddedeki molekül sayısının hesaplanışı ile ilgili çeşitli yöntemler ortaya atılmıştır.",
+    "Örneğin; Einstein, mikroskobik parçacıkların mükemmel koşullar altında (sabit sıcaklık ve basınç değerlerinde) dahi sürekli hareket hâlinde oluşunun sebebi olan, parçacıklar üzerinde sıvının kendi moleküllerinin uyguladığı şoklar konusunda matematiksel bir teoriyi ortaya atmıştır.",
+    "Bu konudaki ilk deneysel kanıt Alman fizikçi Seddig tarafından yapılmıştır.",
+    "Bundan sonra bu problemi ele alan iki bilim insanından Perrin (diğeri Svedberg'dir.) araştırmaları sonucunda Einstein'ın teorisinin deneyle mükemmel bir şekilde uyuştuğunu göstermiştir.",
+    "Jean Baptiste Jean Perrin (1926 Nobel adayı), Avogadro sayısı terimini 1909 yılında bir makalesinde kullanmış.",
+    "İlgili insan ilgili terimi ilk kez kullanan insandır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Avogadro_say%C4%B1s%C4%B1?oldid=37724102",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:10:54Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Avogadro sayısı](https://tr.wikipedia.org/wiki/Avogadro_say%C4%B1s%C4%B1?oldid=37724102) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Avogadro sayısı",
+    "oldid": 37724102,
+    "revision_timestamp": "2026-08-09T04:13:04Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Avogadro_say%C4%B1s%C4%B1?oldid=37724102",
+    "redirected_from": "Avogadro sayısı",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Avogadro sayısı",
+        "oldid": 37724102,
+        "permalink": "https://tr.wikipedia.org/wiki/Avogadro_say%C4%B1s%C4%B1?oldid=37724102"
+      }
+    ],
+    "record_id": "avogadro-sayisi"
+  }
+}

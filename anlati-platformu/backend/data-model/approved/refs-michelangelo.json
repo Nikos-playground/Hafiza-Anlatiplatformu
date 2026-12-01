@@ -1,0 +1,50 @@
+{
+  "record_id": "michelangelo",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "diogenis-laertios",
+      "title": "Diogenis Laertios",
+      "score": 0.99,
+      "reason": "Ortak kavram: antik"
+    },
+    {
+      "id": "han-mo206",
+      "title": "Han Hanedanı'nın kuruluşu",
+      "score": 0.99,
+      "reason": "Ortak kavram: çağ"
+    },
+    {
+      "id": "dante",
+      "title": "Dante",
+      "score": 0.99,
+      "reason": "Ortak kavram: yaşında"
+    },
+    {
+      "id": "homeros-mo800",
+      "title": "Homeros ve epik şiir",
+      "score": 0.99,
+      "reason": "Ortak kavram: batı"
+    },
+    {
+      "id": "iii-fernando",
+      "title": "III. Fernando",
+      "score": 0.99,
+      "reason": "Ortak kavram: aziz"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "1968-kusagi-protestolari",
+      "title": "1968 kuşağı protestoları",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ii-mehmed",
+      "title": "II. Mehmed",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

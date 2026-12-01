@@ -1,0 +1,19 @@
+{
+  "record_id": "eponim",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "ezop-masallari",
+      "title": "Ezop Masalları",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "reductio-ad-absurdum",
+      "title": "Reductio ad absurdum",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

@@ -1,0 +1,49 @@
+{
+  "record_id": "ekonomi-tarihi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "aden-protektorasi",
+      "title": "Aden Protektorası",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "cevresel-determinizm",
+      "title": "Çevresel determinizm",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "dilin-kokeni",
+      "title": "Dilin kökeni",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "gazne-minareleri",
+      "title": "Gazne Minareleri",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "imparatorluk-cagi-18751914",
+      "title": "İmparatorluk Çağı: 1875–1914",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "jean-leon-gerome",
+      "title": "Jean-Léon Gérôme",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "meksika-devrimi",
+      "title": "Meksika Devrimi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

@@ -1,0 +1,50 @@
+{
+  "id": "klasik-arkeoloji",
+  "type": "E5_Event",
+  "title": "Klasik arkeoloji",
+  "time_span": {
+    "begin": "2000",
+    "end": "2000"
+  },
+  "actors": [],
+  "place": "Dünya",
+  "discipline": "antropoloji",
+  "core_sentence": "yaklaşık 1455) Klasik Arkeoloji'nin kurucularından biri olarak kabul edilir.",
+  "detail_sentences": [
+    "yaklaşık 1455) Klasik Arkeoloji'nin kurucularından biri olarak kabul edilir.",
+    "Klasik Arkeoloji tıpkı Hristiyan Arkeolojisi gibi, Arkeoloji'nin alt bilimdallarından biridir.",
+    "Kültür tarihi bakımından değerlendirildiğinde Johann Joachim Winckelmann da klasik Arkeoloji'nin kurucuları arasında sayılmaktadır.",
+    "Klasik Arkeoloji kütüphane araştırmalarının yanı sıra, küçümsenmeyecek derecede zorlu saha çalışmalarını da kapsamaktadır.",
+    "Arkeoloji ve antik olana yönelik ilk ilgi Rönesans dönemindeki hümanist akımlarla birlikte başlamıştır.",
+    "Bu disiplin daha çok Antik Yunanistan ve Antik Roma kültürü ve bu kültürlerin geriye bıraktıkları ile ilgilenir.",
+    "Bu konuda önemli isimler Flavio Biondo ve Poggio Bracciolini olarak verilebilir.",
+    "İtalyan tüccar ve hümanist Ciriaco d'Ancona (d.",
+    "Arkeolojinin Babası olarak da adlandırılır.",
+    "Bilim dalı geç tunç çağından (miken uygarlığı) başlar, İsa'dan sonra 6.",
+    "yüzyıla kadar uzanan bir zaman dilimini kapsar."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Klasik_arkeoloji?oldid=36832573",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Klasik arkeoloji](https://tr.wikipedia.org/wiki/Klasik_arkeoloji?oldid=36832573) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Klasik arkeoloji",
+    "oldid": 36832573,
+    "revision_timestamp": "2026-02-23T02:25:33Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Klasik_arkeoloji?oldid=36832573",
+    "redirected_from": "Klasik arkeoloji",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Klasik arkeoloji",
+        "oldid": 36832573,
+        "permalink": "https://tr.wikipedia.org/wiki/Klasik_arkeoloji?oldid=36832573"
+      }
+    ]
+  }
+}

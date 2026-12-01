@@ -1,0 +1,63 @@
+{
+  "id": "izmir-yuksek-teknoloji-enstitusu",
+  "type": "E5_Event",
+  "title": "İzmir Yüksek Teknoloji Enstitüsü",
+  "time_span": {
+    "begin": "1992",
+    "end": "2017"
+  },
+  "actors": [],
+  "place": "Türkiye",
+  "discipline": "bilim",
+  "core_sentence": "İzmir Yüksek Teknoloji Enstitüsü (İYTE, İngilizce: İzmir Institute of Technology), 1992 yılında İzmir'de kurulan, özellikle teknoloji alanlarında yüksek düzeyde araştırma, eğitim-öğretim, üretim, yayın ve danışmanlık yapan bir devlet üniversitesidir.",
+  "detail_sentences": [
+    "İzmir Yüksek Teknoloji Enstitüsü (İYTE, İngilizce: İzmir Institute of Technology), 1992 yılında İzmir'de kurulan, özellikle teknoloji alanlarında yüksek düzeyde araştırma, eğitim-öğretim, üretim, yayın ve danışmanlık yapan bir devlet üniversitesidir.",
+    "İzmir Yüksek Teknoloji Enstitüsü (İYTE) Gülbahçe Kampüs sınırları içinde Türkiye'nin 4.",
+    "2005 yılında faaliyete geçen İzmir Teknoloji Geliştirme Bölgesi'nde bulunan işletmeler çeşitli alanlarda Ar-Ge çalışmalarını sürdürmektedir.",
+    "teknoparkı olarak kurulmuş olan İzmir Teknoloji Geliştirme Bölgesi 218.4 hektarlık ana bölge ve 6.4 hektarlık ek bölgeden oluşmaktadır.",
+    "Bölge 21 ortaklı (İYTE, Ege Üniversitesi, Dokuz Eylül Üniversitesi, İzmir Ekonomi Üniversitesi, Ege Bölgesi Sanayi Odası, İzmir Ticaret Odası, İzmir Ticaret Borsası, Ege İhracatçı Birlikleri Genel Sekreterliği, İzmir Esnaf ve Sanatkarlar Odaları Birliği, Vestel Elektronik A.Ş., Enda Enerji Holding A.Ş., Innovatek Teknoloji Ürünleri San.",
+    "Enstitü, İzmir Milletvekilleri Işın Çelebi ve Rıfat Serdaroğlu'nun 17 Haziran 1992 tarihinde verdikleri önerge sonucunda, 11 Temmuz 1992'de kuruldu.",
+    "İYTE, eğitime ilk olarak 1994-1995 akademik yılında \"Bilgisayar Yazılımı\" ve \"Şehir Tasarımı\" yüksek lisans programlarıyla başladı.",
+    "Lisans eğitimine ise ilk olarak 1998-1999 akademik yılında 7 bölümde başlandı ve 2014 yılı itibarıyla 10 lisans, 25 yüksek lisans ve 12 doktora programında eğitim ve araştırma faaliyetleri sürdürülmektedir, 6 yüksek lisans ve 2 doktora programı disiplinler arası alandadır.",
+    "A.Ş., İzmir Teknopark Ticaret A.Ş., Balçova Termal Turizm ve Özel Eğitim Öğretim Hizmetleri A.Ş., Ege Sanayicileri ve İşadamları Derneği, Ege Genç İşadamları Derneği, İzmir Sanayicileri ve İşadamları Derneği, Ege Teknoloji ve Başarı Vakfı) İzmir Teknoloji Geliştirme Bölgesi Anonim Şirketi tarafından yönetilmektedir.",
+    "2017 yılında ilk defa Cumhurbaşkanı Erdoğan tarafından açıklanan araştırma üniversiteleri programına dahil olarak Türkiye'deki 10 araştırma üniversitesinden biri olarak belirlenmiştir.",
+    "10 Ekim 1992 tarihinde Basmane'de bulunan Petkim'e ait binada hizmet vermeye başladı.",
+    "31 Ekim 1995'te eğitim birimlerinin kullanımına açılmak üzere, Alsancak'ta Türkiye Petrolleri'ne ait ek bir bina kiralandı.",
+    "1999 yılında toplam öğrenci sayısı Alsancak'taki binada eğitim sürdürülmesini olanaksız kıldığından, tüm bölümler kampüse taşındı.",
+    "2000 yılının sonlarında rektörlüğün de kampüse taşınmasıyla Basmane'deki bina boşaltıldı.",
+    "2006 yılının sonunda ise Yabancı Diller Bölümü de kampüse taşınmış, böylece İYTE'nin tüm birimleri tek bir kampüste toplandı.",
+    "2012 yılında, Türkiye'nin kalkınma ajansı destekli ilk güdümlü projesi ile İnovasyon Merkezi'ni bünyesinde hayata geçirmiştir.",
+    "Alsancak'taki bina ise Yabancı Diller Bölümü Hazırlık Okulu olarak tahsis edildi.",
+    "İYTE Kampüsü, Ege sahil şeridinin kıyılarından biri olan Gülbahçe, Urla'da kuruldu.",
+    "Kampüs, 35.000 dönümlük araziye ve 132.000 m²'ye yakın bir kapalı alan sahiptir.",
+    "2014 yılı itibarıyla bu bölgede bulunan işletme sayısı 117'dir.",
+    "Avrasya İleri Araştırmalar Uygulama ve Araştırma Merkezi (AVİLAR)",
+    "Jeotermal Enerji Araştırma, Geliştirme Test & Eğitim Merkezi (JEOMER)",
+    "Kablosuz Haberleşme Ağları & Çoklu Ortam Araştırma Merkezi",
+    "Tasarım, Mimarlık ve Kent Araştırmaları Uygulama ve Araştırma Merkezi (TAMİKAM)"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/%C4%B0zmir_Y%C3%BCksek_Teknoloji_Enstit%C3%BCs%C3%BC?oldid=38513545",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - İzmir Yüksek Teknoloji Enstitüsü](https://tr.wikipedia.org/wiki/%C4%B0zmir_Y%C3%BCksek_Teknoloji_Enstit%C3%BCs%C3%BC?oldid=38513545) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "İzmir Yüksek Teknoloji Enstitüsü",
+    "oldid": 38513545,
+    "revision_timestamp": "2026-11-07T20:28:02Z",
+    "permalink": "https://tr.wikipedia.org/wiki/%C4%B0zmir_Y%C3%BCksek_Teknoloji_Enstit%C3%BCs%C3%BC?oldid=38513545",
+    "redirected_from": "İzmir Yüksek Teknoloji Enstitüsü",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "İzmir Yüksek Teknoloji Enstitüsü",
+        "oldid": 38513545,
+        "permalink": "https://tr.wikipedia.org/wiki/%C4%B0zmir_Y%C3%BCksek_Teknoloji_Enstit%C3%BCs%C3%BC?oldid=38513545"
+      }
+    ]
+  }
+}

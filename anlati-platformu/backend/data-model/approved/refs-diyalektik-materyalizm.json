@@ -1,0 +1,50 @@
+{
+  "record_id": "diyalektik-materyalizm",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "sovyetler-birligi-nde-felsefe",
+      "title": "Sovyetler Birliği'nde felsefe",
+      "score": 0.99,
+      "reason": "Ortak kavram: felsefi"
+    },
+    {
+      "id": "diyalektik-mantik",
+      "title": "Diyalektik mantık",
+      "score": 0.99,
+      "reason": "Ortak kavram: anlamda"
+    },
+    {
+      "id": "komunist-1848",
+      "title": "Komünist Manifesto",
+      "score": 0.99,
+      "reason": "Ortak kavram: tarihsel"
+    },
+    {
+      "id": "analitik-felsefe",
+      "title": "Analitik felsefe",
+      "score": 0.99,
+      "reason": "Ortak kavram: ancak"
+    },
+    {
+      "id": "felsefe-sosyolojisi",
+      "title": "Felsefe sosyolojisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: onun"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "george-orwell",
+      "title": "George Orwell",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "dunya-savasi",
+      "title": "Dünya savaşı",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

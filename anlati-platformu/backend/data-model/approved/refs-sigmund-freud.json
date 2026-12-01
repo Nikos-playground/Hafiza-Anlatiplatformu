@@ -1,0 +1,50 @@
+{
+  "record_id": "sigmund-freud",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "freud-1899",
+      "title": "Freud: Rüyaların Yorumu",
+      "score": 0.99,
+      "reason": "Ortak kavram: dünyaya"
+    },
+    {
+      "id": "sophie-freud",
+      "title": "Sophie Freud",
+      "score": 0.99,
+      "reason": "Ortak kavram: sigmund"
+    },
+    {
+      "id": "freud-muzesi",
+      "title": "Freud Müzesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: hayatının"
+    },
+    {
+      "id": "farabi",
+      "title": "Fârâbî",
+      "score": 0.99,
+      "reason": "Ortak kavram: dünyaya"
+    },
+    {
+      "id": "michelangelo",
+      "title": "Michelangelo",
+      "score": 0.91,
+      "reason": "Ortak kavram: hayatının"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "kafka-1915",
+      "title": "Kafka: Dönüşüm",
+      "score": 0.86,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "aleksey-konstantinovic-tolstoy",
+      "title": "Aleksey Konstantinoviç Tolstoy",
+      "score": 0.81,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "record_id": "dunya-kitap-gunu",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "gilles-de-rais",
+      "title": "Gilles de Rais",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "hypnerotomachia-poliphili",
+      "title": "Hypnerotomachia Poliphili",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kont-drakula",
+      "title": "Kont Drakula",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

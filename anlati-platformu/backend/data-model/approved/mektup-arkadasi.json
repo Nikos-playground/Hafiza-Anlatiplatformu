@@ -1,0 +1,53 @@
+{
+  "id": "mektup-arkadasi",
+  "type": "E5_Event",
+  "title": "Mektup arkadaşı",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "sosyoloji",
+  "core_sentence": "Mektup arkadaşları, posta servisi aracılığıyla birbirlerine düzenli olarak mektup yazıp yollayan ve karşı taraftan mektup bekleyen insanlardır.",
+  "detail_sentences": [
+    "Mektup arkadaşları, posta servisi aracılığıyla birbirlerine düzenli olarak mektup yazıp yollayan ve karşı taraftan mektup bekleyen insanlardır.",
+    "Mektup arkadaşlığı genellikle farklı ülkelerin vatandaşları arasında yapılır, bu sayede insan yabancı dilde yazmayı ve okumayı geliştirir, diğer ülkelerin hayat tarzlarına dair yeni şeyler öğrenir.",
+    "Bunun yanında insan yeni bir arkadaş edinir, bazı mektup arkadaşlıkları kısa sürse de bazıları da uzun yıllar boyunca devam eder.",
+    "Bir süre sonra yüz yüze görüşenler de vardır.",
+    "Mektup arkadaşları genelde birbirlerini ortak bir ilgi alanından seçerler.",
+    "Sadece aynı yaşta olmak, sadece belirli bir ülkenin vatandaşı olmak da mektup arkadaşı seçmek için aranan tek kaide olabilir.",
+    "İnsanlar genellikle en başta mektuplarını ortak bir dil sayılan İngilizce yazar.Ancak, kişilerin öğrenmek istedikleri dillere göre değişebilir.Dilerlerse öğrenmek ya da öğretmek istediği dili yazabilirler.",
+    "Teknolojinin gelişmesiyle birlikte posta servisi yerini elektronik posta servisine bırakmıştır.",
+    "Bu yöntemle para harcanmamakta, hızlı ve daha güvenli haberleşilmektedir.",
+    "İnsanlar birbirlerini internet sitelerinden, dergilerdeki mail adreslerinden veya ortak ilgi gruplarından bulabilir.",
+    "Türkiye`de de mektup arkadaşlığı özellikle Anadolu Liselerinin hazırlık sınıfında okuyan öğrencilere tavsiye edilmekte ve okulların önderliğinde çeşitli organizasyonlar düzenlenmektedir.",
+    "Son yıllarda, hapishanedeki mahkûmların da internet üzerinden mektup arkadaşı edinmelerine olanak sağlanmıştır.",
+    "Dünya üzerinden binlerce kadın ve erkek mahkûm kâr amacı gütmeyen siteler aracılığıyla mektup arkadaşı olabilmektedir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Mektup_arkada%C5%9F%C4%B1?oldid=33577830",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:57:51Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Mektup arkadaşı](https://tr.wikipedia.org/wiki/Mektup_arkada%C5%9F%C4%B1?oldid=33577830) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Mektup arkadaşı",
+    "oldid": 33577830,
+    "revision_timestamp": "2024-07-28T05:47:08Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Mektup_arkada%C5%9F%C4%B1?oldid=33577830",
+    "redirected_from": "Mektup arkadaşı",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Mektup arkadaşı",
+        "oldid": 33577830,
+        "permalink": "https://tr.wikipedia.org/wiki/Mektup_arkada%C5%9F%C4%B1?oldid=33577830"
+      }
+    ],
+    "record_id": "mektup-arkadasi"
+  }
+}

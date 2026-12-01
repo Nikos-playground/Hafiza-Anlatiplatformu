@@ -1,0 +1,50 @@
+{
+  "record_id": "kur-an",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "islam-tarihi",
+      "title": "İslam tarihi",
+      "score": 0.99,
+      "reason": "Ortak kavram: muhammed"
+    },
+    {
+      "id": "kible",
+      "title": "Kıble",
+      "score": 0.99,
+      "reason": "Ortak kavram: muhammed"
+    },
+    {
+      "id": "hac-islam",
+      "title": "Hac (İslam)",
+      "score": 0.99,
+      "reason": "Ortak kavram: mekke"
+    },
+    {
+      "id": "muhammed",
+      "title": "Muhammed",
+      "score": 0.99,
+      "reason": "Ortak kavram: muhammed"
+    },
+    {
+      "id": "antik-cag-felsefesi",
+      "title": "Antik Çağ felsefesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: orta"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "antik-teknoloji",
+      "title": "Antik teknoloji",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bilim-evrim-1859",
+      "title": "Evrim Kuramı: Darwin ve doğal seçilim",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

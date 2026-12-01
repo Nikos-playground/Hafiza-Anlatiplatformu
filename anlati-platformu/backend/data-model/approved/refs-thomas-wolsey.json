@@ -1,0 +1,31 @@
+{
+  "record_id": "thomas-wolsey",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "araf",
+      "title": "Araf",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bahreyn-deki-yahudilerin-tarihi",
+      "title": "Bahreyn'deki Yahudilerin tarihi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "dini-sansur",
+      "title": "Dinî sansür",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "elhamra-kararnamesi",
+      "title": "Elhamra Kararnamesi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

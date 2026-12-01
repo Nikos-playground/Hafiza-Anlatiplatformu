@@ -1,0 +1,19 @@
+{
+  "record_id": "francois-mauriac",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "andre-gide",
+      "title": "André Gide",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "parnasizm",
+      "title": "Parnasizm",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

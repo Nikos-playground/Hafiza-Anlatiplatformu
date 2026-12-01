@@ -1,0 +1,50 @@
+{
+  "record_id": "stanford-felsefe-ansiklopedisi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "turkiye-milli-futbol-takimi",
+      "title": "Türkiye millî futbol takımı",
+      "score": 0.99,
+      "reason": "Ortak kavram: olmak"
+    },
+    {
+      "id": "tractatus-logico-philosophicus",
+      "title": "Tractatus Logico-Philosophicus",
+      "score": 0.99,
+      "reason": "Ortak kavram: felsefe"
+    },
+    {
+      "id": "escinsel-edebiyati",
+      "title": "Eşcinsel edebiyatı",
+      "score": 0.99,
+      "reason": "Ortak kavram: olmak"
+    },
+    {
+      "id": "gazi-universitesi-fen-edebiyat-fakultesi",
+      "title": "Gazi Üniversitesi Fen Edebiyat Fakültesi",
+      "score": 0.96,
+      "reason": "Ortak kavram: olmak"
+    },
+    {
+      "id": "siyaset-bilimi",
+      "title": "Siyaset bilimi",
+      "score": 0.95,
+      "reason": "Ortak kavram: olmak"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "chicago-ekonomi-okulu",
+      "title": "Chicago ekonomi okulu",
+      "score": 0.94,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "massachusetts-teknoloji-enstitusu",
+      "title": "Massachusetts Teknoloji Enstitüsü",
+      "score": 0.91,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

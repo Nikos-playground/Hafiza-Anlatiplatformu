@@ -1,0 +1,25 @@
+{
+  "record_id": "gertrude-stein",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "jacques-derrida",
+      "title": "Jacques Derrida",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "pertev-naili-boratav",
+      "title": "Pertev Naili Boratav",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "yazarin-olumu",
+      "title": "Yazarın Ölümü",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

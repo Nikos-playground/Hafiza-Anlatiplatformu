@@ -1,0 +1,49 @@
+{
+  "record_id": "sovyetler-birligi-nde-din",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "bengi-donus",
+      "title": "Bengi dönüş",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "devlet-ateizmi",
+      "title": "Devlet ateizmi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ismail-dinler",
+      "title": "İsmail Dinler",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kolektif-sorumluluk",
+      "title": "Kolektif sorumluluk",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "mustafa-kemal-ataturk-un-dini-inanci",
+      "title": "Mustafa Kemal Atatürk'ün dinî inancı",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "negatif-ve-pozitif-ateizm",
+      "title": "Negatif ve pozitif ateizm",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ongun",
+      "title": "Ongun",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

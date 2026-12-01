@@ -1,0 +1,71 @@
+{
+  "id": "matematiksel-ispat",
+  "type": "E5_Event",
+  "title": "Matematiksel ispat",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "mantik",
+  "core_sentence": "Matematiksel ispat, matematiksel bir ifade için türetilmiş varsayımların mantıksal olarak doğru olduğu sonucunu garantileyen, çıkarımsal bir argümandır.",
+  "detail_sentences": [
+    "Matematiksel ispat, matematiksel bir ifade için türetilmiş varsayımların mantıksal olarak doğru olduğu sonucunu garantileyen, çıkarımsal bir argümandır.",
+    "Argüman, teoremler gibi önceden oluşturulmuş diğer ifadeleri kullanabilir; lakin prensipte her delil, kabul edilen çıkarım kurallarıyla birlikte yalnızca aksiyom olarak bilinen belirli temel veya orijinal varsayımlar kullanılarak oluşturulabilir.",
+    "Matematiksel tanıtta mantık kullanılır ancak genellikle bir ölçüde doğal dilden de yararlanılır ve dolayısıyla bir parça belirsizlik içerir.",
+    "Gerçekten de matematikte yazılan tanıtların büyük çoğunluğu informel mantığın uygulaması olarak kabul edilebilir.",
+    "Tamamıyla formel tanıtların ele alındığı tanıtlama teorisi bağlamında, bu tip tamamıyle formel olmayan tanıtlamalara \"sosyal tanıtlama\" denir.",
+    "Bu ayrım, günümüz ve geçmiş matematiksel uygulamaların, matematikte yarı görgücülüğün ve matematik folklorünün yoğun olarak incelenmesine yol açmıştır.",
+    "Matematik felsefesi ise dilin ve mantığın tanıtlardaki rolü ve \"dil olarak matematik\" ile ilgilidir.",
+    "Kişinin formalizme olan yaklaşımından bağımsız olarak, doğru olduğu tanıtlanan sonuca teorem denir.",
+    "Bu teorem, tamamıyla formel olan bir tanıtta son satırda yer alır ve tanıtın tümü, bu teoremin aksiyomlardan nasıl türetildiğini gösterir.",
+    "Bir teorem tanıtlandıktan sonra başka önermeleri tanıtlamada kullanılabilir.",
+    "Matematiğin temelleri adı verilen önermeler tanıtlanamayan ya da tanıtlanması gerekmeyen önermelerdir.",
+    "Bunlar bir zamanlar matematik felsefecilerinin başlıca uğraşı alanıydı.",
+    "Günümüzde ilgi odağı daha çok matematiksel uygulamalara, yani kabul edilebilir matematiksel tekniklere kaymıştır.",
+    "Bazı kabul görmüş tanıtlama teknikleri: Doğrudan tanıtlama: Sonucun, aksiyomlar, tanımlar ve daha önceki savların mantıksal olarak birleştirilmesiyle elde edildiği yöntem.",
+    "Tümevarımla tanıtlama: Temel bir durumun tanıtlandığı ve bir tümevarım kuralı kulanılarak çok sayıda (sıkça sonsuz olan) başka durumların tanıtlandığı yöntem.",
+    "Olmayana ergi tanıtı (Reductio ad absurdum olarak da bilinir): Bir özelliğin doğru olması durumunda mantıksal bir çelişkinin doğacağı dolayısıyla özelliğin yanlış olduğunun gösterildiği yöntem.",
+    "Oluşturarak tanıtlama: İstenen özelliğe sahip somut bir örnek oluşturularak istenen özellikte bir nesnenin var olduğunun gösterildiği yöntem.",
+    "Tüketerek tanıtlama: Tanıtlanacak önermenin sonlu sayıda duruma bölünerek her birinin ayrı ayrı tanıtlandığı yöntem.",
+    "Köşegen yöntemiyle tanıtlama: Köşegen yöntemiyle tanıtlama Georg Cantor tarafından özel önermeleri tanıtlamak için geliştirilmiştir.",
+    "İlk olarak, rasyonel sayıların sayılabilir ve gerçel sayıların sayılamaz olduğunu göstermek için kullanmıştır.",
+    "Çekmece ilkesi: İlk olarak Alman matematikçi Peter Gustav Lejeune Dirichlet tarafından ortaya konulan genel bir eşleştirme ilkesidir.",
+    "Sayısı belli olan bir nesneler topluluğu nesne sayısından daha az sayıda çekmeceye yerleştirildiğinde, çekmecelerden en az birinde birden fazla nesnenin var olmak zorunda olduğunu ifade eder.",
+    "Olasılıkçı tanıtlama, olasılık teorisi yardımıyla istenen özellikte bir örneğin var olduğunun gösterildiği bir tanıtlama olarak anlaşılmalıdır, yani bir teoremin doğru \"olabileceği\" şeklinde değil.",
+    "Bu ikinci türdeki uslamlamalara 'usayatkınlık tanıtı' denebilir; Collatz sanısı örneğinde bunun gerçek bir tanıtlamadan ne kadar uzak olduğu aşikardır.",
+    "Olasılıkçı tanıtlama -oluşturarak tanıtlama dışında- varlık teoremlerini tanıtlamanın birçok yönteminden biridir.",
+    "Örneğin \"f(X)'i sağlayan en az bir X var\" önermesini tanıtlamaya çalışıyorsanız, bir varlık ya da oluşturmacı olmayan tanıt f(X)'i sağlayan bir X olduğunu tanıtlar fakat bu X'in nasıl elde edileceğini göstermez.",
+    "Buna karşın oluşturmacı bir kanıt X'in nasıl elde edildiğini de gösterir.",
+    "Doğru olduğu düşünülen fakat henüz tanıtlanmayan bir önerme sanı (konjektür) olarak bilinir.",
+    "Bazı durumlarda, belirli bir önermenin verili bir aksiyomlar kümesinden tanıtlanamayacağı tanıtlanabilir; bkz. örneğin süreklilik hipotezi.",
+    "Aksiyom sistemlerinin çoğunda, ne tanıtlanabilen ne de tanıtlanamayan önermeler bulunur (bkz. Gödel'in eksiklik kuramı).",
+    "Tanıtlama teorisi Modeller kuramı Otomatik teorem tanıtlama Geçersiz tanıt Oluşturmacı olmayan tanıt Matematiksel tanıtlar listesi"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Matematiksel_ispat?oldid=34541787",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:14:52Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Matematiksel ispat](https://tr.wikipedia.org/wiki/Matematiksel_ispat?oldid=34541787) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Matematiksel ispat",
+    "oldid": 34541787,
+    "revision_timestamp": "2024-12-26T12:55:11Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Matematiksel_ispat?oldid=34541787",
+    "redirected_from": "Matematiksel ispat",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Matematiksel ispat",
+        "oldid": 34541787,
+        "permalink": "https://tr.wikipedia.org/wiki/Matematiksel_ispat?oldid=34541787"
+      }
+    ],
+    "record_id": "matematiksel-ispat"
+  }
+}

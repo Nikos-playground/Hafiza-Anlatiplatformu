@@ -1,0 +1,22 @@
+{
+  "version": "0.1.0",
+  "auth": "none",
+  "note": "Roller sorumluluk sınırlarını tanımlar; dosya tabanlıdır ve otomatik yetki yükseltmesi yapmaz.",
+  "roles": {
+    "katkici": {
+      "label": "Katkıcı",
+      "can": ["suggestion:create", "issue:report", "docs:improve", "test:run-local"],
+      "cannot": ["queue:approve", "queue:reject", "schema:change", "production:deploy", "license:decide"]
+    },
+    "editor": {
+      "label": "Editör",
+      "can": ["suggestion:review", "content:draft", "queue:prepare", "reference:review"],
+      "cannot": ["production:deploy", "schema:change", "external-source:integrate", "license:decide-final"]
+    },
+    "denetci": {
+      "label": "Denetçi",
+      "can": ["attribution:review", "license:review", "queue:approve-record", "checklist:verify"],
+      "cannot": ["production:deploy", "schema:change", "unclear-content:publish"]
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "record_id": "penisilin-baglayici-proteinler",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "dna-1953",
+      "title": "DNA yapısının keşfi",
+      "score": 0.99,
+      "reason": "Ortak kavram: her"
+    },
+    {
+      "id": "islam-ms610",
+      "title": "İslam'ın ortaya çıkışı",
+      "score": 0.99,
+      "reason": "Ortak kavram: bağlayıcı"
+    },
+    {
+      "id": "feminist-felsefe",
+      "title": "Feminist felsefe",
+      "score": 0.99,
+      "reason": "Ortak kavram: olmak"
+    },
+    {
+      "id": "bilim-insangenomu-2003",
+      "title": "İnsan Genomu Projesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: edilen"
+    },
+    {
+      "id": "bilim-dna-1953",
+      "title": "DNA Yapısı: Watson ve Crick",
+      "score": 0.95,
+      "reason": "Ortak kavram: hem"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "matematiksel-sosyoloji",
+      "title": "Matematiksel sosyoloji",
+      "score": 0.93,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "grup-periyodik-tablo",
+      "title": "Grup (periyodik tablo)",
+      "score": 0.92,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "record_id": "wright-kardesler",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "bilim-ucak-1903",
+      "title": "Uçak: Wright Kardeşler",
+      "score": 0.99,
+      "reason": "Ortak kavram: defa"
+    },
+    {
+      "id": "ucak",
+      "title": "Uçak",
+      "score": 0.99,
+      "reason": "Ortak kavram: uçağı"
+    },
+    {
+      "id": "wright-kardesler-2",
+      "title": "Wright Kardeşler",
+      "score": 0.99,
+      "reason": "Ortak kavram: kardeşler"
+    },
+    {
+      "id": "ay-1969",
+      "title": "Ay'a iniş",
+      "score": 0.99,
+      "reason": "Ortak kavram: uçuş"
+    },
+    {
+      "id": "bilim-uzay-1969",
+      "title": "Ay'a İniş: Apollo 11",
+      "score": 0.99,
+      "reason": "Ortak kavram: uçuş"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "protest-1968",
+      "title": "1968 protestoları",
+      "score": 0.91,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ludwig-wittgenstein",
+      "title": "Ludwig Wittgenstein",
+      "score": 0.9,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

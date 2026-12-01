@@ -1,0 +1,50 @@
+{
+  "record_id": "giyilebilir-teknoloji",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "bilim-internet-1991",
+      "title": "World Wide Web: Berners-Lee",
+      "score": 0.99,
+      "reason": "Ortak kavram: bilgi"
+    },
+    {
+      "id": "bilim-web-1991",
+      "title": "World Wide Web: Tim Berners-Lee",
+      "score": 0.99,
+      "reason": "Ortak kavram: bilgi"
+    },
+    {
+      "id": "karma-ekonomi",
+      "title": "Karma ekonomi",
+      "score": 0.99,
+      "reason": "Ortak kavram: eğitim"
+    },
+    {
+      "id": "egitim-kultur-spor-bilim-ve-teknoloji-bakanligi",
+      "title": "Eğitim, Kültür, Spor, Bilim ve Teknoloji Bakanlığı",
+      "score": 0.99,
+      "reason": "Ortak kavram: genel"
+    },
+    {
+      "id": "teknoloji-tarihi",
+      "title": "Teknoloji tarihi",
+      "score": 0.99,
+      "reason": "Ortak kavram: bilgi"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "dunya-bellegi-programi",
+      "title": "Dünya Belleği Programı",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "internet-1991",
+      "title": "World Wide Web'in doğuşu",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

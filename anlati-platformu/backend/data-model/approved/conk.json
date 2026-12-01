@@ -1,0 +1,56 @@
+{
+  "id": "conk",
+  "type": "E5_Event",
+  "title": "Cönk",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "edebiyat",
+  "core_sentence": "Cönk, Türk halk edebiyatında saz şairlerinin, kendilerinin veya başkalarının şiirlerini derledikleri, (alttan yukarıya) uzunlamasına açılan, çoğunlukla deri kaplı defter.",
+  "detail_sentences": [
+    "Cönk, Türk halk edebiyatında saz şairlerinin, kendilerinin veya başkalarının şiirlerini derledikleri, (alttan yukarıya) uzunlamasına açılan, çoğunlukla deri kaplı defter.",
+    "Antolojiye benzeyen bu defterlere halk dilinde sığır dili ya da dana dili de denmektedir.",
+    "Türkçede 15. yüzyıldan beri kullanılmakta olan cönk sözcüğünün kökeni hakkında farklı düşünceler öne sürülmüş olsa da bugün Türkçede farklı iki kökenden geldiği düşünülen iki farklı cönk sözcüğü vardır.",
+    "Türkçe kökenli cönk sözcüğü, halk edebiyatına dair bir terimdir.",
+    "Malezya dili kökenli cönk sözcüğü ise büyük yelkenli gemi manasındadır.",
+    "Cönkler genellikle Arap harfleriyle yazılmıştır.",
+    "Genellikle besmele ile başlar ve temmet (tamamlandı) ibaresiyle biter.",
+    "Cönkler çoğunlukla anonim mahiyettedir, yani yazarlarını bilinmemektedir.",
+    "Her ne kadar cönklerde genel anlamda saz şairlerinin şiirleri yer alsa da, salt saz şairlerince yazılmış şiirlere yer verildiğini söylemek doğru olmaz.",
+    "Çok sık olmasa da divan şairlerine ait şiirleri de ihtiva ederler.",
+    "Dinî bilgiler ihtiva eden, çeşitli hutbe ve vaaz metinleri barındıran dini ağırlıklı cönkler de mevcuttur.",
+    "Örnek olarak 16. yüzyılda Dede Efendi tarafından yazılmış olan Dede cöngü verilebilir.",
+    "Bunların dışında cönkler dualar, şifa reçeteleri, büyü tarifleri, maniler, hikâyeler gibi birçok farklı bilgiyi barındırabilir.",
+    "İçeriklerine göre cönkler, ilahi cöngü, aşık cöngü gibi isimlendirilebilir.",
+    "Türk edebi tarihinin önemli bir kısmını oluşturan aşık ve tasavvuf edebiyatları ile ilgili bilinenlerin çoğu cönkler sayesinde olmuştur.",
+    "Metodolojik açıdan modern derlemelerden çok uzak olsalar da, cönkler eski dönemlerin halkını ve edebi hayatını anlamak için çok önemlidirler."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/C%C3%B6nk?oldid=36722619",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:07:47Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Cönk](https://tr.wikipedia.org/wiki/C%C3%B6nk?oldid=36722619) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Cönk",
+    "oldid": 36722619,
+    "revision_timestamp": "2026-01-28T21:54:14Z",
+    "permalink": "https://tr.wikipedia.org/wiki/C%C3%B6nk?oldid=36722619",
+    "redirected_from": "Cönk",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Cönk",
+        "oldid": 36722619,
+        "permalink": "https://tr.wikipedia.org/wiki/C%C3%B6nk?oldid=36722619"
+      }
+    ],
+    "record_id": "conk"
+  }
+}

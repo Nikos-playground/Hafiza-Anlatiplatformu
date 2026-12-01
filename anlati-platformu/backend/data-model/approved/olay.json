@@ -1,0 +1,58 @@
+{
+  "id": "olay",
+  "type": "E5_Event",
+  "title": "Olay",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "mantik",
+  "core_sentence": "Olasılık kuramında olay, kendisine bir olasılık değeri atanan sonuç kümesine verilen addır.",
+  "detail_sentences": [
+    "Olasılık kuramında olay, kendisine bir olasılık değeri atanan sonuç kümesine verilen addır.",
+    "Örnek uzayın sonlu olması durumunda bu kümenin herhangi bir altkümesi bir olay oluşturmaktadır.",
+    "Ne var ki, bu yaklaşım örnek uzayın sonsuza uzandığı durumlarda işe yaramamaktadır.",
+    "Bu nedenle, olasılık uzayı tanımlamalarında örnek uzayın bazı altkümeleri göz önüne alınmaz.",
+    "52 karttan oluşan bir oyun kâğıdı destesinden kart çekme işlemi 52 elemanlı bir örnek uzay oluşturmaktadır.",
+    "Olay ise bu örnek uzayın tek elemanlı tüm altkümeleridir.",
+    "Boş küme ve destenin tümü ayrı tutulursa geriye kalan tüm olaylar örnek uzayın kurallı altkümeleridir.",
+    "Bu olaylardan bir bölümü şunlardır: \"Hem kırmızı hem siyah renge sahip olan bir kart\" (0 eleman) \"Kupa beşi\" (1 eleman) \"Papaz\" (4 eleman) \"Yüz kartı\" foklar \"Maça\" (13 eleman) \"Bir kart\" (52 eleman) Olasılık uzaylarında olaylar.",
+    "Örnek uzayın tüm altkümelerinin olaylar olarak tanımlanması sonlu sayıda sonuç için sorun yaratmazken sonsuz durumlar için doğru sonuç vermemektedir.",
+    "Normal dağılım gibi birçok olasılık dağılımı; örnek uzayı, gerçel sayılar kümesi ya da bu kümenin bazı altkümeleri olarak tanımlamaktadır.",
+    "Gerçel sayılar kümesinin tüm altkümelerinin olasılıklarını tanımlamak özellikle ölçüsüz kümeler gibi 'kuralsız' kümeler için neredeyse olanaksızdır.",
+    "Bu, olasılık tanımlamalarının daha sınırlı altkümeler için yapılmasını zorunlu kılmaktadır.",
+    "Birleşik ve koşullu olasılık gibi kavramların doğru sonuçlar üretebilmesi için sayılabilir birleşim ve kesişimler altında kapalı bir küme (sigma-cebir gibi) kullanmak gerekmektedir.",
+    "Borel ölçümü aralık birleşim ve kesişimleri için iyi sonuç verirken Lebesgue ölçümü uygulamada daha başarılıdır.",
+    "Olasılık uzaylarının genel ölçü kuramsal tanımına göre bir olay, örnek uzay altkümelerinin belirli bir sigma-cebir elemanıdır.",
+    "Bu tanıma göre, örnek uzayın σ-cebirin elemanı olmayan herhangi bir altkümesi bir olay oluşturmamakta ve bu nedenle herhangi bir olasılığa sahip bulunmamaktadır.",
+    "Olaylar her ne kadar bir Ω örnek uzayının altkümeleri olsalar da, rassal değişkenlerin de içinde bulunduğu önerme ifadeleri olarak yazılmaktadırlar.",
+    "Örneğin X, Ω örnek uzayı üzerinde tanımlı gerçel değerli bir rassal değişken ise \\{\\omega | u ifadesine ulaşılır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Olay?oldid=34007767",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T21:10:24Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Olay](https://tr.wikipedia.org/wiki/Olay?oldid=34007767) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Olay",
+    "oldid": 34007767,
+    "revision_timestamp": "2024-10-17T16:54:59Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Olay?oldid=34007767",
+    "redirected_from": "Olay",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Olay",
+        "oldid": 34007767,
+        "permalink": "https://tr.wikipedia.org/wiki/Olay?oldid=34007767"
+      }
+    ],
+    "record_id": "olay"
+  }
+}

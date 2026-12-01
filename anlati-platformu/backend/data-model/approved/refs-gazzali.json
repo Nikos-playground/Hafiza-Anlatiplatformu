@@ -1,0 +1,50 @@
+{
+  "record_id": "gazzali",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "es-arilik",
+      "title": "Eş'arilik",
+      "score": 0.99,
+      "reason": "Ortak kavram: den"
+    },
+    {
+      "id": "eyyubiler",
+      "title": "Eyyûbîler",
+      "score": 0.99,
+      "reason": "Ortak kavram: devleti"
+    },
+    {
+      "id": "avicenna-1025",
+      "title": "İbn Sina: Kanun (Tıp)",
+      "score": 0.99,
+      "reason": "Ortak kavram: şehrinde"
+    },
+    {
+      "id": "buyuk-selcuklu-imparatorlugu-2",
+      "title": "Büyük Selçuklu İmparatorluğu",
+      "score": 0.99,
+      "reason": "Ortak kavram: devleti"
+    },
+    {
+      "id": "ebu-l-hasan-el-miri",
+      "title": "Ebü'l-Hasan el-Âmirî",
+      "score": 0.99,
+      "reason": "Ortak kavram: slam"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "mogollar-in-harezmsahlar-i-istilasi",
+      "title": "Moğollar'ın Harezmşahlar'ı istilası",
+      "score": 0.93,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "alp-arslan",
+      "title": "Alp Arslan",
+      "score": 0.91,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "record_id": "aseksuellik",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "antisosyal-kisilik-bozuklugu",
+      "title": "Antisosyal kişilik bozukluğu",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "aromantizm",
+      "title": "Aromantizm",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ayrimcilik",
+      "title": "Ayrımcılık",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "beklenen-yasam-suresi",
+      "title": "Beklenen yaşam süresi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "furry-fandom",
+      "title": "Furry fandom",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "goblincore",
+      "title": "Goblincore",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "gri-aseksuellik",
+      "title": "Gri aseksüellik",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

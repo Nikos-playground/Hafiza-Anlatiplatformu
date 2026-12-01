@@ -1,0 +1,57 @@
+{
+  "id": "fransiz-cumhuriyetci-takvimi",
+  "type": "E5_Event",
+  "title": "Fransız cumhuriyetçi takvimi",
+  "time_span": {
+    "begin": "1788",
+    "end": "1871"
+  },
+  "actors": [],
+  "place": "Fransa",
+  "discipline": "din",
+  "core_sentence": "Devrimci takvim, kısmen tüm dinî ve kralcı etkileri takvimden kaldırmak için tasarlandı ve Fransa'daki büyük bir ondalıklaştırma girişiminin parçasıydı.",
+  "detail_sentences": [
+    "Devrimci takvim, kısmen tüm dinî ve kralcı etkileri takvimden kaldırmak için tasarlandı ve Fransa'daki büyük bir ondalıklaştırma girişiminin parçasıydı.",
+    "Fransa'daki hükûmet kayıtlarında ve Belçika, Lüksemburg ve Hollanda ile Almanya, İsviçre, Malta ve İtalya'nın bazı bölgeleri de dahil olmak üzere Fransız yönetimi altındaki diğer yerlerde kullanıldı.",
+    "Ulusal Kurucu Meclis ilk başta, Bastille Baskını'nın tarihi olan 14 Temmuz 1789'dan başlayan ve \"Özgürlük Çağı\"nı vurgulayan yeni bir takvim oluşturmayı amaçladı.",
+    "Ancak 2 Ocak 1792'de halefi Yasama Meclisi, IV.",
+    "Özgürlük Yılı'nın bir gün önce başladığına karar verdi ve I.",
+    "Yıl böylece 1 Ocak 1789'da başladı.",
+    "21 Eylül 1792 tarihinde cumhuriyet ilan edildi ve yeni kurulan Ulusal Konvansiyon, 1792'nin Fransız Cumhuriyeti'nin I.",
+    "Yılı'nın bir gün önce başladığına karar verdi.",
+    "Ancak Konvansiyon tarafından Ekim 1793'te kabul edilen yeni takvim, 22 Eylül 1792'yi I.",
+    "Yıl veya 2 Aralık 1804'te İmparator olarak taç giymesiyle sona erdi.",
+    "Buna rağmen cumhuriyetçi takvim, Napolyon 1 Ocak 1806 tarihinde kaldırana kadar kullanılmaya devam edildi.",
+    "Mayıs 1871'de Paris Komünü birkaç hafta Cumhuriyetçi takvimi kullandı.",
+    "Önde gelen din karşıtlarından ateist Sylvain Maréchal, Almanach des Honnêtes-gens 'in (Dürüst İnsanların Almanağı) ilk baskısını 1788'de yaptı.",
+    "Almanaktaki ilk ay \"Mars, ou Princeps\" (Mart veya Birinci), son ay ise \"Février, ou Duodécembre\"dı (Şubat veya On İkinci).",
+    "Ayların uzunlukları Gregoryen takvimindekilerle aynıydı, ancak her ayın 10, 20 ve 30. günleri bir décade 'ın (on günlük grup) son günü oluyordu.",
+    "Geleneksel azizler yerine kayda değer kişilere bireysel günler tahsis edildi.",
+    "Almanak'ın sonraki baskıları cumhuriyetçi takvime dönüşecekti."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Frans%C4%B1z_cumhuriyet%C3%A7i_takvimi?oldid=38349668",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:51:40Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Fransız cumhuriyetçi takvimi](https://tr.wikipedia.org/wiki/Frans%C4%B1z_cumhuriyet%C3%A7i_takvimi?oldid=38349668) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Fransız cumhuriyetçi takvimi",
+    "oldid": 38349668,
+    "revision_timestamp": "2026-10-28T21:34:51Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Frans%C4%B1z_cumhuriyet%C3%A7i_takvimi?oldid=38349668",
+    "redirected_from": "Fransız cumhuriyetçi takvimi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Fransız cumhuriyetçi takvimi",
+        "oldid": 38349668,
+        "permalink": "https://tr.wikipedia.org/wiki/Frans%C4%B1z_cumhuriyet%C3%A7i_takvimi?oldid=38349668"
+      }
+    ],
+    "record_id": "fransiz-cumhuriyetci-takvimi"
+  }
+}

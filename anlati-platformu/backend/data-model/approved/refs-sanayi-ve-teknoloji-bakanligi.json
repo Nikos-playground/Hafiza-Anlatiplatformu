@@ -1,0 +1,50 @@
+{
+  "record_id": "sanayi-ve-teknoloji-bakanligi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "ekonomi-bakanligi-azerbaycan",
+      "title": "Ekonomi Bakanlığı (Azerbaycan)",
+      "score": 0.99,
+      "reason": "Ortak kavram: cumhuriyeti"
+    },
+    {
+      "id": "bilim-ve-egitim-bakanligi",
+      "title": "Bilim ve Eğitim Bakanlığı",
+      "score": 0.99,
+      "reason": "Ortak kavram: cumhuriyeti"
+    },
+    {
+      "id": "bilim-akademisi",
+      "title": "Bilim Akademisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: kanun"
+    },
+    {
+      "id": "ekonomi-ve-sanayi-bakanligi-israil",
+      "title": "Ekonomi ve Sanayi Bakanlığı (İsrail)",
+      "score": 0.99,
+      "reason": "Ortak kavram: yeniden"
+    },
+    {
+      "id": "t3-vakfi",
+      "title": "T3 Vakfı",
+      "score": 0.99,
+      "reason": "Ortak kavram: teknoloji"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "turk-tarih-kurumu",
+      "title": "Türk Tarih Kurumu",
+      "score": 0.87,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "tarih-vakfi",
+      "title": "Tarih Vakfı",
+      "score": 0.84,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

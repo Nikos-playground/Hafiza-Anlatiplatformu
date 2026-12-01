@@ -1,0 +1,68 @@
+{
+  "id": "yanal-dusunme",
+  "type": "E5_Event",
+  "title": "Yanal düşünme",
+  "time_span": {
+    "begin": "1000",
+    "end": "1967"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "mantik",
+  "core_sentence": "Yanal düşünme,&nbsp;problemleri endirekt ve yaratıcı yaklaşımla, hemen belirmeyen ve geleneksel adım adım mantıkla elde edilemeyen&nbsp;gerekçe&nbsp;kullanarak çözümü.",
+  "detail_sentences": [
+    "Yanal düşünme,&nbsp;problemleri endirekt ve yaratıcı yaklaşımla, hemen belirmeyen ve geleneksel adım adım mantıkla elde edilemeyen&nbsp;gerekçe&nbsp;kullanarak çözümü.",
+    "Yanal düşünme, doğal, mantıksal ve matematiksel düşünme biçimine karşı geliştirilmiş alternatif düşünce biçimidir.",
+    "Terim Edward de Bono&nbsp;tarafından 1967'de türetilmiştir.&nbsp; Yanal düşünme, de Bono'ya göre, ister \"dikey\" mantık (problem çözümünde klasik metod: verilen bilgiden hareketle adım-adım çözüme çalışmak) ister \"yatay\" hayal gücü (detaylı olarak uygulanması ile ilgilenmeden birçok fikir üretimi) olsun kendini bilerek yaratıcılığın standart kabullerinden uzak tutarlar.",
+    "Eleştirel düşünme&nbsp;beyanların gerçek değerini yargılamayla ve hataları aramayla öncelikli olarak ilgilenir.",
+    "Yanal düşünce ise beyanın ve fikirlerin \"hareket değeri\" ile daha fazla ilgilidir.",
+    "Kişi yanal düşünceyi kullanarak bilinen bir fikirden yeni fikirler üretmeye hareketlenir.",
+    "Provokasyon Fikir Üretme Aracı: Herhangi bir provokasyon tekniği'nin hüsnükuruntu yapılması, abartılı düşünce, aksine zorlama, kaçış üretme, çarpıtma ya da ortaya çıkarma- kullanımı.",
+    "Düşünür provokasyonların bir listesini oluşturur ve ardından listenin en tuhaf olanlarını yeni fikirler oluşturmada ileri düşünme taşımada kullanır.",
+    "Hareket Teknikleri: Düşünür çeşitli provokasyon işlemlerini geliştirmede şu metodları kullanır: bir ilke üretmek, farklılıklara odaklanmak, olumlu açılar, özel durumlar.",
+    "Mücadeleci Fikir Üretme Aracı: \"Neden?\"&nbsp;sorusunu tehdit olmayacak şekilde sormak için tasarlanmış bir araç: Neden bir şey var, neden bir şey şu an yapıldığı şekilde yapılmakta.",
+    "Sonucunun anlaşılması çok net bir soru \"Neden?\" ki yanıt doğal, taze, yeni fikirlere yol açar.",
+    "Amaç, sadece probleme neden olanlarla uğraşmak değil, herhangi bir meydan okumaya muktedir olmaktır.",
+    "Örneğin, bir kahve fincan sapı meydan okuyucu sebep olabilir.",
+    "Sapın varolma nedeni fincanın genellikle doğrudan tutmak için çok sıcak olduğu görünür.",
+    "Belki kahve fincanları yalıtımlı, parmak girebilecek uygun boşluklarla yapılabilir ya da bira taşıyıcılara benzer ayrı kahve bardağı tutucular çözüm olabilir.",
+    "Kavram Fanı Fikir Yaratma Aracı: Fikirler kavramları taşır.",
+    "Bu araç sistemli olarak geniş yelpazede değerlendirilecek fikirler oluşturabilmek için kavramların çapını ve miktarını arttırır.&nbsp; Çürütme: Çoğunluğun her zaman hatalı olduğu kabulü ile (Henrik İbsen &nbsp;ve John Kenneth Galbraith&nbsp;'in önerileri gibi), kesin olduğu açık ve \"söylemeye bile gerek olmayan\" genel kabul görmüşü sorgulayıp karşıt görüş yürütmek ve çürütmeye çalışmak.",
+    "Bu araç Edward de Bono'nun Altı Şapkalı Düşünme Tekniği'nde anlatılan bir şeyin yürümeyeceği durumların irdelendiği \"siyah şapka\" tekniğine benzer.",
+    "Problem Çözme: Bir şey bir sorun oluşturduğunda, durumun performansı ya da statükosu düşer.",
+    "Problem çözme, sorun ne olursa olsun nedenini bulma ve ardından çözmek için yollar bulmaktan geçer.",
+    "Amaç durumu olması gereken yere getirebilmektir.",
+    "Örneğin, bir üretim hattı saatte 1000 adet ürün üretim kapasitesi ile kurulmuş olsun.",
+    "Aniden, üretim hızının saatte 800'e düşmesi durumunda; bu düşüşün neden ve üretim hattının tamiri fikirlerinin düşümülmesi ile birlikte bu hatta çalışan işçilere ücret artışı fikri de düşünülmüş olmalı.",
+    "Yaratıcı Problem Çözme: Yaratıcılık kullanarak, kişi bir dolaylı ve sıra dışı bir şekilde bir sorunu çözmesi gerekir.&nbsp;Örneğin, bir üretim hattı saatte 1000 kitap basabiliyorsa, yaratıcı problem çözümü saat başına daha fazla kitap üretmenin yolunu bulmak veya üretim hattı çalıştırma maliyetini azaltmak için yollar üretmektir.",
+    "Yaratıcı Problem Teşhisi: Teknolojik olmayan birçok büyük buluşun fark edilmesi, ya şans eseri kazayla ya da gerçek hayat tecrubesini araştırıp kayıt altına alınması sırasında günlük eşyaların veya işlerin geliştirirek yapımında veya tasarımınında ortaya çıkar.&nbsp; Yanal Problem \"Çözümleme\": Yanal düşünce genellikle çözümü sonrasında \"açıkça ortada\" gözüken problemlere çözüm üretir.",
+    "Yanal düşünme genellikle sahip olduğunuzu bilmediğiniz problemler ortaya koyar veya büyük potansiyellere yol açabilecek basit problemlere çözüm üretir.",
+    "Örneğin saatte 1000 adet kitap basabilen bir üretim hattında, yanal düşünce üründe 800'e düşüşün kalitede artışa, daha motive işçilere yol açacağı sonucuna ulaştırabilir. &nbsp; Yanal düşünme bulmacaları: Yanal düşünmenin ne hakkında olduğunu ortaya koyması gereken bulmacalardır.",
+    "Her halükarda tek çözümü olan bulmacalar yanal değildir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Yanal_d%C3%BC%C5%9F%C3%BCnme?oldid=38444196",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:22:14Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Yanal düşünme](https://tr.wikipedia.org/wiki/Yanal_d%C3%BC%C5%9F%C3%BCnme?oldid=38444196) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Yanal düşünme",
+    "oldid": 38444196,
+    "revision_timestamp": "2026-11-03T12:55:42Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Yanal_d%C3%BC%C5%9F%C3%BCnme?oldid=38444196",
+    "redirected_from": "Yanal düşünme",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Yanal düşünme",
+        "oldid": 38444196,
+        "permalink": "https://tr.wikipedia.org/wiki/Yanal_d%C3%BC%C5%9F%C3%BCnme?oldid=38444196"
+      }
+    ],
+    "record_id": "yanal-dusunme"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "karen-barkey",
+  "type": "E5_Event",
+  "title": "Karen Barkey",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "Osmanlı",
+  "discipline": "sosyoloji",
+  "core_sentence": "Karen Barkey halen Columbia Üniversitesi'nde sosyoloji profesörüdür.",
+  "detail_sentences": [
+    "Karen Barkey halen Columbia Üniversitesi'nde sosyoloji profesörüdür.",
+    "Karen Barkey'nin Chicago Üniversitesi'nden doktorası, Washington Üniversitesi'nden sosyal bilimler yüksek lisans derecesi, Bryn Mawr College okulundan sosyal bilimler lisans derecesi bulunmaktadır.",
+    "Anthony Marx ile evlidir (ABD'de Amherst, Massachusetts'de bulunan Amherst College okulu eski rektörü).",
+    "Karen Barkey imparatorluklar bağlamında devlet, merkeziyetçilik/adem-i merkeziyetçilik, devlet kontrolü ve devletlere karşı gerçekleştirilen toplumsal hareketler üzerine çalışmalar yapmaktadır.",
+    "Araştırmaları başlıca Osmanlı İmparatorluğu üzerine odaklıdır; son dönemki araştırmalarında Osmanlı İmparatorluğu, Habsburg Hanedanı and Roma İmparatorluğu'nu karşılaştırmıştır.",
+    "Farklılıklar İmparatorluğu (Karşılıklı Tarih Perspektifinden Osmanlılar).",
+    "Eşkiyalar ve Devlet: Osmanlı Tarzı Devlet Merkezileşmesi.",
+    "Empire of difference: The Ottomans in comparative perspective.",
+    "Cambridge, UK: Cambridge University Press.",
+    "Barkey, Karen, and Ronan Van Rossem.",
+    "After empire: multiethnic societies and nation-building: the Soviet Union and the Russian, Ottoman, and Habsburg empires.",
+    "Bandits and bureaucrats: the Ottoman route to state centralization.",
+    "Ithaca, NY: Cornell University Press."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Karen_Barkey?oldid=38696497",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:39:52Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Karen Barkey](https://tr.wikipedia.org/wiki/Karen_Barkey?oldid=38696497) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Karen Barkey",
+    "oldid": 38696497,
+    "revision_timestamp": "2026-11-25T07:03:55Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Karen_Barkey?oldid=38696497",
+    "redirected_from": "Karen Barkey",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Karen Barkey",
+        "oldid": 38696497,
+        "permalink": "https://tr.wikipedia.org/wiki/Karen_Barkey?oldid=38696497"
+      }
+    ],
+    "record_id": "karen-barkey"
+  }
+}

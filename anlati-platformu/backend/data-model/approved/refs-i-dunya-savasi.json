@@ -1,0 +1,50 @@
+{
+  "record_id": "i-dunya-savasi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "westphalia-1648",
+      "title": "Westphalia Barışı: modern devletler",
+      "score": 0.99,
+      "reason": "Ortak kavram: kutsal"
+    },
+    {
+      "id": "kutsal-roma-imparatorlugu",
+      "title": "Kutsal Roma İmparatorluğu",
+      "score": 0.99,
+      "reason": "Ortak kavram: bilinen"
+    },
+    {
+      "id": "ataturk-1919",
+      "title": "Mustafa Kemal ve Kurtuluş Savaşı",
+      "score": 0.99,
+      "reason": "Ortak kavram: savaşı"
+    },
+    {
+      "id": "kurtulus-1919",
+      "title": "Kurtuluş Savaşı",
+      "score": 0.99,
+      "reason": "Ortak kavram: savaşı"
+    },
+    {
+      "id": "vestfalya-antlasmasi",
+      "title": "Vestfalya Antlaşması",
+      "score": 0.99,
+      "reason": "Ortak kavram: yıl"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "islam-fetih-636",
+      "title": "Yermük Savaşı",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bilim-atom-1945",
+      "title": "Atom Bombası ve Nükleer Çağ",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

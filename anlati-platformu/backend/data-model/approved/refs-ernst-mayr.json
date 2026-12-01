@@ -1,0 +1,37 @@
+{
+  "record_id": "ernst-mayr",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "bernhard-rust",
+      "title": "Bernhard Rust",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "erich-fromm",
+      "title": "Erich Fromm",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "irving-langmuir",
+      "title": "Irving Langmuir",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "max-von-laue",
+      "title": "Max von Laue",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "otto-hahn",
+      "title": "Otto Hahn",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

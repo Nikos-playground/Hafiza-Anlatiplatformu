@@ -1,0 +1,57 @@
+{
+  "id": "biorezonans",
+  "type": "E5_Event",
+  "title": "Biorezonans",
+  "time_span": {
+    "begin": "1920",
+    "end": "1990"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "bilim",
+  "core_sentence": "Biorezonans, enerji tedavisi, veya moraterapi, işe yararlığı bilimsel olarak kanıtlanamamış, çeşitli rahatsızlıkları tedavi etmeyi amaçlayan bir alternatif tıp yöntemidir.",
+  "detail_sentences": [
+    "Biorezonans, enerji tedavisi, veya moraterapi, işe yararlığı bilimsel olarak kanıtlanamamış, çeşitli rahatsızlıkları tedavi etmeyi amaçlayan bir alternatif tıp yöntemidir.",
+    "Bu nedenle biorezonans tedavisi bilimsel bir tıp yöntemi değildir.",
+    "Plasebo etkilerinin ötesinde etkili olduğuna dair bir kanıt bulunmamaktadır.",
+    "Biorezonans prosedürleri, 1920'de Amerikan Tıp Derneği tarafından \"yirminci yüzyıl şarlatanlarının dekanı\" olarak anılan Albert Abrams tarafından ABD'de geliştirilen radyoniklerden türetilmiştir.",
+    "Biorezonans, bir kişinin elektromanyetik dalgalarla hastalıkları teşhis edip tedavi edebileceği ve rezonans yoluyla bu tür dalgaların hastalığı hücresel düzeyde etkileyebileceği fikrine dayanır.",
+    "1977'de Scientology üyesi Franz Morell ve Morell'in damadı Erich Rasche tarafından biorezonans makinesi tasarlanmış ve 'MORA' tedavisi (MOrell RAsche) olarak pazarlanmıştır.",
+    "Biorezonans aletleri, esasen cildin iletkenliğini ölçen bir elektronik devreden oluşan Scientologistlerin \"E-metre\"sine benzer.",
+    "Scientology ile daha fazla ilişkilendirilmemek için, birçok önemli terapist derneği 1990'larda kendilerini yeniden adlandırdı ve adlarından \"biorezonans\" ı yasakladı.",
+    "Benzer prosedürler Biocommunication, Bicom, Multicom ve Multirezonans Terapisi, Biyofiziksel Bilgi Terapisi (BIT), Tanısal Rezonans Tedavisi (DRT), Sıralı Frekans Teşhisi, Likotronik Terapi, SomaDyne, VegaSTT veya Matriks Rejenerasyon Terapisi adları altında mevcuttur.",
+    "Biorezonans cihazlarının vitamin eksiklikleri, hücre yenileme, zihinsel sağlık, hormonal düzensizlikler, bağışıklık sistemi, alerji, uyku bozuklukları, kanser, sigara bağımlılığı gibi rahatsızlıkları tedavi ettiği iddia edilmektedir, ancak bu iddialar bilimsel yöntemlerle kanıtlanamamıştır.",
+    "Biorezonans tedavisiyle ilgili kanıtlanmış dolandırıcılık vakaları bulunmaktadır.",
+    "Kanseri tedavi etme yeteneğine sahip olduğu ve müşterilerinin tıp doktorları tarafından önerilen, bilimsel olarak kanıtlanmış ve hayat kurtarıcı olabilecek kemoterapi veya ameliyat gibi yöntemleri izlemesi gerekmediği konusunda yanlış iddialarda bulunan David L.",
+    "Walker, dolandırıcılık suçundan cezaya çarptırılmıştır.",
+    "Biorezonans terapisinin, alerji tedavisinde etkili olmadığı kanıtlanmıştır.",
+    "Modern biorezonans cihazları denekler ve hastalar üzerinde test edilmiş ve bu cihazların hastalıkları tanımlayamadığı kanıtlanmıştır.",
+    "Ayrıca, biorezonans cihazların canlı sağlıklı insanlar ve ölü doku [ Leberkase (Almanya'ya özgü et ürünü), kadavra, ıslak havlu] arasında ayrım yapmadığı görülmüştür.",
+    "Biorezonans cihazları, hastaların mevcut tanılarını belirleyememesinin yanı sıra, kadavranın en iyi sağlık durumunda olduğu sonucuna ulaşmıştır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Biorezonans?oldid=36705906",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:58:52Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Biorezonans](https://tr.wikipedia.org/wiki/Biorezonans?oldid=36705906) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Biorezonans",
+    "oldid": 36705906,
+    "revision_timestamp": "2026-01-24T22:48:18Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Biorezonans?oldid=36705906",
+    "redirected_from": "Biorezonans",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Biorezonans",
+        "oldid": 36705906,
+        "permalink": "https://tr.wikipedia.org/wiki/Biorezonans?oldid=36705906"
+      }
+    ],
+    "record_id": "biorezonans"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "id": "sahurlar",
+  "type": "E5_Event",
+  "title": "Sahurlar",
+  "time_span": {
+    "begin": "1864",
+    "end": "2009"
+  },
+  "actors": [],
+  "place": "Rusya",
+  "discipline": "sosyoloji",
+  "core_sentence": "Rusya'da 1897 yılında yapılan ilk genel nüfus sayımından iki yıl önce \"Rus İmparatorluğu'nda Yaşayan Halkların Alfabetik Listesi\" başlığıyla bir ön çalışma yapılmıştır.",
+  "detail_sentences": [
+    "Rusya'da 1897 yılında yapılan ilk genel nüfus sayımından iki yıl önce \"Rus İmparatorluğu'nda Yaşayan Halkların Alfabetik Listesi\" başlığıyla bir ön çalışma yapılmıştır.",
+    "1895 yılında Petersburg'ta yayınlanan bu listede Rusya halklarının değişik yayınlarda yer alan ve farklı yıllara ait nüfus bilgileri derlenerek dilleri, dini inançları ve yaşadıkları bölgeyle ilgili kısa bilgiler verilmiştir.",
+    "Buna göre Tsahurların (Цахуры) 1875 yılındaki nüfusu 2.430 kişidir.",
+    "2002 yılında listeye almasına göre Rusya'da 10.366 Sahur yaşamaktadır.",
+    "Bunlardan 8.168 kadarı Dağıstan Özerk Cümhuriyeti'nde yer alıyor.",
+    "Rutul ilçesinde - 4.971 Atal, Mikik, Mişleş, Muslax, Genel Muxax, Qalyal, Kors, Kurdul, Canıx ve Helmeş köyleri Mahaçkale (merkez) - 1.711 Mahaçkale (çevresi) - 387 Kaspiysk - 95 Tarumov - 85 Derbent - 78 Yujno-Suxokumsk - 32 Dağıstan Işıkları - 15 Buynaksk - 6 Azerbaycan′da.",
+    "Zakatala ili ve Fındıklı, Dağlı, Yeni Suvagil, Alıbna Suvagil, Qarqay, Galal ve Gözbarax köylerinde 2009 itibarıyla 11.203 Sahur yaşamaktadır.",
+    "Kah ili ve Ilısu, Çinarlı, Üzümlü, Kötüklü, Qum, Sarıbaş, Güllük ve Turaclı köylerinde 2009 itibarıyla 1.008 Sahur yaşamaktadır.",
+    "Sahur dili, Kuzey Kafkas dil ailesinin Nah-Dağıstan grubunun Lezgi alt grubunda bulunur.",
+    "Yapısal özellikleri ve kelime dağarcığı Rutul diline çok yakındır.",
+    "Ayrıca Sahur halkının uzun süredir Azerbaycanlılarla birlikte yaşamasından dolayı Sahur dili Azerbaycan dilinden önemli ölçüde etkilenmiştir.",
+    "Azerbaycanlı Sahurların ikinci dili Azerbaycan Türkçesidir.",
+    "1864 yılına kadar Sahurlar uyarlanmış bir Arap alfabesi kullandılar.",
+    "1930'ların başında Anatoly Nestorovich Genko, latin alfabesine dayalı olarak yeni bir alfabe geliştirdi.",
+    "1935-1938'de ilkokullarda Sahur dilinde öğretim verildi.",
+    "Ancak 1938'de Sahur dilinde öğretim ve yayıncılık durduruldu, Sahur halkının kültürel ihtiyaçlarının Azerbaycan ve Rus dilleriyle karşılanmasına karar verildi.",
+    "Sahurların okullarında öğretim 1952'ye kadar Azerbaycan dilinde, 1952'den sonra ise Rusça olarak sürdü.",
+    "1990 yılında Dağıstan SSC Bakanlar Kurulu kararı ile Sahur, Agul ve Rutul dilleri için bir yazı dilinin oluşturulması kararlaştırıldı.",
+    "Aynı yıl Kiril alfabesine dayalı yeni bir Sahur alfabesi oluşturuldu.",
+    "1996 yılında ise Bakü'de latin alfabesine dayalı yeni Sahur alfabesi yayınlandı.",
+    "Sahur dili Dağıstan Cumhuriyeti'nin resmi dillerinden biri durumundadır.",
+    "Dağıstan Cumhuriyeti'nde, Sahur dili ve Sahur edebiyatı birinci sınıftan itibaren okullarda öğretilmektedir.",
+    "2003 yılında, Azerbaycan Eğitim Bakanlığı'nın kararıyla Sahur dili ve Azerbaycan'ın diğer azınlık halklarının dilleri ilkokulların 1-4. sınıfları için müfredata eklenmiştir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Sahurlar?oldid=37275168",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:54:56Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Sahurlar](https://tr.wikipedia.org/wiki/Sahurlar?oldid=37275168) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Sahurlar",
+    "oldid": 37275168,
+    "revision_timestamp": "2026-06-06T13:44:25Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Sahurlar?oldid=37275168",
+    "redirected_from": "Sahurlar",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Sahurlar",
+        "oldid": 37275168,
+        "permalink": "https://tr.wikipedia.org/wiki/Sahurlar?oldid=37275168"
+      }
+    ],
+    "record_id": "sahurlar"
+  }
+}

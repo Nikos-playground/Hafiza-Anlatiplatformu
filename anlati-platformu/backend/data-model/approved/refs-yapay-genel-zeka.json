@@ -1,0 +1,50 @@
+{
+  "record_id": "yapay-genel-zeka",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "bilim-yapayzekaderin-1956",
+      "title": "Yapay Zekâ: Dartmouth Konferansı",
+      "score": 0.99,
+      "reason": "Ortak kavram: diğerleri"
+    },
+    {
+      "id": "giyilebilir-teknoloji",
+      "title": "Giyilebilir teknoloji",
+      "score": 0.99,
+      "reason": "Ortak kavram: genel"
+    },
+    {
+      "id": "yapay-zeka",
+      "title": "Yapay zekâ",
+      "score": 0.99,
+      "reason": "Ortak kavram: zek"
+    },
+    {
+      "id": "openai",
+      "title": "OpenAI",
+      "score": 0.99,
+      "reason": "Ortak kavram: genel"
+    },
+    {
+      "id": "bilim-yapayzeka-2022",
+      "title": "Yapay Zekâ: ChatGPT ve LLM'ler",
+      "score": 0.99,
+      "reason": "Ortak kavram: zek"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "matematigin-dallari",
+      "title": "Matematiğin dalları",
+      "score": 0.95,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "yesil-ekonomi",
+      "title": "Yeşil ekonomi",
+      "score": 0.94,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

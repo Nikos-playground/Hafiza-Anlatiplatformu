@@ -1,0 +1,50 @@
+{
+  "record_id": "eug-ne-pittard",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "franz-boas",
+      "title": "Franz Boas",
+      "score": 0.99,
+      "reason": "Ortak kavram: kurdu"
+    },
+    {
+      "id": "sophie-piccard",
+      "title": "Sophie Piccard",
+      "score": 0.99,
+      "reason": "Ortak kavram: üniversitesi"
+    },
+    {
+      "id": "nephan-saran",
+      "title": "Nephan Saran",
+      "score": 0.97,
+      "reason": "Ortak kavram: üniversitesi"
+    },
+    {
+      "id": "kocaeli-arkeoloji-muzesi",
+      "title": "Kocaeli Arkeoloji Müzesi",
+      "score": 0.92,
+      "reason": "Ortak kavram: ndeki"
+    },
+    {
+      "id": "troya-muzesi",
+      "title": "Troya Müzesi",
+      "score": 0.89,
+      "reason": "Ortak kavram: üniversitesi"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "polonya-sosyolojisi",
+      "title": "Polonya sosyolojisi",
+      "score": 0.79,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "chicago-ekonomi-okulu",
+      "title": "Chicago ekonomi okulu",
+      "score": 0.71,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "record_id": "1515-te-bilim",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "1500-de-bilim",
+      "title": "1500'de bilim",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "evrensel-ilke",
+      "title": "Evrensel ilke",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

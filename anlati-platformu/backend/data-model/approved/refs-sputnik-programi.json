@@ -1,0 +1,50 @@
+{
+  "record_id": "sputnik-programi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "sputnik-krizi",
+      "title": "Sputnik Krizi",
+      "score": 0.99,
+      "reason": "Ortak kavram: kasım"
+    },
+    {
+      "id": "sputnik-1957",
+      "title": "Sputnik: uzay çağının başlangıcı",
+      "score": 0.99,
+      "reason": "Ortak kavram: ekim"
+    },
+    {
+      "id": "bilim-uzay-1969",
+      "title": "Ay'a İniş: Apollo 11",
+      "score": 0.99,
+      "reason": "Ortak kavram: sovyetler"
+    },
+    {
+      "id": "soguk-1947",
+      "title": "Soğuk Savaş",
+      "score": 0.9,
+      "reason": "Ortak kavram: sovyet"
+    },
+    {
+      "id": "buhara",
+      "title": "Buhara",
+      "score": 0.9,
+      "reason": "Ortak kavram: sovyet"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "kazan-tataristan",
+      "title": "Kazan, Tataristan",
+      "score": 0.9,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "vietnam-1955",
+      "title": "Vietnam Savaşı",
+      "score": 0.85,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

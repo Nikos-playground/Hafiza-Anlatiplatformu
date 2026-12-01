@@ -1,0 +1,50 @@
+{
+  "record_id": "vi-leon",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "roma-imparatoru",
+      "title": "Roma imparatoru",
+      "score": 0.99,
+      "reason": "Ortak kavram: bizans"
+    },
+    {
+      "id": "s-ren-kierkegaard",
+      "title": "Søren Kierkegaard",
+      "score": 0.99,
+      "reason": "Ortak kavram: mayıs"
+    },
+    {
+      "id": "marcus-161",
+      "title": "Marcus Aurelius ve Stoacılık",
+      "score": 0.99,
+      "reason": "Ortak kavram: yılları"
+    },
+    {
+      "id": "osmanli-imparatorlugu-yukselme-donemi",
+      "title": "Osmanlı İmparatorluğu yükselme dönemi",
+      "score": 0.86,
+      "reason": "Ortak kavram: konstantinopolis"
+    },
+    {
+      "id": "onatas-filozof",
+      "title": "Onatas (filozof)",
+      "score": 0.81,
+      "reason": "Ortak kavram: etmekle"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "kutsal-roma-imparatorlugu",
+      "title": "Kutsal Roma İmparatorluğu",
+      "score": 0.76,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "altin-orda-devleti",
+      "title": "Altın Orda Devleti",
+      "score": 0.75,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

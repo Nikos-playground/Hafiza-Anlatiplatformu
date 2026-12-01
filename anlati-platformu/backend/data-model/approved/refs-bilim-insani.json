@@ -1,0 +1,50 @@
+{
+  "record_id": "bilim-insani",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "feminist-felsefe",
+      "title": "Feminist felsefe",
+      "score": 0.99,
+      "reason": "Ortak kavram: yönelik"
+    },
+    {
+      "id": "dilci-felsefe",
+      "title": "Dilci felsefe",
+      "score": 0.99,
+      "reason": "Ortak kavram: çalışan"
+    },
+    {
+      "id": "bilim-evrim-1859",
+      "title": "Evrim Kuramı: Darwin ve doğal seçilim",
+      "score": 0.99,
+      "reason": "Ortak kavram: etti"
+    },
+    {
+      "id": "bilim-tarihi-yaziciligi",
+      "title": "Bilim tarihi yazıcılığı",
+      "score": 0.99,
+      "reason": "Ortak kavram: çalışan"
+    },
+    {
+      "id": "sozde-arkeoloji",
+      "title": "Sözde arkeoloji",
+      "score": 0.99,
+      "reason": "Ortak kavram: bilimsel"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "feminist-antropoloji",
+      "title": "Feminist antropoloji",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "darwin-1859",
+      "title": "Darwin'in Türlerin Kökeni",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

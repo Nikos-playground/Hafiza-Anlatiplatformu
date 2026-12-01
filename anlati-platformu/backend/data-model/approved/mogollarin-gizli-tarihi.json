@@ -1,0 +1,56 @@
+{
+  "id": "mogollarin-gizli-tarihi",
+  "type": "E5_Event",
+  "title": "Moğolların Gizli Tarihi",
+  "time_span": {
+    "begin": "1872",
+    "end": "1940"
+  },
+  "actors": [],
+  "place": "Çin",
+  "discipline": "tarih",
+  "core_sentence": "Moğolların Gizli Tarihi (Geleneksel Moğolca: ) Moğolca yazılmış en eski eserdir.",
+  "detail_sentences": [
+    "Moğolların Gizli Tarihi (Geleneksel Moğolca: ) Moğolca yazılmış en eski eserdir.",
+    "Moğol tarihi ve dili hakkında bilinen en eski eser olarak kabul edilmektedir.",
+    "Cengiz Han'ın ölümünden sonra tamamlanan eser, bilinen nüshalarına göre Çin yazısıyla Moğolca olarak yazılmış, Moğolca metnin hemen yanı başına da yine Çince karakterlerle sözcüklerin çevirileri verilmiştir.",
+    "Cengiz Han ve Moğolların tarihini ele alan eser Çin'deki ilk Moğol hanedanının adı ile de anılmaktadır (() “Yuan Hanedanı”).",
+    "Batı'da 1872'den beri tanınan eserin 1940'tan beri bütünlüklü, tam çevirileri vardır.",
+    "Bu eser yarı-mitolojik bir anlatımla Temuçin'in çocukluğundan itibaren yaşamı, annesi Höelin, babası Yesügey ve oğlu Ögeday hakkında bilgiler vermektedir.",
+    "Ancak eserin asıl konusu Moğol İmparatorluğu'nun nasıl kurulduğu ile ilgilidir.",
+    "Toplam 12 başlıktan oluşur: Temuçin'in kökeni ve çocukluk yılları.",
+    "Merkitler'in yok edilmesi ve Cengiz Han unvanını alması.",
+    "Cengiz Han'ın Camuka ve Tayiçyut'larla mücadelesi.",
+    "Tatarlar'a karşı zafer ve Tuğrul Han ile bozuşma.",
+    "Küçlüg'den kaçış ve Camuka'nın yenilgisi.",
+    "Askeri ve idari işlerin düzenlenmesi.",
+    "Uygurlar'ın tabi olması ve kanunların düzenlenmesi.",
+    "Kuzey Çin'in fethi, Yedi Yıllık Büyük Batı Seferi, Türkistan ve Rusya'nın fethi.",
+    "Cengiz Han'ın ölümü ve Ögeday'ın saltanatı."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Mo%C4%9Follar%C4%B1n_Gizli_Tarihi?oldid=36436049",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:00:10Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Moğolların Gizli Tarihi](https://tr.wikipedia.org/wiki/Mo%C4%9Follar%C4%B1n_Gizli_Tarihi?oldid=36436049) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Moğolların Gizli Tarihi",
+    "oldid": 36436049,
+    "revision_timestamp": "2025-11-23T14:45:50Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Mo%C4%9Follar%C4%B1n_Gizli_Tarihi?oldid=36436049",
+    "redirected_from": "Moğolların Gizli Tarihi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Moğolların Gizli Tarihi",
+        "oldid": 36436049,
+        "permalink": "https://tr.wikipedia.org/wiki/Mo%C4%9Follar%C4%B1n_Gizli_Tarihi?oldid=36436049"
+      }
+    ],
+    "record_id": "mogollarin-gizli-tarihi"
+  }
+}

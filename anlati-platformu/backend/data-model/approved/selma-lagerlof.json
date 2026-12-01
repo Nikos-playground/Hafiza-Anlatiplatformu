@@ -1,0 +1,61 @@
+{
+  "id": "selma-lagerlof",
+  "type": "E5_Event",
+  "title": "Selma Lagerlöf",
+  "time_span": {
+    "begin": "1858",
+    "end": "1940"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "edebiyat",
+  "core_sentence": "16 Mart 1940, Marbacka, İsveç) İsveçli yazardır.",
+  "detail_sentences": [
+    "16 Mart 1940, Marbacka, İsveç) İsveçli yazardır.",
+    "Efsane ve masallara dayanan yapıtlarıyla tanınmıştır.",
+    "Nobel Edebiyat Ödülü'nü alan hem ilk kadın yazar, hem de ilk İsveçli yazardır.",
+    "1858 yılında på Värmland'da Marbacka adlı bir çiftlikte dünyaya geldi.",
+    "Çocukken geçirdiği bir hastalık yüzünden bir süre sakat kaldı.",
+    "Dönemin geleneklerine göre evde özel eğitim gördü.",
+    "1882 sonbaharında babasının rızası olmadan Stockholm'de öğretmen okuluna girdi.",
+    "Eğitimi sırasında babası ekonomik sıkıntıya girdi ve Marbacka çiftliği satıldı.",
+    "1885'te babasını kaybeden Selma Lagerlöf aynı yıl Landskrona'da öğretmenliğe başladı.",
+    "İki ciltlik romanı Gösta Berlings Saga'yı bu sırada yazdı.",
+    "1924'te Mauritz Stiller'in sinemaya uyarladığı roman, Lagerlöf'ün doğup büyüdüğü Vaermland bölgesinin en parlak dönemini, bölgenin demir döküm atölyeleri ve küçük malikanelerle dolup taştığı yıllardaki yaşamı anlatıyordu.",
+    "1890'larda İsveç'te romantizmin canlanışında önemli bir rol oynadı ve Osynliga Länkar (Görünmez Bağlar)'ı yazdı.",
+    "1895'te bir burs kazanınca, öğretmenliği bırakarak yurt dışı gezilerine katıldı ve kendini tamamen yazmaya verdi.",
+    "İtalya'ya yaptığı ziyaretten sonra Antikrists mirakler (Deccal'in Mucizeleri)'i adlı sosyalist içerikli romanını yayımladı.",
+    "Bunu en iyi yapıtlarından biri sayılan En herrgårdssägen (Malikane öyküleri) ile Mısır ve Filistin'de geçirdiği kışın etkisiyle yazdığı, kendisine İsveç'in en önde gelen romancısı niteliğini sağlayan iki ciltlik Jerusalem (Kudüs) izledi.",
+    "Diğer önemli yapıtları arasında, özlü ve güçlü bir anlatımı olan Herr Arnes penningar (Bay Arnes'in Hazinesi; 1904) yer alır.",
+    "Dünya Savaşı başlayınca çok sarsılan Lagerlöf, birkaç yıl süreyle pek ürün vermedi.",
+    "Daha sonra Marbacka (1922), Ett Barns Memoarer (Bir Çocuğun Anıları; 1930) ve Dagbök för Selma Lagerlöf (Selma Lagerlöf'ün Günlüğü; 1932) adlı kitaplarında incelikli bir üslupla çocukluğunu anlattı.",
+    "Vaermland'ı konu alan üçlemesiyle de tanınan Lagerlöf, çağdaş öykü yazarlarının en yeteneklilerinden biri sayılır.",
+    "Lagerlöf'ün en iyi eseri olan Nils Holgerssons underbara resa genom Sverige (Nils Holgersson'un yaban kazlarıyla maceraları) adlı kitabından yola çıkarak hazırlanan çizgi film dizisi, Türkiye'de Uçan Kaz adıyla gösterilmiştir.",
+    "Türkçede ayrıca Kurtlar ve Uçan Kazlar adlı çocuk kitapları vardır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Selma_Lagerl%C3%B6f?oldid=38261642",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:52:16Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Selma Lagerlöf](https://tr.wikipedia.org/wiki/Selma_Lagerl%C3%B6f?oldid=38261642) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Selma Lagerlöf",
+    "oldid": 38261642,
+    "revision_timestamp": "2026-10-14T19:10:45Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Selma_Lagerl%C3%B6f?oldid=38261642",
+    "redirected_from": "Selma Lagerlöf",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Selma Lagerlöf",
+        "oldid": 38261642,
+        "permalink": "https://tr.wikipedia.org/wiki/Selma_Lagerl%C3%B6f?oldid=38261642"
+      }
+    ],
+    "record_id": "selma-lagerlof"
+  }
+}

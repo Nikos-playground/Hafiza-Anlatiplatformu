@@ -1,0 +1,49 @@
+{
+  "record_id": "feza-gursey",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "adana-alparslan-turkes-bilim-ve-teknoloji-universitesi",
+      "title": "Adana Alparslan Türkeş Bilim ve Teknoloji Üniversitesi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ankara-universitesi-tip-fakultesi",
+      "title": "Ankara Üniversitesi Tıp Fakültesi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "aydin-sayili",
+      "title": "Aydın Sayılı",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bilim-tarihi-dergi",
+      "title": "Bilim Tarihi (dergi)",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "cavid-erginsoy",
+      "title": "Cavid Erginsoy",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "gazi-egitim-fakultesi",
+      "title": "Gazi Eğitim Fakültesi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "mustafa-inan",
+      "title": "Mustafa İnan",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

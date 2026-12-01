@@ -1,0 +1,37 @@
+{
+  "record_id": "zeki-omer-defne",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "canzoniere",
+      "title": "Canzoniere",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "cek-edebiyati",
+      "title": "Çek edebiyatı",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "in-medias-res",
+      "title": "In medias res",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "roman",
+      "title": "Roman",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "secki",
+      "title": "Seçki",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

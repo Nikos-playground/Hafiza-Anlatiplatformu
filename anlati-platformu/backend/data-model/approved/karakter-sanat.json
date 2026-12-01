@@ -1,0 +1,55 @@
+{
+  "id": "karakter-sanat",
+  "type": "E5_Event",
+  "title": "Karakter (sanat)",
+  "time_span": {
+    "begin": "1749",
+    "end": "1891"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "edebiyat",
+  "core_sentence": "Karakter, bir kişinin, roman, tiyatro veya film gibi anlatı veya etkileyici bir sanat türünde sunum şekline denir.",
+  "detail_sentences": [
+    "Karakter, bir kişinin, roman, tiyatro veya film gibi anlatı veya etkileyici bir sanat türünde sunum şekline denir.",
+    "Eski yunanca olan kharaktêr (χαρακτήρ) kelimesinden türeyen kelimenin bu anlamdaki ilk kullanımı İngilizcenin restorasyon döneminde görülmüştür.",
+    "Özellikle 1749 yılında Henry Fielding'in eseri olan The History of Tom Jones adlı kitapta gözüktükten sonra yaygın olarak kullanılmaya başlanmıştır.",
+    "Karakter kelimesinin yaygın bir şekilde kullanımından sonra, \"bir oyuncu tarafından oynanan kısmı\" duygusu gelişmiştir.",
+    "Karakter özellikle tiyatro veya sinemada bir oyuncu tarafından canlandırıldığı vakit insana ait olma özelliği içermektedir.",
+    "Edebiyatta, karakterler, okuyuculara hikâye boyunca, kısımları anlamaları ve temaları düşünebilmeleri için kılavuz olurlar.",
+    "18.Yüzyılın sonlarından itibaren karakter ifadesi bir oyuncu tarafından etkili bir kimliğe bürünmeyi tanımlayabilmek için kullanılmıştır.",
+    "19.Yüzyıldan itibaren oyuncu ve yazarların karakter yaratmak sanatlarına karakterizasyon ismi verildi.",
+    "Belirli bir sınıf ya da insan grubunun temsilcisi olarak duran karakter bir tür olarak bilinmektedir.",
+    "Bu türler hazırda bulunan karakterleri de daha çok bireyselleştirilmiş karakterleri de kapsar.",
+    "Mesela Henrik Ibsen'in 1891'de yayınladığı Hedda Gabler ve August Strindberg'in 1888'de yayınladığı Miss Julie romanlarındaki karakterler, belirli sınıfların sosyal ilişkilerdeki belirli pozisyonlarının temsilcisi olarak, bu karakterleri çatıştırıp, bu sınıflar arasındaki ideolojik çatışmaları ortaya koyar.",
+    "Bir karakter çalışması o karakterin diğer bütün karakterlerle olan ilişki analizinin yapılmasını gerektirir.",
+    "Bir karakterin bireysel durumu her bir karakter için ayrı ayrı kullanımsal, dilbilimsel ve proksemik yönden diğerleri ile ilgili ilişkisi sayesinde oluşturulacak ağ sisteminde gösterilmelidir.",
+    "Hikâyelerdeki karakterler ve hareketler arasındaki ilişki genellikle toplumda mimiksel değişim ve bireysellik, özgüven ve toplumsal düzen hakkında verdiği fikirler doğrultusunda tarihsel değişim gösterir.",
+    "Karşıt kişi Baş düşman İkincil oyuncu Hatalı başkahraman Odak karakter Tezat karakter Protagonist Yardımcı karakter Üçüncü oyuncu Gören karakter Notlar."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Karakter_%28sanat%29?oldid=35657217",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:35:26Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Karakter (sanat)](https://tr.wikipedia.org/wiki/Karakter_%28sanat%29?oldid=35657217) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Karakter (sanat)",
+    "oldid": 35657217,
+    "revision_timestamp": "2025-07-10T18:15:19Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Karakter_%28sanat%29?oldid=35657217",
+    "redirected_from": "Karakter (sanat)",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Karakter (sanat)",
+        "oldid": 35657217,
+        "permalink": "https://tr.wikipedia.org/wiki/Karakter_%28sanat%29?oldid=35657217"
+      }
+    ],
+    "record_id": "karakter-sanat"
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "id": "bes-hececiler",
+  "type": "E5_Event",
+  "title": "Beş Hececiler",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "edebiyat",
+  "core_sentence": "Beş Hececiler (Hecenin Beş Şairi, Hececiler, Hecenin Beş Ozanı), I.",
+  "detail_sentences": [
+    "Beş Hececiler (Hecenin Beş Şairi, Hececiler, Hecenin Beş Ozanı), I.",
+    "Meşrutiyet'ten sonra hece vezniyle ve konuşulan halk diliyle, Millî Edebiyat akımının görüşleri doğrultusunda şiir yazan beş şairin Türk edebiyatındaki genel adıdır.",
+    "Bu grubu oluşturan beş şair: Orhan Seyfi Orhon, Enis Behiç Koryürek, Halit Fahri Ozansoy, Yusuf Ziya Ortaç ve Faruk Nafiz Çamlıbel'dir.",
+    "Dünya Savaşı ve Millî Mücadele yıllarında başlamış ve aruz vezninde yazdıkları şiirlerle adlarını duyurmuş olan Beş Hececiler'in Türkçe ve hece vezniyle şiir yazmayı benimsemelerinde Ziya Gökalp'ın etkisi büyüktür.",
+    "Daha çok şiirleriyle tanınmış ancak edebiyatın hemen her türünde eser vermişlerdir.",
+    "Heceyi tiyatro eserlerinde de kullandıkları görülür.",
+    "Millî zevke uygun olarak 11'li heceyi yaygın olarak kullanmışlardır.",
+    "Ortak bir sanat bildirileri olmayan bu şairlerin sanat ve edebiyat görüşlerinde tam bir uyum yoktur.",
+    "Konuları işleyişlerinde de dağınıklık görülür.",
+    "Kahramanlık, aşk, kadın, hasret, ayrılık, kıskançlık, inanma ihtiyacı, tabiat görüntüleri, hatıralar, ölüm, yalnızlık ve vatan konularına geniş yer vermişlerdir.",
+    "Hece veznine geçtikten sonra en çok koşma tipinde şiir yazmış; semai, türkü ve mâni tipinde başarılı örnekler vermiş olan Beş Hececiler, Batı edebiyatlarından alınan nazım biçimlerinden çapraz kafiye, sarmal kafiye, terza rima, sone, düz kafiye örnekleri verirler.",
+    "Serbest düzenli biçimlerde üçlüler, dörtlüler, beşliler, altılılar, yedililer ve sekizlilerle şiir yazarlar.",
+    "Kafiyenin zorla aranmamasını ve tabii bir şekilde doğmasını isterler.",
+    "Yarım kafiyenin yerine tam, tunç ve zengin kafiyeyi kullanırlar.",
+    "Bir ahenk unsuru olarak redife de geniş yer verirler.",
+    "Sade Türkçenin kullanılması ve yaygınlaşması üzerinde ısrarla dururlar.",
+    "Konuşulan dili edebiyata yerleştirerek Türk edebiyatına katkıda bulunmuşlardır.",
+    "Türk şiirinin serbest vezne yönelmeye başlaması ile etkileri azalmıştır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Be%C5%9F_Hececiler?oldid=38373144",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:18:00Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Beş Hececiler](https://tr.wikipedia.org/wiki/Be%C5%9F_Hececiler?oldid=38373144) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Beş Hececiler",
+    "oldid": 38373144,
+    "revision_timestamp": "2026-10-30T12:56:22Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Be%C5%9F_Hececiler?oldid=38373144",
+    "redirected_from": "Beş Hececiler",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Beş Hececiler",
+        "oldid": 38373144,
+        "permalink": "https://tr.wikipedia.org/wiki/Be%C5%9F_Hececiler?oldid=38373144"
+      }
+    ],
+    "record_id": "bes-hececiler"
+  }
+}

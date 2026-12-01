@@ -1,0 +1,21 @@
+{
+  "record_id": "bilim-ucak-1903",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "bilim-atom-1945",
+      "type": "E5_Event",
+      "title": "Atom Bombası ve Nükleer Çağ",
+      "score": 0.6,
+      "reason": "Teknoloji ve savaş"
+    },
+    {
+      "id": "bilim-ucak-jet-1939",
+      "type": "E5_Event",
+      "title": "Jet Motoru: Whittle",
+      "score": 0.6,
+      "reason": "Jet ve uçak"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

@@ -1,0 +1,62 @@
+{
+  "id": "nehcu-l-feradis",
+  "type": "E5_Event",
+  "title": "Nehcü'l-Ferâdîs",
+  "time_span": {
+    "begin": "1358",
+    "end": "2013"
+  },
+  "actors": [],
+  "place": "Türkiye",
+  "discipline": "edebiyat",
+  "core_sentence": "Nehcü'l-Ferâdîs (Türkiye Türkçesi: Cennetlerin Açık Yolu), 14. yüzyıl Harezm Türkçesi ile yazılmış bir eserdir.",
+  "detail_sentences": [
+    "Nehcü'l-Ferâdîs (Türkiye Türkçesi: Cennetlerin Açık Yolu), 14. yüzyıl Harezm Türkçesi ile yazılmış bir eserdir.",
+    "Yazarının kim olduğuna dair kesin bir bilgi yoktur.",
+    "Fuat Köprülü'ye göre \"Kelderli Mahmut\"a ait olduğu düşünülmektedir.",
+    "Şehabettin Mercanî'nin verdiği malumata göre müellifi, kendisini \"Mahmud bin 'Ali bin es-Serayî menşe'en ve'l-Bulgarî müvelleden ve'l-Kürdarî\" diye tesmiye etmektedir.",
+    "Eser, Altın Orda sahasında yazılmış olup 18 Ocak 1358 Pazartesi veya 20 Ocak'ta tamamlanmıştır.",
+    "Eser, başlıca dört baptan oluşmakta ve her bap ise onar fasıldan meydana gelmektedir.",
+    "Yazar, seçtiği kırk tane hadisi açıklamaya çalışmaktadır.",
+    "Bu hadislerin açıklanmasında, tefsirlerden ve eski kaynaklardan yararlanılmıştır.",
+    "Eserin günümüze kadar gelen birkaç yazması mevcuttur.",
+    "Bu yazmalardan en eskisi, 1365 yılında yazılmış olan Süleymaniye (Yeni Cami) yazmasıdır.",
+    "Bu nüsha, Mısır'dan gelmiş olup Ebû Sa'id Çakmak'ın oğlu Muhammet Bey'in kütüphanesinde bulunmuş, sonradan İstanbul'a getirilmiştir.",
+    "Tarihî Altın Orda-Memlûk ilişkileri göz önüne alındığında eserin Altın Ordu sahasında yazılmış olma ihtimali güçlenmektedir.",
+    "Bir diğeri, 1389 yılında yazılmış olup Yalta Doğu Müzesi'nde bulunmaktadır.",
+    "Nehcü’l-Ferâdîs, iki defa Eski Oğuz Türkçesine de aktarılmıştır.",
+    "Bu aktarımlardan biri, Kastamonu'da Halit Holtacı'nın şahsi kütüphanesindedir.",
+    "Bu aktarım, Eyüp Akman ve Tuncay Sakallıoğlu tarafından 2013 yılında yayımlanan bir makaleyle tanıtılmıştır.",
+    "Diğer aktarım ise Riyad'daki Kral Faysal Araştırma ve İslami Çalışmalar Merkezi Kütüphanesinde bulunmaktadır.",
+    "Bu aktarım da Samet Onur tarafından tespit edilip tanıtılmıştır.",
+    "Birinci bölüm: Peygamber'in hayatına dair İkinci bölüm: Dört halifeye dair Üçüncü bölüm: Allah'a yaklaştıran amellere dair Dördüncü bölüm: Allah'tan uzaklaştıran amellere dair Janes Eckmann bunun üzerine çalışan Türkologlardan biridir.",
+    "En önemli nüshası Yeni Cami nüshasıdır.",
+    "Mahmud Bin Ali’nin “Nehcü’l-Feradis” Eseri (e-kitap).",
+    "Eserin küçük bir bölümünün çeviri yazıya aktarılmış hâlidir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Nehc%C3%BC%27l-Fer%C3%A2d%C3%AEs?oldid=35627965",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:20:58Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Nehcü'l-Ferâdîs](https://tr.wikipedia.org/wiki/Nehc%C3%BC%27l-Fer%C3%A2d%C3%AEs?oldid=35627965) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Nehcü'l-Ferâdîs",
+    "oldid": 35627965,
+    "revision_timestamp": "2025-07-08T19:04:27Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Nehc%C3%BC%27l-Fer%C3%A2d%C3%AEs?oldid=35627965",
+    "redirected_from": "Nehcü'l-Ferâdîs",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Nehcü'l-Ferâdîs",
+        "oldid": 35627965,
+        "permalink": "https://tr.wikipedia.org/wiki/Nehc%C3%BC%27l-Fer%C3%A2d%C3%AEs?oldid=35627965"
+      }
+    ],
+    "record_id": "nehcu-l-feradis"
+  }
+}

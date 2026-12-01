@@ -1,0 +1,53 @@
+{
+  "id": "kolektif-eylem",
+  "type": "E5_Event",
+  "title": "Kolektif eylem",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "antropoloji",
+  "core_sentence": "Kolektif eylem, (İngilizce: Collective action) çeşitli menfaat sahipleri arasındaki işbirlikçi ve sürdürülebilir yardımlaşma ya da bireylerin eylemlerinin birbiriyle ilişkili hâle getirilerek uyum sağlaması.",
+  "detail_sentences": [
+    "Kolektif eylem, (İngilizce: Collective action) çeşitli menfaat sahipleri arasındaki işbirlikçi ve sürdürülebilir yardımlaşma ya da bireylerin eylemlerinin birbiriyle ilişkili hâle getirilerek uyum sağlaması.",
+    "George Herbert Mead'a göre, bireylerin diğer insanların rolünü alması ile kendilerini başka bakış açılarıyla gözlemlemeleri, toplumsal eylem için bir temel oluşturur.",
+    "Bireyler bu eylemler ile kendilerinden beklenilen davranış hakkında bilgi sahibi olarak kendi eylemlerini değiştirmeye yönelir ve toplumun genel tutumunun bilincinde olarak kendilerini yargılayıp değerlendirirler.",
+    "Kolektif eylemlerin problemi, birden fazla bireyin belirli bir eylemden yararlanacağı, ancak herhangi bir bireyin bunu tek başına üstlenip çözmesini mantıksız kılan bir maliyete sahip olduğu durumlarda ortaya çıkar.",
+    "Bu durumda en ideal çözüm, bunu, maliyeti paylaşılan kolektif bir eylem olarak üstlenmektir.",
+    "Bu sorunu ifade etmek için İngilizcede \"belling the cat\" yani \"kediye çan takmak\" metaforu kullanılır.",
+    "Bu metafor imkansız derecede zor bir görevi yerine getirmeyi kabul eden gruplar için kullanılan bir deyimdir.",
+    "Fransızca collectif “toplu, ortak” sözcüğünden alıntıdır.",
+    "Bu sözcük Latince colligere “bir yere toplamak” fiilinden +(t)iv° ekiyle türetilmiştir.",
+    "Bu fiil de Latince legere, lect- “seçmek, ayırmak” fiilinden con+ ön ekiyle türetilmiştir.",
+    "Eylem kelimesi ise eyle- fiilinden +Im eki ile türetilmiştir.",
+    "İngilizce action kelimesinin karşılığı olarak getirilmiştir.",
+    "İki kelimenin birleşmesi ile kabaca \"ortak hareket eden topluluk\" şeklinde bir mana ortaya çıkar."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Kolektif_eylem?oldid=35733363",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:29:35Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Kolektif eylem](https://tr.wikipedia.org/wiki/Kolektif_eylem?oldid=35733363) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Kolektif eylem",
+    "oldid": 35733363,
+    "revision_timestamp": "2025-07-27T20:49:17Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Kolektif_eylem?oldid=35733363",
+    "redirected_from": "Kolektif eylem",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Kolektif eylem",
+        "oldid": 35733363,
+        "permalink": "https://tr.wikipedia.org/wiki/Kolektif_eylem?oldid=35733363"
+      }
+    ],
+    "record_id": "kolektif-eylem"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "id": "bolunmus-cizgi-benzetmesi",
+  "type": "E5_Event",
+  "title": "Bölünmüş çizgi benzetmesi",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "felsefe",
+  "core_sentence": "Platon'un Bölünmüş çizgi analojisi (Yunanca; γραμμὴ δίχα τετμημένη), Platon'un Devlet isimli eserinin VI.",
+  "detail_sentences": [
+    "Platon'un Bölünmüş çizgi analojisi (Yunanca; γραμμὴ δίχα τετμημένη), Platon'un Devlet isimli eserinin VI.",
+    "Noesis(kavrayış, idrak), Dionoia(çıkarımsal anlayış, düşünce), Pestis(kanaat), Eikasia(tahmin) yoluyla öğrenme ayrımları mevcuttur.",
+    "İlk iki durum bilgiye, son iki durum ise sanıya ulaştırabilir.",
+    "Noesis'in nesnesi idea; Dionoia'nın nesnesi matematiksel, geometrik modeller; Pistis'in nesnesi çevrede görülebilen tüm doğal ve yapma nesneler ile canlı varlıklar ve bitkiler; Eikasia'nın nesnesi ise, aynada ya da suda gördüğümüz türden görüntüler, gölgeler ve bunlara benzer şeyler oluşturmaktadır.",
+    "İnsanın, mutlak olan 'İyi' 'ye ulaşması için bir yol gösterici olma iddiasında olan Platon, 'iyi'ye ulaşmayı ya da yaklaşmayı, Duyusal (görülebilir, duyumlanabilir) ve Akli (kavranabilir) olanlar tasnifi yaparak açıklamıştır.",
+    "Çizgi betimlemesinde, bir çizgiyi ikiye böler ve iki parçanın biri GÖRÜNEN EVREN'i (Oraton) dünyayı, öteki KAVRANAN EVREN'i(Noeton) yani idealar dünyasını temsil eder.",
+    "Görünen evrenden ancak 'Sanı' (Doxa) elde edilebilirken; 'Kesin Bilgi' (Episteme)'ye Kavranan evrene çıkıldığında ulaşılabileceğini savunur.",
+    "Platon Görünen ve Kavranan evrenleri de iki parçaya böler.",
+    "Bu dört parça aşağıdan yukarı düşünülecek olursa, alttaki iki parça duyuların değişken ve karanlık ortamını; üstteki iki parça ise düşünülür olanın aydınlık dünyasını temsil eder.",
+    "Bu evrenlere ait bilgiler ise dört düzeyde isimlendirilirler; Noesis (kavrayış, idrak, saf akılla kavranan), bu bölmenin nesnesini İdealar oluşturmaktadır saf akıl (Nous) ile kavranılabilir ve kesin bilgi (episteme) verirler.",
+    "Dionoia (zihni çıkarım, muhakeme ile anlaşılan, anlayış, düşünce), Sayılar ve Geometrik çıkarımların evreni çıkarımsal zihin(Dionoia) ile bilinebilirler.",
+    "Matematik, varsayım (aksiyom) temeli üzerinde oturduğundan idealardan ayrılır; ancak yine kendi içinde tutarlı olmaları sonucunda bilgi(episteme)'ye ualştırırlar. (*Dionoia'nın idealardan ayrı bir nesnesi olup olmadığı hususu tartışmalıdır. ) Pistis (kanaat, fikir), bu bölmenin nesnesi; canlı varlıklar, bitkiler, insan yapımı nesneler, yani doğadır.",
+    "Görülebilir, duyusal dünyanın nesneleri değişken olduğundan kesin bilgi değil ancak sanı (doxa)'ya ulaştırabilirler.",
+    "Eikasia(tahmin),bu bölmenin nesnesini ise aynada ya da suda gördüğümüz türden görüntüler, gölgeler, imgeler, yansımalar ve bunlara benzer şeyler oluşturmaktadır.",
+    "Bunlara ilişkin tahmin (eikasia) düzeyinde veri elde edilebilir ve sanı (doxa)'ya ulaştırır.",
+    "Pistis'in nesneleri ile birlikte gözle görünen evreni (Oraton) teşkil ederler."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/B%C3%B6l%C3%BCnm%C3%BC%C5%9F_%C3%A7izgi_benzetmesi?oldid=36595336",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:08:46Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Bölünmüş çizgi benzetmesi](https://tr.wikipedia.org/wiki/B%C3%B6l%C3%BCnm%C3%BC%C5%9F_%C3%A7izgi_benzetmesi?oldid=36595336) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Bölünmüş çizgi benzetmesi",
+    "oldid": 36595336,
+    "revision_timestamp": "2026-01-02T06:56:19Z",
+    "permalink": "https://tr.wikipedia.org/wiki/B%C3%B6l%C3%BCnm%C3%BC%C5%9F_%C3%A7izgi_benzetmesi?oldid=36595336",
+    "redirected_from": "Bölünmüş çizgi benzetmesi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Bölünmüş çizgi benzetmesi",
+        "oldid": 36595336,
+        "permalink": "https://tr.wikipedia.org/wiki/B%C3%B6l%C3%BCnm%C3%BC%C5%9F_%C3%A7izgi_benzetmesi?oldid=36595336"
+      }
+    ],
+    "record_id": "bolunmus-cizgi-benzetmesi"
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "id": "yoga",
+  "type": "E5_Event",
+  "title": "Yoga",
+  "time_span": {
+    "begin": "MÖ 3300",
+    "end": "1700"
+  },
+  "actors": [],
+  "place": "Hindistan",
+  "discipline": "sosyoloji",
+  "core_sentence": "Yoga (Sanskritce: yoga' [joːɡɐ] ⓘ; 'boyunduruk' veya 'birlik' anlamında), Hindistan kaynaklı fiziksel ve zihinsel disiplinleri tarif etmek için kullanılan bir kelimedir.",
+  "detail_sentences": [
+    "Yoga (Sanskritce: yoga' [joːɡɐ] ⓘ; 'boyunduruk' veya 'birlik' anlamında), Hindistan kaynaklı fiziksel ve zihinsel disiplinleri tarif etmek için kullanılan bir kelimedir.",
+    "Aynı zamanda Hinduizm, Budizm ve Jainizm'de çeşitli meditatif uygulamalara da yoga adı verilmektedir.",
+    "Hinduizmde, altı geleneksel felsefe okulundan (āstika) biri olarak kabul edilir.",
+    "Modern yoga biçimleri dünya çapında uygulanmaktadır, genellikle rahatlama gibi diğer unsurlarla birlikte esas olarak egzersiz amacıyla yapılmaktadır.",
+    "Batı dünyasındaki yoganın büyük bir kısmı, hatha yogadan ve batı fiziksel kültüründen türetilmiş asanalardan oluşan, modern ve senkretize bir biçimdir.",
+    "Sanskrit dilinde yoga kelimesi pek çok anlama sahiptir; \"kontrol etmek\", \"boyunduruk altına almak\" veya \"birleştirmek\" anlamına gelen Sanskrit \"yuj\" kelimesinden türemiştir.",
+    "Yoga uygulayan veya yoga felsefesini takip eden kişiye yogi ya da yogini adı verilir.",
+    "Yogini ifadesi \"yogi\"isminin dişil kullanımıdır.",
+    "Patanjali'nin yazıları aynı zamanda aştanga yoga (Sekiz Basamaklı yoga) olarak bahsedilen sistemin temelini oluşturmuştur.",
+    "Sutrasından alınmış bu sekiz basamak kavramı günümüzde uygulanan Raja yoga çeşidinin karakteristik temellerini oluşturur.",
+    "Sekiz basamak: Yama (Beş \"geri çekilme\"): Zarar vermeme, doğruluk, çalmama, tensel zevkleri kontrol etme, istifçilik yapmama.",
+    "Niyama (Beş \"gözlem\"): Arı olma, halinden memnun olma, ateşli istek, okuma, hatırlama Asana: kelime anlamı \"oturma yeri\", Patanjali'nin Yoga Sutra'larında meditasyonda kullanılan oturma duruşunu ifade etmektedir.",
+    "Pranayama (\"Nefesi askıya alma\"): Prāna, nefes, \"āyāma\", durdurmak demektir.",
+    "Ayrıca, yaşam gücünün kontrolü olarak da yorumlanabilir.",
+    "Pratyahara (\"Tecrit\"): Dış nesnelerden duyu organlarını geri çekmedir.",
+    "Dharana (\"Konsantrasyon\"): Dikkati tek bir nesne üzerine odaklamadır.",
+    "Dhyana (\"Meditasyon\"): Meditasyon nesnesinin doğası üzerine yoğun tefekkürdür.",
+    "Samādhi (\"Özgürleşme\"): Meditasyon nesnesi ile şuurun birleşmesidir.",
+    "Vedik Samhitalarda bazı çilekeşlerden, Vedaların erken yorumları olan Brahmanalarda (MÖ 900-500), bu çilekeşlerin yaptığı uygulamalardan (tapas) bahsedilmektedir.",
+    "Pakistandaki Indus Vadisi Uygarlığına (ortalama MÖ 3300–1700) ait alanlarda bulunan birçok mühürlerde, bilinen yoga veya meditasyon duruşlarının benzerini tasvir eden figürler bulunmuştur.",
+    "Bu duruşlar, arkeolog Gregory Possehl'e göre \"yogayı işaret eden bir ayinsel disiplinin biçimini\" önermektedir.",
+    "Sonuçlanan bir kanıt henüz bulunmasa da, Indus Vadisi mühürleri ve yoga ve meditasyon uygulamaları arasındaki ilişki daha sonraları da birçok bilim insanı tarafından tartışılmıştır.",
+    "Meditasyondaki daha yüksek şuuru deneyimleme teknikleri shramana gelenekleri ve Upanishad geleneği tarafından geliştirilmiştir.",
+    "Budizm öncesi erken Brahminik metinlerdeki meditasyonla ilgili net bir kanıt olmasa da, Upanişadların kozmolojik ifadeleriyle Buddha'nın kaydedilmiş en eski Budist metinleri arasındaki yakınlığı baz alarak, Wynne elementsiz ve biçimsiz meditasyonun Brahminik geleneğinde oluşturulduğunun iddia eder.",
+    "Hatta bunun dışında gerçek olma olasılığı daha az olan bazı iddiaları da vardır.",
+    "Upanişadlardaki kozmoloji ifadelerinin modern gelenekte de yansıtılmış olduğunu söyleyerek, geç Rg Vedik dönemde Nasadiya Suktanın modern geleneğin kanıtlarını içerdiğini iddia eder.",
+    "Hint Felsefesinde, yoga altı ortodoks felsefi okuldan birinin ismidir.",
+    "Yoga felsefi sistemi Samkhya okuluyla çok yakından ilintilidir.",
+    "Patanjali tarafından açıklanan Yoga okulu, Samkhya psikolojisi ve metafiziğini kabul eder, ama Samkhya'nın gerçeğin 25 elementine ilahi varlığı da eklediğinden, Samkhya'ya göre daha teistiktir.",
+    "Samkhya ve Yoga arasındaki paralellikler o kadar fazladır ki, Max Müller \"iki felsefenin arasındaki farktan Tanrı'lı Samkhya ve Tanrı'sız Samkhya diye söz etmek mümkündür...\" demektedir.",
+    "Orijinal Yoga Sistemi Asanalar listesi Raja Yoga Hatha Yoga Cnana Yoga Bhakti Yoga Karma Yoga Akroyoga Hariom Yoga Sahaja Yoga Sıcak yoga"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Yoga?oldid=38644252",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:08:13Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Yoga](https://tr.wikipedia.org/wiki/Yoga?oldid=38644252) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Yoga",
+    "oldid": 38644252,
+    "revision_timestamp": "2026-11-21T02:22:46Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Yoga?oldid=38644252",
+    "redirected_from": "Yoga",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Yoga",
+        "oldid": 38644252,
+        "permalink": "https://tr.wikipedia.org/wiki/Yoga?oldid=38644252"
+      }
+    ],
+    "record_id": "yoga"
+  }
+}

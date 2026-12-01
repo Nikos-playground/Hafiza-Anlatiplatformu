@@ -1,0 +1,50 @@
+{
+  "record_id": "helenistik-felsefe",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "pisagorculuk",
+      "title": "Pisagorculuk",
+      "score": 0.99,
+      "reason": "Ortak kavram: inançlar"
+    },
+    {
+      "id": "peripatetik-ekol",
+      "title": "Peripatetik ekol",
+      "score": 0.99,
+      "reason": "Ortak kavram: felsefe"
+    },
+    {
+      "id": "platonculuk",
+      "title": "Platonculuk",
+      "score": 0.99,
+      "reason": "Ortak kavram: felsefe"
+    },
+    {
+      "id": "antik-cag-felsefesi",
+      "title": "Antik Çağ felsefesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: felsefe"
+    },
+    {
+      "id": "sirianos",
+      "title": "Sirianos",
+      "score": 0.99,
+      "reason": "Ortak kavram: antik"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "antik-teknoloji",
+      "title": "Antik teknoloji",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "latin-edebiyati",
+      "title": "Latin edebiyatı",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

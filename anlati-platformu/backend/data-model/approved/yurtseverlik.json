@@ -1,0 +1,52 @@
+{
+  "id": "yurtseverlik",
+  "type": "E5_Event",
+  "title": "Yurtseverlik",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "sosyoloji",
+  "core_sentence": "Yurtseverlik ya da vatanseverlik bir bireyin ülkesine veya coğrafyasına duyduğu sevgi ve bağlılıktır.",
+  "detail_sentences": [
+    "Yurtseverlik ya da vatanseverlik bir bireyin ülkesine veya coğrafyasına duyduğu sevgi ve bağlılıktır.",
+    "Zaman içerisinde farklı anlamlara gelmiştir ve anlamı çevre koşullarına, coğrafyaya ve felsefeye oldukça bağımlıdır.",
+    "Vatanseverlik, milliyetçiliğe, daha detaylı şekilde liberal milliyetçilik ideolojisine yakın olmakla beraber vatanseverlik, her zaman milliyetçiliği beraberinde getirmez.",
+    "Benzer şekilde, milliyetçilik de vatanseverliği şart koşmaz.",
+    "İngilizcesi patriot ilk defa Elizabeth Çağı'nda kullanılmış olup geç dönem Latincesinden gelmektedir.",
+    "19. yüzyıl boyunca, vatanseverlik giderek milliyetçilikle bir bütün haline geldi.",
+    "Avrupa'da klasik 18. yüzyıl vatanseverliği devlete bağlılık çoğunlukla Kilise'ye olan bağlılıkla zıtlaşıyordu ve ruhbanların yurtlarının cennet olduğunu öğretmemeleri gerektiğini, çünkü bunun onlardaki vatanseverliği geliştireceği düşünülüyordu.",
+    "Vatanseverliğin klasik anlamının en önemli taraftarlarından biri Jean Jacques Rousseau'ydu.",
+    "Türkiye'de vatanseverlik modernleşme çabalarının başladığı 19. yüzyıldan itibaren kuvvetlenmiştir.",
+    "Türk devletinin modern bir devlet olma yoluna girmesi, vatandaşlık, anayasal düzen gibi modern siyasi kavramların gündeme gelmesiyle, vatanseverlik çeşitli akımların içerisinde kendini göstermiştir.",
+    "Osmanlı Türkiyesi'nde vatanseverlik anlayışının romantik bir biçimde sanat ve edebiyattaki başlangıcı, Namık Kemal'de bulunabilir.",
+    "Devleti yaşatma gayesiyle ortaya çıkan modernist Osmanlıcı, İslamcı ve Türkçü akımların hepsinin, vatanseverlik düşüncesinden belli ölçüde etkilendiği söylenebilir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Yurtseverlik?oldid=35628335",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:15:03Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Yurtseverlik](https://tr.wikipedia.org/wiki/Yurtseverlik?oldid=35628335) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Yurtseverlik",
+    "oldid": 35628335,
+    "revision_timestamp": "2025-07-08T19:11:18Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Yurtseverlik?oldid=35628335",
+    "redirected_from": "Yurtseverlik",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Yurtseverlik",
+        "oldid": 35628335,
+        "permalink": "https://tr.wikipedia.org/wiki/Yurtseverlik?oldid=35628335"
+      }
+    ],
+    "record_id": "yurtseverlik"
+  }
+}

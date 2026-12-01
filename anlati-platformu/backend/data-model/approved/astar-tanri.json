@@ -1,0 +1,58 @@
+{
+  "id": "astar-tanri",
+  "type": "E5_Event",
+  "title": "Astar (tanrı)",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "Arabistan",
+  "discipline": "din",
+  "core_sentence": "Astar (Arapça: عثتر), eski Semitik dinlerde rolü, adı ve hatta cinsiyeti değişen bir tanrıdır.",
+  "detail_sentences": [
+    "Astar (Arapça: عثتر), eski Semitik dinlerde rolü, adı ve hatta cinsiyeti değişen bir tanrıdır.",
+    "Her iki cinsiyette de Astar, sabah ve akşam yıldızı olan Venüs gezegeniyle özdeşleştirilir.",
+    "Astar, Baal Döngüsü'nde öne çıkan bir karakterdir ve \"Yıldızların Astar'ı\" ve \"Gökyüzünün (cennet) Astar'ı\" unvanlarını alan astral bir savaşçı tanrı olarak kabul edilir.",
+    "Astar'ın erkeksi bir Venüs tanrısı olarak tasvirinin, dişi Venüs tanrıçası İnanna'nın erkeksi sakallı tasvirine uyarlandığı öne sürülmüştür.",
+    "Astar, Güney Arabistan'da bereket ve yağmur tanrısıdır.",
+    "İslam öncesi dönemden, tek tanrıcılığı benimsedikleri zamana kadar Güney Arabistan'ın tüm krallıkları tarafından tapılan en yüce tanrıdır.",
+    "Arap panteonunun başında yer alırdı, çünkü dualarda tanrıların tüm isimlerinden önce onun adı gelir ve Nübye dağ keçisi, boğa ve ceylan ile sembolize edilirdi.",
+    "Görünüşe göre, Astar tanrısının tapınması, erken dönemlerden beri Arap Yarımadası toplumlarını birbirine bağlayan dini ve kültürel etkileşimler ve göçler çerçevesinde güney Arabistan'a yayılmıştır.",
+    "Benzer şekilde Kuzey Arabistan'da bilinen ve daha sonra güneyde varlık bulan El ve Sin tanrıları gibi bir dizi Semitik tanrı gibi.",
+    "Metinsel ve epigrafik kanıtlar, bu tanrının eski çağlara ait olduğunu ve eski Yakın Doğu'nun farklı bölgelerinde tapınmasının geniş kapsamını göstermektedir.",
+    "Adının bilinen en eski biçimlerinden biri, Akkad dilindeki Gılgamış Destanı'nda \"Aştar\" olarak geçmektedir.",
+    "Ugarit krallığında “Aśtar” olarak yazılmıştır.",
+    "Fenike geleneğinde ise “Aštarut” olarak geçmektedir.",
+    "Arami geleneğinde ise “Aś el-Şamaa” olarak geçmektedir.",
+    "Arap Yarımadası kültürlerinde bu tanrının adının sözlü biçimlerinin bu çokluğu, örneğin yarımadanın güneyinde “Aśtar” ve MÖ dokuzuncu yüzyıldan beri kuzey Arabistan kabileleri ve krallıkları arasında “Aś el-Samaa”, ortak bir Semitik kökeni yansıtmaktadır.",
+    "İsim, ibadetini benimseyen toplumların dilsel ve kültürel özelliklerinin dayattığı fonetik ve lehçesel gelişmelere uğramıştır.",
+    "Bu isimsel farklılıklar, bu tanrının farklı Semitik ortamlara ne kadar yayıldığını vurgulamaktadır.",
+    "Her toplum, adının telaffuzunda ve yazımında kendi yerel biçimini korumuştur."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Astar_%28tanr%C4%B1%29?oldid=37677548",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:16:51Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Astar (tanrı)](https://tr.wikipedia.org/wiki/Astar_%28tanr%C4%B1%29?oldid=37677548) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Astar (tanrı)",
+    "oldid": 37677548,
+    "revision_timestamp": "2026-08-03T07:46:56Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Astar_%28tanr%C4%B1%29?oldid=37677548",
+    "redirected_from": "Astar (tanrı)",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Astar (tanrı)",
+        "oldid": 37677548,
+        "permalink": "https://tr.wikipedia.org/wiki/Astar_%28tanr%C4%B1%29?oldid=37677548"
+      }
+    ],
+    "record_id": "astar-tanri"
+  }
+}

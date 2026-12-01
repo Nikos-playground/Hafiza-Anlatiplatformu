@@ -1,0 +1,50 @@
+{
+  "record_id": "milli-edebiyat-zevk-ve-anlayisini-surduren-siir",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "turk-halk-edebiyati",
+      "title": "Türk halk edebiyatı",
+      "score": 0.99,
+      "reason": "Ortak kavram: halk"
+    },
+    {
+      "id": "tanzimat-edebiyati",
+      "title": "Tanzimat edebiyatı",
+      "score": 0.99,
+      "reason": "Ortak kavram: dönemde"
+    },
+    {
+      "id": "cumhuriyet-donemi-turk-edebiyati",
+      "title": "Cumhuriyet dönemi Türk edebiyatı",
+      "score": 0.99,
+      "reason": "Ortak kavram: savaşı"
+    },
+    {
+      "id": "ikinci-yeni",
+      "title": "İkinci Yeni",
+      "score": 0.99,
+      "reason": "Ortak kavram: dönemde"
+    },
+    {
+      "id": "milli-edebiyat",
+      "title": "Millî Edebiyat",
+      "score": 0.99,
+      "reason": "Ortak kavram: edebiyat"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "turkiye-siyasi-tarihi",
+      "title": "Türkiye siyasi tarihi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "postyapisalci-felsefe",
+      "title": "Postyapısalcı felsefe",
+      "score": 0.8,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

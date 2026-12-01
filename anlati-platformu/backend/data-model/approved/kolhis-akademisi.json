@@ -1,0 +1,64 @@
+{
+  "id": "kolhis-akademisi",
+  "type": "E5_Event",
+  "title": "Kolhis Akademisi",
+  "time_span": {
+    "begin": "1940",
+    "end": "1975"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "felsefe",
+  "core_sentence": "Kolhis Akademisi, Fasis Akademisi veya Kolhis Retorik Okulu (Gürcüce: კოლხეთის უმაღლესი რიტორიკული სკოლა), MS 4 ve 3. yüzyıllarda Lazika'nın Fasis şehrinde (günümüzde Poti) faaliyet göstermiş eğitim akademisidir.",
+  "detail_sentences": [
+    "Kolhis Akademisi, Fasis Akademisi veya Kolhis Retorik Okulu (Gürcüce: კოლხეთის უმაღლესი რიტორიკული სკოლა), MS 4 ve 3. yüzyıllarda Lazika'nın Fasis şehrinde (günümüzde Poti) faaliyet göstermiş eğitim akademisidir.",
+    "Akademinin varlığıyla ilgili doğrudan bilgi veren tek kaynak akademide eğitim gördüğü bilinen Yunan filozof Themistius'un (MS 317-390) yazdıklarıdır.",
+    "Fasis şehrinde doğmuş olan Themistius, akademinin o dönemde felsefe ve retorikle alakalı bilgilerin öğretildiği en gelişmiş eğitim merkezi olduğunu belirtmiştir.",
+    "Felsefe öğretmeni olan babası Eugene'in de burada eğitim gördüğünü belirten Themistius, akademiyi \"tanrıçaların tapınağı\" olarak tanımlamıştır.",
+    "Bununla beraber akademide kimlerin öğretmenlik yaptığı, eğitimin dilinin ne olduğu ve hangi derslerin öğretildiği ile ilgili kesin bilgi yoktur.",
+    "Themistius akademinin kurucusunun adını söylemese de, onun bilge ve erdemli bir olduğunu belirtmektedir.",
+    "Akademinin var olduğu yıllarda Atina'da eğitim almak da mümkün olsa da, retorik biliminin öğretildiği tek okul Kolhis'teydi.",
+    "Kolhis Akademi'nde felsefe ve etkili konuşma sanatları ayrılmaz bir bütündü.",
+    "Themistius ayrıca okulda prensip olarak avcılık ve şiddet içeren öğelerin öğretilmediğini, retorik sanatını öğrenen gençlerin Yunanistan'da bir nevi parladığını yazmaktadır.",
+    "Bu bilgi, akademide Grekçe sözbilim sanatlarının öğretildiğini ve eğitim dillerinden birinin Grekçe olduğunu işaret ediyor olabilir.",
+    "Ayrıca akademiye Grekçe konuşan gençler kabul edilmekteydi.",
+    "Bu durum, akademinin öncesinde Grekçe eğitim verilen bir hazırlık okulu olduğu varsayımını ortaya atmaktadır.",
+    "Gene Themistius'a göre akademide öğretilenlerin içeriği MÖ 6. yüzyıla dayanmakta idi.",
+    "Yunan ve Roma retorik okullarından çok da farklı olmayan akademiye giriş için muhtemelen bir minimum bilgi şartı vardı.",
+    "Ayrıca yüksek ihtimalle Roma'daki retorik okulları gibi edebiyat, astronomi, matematiğin temel unsurları, felsefe ve hukukun temelleri akademide öğretilmekte idi.",
+    "Agatha Scholactikos'un (536-582) tarihle ilgili yazıları, Gürcü siyasi figürlerinin (Aeti, Partazi vb.) konuşmaları hakkında bilgiler içermektedir.",
+    "Scholactikos'un bu bilgileri akademide öğrendiğini düşünülmektedir.",
+    "Ayrıca akademide Antik Kolh dilinde de eğitim verildiği düşünülmektedir.",
+    "Tanınmış Kolh filozof Ioane Lazi'nin bu akademide eğitim gördüğü sanılmaktadır.",
+    "Zachary Gruzin'e göre, Gürcü prens ve filozof İberyalı Petrus, Konstantinopolis'te İoane Lazi tarafından eğitilmiştir.",
+    "Gamsakhurdia S., Education in Ancient Georgia, Tiflis, 1975; Nutsubidze Sh., History of Georgian Philosophy, Vol.",
+    "1, Tiflis, 1956; Kaukhchishvili S., Center for Rhetorical Education in Old Kolkheti, Moambe of the Georgian State Museum, 1940, Vol.",
+    "History of Georgian Philosophy, vol.",
+    "I, 1956, p.&nbsp;96; &nbsp;(cargo) . გამსახურდია ს., სწავლა-განათლება ძველ საქართველოში, თბ., 1975; Gamsakhurdia S., Education in ancient Georgia, Tbilisi, 1975 Essays on the history of Georgia.; ed."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Kolhis_Akademisi?oldid=32890624",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:05:02Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Kolhis Akademisi](https://tr.wikipedia.org/wiki/Kolhis_Akademisi?oldid=32890624) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Kolhis Akademisi",
+    "oldid": 32890624,
+    "revision_timestamp": "2024-05-24T14:14:47Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Kolhis_Akademisi?oldid=32890624",
+    "redirected_from": "Kolhis Akademisi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Kolhis Akademisi",
+        "oldid": 32890624,
+        "permalink": "https://tr.wikipedia.org/wiki/Kolhis_Akademisi?oldid=32890624"
+      }
+    ],
+    "record_id": "kolhis-akademisi"
+  }
+}

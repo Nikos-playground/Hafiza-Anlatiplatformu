@@ -1,0 +1,50 @@
+{
+  "record_id": "jul-sezar-in-rubicon-u-gecisi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "sezar-mo49",
+      "title": "Sezar'ın Rubicon'u geçişi",
+      "score": 0.99,
+      "reason": "Ortak kavram: bulunan"
+    },
+    {
+      "id": "jul-sezar-in-kulturel-tasviri",
+      "title": "Jül Sezar'ın kültürel tasviri",
+      "score": 0.99,
+      "reason": "Ortak kavram: adlı"
+    },
+    {
+      "id": "ms-79-vezuv-yanardagi-patlamasi",
+      "title": "MS 79 Vezüv Yanardağı patlaması",
+      "score": 0.99,
+      "reason": "Ortak kavram: adlı"
+    },
+    {
+      "id": "sezar-mo44",
+      "title": "Sezar'ın öldürülmesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: roma"
+    },
+    {
+      "id": "jul-sezar-suikasti",
+      "title": "Jül Sezar suikastı",
+      "score": 0.99,
+      "reason": "Ortak kavram: roma"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "seksen-yil-savasi",
+      "title": "Seksen Yıl Savaşı",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "mana",
+      "title": "Mana",
+      "score": 0.94,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "sarlatanlik",
+  "type": "E5_Event",
+  "title": "Şarlatanlık",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "bilim",
+  "core_sentence": "Şarlatanlık , tıp hekimliği, diş hekimliği, veteriner hekimlik veya eczacılık üzerine herhangi bir eğitim ve lisansı olmadığı hâlde bu meslekleri icra eden kişiler için kullanılan bir hukuk terimidir.",
+  "detail_sentences": [
+    "Şarlatanlık , tıp hekimliği, diş hekimliği, veteriner hekimlik veya eczacılık üzerine herhangi bir eğitim ve lisansı olmadığı hâlde bu meslekleri icra eden kişiler için kullanılan bir hukuk terimidir.",
+    "Bilir geçinen, kendi bilgi ve niteliklerini veya mallarını överek karşısındakini kandıran kimseler için kullanılan bir sıfattır.",
+    "Şarlatanlık tarihi tıp tarihi kadar eskidir.",
+    "Önceki çağlarda, insanlar, şahsi tecrübelerle ve bir bilenin yanında çıraklık yaparak tababet mesleğini öğreniyorlardı.",
+    "Şarlatanlar, günümüzde bu geleneğin kalıntılarıdır.",
+    "Bir cerrah, veteriner hekim, diş hekimi, eczacı veya doktorun yanında çalışarak yapılan tababet uygulamaları pratiği hakkında az çok fikir edinerek kendileri de bu işi yapmaya başlarlar.",
+    "Ancak, günümüzde hem tıp bilgisinin fazlasıyla artmış olması hem de kullanılan tedavi ve ilaçların iyi etkilerinin yanında yan etkilerinin de inceleniyor olması bu kişilerin yaptıkları tedavilerin birçok zarara neden olmasına sebep olmaktadır.",
+    "Bu kişilerin hastalardan ücret alıp almamaları şarlatanlık suçunun muhteviyatını değiştirmez.",
+    "Bir ilacın yararı zararından fazla olacaksa hastaya uygulanır.",
+    "Her ilaç her kişide aynı tesiri de göstermez.",
+    "Bazı ilaçlar, hâlihazırda bazı hastalıklara sahip bireylerde ciddi yan etkilere sebep olabilir.",
+    "Dahası, bu tedavileri insanlara uygulayacak kişinin gerek vicdan gerekse hukuk önünde sorumluluğu bulunmalıdır.",
+    "Ancak şarlatanlar bu sorumluluklardan ve yeterli bilgiden mahrumdurlar.",
+    "İnsanlara ilaç olarak verdikleri karışımların farmakolojik özelliklerini, yan etkilerini, insan anatomisi, histolojisi ve fizyolojisini bilmezler.",
+    "Şarlatanlar bazı durumlarda \"alternatif tıp\" maskesinin ardına saklanırlar.",
+    "Türkiye'de \"geleneksel ve tamamlayıcı tıp\" olarak adlandırılan, Batı tıbbını destekleyici ve tamamlayıcı nitelikteki bazı yöntemler (örn. akupunktur, fitoterapi) şarlatanlık kapsamında değerlendirilmez.",
+    "Türkiye kanunlarına göre, lisansı veya diploması olmadan bir insan üzerinde tedaviler yapmak veya ona ilaçlar vermek suçtur.",
+    "Yine, bu kişiler bir diploma sahibi olsalar dahi Sağlık Bakanlığı ve üniversiteler tarafından onaylanmamış, gerekli bilimsel ön deneyleri yapılmamış ilaç, madde, karışım veya tedavileri insanlar üzerinde uygulayamazlar."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/%C5%9Earlatanl%C4%B1k?oldid=38709420",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:57:14Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Şarlatanlık](https://tr.wikipedia.org/wiki/%C5%9Earlatanl%C4%B1k?oldid=38709420) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Şarlatanlık",
+    "oldid": 38709420,
+    "revision_timestamp": "2026-11-26T23:36:12Z",
+    "permalink": "https://tr.wikipedia.org/wiki/%C5%9Earlatanl%C4%B1k?oldid=38709420",
+    "redirected_from": "Şarlatanlık",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Şarlatanlık",
+        "oldid": 38709420,
+        "permalink": "https://tr.wikipedia.org/wiki/%C5%9Earlatanl%C4%B1k?oldid=38709420"
+      }
+    ],
+    "record_id": "sarlatanlik"
+  }
+}

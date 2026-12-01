@@ -1,0 +1,37 @@
+{
+  "record_id": "d-alembert-paradoksu",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "aksiyoloji",
+      "title": "Aksiyoloji",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "arthur-schopenhauer",
+      "title": "Arthur Schopenhauer",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ciplak-maya",
+      "title": "Çıplak Maya",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "hooper-paradoksu",
+      "title": "Hooper paradoksu",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "matematiksel-ve-teorik-biyoloji",
+      "title": "Matematiksel ve teorik biyoloji",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

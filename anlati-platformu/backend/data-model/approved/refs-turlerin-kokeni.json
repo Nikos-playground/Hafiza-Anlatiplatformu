@@ -1,0 +1,50 @@
+{
+  "record_id": "turlerin-kokeni",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "darwin-1859",
+      "title": "Darwin'in Türlerin Kökeni",
+      "score": 0.99,
+      "reason": "Ortak kavram: kökeni"
+    },
+    {
+      "id": "bilim-evrim-1859",
+      "title": "Evrim Kuramı: Darwin ve doğal seçilim",
+      "score": 0.99,
+      "reason": "Ortak kavram: yaşam"
+    },
+    {
+      "id": "evrim",
+      "title": "Evrim",
+      "score": 0.99,
+      "reason": "Ortak kavram: ancak"
+    },
+    {
+      "id": "philosophi-naturalis-principia-mathematica",
+      "title": "Philosophiæ Naturalis Principia Mathematica",
+      "score": 0.99,
+      "reason": "Ortak kavram: ancak"
+    },
+    {
+      "id": "giovanni-canestrini",
+      "title": "Giovanni Canestrini",
+      "score": 0.99,
+      "reason": "Ortak kavram: kökeni"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "newton-1687",
+      "title": "Newton'un Principia'sı",
+      "score": 0.87,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "martin-luther",
+      "title": "Martin Luther",
+      "score": 0.81,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

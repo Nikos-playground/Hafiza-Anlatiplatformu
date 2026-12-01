@@ -1,0 +1,58 @@
+{
+  "id": "birlesme-ozelligi-kume-teorisi",
+  "type": "E5_Event",
+  "title": "Birleşme özelliği (küme teorisi)",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "mantik",
+  "core_sentence": "Küme kuramında, birleşme, bir kümenin tüm ögelerinin topluluğudur ve ∪ ile sembolize edilir.",
+  "detail_sentences": [
+    "Küme kuramında, birleşme, bir kümenin tüm ögelerinin topluluğudur ve ∪ ile sembolize edilir.",
+    "A ve B kümelerinin birleşimi, A veya B deki veya hem A hem de B deki noktaların topluluğudur.",
+    "İki kümenin birleşimi şöyle sembolize edilir; A \\cup B = \\{ x: x \\in A \\,\\,\\,\\textrm{ or }\\,\\,\\, x \\in B\\} .",
+    "Daha açık örnek; A ve B sonsuz iki küme olsun: A = {x, 1'den büyük çift tam sayı} B = {x, 1'den büyük tek tam sayı} A \\cup B = \\{2,3,4,5,6, \\dots\\} Eğer \"x\" tek bir ögeden oluşan değişken ve A veya B kümesinde ya da her ikisinde bulunan bir öge olursa, bu durumda x, birleşme ögesi olur.",
+    "Kümede veya içinde birden fazla eş (aynı nitelikli) öge bulunursa, öge sayısına sadece tek biri etki eder.",
+    "Çünkü bu iki kümeden hiçbirinin ögesi değildir.",
+    "İkili birleşme, bir birleşmeli işlemdir.",
+    "Şöyle sembolize edilir: A ∪ (B ∪ C) = (A ∪ B) ∪ C. İşlemler herhangi bir sıraya göre gerçekleştirilebilir.",
+    "Örneğin; yukarıdaki sembolik eşitlik aynı zamanda şöyle yazılabilir: A ∪ B ∪ C).",
+    "Bu yüzden kümeler herhangi bir sıraya göre yazılabilir.",
+    "Boş küme, birleşme işleminde bir birim ögedir.",
+    "Herhangi bir A kümesi için, A ∪ ∅ = A.",
+    "Birkaç küme eşzamanlı olarak birleşebilir.",
+    "Örneğin; A, B ve C kümelerinin birleşimi, A nın tüm ögeleri, B nin tüm ögeleri ve c nin tüm ögelerinden oluşur.",
+    "Örneğin x, ancak ve ancak, A, B ve C kümelerinden en az birinin ögesi ise bu durumda, \"x, A ∪ B ∪ C nin ögesidir\" denir.",
+    "Matematikte sonlu birleşim, sonlu sayıdaki kümenin birleşimidir.",
+    "Bu, birleşim kümesinin sonlu küme olacağı anlamına gelmez.",
+    "Dağılma özelliği Değişme özelliği Kesişme özelliği"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Birle%C5%9Fme_%C3%B6zelli%C4%9Fi_%28k%C3%BCme_teorisi%29?oldid=38112467",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:50:47Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Birleşme özelliği (küme teorisi)](https://tr.wikipedia.org/wiki/Birle%C5%9Fme_%C3%B6zelli%C4%9Fi_%28k%C3%BCme_teorisi%29?oldid=38112467) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Birleşme özelliği (küme teorisi)",
+    "oldid": 38112467,
+    "revision_timestamp": "2026-10-02T19:41:12Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Birle%C5%9Fme_%C3%B6zelli%C4%9Fi_%28k%C3%BCme_teorisi%29?oldid=38112467",
+    "redirected_from": "Birleşme özelliği (küme teorisi)",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Birleşme özelliği (küme teorisi)",
+        "oldid": 38112467,
+        "permalink": "https://tr.wikipedia.org/wiki/Birle%C5%9Fme_%C3%B6zelli%C4%9Fi_%28k%C3%BCme_teorisi%29?oldid=38112467"
+      }
+    ],
+    "record_id": "birlesme-ozelligi-kume-teorisi"
+  }
+}

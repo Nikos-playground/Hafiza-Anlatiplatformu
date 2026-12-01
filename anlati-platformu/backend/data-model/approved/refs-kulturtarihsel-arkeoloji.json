@@ -1,0 +1,50 @@
+{
+  "record_id": "kulturtarihsel-arkeoloji",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "bilim-tarihi",
+      "title": "Bilim tarihi",
+      "score": 0.99,
+      "reason": "Ortak kavram: içerisinde"
+    },
+    {
+      "id": "oyun-teorisi",
+      "title": "Oyun teorisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: biçimde"
+    },
+    {
+      "id": "yorumsal-arkeoloji",
+      "title": "Yorumsal arkeoloji",
+      "score": 0.96,
+      "reason": "Ortak kavram: arkeolojik"
+    },
+    {
+      "id": "diyarbakir-arkeoloji-muzesi",
+      "title": "Diyarbakır Arkeoloji Müzesi",
+      "score": 0.89,
+      "reason": "Ortak kavram: arkeolojik"
+    },
+    {
+      "id": "pamukkale-arkeoloji-muzesi",
+      "title": "Pamukkale Arkeoloji Müzesi",
+      "score": 0.85,
+      "reason": "Ortak kavram: arkeolojik"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "sosyoloji-bibliyografyasi",
+      "title": "Sosyoloji bibliyografyası",
+      "score": 0.81,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "tefsir",
+      "title": "Tefsir",
+      "score": 0.78,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

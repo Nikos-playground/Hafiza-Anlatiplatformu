@@ -1,0 +1,54 @@
+{
+  "id": "fark-makinesi",
+  "type": "E5_Event",
+  "title": "Fark makinesi",
+  "time_span": {
+    "begin": "1642",
+    "end": "1991"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "bilim",
+  "core_sentence": "Fark makinesi, polinom işlevlerin (fonksiyonların) hesaplanması için tasarlanmış bir mekanik hesap makinesidir.",
+  "detail_sentences": [
+    "Fark makinesi, polinom işlevlerin (fonksiyonların) hesaplanması için tasarlanmış bir mekanik hesap makinesidir.",
+    "Toplama çıkarma yapabilen bir makine yapmak yüzyıllar boyunca bilim adamlarının ilgisini çekmiştir.",
+    "1642 yılında bir vergi memurunun oğlu olan Blaise Pascal, babasına yardım amacıyla böyle bir makine tasarlamıştır.",
+    "1694 yılında, Gottfired Wilhelm von Leibniz, Pascal'ın tasarladığı bu makineyi geliştirerek, aynı zamanda çarpma ve bölme işlemlerini de yapabilen bir makineyi tamamladığını duyurmuştur.",
+    "Müller de benzeri bir makineyi tasarladığını duyurmuş ancak yapımını gerçekleştirememiştir.",
+    "Uzun bir aradan sonra 1822'de İngiliz matematikçi Charles Babbage (1791 – 1871), oldukça gelişmiş bir makinenin tasarımına başladığını duyurmuştur.",
+    "Fark makinesi, bir değerler serisini otomatik olarak hesaplayabilmeyi öngörüyordu.",
+    "Sonlu farklar yönteminden yararlanarak çarpma ve bölme işlemlerinden yararlanmaksızın hesaplama yapmak mümkündü.",
+    "Fark makinesi, projenin ilk haliyle, 2,5 m yüksekliğinde, 15 ton ağırlığında olacak ve 25.000 parçadan oluşacaktı.",
+    "Babbage, projesine mali kaynak bulabilmesine rağmen onu tamamlayamamıştır.",
+    "Daha sonra Fark makinesinin geliştirilmiş bir modelini tasarlamasına rağmen bunun yapımına hiç başlayamamıştır.",
+    "19. yüzyılın olanak tanıdığı ölçüsel toleranslarla 1989-1991 yılları arasında tamamlanan bu makine, Londra Bilim Müzesi'nde çalıştırıldığı zaman ortalama bir elektronik hesap makinesinden çok daha öteye giderek 31 basamağa kadar doğru hesap yapabildiği görülmüştür.",
+    "Babbage geliştirdiği ikinci Fark makinesi ile birlikte çalışabilecek, değişken sütun ve satır özelliklerine sahip, çıktı formatı programlanabilmesi gibi şaşırtıcı özelliklere sahip bir yazıcı tasarlamıştır.",
+    "Fark makinesinin tamamlanmasından dokuz yıl sonra, Bilim Müzesi, 19. yüzyıl cihazları için oldukça karmaşık sayılabilecek bu yazıcıyı da tamamlamıştır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Fark_makinesi?oldid=30397664",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:14:41Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Fark makinesi](https://tr.wikipedia.org/wiki/Fark_makinesi?oldid=30397664) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Fark makinesi",
+    "oldid": 30397664,
+    "revision_timestamp": "2023-10-18T20:50:16Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Fark_makinesi?oldid=30397664",
+    "redirected_from": "Fark makinesi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Fark makinesi",
+        "oldid": 30397664,
+        "permalink": "https://tr.wikipedia.org/wiki/Fark_makinesi?oldid=30397664"
+      }
+    ],
+    "record_id": "fark-makinesi"
+  }
+}

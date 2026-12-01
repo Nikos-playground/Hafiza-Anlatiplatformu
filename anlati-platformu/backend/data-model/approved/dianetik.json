@@ -1,0 +1,58 @@
+{
+  "id": "dianetik",
+  "type": "E5_Event",
+  "title": "Dianetik",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "bilim",
+  "core_sentence": "Dianetik'in anlamı \"zihin aracılığıyla\" veya \"Ruh aracılığıyla\" demektir.",
+  "detail_sentences": [
+    "Dianetik'in anlamı \"zihin aracılığıyla\" veya \"Ruh aracılığıyla\" demektir.",
+    "Yunanca 'Dia' aracılığıyla ve 'nous' zihin ya da Ruh'tan gelmektedir.",
+    "Dianetik, insan davranışı ve psikosomatik hastalıklarla ilgili sorunları açıklığa kavuşturan birbirleriyle bağlantılı aksiyomlar sistemidir.",
+    "İstenmeyen duyguları ve hoş olmayan duygulanımları ortadan kaldırarak akıl sağlığını arttıran, tamamen geçerli ve işletilebilir bir tekniği kapsar.",
+    "Ron Hubbard tarafından oluşturulan ve 50 yıllık bir süre zarfında disiplinli çalışmanın ürünü olarak ortaya koyulmuştur.",
+    "Dianetik, belirli aksiyomlar üzerine kurulu, organize bir düşünce bilimidir.",
+    "Birimsel organizmanın ya da toplumun, davranış nedenlerini açıklayabilen ve onları önceden tahmin edebilen doğal yasaları ortaya çıkarttığı görülmektedir.",
+    "Dianetik, tüm inorganik zihinsel ve organik veya inorganik psikomatik hastalıkları tedavi edebileceğimiz bir terapi tekniği sunar.",
+    "Clear (Temiz) olan hasta, mevcut norma göre, çok daha üstün olan bir zihinsel dengeye kavuşur.",
+    "Dianetikte, narkosentez ve hipnoza benzemeyen ve Dianetik'te reverie olarak adlandırılan, zamanın yeniden düzenlenmesi metodu bulunmaktadır.",
+    "Bu metot sayesinde hasta, kendisinden saklanan olaylara ulaşabilir, zihinsel ve ruhsal acıyı yaşamından silebilir.",
+    "Dianetik, zihnin potansiyel kapasitesini (yeteneklerini) derinlemesine görmemizi sağlar; insanın temel doğasını, amaçlarını ve niyetlerini; bunların aslında yapıcı olduğunu ve kötü olmadığını gösterir.",
+    "Dianetik ile bir insanın, doğum öncesi deneyimlerinin doğasını ve bu deneyimin, doğum sonrası birey üzerindeki tüm etkisini keşfederiz.",
+    "Dianetik, doğumdaki gerçek abere edici faktörleri keşfetmiştir: Abere edici hatıraların, sadece \"bilinçsizlik\" alanlarında bulunduğunu ve yalnızca \"bilinçsiz\" hatıraların aberasyona yol açabileceğini gösterir.",
+    "Özetlemek gerekirse; Dianetik, insan ve davranışı alanında yeni bir bakış açısı ortaya koyar ve bunu deneylerle destekler.",
+    "Devletlerin, sosyal kurumların, endüstrilerin ve kısaca insanın bulunduğu her ortamın karşılaştığı problemlerin çözümü için yeni bir yaklaşım metodu ortaya koyar.",
+    "Sonuç olarak, insanın daha yüksek düzeyde bir organizma olma yolunda, kendini yıkıma götürmeden, evrim sürecine devam edebileceğine dair bir umut ışığı olmuştur.",
+    "Dianetik, insan zihniyle ve gelişimiyle ilgilidir; o sizinle ilgilidir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Dianetik?oldid=35269924",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:04:26Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Dianetik](https://tr.wikipedia.org/wiki/Dianetik?oldid=35269924) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Dianetik",
+    "oldid": 35269924,
+    "revision_timestamp": "2025-04-26T21:20:12Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Dianetik?oldid=35269924",
+    "redirected_from": "Dianetik",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Dianetik",
+        "oldid": 35269924,
+        "permalink": "https://tr.wikipedia.org/wiki/Dianetik?oldid=35269924"
+      }
+    ],
+    "record_id": "dianetik"
+  }
+}

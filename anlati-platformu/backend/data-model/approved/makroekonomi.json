@@ -1,0 +1,52 @@
+{
+  "id": "makroekonomi",
+  "type": "E5_Event",
+  "title": "Makroekonomi",
+  "time_span": {
+    "begin": "1930",
+    "end": "1930"
+  },
+  "actors": [],
+  "place": "Dünya",
+  "discipline": "sosyoloji",
+  "core_sentence": "Makroekonomi, ekonomi biliminin; toplam tüketim, toplam üretim, toplam tasarruf, toplam yatırım, toplam gelir (millî gelir) ve istihdam gibi toplam büyüklüklerini inceleyen ve bunlar ile ilgili çözümleme ve çıkarımlar yapan alt dalı. Mikroekonomiden farklı olarak, ekonomiyi bir bütün olarak ele alarak, makro denge çözümlemeleri üzerinde çalışır. İşsizlik, enflasyon, toplam üretim ve…",
+  "detail_sentences": [
+    "Makroekonomi, ekonomi biliminin; toplam tüketim, toplam üretim, toplam tasarruf, toplam yatırım, toplam gelir (millî gelir) ve istihdam gibi toplam büyüklüklerini inceleyen ve bunlar ile ilgili çözümleme ve çıkarımlar yapan alt dalı. Mikroekonomiden farklı olarak, ekonomiyi bir bütün olarak ele alarak, makro denge çözümlemeleri üzerinde çalışır. İşsizlik, enflasyon, toplam üretim ve tüketim, gelir dağılımı makroekonominin ana konuları olarak sayılabilir.",
+    "Keynes 1930 yılına kadar temel ekonomik karar birimleri (tüketici, firma ve endüstri) seviyesinden bakılan ekonomi bilimine yeni bir boyut kazandırmış, toplam talep kavramını gündeme getirerek işsizlik ve toplam üretim konularını bununla açıklamaya çalışmıştır.",
+    "Makro ekonomik çalışmalar, İngiliz iktisatçısı John Maynard Keynes'in 1936 yılında yayınladığı İstihdam, Faiz ve Paranın Genel Teorisi (The General Theory of Employment, Interest and Money) adlı eseri ile kısa zamanda yaygınlaşmıştır.",
+    "Makro Ekonomi kavramı ilk defa 1933 senesinde Ragnar Frisch tarafından kullanılmıştır.",
+    "Frisch 1933 yılında yayınlanan çalışmasında ekonominin devrevi hareketlerini incelemiş ve makro ekonomi kavramını ilk kez kullanmıştır.",
+    "Klasik ve neoklasik iktisatçılar, piyasada otomatik olarak işleyen serbest rekabet ve fiyat mekanizmasının her şeyi görünmeyen bir el gibi kusursuz olarak düzenlediğine ve böylece ekonominin sürekli olarak, üretim faktörlerinin tümünün istihdam edildiği ve hiçbirinin atıl kalmadığı tam istihdam durumunda dengede bulunacağına kabul ederler.",
+    "Bu denge durumunun kimi zaman küçük sarsıntılar geçirebileceğine ve dengenin, bu mekanizmaların işlemesiyle kendiliğinden kısa sürede yeniden kurulacağına kabul ettikleri için, ekonominin tümünü ilgilendiren konulara yani makro ekonomik analizler üzerinde durmamışlar ve daha çok ekonomiyi oluşturan karar birimleri ile ilgili mikro ekonomik analizlere yer vermişlerdir.",
+    "Bununla beraber, ilk iktisatçılardan sayılan fizyokratlar ve daha sonraları bir kısım klasik iktisatçılar az da olsa makro analizler yapmışlardır.",
+    "Klasik iktisatçıların iddia ettikleri gibi ekonominın her zaman kendiliğinden tam istihdamda dengeye gelmemesi ve yine klasiklerce önemsiz ve geçici olarak kabul edilen krizlerin hiç de sanıldığı gibi kolayca atlatılamaması, konunun önemini ortaya çıkarmıştır.",
+    "Frisch'in bu ve bunu izleyen makaleleri ekonometrik model oluşturmak bakımından öncülük yapmıştır.",
+    "Bunlardan birincisi Keynesçi Ekonomi, diğeri ise Yeni Klasik Ekonomidir. Keynesçi Ekonomi, ekonomideki hareketliliğin talepler doğrultusunda gerçekleştiğini savunurken, Yeni Klasik Ekonomiye göre ekonomiyi değerlendirebilmek için piyasadaki arz miktarını bilmek gerekmektedir.",
+    "Makroekonomide iki farklı temel teori vardır.",
+    "İTÜ Ninova Açık Ders Malzemeleri , Makroiktisat"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Makroekonomi?oldid=35619759",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Makroekonomi](https://tr.wikipedia.org/wiki/Makroekonomi?oldid=35619759) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Makroekonomi",
+    "oldid": 35619759,
+    "revision_timestamp": "2025-07-08T16:30:05Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Makroekonomi?oldid=35619759",
+    "redirected_from": "Makroekonomi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Makroekonomi",
+        "oldid": 35619759,
+        "permalink": "https://tr.wikipedia.org/wiki/Makroekonomi?oldid=35619759"
+      }
+    ]
+  }
+}

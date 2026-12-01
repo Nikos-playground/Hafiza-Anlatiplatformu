@@ -1,0 +1,62 @@
+{
+  "id": "yeni-ontoloji",
+  "type": "E5_Event",
+  "title": "Yeni ontoloji",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "felsefe",
+  "core_sentence": "Yeni ontoloji, kurucusu ve temsilcisi Nicolai Hartman' ın olan felsefe akımı.",
+  "detail_sentences": [
+    "Yeni ontoloji, kurucusu ve temsilcisi Nicolai Hartman' ın olan felsefe akımı.",
+    "20. yüzyıl felsefesinin bütünü bakımından çok yaygın ve güçlü bir etkiye sahip olarak görünmese de, kendisini kabul ettirmiş ve özellikle yüzyıl başlarında, özellikle de Alman felsefesinde etkili olmuştur.",
+    "Yeni ontolojide Husserlci fenomenoloji anlayışının etkisi görülür.",
+    "Fenomenoloji yeni ontolojinin bir anlamda çıkış noktası olmuştur.",
+    "Hartmann bu etkiyle gerçekçi ve eleştirel bir ontoloji anlayışı geliştirmeye yönelir.",
+    "Genel hatlarıyla ifade edilecek olursa, varlık'ı bilginin öncesine koyan ve bilgi teorisinin öncel bir ontolojiye dayanması gerektiğini öne süren bir anlayıştır.",
+    "Yeni ontoloji, bütünlüğü bakımından varlığı temel alan ve var olanların en temel niteliklerini açıklamayı üstlenen bir felsefe yönelimi olarak ortaya konulmuştur.",
+    "Varlık felsefeleri antik çağ felsefelerinden itibaren ortaya çıkmış olmakla birlikte (Parmenides, Herakleitos, Aristoteles), belirli bir disiplinle ve sistematikle bunun ontoloji olarak ele alınması daha sonraları şekillenmiştir.",
+    "Ontoloji bu anlamda birçok noktada metafiziğin yerine geçme ya da o alana ait konuları üstlenme eğilimi gösterir.",
+    "Yeni ontoloji ise bu gelişmenin son halkalarından biridir.",
+    "Varlığı varlık olarak inceleme ve ortaya koyma fikri bu disiplin içinden yeniden yürütülmeye çalışılmıştır.",
+    "Bu çaba epistemolojinin ontolojiye indirgenerek yürütülmesi şeklindedir.",
+    "Yeni ontoloji düşüncesinin ana ilkelerinin başında, varlığın çokluk içinde birlik olduğu önermesi gelir.",
+    "Varlığın katmanları ve varoluş biçimleri şeklinde kavramlaştırmalar da bu düşünceyi izler.",
+    "Bunlar varlık'a ait şeylerdir ve bir anlamda onun yüzünü, görünümünü oluştururlar.",
+    "Bu nedenle fenomenolojiden esinle yeni ontoloji, \"betimleyici-fenomenolojik yöntem\"i benimser ve bunu \"aporetik yöntem\" denilen yöntemle birlikte felsefi yöntemi olarak kullanır.",
+    "Birinci yöntem olgu ve gercekliklerin fenomenolojik bir ortaya çıkarılışını yapmayı hedefler; ikinci yöntemse, bu olgu ve gerçekliklerin görünür olmayan çelişkilerini irdelemeye yönelir.",
+    "Böylece yeni ontoloji, varlığın temel yasalarını, varlık çeşitleri arasındaki bağlantıları, dahası bu bağlantıların oluşumunu ve varlık'ın farklı katmanlardan oluşan bir bütünlük olduğunu kanıtlamaya ve açıklamaya çalışır.",
+    "Bu bütünlüklü varlık fikrinin iki temel kategorisi vardır; \"ideal varlık\" kategorisi ve \"real varlık\" kategorisi.",
+    "İlk kategori değişime kapalıdır, ikincisi ise değişir.",
+    "Bu iki kategori arasında buna rağmen ortak bir bağ mevcuttur.",
+    "Hartmann ve Yeni ontoloji hakkında ayrıntılı bir yazı"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Yeni_ontoloji?oldid=32933149",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:28:08Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Yeni ontoloji](https://tr.wikipedia.org/wiki/Yeni_ontoloji?oldid=32933149) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Yeni ontoloji",
+    "oldid": 32933149,
+    "revision_timestamp": "2024-05-28T11:59:34Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Yeni_ontoloji?oldid=32933149",
+    "redirected_from": "Yeni ontoloji",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Yeni ontoloji",
+        "oldid": 32933149,
+        "permalink": "https://tr.wikipedia.org/wiki/Yeni_ontoloji?oldid=32933149"
+      }
+    ],
+    "record_id": "yeni-ontoloji"
+  }
+}

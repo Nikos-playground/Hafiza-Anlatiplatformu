@@ -1,0 +1,31 @@
+{
+  "record_id": "sosyobiyoloji",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "danezalar",
+      "title": "Danezalar",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "denesulineler",
+      "title": "Denesulineler",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "newport-kulesi",
+      "title": "Newport Kulesi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "sayisi-deneleri",
+      "title": "Sayisi Deneleri",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

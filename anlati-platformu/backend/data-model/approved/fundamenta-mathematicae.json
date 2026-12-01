@@ -1,0 +1,50 @@
+{
+  "id": "fundamenta-mathematicae",
+  "type": "E5_Event",
+  "title": "Fundamenta Mathematicae",
+  "time_span": {
+    "begin": "2000",
+    "end": "2000"
+  },
+  "actors": [],
+  "place": "Dünya",
+  "discipline": "mantik",
+  "core_sentence": "Fundamenta Mathematicae (1920-2016) at European Digital Mathematics Library",
+  "detail_sentences": [
+    "Fundamenta Mathematicae (1920-2016) at European Digital Mathematics Library",
+    "Janiszewski, derginin amacına ulaşabilmesi için Polonyalı matematikçileri yalnızca Lehçe yazılmış makaleler sunmaya zorlamaması ve yalnızca matematiğin özel bir konusuna ayrılması gerektiğini öne sürdü; Fundamenta Mathematicae böylece matematik alanındaki ilk uzmanlaşmış dergi oldu.",
+    "Fundamenta Mathematicae hakemli bir dergidir.",
+    "Janiszewski 1918'de yazdığı bir makaleyle derginin kuruluşuna ilk ivmeyi kazandırmış olsa da, 3 Ocak 1920'de öldüğü için Varşova'da ilk sayının yayımlandığını görecek kadar uzun yaşayamadı. Wacław Sierpiński ve Stefan Mazurkiewicz baş editörler olarak görevi devraldı.",
+    "Journal Citation Reports a göre, derginin 2016 etki faktörü 0.609'dur.",
+    "Polonya Dijital Matematik Kütüphanesi 'ndeki çevrimiçi arşiv: 1920-2000",
+    "Özellikle matematiğin temelleri üzerine odaklanan bilimsel dergi, küme teorisi, matematiksel mantık, topoloji, cebir ve dinamik sistemler ile etkileşimleri üzerine yoğunlaşmaktadır.",
+    "Matematik alanındaki ilk özel dergi, başlangıçta sadece topoloji, küme teorisi ve matematiğin temelleri konularını kapsıyordu. Polonya Bilimler Akademisi Matematik Enstitüsü tarafından yayımlanmaktadır.",
+    "Dergi, Zygmunt Janiszewski tarafından Polonya'daki matematiksel araştırmaları teşvik etmek amacıyla tasarlanmıştır.",
+    "Yayın hayatına başladıktan kısa bir süre sonra kurucu editörlere Kazimierz Kuratowski ve daha sonra Karol Borsuk katıldı.",
+    "Dergi, Science Citation Index Expanded, Scopus ve Zentralblatt MATH'da özetlenmekte ve indekslenmektedir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Fundamenta_Mathematicae?oldid=36561976",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Fundamenta Mathematicae](https://tr.wikipedia.org/wiki/Fundamenta_Mathematicae?oldid=36561976) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Fundamenta Mathematicae",
+    "oldid": 36561976,
+    "revision_timestamp": "2025-12-24T05:45:54Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Fundamenta_Mathematicae?oldid=36561976",
+    "redirected_from": "Fundamenta Mathematicae",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Fundamenta Mathematicae",
+        "oldid": 36561976,
+        "permalink": "https://tr.wikipedia.org/wiki/Fundamenta_Mathematicae?oldid=36561976"
+      }
+    ]
+  }
+}

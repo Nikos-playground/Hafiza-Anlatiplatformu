@@ -1,0 +1,52 @@
+{
+  "id": "yapisal-endogami",
+  "type": "E5_Event",
+  "title": "Yapısal Endogami",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "antropoloji",
+  "core_sentence": "Yapısal endogami ya da grup içi evlilik soy ve evlilik bağlantılarını kullanarak bir toplulukta endogaminin sınırlarını tespit etmeyi sağlayan bir ağ konseptidir.",
+  "detail_sentences": [
+    "Yapısal endogami ya da grup içi evlilik soy ve evlilik bağlantılarını kullanarak bir toplulukta endogaminin sınırlarını tespit etmeyi sağlayan bir ağ konseptidir.",
+    "Konsept, yapısal birleşme ile ilgilidir.",
+    "Örnekler ücretsiz olarak Pajek Programı aracıyla yapılmıştır.",
+    "Yapısal endogaminin bir diğer adı, Fransız sosyal antropolojisinden gelen (marital) relinking evlilikle yeniden bağlanmadır ve toplulukların halihazırda birbiriyle bağlı olan olan kişilerin evlilikleriyle nasıl şekillendiğini inceler: birbirine bağlı, yani akrabalık ve evlilik zincirleriyle, aile içi evliliklerde olduğu gibi bir veya daha fazla ortak ataya sahip insanlar arasındaki evliliklerdir (kuzenler, kan akrabaları gibi).",
+    "Örneğin, Türk göçebe figüründe temsil edilen evliliklerin çoğu kuzenlerledir.",
+    "Ancak, Meksika'daki Apetatitlán de Antonio Carvajal bölgesindeki Belén Atzitzi-Mititlán Köyü örneğinde olduğu gibi, yeniden bağlanma kan evlilikleri olmadan da gerçekleşebilir.",
+    "Structural endogamy and the Graphe de Parenté.",
+    "Mathématiques, Informatique, et Sciences Humaines 137:107-125.",
+    "Class, property and structural endogamy: Visualizing networked histories .",
+    "White. : Process Models of a Turkish Nomad Clan.",
+    "Status Groups and Structural Endogamy.",
+    "White, Michael Schnegg, and Hugo G."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Yap%C4%B1sal_Endogami?oldid=35857919",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:15:05Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Yapısal Endogami](https://tr.wikipedia.org/wiki/Yap%C4%B1sal_Endogami?oldid=35857919) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Yapısal Endogami",
+    "oldid": 35857919,
+    "revision_timestamp": "2025-08-18T14:41:03Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Yap%C4%B1sal_Endogami?oldid=35857919",
+    "redirected_from": "Yapısal Endogami",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Yapısal Endogami",
+        "oldid": 35857919,
+        "permalink": "https://tr.wikipedia.org/wiki/Yap%C4%B1sal_Endogami?oldid=35857919"
+      }
+    ],
+    "record_id": "yapisal-endogami"
+  }
+}

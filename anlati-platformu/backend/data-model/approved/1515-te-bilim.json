@@ -1,0 +1,52 @@
+{
+  "id": "1515-te-bilim",
+  "type": "E5_Event",
+  "title": "1515'te bilim",
+  "time_span": {
+    "begin": "1515",
+    "end": "1986"
+  },
+  "actors": [],
+  "place": "Roma",
+  "discipline": "bilim",
+  "core_sentence": "Bilim ve teknolojide 1515 yılı, bazıları burada listelenen birçok olayı içermektedir.",
+  "detail_sentences": [
+    "Bilim ve teknolojide 1515 yılı, bazıları burada listelenen birçok olayı içermektedir.",
+    "Dünya'nın sözde \"ikinci ayı\" Cruithne'nin (1986'da keşfedildi) Dünya'ya en yakın şekilde yaklaştığı bir yıl.",
+    "İkisi 1:1 yörünge rezonansında idi.",
+    "Bu daha sonra 1903'te olur; bir sonraki ise Temmuz 2292'de olacaktır.",
+    "15 Mayıs - Roma döneminden bu yana Avrupa'da görülen ilk Hint gergedanı Lizbon'a geldi.",
+    "18 Şubat - Valerius Cordus, Alman doktor ve botanikçi (ö.",
+    "1544) Cristóbal Acosta, Portekizli hekim ve doğa tarihçisi (ö.",
+    "1594) Giorgio Biandrata, İtalyan saray doktoru (ö.",
+    "1588) Petrus Ramus, Fransız mantıkçı (k.",
+    "1572) Johann Weyer, Hollandalı doktor ve okültist (ö.",
+    "1588) yaklaşık tarih – Leonard Digges, İngiliz matematikçi ve yerölçümcü (ö.",
+    "Alonso de Ojeda, İspanyol denizci (d."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/1515%27te_bilim?oldid=29308741",
+  "license": "CC-BY-SA-3.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:16:16Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - 1515'te bilim](https://tr.wikipedia.org/wiki/1515%27te_bilim?oldid=29308741) sayfasından alınmış olup, CC-BY-SA-3.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "1515'te bilim",
+    "oldid": 29308741,
+    "revision_timestamp": "2023-02-24T16:12:08Z",
+    "permalink": "https://tr.wikipedia.org/wiki/1515%27te_bilim?oldid=29308741",
+    "redirected_from": "1515'te bilim",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "1515'te bilim",
+        "oldid": 29308741,
+        "permalink": "https://tr.wikipedia.org/wiki/1515%27te_bilim?oldid=29308741"
+      }
+    ],
+    "record_id": "1515-te-bilim"
+  }
+}

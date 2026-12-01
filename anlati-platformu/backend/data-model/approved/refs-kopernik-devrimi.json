@@ -1,0 +1,50 @@
+{
+  "record_id": "kopernik-devrimi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "copernicus-1543",
+      "title": "Kopernik: heliosentrik model",
+      "score": 0.99,
+      "reason": "Ortak kavram: yapılan"
+    },
+    {
+      "id": "kant-1781",
+      "title": "Kant'ın Eleştiri'si",
+      "score": 0.99,
+      "reason": "Ortak kavram: saf"
+    },
+    {
+      "id": "saf-aklin-elestirisi",
+      "title": "Saf Aklın Eleştirisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: saf"
+    },
+    {
+      "id": "ahlak-metafiziginin-temellendirilmesi",
+      "title": "Ahlak Metafiziğinin Temellendirilmesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: felsefesinin"
+    },
+    {
+      "id": "kopernik-gunmerkezliligi",
+      "title": "Kopernik günmerkezliliği",
+      "score": 0.99,
+      "reason": "Ortak kavram: adlı"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "renesans-1400",
+      "title": "Rönesans: insan merkezli dönüşüm",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "oklid-mo300",
+      "title": "Öklid: Geometrinin temelleri",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

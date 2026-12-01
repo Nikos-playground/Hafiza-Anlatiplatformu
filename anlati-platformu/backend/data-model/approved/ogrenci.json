@@ -1,0 +1,45 @@
+{
+  "id": "ogrenci",
+  "type": "E5_Event",
+  "title": "Öğrenci",
+  "time_span": {
+    "begin": "2000",
+    "end": "2000"
+  },
+  "actors": [],
+  "place": "Dünya",
+  "discipline": "antropoloji",
+  "core_sentence": "Öğrenci, bir okul veya kurstaki derslere katılarak eğitim-öğretim alan kişi. Anaokulu, ilkokul, ortaokul, yüksekokul, lise, üniversite'lerde ilköğretim, orta öğretim, yüksek öğretim, doktora derecesi alabilirler.",
+  "detail_sentences": [
+    "Öğrenci, bir okul veya kurstaki derslere katılarak eğitim-öğretim alan kişi. Anaokulu, ilkokul, ortaokul, yüksekokul, lise, üniversite'lerde ilköğretim, orta öğretim, yüksek öğretim, doktora derecesi alabilirler.",
+    "Öğrenci yaşı birçok ülkelerde 4-5 yaşından 30-35 yaşlarına kadar belirlenir, ama daha yaşlı insanların eğitim alması yasak değildir.",
+    "Dolayısıyla insanların büyük bir kısmı yasal olarak hayatlarının bir kısmını örgün eğitim sisteminde öğrenci olarak geçirirler.",
+    "Dünya ülkelerinin pek çoğunda temel eğitim zorunludur.",
+    "17 Kasım günü Dünya Öğrenci Günü olarak kutlanır.",
+    "Öğrenci Seçme ve Yerleştirme Sistemi"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/%C3%96%C4%9Frenci?oldid=38496904",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Öğrenci](https://tr.wikipedia.org/wiki/%C3%96%C4%9Frenci?oldid=38496904) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Öğrenci",
+    "oldid": 38496904,
+    "revision_timestamp": "2026-11-06T18:54:00Z",
+    "permalink": "https://tr.wikipedia.org/wiki/%C3%96%C4%9Frenci?oldid=38496904",
+    "redirected_from": "Öğrenciler",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Öğrenci",
+        "oldid": 38496904,
+        "permalink": "https://tr.wikipedia.org/wiki/%C3%96%C4%9Frenci?oldid=38496904"
+      }
+    ]
+  }
+}

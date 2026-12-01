@@ -1,0 +1,73 @@
+{
+  "id": "association-for-computing-machinery",
+  "type": "E5_Event",
+  "title": "Association for Computing Machinery",
+  "time_span": {
+    "begin": "1947",
+    "end": "1960"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "bilim",
+  "core_sentence": "Bilgisayar Derneği (İng: Association for Computing Machinery; kısaca ACM), bilgisayar bilimleri alanındaki en eski mesleki kuruluştur.",
+  "detail_sentences": [
+    "Bilgisayar Derneği (İng: Association for Computing Machinery; kısaca ACM), bilgisayar bilimleri alanındaki en eski mesleki kuruluştur.",
+    "1947'de kurulmuş, günümüzde 80.000 üyeye ulaşmıştır.",
+    "Mesleki ve akademik yayınları ile toplantı faaliyetlerinin yanı sıra, bilişim dalının en önemli ödülü kabul edilen Turing Ödülü'nü vermesiyle de bilinir.",
+    "Dünya genelini kapsayan üyelik sistemi ile bilişim teknolojisinin çeşitli alanları ile uğraşan profesyonellere ve öğrencilere kaynak sağlamaktadır.",
+    "ACM(Association for computing machinery) 1960'lı yıllardan bu yana, bilgisayar bilimleri alanında bazı öncü mesleki ve bilimsel dernekler ile birlikte, bilgisayar teknolojisinin hızla değişen kapsamına yönelik müfredat önerileri sunan kuruluştur.",
+    "Bilgisayar bilimi alanı gelişmeye devam ettikçe ve bilgi işlemle ilgili yeni disiplinler ortaya çıktıkça, mevcut müfredat raporlarını güncellemek ve yeni bilgisayar disiplinleri için ilave raporları hazırlamak bu kuruluşun görevleri arasındadır.",
+    "Kuruluş aşağıda belirtilen bilgisayar alt disiplinleri için lisans müfredatı yönergeleri sunmaktadır: Bilgisayar mühendisliği Bilgisayar bilimi Bilgi sistemleri Bilgi teknolojileri Yazılım mühendisliği.",
+    "Özel İlgi Gruplarının ve profesyonellerin oluşturduğu 170, öğrencilerin oluşturduğu 500 bölüm bulunmaktadır.",
+    "Bilişim teknolojisinin 34 farklı alanı ile ilgilenen Özel İlgi Grupları vardır.",
+    "Özel İlgi Grupları, belirli alanlardaki yeni buluşların tanıtıldığı yerler olarak ünlenen düzenli konferanslara sponsor olmaktadır.",
+    "Özel İlgi Grupları birçok akademik dergi, magazin ve e-haber bültenleri yayınlamaktadır.",
+    "ACM International Collegiate Programming Contest gibi bilişimle ilgili faaliyetlere ve Garry Kasparov ile IBM Deep Blue arasındaki satranç maçı gibi etkinliklere de ACM sponsor olmaktadır.",
+    "Tam Liste için: ACM Özel İlgi Grupları SIGACCESS Accessibility and Computing (Erişilebilirlik ve Bilişim) SIGACT Algorithms and Computation Theory (Algoritmalar ve Bilişim Kuramı) SIGAda Ada Programming Language (Ada Programlama Dili) SIGAPL APL Programming Language (APL Programlama Dili) SIGAPP Applied Computing (Uygulamalı Bilişim) Hizmetleri.",
+    "ACM Press (ACM Basın) çeşitli dergi ve bültenler yayımlamaktadır.",
+    "Bilgisayar tarihindeki pek çok ünlü tartışma bu yayınların sayfalarında yer almıştır.",
+    "ACM Computing Surveys (CSUR) (ACM Bilişim Araştırmaları) ACM Journal of Computer Documentation (JCD) (ACM Bilgisayar Dokümantasyonu Bülteni) ACM Journal on Emerging Technologies in Computing Systems (JETC) (Bilişim Sistemlerinde Yeni Teknolojiler Bülteni) Journal of Experimental Algorithmics (JEA) (Deneysel Algoritmalar Bülteni) Journal of the ACM (JACM) (ACM Bülteni) Journal on Educational Resources in Computing (JERIC) (Bilişimde Eğitim Kaynakları Bülteni) Dergiler.",
+    "Communications of the ACM Computers in Entertainment (CIE) Crossroads Queue StandardView Ubiquity eLearn intelligence interactions netWorker Dijital kütüphane.",
+    "ACM tüm yayınlarının bulunduğu ve bilgisayar konusunda yeryüzündeki en büyük bilgi kaynağı olan dijital bir kütüphaneye sahiptir.",
+    "Kütüphanede güncel ACM yayınlarına ek olarak dergilerin ve konferans tutanaklarının çevrimiçi arşivleri bulunmaktadır.",
+    "Çevrimiçi hizmetlerinin arasında Ubiquity ve Tech News Digest gibi güncel bilişim teknolojileri bilgilerini içeren forumlar da bulunmaktadır.",
+    "ACM'nin en büyük rakibi IEEE Computer Society (Elektrik ve Elektronik Mühendisleri Enstitüsü Bilgisayar Derneği)'dir.",
+    "İki kurum arasında pek fark olmasa da IEEE daha çok donanım ve standartlara ağırlık verirken, ACM'nin teorik yönden bilgisayar bilimine ve son kullanıcı uygulamalarına odaklandığı söylenebilir.",
+    "İki kurum arasındaki diğer bir keskin olmayan farksa ACM'nin bilişimciler için; IEEE'ninse (her ne kadar en büyük alt grubunun Bilgisayar Derneği olsa da) elektrik-elektronik mühendisleri için kurulmuş olmasıdır.",
+    "Aslında iki organizasyon büyük ölçüde örtüşmektedir.",
+    "Bilgisayar Bilimi Müfredatının Geliştirilmesi gibi projelerde birlikte çalışırlar.",
+    "ACM Başkanı Kaliforniya Üniversitesi, Berkeley'den David A.",
+    "ACM; Başkan, Başkan Yardımcısı, Sayman, Eski Başkan, Özel İlgi Grupları Yönetim Kurulu Başkanı, Yayınlar Yönetim Kurulu Başkanı, Özel İlgi Grupları Yönetim Kurulundan 3 Temsilci ve 7 üyeden oluşan bir komite tarafından yönetilmektedir.",
+    "ACM'de hizmetlerin ve ürünlerin kalitesini sürdürmede merkezi personele yardım eden çeşitli komitelerden ve alt gruplardan oluşan dört yönetim kurulu vardır.",
+    "Yayınlar SIG Yönetim Kurulu Eğitim Üyelik Hizmetleri Kurulu ACM Bilgi İşlemde Kadının Yeri Komitesi.",
+    "Bu komite bilgi işlem dünyasıdaki kadınların desteklenmesi, bilgilendirilmesi, teşvik edilmesi ve bu kadınlarla çalışmak için kurulmuştur.",
+    "Dr. Anita Borg Bilgi işlemle ilgilenen lise seviyesindeki kız öğrencilerden, bu konuda çalışan kadınlara kadar çeşitli kaynaklar sağlayan ACM-W komitesinin önde gelen bir destekcisidir.",
+    "ACM-W uluslararası platformda da aynı hizmetleri vermektedir.",
+    "Resmi ACM sitesi ACM portal ACM Elektronik Kütüphanesi"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Association_for_Computing_Machinery?oldid=38572805",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:44:37Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Association for Computing Machinery](https://tr.wikipedia.org/wiki/Association_for_Computing_Machinery?oldid=38572805) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Association for Computing Machinery",
+    "oldid": 38572805,
+    "revision_timestamp": "2026-11-12T10:42:10Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Association_for_Computing_Machinery?oldid=38572805",
+    "redirected_from": "Association for Computing Machinery",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Association for Computing Machinery",
+        "oldid": 38572805,
+        "permalink": "https://tr.wikipedia.org/wiki/Association_for_Computing_Machinery?oldid=38572805"
+      }
+    ],
+    "record_id": "association-for-computing-machinery"
+  }
+}

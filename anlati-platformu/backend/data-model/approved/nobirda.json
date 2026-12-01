@@ -1,0 +1,59 @@
+{
+  "id": "nobirda",
+  "type": "E5_Event",
+  "title": "Nobırda",
+  "time_span": {
+    "begin": "1282",
+    "end": "2011"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "tarih",
+  "core_sentence": "Nobırda (Arnavutça: Novobërdë veya Artana; Sırpça: Novo Brdo / Ново Брдо), Kosova'nın doğusunda bir kasaba ve belediye merkezi.",
+  "detail_sentences": [
+    "Nobırda (Arnavutça: Novobërdë veya Artana; Sırpça: Novo Brdo / Ново Брдо), Kosova'nın doğusunda bir kasaba ve belediye merkezi.",
+    "Bazı tarih çalışmalarında kasabanın adı için Novaberde, Novaborda gibi şekillerde okunmalara rastlanabilir.",
+    "De facto olarak Kosova'nın Gilan ilinde; de jure olarak Sırbistan'a bağlı Kosova ve Metohiya Özerk Bölgesi'nin Kosovopomoravski ilinde yer alır.",
+    "Ayrıca de jure olarak Birleşmiş Milletler Kosova Geçici Yönetim Misyonu'nun Gilan Bölgesi'nde (District of Gnjilane) bulunur.",
+    "Nobırda bölgesi tarihten günümüze dek, dağ şekilleri ve madenlerle ünlüdür.",
+    "Nobırda, Sırp kralı Milutin (1282-1321) devrinde anılmıştır.",
+    "O devirlerde Sasa adlı bir Alman madencinin yerleşim yeri olan Nobırda ismi, Neu Berghe olarak kullanılmıştır.",
+    "Kent ayrıca, Dubrovniklilerin ticaret ve gümrük bilgilerinin geçtiği evraklarda zikredilmiştir.",
+    "Kentin madencilik ve ticaret yönü söz konusu olmuştur.",
+    "Nobırda’nın Osmanlı Türkleri ile ilk tanışması 1412 yılına rastlar.",
+    "Bu yıldan 1441 yılına dek, bütün Sırp topraklarını da içine alan egemenlik sağlanınca, Nobırda bölgesi de hâkimiyet altına alınmış olur.",
+    "Murad zamanında 1441'de Osmanlı ordusu tarafından fethedilmişse de Segedin Muahedesi ile tekrar Sırplara verilmişti.",
+    "1455'te Osmanlı hükûmeti bir önceki başarısızlığını telafi etmek üzere tekrar sefere çıkmıştır.",
+    "Fatih Sultan Mehmed'in şahsen idare ettiği bu seferde, Kratova'ya gelindiğinde madenleri ile meşhur Nobırda'nın da alınmasına karar verilmiş, 40 gün kadar süren kuşatmadan sonra şehir ele geçirilmiştir.",
+    "Son dönem Osmanlı evraklarında kasabanın adı \"Yeni Brod\" olarak geçer.",
+    "Nobırda ismi ise, yöre Türklerinin kente verdikleri bir diğer addır.",
+    "Nobırda'da Arnavutlar ve Sırplar bulunmaktadır.",
+    "Kasabada kendisini Türk sayanlar oldukça azdır.",
+    "2011 yılında Kosova genelinde yapılan nüfus sayımında Nobırda nüfusu 6.720 çıkmıştır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Nob%C4%B1rda?oldid=38710612",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:00:10Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Nobırda](https://tr.wikipedia.org/wiki/Nob%C4%B1rda?oldid=38710612) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Nobırda",
+    "oldid": 38710612,
+    "revision_timestamp": "2026-11-27T06:03:56Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Nob%C4%B1rda?oldid=38710612",
+    "redirected_from": "Nobırda",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Nobırda",
+        "oldid": 38710612,
+        "permalink": "https://tr.wikipedia.org/wiki/Nob%C4%B1rda?oldid=38710612"
+      }
+    ],
+    "record_id": "nobirda"
+  }
+}

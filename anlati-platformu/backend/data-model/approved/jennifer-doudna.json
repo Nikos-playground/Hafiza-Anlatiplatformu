@@ -1,0 +1,45 @@
+{
+  "id": "jennifer-doudna",
+  "type": "E5_Event",
+  "title": "Jennifer Doudna",
+  "time_span": {
+    "begin": "1964",
+    "end": "2020"
+  },
+  "actors": [],
+  "place": "Çin",
+  "discipline": "bilim",
+  "core_sentence": "Jennifer Doudna (doğum 19 Şubat 1964), CRISPR gen düzenleme alanındaki öncü çalışmaları nedeniyle Emmanuelle Charpentier ile birlikte 2020 Nobel Kimya Ödülü'ne layık görülen Amerikalı biyokimyager. Berkeley'deki California Üniversitesi'nde Kimya ve Moleküler ve Hücre Biyolojisi Bölümü'nde Li Ka Shing Şansölye Başkanı Profesördür.",
+  "detail_sentences": [
+    "Jennifer Doudna (doğum 19 Şubat 1964), CRISPR gen düzenleme alanındaki öncü çalışmaları nedeniyle Emmanuelle Charpentier ile birlikte 2020 Nobel Kimya Ödülü'ne layık görülen Amerikalı biyokimyager. Berkeley'deki California Üniversitesi'nde Kimya ve Moleküler ve Hücre Biyolojisi Bölümü'nde Li Ka Shing Şansölye Başkanı Profesördür.",
+    "Doudna, biyokimya ve genetiğe katkıları nedeniyle ödüller kazanmış ve akademi üyeliklerine kabul edilmiştir.",
+    "1997'den beri Howard Hughes Tıp Enstitüsü'nde araştırmacı olarak çalışmaktadır.",
+    "1985'te Pomona College'den mezun oldu ve doktora derecesi aldı.",
+    "2002'de Amerika Birleşik Devletleri Ulusal Bilimler Akademisine seçildi.",
+    "UC Berkeley'deki profesörlüğünün yanı sıra, Yenilikçi Genomik Enstitüsü'nün başkanı ve yönetim kurulu başkanı, Lawrence Berkeley Ulusal Laboratuvarı'nda fakülte bilimcisi, Gladstone Enstitüleri'nde kıdemli araştırmacı ve yardımcı ve UC San Francisco'da hücresel ve moleküler farmakoloji profesörüdür."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Jennifer_Doudna?oldid=38678500",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Jennifer Doudna](https://tr.wikipedia.org/wiki/Jennifer_Doudna?oldid=38678500) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Jennifer Doudna",
+    "oldid": 38678500,
+    "revision_timestamp": "2026-11-23T20:59:15Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Jennifer_Doudna?oldid=38678500",
+    "redirected_from": "Jennifer Doudna",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Jennifer Doudna",
+        "oldid": 38678500,
+        "permalink": "https://tr.wikipedia.org/wiki/Jennifer_Doudna?oldid=38678500"
+      }
+    ]
+  }
+}

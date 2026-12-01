@@ -1,0 +1,50 @@
+{
+  "record_id": "periyodik-tablo",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "bilim-periodik-1869",
+      "title": "Periyodik Tablo: Mendeleev",
+      "score": 0.99,
+      "reason": "Ortak kavram: çalışmalar"
+    },
+    {
+      "id": "periyodik-tablo-tarihi",
+      "title": "Periyodik tablo tarihi",
+      "score": 0.99,
+      "reason": "Ortak kavram: periyodik"
+    },
+    {
+      "id": "felsefe-sosyolojisi",
+      "title": "Felsefe sosyolojisi",
+      "score": 0.95,
+      "reason": "Ortak kavram: şekilde"
+    },
+    {
+      "id": "turkiye-de-sosyoloji",
+      "title": "Türkiye'de sosyoloji",
+      "score": 0.9,
+      "reason": "Ortak kavram: çalışmalar"
+    },
+    {
+      "id": "pompeii-ms79",
+      "title": "Pompeii'nin yok oluşu",
+      "score": 0.89,
+      "reason": "Ortak kavram: şekilde"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "islam-devleti-2",
+      "title": "İslam devleti",
+      "score": 0.88,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kudus",
+      "title": "Kudüs",
+      "score": 0.85,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "id": "alexander-rustow",
+  "type": "E5_Event",
+  "title": "Alexander Rüstow",
+  "time_span": {
+    "begin": "1885",
+    "end": "1963"
+  },
+  "actors": [],
+  "place": "Almanya",
+  "discipline": "felsefe",
+  "core_sentence": "Alexander Rüstow, (8 Nisan 1885, Wiesbaden, Almanya - 30 Haziran 1963, Heidelberg, Almanya), Alman sosyolog ve ekonomistti r.",
+  "detail_sentences": [
+    "Alexander Rüstow, (8 Nisan 1885, Wiesbaden, Almanya - 30 Haziran 1963, Heidelberg, Almanya), Alman sosyolog ve ekonomistti r.",
+    "Göttingen, Münih ve Berlin'de matematik, fizik gibi alanların yanında felsefe, ekonomi ve hukuk alanında lisans eğitimini tamamladı.",
+    "1910 yılında Heidelberg Üniversitesi'nde Russel Paradoksu üzerine doktorasını tamamladı.",
+    "1914 yılında eğitimini bırakıp imparatorluk ordusuna gönüllü olarak yazıldı.",
+    "Dünya Savaşı'nın çıkması ile yarıda kalacak olan devrimci harekete katıldı.",
+    "Ruhr Havzası'nda yer alan kömür endüstrisinin kamulaştırılması çalışmalarını yürüttü.",
+    "Ayrıca Makine Mühendisleri Sendikası'na katıldı.",
+    "Ama daha sonra sosyalist planlamacı ekonomik anlayışı terk etti.",
+    "1933 yılında Hitler'in iktidara gelmesi ile Almanya'yı terk etti.",
+    "Türkiye'de İstanbul Üniversitesi'nde tarih ve iktisadî coğrafya üzerine dersler verdi.",
+    "1938'de liberal entelektüeller ve iktisatçılar tarafından düzenlenen Walter Lippmann Kolokyumu 'na katıldı.",
+    "Orada liberalizmin mimarisi üzerine uzun ve ilgi çekici bir konuşma yaptı.",
+    "Bu konuşmasında \"Laissez-faire\" liberalizminden farklı olarak, yenilenmiş bir liberal düzeni tarif etmek amacıyla ilk kez \"neoliberalizm\" kavramını kullandı.",
+    "Ne var ki, zaman içinde bu kavram yaygın bir kullanım kazanarak anlam değişikliğine uğramıştır.",
+    "1950'de Heidelberg Üniversitesi'ne 1956 yılında emekli olana kadar ders vermek üzere geri döndü."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Alexander_R%C3%BCstow?oldid=37185151",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T21:08:38Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Alexander Rüstow](https://tr.wikipedia.org/wiki/Alexander_R%C3%BCstow?oldid=37185151) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Alexander Rüstow",
+    "oldid": 37185151,
+    "revision_timestamp": "2026-05-18T04:56:11Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Alexander_R%C3%BCstow?oldid=37185151",
+    "redirected_from": "Alexander Rüstow",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Alexander Rüstow",
+        "oldid": 37185151,
+        "permalink": "https://tr.wikipedia.org/wiki/Alexander_R%C3%BCstow?oldid=37185151"
+      }
+    ],
+    "record_id": "alexander-rustow"
+  }
+}

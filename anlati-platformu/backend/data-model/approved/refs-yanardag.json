@@ -1,0 +1,49 @@
+{
+  "record_id": "yanardag",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "alternatif-tip",
+      "title": "Alternatif tıp",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "alternatif-titanic-teorileri",
+      "title": "Alternatif Titanic teorileri",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "anti-kutlecekim",
+      "title": "Anti-kütleçekim",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bates-yontemi",
+      "title": "Bates yöntemi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bilimde-romantizm",
+      "title": "Bilimde Romantizm",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bilimsel-yontem",
+      "title": "Bilimsel yöntem",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "biyoenerji-parapsikoloji",
+      "title": "Biyoenerji (parapsikoloji)",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

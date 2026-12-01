@@ -1,0 +1,50 @@
+{
+  "record_id": "akilli-tasarim",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "evrim",
+      "title": "Evrim",
+      "score": 0.99,
+      "reason": "Ortak kavram: modern"
+    },
+    {
+      "id": "bilim-evrim-1859",
+      "title": "Evrim Kuramı: Darwin ve doğal seçilim",
+      "score": 0.99,
+      "reason": "Ortak kavram: doğal"
+    },
+    {
+      "id": "dinozor",
+      "title": "Dinozor",
+      "score": 0.99,
+      "reason": "Ortak kavram: yaşamış"
+    },
+    {
+      "id": "bilim-ve-utopya",
+      "title": "Bilim ve Ütopya",
+      "score": 0.99,
+      "reason": "Ortak kavram: evrim"
+    },
+    {
+      "id": "giovanni-canestrini",
+      "title": "Giovanni Canestrini",
+      "score": 0.99,
+      "reason": "Ortak kavram: aralık"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "orta-cag-felsefesi",
+      "title": "Orta Çağ felsefesi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "takiyettin-mengusoglu",
+      "title": "Takiyettin Mengüşoğlu",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "record_id": "chien-shiung-wu",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "alan-etkili-transistor",
+      "title": "Alan etkili transistör",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bilissel-bilim",
+      "title": "Bilişsel bilim",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "cin-de-bilim-ve-teknoloji",
+      "title": "Çin'de bilim ve teknoloji",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "elektromanyetizma",
+      "title": "Elektromanyetizma",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "erwin-schrodinger",
+      "title": "Erwin Schrödinger",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "felsefi-sorusturmalar",
+      "title": "Felsefi Soruşturmalar",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "internet",
+      "title": "İnternet",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

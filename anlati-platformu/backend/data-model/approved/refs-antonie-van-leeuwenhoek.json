@@ -1,0 +1,50 @@
+{
+  "record_id": "antonie-van-leeuwenhoek",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "bilim-mikroskop-1665",
+      "title": "Mikroskop: Hooke ve Leeuwenhoek",
+      "score": 0.99,
+      "reason": "Ortak kavram: mikroskobu"
+    },
+    {
+      "id": "edward-sapir",
+      "title": "Edward Sapir",
+      "score": 0.99,
+      "reason": "Ortak kavram: university"
+    },
+    {
+      "id": "jennifer-doudna",
+      "title": "Jennifer Doudna",
+      "score": 0.84,
+      "reason": "Ortak kavram: california"
+    },
+    {
+      "id": "guzelyurt-arkeoloji-ve-doga-muzesi",
+      "title": "Güzelyurt Arkeoloji ve Doğa Müzesi",
+      "score": 0.82,
+      "reason": "Ortak kavram: jpg"
+    },
+    {
+      "id": "chicago-ekonomi-okulu",
+      "title": "Chicago ekonomi okulu",
+      "score": 0.65,
+      "reason": "Ortak kavram: henry"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "cizge-teorisi",
+      "title": "Çizge teorisi",
+      "score": 0.5,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "franz-boas",
+      "title": "Franz Boas",
+      "score": 0.5,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

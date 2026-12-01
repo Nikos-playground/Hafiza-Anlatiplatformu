@@ -1,0 +1,59 @@
+{
+  "id": "mimari-teknoloji",
+  "type": "E5_Event",
+  "title": "Mimari teknoloji",
+  "time_span": {
+    "begin": "2000",
+    "end": "2000"
+  },
+  "actors": [],
+  "place": "Çin",
+  "discipline": "bilim",
+  "core_sentence": "Mimari teknoloji veya yapı teknolojisi, teknolojinin yapıların tasarımına uygulanmasıdır. Mimarlık ve inşaat mühendisliğinin bir bileşenidir ve bazen ayrı bir disiplin veya alt kategori olarak görülmektedir.",
+  "detail_sentences": [
+    "Mimari teknoloji veya yapı teknolojisi, teknolojinin yapıların tasarımına uygulanmasıdır. Mimarlık ve inşaat mühendisliğinin bir bileşenidir ve bazen ayrı bir disiplin veya alt kategori olarak görülmektedir.",
+    "Mimari teknoloji, bir binanın farklı unsurları ve etkileşimleri ile ilgilidir; bina bilimlerindeki gelişmelerle yakından uyumludur.",
+    "Mimari teknoloji, \"İnşaat teknolojilerinin yapı tasarım sürecinde uygulanmasında ve entegrasyonunda kullanılan teknik tasarım ve uzmanlık\" olarak özetlenmektedir.",
+    "Mimari teknoloji, mimarlık, yapı bilimi ve mühendisliği kapsayan bir disiplindir.",
+    "Tasarımı/konsepti inşa edilebilir bir gerçekliğe geliştiren mimarlar, mimari teknoloji uzmanları, yapı mühendisleri, mimari/yapı mühendisleri ve diğerleri tarafından uygulanmaktadır.",
+    "Pratikte mimari çizimler ve çizelgeler üretilerek mimari teknoloji geliştirilir, anlaşılır ve bir binaya entegre edilmektedir.",
+    "Birçok uzman ve profesyonel Vitruvius'un teorilerini mimari teknolojinin temelleri olarak görmektedir.",
+    "Yirminci yüzyılda, bilgisayar destekli tasarımın (CAD) kullanımı yaygınlaştı ve elektronik olarak paylaşılabilen son derece doğru çizimlere izin verdi, böylece örneğin mimari planlar elektrik ve hava taşıma hizmetlerini tasarlamak için temel olarak kullanılmaktadır.",
+    "Romalılar beton kullandılar, ancak 1849'da betonarmenin icadına kadar yapı malzemesi olarak neredeyse bilinmemektedir.",
+    "Yeni malzemeler ve teknolojiler, özellikle 19.yüzyılda sanayileşmenin ortaya çıkmasından bu yana, yapının evrimi boyunca yeni tasarım zorlukları ve inşaat yöntemleri ortaya çıkarmıştır.",
+    "\"Performans, üretim ve tedarik kriterlerini karşılayan verimli ve etkili teknik tasarım çözümleri üretmek için bina tasarım faktörlerini analiz etme, sentezleme ve değerlendirme becerisidir.\"",
+    "Vitruvius'un bina tiplerini, stillerini, malzemelerini ve inşaat yöntemlerini sınıflandırma girişimidir.",
+    "Teknolojiler sayı ve karmaşıklıkta çoğaldıkça, inşaat mesleği parçalanmaya başlamıştır.\"",
+    "Yirminci yüzyıla kadar, bina için kullanılan malzemeler tuğla, taş, kereste ve çelik ile sınırlıydı ve çatı kaplamaları için yapılar, kayrak ve fayanslar, kurşun ve bazen su yalıtım detayları ve dekoratif çatı efektleri için bakır oluşturmaktadır.",
+    "Modern yapı çok daha karmaşıktır, duvarlar, zeminler ve çatılar, genellikle ayrı katmanlar veya elemanlar olarak yapı, yalıtım ve su yalıtımı içerecek şekilde birçok elemandan inşa edilmektedir.",
+    "Güvenlik, çevresel performans, yangına dayanıklılık vb.ile ilgili standartların yanı sıra hem pratik kısıtlamalar hem de bina düzenlemeleri ile bilgilendirilmektedir.",
+    "Bina yapımında kullanılan ürünleri geliştiren uzman üreticiler de disiplinde yer almaktadır.",
+    "Bilgisayar teknolojisi artık en basit bina tipleri hariç tüm binalarda kullanılmaktadır.",
+    "Bu süreç şu anda, entegre bir tasarım oluşturmak için tüm disiplinlerin girdileriyle oluşturulan, binanın üç boyutlu bir modelini kullanan Bina Bilgi Modellemesi'nin (BIM) yaygın kullanımıyla mantıklı bir sonuca götürmektedir.",
+    "Tasarım geliştikçe, bu bilgiler tüm tasarım ekibiyle paylaşılabilmektedir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Mimari_teknoloji?oldid=32962310",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Mimari teknoloji](https://tr.wikipedia.org/wiki/Mimari_teknoloji?oldid=32962310) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Mimari teknoloji",
+    "oldid": 32962310,
+    "revision_timestamp": "2024-05-31T14:33:42Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Mimari_teknoloji?oldid=32962310",
+    "redirected_from": "Mimari teknoloji",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Mimari teknoloji",
+        "oldid": 32962310,
+        "permalink": "https://tr.wikipedia.org/wiki/Mimari_teknoloji?oldid=32962310"
+      }
+    ]
+  }
+}

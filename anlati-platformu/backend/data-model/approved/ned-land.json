@@ -1,0 +1,53 @@
+{
+  "id": "ned-land",
+  "type": "E5_Event",
+  "title": "Ned Land",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "edebiyat",
+  "core_sentence": "Ned Land ,Jules Verne'in Denizler Altında 20.000 Fersah romanının kahramanlarından biridir.",
+  "detail_sentences": [
+    "Ned Land ,Jules Verne'in Denizler Altında 20.000 Fersah romanının kahramanlarından biridir.",
+    "Ned Land, yaklaşık kırk yaşında, Quebec'ten Kanadalı bir zıpkıncı.",
+    "Uzun boylu bir adam (altı fitten uzun), ellerinde çok yetenekli ve harika bir görme keskinliği ile donanmış, soğukkanlılığı onu karakterize ediyor.",
+    "Abraham Lincoln gemisinde, ortalama ve içine kapanık karakterine rağmen, balıkçılık kampanyalarını anlattığı Profesör Pierre Aronnax ile arkadaş olur.",
+    "Denizci, Aronnax'ın aksine suda yaşayan bir canavara pek inanmaz.",
+    "Geminin batmasının ardından Nautilus'un gövdesine sığınır.",
+    "Olumlu ruhu ve iyimser yapısı denizaltının varlığına pek uymuyor.",
+    "Tüm balık türlerini bildiğinden, lombozlardan sualtını gözlemlerken Aronnax'a çok yardımcı oluyor.",
+    "Sürekli kaçış planları kurar, ancak Kaptan Nemo'ya olan düşmanlığına rağmen, onu bir köpekbalığının saldırısından kurtaracaktır.",
+    "Öfke nöbetleri korkunçtur ve sonunda kabin arkadaşı Conseil'in intihar edeceğinden korktuğu noktaya kadar klostrofobiden acı çeker.",
+    "Sonunda, Nautilus Maëlstrom'un girdaplarına yakalanırken iki arkadaşıyla birlikte kaçmayı başaracaktır .Bir denizci için çok meraklı olan soyadı, muhtemelen Nautilus'un koridorlarında neredeyse hiç ifade bulan yaşam alanına olan ihtiyacından geliyor,özellikle de üç adam Nemo tarafından fiziksel olarak tecrit edildiğinden.",
+    "Ayrıca, Karada birkaç gün (Kısım1,Bölüm IV) başlıklı bölümde gösterildiği gibi, Ned Land bir balıkçı olduğu kadar bir avcıdır ve tekrar sağlam zeminde yürümenin sevinci yüksek sesle ifade edilir.",
+    "Sinema televizyon, tiyatro ve radyoda Kirk Douglas,Paul Gross, Len Birman, D,Kevin Williams, Matt Hill, Tom Burlinson, Miguel Zuniga gibi oyuncular tarafından canlandırılmıştır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Ned_Land?oldid=36387718",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:57:38Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Ned Land](https://tr.wikipedia.org/wiki/Ned_Land?oldid=36387718) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Ned Land",
+    "oldid": 36387718,
+    "revision_timestamp": "2025-11-13T11:37:27Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Ned_Land?oldid=36387718",
+    "redirected_from": "Ned Land",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Ned Land",
+        "oldid": 36387718,
+        "permalink": "https://tr.wikipedia.org/wiki/Ned_Land?oldid=36387718"
+      }
+    ],
+    "record_id": "ned-land"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "id": "benzetme",
+  "type": "E5_Event",
+  "title": "Benzetme",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "edebiyat",
+  "core_sentence": "Benzetme, zayıf olan bir varlığı güçlü olan bir varlığa herhangi bir yönüyle benzetilmesidir.",
+  "detail_sentences": [
+    "Benzetme, zayıf olan bir varlığı güçlü olan bir varlığa herhangi bir yönüyle benzetilmesidir.",
+    "Bu sanat anlatıma kuvvet katmak ya da anlatılan özelliğin daha fazla olduğunu belirtmek için kullanılır.",
+    "Benzetmenin dört temel ögesi vardır; benzeyen, benzetilen, benzetme yönü, benzetme edatı.",
+    "İfadeyi kuvvetlendirmek için aralarında benzerlik bulunan iki kavramdan zayıf olanın güçlüye benzetilmesidir.",
+    "Dinî kavramlarda ise teşbîh, Tanrı'nın şeklen insana benzetilmesi mânâsına gelmektedir.",
+    "Bu söz sanatında, anlatılan özellik bakımından güçsüz olan varlık ya da nesnedir.",
+    "Birbirine benzetilen unsurlardan, varlıklardan özellik bakımından daha üstün, daha güçlü olan varlıktır.",
+    "Birbirine benzetilen varlıklar arasındaki ortak özelliğe benzetme yönü denir.",
+    "Benzetme yönü her zaman cümle içinde bulunmayabilir.",
+    "Bu durumda benzetme yönünü bulabilmek için \" benzeyen, benzetilene, hangi açıdan, ne özellik bakımından benzetiliyor ?\" sorusu cümleye sorulur.",
+    "Bu sanatta benzeyen ile benzetilen arasında bir ilgi kurabilmek için bazen \"gibi, göre, kadar vb...\" edatlar kullanılır.",
+    "Benzetme edatı benzetmenin yapıldığı her yerde bulunmayabilir.",
+    "Yani benzetme edatı olmadan da benzetme yapılabilir.",
+    "Benzetme sanatında, benzeyen ve benzetilen kesinlikle bulunmalıdır fakat, benzetme yönü ve benzetme edatı olması gerekmez.",
+    "Cemre'nin altın gibi sarı saçları vardır.",
+    "Benzeyen : Saçları Benzetilen : Altın Benzetme yönü : Sarı Benzetme edatı : Gibi Öğeleri.",
+    "Bir teşbihte dört öğe bulunur: Benzetilen (müşebbehün-bin): Kendisine benzetilen, birbirine benzetilen nesne ya da kavramlardan nitelikçe daha güçlü, daha üstün olan Benzeyen (müşebbeh): Birbirine benzetilen nesne ya da kavramlardan nitelikçe daha güçsüz, zayıf olan.",
+    "Benzetme yönü (vech-i şebeh): Birbirlerine benzetilen nesne ve kavramlar arasındaki ortak nitelik.",
+    "Benzetme ilgeci (edat-ı teşbih): Nesne ve kavramlar arasında benzetme ilgisi kuran ilgeç ya da ilgeç işlevi gören sözcük.",
+    "Örneğin \"yol yılan gibi kıvrılıyor\" dendiğinde, \"yol\" benzeyen, \"yılan\" kendisine benzetilen, \"kıvrılıyor\" benzetme yönü, \"gibi\" ise benzetme edatıdır.",
+    "Teşbih, bu öğelerden bir ya da birkaçının kullanılıp kullanılmamasına göre dörde ayrılır: Ayrıntılı benzetme: dört öğenin de bulunduğu teşbih.",
+    "Örneğin, \"Ahmet aslan gibi güçlüdür\".",
+    "Kısaltılmış benzetme: benzetme yönü bulunmayan teşbih.",
+    "Örneğin, \"Ahmet aslan gibidir\" (burada \"güçlülük\" vurgulanmamıştır).",
+    "Pekiştirilmiş benzetme: benzetme ilgeci bulunmayan teşbih.",
+    "Örneğin, \"Ahmet kuvvetli aslandır\" (bu teşbihte \"gibi\" ilgeci kullanılmamış).",
+    "Yalın benzetme: benzetme yönü ve benzetme ilgeci bulunmayan teşbih."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Benzetme?oldid=37109855",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:27:00Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Benzetme](https://tr.wikipedia.org/wiki/Benzetme?oldid=37109855) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Benzetme",
+    "oldid": 37109855,
+    "revision_timestamp": "2026-05-02T01:32:21Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Benzetme?oldid=37109855",
+    "redirected_from": "Benzetme",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Benzetme",
+        "oldid": 37109855,
+        "permalink": "https://tr.wikipedia.org/wiki/Benzetme?oldid=37109855"
+      }
+    ],
+    "record_id": "benzetme"
+  }
+}

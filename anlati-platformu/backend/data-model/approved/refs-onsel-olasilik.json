@@ -1,0 +1,49 @@
+{
+  "record_id": "onsel-olasilik",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "alpha-21064",
+      "title": "Alpha 21064",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "alpha-21264",
+      "title": "Alpha 21264",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "atesten-set-paradoksu",
+      "title": "Ateşten set paradoksu",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bell-in-uzay-gemisi-paradoksu",
+      "title": "Bell'in Uzay Gemisi Paradoksu",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bulanik-kume",
+      "title": "Bulanık küme",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "cook-levin-teoremi",
+      "title": "Cook-Levin teoremi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "degil-kapisi",
+      "title": "DEĞİL kapısı",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

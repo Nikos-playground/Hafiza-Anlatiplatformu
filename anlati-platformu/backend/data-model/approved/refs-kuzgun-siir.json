@@ -1,0 +1,50 @@
+{
+  "record_id": "kuzgun-siir",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "timurlenk-siir",
+      "title": "Timurlenk (şiir)",
+      "score": 0.99,
+      "reason": "Ortak kavram: adıyla"
+    },
+    {
+      "id": "han-duvarlari-siir",
+      "title": "Han Duvarları (şiir)",
+      "score": 0.99,
+      "reason": "Ortak kavram: ocak"
+    },
+    {
+      "id": "turk-edebiyatinda-siir",
+      "title": "Türk edebiyatında şiir",
+      "score": 0.99,
+      "reason": "Ortak kavram: şiiri"
+    },
+    {
+      "id": "dunya-savasi",
+      "title": "Dünya savaşı",
+      "score": 0.99,
+      "reason": "Ortak kavram: adıyla"
+    },
+    {
+      "id": "tiraj",
+      "title": "Tiraj",
+      "score": 0.99,
+      "reason": "Ortak kavram: the"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "felsefe-arkivi",
+      "title": "Felsefe Arkivi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "franz-boas",
+      "title": "Franz Boas",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

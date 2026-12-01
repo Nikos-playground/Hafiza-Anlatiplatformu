@@ -1,0 +1,69 @@
+{
+  "id": "godel-in-eksiklik-teoremi",
+  "type": "E5_Event",
+  "title": "Gödel'in eksiklik teoremi",
+  "time_span": {
+    "begin": "1931",
+    "end": "1989"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "mantik",
+  "core_sentence": "Eksiklik Teoremi, Kurt Gödel'in 1931 yılında doktorasında yer verdiği \"Principia Mathematica Gibi Dizgelerin Biçimsel Olarak Karar Verilemeyen Önermeleri Üzerine\" başlıklı makalesinde 4. önerme olarak geçer.",
+  "detail_sentences": [
+    "Eksiklik Teoremi, Kurt Gödel'in 1931 yılında doktorasında yer verdiği \"Principia Mathematica Gibi Dizgelerin Biçimsel Olarak Karar Verilemeyen Önermeleri Üzerine\" başlıklı makalesinde 4. önerme olarak geçer.",
+    "Sezgisel olarak matematikte belitlere (aksiyom) dayanan her sistemin tutarlı olması dahilinde eksik olması gerektiğini bildirir.",
+    "Ünlü Alman matematikçi David Hilbert, matematikteki tüm ispatların, belli bir sabit yöntem veya yöntemler bütünü ile, yani aksiyomatik bir sistem vasıtasıyla elde edilebileceğini düşünüyordu ve bu doğrultuda çalışmalarına başladı.",
+    "Temel aritmetikteki tüm doğruları, aksiyomlarından türetebilir ise, matematikteki tüm doğruları da bu aksiyom yapılarından elde edebilecekti.",
+    "Hilbert'in çağdaşı olan Gödel, bunun olanaksız olduğunu göstermiştir.",
+    "Bunu kısaca şu şekilde kanıtlamıştır: \"Bu önerme ispatlanamaz.'\" ifadesini (G) aritmetik sisteminde formüle etmiştir.",
+    "Aynı şekilde, G ifadesinin olumsuz hali olan \"Bu önerme ispatlanabilir\" ifadesini de matematiksel olarak ifade etmiştir.",
+    "Daha sonra, eğer G ifadesinin aritmetik olarak doğruluğu hesaplanabiliyorsa, G ifadesinin olumsuz halinin de hesaplanabilir olacağını göstermiştir.",
+    "Gödel buradan şu iki sonuca varmıştır: Ögesel aritmetik içeren aksiyomatik bir sistem tutarlı ise eksiksiz değildir.",
+    "Ögesel aritmetik içeren aksiyomatik bir sistemin tutarlılığını sistemin kendi içinden (sistemin kendi formüllerini ve işlemlerini kullanarak) ispatlamak mümkün değildir.",
+    "Gödel, bu teoremle Hilbert programı'nda sorduğu \"Matematik tam mıdır?\" sorusuna hayır yanıtını verir.",
+    "Hilbert, matematiği paradokslardan ve tutarsızlıklardan kurtarmak amacıyla, sınırlı ve tam bir aksiyomlar kümesi ile tüm mevcut teoremlere sağlam bir zemin kurmayı amaçlamış ve gerçel analiz gibi karmaşık sistemlerin bu zemin üzerine oturmuş daha basit sistemler ile kanıtlanabileceğini önermişti.",
+    "Tüm matematiğin tutarlılığını basit aritmetiğe indirgemeyi amaçlayan bu çaba, eksiklik teoremi ile boşa çıkmıştır.",
+    "İşin ilginç tarafı, bu G ifadesi sistemin içine bir aksiyom olarak yerleştirilse bile, yeni bir Gödel cümlesi çıkartılabilir.",
+    "Yani ne kadar aksiyom eklersek ekleyelim, böyle bir sistemde doğruluğu ya da yanlışlığı ispatlanamayacak bir Gödel cümlesi bulunacaktır.",
+    "Gödel'in ikinci teoremi, her biçimsel dizgenin sayılar kuramına eşbiçimli (izomorfik) olduğunu söyler.",
+    "Bu durumda bu teoremle, sayı kuramının her formülasyonunun eksik olması gerektiği kanıtlanmıştır.",
+    "Bu karar verilemeyen önermeler için en çok bilinen örnekler, sayılar kuramında Seçim Beliti, geometride Paralellik Beliti, mantıkta Eubulides Paradoksu'dur.",
+    "En çarpıcı ve yalın olanı Eublides Paradoksu'dur.",
+    "Önerme yanlış olduğu varsayılırsa doğru olduğunu ama doğru olduğu varsayılırsa yanlış olduğunu gösteriyor.",
+    "Bu tür kendi hakkında konuşan önermelere \"kendine-göndergeli önerme\" terimi ilk Douglas R.",
+    "Hofstadter 1989'da çıkan \"Gödel, Escher, Bach\" kitabında kullanmıştır.",
+    "Pek açık olmayan bir örnek ise Paralellik Belitidir.",
+    "300'de yazmış olduğu ve hala geçerli olan geometri kitabı Elementleri sezgisel olarak 5 belite dayandırır.",
+    "Bu 5 belitten sonuncusunun diğer dördünden farklı olduğu göze çarpmış ve matematikçiler bu beliti kanıtlamak için çok uğraşlar vermişlerdir ama kimse başaramamıştır.",
+    "Daha sonra Lobachevsky, Bolyai ve gizlice Gauss birbirlerinden habersiz bu beş belitin tersinin alınarak da başka bir geometriye ulaşılabileceğini gösterdiler.",
+    "Belit Playfair'in versiyonuyla \"Bir doğrunun dışındaki bir noktadan geçen ve o doğruya paralel olan sadece ve sadece bir doğru bulunur.\" önermesidir.",
+    "Bu örnekle Gödel'in bu teoreminin aslında matematikte dizgeleri (sistemleri) dallara ayırarak yeni kapılar araladığı görülebilir.",
+    "Gödel Teoreminin Yapay Zeka Üzerine"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında. Artık cümleler denetimde kaldırıldı.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/G%C3%B6del%27in_eksiklik_teoremi?oldid=38219808",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:14:52Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Gödel'in eksiklik teoremi](https://tr.wikipedia.org/wiki/G%C3%B6del%27in_eksiklik_teoremi?oldid=38219808) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Gödel'in eksiklik teoremi",
+    "oldid": 38219808,
+    "revision_timestamp": "2026-10-10T17:38:41Z",
+    "permalink": "https://tr.wikipedia.org/wiki/G%C3%B6del%27in_eksiklik_teoremi?oldid=38219808",
+    "redirected_from": "Gödel'in eksiklik teoremi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Gödel'in eksiklik teoremi",
+        "oldid": 38219808,
+        "permalink": "https://tr.wikipedia.org/wiki/G%C3%B6del%27in_eksiklik_teoremi?oldid=38219808"
+      }
+    ],
+    "record_id": "godel-in-eksiklik-teoremi"
+  }
+}

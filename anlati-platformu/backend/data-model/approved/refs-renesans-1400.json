@@ -1,0 +1,28 @@
+{
+  "record_id": "renesans-1400",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "kara-veba-1347",
+      "type": "E5_Event",
+      "title": "Kara Veba salgını",
+      "score": 0.6,
+      "reason": "Orta Çağ'dan Rönesans'a"
+    },
+    {
+      "id": "reform-1517",
+      "type": "E5_Event",
+      "title": "Protestan Reformu: Luther'in 95 tezi",
+      "score": 0.6,
+      "reason": "Rönesans ve Reform"
+    },
+    {
+      "id": "parthenon-mo447",
+      "type": "E5_Event",
+      "title": "Parthenon'un inşası",
+      "score": 0.6,
+      "reason": "Sanat"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

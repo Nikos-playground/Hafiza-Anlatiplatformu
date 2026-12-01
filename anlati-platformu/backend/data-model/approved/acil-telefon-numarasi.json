@@ -1,0 +1,62 @@
+{
+  "id": "acil-telefon-numarasi",
+  "type": "E5_Event",
+  "title": "Acil telefon numarası",
+  "time_span": {
+    "begin": "1991",
+    "end": "2021"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "sosyoloji",
+  "core_sentence": "Acil telefon numarası ani gelişen ciddi bir durumda çabuk yardım gerektiğinde telefonla aranması gereken, bu amaçla cevap verebilecek birilerinin başında bulunduğu telefon numarasıdır.",
+  "detail_sentences": [
+    "Acil telefon numarası ani gelişen ciddi bir durumda çabuk yardım gerektiğinde telefonla aranması gereken, bu amaçla cevap verebilecek birilerinin başında bulunduğu telefon numarasıdır.",
+    "Acil telefon numarası birçok ülkede yerel acil servislere ulaşmak için bulunan numaralardır.",
+    "Acil telefon numarası ülkeden ülkeye değişir.",
+    "Hızlı bir şekilde kolayca hatırlanıp aranabilmesi için genellikle üç basamaklı bir sayıdan oluşur.",
+    "Bazı ülkelerin farklı acil servisleri için farklı bir acil durum numarası vardır.",
+    "Bunlar genellikle son basamağa göre değişir.",
+    "Bkz. Acil telefon numaraları listesi.",
+    "Genel acil numara cep telefonu birçok cep telefonunda şifreyle kilitliyken (yani telefon sahibinin yardımı gerekmeden) veya telefon SIM kartı takılı değilken (yani cep telefon hizmeti veren ağa abone olunduğunun ispatı gerekmeden) bile aranabilir.",
+    "Telefonun yaygınlaşması ve telefon abonelerine numara çevrilerek ulaşılması sebebiyle, acil durumlarda kolaylık sağlamak amacıyla telefon hizmetlerini sağlayan kurum tarafından hizmetleri arasında acil numaralar hizmeti de oluşturulmuştur.",
+    "Acil numaralar genellikle kolay hatırlanır, kolay aranır numaralardır ve arandığında cevap verebilecek bir hizmet örgütüne ulaştırırlar.",
+    "Bunlar her ülkede birbirinden bağımsız belirlenmiş başka başka numaralar olsa da bir standartlaşmaya doğru gidildiği gözlenmektedir (bkz. ülke ülke Acil telefon numaraları listesi).",
+    "112, Türkiye ve Avrupa Birliği'nde genel acil durum telefon numarası olarak kullanılır.",
+    "Bu numara üzerinden Türkiye'de acil sağlık, itfaiye, polis, jandarma, orman yangını, sahil güvenlik, afet arama kurtarma ve trafik polisi hizmetlerine tek yerden ulaşılabilir.",
+    "Ayrıca Türkiye'de bunların dışındaki farklı kurumlara ulaşabilmek ve ihbarda bulunmak için farklı özel numaralar da bulunmaktadır.",
+    "Türkiye Acil Çağrı Merkezi Projesi.",
+    "Batı ülkelerinde, emniyet, sağlık ve yangın gibi acil yardım hizmetleri tek merkezden koordine edilmekte olup, Avrupa Birliği'ne üye ülkelerde 112, Amerika'da 911 numarası acil yardım hattı olarak kullanılmaktadır.",
+    "Avrupa Birliği, 29 Temmuz 1991 tarihli kararı ile birlik çatısı altındaki tüm ülkelerde 112 hattının “Tek Avrupa Acil Çağrı Numarası-Single European Emergency Call Number” olarak kullanımını öngörmüştür.",
+    "Avrupa Birliği'ne uyum sürecinde,&nbsp;Türkiye'de “Tek Acil Çağrı Numarası” oluşturma çalışmalarına; 2003 yılında, Hollanda Hükûmeti ile T.C. İçişleri Bakanlığı'nın işbirliği ile MATRA Projeleri kapsamında başlanmış, 06 Nisan 2005 tarihinde, Antalya Pilot İl olarak belirlenmiştir.",
+    "10 Temmuz 2021 tarihinde 81 ilde çalışmalar tamamlanmış ve tüm Türkiye'de 112 numarası acil yardım numarası olarak kullanılmaya başlanmıştır.",
+    "911 Amerika'nın genel amaçlı acil numarasıdır; Amerikan filmlerinde 911'in acil servis numarası olarak kullanılmasını görenlerin yanlış öğrenip onun yerine 112 kullanılan ülkelerde kullanıcıların sorun yaşamamaları için birçok modern telefon 911'i 112'ye yönlendirir.",
+    "999 numarası Birleşik Krallık acil telefon numarasıdır.",
+    "Polis, sağlık, itfaiye, sahil güvenlik hizmetlerine bu numaradan ulaşılabilir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Acil_telefon_numaras%C4%B1?oldid=37445854",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:57:49Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Acil telefon numarası](https://tr.wikipedia.org/wiki/Acil_telefon_numaras%C4%B1?oldid=37445854) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Acil telefon numarası",
+    "oldid": 37445854,
+    "revision_timestamp": "2026-07-08T16:17:18Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Acil_telefon_numaras%C4%B1?oldid=37445854",
+    "redirected_from": "Acil telefon numarası",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Acil telefon numarası",
+        "oldid": 37445854,
+        "permalink": "https://tr.wikipedia.org/wiki/Acil_telefon_numaras%C4%B1?oldid=37445854"
+      }
+    ],
+    "record_id": "acil-telefon-numarasi"
+  }
+}

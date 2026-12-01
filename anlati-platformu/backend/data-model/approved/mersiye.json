@@ -1,0 +1,61 @@
+{
+  "id": "mersiye",
+  "type": "E5_Event",
+  "title": "Mersiye",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "edebiyat",
+  "core_sentence": "Mersiye (Arapça: رثاء), şiirin temel konularından biridir.",
+  "detail_sentences": [
+    "Mersiye (Arapça: رثاء), şiirin temel konularından biridir.",
+    "Ölülerin ardından, onların kaybı nedeniyle duyulan derin üzüntüyü ifade etmek için yazılan ağıt şiirlerini adlandırmak için kullanılan edebî bir terimdir.",
+    "Türk Dil Kurumu sözlüğüne göre mersiye terimi,Türkçeye Arapçadaki aynı anlamlı mers̱iye sözcüğünden geçmiştir.",
+    "Türkçede törenlerde mersiye okuyan kişiye mersiyehan denilmektedir.",
+    "Eski Arap geleneklerine göre, kadınlar ölen akrabalarının ardından mersiye şiirleri söylemelidir.",
+    "Bu nedenle mersiye sanatı, kadınların yoğun şekilde faaliyet gösterdiği bir alan olmuştur.",
+    "Hansâ, Arap edebiyatının en meşhur kadın mersiye şairidir.",
+    "Divan edebiyatında ölen bir kimsenin yiğitliğini, cömertliğini iyiliğini, yaptıklarını övmek ve ölümünden duyulan acıyı dile getirmek için yazılan şiir türüne mersiye adı verilir.",
+    "Mersiyeler genellikle mesnevi ve terkib-i bent nazım biçimlerinde yazılmıştır.",
+    "Ünlü divan şairi Baki'nin Kanuni Sultan Süleyman'ın ölümü üstüne yazdığı Kanuni Mersiyesi, bu türün en güzel örneklerindendir.",
+    "Divan Edebiyatı klasik çağında orta uzunlukta ve tamamı beyitlerden oluşan bir şiir iken; son evrede 8 beyitten ve bunu tamamlayan bendlerden oluşan bir yapıya dönüşmüştür.",
+    "Arapça ve Farsça kelimeler çok olduğundan dili ağırdır.",
+    "Şiili ve Alevilikte mersiye türü Kerbela Olayı ile özdeşleşmiştir.",
+    "Mersiye, Kerbela vakasını işleyen, Ehlibeyte ve On İki İmamlara bağlılığı, sevgiyi dile getiren bir şiir türüdür.",
+    "Özellikle Muharrem Ay'ı boyunca söylenen ve Ehlibeyt taraftarlarının olduğu her coğrafyada ve her dilde söylenen ağıtlar bütünüdür mersiyeler.",
+    "Mersiyelerde zalim olana, haksız olana bir öfke vardır.",
+    "Yine mazlum olana, haklı olana bir sevgi ve sempati vardır.",
+    "Mersiyeleri salt ağıt boyutuyla algılamak eksiklik olur.",
+    "Mersiyeler bu noktada bilinç taşımasıdır.",
+    "Aynı zamanda ne kadar da zaman geçmiş olursa olsun iyinin unutulmayacağının ve kötünün, zalimin her daim lanetleneceğinin göstergeleridir.",
+    "Edebi açıdan, Ehlibeyte bağlı olanlar için bir edebi zenginliktir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Mersiye?oldid=35969891",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:08:03Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Mersiye](https://tr.wikipedia.org/wiki/Mersiye?oldid=35969891) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Mersiye",
+    "oldid": 35969891,
+    "revision_timestamp": "2025-09-03T16:18:36Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Mersiye?oldid=35969891",
+    "redirected_from": "Mersiye",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Mersiye",
+        "oldid": 35969891,
+        "permalink": "https://tr.wikipedia.org/wiki/Mersiye?oldid=35969891"
+      }
+    ],
+    "record_id": "mersiye"
+  }
+}

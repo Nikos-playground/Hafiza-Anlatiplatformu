@@ -1,0 +1,21 @@
+auto_approve:
+  - public-domain
+  - CC0
+  - CC-BY
+  - CC-BY-SA
+  - CC-BY-SA-3.0
+  - CC-BY-SA-4.0
+queue_for_approval:
+  - belirsiz
+  - fair-use
+wikipedia:
+  text:
+    auto_approve: [CC-BY-SA-3.0, CC-BY-SA-4.0]
+  media:
+    queue_for_approval: [fair-use, belirsiz]
+language_policy:
+  require_turkish: true
+  non_turkish_queue: /approval-queue/tr-disi/
+fsek:
+  protection_years_after_death: 70
+  reference: "Creative Commons Türkiye Kamu Malı Rehberi"

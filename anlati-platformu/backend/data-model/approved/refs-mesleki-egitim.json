@@ -1,0 +1,19 @@
+{
+  "record_id": "mesleki-egitim",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "alman-kulturu",
+      "title": "Alman kültürü",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "mannheim",
+      "title": "Mannheim",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

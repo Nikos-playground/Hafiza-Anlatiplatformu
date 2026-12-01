@@ -1,0 +1,49 @@
+{
+  "record_id": "emile-zola",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "aydin-adnan-menderes-universitesi",
+      "title": "Aydın Adnan Menderes Üniversitesi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "beowulf",
+      "title": "Beowulf",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "buda-halala",
+      "title": "Buda Halala",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "fatih-robur",
+      "title": "Fatih Robur",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "gabriela-mistral",
+      "title": "Gabriela Mistral",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "innokenti-annenski",
+      "title": "İnnokenti Annenski",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "isvec-edebiyati",
+      "title": "İsveç edebiyatı",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

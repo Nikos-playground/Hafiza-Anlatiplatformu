@@ -1,0 +1,27 @@
+# Bağımlılıklar ve derleme çıktıları
+# Yerel test sistemi (3000/8000/8001) açık kaldığı için diskte dururlar,
+# GitHub'a yüklenmezler.
+**/node_modules/
+**/.next/
+**/test-results/
+**/playwright-report/
+**/__pycache__/
+**/*.pyc
+
+# Yerel önbellek ve üretilen dosyalar
+**/wiki_cache/
+anlati-platformu/backend/api/data/popularity.jsonl
+anlati-platformu/backend/api/data/tts/*.wav
+**/*.log
+**/*.tmp
+**/*.bak
+
+# Yerel yapılandırma / olası sırlar
+.env
+.env.*
+!.env.example
+
+# Teslim kapsamı dışındakiler
+backups/
+anlati-platformu/mobile/
+my-tui/

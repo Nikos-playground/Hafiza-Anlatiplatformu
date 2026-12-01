@@ -1,0 +1,50 @@
+{
+  "record_id": "ulusal-arkeoloji-muzesi-madrid",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "ulusal-antropoloji-muzesi-ispanya",
+      "title": "Ulusal Antropoloji Müzesi (İspanya)",
+      "score": 0.99,
+      "reason": "Ortak kavram: spanya"
+    },
+    {
+      "id": "makedonya-ulusal-arkeoloji-muzesi",
+      "title": "Makedonya Ulusal Arkeoloji Müzesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: başkenti"
+    },
+    {
+      "id": "bilim-muzesi",
+      "title": "Bilim müzesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: spanya"
+    },
+    {
+      "id": "ulusal-arkeoloji-muzesi-tiran",
+      "title": "Ulusal Arkeoloji Müzesi (Tiran)",
+      "score": 0.99,
+      "reason": "Ortak kavram: bulunan"
+    },
+    {
+      "id": "kocaeli-arkeoloji-muzesi",
+      "title": "Kocaeli Arkeoloji Müzesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: bulunan"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "bilim-agaci",
+      "title": "Bilim Ağacı",
+      "score": 0.98,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bilim-akademisi",
+      "title": "Bilim Akademisi",
+      "score": 0.91,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

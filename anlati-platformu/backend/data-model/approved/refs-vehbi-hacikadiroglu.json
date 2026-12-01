@@ -1,0 +1,37 @@
+{
+  "record_id": "vehbi-hacikadiroglu",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "derek-parfit",
+      "title": "Derek Parfit",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "felsefe-arkivi",
+      "title": "Felsefe Arkivi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "hilmi-ziya-ulken",
+      "title": "Hilmi Ziya Ülken",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "mehmet-aydin-1943-dogumlu-siyasetci",
+      "title": "Mehmet Aydın (1943 doğumlu siyasetçi)",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "omer-naci-soykan",
+      "title": "Ömer Naci Soykan",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

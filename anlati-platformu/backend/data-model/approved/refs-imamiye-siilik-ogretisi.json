@@ -1,0 +1,50 @@
+{
+  "record_id": "imamiye-siilik-ogretisi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "bin-dokuz-yuz-seksen-dort",
+      "title": "Bin Dokuz Yüz Seksen Dört",
+      "score": 0.91,
+      "reason": "Ortak kavram: tarih"
+    },
+    {
+      "id": "carolyne-zu-sayn-wittgenstein",
+      "title": "Carolyne zu Sayn-Wittgenstein",
+      "score": 0.76,
+      "reason": "Ortak kavram: cilt"
+    },
+    {
+      "id": "irtidad",
+      "title": "İrtidad",
+      "score": 0.76,
+      "reason": "Ortak kavram: the"
+    },
+    {
+      "id": "uluslararasi-iliskiler",
+      "title": "Uluslararası ilişkiler",
+      "score": 0.73,
+      "reason": "Ortak kavram: örgütler"
+    },
+    {
+      "id": "siilik",
+      "title": "Şiilik",
+      "score": 0.7,
+      "reason": "Ortak kavram: şiilik"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "wall-street",
+      "title": "Wall Street",
+      "score": 0.61,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "londra-ekonomi-okulu",
+      "title": "Londra Ekonomi Okulu",
+      "score": 0.6,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

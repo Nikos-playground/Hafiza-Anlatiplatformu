@@ -1,0 +1,55 @@
+{
+  "id": "darulkurra",
+  "type": "E5_Event",
+  "title": "Darülkurra",
+  "time_span": {
+    "begin": "1924",
+    "end": "1924"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "tarih",
+  "core_sentence": "Darülkurra, Orta Çağ İslam ülkelerinde, Kur'an okuma yöntemlerini (tecvidi) öğreten medrese bölümüdür.",
+  "detail_sentences": [
+    "Darülkurra, Orta Çağ İslam ülkelerinde, Kur'an okuma yöntemlerini (tecvidi) öğreten medrese bölümüdür.",
+    "Ayrıca, Cami, mescit gibi yerlerin hemen yanında yapılan Kur'an okuma yeridir.",
+    "Bir tek kubbesi olan, iki göz revaklı, fevkâni bir yapı olan Darül-kurra'nın kubbesi medrese kubbelesiyle aynı düzeydedir.",
+    "Bu tür mimarî özelliklerinin yanı sıra Darül-kurra bir Kur'an ezberleme yeridir.",
+    "Hafızların Kur'an ezberi yaptırmalarının yanı sıra Arapça ve Tilavet derslerinin de verildiği bir yerdir Darül-kurra.",
+    "Darülkurraların asıl işlevi, kari denen ve Kur'an'ı en güzel biçimde okuyan kişiler ve imamlar yetiştirmekti.",
+    "Güzel okuma olayı daha 7. ve 8. yüzyıllarda önemsenmiş olup, tilavet ve kıraat birer din bilimi olarak gelişmiştir.",
+    "İlk İslam medreselerinde sürekli Kur'an okunan özel mekanlar bulunmaktaydı.",
+    "Darülkurra denen bu salonlarda, hafızlar bir tür yarış havası içerisinde farklı üslup ve makamlarda Kur'an okurlardı.",
+    "Bu tür bir eğitim hafızların sistemli biçimde yetişmelerine olanak verdiğinden, cami ve medrese vakfiyelerinde eleman alımı yapılacakken darülkurralara ve burada eğitim görenlere önemli paylar ayrılırdı.",
+    "Anadolu Selçuklu külliyelerinde darülkurralar, cami kapsamında ya da ayrı bir mekan olarak yer almıştır.",
+    "Osmanlı Devleti'nde ise yalnızca hafız yetiştiren ve Kur'an'ı ses incelikleriyle öğretmeye dönük kurumlara darülhuffaz, aynı bölümün tilavet ve kıraatın yanı sıra Arapçayı da öğreten yüksek bölümlerine ise darülkurra denildi.",
+    "Bu medreselerin ortak amacı, hafız, cüzhan, mevlidhan, imam, hatip ve müezzin yetiştirmekti.",
+    "1924 yılında medreselerin kapatılmasından sonra, gittikçe azalan darülkurra ve darülhuffaz geleneği, o zamandan bu zamana camiler, dernekler, Kur'an kursları aracılığı ile sürdürülmeye çalışılmıştır.",
+    "Osmanlı'da eğitim Medrese İlmiye sınıfı"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Dar%C3%BClkurra?oldid=37273452",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:19:46Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Darülkurra](https://tr.wikipedia.org/wiki/Dar%C3%BClkurra?oldid=37273452) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Darülkurra",
+    "oldid": 37273452,
+    "revision_timestamp": "2026-06-05T21:37:28Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Dar%C3%BClkurra?oldid=37273452",
+    "redirected_from": "Darülkurra",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Darülkurra",
+        "oldid": 37273452,
+        "permalink": "https://tr.wikipedia.org/wiki/Dar%C3%BClkurra?oldid=37273452"
+      }
+    ],
+    "record_id": "darulkurra"
+  }
+}

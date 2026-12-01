@@ -1,0 +1,52 @@
+{
+  "id": "oyun-yazari",
+  "type": "E5_Event",
+  "title": "Oyun yazarı",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "edebiyat",
+  "core_sentence": "Oyun yazarı, özellikle tiyatroda sahnelenmesi için eserler yazan kişidir.",
+  "detail_sentences": [
+    "Oyun yazarı, özellikle tiyatroda sahnelenmesi için eserler yazan kişidir.",
+    "Bazı oyun yazarları sahne uygulamalarını açık ve detaylı olarak ifade ederken, bazıları daha esnek şekilde yazabilir.",
+    "Örneğin Samuel Beckett eserlerinin nasıl oynanacağını özellikle belirtir ama Anton Çehov'un oyunları farklı uygulamalara imkân bırakır.",
+    "Bazı oyun yazarlarının tarz olarak sahnelenmesi neredeyse imkânsız eserler yazması tartışma konusudur.",
+    "Bazı oyun yazarları belli gruplar ya da sahneler için yazabilirler.",
+    "Bu da oyunların içerik ve formuna etki eder.",
+    "Örneğin William Shakespeare belli bir grup ve izleyici kitlesini düşünerek yazmıştır.",
+    "Ama genellikle oyun yazarlığı esnek bir edebiyat üretimi olarak ön plana çıkar.",
+    "Günümüzde oyun yazarları televizyon ya da sinema için de yazmaktadır.",
+    "Ya da yazılan oyunlar uyarlanarak kullanılmaktadır.",
+    "Fakat senarist ile oyun yazarı birbirine karıştırılmamalıdır.",
+    "Yazılan eserin amacı ve kullanılacağı ortam eseri etkileyeceğinden bir senaristten ve oyun yazarından beklenenler farklı olacaktır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Oyun_yazar%C4%B1?oldid=30995659",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:48:27Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Oyun yazarı](https://tr.wikipedia.org/wiki/Oyun_yazar%C4%B1?oldid=30995659) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Oyun yazarı",
+    "oldid": 30995659,
+    "revision_timestamp": "2024-01-06T20:03:26Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Oyun_yazar%C4%B1?oldid=30995659",
+    "redirected_from": "Oyun yazarı",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Oyun yazarı",
+        "oldid": 30995659,
+        "permalink": "https://tr.wikipedia.org/wiki/Oyun_yazar%C4%B1?oldid=30995659"
+      }
+    ],
+    "record_id": "oyun-yazari"
+  }
+}

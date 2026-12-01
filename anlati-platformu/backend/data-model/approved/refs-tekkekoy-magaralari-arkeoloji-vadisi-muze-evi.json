@@ -1,0 +1,50 @@
+{
+  "record_id": "tekkekoy-magaralari-arkeoloji-vadisi-muze-evi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "tekkekoy-magaralari-arkeoloji-vadisi",
+      "title": "Tekkeköy Mağaraları Arkeoloji Vadisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: edilmesiyle"
+    },
+    {
+      "id": "bafra-arkeoloji-ve-etnografya-muzesi",
+      "title": "Bafra Arkeoloji ve Etnografya Müzesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: edilmesiyle"
+    },
+    {
+      "id": "alanya-arkeoloji-muzesi",
+      "title": "Alanya Arkeoloji Müzesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: çağı"
+    },
+    {
+      "id": "pamukkale-arkeoloji-muzesi",
+      "title": "Pamukkale Arkeoloji Müzesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: yapılan"
+    },
+    {
+      "id": "arkeoloji-ve-etnografya-muzesi",
+      "title": "Arkeoloji ve Etnografya Müzesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: orta"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "ahmet-arif-edebiyat-muzesi",
+      "title": "Ahmet Arif Edebiyat Müzesi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kur-an",
+      "title": "Kur'an",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "bakim-etigi",
+  "type": "E5_Event",
+  "title": "Bakım etiği",
+  "time_span": {
+    "begin": "1960",
+    "end": "1960"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "felsefe",
+  "core_sentence": "Bakım etiği, özen etiği ya da bakım/özen etiği kadınlara duyulan saygınlığı, kadın çalışmalarının ahlak felsefesi açısından önemini ve ahlak felsefesinin bazı temel problemlerine kadın bakış açısının verebileceği cevapları merkezi bir konuma yerleştirerek ahlak felsefesinde alternatif bir bakış açısı sunmayı başarmış önemli bir yaklaşımdır.",
+  "detail_sentences": [
+    "Bakım etiği, özen etiği ya da bakım/özen etiği kadınlara duyulan saygınlığı, kadın çalışmalarının ahlak felsefesi açısından önemini ve ahlak felsefesinin bazı temel problemlerine kadın bakış açısının verebileceği cevapları merkezi bir konuma yerleştirerek ahlak felsefesinde alternatif bir bakış açısı sunmayı başarmış önemli bir yaklaşımdır.",
+    "Bu bakımdan bakım/özen etiği, geleneksel etik teorilerden oldukça uzak ve eleştirel bir yaklaşım olarak ortaya çıkmıştır.",
+    "Bakım/özen etiği, özellikle Batı düşünce tarihi içerisinde 1960'lara kadar dayanan feminist düşünce hareketlerinden kaynaklanarak geliştirilmiştir.",
+    "Bakım/özen etiğini geleneksel etik teorilerden ayıran temel özellikler için, belirtmek gerekir ki, bu alanda çalışan herkesin bakış açısını kapsayacak tek bir bakım/özen etiği tanımından bahsetmek zordur.",
+    "Farklı teorisyenler, çalışma alanlarına özel problemler çerçevesinde ve kendi teorik çerçeveleri içerisinde bakım/özen etiğini değişik şekillerde yorumlamışlardır.",
+    "Fakat her ne kadar bakım/özen etiği anlayışına dayanarak oluşturulmuş farklı bakış açıları olsa da, bakım/özen etiğini diğer etik teorilerden ayıran bir takım ortak özellikler üzerinden bu yaklaşımı tanımlamak mümkündür.",
+    "Örneğin deontolojik etik teorileri öncelikli olarak, herhangi bir durumda ne tür davranışlar sergilenmesi gerektiğine odaklanır.",
+    "Bu gereklilik durumu, belirli durumlarda sergilenmesi beklenen belirli davranışları ortaya koyar.",
+    "Bir başka ifadeyle, deontolojik etiğin ilk amacı, yapmakla yükümlü olunan davranışları belirlemeye odaklıdır.",
+    "Kant da etik teorisini bu tür bir yaklaşım içerisinde oluşturur.",
+    "Bakım/özen etiğinin savunucularına göre, insan özellikle hayatının ilk dönemlerinde yaşamsal düzeyde başkalarına bağlıdır ve bu durum ihtiyaç sahibi olan kişinin ihtiyaçlarını anlama ve bu ihtiyaçları karşılama sorumluluğu taşıyan diğer kişilerin ahlaki yükümlülüğünü ortaya koyar.",
+    "İşte bu zorunlu bağımlılık ya da ahlaki yükümlülük, hiçbir evrensel etik prensibe dayanmaksızın insanın doğası içerisinde kendiliğinden ortaya çıkan bir durumdur."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Bak%C4%B1m_eti%C4%9Fi?oldid=32730760",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:36:10Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Bakım etiği](https://tr.wikipedia.org/wiki/Bak%C4%B1m_eti%C4%9Fi?oldid=32730760) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Bakım etiği",
+    "oldid": 32730760,
+    "revision_timestamp": "2024-05-10T13:38:05Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Bak%C4%B1m_eti%C4%9Fi?oldid=32730760",
+    "redirected_from": "Bakım etiği",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Bakım etiği",
+        "oldid": 32730760,
+        "permalink": "https://tr.wikipedia.org/wiki/Bak%C4%B1m_eti%C4%9Fi?oldid=32730760"
+      }
+    ],
+    "record_id": "bakim-etigi"
+  }
+}

@@ -1,0 +1,14 @@
+# Genel disiplin şablonu — GÖREV 10
+# Şablonlar anlatı üretimini yönlendirir; dış model/API kullanılmaz.
+discipline: genel
+tone: "açık, kaynaklı, ölçülü"
+lead: "{title} için {discipline} bağlamı"
+core_pattern: "{core_sentence}"
+detail_intro: "Bağlam"
+detail_pattern: "{sentence}"
+closing: "Kaynak: Vikipedi kalıcı revizyonu; metin lisansı ayrı gösterilir."
+citation_required: true
+forbidden:
+  - "Kaynakta olmayan tarih/kisi/yer ekleme"
+  - "Telif durumu belirsiz medya kullanma"
+  - "Yayın veya prod dağıtım kararı verme"

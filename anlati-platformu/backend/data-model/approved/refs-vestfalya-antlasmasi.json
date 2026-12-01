@@ -1,0 +1,50 @@
+{
+  "record_id": "vestfalya-antlasmasi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "westphalia-1648",
+      "title": "Westphalia Barışı: modern devletler",
+      "score": 0.99,
+      "reason": "Ortak kavram: spanya"
+    },
+    {
+      "id": "kuzey-hacli-seferleri",
+      "title": "Kuzey Haçlı Seferleri",
+      "score": 0.99,
+      "reason": "Ortak kavram: karşı"
+    },
+    {
+      "id": "i-dunya-savasi",
+      "title": "I. Dünya Savaşı",
+      "score": 0.99,
+      "reason": "Ortak kavram: yıl"
+    },
+    {
+      "id": "versay-baris-antlasmasi",
+      "title": "Versay Barış Antlaşması",
+      "score": 0.99,
+      "reason": "Ortak kavram: mayıs"
+    },
+    {
+      "id": "ataturk-1919",
+      "title": "Mustafa Kemal ve Kurtuluş Savaşı",
+      "score": 0.99,
+      "reason": "Ortak kavram: mayıs"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "kiz-cocugu-siir",
+      "title": "Kız Çocuğu (şiir)",
+      "score": 0.91,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "nobel-edebiyat-odulu-sahipleri-listesi",
+      "title": "Nobel Edebiyat Ödülü sahipleri listesi",
+      "score": 0.89,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

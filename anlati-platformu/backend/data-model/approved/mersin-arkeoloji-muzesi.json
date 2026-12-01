@@ -1,0 +1,60 @@
+{
+  "id": "mersin-arkeoloji-muzesi",
+  "type": "E5_Event",
+  "title": "Mersin Arkeoloji Müzesi",
+  "time_span": {
+    "begin": "2000",
+    "end": "2000"
+  },
+  "actors": [],
+  "place": "Dünya",
+  "discipline": "antropoloji",
+  "core_sentence": "Mersin Arkeoloji Müzesi veya Mersin Müzesi, Mersin'in merkez ilçelerinden Yenişehir ilçesi sahilinde, Muğdat Camii hemen güneyinde ve Deniz Müzesinin yanında bulunan arkeoloji müzesidir ve ildeki en büyük müze olma özelliği taşır.",
+  "detail_sentences": [
+    "Mersin Arkeoloji Müzesi veya Mersin Müzesi, Mersin'in merkez ilçelerinden Yenişehir ilçesi sahilinde, Muğdat Camii hemen güneyinde ve Deniz Müzesinin yanında bulunan arkeoloji müzesidir ve ildeki en büyük müze olma özelliği taşır.",
+    "Sonrasında ise Mersin ilinde 4 arkeoloji müzesi kurulmuştur. Tarsus, Anamur ve Silifke müzeleri ve Mersin Arkeoloji Müzesi bu müzeler arasındadır.",
+    "Arkeoloji müzesi olarak kurulan müze etnografya bölümüne de sahiptir.",
+    "Kuzeyinde Muğdat Camisi, batısında ise Mersin Deniz Müzesi yer alır.",
+    "Mersin, Bakır Çağından itibaren yerleşim görmüş olup ilde birçok antik yerleşim yeri bulunmaktadır.",
+    "Mersin'deki eserlerden antik olanlar uzunca bir süre farklı müzelerde teşhir edildi.",
+    "Üst katında ise Soli, Elaiussa Sebaste, Yumuktepe, Öküzlü gibi Mersin yöresi antik eserleri teşhir edilmektedir.",
+    "1978 yılında kurulan müze Eski Halk Evi binasının doğu kısmına taşınmasının ardından ilk kez 1991'de ve yenilenmesinin ardından 2001 yılında ziyarete açılmıştır.",
+    "Teşhir salonlarının yetersizliği sebebi ile yeni müze, 18 Mayıs 2017 tarihinde hizmete açılmıştır.",
+    "1435 adet arkeolojik, etnografik ve sikke, müze binasında teşhir edilmesinin yanı sıra teşhir ve depolarda envanteri yapılmış, 6095 adet arkeolojik eser, 24904 adet sikke, 890 adet etnografik eser ve 440 mühür ile toplamda 32464 adet eser bulunmaktadır.",
+    "Müze binası, Yenişehir merkez ilçede Adnan Menderes Bulvarı üzerinde koordinatlarındadır.",
+    "Teşhir salonları ve yönetim birimlerinin yanı sıra, bir kütüphanesi, bir küçük bir konferans salonu, turistik eşyaların satıldığı bir satış reyonu ile çocuk oyun odası vardır.",
+    "M.Ö. 7000 yıllarına kadar uzanan Yumuktepe höyüğü eserleri ile Soli antik kentinden çıkarılan eserler ile Ayaş Elaiusse Sebaste kazısından gelen eserler, yeni müze binasında sergilenmektedir.",
+    "Müze binası, Bakır çağı, Tunç çağı, Demir çağı, Roma –Bizans dönemleri, Selçuklu, Osmanlı ve Türkiye Cumhuriyeti dönemine ait özet metinler ve resimler kronolojik bir sıra ile verilen uzun bir zaman tüneline sahiptir.",
+    "Müze binasının alt katında Cilalı Taş devrine ait konut (diorama) maketi, antik zeytin atölyesi, amfora havuzu tanıtılmaktadır.",
+    "En ilginç eserlerden biri Bozyazı ilçesinden getirilmiş olan Helenistik Nagidos yazıtıdır.",
+    "Çeşitli heykel ve sütun başlıklarının yanı sıra, bir de Yörük yaşantısına ait etnografya bölümü vardır.",
+    "4 tanesi UNESCO Dünya Mirası aday listesinde yer almaktadır.",
+    "Bahçesiyle birlikte 7 dekardan daha geniştir ve iki katlı bir binadır.",
+    "Bazı taş eserler müze bahçesindeyken kimi eserler de vitrin içerisindedir.",
+    "Bu bölümde Yumuktepe dolaylarından hug adı verilen bir kulübe de teşhir edilmektedir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Mersin_Arkeoloji_M%C3%BCzesi?oldid=36879994",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Mersin Arkeoloji Müzesi](https://tr.wikipedia.org/wiki/Mersin_Arkeoloji_M%C3%BCzesi?oldid=36879994) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Mersin Arkeoloji Müzesi",
+    "oldid": 36879994,
+    "revision_timestamp": "2026-03-08T00:21:54Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Mersin_Arkeoloji_M%C3%BCzesi?oldid=36879994",
+    "redirected_from": "Mersin Arkeoloji Müzesi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Mersin Arkeoloji Müzesi",
+        "oldid": 36879994,
+        "permalink": "https://tr.wikipedia.org/wiki/Mersin_Arkeoloji_M%C3%BCzesi?oldid=36879994"
+      }
+    ]
+  }
+}

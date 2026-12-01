@@ -1,0 +1,50 @@
+{
+  "record_id": "derek-parfit",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "e-e-evans-pritchard",
+      "title": "E. E. Evans-Pritchard",
+      "score": 0.99,
+      "reason": "Ortak kavram: birçok"
+    },
+    {
+      "id": "onatas-filozof",
+      "title": "Onatas (filozof)",
+      "score": 0.99,
+      "reason": "Ortak kavram: birçok"
+    },
+    {
+      "id": "alain-filozof",
+      "title": "Alain (filozof)",
+      "score": 0.99,
+      "reason": "Ortak kavram: felsefe"
+    },
+    {
+      "id": "martin-luther",
+      "title": "Martin Luther",
+      "score": 0.9,
+      "reason": "Ortak kavram: yazar"
+    },
+    {
+      "id": "avicenna-1025",
+      "title": "İbn Sina: Kanun (Tıp)",
+      "score": 0.89,
+      "reason": "Ortak kavram: felsefe"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "robert-hooke",
+      "title": "Robert Hooke",
+      "score": 0.86,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "autodesk-maya",
+      "title": "Autodesk Maya",
+      "score": 0.85,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

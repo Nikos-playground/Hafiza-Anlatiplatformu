@@ -1,0 +1,62 @@
+{
+  "id": "catiski",
+  "type": "E5_Event",
+  "title": "Çatışkı",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "mantik",
+  "core_sentence": "Çatışkı ya da Antinomi (Yunanca αντι-, karşı ve νομος, yasa) sözcük anlamı olarak iki yasanın gerçekte ya da görünüşte birbirleriyle uyuşmazlığıdır.",
+  "detail_sentences": [
+    "Çatışkı ya da Antinomi (Yunanca αντι-, karşı ve νομος, yasa) sözcük anlamı olarak iki yasanın gerçekte ya da görünüşte birbirleriyle uyuşmazlığıdır.",
+    "Mantık ve epistemoloji'de geçen ve genel olarak bir paradoksu ya da çözümsüz bir çelişkiyi tanımlamak için kullanılan bir terimdir.",
+    "Aynı anda ve ölçüde geçerli iki önermenin birbirinin yerine konulamazlığı durumunu ifade eder.",
+    "Kant felsefesinde bu terim özel bir önem kazanmıştır.",
+    "Kant çatışkı terimini duyusal algı evrenine ya da deneysel (fenomenal) evrene özgü aklın kategori ve kriterlerini, saf düşünce evrenine uygulamanın akla yatkın olduğu kadar da çelişkili olan sonuçlarını tanımlamak için kullanır.",
+    "Kant'ın epistemolojik çalışması, deneyin olanaklılık koşullarının belirlenmesi üzerine kuruludur.",
+    "Dolayısıyla da aklın olanaklı deney alanı ötesinde ortaya bir bilgi koymak mümkün olmadığı tezinden hareketle, Kant, bu terimi öne sürer ve bu alana ilişkin önermelerin kaçınılmaz olarak aporik/çatışkılı olduğunu belirtir.",
+    "Çünkü bu tür önermeler eşit ölçüde geçerli ya da geçersiz karşıt-önermelerle karşılaştırılabilir.",
+    "Zaman, sonsuzluk, gerçek, öncesizlik-sonrasızlık gibi pek çok kavram ve kategoride çatışkılı önermeler ortaya konulabilir.",
+    "Bu tanımlamalar Kant'ın bilimsel ve felsefi araştırmanın sınırlarını belirlemek için oluşturduğu eleştirel çalışmaların bir parçasıdır.",
+    "Kant her ne kadar karşı-tezi savunanlar tarafından gerçek olduğu tasarlansa da ya da eleştirel bir aydınlamadan geçmeden akla gerçek gibi görünse de hiçbir durumda çelişkinin gerçek olmadığını söyleyerek bu çelişkileri çözdüğünü savunmuştur.",
+    "Dolayısıyla bu gibi konularda birbiriyle çelişen ve eşit düzeyde güçlü argümanlara sahip olan karşıt görüşlerin etkisiyle insan aklının kendisiyle sürekli bir savaşım içinde olduğu görüşünü sıklıkla yapıldığı gibi Kant'a atfetmek yanlıştır.",
+    "Kant'a göre sorun, fenomenler ve numenler dünyasının birbirleri ile karıştırılmasından ortaya çıkmaktadır.",
+    "Kendinde şeyler olarak numenler akılsal kavrayışın ötesindedir ve aslında akılcı bir kozmoloji olası değildir.",
+    "Çatışkıların, mantıksal akıl yürütmenin sınırlarına önem vermediği de tartışılabilir.",
+    "Çünkü bir (varsayımsal) sınırlama olduğu sonucu çatışkıdan mantıksal akıl yürütme ile çıkarılır; dolayısıyla mantıksal akıl yürütmenin geçerliliği konusundaki herhangi bir sınırlama, mantıksal akıl yürütmenin sınırları olduğu konusundaki sonucun geçerliliğine de bir sınırlama getirir.",
+    "Kısacası çatışkıların sonucunda ortaya çıkan mantıksal akıl yürütmenin geçerliliği konusu yalnızca o çatışkı için bağlayıcıdır ve mantık alanının genelini bağlamaz.",
+    "Çatışkıları mantıksal alanın içindeki düzensizlikler olarak görebiliriz.",
+    "Bu düzensizlikler kendileri içinde izole olup alanın geneli üzerinde etkisi yoktur.",
+    "Dolayısıyla da çatışkıların bu süreksizlik olarak beliren konumu klasik mantığın \"ex falso quodlibet\" (yanlıştan ehven çıkar) yasası ile uyuşmazlık içinde olmalarına neden olur.",
+    "Matematiksel mantık içinde de çatışkılar ortaya çıktıkları formel sistemlerde rahatsız edici ve hatta yıkıcı bir unsur oluştururlar.",
+    "Bertrand Russell'ın Gottlob Frege'nin çalışmalarından çıkardığı ve Russell’ın paradoksu diye bilinen durum buna bir örnektir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/%C3%87at%C4%B1%C5%9Fk%C4%B1?oldid=34767990",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:13:03Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Çatışkı](https://tr.wikipedia.org/wiki/%C3%87at%C4%B1%C5%9Fk%C4%B1?oldid=34767990) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Çatışkı",
+    "oldid": 34767990,
+    "revision_timestamp": "2025-02-09T11:26:07Z",
+    "permalink": "https://tr.wikipedia.org/wiki/%C3%87at%C4%B1%C5%9Fk%C4%B1?oldid=34767990",
+    "redirected_from": "Çatışkı",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Çatışkı",
+        "oldid": 34767990,
+        "permalink": "https://tr.wikipedia.org/wiki/%C3%87at%C4%B1%C5%9Fk%C4%B1?oldid=34767990"
+      }
+    ],
+    "record_id": "catiski"
+  }
+}

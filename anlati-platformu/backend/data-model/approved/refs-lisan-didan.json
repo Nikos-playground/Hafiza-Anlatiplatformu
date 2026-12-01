@@ -1,0 +1,19 @@
+{
+  "record_id": "lisan-didan",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "ali-hamenei",
+      "title": "Ali Hamenei",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ekber-hasimi-rafsancani",
+      "title": "Ekber Haşimi Rafsancani",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

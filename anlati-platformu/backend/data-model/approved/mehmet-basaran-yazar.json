@@ -1,0 +1,54 @@
+{
+  "id": "mehmet-basaran-yazar",
+  "type": "E5_Event",
+  "title": "Mehmet Başaran (yazar)",
+  "time_span": {
+    "begin": "1926",
+    "end": "2015"
+  },
+  "actors": [],
+  "place": "İstanbul",
+  "discipline": "edebiyat",
+  "core_sentence": "Mehmet Başaran (25 Nisan 1926, Kırklareli - 27 Haziran 2015, İstanbul), köy edebiyatı hareketinin şiirdeki temsilcilerinden biri olan şair, eğitimci ve yazardır.",
+  "detail_sentences": [
+    "Mehmet Başaran (25 Nisan 1926, Kırklareli - 27 Haziran 2015, İstanbul), köy edebiyatı hareketinin şiirdeki temsilcilerinden biri olan şair, eğitimci ve yazardır.",
+    "1926'da Kırklareli'nin Lüleburgaz ilçesindeki Ceylanköy'de doğdu.",
+    "Kepirtepe Köy Enstitüsü'nü (1943) ve Hasanoğlan Yüksek Köy Enstitüsü'nü bitirdi (1946).",
+    "Köy Enstitülü Hatun Birsen Başaran ile evlendi.",
+    "Askerliğini yaparken Yedeksubay Okulu'ndan çavuşa çıkarıldı.",
+    "Köy enstitüsü öğretmenliği, gezici başöğretmenlik, ilkokul öğretmenliği, Türkçe öğretmenliği yaptı ve Türkiye Öğretmenler Sendikası'nın (TÖS) kuruluş çalışmalarına katıldı, 1979'da emekli oldu.",
+    "1950'li ve 1960'lı yıllarda güçlenen köy edebiyatı hareketinin şiirdeki önde gelen temsilcilerinden birisidir.",
+    "İlk şiiri Köy Enstitüleri Dergisinde yer aldı.",
+    "Adam Sanat, Gösteri, Kıyı, Varlık, Yansıma, Yazko Edebiyat, Yeditepe, Yeni Biçem, Yeni Ufuklar ve Yücel gibi dergilerde şiirleri yayınlandı.",
+    "Toplumcu düşünceyi didaktizme düşmeden şiirlerine sindirmeyi bildi.",
+    "Şiirlerinde direnme ve umut temalarını iç içe işledi.",
+    "Aynı temalar gözlem ve deneyimleriyle bütünleşmiş olarak Ahlat Ağacı ve Nisan Haritasından sonra şiir kitaplarına damgasını vurdu.",
+    "27 Haziran 2015 tarihinde hayatını kaybeden Başaran'ın cenazesi doğduğu yer olan Ceylanköy'de toprağa verildi.",
+    "1970 TRT Sanat Ödülleri Yarışması başarı ödülü 1979 Orhan Kemal Roman Armağanı Eserleri."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Mehmet_Ba%C5%9Faran_%28yazar%29?oldid=38715257",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:35:43Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Mehmet Başaran (yazar)](https://tr.wikipedia.org/wiki/Mehmet_Ba%C5%9Faran_%28yazar%29?oldid=38715257) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Mehmet Başaran (yazar)",
+    "oldid": 38715257,
+    "revision_timestamp": "2026-11-27T21:43:04Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Mehmet_Ba%C5%9Faran_%28yazar%29?oldid=38715257",
+    "redirected_from": "Mehmet Başaran (yazar)",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Mehmet Başaran (yazar)",
+        "oldid": 38715257,
+        "permalink": "https://tr.wikipedia.org/wiki/Mehmet_Ba%C5%9Faran_%28yazar%29?oldid=38715257"
+      }
+    ],
+    "record_id": "mehmet-basaran-yazar"
+  }
+}

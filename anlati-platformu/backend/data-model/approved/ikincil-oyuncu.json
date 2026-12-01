@@ -1,0 +1,59 @@
+{
+  "id": "ikincil-oyuncu",
+  "type": "E5_Event",
+  "title": "İkincil oyuncu",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "edebiyat",
+  "core_sentence": "İkincil oyuncu veya Deuteragonist (Yunanca: δευτεραγωνιστής, deuteragonistes, ikinci aktör), edebiyatta üçüncü aktör olan tritagonistten önce gelen ikinci en önemli karakterdir.",
+  "detail_sentences": [
+    "İkincil oyuncu veya Deuteragonist (Yunanca: δευτεραγωνιστής, deuteragonistes, ikinci aktör), edebiyatta üçüncü aktör olan tritagonistten önce gelen ikinci en önemli karakterdir.",
+    "Deuteragonist kurgudaki komplo ve uyuşmazlıklara göre ana karakter olan protagonistten yana veya karşıt durumda rol alabilir.",
+    "Kurguyu geliştirebilmek için başvurulan ikinci en önemli karakterdir.",
+    "Aristoteles eseri Poetika'da şöyle söylemektedir; (1449a15).",
+    "Yunan Draması sadece bir aktör (protagonist) ve dansçıların korosu ile başladı.",
+    "Oyun yazarı Eshilos deuteragonist'u tanıttı.",
+    "Böylece ilk defa bir oyunda aktörlerin sayısını birken ikiye çıkartan kişi Eshilos olmuştur.",
+    "Eshilos'un çabaları, karakterler arasındaki etkileşim ve diyologları ön plana çıkartmıştır ve Sofokles ve Euripides gibi çağın diğer önemli oyun yazarlarına öncü olarak sembolleşmiş oyunların çıkartılmasını sağlamıştır..",
+    "Eski Yunan draması sadece üç aktör (protagonist, deuteragonist ve tritagonist) ve ilave olarak bir korodan oluştuğu için, oyunlarda her oyuncu genellikle birkaç parça birden oynadı.",
+    "Örneğin, Sofokles'in Kral Oedipus oyununda, protagonist en çok rol alan Kral Oedipus'dur.",
+    "Deuteragonist ise Jocasta rolüyle Kral'ın annesi ve karısı rolünde olduğu kadar çoban ve mesajcı rollerini de oynar.",
+    "Oidipus'un birçok kez karşısında yer aldığı ve hikâyenin orta kısmını dolduran bir oyunculuk sergilediği için Jocasta bu oyunda kesinlikle temel rollerden birisidir.",
+    "Jocasta'nın arka planda kaldığı vakitler ise çoban ve mesajcı sahnededir ve bu iki rol de aynı aktör tarafından canlandırılabilir..",
+    "Edebi olarak, ikincil oyuncu genellikle protagonist için \"yardımcı\" rolünü üstlenir.",
+    "Huckleberry Finn'in Maceraları romanında, Huckleberry Finn, protagonist (ana karakter)'ken, O'na sürekli eşlik eden karakter Jim'dir.",
+    "Bu hikâyede Tom Sawyer, tritagonist (üçüncül karakterdir).",
+    "Bazen de deuteragonist, Harry Potter ve Felsefe Taşı'ndaki Profesör Quirrell'ın, Voldemort'u gizlemesinde olduğu gibi, gerçek karşıt kişiyi gizleyen karşıt kişi olarak rol alabilir.",
+    "Pek çok film ve televizyon dizileri, ikincil oyuncu karakterini, daha karmaşık bir komplo örmek ve ana karakterizasyonun ilerleyebilmesi için kullanırlar.",
+    "Alias dizisinden Michael Vaughn, Avatar: Son Havabükücü filminde Prens Zuko, Fullmetal Alchemist mangasında Alphonse Elric ve Code Geass animesinde Suzaku Kururugi bunlara örnek olarak verilebilir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında. Artık cümleler denetimde kaldırıldı.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/%C4%B0kincil_oyuncu?oldid=33902772",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:27:25Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - İkincil oyuncu](https://tr.wikipedia.org/wiki/%C4%B0kincil_oyuncu?oldid=33902772) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "İkincil oyuncu",
+    "oldid": 33902772,
+    "revision_timestamp": "2024-09-27T15:34:08Z",
+    "permalink": "https://tr.wikipedia.org/wiki/%C4%B0kincil_oyuncu?oldid=33902772",
+    "redirected_from": "İkincil oyuncu",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "İkincil oyuncu",
+        "oldid": 33902772,
+        "permalink": "https://tr.wikipedia.org/wiki/%C4%B0kincil_oyuncu?oldid=33902772"
+      }
+    ],
+    "record_id": "ikincil-oyuncu"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "id": "bilim-merkezi",
+  "type": "E5_Event",
+  "title": "Bilim merkezi",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "bilim",
+  "core_sentence": "Bilim merkezi veya bilim merkezleri, özellikle çocukların ve genç neslin bilime, bilimsel düşünceye, gelişen teknolojilere karşı ilgilerini artırmak ve yakından takip etmelerini sağlamak; bilgi, beceri ve üretim yeteneklerinin gelişmesine aktif, uygulamalı ve deneyimsel eğitim ve öğretim ile katkıda bulunmak amacıyla eğitim sağlayan ortamlara verilen isimdir.",
+  "detail_sentences": [
+    "Bilim merkezi veya bilim merkezleri, özellikle çocukların ve genç neslin bilime, bilimsel düşünceye, gelişen teknolojilere karşı ilgilerini artırmak ve yakından takip etmelerini sağlamak; bilgi, beceri ve üretim yeteneklerinin gelişmesine aktif, uygulamalı ve deneyimsel eğitim ve öğretim ile katkıda bulunmak amacıyla eğitim sağlayan ortamlara verilen isimdir.",
+    "Teknolojik gelişmelere uyum sağlayan ve bilimsel ilkeleri benimseyip pratik olarak uygulayan bir toplumun oluşması için sadece kitaplarda okumaya değil, hayata geçirmeye ve üzerinde düşünmeye ihtiyaç vardır.",
+    "Bilim merkezleri de bu politikalar doğrultusunda kurulmaktadır.",
+    "Bu merkezlerdeki temel amaç; toplumun bilim ve teknolojiyi daha etkili bir şekilde anlaması ve takipçisi olmalarıdır.",
+    "Bu merkezlerin özelliklerine bakacak olursak; Fen, yaşam bilimi, mühendislik, matematik, sağlık ve sanayi alanında yapılanabilmektedir.",
+    "Tarihi konular yerine günlük konulara yoğunlaşırlar.",
+    "Ziyaretçilerin deneylere katılmalarına özen gösterilir ve bunun için rahat bir etkileşim ortamı hazırlanır.",
+    "Bilim merkezlerinde öğretim yapmaktan çok etkili öğrenme için gerekli şartları sağlamak amaçlanmaktadır.",
+    "Bu merkezlerde aktarılmak istenilen kavram, teori ve bağıntılar etkili ve ilgi çekici deney düzenekleri ile aktif katılım sağlanarak kazandırılmaya çalışılır.",
+    "Deneyi yapan öğrenci neden ve sonuçları görür, eğişkenleri değiştirerek aralarında bulunan ilişkileri kavrar.",
+    "Ayrıca deney düzeneklerinin çalıştırılabilmesi için süreci ve yöntemi anlaması gerekir.",
+    "Bu süreçte de bilim merkezi eğitim etkinlikleri ve eğitimcilerine önemli sorumluluklar düşmektedir.",
+    "Bilim eğitimindeki reform hareketleri bilim merkezi organizasyonları büyük ilerleme sağlamaktadır.",
+    "Bilim merkezleri amaçları ile bilim eğitimine yön vermektedir.",
+    "Bu yüzden toplumun şekillenmesinde önemli bir sorumluluğa sahiptir.",
+    "Çalışmalar fen eğitimindeki reformun daha çok okul dışı etkinliklere yaklaştığını göstermekte, etkileşimli bilim merkezleri fen eğitiminin temel anlayışı üzerinde etkili olmaktadır ve bu etkiler çevresel değişimleri de beraberinde getirdiğini desteklemektedir Bilim merkezleri bilimi anlama, olumlu tutum geliştirme ve bilimsel davranışları arttırma anlamında olumlu etkiye sahiptir.",
+    "Bilim merkezleri, farklı yaş gruplarından ve farklı birikime sahip bireyleri bilimle buluşturarak, bilim ve teknolojiyi toplum için anlaşılır ve ulaşılır bir hale getirmeyi ve bilim ve teknolojinin önemini toplum gözünde artırmayı amaçlayan; deneysel ve uygulamalı etkinlikler içeren, ziyaretçilerini denemeye ve keşfetmeye teşvik eden; kamu yararı gözeten, kar elde etmek amacıyla kurulmayan, kamu ya da özel sektör kaynakları ile finanse edilen merkezlerdir.",
+    "Sessiz ortamlarda, cam vitrinlerin ardında sergilenen, dokunulması yasak objelerden oluşan klasik müze kavramının aksine bilim merkezleri ziyaretçilere aktif şekilde gezebilecekleri, dokunabilecekleri, deneyebilecekleri sergiler ve dinamik ortamlar sunmaktadır.",
+    "Bilim merkezleri, günlük olaylara bilimsel bir bakış açısıyla yaklaşabilme yönünde bir ufuk açmaktadır.",
+    "Herkesin yaratıcı düşünebileceğini ve yaratıcı düşünme becerilerini geliştirebileceğini göstermektedir.",
+    "Özellikle küçük yaştaki ziyaretçilerin kendi başlarına karar verebilen ve sorumluluk sahibi bireyler olmalarına katkı sağlamaktadır.",
+    "Dünyada yaklaşık 3000 bilim merkezi bulunmaktadır.",
+    "Bu bilim merkezleri her yıl 300 milyonun üzerinde ziyaretçi çekmektedir.",
+    "Dünyadaki bilim merkezlerinin ortak bir çatı altında toplandığı bilim merkezi birlikleri bulunmaktadır.",
+    "Bu birlikler, bilim merkezleri arasında bilgi akışı; konferans, toplantı ve çeşitli konularda eğitimlerin düzenlenmesi; bülten vb. basılı yayınların hazırlanması; geçici sergilerle ilgili veritabanı oluşturulması; bilim merkezlerini bir araya getiren çeşitli projelerin yürütülmesi gibi görevler üstlenirler.",
+    "Türkiye'de Bilim Merkezi Destek Programları.",
+    "TÜBİTAK, bilim merkezlerinin toplumumuzda bilim kültürünü yaygınlaştırmak için son derece kritik bir rol üstleneceği öngörüsünden yola çıkarak, Türkiye'de bu merkezlerin kurulmasını ve yıllar içinde sayılarının artırılmasını hedeflemektedir.",
+    "Bu amaç doğrultusunda, Bilim ve Teknoloji Yüksek Kurulunun 23. toplantısında özellikle çocukların ve gençlerin bilime olan ilgi ve meraklarını artıracak, teknolojiyi daha doğru kullanmalarını sağlayacak bilim merkezlerinin 2016 yılı itibarıyla tüm büyükşehirlerde, 2023 yılı itibarıyla da tüm illerde kurulmasına yönelik çalışmaların yerel yönetimlerle işbirliği halinde gerçekleştirilmesine karar verilmiştir.",
+    "2014 yılı Akparti seçim beyannamesinde bilim merkezleri bir başlık altında ele alınarak yaygınlaştırılması kararı alınmıştır: \"Sokakta çalışan çocuklarımızı eğitim hayatına kazandırdık.",
+    "Bilim merkezleri ile çocuklarımızın bilimin temellerini görerek, dokunarak, yaşayarak kavramalarını ve bilimi sevmelerini sağlıyoruz.\" Bu kapsamda inşaat faaliyetini Büyükşehir Belediyelerinin yüklenmesi ve Tübitak tarafından bilim merkezi tasarım ve sergi ünitelerinin tedarik edilerek donatılması yoluyla merkez kurulumları artmıştır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Bilim_merkezi?oldid=38594111",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:13:05Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Bilim merkezi](https://tr.wikipedia.org/wiki/Bilim_merkezi?oldid=38594111) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Bilim merkezi",
+    "oldid": 38594111,
+    "revision_timestamp": "2026-11-14T09:31:39Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Bilim_merkezi?oldid=38594111",
+    "redirected_from": "Bilim merkezi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Bilim merkezi",
+        "oldid": 38594111,
+        "permalink": "https://tr.wikipedia.org/wiki/Bilim_merkezi?oldid=38594111"
+      }
+    ],
+    "record_id": "bilim-merkezi"
+  }
+}

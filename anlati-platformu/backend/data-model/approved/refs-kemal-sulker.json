@@ -1,0 +1,49 @@
+{
+  "record_id": "kemal-sulker",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "ahmet-caferoglu",
+      "title": "Ahmet Caferoğlu",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "besir-ayvazoglu",
+      "title": "Beşir Ayvazoğlu",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bilge-karasu",
+      "title": "Bilge Karasu",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "fazil-husnu-daglarca",
+      "title": "Fazıl Hüsnü Dağlarca",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "hilmi-yavuz",
+      "title": "Hilmi Yavuz",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "isa-kucuk",
+      "title": "İsa Küçük",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ismail-hikmet-ertaylan",
+      "title": "İsmail Hikmet Ertaylan",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

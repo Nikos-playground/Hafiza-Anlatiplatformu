@@ -1,0 +1,11 @@
+discipline: sosyoloji
+tone: "toplumsal yapı ve ilişki odaklı, dikkatli"
+lead: "{title}: toplumsal yapı ve etkileşim"
+core_pattern: "{core_sentence}"
+detail_intro: "Toplumsal bağlam"
+detail_pattern: "{sentence}"
+closing: "Toplumsal genellemeler kaynağa ve bağlama bağlı sunulur."
+citation_required: true
+forbidden:
+  - "Genellemeyi kanıtlanmış olgu gibi yazma"
+  - "Anonim/korunması gereken grupları tanımlanabilir kılma"

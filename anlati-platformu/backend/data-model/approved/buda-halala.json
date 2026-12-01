@@ -1,0 +1,52 @@
+{
+  "id": "buda-halala",
+  "type": "E5_Event",
+  "title": "Buda Halala",
+  "time_span": {
+    "begin": "1864",
+    "end": "1864"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "edebiyat",
+  "core_sentence": "Buda Halala, Macar şair János Arany'nin Hun İmparatorluğu hakkındaki 1864 tarihli yapay destanıdır.",
+  "detail_sentences": [
+    "Buda Halala, Macar şair János Arany'nin Hun İmparatorluğu hakkındaki 1864 tarihli yapay destanıdır.",
+    "Hun kralı Buda'nın yaşlılığı döneminde kardeşi olan Etele ile olan ilişki ve mücadelelerini konu edinir.",
+    "Buda'nın diğer bilinen ismi Bleda'dır.",
+    "Destanda Bleda ile Attila arasındaki mücadeleler Attila'nın Hun İmparatorluğu tahtının başına geçmesiyle sonuçlanır.",
+    "Destanda Hunlar ile Macarlar'ın kardeş olduğunu yazan Mucizeli Geyik destanı ile ilgili motifler de vardır.",
+    "Destanda sihirli kılıç Attila'nın eline geçer.",
+    "Attila sihirli kılıcı kardeşi Buda'ya karşı verdiği mücadelelerde kullanmıştır fakat sihirli kılıç Buda ile olan mücadelede özelliğini yitirmiştir.",
+    "Destanın ilerleyen bölümlerinde Buda, sihirli kılıçla öldürülmüştür.",
+    "Buda'nın bu sihirli kılıçla öldürülmesinden sonra Hun hanlığı da inkıraz sürecine girecektir.",
+    "Destan Arany'nin Hunlar hakkında yazmayı tasarladığı üçlemenin ilki olarak dikkat çekmektedir.",
+    "Attila'nın savaşları ve mücadeleleri konu olacak diğer iki eser ise yazarın ölümü yüzünden yazılamamıştır.",
+    "Günümüzde Hun İmparatoru Attila \"tanrının kılıcı\" olarak bilinmektedir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Buda_Halala?oldid=33621931",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:49:41Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Buda Halala](https://tr.wikipedia.org/wiki/Buda_Halala?oldid=33621931) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Buda Halala",
+    "oldid": 33621931,
+    "revision_timestamp": "2024-08-07T08:07:44Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Buda_Halala?oldid=33621931",
+    "redirected_from": "Buda Halala",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Buda Halala",
+        "oldid": 33621931,
+        "permalink": "https://tr.wikipedia.org/wiki/Buda_Halala?oldid=33621931"
+      }
+    ],
+    "record_id": "buda-halala"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "id": "el-dorado",
+  "type": "E5_Event",
+  "title": "El Dorado",
+  "time_span": {
+    "begin": "1530",
+    "end": "1969"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "antropoloji",
+  "core_sentence": "El Dorado (İspanyolca: Altın kaplı, altından) kayıp altın şehir, Güney Amerikalı bir kabile reisinin vücuduna altın tozu dökerek göldeki ritüel yıkanmalarının yarattığı İspanyol kökenli bir efsanedir.",
+  "detail_sentences": [
+    "El Dorado (İspanyolca: Altın kaplı, altından) kayıp altın şehir, Güney Amerikalı bir kabile reisinin vücuduna altın tozu dökerek göldeki ritüel yıkanmalarının yarattığı İspanyol kökenli bir efsanedir.",
+    "Mit, 1530'lu yıllarda conquistador (İspanyolca: fatih) Gonzalo Jiménez de Quesada'nın günümüzdeki Kolombiya’nın And Dağları’nda karşılaştığı Muiska yerlilerinden edindiği duyumlarla başlar.",
+    "İspanyollar yerlilerin köylerini ve hazinelerini çok çabuk ele geçirdiler.",
+    "Zaman içinde Muiskaların altınları madenlerden çıkarmadıklarını, dağlardan kazandıkları tuz karşılığında başka kabilelerle yaptıkları ticaret sayesinde elde ettiklerinin farkına vardılar.",
+    "Daha sonra Sebastian de Belalcazar’in adamları, Muiska ritüelleri ile ilgili hikâyeyi diğer söylentilerle de karıştırarak ağızdan ağza Quito’ya kadar taşıyıp efsaneyi yarattılar.",
+    "El Dorado’nun bir yer olduğu sanılarak, efsane zamanla gittikçe büyüyerek, içinde altından bir kralın yaşadığı imparatorluğa kadar vardı.",
+    "Gonzalo Pizarro ve Francisco Orellana 1541 yılında Quito’dan yola çıkarak Amazon Nehri’nin havzasına kadar hiç bulamayacakları mistik yeri aradılar.",
+    "Orellano, Rio Napo Nehri’ni Amazon Nehri’ne kadar takip ederek, bu sayede koca nehri çatal ağzına kadar boydan boya aşan ilk Avrupalı oldu.Sonra da El Dorado iyice ünlü oldu.",
+    "Hikayenin aslına Juan Rodriguez Freyle’nin 1636 yılı tarihli ‘El Carnero’ adındaki günlüğünde rastlanıyor.",
+    "Freyle'den arkadaşı Don Juan'a yazdığından alıntılar: \"Anlatılanlara göre dini şölen yeni liderin ilan edilmesiyle başlıyordu.",
+    "Muiska Kralı ya da başrahibi, göreve başlamadan önce bir süre için kadınsız, tuz yemeden, bir mağarada inzivaya çekilirdi.",
+    "Sonra ilk yaptığı, Guatavita Gölü’ne gidip ilah diye taptıkları iblise hediyeler ve kurbanlar sunmaktı.",
+    "Gölün etrafındaki şölen esnasında tahtın yeni varisi çırılçıplak soyulup, yapışkan çirişle kutsal yağlama sonrası üstüne boydan boya bütün vücudunu kaplayana dek altın tozu dökülürdü.",
+    "Bunun ardından kral ve çıplak halde dört önde gelen reis çeşitli altın eşyalarla ve mücevherlerle bir sala yerleştirildi.",
+    "Gölün ortasına yaklaşıldıktan sonra saldakiler tarafından kıyıdakilere sessiz olunması için işaret verilirdi ve yanında getirdikleri hediye olarak göle atılırdı.",
+    "Sonra kralın kendisi suya atlardı ve üstündeki altın tozu diğer mücevherlerle birlikte dibe gömülürdü.",
+    "Kıyıya tekrar dönerken şarkıcıların ve dansözlerin bağrışmaları yeniden başlardı.\" Arama seferleri.",
+    "1541-1545 yıllarında Philipp von Hutten, 1569'da Bogota'dan yola çıkarak Gonzalo Jiménez de Quesada ve 1595'te Sir Walter Raleigh efsanevi ülkeyi bulmak için seferler yürüttüler.",
+    "1969 yılında, yörede, anlatılanların doğru olduğunu kanıtlayan altından bir sal bulundu (Eldorado salı)."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/El_Dorado?oldid=37828423",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:49:37Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - El Dorado](https://tr.wikipedia.org/wiki/El_Dorado?oldid=37828423) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "El Dorado",
+    "oldid": 37828423,
+    "revision_timestamp": "2026-08-25T09:43:48Z",
+    "permalink": "https://tr.wikipedia.org/wiki/El_Dorado?oldid=37828423",
+    "redirected_from": "El Dorado",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "El Dorado",
+        "oldid": 37828423,
+        "permalink": "https://tr.wikipedia.org/wiki/El_Dorado?oldid=37828423"
+      }
+    ],
+    "record_id": "el-dorado"
+  }
+}

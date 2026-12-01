@@ -1,0 +1,49 @@
+{
+  "record_id": "devletin-sonumlenmesi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "abdulgaffar-han",
+      "title": "Abdulgaffar Han",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "alexander-sutherland-neill",
+      "title": "Alexander Sutherland Neill",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "amator-telsizcilik",
+      "title": "Amatör telsizcilik",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "anomi",
+      "title": "Anomi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "azerbaycan-milli-bilimler-akademisi",
+      "title": "Azerbaycan Millî Bilimler Akademisi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "beklenen-yasam-suresi",
+      "title": "Beklenen yaşam süresi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "beklenti-etkisi",
+      "title": "Beklenti etkisi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

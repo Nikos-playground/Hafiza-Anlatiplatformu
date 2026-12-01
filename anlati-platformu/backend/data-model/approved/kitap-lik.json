@@ -1,0 +1,58 @@
+{
+  "id": "kitap-lik",
+  "type": "E5_Event",
+  "title": "Kitap-lık",
+  "time_span": {
+    "begin": "1993",
+    "end": "2022"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "edebiyat",
+  "core_sentence": "Kitap-lık, Yapı Kredi Yayınları (YKY) tarafından 1993 yılından itibaren çıkarılan edebiyat dergisi.",
+  "detail_sentences": [
+    "Kitap-lık, Yapı Kredi Yayınları (YKY) tarafından 1993 yılından itibaren çıkarılan edebiyat dergisi.",
+    "Her sayısında işlediği belli bir dosya konusunun yanı sıra, şiir, öykü, deneme ve incelemelere yer verir.",
+    "Yapı Kredi Yayınları'nın kitaplarının, yazarlarının tanıtımını yapma ihtiyacıyla 1993'te bir kitap tanıtım dergisi olarak yayımlanmaya başladı.",
+    "İlk sayısı Eylül 1993'te çıkan dergi 1995'e kadar yayınevi müşterilerine ücretsiz dağıtıldı.",
+    "İlk dönemin sloganları, \"Kitabı seven herkes Kitap-lık’ı da sevecektir\" ve \"İyi edebiyatın adresi Kitap-lık\" idi.",
+    "Kitap-lık, 1995'ten itibaren iki ayda bir çıkan, ücretli bir dergi oldu.",
+    "Pierre Bourdieu’nün yönetimindeki Uluslararası Kitap Dergisi Liber'i ek olarak vererek evrensel bir mahiyet kazandı.",
+    "1997’ye dek kitap tanıtma, eleştiri, deneme, inceleme, değini yazıları yayımlayarak okura kitap dünyasını tanıtan, yayınevi bülteni görünümünde bir dergi idi.",
+    "Derginin yayın periyodu 1998’den sonra üç aylık oldu.",
+    "Dergi, 2000’den sonra yeniden iki aylık periyotla çıktı ve bir edebiyat dergisi kimliği kazandı.",
+    "Babil Kulesi başlıklı sayfalarında kitap tanıtımı yapmayı sürdürdü.",
+    "44. sayıdan (Kasım-Aralık 2000) itibaren derginin editörlüğünü Murat Yalçın üstlendi.",
+    "2005’te içeriği ve tasarımı yenilenerek aylık edebiyat dergisi oldu.",
+    "2005’e dek \"A'dan Z'ye\" yazar ekleri verdi; on yıl boyunca okurlara YKY Şiir Yıllığı armağan etti.",
+    "Yurt genelinde gazete bayilerinde satıldı; tirajı bir dönem on bini geçti.",
+    "Dergi, Eylül 2012'de yeniden iki ayda bir yayımlanmaya başladı.",
+    "2015'te yeniden tasarlandı; renkli baskıya geçti ve daha canlı bir görünüm kazandı.",
+    "Eylül-Ekim 2022'de yayımlanan 223. sayı ile yayın hayatının 30. yılına girdi."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Kitap-l%C4%B1k?oldid=37415658",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:35:49Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Kitap-lık](https://tr.wikipedia.org/wiki/Kitap-l%C4%B1k?oldid=37415658) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Kitap-lık",
+    "oldid": 37415658,
+    "revision_timestamp": "2026-07-01T08:54:15Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Kitap-l%C4%B1k?oldid=37415658",
+    "redirected_from": "Kitap-lık",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Kitap-lık",
+        "oldid": 37415658,
+        "permalink": "https://tr.wikipedia.org/wiki/Kitap-l%C4%B1k?oldid=37415658"
+      }
+    ],
+    "record_id": "kitap-lik"
+  }
+}

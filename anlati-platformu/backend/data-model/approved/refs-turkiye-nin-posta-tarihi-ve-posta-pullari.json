@@ -1,0 +1,50 @@
+{
+  "record_id": "turkiye-nin-posta-tarihi-ve-posta-pullari",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "iran-tarihi",
+      "title": "İran tarihi",
+      "score": 0.99,
+      "reason": "Ortak kavram: mparatorluğu"
+    },
+    {
+      "id": "turkiye-tarihi",
+      "title": "Türkiye tarihi",
+      "score": 0.99,
+      "reason": "Ortak kavram: dan"
+    },
+    {
+      "id": "insanlik-tarihi",
+      "title": "İnsanlık tarihi",
+      "score": 0.85,
+      "reason": "Ortak kavram: dan"
+    },
+    {
+      "id": "bilim-ve-teknoloji-tarihi",
+      "title": "Bilim ve teknoloji tarihi",
+      "score": 0.85,
+      "reason": "Ortak kavram: tarihi"
+    },
+    {
+      "id": "balkan-1912",
+      "title": "Balkan Savaşları",
+      "score": 0.78,
+      "reason": "Ortak kavram: dan"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "johannes-gutenberg",
+      "title": "Johannes Gutenberg",
+      "score": 0.75,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "anadolu-selcuklu-devleti",
+      "title": "Anadolu Selçuklu Devleti",
+      "score": 0.73,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

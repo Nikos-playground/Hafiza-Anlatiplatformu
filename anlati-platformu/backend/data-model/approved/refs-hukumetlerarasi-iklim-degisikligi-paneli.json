@@ -1,0 +1,50 @@
+{
+  "record_id": "hukumetlerarasi-iklim-degisikligi-paneli",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "bilim-climate-2023",
+      "title": "İklim Krizi: Küresel Isınma",
+      "score": 0.99,
+      "reason": "Ortak kavram: değişikliği"
+    },
+    {
+      "id": "arap-2010",
+      "title": "Arap Baharı",
+      "score": 0.88,
+      "reason": "Ortak kavram: biri"
+    },
+    {
+      "id": "islami-arastirmalar",
+      "title": "İslami araştırmalar",
+      "score": 0.86,
+      "reason": "Ortak kavram: ilgili"
+    },
+    {
+      "id": "dunya-bellegi-programi",
+      "title": "Dünya Belleği Programı",
+      "score": 0.84,
+      "reason": "Ortak kavram: hük"
+    },
+    {
+      "id": "izmir-ekonomi-universitesi",
+      "title": "İzmir Ekonomi Üniversitesi",
+      "score": 0.81,
+      "reason": "Ortak kavram: araştırma"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "birlesmis-milletler",
+      "title": "Birleşmiş Milletler",
+      "score": 0.72,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "felsefe-sosyolojisi",
+      "title": "Felsefe sosyolojisi",
+      "score": 0.68,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

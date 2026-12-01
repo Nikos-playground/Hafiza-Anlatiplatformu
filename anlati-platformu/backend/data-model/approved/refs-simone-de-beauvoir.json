@@ -1,0 +1,25 @@
+{
+  "record_id": "simone-de-beauvoir",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "gilles-deleuze",
+      "title": "Gilles Deleuze",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "henri-bergson",
+      "title": "Henri Bergson",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "jean-paul-sartre",
+      "title": "Jean-Paul Sartre",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

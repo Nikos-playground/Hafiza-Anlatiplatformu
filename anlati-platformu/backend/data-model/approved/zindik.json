@@ -1,0 +1,65 @@
+{
+  "id": "zindik",
+  "type": "E5_Event",
+  "title": "Zındık",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "din",
+  "core_sentence": "Zındık (), İslam kültüründe Tanrı'ya ve ahirete inanmayan kişidir.",
+  "detail_sentences": [
+    "Zındık (), İslam kültüründe Tanrı'ya ve ahirete inanmayan kişidir.",
+    "Terim, Arap olmayan kültürlerden İslam kültür havzasına geçmiş fakat Kur'an ve hadislerde geçmemektedir.",
+    "İslam literatüründe ilk kez Ali zamanında yaşanan bir olay münasebetiyle zındıklardan söz edildiği belirtilmiştir.",
+    "Zındıklar çeşitli baskılara mâruz kalınca dinî inançlarını İslam perdesi altında gizlemeye çalışmış, buna ihtiyaç duymadıkları zamanlarda ise düalist inanç ve uygulamalarını ortaya koymaktan çekinmemişlerdir.",
+    "Zındık kelimesi, köken itibarıyla Farsçadır ve bu dilden Arapçaya geçmiştir.",
+    "Kelimenin anlamı hakkında çeşitli görüşler mevcuttur.",
+    "Arap literatürüne Emevî döneminin sonlarında girmiş olabileceği de belirtilmiştir.",
+    "Kimilerine göre bu sözcük Yunancadan, kimilerine göre Âramcadan, kimilerine göreyse Farsçadan Arapçaya girmiştir.",
+    "Bu farklı görüşler arasında sonuncusu, genel kabule daha yakın görünmektedir.",
+    "İbn Düreyd, kelimenin Farsça aslının \"zinde giray\" olduğunu, zira \"zinde\" kelimesinin Farsçada \"hayat\" ve \"ger\" kelimesinin ise \"iş\" anlamına geldiğini, dolayısıyla zındığın zamanın sürekliliğini savunan demek olduğunu belirtmiştir.",
+    "Ezherî'ye göre zındık ahirete ve Allah'ın birliğine inanmayan demektir.",
+    "Cevheri, zındık diye seneviyyeden (dualist) olanlara dendiğini belirterek Arapçalaştırıldığını söylemiş ve çoğulunun zenadika olduğunu, fiil olarak tezendeka ve isim olarak da zendekadendiğini ifade etmiştir.",
+    "Tarihçi Mesudî'nin belirttiğine göre zındık ismi Zerdüşt'ün kitabına aykırı yorumlan benimseyerek Sasani İmparatoru Behram bin Hürmüz döneminde Maniheizmi kuran Mani zamanında ortaya çıkmıştır.",
+    "İslami literatürde zındık teriminin ilk kez ne zaman tanımlandığı bilinmemekle birlikte ulaşılan eski kaynak İmam Malik'e aittir ve \"Zındıklar küfrü gizler, Müslüman olduklarını ilan ederler.\" sözlerini kullanmıştır.",
+    "Zaman içinde farklı anlamları ortaya çıkmıştır.",
+    "İslam literatüründe ilk kez Ali zamanında yaşanan bir olay münasebetiyle zındıklardan söz edildiği belirtilmektedir.",
+    "Bu söylentilerden birine göre Ali zındıkları yaktırmış, bunu duyan İbn Abbas yakmayı doğru bulmamış, normal yolla öldürülmelerinin gerektiğini söylemiştir.",
+    "Ebü Bekir el-Esrem'e göreyse Ali Hrıstiyanlığa geçen bir adamdan, önce tövbe etmesini istemiş, tövbe etmemekte ısrar edince öldürtmüş; Müslüman olduklarını söyleyen ve namaz kılan, ancak zındık oldukları adil şahitlerin şahitlikleriyle ispatlandığı halde inkâr eden küçük bir grubu ise tövbe teklif etmeden öldürtmüştür.",
+    "Ancak Beyhakî'nin kaydettiği ve bununla çelişen bir başka rivayete göre Ebû Bekir'in oğlu Muhammed, Ali'ye \"Müslüman zındıklar\" hakkında nasıl bir uygulamada bulunulacağını mektupla sormuş, o da \"Zındıklara İslam arz edilir, kabul ederlerse dokunulmaz, etmezlerse öldürülür.\" cevabını vermiştir.",
+    "Zındık olduğu fark edilen kişinin tövbeye davet edilip edilmemesi konusunda doktrinde farklı görüşler ileri sürülmüştür.",
+    "İmam Malik, Leys bin Sa'd, Ahmed bin Hanbel ve İshak bin Rahuyeh tövbesi kabul edilmez öldürülür demişlerdir.",
+    "Ali, İmam Şafii ve Ubeydullah bin Hasan el-Anberi'nin ise tövbe ederse tövbesi kabul edilir, etmezse öldürülür dedikleri rivayet olunmuştur.",
+    "Zındığın öldürülmesi konusunda en katı tavrı sergileyen Maliki mezhebine göre zındıklık suçu Allah hakkı olup af caiz olmayan had cezalarındandır ve şahitlerle suçu ispatlanan zındığın tövbesi makbul değildir ancak zındık olduğu ortaya çıkmadan önce kendisi gelir tövbe ettiğini açıklarsa kabul edilir.",
+    "Maliki mezhebinde istisnai de olsa zındığın tövbeye davet edilmesini savunan bir anlayış mevcuttur.",
+    "Genel Özel Konuyla ilgili yayınlar."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Z%C4%B1nd%C4%B1k?oldid=35973367",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:34:27Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Zındık](https://tr.wikipedia.org/wiki/Z%C4%B1nd%C4%B1k?oldid=35973367) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Zındık",
+    "oldid": 35973367,
+    "revision_timestamp": "2025-09-03T18:44:26Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Z%C4%B1nd%C4%B1k?oldid=35973367",
+    "redirected_from": "Zındık",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Zındık",
+        "oldid": 35973367,
+        "permalink": "https://tr.wikipedia.org/wiki/Z%C4%B1nd%C4%B1k?oldid=35973367"
+      }
+    ],
+    "record_id": "zindik"
+  }
+}

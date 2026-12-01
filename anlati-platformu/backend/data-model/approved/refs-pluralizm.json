@@ -1,0 +1,49 @@
+{
+  "record_id": "pluralizm",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "beklenti-etkisi",
+      "title": "Beklenti etkisi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "degerlerin-degismesi",
+      "title": "Değerlerin değişmesi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ekolojik-sistemler-teorisi",
+      "title": "Ekolojik sistemler teorisi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "mobbing",
+      "title": "Mobbing",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "modernlesme-teorisi",
+      "title": "Modernleşme teorisi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "sosyoteknoloji",
+      "title": "Sosyoteknoloji",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "teror-sosyolojisi",
+      "title": "Terör sosyolojisi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

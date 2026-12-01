@@ -1,0 +1,55 @@
+{
+  "id": "bilimsel-bilgi",
+  "type": "E5_Event",
+  "title": "Bilimsel bilgi",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "bilim",
+  "core_sentence": "Bilimsel bilgi, bilimsel yöntemler ile elde edilen bilgidir.",
+  "detail_sentences": [
+    "Bilimsel bilgi, bilimsel yöntemler ile elde edilen bilgidir.",
+    "Bilimsel yöntem akıl, deney ve gözleme dayalıdır.",
+    "Bir bilginin bilimsel olmasının ölçütü yöntemsel olmasıdır.",
+    "Bilimsel bilgi objektif, sistemli, tutarlı ve eleştiriye açık bilgidir.",
+    "Bilimsel bilgi, teknik bilgiden farklı olarak uygulama bilgisi değil, teorik bilgidir.",
+    "Bilim insanı nesneye \"bilmek için bilmek\" amacı ile yönelir.",
+    "Bilimler konu ve yöntemleri bakımından üç gruba ayrılır.",
+    "İnsanın kültürel yönünü konu edinen bilimdir.",
+    "İnsanın kültürel yönü tüm yaşantısından ve etkinliklerinden doğar.",
+    "Tarih, dil bilim, sosyoloji insan bilimlerine örnektirler.",
+    "İnsan bilimlerinin amacı açıklama değil, anlamadır.",
+    "Anlama, olay ve varlıkları tarihsel tekliği içinde kavramaktır.",
+    "İnsan bilimlerini, anlamlı varlığı konu alan bilimler olarak tanımlayabiliriz.",
+    "Bu bilimlerin ulaştığı sonuçlar; olaylara, belgelere ve anlama yöntemine dayanır.",
+    "Bilgi Bilimsel yöntem Gündelik bilgi Dinsel bilgi Teknik bilgi Sanat bilgisi Bilgi felsefesi Akıl yürütme"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Bilimsel_bilgi?oldid=38664647",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:20:17Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Bilimsel bilgi](https://tr.wikipedia.org/wiki/Bilimsel_bilgi?oldid=38664647) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Bilimsel bilgi",
+    "oldid": 38664647,
+    "revision_timestamp": "2026-11-22T17:40:27Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Bilimsel_bilgi?oldid=38664647",
+    "redirected_from": "Bilimsel bilgi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Bilimsel bilgi",
+        "oldid": 38664647,
+        "permalink": "https://tr.wikipedia.org/wiki/Bilimsel_bilgi?oldid=38664647"
+      }
+    ],
+    "record_id": "bilimsel-bilgi"
+  }
+}

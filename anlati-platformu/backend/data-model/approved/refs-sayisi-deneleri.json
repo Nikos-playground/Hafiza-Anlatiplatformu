@@ -1,0 +1,25 @@
+{
+  "record_id": "sayisi-deneleri",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "danezalar",
+      "title": "Danezalar",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "denesulineler",
+      "title": "Denesulineler",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "didero-etkisi",
+      "title": "Didero Etkisi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

@@ -1,0 +1,72 @@
+{
+  "id": "ay-1969",
+  "type": "E5_Event",
+  "title": "Ay'a iniş",
+  "time_span": {
+    "begin": "1969",
+    "end": "1969"
+  },
+  "actors": [
+    "Apollo 11",
+    "Armstrong"
+  ],
+  "place": "Ay",
+  "discipline": "mantik",
+  "core_sentence": "Ay'a iniş, insanın Ay'a ayak basmasını simgeler.",
+  "detail_sentences": [
+    "Apollo 11, Ay yüzeyine yapılan insanlı ilk uzay uçuşudur. Amerika Birleşik Devletleri'nin bu uzay uçuşunda astronotlar Neil Armstrong ve Buzz Aldrin 20 Temmuz 1969 günü saat 20.18'de (EEZ) Ay yüzeyine iniş yapan ilk insanlar oldu.",
+    "İnişten altı saat sonra 21 Temmuz günü 01.56'da (EEZ) Armstrong Ay yüzeyine adım atarak bu konuda da bir ilki gerçekleştirdi.",
+    "Uçuş mürettebatının üçüncü üyesi olan Michael Collins bu sırada Ay yörüngesinde Armstrong ve Aldrin'i taşıyan modülle bir araya gelmek için beklemedeydi.",
+    "Görevin üç üyesi de sekiz gün uzayda kaldıktan sonra Dünya'ya döndü.",
+    "1950'lerin sonlarında ve 1960'ların başlarında Amerika Birleşik Devletleri, Sovyetler Birliği ile süpergüçler arası bir rekabet olan Soğuk Savaş'a girdi.",
+    "4 Ekim 1957'de Sovyetler Birliği, ilk yapay uydu olan Sputnik 1'i fırlattı.",
+    "Bu sürpriz başarı, Sovyetler Birliği'nin kıtalararası mesafelere nükleer silah gönderme kabiliyetine sahip olduğunu gösterdi ve ABD'ye askeri, ekonomik ve teknolojik üstünlük iddialarıyla meydan okudu.",
+    "Bu meydan okuma Sputnik Krizini yarattı ve hangi süper gücün en üstün uzay uçuşu yeteneği sahip olduğunu kanıtlamak için ABD'nin cevap verme çabaları Uzay Yarışı'nı başlattı.",
+    "Ancak 12 Nisan 1961'de Sovyet kozmonot Yuri Gagarin, Vostok 1 aracı ile uzaya çıkan ve Dünya yörüngesinde bulunan ilk kişi oldu.",
+    "Buna cevap olarak yaklaşık bir ay sonra, 5 Mayıs 1961'de Alan Shepard Mercury-Redstone 3 programı ile 15 dakikalık bir yörünge altı yolculuğunu tamamlayarak uzaya çıkan ilk Amerikalı oldu.",
+    "O dönem Sovyetler Birliği daha yükseğe kaldırma kapasiteli fırlatma araçlarına sahip olduğu için Başkan Kennedy, NASA'ya sunduğu seçenekler arasından mevcut roket neslinin kapasitesinin ötesinde bir roket talebini iletti, böylece ABD ve Sovyetler Birliği eşit konumda bir rekabete girecekti.",
+    "Daha sonra Norbert Wiener'ın da aralarında bulunduğu birçok Amerikalının muhalefeti ile karşılaşan Kennedy, Haziran 1961'de Sovyetler Birliği Başbakanı Nikita Kruşçev ile bir araya geldiğinde, Ay'a inişin ortak bir proje olmasını önerdi, ancak Kruşçev teklifi kabul etmedi.",
+    "Kennedy, 20 Eylül 1963'te Birleşmiş Milletler Genel Kurulunda yaptığı konuşmada, Ay'a ortak bir sefer düzenlenmesini tekrar önerdi.",
+    "Ortak bir Ay görevi fikrinden Kennedy'nin ölümünden sonra vazgeçildi.",
+    "16 Temmuz günü Florida'nın Merritt Island kasabasında bulunan Kennedy Uzay Merkezi'nden Saturn V tarafından fırlatılan Apollo 11, NASA'nın Apollo projesinin beşinci insanlı uçuşuydu.",
+    "Daha önceki uçuşlardan ikisi Ay çevresinde uçmuş ve biri Dünya yörüngesinde Ay'a iniş manevralarını gerçekleştirmişti.",
+    "Roket tarafından fırlatılan uzay aracı üç bölüme sahipti: üç astronot ve erzaklarının bulunduğu Komuta Modülü, yön değiştirme amacıyla yakıt ve motorların bulunduğu Hizmet Modülü ve bunların yanı sıra Ay Modülü.",
+    "Uzay aracı fırlatma roketi tarafından Ay rotasına sokulduktan sonra ikisi birbirinden ayrıldı ve uzay aracı üç gün boyunca Ay yörüngesine girinceye dek yoluna devam etti.",
+    "Burada Armstrong ve Aldrin Ay Modülü'ne geçti ve Ay'ın Dünya'ya bakan tarafında bulunan Sessizlik Denizi'ne iniş yaptı.",
+    "Astronotlar araç dışındaki iki buçuk saat de dahil olmak üzere toplamda yaklaşık 21,5 saat boyunca Ay yüzeyinde kaldı.",
+    "Ay'a ayak basarken Armstrong \"[bir] insan için küçük, insanlık için büyük bir adım\" ifadesini kullandı.",
+    "İniş canlı yayınla aktarıldığından bu söz dünya çapındaki insanlar tarafından duyuldu.",
+    "Mürettebatın tamamı bu görevden önce bir başka uzay uçuşunda görev almış olmak zorundaydı.",
+    "Apollo 11, uzay uçuşu tarihinde Apollo 10'dan sonra mürettebatının tamamı daha önce uzay uçuşu yapmış astronotlardan oluşan ikinci görevdi.",
+    "Ay modülü'ne geçebilmek için Neil Armstrong Ay modülü'nü çevreleyen adaptörün 4 büyük kapağını fırlatan patlayıcıları kullandı ve bu çok önemliydi.",
+    "Sonrasında Komuta-Hizmet Modülü'ne U dönüşünü yaptıracak roketleri de ateşleyerek Ay modülü ile Komuta Modülü'nü burun buruna getirdi.",
+    "Modüller bu haldeyken Komuta Modülü'ndeki kenetleme düzeneği sayesinde ikisi arasında geçiş olanağı sağlandı.",
+    "Ay yörüngesindeyken Edwin Aldrin ve Neil Armstrong Ay modülü'ne geçti ve Ay modülü'nün pilotu Edwin Aldrin fren görevi gören ters haldeki roket sayesinde Komuta-Hizmet Modülü'nden ayrılarak Sessizlik Denizi'ne yumuşak bir iniş yaptı.",
+    "Son kontrollerden sonra başpilot Neil Armstrong 21 Temmuz 1969 tarihi 06.17 (GMT) saatinde Ay'a ayak bastı.",
+    "Aldrin, 20 Temmuz 1969'da Ay yüzeyinin toprak mekanizmasını incelemek amacıyla gerçekleştirilen bir saatlik Araç Dış Etkinliği (EVA)'nin çerçevesinde bunu görüntüledi."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Apollo_11?oldid=38569078",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-23T14:43:46Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Apollo 11](https://tr.wikipedia.org/wiki/Apollo_11?oldid=38569078) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Apollo 11",
+    "oldid": 38569078,
+    "revision_timestamp": "2026-11-23T14:43:46Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Apollo_11?oldid=38569078",
+    "redirected_from": "Apollo 11",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Apollo 11",
+        "oldid": 38569078,
+        "permalink": "https://tr.wikipedia.org/wiki/Apollo_11?oldid=38569078"
+      }
+    ]
+  }
+}

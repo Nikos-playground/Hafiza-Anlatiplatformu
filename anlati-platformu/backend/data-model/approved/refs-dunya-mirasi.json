@@ -1,0 +1,50 @@
+{
+  "record_id": "dunya-mirasi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "sik-halk-edebiyati",
+      "title": "Âşık halk edebiyatı",
+      "score": 0.99,
+      "reason": "Ortak kavram: verilen"
+    },
+    {
+      "id": "turkiye",
+      "title": "Türkiye",
+      "score": 0.99,
+      "reason": "Ortak kavram: genel"
+    },
+    {
+      "id": "dunya-bellegi-programi",
+      "title": "Dünya Belleği Programı",
+      "score": 0.99,
+      "reason": "Ortak kavram: kültürel"
+    },
+    {
+      "id": "kahire",
+      "title": "Kahire",
+      "score": 0.99,
+      "reason": "Ortak kavram: uluslararası"
+    },
+    {
+      "id": "carlos-veiga",
+      "title": "Carlos Veiga",
+      "score": 0.99,
+      "reason": "Ortak kavram: genel"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "chapultepec",
+      "title": "Chapultepec",
+      "score": 0.97,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "sosyal-bilimler",
+      "title": "Sosyal bilimler",
+      "score": 0.93,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

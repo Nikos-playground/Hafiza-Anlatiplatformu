@@ -1,0 +1,56 @@
+{
+  "id": "metodizm",
+  "type": "E5_Event",
+  "title": "Metodizm",
+  "time_span": {
+    "begin": "1760",
+    "end": "1820"
+  },
+  "actors": [],
+  "place": "İngiltere",
+  "discipline": "din",
+  "core_sentence": "Metodizm, John Wesley'in yaşamından ve öğretilerinden inançlarını alan, Hristiyanlığın Protestanlık mezhebine bağlı bir manevi düşünce sistemidir.",
+  "detail_sentences": [
+    "Metodizm, John Wesley'in yaşamından ve öğretilerinden inançlarını alan, Hristiyanlığın Protestanlık mezhebine bağlı bir manevi düşünce sistemidir.",
+    "18. yüzyıl İngiltere Kilisesi içinde bir canlanma akımı olarak ortaya çıktı ve Wesley'in ölümünden sonra ayrı bir mezhep haline geldi.",
+    "George Whitefield ve John'un kardeşi Charles Wesley de akımın önemli liderleriydi.",
+    "Akım, bugün dünya çapında yaklaşık 80 milyon yandaş olduğunu iddia eden güçlü misyoner çalışmaları nedeniyle İngiliz İmparatorluğu, Amerika Birleşik Devletleri ve ötesine yayıldı.",
+    "Metodist Kiliseleri tarafından desteklenen Wesleyan teolojisi, kutsallığın ve inancın bir Hristiyan'ın karakteri üzerindeki etkisine odaklanır.",
+    "Metodist doktrinlerde yeni doğum, güvence, dürüstlük doğruluğu, kutsallaştırma, dindarlık eserleri ve İncil'in önceliği yer alır.",
+    "Çoğu Metodist Tanrı'nın Oğlu İsa Mesih'in tüm insanlık için öldüğünü ve kurtuluşun herkes için geçerli olduğunu öğretir; teolojide bu görüş Arminizm olarak bilinir.",
+    "Bu öğreti, Tanrı'nın seçkin bir grup insanın kurtuluşu için önceden hazırladığı Kalvinist konumunu reddeder.",
+    "Bununla birlikte, Whitefield ve akımın diğer bazı ilk önde gelenleri, Kalvinist Metodistler olarak kabul edildi ve Kalvinist pozisyonunda tutuldu.",
+    "Evanjelizme ek olarak Metodizm, hastalara, fakirlere ve mağdur olanlara hayır işleri aracılığıyla yardım ve desteği vurguluyor.",
+    "Toplumcu İncil olarak bilinen bu amaçlar, Mesih'in iyi haberi yayma ve tüm insanlara hizmet etme emrini yerine getirmek için hastaneler, yetimhaneler, çorba mutfakları ve okulların kurulmasıyla uygulamaya konulur.",
+    "Akımın, ayin için kullanımda yüksek kiliseden alçak kiliseye kadar çok çeşitli ibadet biçimleri vardır.",
+    "İngiliz Metodist geleneğinden gelen mezhepler genellikle daha az ritüelistiktir, Amerikan Metodizminde ise özellikle Birleşik Metodist Kilisesi'nde daha fazladır.",
+    "Metodizm zengin müzik geleneği ile bilinir ve Charles Wesley, Metodist Kilisesi'nin ilahisinin çoğunu yazarken etkili oldu.",
+    "İlk Metodistler aristokrasi de dahil olmak üzere toplumun her seviyesinden seçildi ancak Metodist vaizler, mesajı o zaman dinin dışında bırakılma eğiliminde olan emekçilere ve suçlulara götürdüler.",
+    "İngiltere'de Metodist Kilisesi, gelişmekte olan işçi sınıfının (1760-1820) ilk on yıllarında büyük bir etkiye sahipti."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Metodizm?oldid=32957549",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:19:23Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Metodizm](https://tr.wikipedia.org/wiki/Metodizm?oldid=32957549) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Metodizm",
+    "oldid": 32957549,
+    "revision_timestamp": "2024-05-31T10:40:15Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Metodizm?oldid=32957549",
+    "redirected_from": "Metodizm",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Metodizm",
+        "oldid": 32957549,
+        "permalink": "https://tr.wikipedia.org/wiki/Metodizm?oldid=32957549"
+      }
+    ],
+    "record_id": "metodizm"
+  }
+}

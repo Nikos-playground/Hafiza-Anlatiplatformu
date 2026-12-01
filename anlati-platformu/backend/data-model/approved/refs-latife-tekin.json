@@ -1,0 +1,49 @@
+{
+  "record_id": "latife-tekin",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "acik-metin",
+      "title": "Açık metin",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "alaaddin-in-lambasi",
+      "title": "Alâaddin'in Lambası",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "amerikan-kitap-odulleri",
+      "title": "Amerikan Kitap Ödülleri",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "az-sekerli",
+      "title": "Az Şekerli",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "behzat-c-karakter",
+      "title": "Behzat Ç. (karakter)",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bernie-rhodenbarr",
+      "title": "Bernie Rhodenbarr",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bilbo-baggins",
+      "title": "Bilbo Baggins",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

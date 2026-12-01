@@ -1,0 +1,54 @@
+{
+  "id": "jean-meslier",
+  "type": "E5_Event",
+  "title": "Jean Meslier",
+  "time_span": {
+    "begin": "1664",
+    "end": "1928"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "din",
+  "core_sentence": "Jean Meslier (15 Haziran 1664 - 17 Haziran 1729), Fransız rahip ve filozof.",
+  "detail_sentences": [
+    "Jean Meslier (15 Haziran 1664 - 17 Haziran 1729), Fransız rahip ve filozof.",
+    "Din ve din adamlarına olan güvenini kaybetmesinin ardından din eleştirisi yapan Meslier, ateist olmuştur.",
+    "Meslier'nin eleştirileri sadece Hristiyanlıkla sınırlı kalmayıp diğer tüm dinleri kapsıyordu.",
+    "Bunun yanında, Tanrı'yı bir Kimera olarak tasvir etmiş ve ahlâkın, Tanrı ile temellendirilmeden de var olduğunu ve 'ruh' kavramının var olmadığını savunmuştur.",
+    "Köyünün ağası olan M. de Touilly'yi bazı kötü muamelelerinden dolayı vaaz verirken köylüye eleştirdi.",
+    "Ağa tarafından piskoposa şikayet edilen Meslier, Reims piskoposu tarafından azarlanarak mahkûm edildi.",
+    "Meslier bir sonraki vaazında kürsüye çıkarak kardinalin verdiği karardan ötürü şöyle yakındı: Bunun üzerine Meslier ağa tarafından piskoposa yeniden şikayet edilir ve aynı hakaretlere maruz kalır.",
+    "Malını mülkünü yoksul köylüye bıraktı.",
+    "Evinde 366 sayfalık 3 nüsha kitap bulundu.",
+    "Diğer bir nüshası adliye bakanlığına gönderildi.",
+    "Son nüsha ise Comte de Caylus'da kaldı ve bir süre sonra el altından Paris'te satılmaya başlandı.",
+    "Voltaire bu nüshalardan birini okuduğunda D'Alambert'e şöyle yazıyordu: Bu kitap Türkiye'de ilk olarak Doktor Abdullah Cevdet tarafından \"Rahib Melye'nin Vasiyetnamesi Hakkında\" adıyla 1924 yılında eski harflerle neşredilmiştir.",
+    "1928'de Atatürk'ün emriyle Türkiye Cumhuriyeti Millî Eğitim Bakanlığı Yayınları'nca \"Aklı Selim\" adıyla basılmıştır.",
+    "Ertesi yıl 2. baskısı yeni harflerle yapılan kitap bugün ise Kaynak Yayınları'nca \"Sağduyu Tanrısızlığın İlmihali\" adıyla yayımlanmaktadır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Jean_Meslier?oldid=38595524",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:18:45Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Jean Meslier](https://tr.wikipedia.org/wiki/Jean_Meslier?oldid=38595524) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Jean Meslier",
+    "oldid": 38595524,
+    "revision_timestamp": "2026-11-14T13:48:14Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Jean_Meslier?oldid=38595524",
+    "redirected_from": "Jean Meslier",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Jean Meslier",
+        "oldid": 38595524,
+        "permalink": "https://tr.wikipedia.org/wiki/Jean_Meslier?oldid=38595524"
+      }
+    ],
+    "record_id": "jean-meslier"
+  }
+}

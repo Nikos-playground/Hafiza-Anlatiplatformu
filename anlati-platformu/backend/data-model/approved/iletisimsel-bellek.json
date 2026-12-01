@@ -1,0 +1,55 @@
+{
+  "id": "iletisimsel-bellek",
+  "type": "E5_Event",
+  "title": "İletişimsel bellek",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "sosyoloji",
+  "core_sentence": "İletişimsel bellek, Alman bilim insanları Kültürbilimci Jan Assmann ve Aleida Assmann tarafından kişisel tecrübelerin sözlü gelenek içerisinde aktarılması ile ortaya çıkan bir hafıza çeşididir.",
+  "detail_sentences": [
+    "İletişimsel bellek, Alman bilim insanları Kültürbilimci Jan Assmann ve Aleida Assmann tarafından kişisel tecrübelerin sözlü gelenek içerisinde aktarılması ile ortaya çıkan bir hafıza çeşididir.",
+    "İletişimsel bellek ve kültürel bellek birlikte kolektif belleği meydana getirirler.",
+    "İletişimsel bellek sözlü geleneğe dayandığı için yalnızca 3 jenerasyonu kapsadığı düşünülür.",
+    "Assman'a göre bu 3 jenerasyon aşağı yukarı 80 yıla denk gelmektedir.",
+    "İletişimsel bellek onu taşıyan bireyler ölmesi ile kaybolmaya başlar.",
+    "Assman'ın kullanımına göre 80 yıllık bu süre sonunda \"yapısal bir Amnezi\" meydana gelir.",
+    "Gündelik dile ve dolayısıyla da toplumsal gruplara bağlı olan iletişimsel bellekte anlatılar, değiştirilebilirliği yüksek ancak canlı anlatılar olma özelliğine sahiptirler.",
+    "İletişimsel belleğin bir diğer önemli özelliği kültürel bellekten farklı olarak dilde form kaygılarının olmamasıdır.",
+    "Jan Assmann: Das kulturelle Gedächtnis.",
+    "Erinnerung und politische Identität in frühen Hochkulturen.",
+    "Aleida Assmann, Jan Assmann: Das Gestern im Heute.",
+    "Schmidt, Siegfried Weischenberger (Hrsg.): Die Wirklichkeit der Medien.",
+    "Formen und Wandlungen des kulturellen Gedächtnisses.",
+    "Aleida Assmann: Wie wahr sind Erinnerungen?",
+    "In: Harald Welzer (Hrsg.): Das soziale Gedächtnis."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/%C4%B0leti%C5%9Fimsel_bellek?oldid=21860532",
+  "license": "CC-BY-SA-3.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:14:58Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - İletişimsel bellek](https://tr.wikipedia.org/wiki/%C4%B0leti%C5%9Fimsel_bellek?oldid=21860532) sayfasından alınmış olup, CC-BY-SA-3.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "İletişimsel bellek",
+    "oldid": 21860532,
+    "revision_timestamp": "2020-03-26T14:41:41Z",
+    "permalink": "https://tr.wikipedia.org/wiki/%C4%B0leti%C5%9Fimsel_bellek?oldid=21860532",
+    "redirected_from": "İletişimsel bellek",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "İletişimsel bellek",
+        "oldid": 21860532,
+        "permalink": "https://tr.wikipedia.org/wiki/%C4%B0leti%C5%9Fimsel_bellek?oldid=21860532"
+      }
+    ],
+    "record_id": "iletisimsel-bellek"
+  }
+}

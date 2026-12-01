@@ -1,0 +1,53 @@
+{
+  "id": "sayisal-algoritmalar",
+  "type": "E5_Event",
+  "title": "Sayısal algoritmalar",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "bilim",
+  "core_sentence": "Bilgisayar bilimi, matematiksel modelleme ve problem çözme yaklaşımlarında köklü bir değişim geçirmektedir.",
+  "detail_sentences": [
+    "Bilgisayar bilimi, matematiksel modelleme ve problem çözme yaklaşımlarında köklü bir değişim geçirmektedir.",
+    "İlk bilgisayar bilimcileri öncelikle ayrık matematik ile ilgilenmişlerdir.",
+    "Bu dönemde grafikler, ağaçlar ve sonlu sayıda veri seti içeren diziler gibi yapılara odaklanmışlardır.",
+    "Hızlı kayan noktalı işlemleri \"büyük veriler\" ile birlikte icra etmeye çalışmışlardır.",
+    "Üç boyutlu taramanın ve diğer yoğun girdi kaynaklarının gerçeklenmesi modern bilgisayar bilimi pratisyenleri ve mühendisleri tarafından mümkün kılınmıştır.",
+    "Buna paralel olarak gerçek değere yakın veriyi işlemek ve anlamak için sağlam yöntemler tasarlama ihtiyacı da doğmuştur.",
+    "Bu ihtiyacın karşılanması için bilgisayar bilimcileri, özellikle ayrık matematik, çok değişkenli hesap, lineer cebir gibi alanlarda bilgi ve tecrübelerini kullanmalıdırlar.",
+    "Sayısal algoritmalar ise bütün bu alanların genelleştirilmiş bir ifadesi olmakla birlikte hem istemci hem de tasarımcılar için gerekli becerileri sunar.",
+    "Bilgisayar bilimleri uygulamaları için sayısal algoritmaların kullanımı.",
+    "Bu konu gelişmiş matematiksel gösterimi mümkün kılan lisans ve lisansüstü öğrencilerini ilgilendirmektedir.",
+    "Aşağıda listelenen algoritmalarla birlikte, sürekli temel kavramları irdelemek bilgisayar bilimi uygulamalarında pratisyen, bilim insanları ve mühendisler için önemlidir.",
+    "Bu alan sayısal doğrusal cebirden optimizasyona kadar geniş bir tabanı kapsamaktadır ve özellikle diferansiyel denklemler, çözüm geliştirirken standart yaklaşımlar elde etme amacı ile her alt iterasyonda daha geniş literatüre yaklaşmak için veri sağlamaktadır.",
+    "Bu nedenle bilgisayar bilimlerinde; sayısal algoritmaları matematiksel olarak titizlikle uygulayabilmek, modern problemlerden örnekler ve motivasyon için gerekli uygulamaları sağlamak, sayısal algoritma sınıflarını tanımak ve geliştirmek, istatistiksel yöntemler, nokta bulutu hizalaması ve düşük sıra yaklaşımları, en küçük karelerin belirlenmesi, makine öğrenmesi, çekirdekleştirme gibi alanları pratik uygulamalarda kullanmak önemlidir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Say%C4%B1sal_algoritmalar?oldid=33411679",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:31:47Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Sayısal algoritmalar](https://tr.wikipedia.org/wiki/Say%C4%B1sal_algoritmalar?oldid=33411679) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Sayısal algoritmalar",
+    "oldid": 33411679,
+    "revision_timestamp": "2024-06-30T11:41:20Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Say%C4%B1sal_algoritmalar?oldid=33411679",
+    "redirected_from": "Sayısal algoritmalar",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Sayısal algoritmalar",
+        "oldid": 33411679,
+        "permalink": "https://tr.wikipedia.org/wiki/Say%C4%B1sal_algoritmalar?oldid=33411679"
+      }
+    ],
+    "record_id": "sayisal-algoritmalar"
+  }
+}

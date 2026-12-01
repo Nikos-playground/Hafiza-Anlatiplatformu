@@ -1,0 +1,50 @@
+{
+  "record_id": "tobb-ekonomi-ve-teknoloji-universitesi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "izmir-ekonomi-universitesi",
+      "title": "İzmir Ekonomi Üniversitesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: avrupa"
+    },
+    {
+      "id": "karlsruhe-teknoloji-enstitusu",
+      "title": "Karlsruhe Teknoloji Enstitüsü",
+      "score": 0.99,
+      "reason": "Ortak kavram: kurulmuştur"
+    },
+    {
+      "id": "istanbul-universitesi-felsefe-bolumu",
+      "title": "İstanbul Üniversitesi Felsefe Bölümü",
+      "score": 0.99,
+      "reason": "Ortak kavram: üniversitesi"
+    },
+    {
+      "id": "adana-alparslan-turkes-bilim-ve-teknoloji-universitesi",
+      "title": "Adana Alparslan Türkeş Bilim ve Teknoloji Üniversitesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: kurulmuştur"
+    },
+    {
+      "id": "t3-vakfi",
+      "title": "T3 Vakfı",
+      "score": 0.99,
+      "reason": "Ortak kavram: kurulan"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "viyana-ekonomi-universitesi",
+      "title": "Viyana Ekonomi Üniversitesi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "hacettepe-universitesi-sosyoloji-bolumu",
+      "title": "Hacettepe Üniversitesi Sosyoloji Bölümü",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

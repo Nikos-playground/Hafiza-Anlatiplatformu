@@ -1,0 +1,43 @@
+{
+  "id": "charles-taylor-filozof",
+  "type": "E5_Event",
+  "title": "Charles Taylor (filozof)",
+  "time_span": {
+    "begin": "1931",
+    "end": "1931"
+  },
+  "actors": [],
+  "place": "Dünya",
+  "discipline": "felsefe",
+  "core_sentence": "5 Kasım 1931) Montreal, Quebec Kanadalı bir filozofdur ve McGill Üniversitesi'nde profesördür.",
+  "detail_sentences": [
+    "5 Kasım 1931) Montreal, Quebec Kanadalı bir filozofdur ve McGill Üniversitesi'nde profesördür.",
+    "En çok siyaset felsefesine, sosyal bilim felsefesine, felsefe tarihine ve entelektüel tarihe katkılarıyla tanınır.",
+    "Çalışmaları ona Kyoto Ödülü, Templeton Ödülü, Berggruen Felsefe Ödülü ve John W.",
+    "'deki Palais de Justice önünde yapılan bir miting sırasında."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Charles_Taylor_(filozof)?oldid=38003279",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Charles Taylor (filozof)](https://tr.wikipedia.org/wiki/Charles_Taylor_(filozof)?oldid=38003279) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Charles Taylor (filozof)",
+    "oldid": 38003279,
+    "revision_timestamp": "2026-09-19T15:21:17Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Charles_Taylor_(filozof)?oldid=38003279",
+    "redirected_from": "Charles Taylor (filozof)",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Charles Taylor (filozof)",
+        "oldid": 38003279,
+        "permalink": "https://tr.wikipedia.org/wiki/Charles_Taylor_(filozof)?oldid=38003279"
+      }
+    ]
+  }
+}

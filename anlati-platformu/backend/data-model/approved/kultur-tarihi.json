@@ -1,0 +1,67 @@
+{
+  "id": "kultur-tarihi",
+  "type": "E5_Event",
+  "title": "Kültür tarihi",
+  "time_span": {
+    "begin": "1998",
+    "end": "1998"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "antropoloji",
+  "core_sentence": "Kültür tarihi belirli dönemlerin, ülkelerin ya da toplulukların düşünsel ve kültürel özelliklerini inceleyen bir bilim dalıdır.",
+  "detail_sentences": [
+    "Kültür tarihi belirli dönemlerin, ülkelerin ya da toplulukların düşünsel ve kültürel özelliklerini inceleyen bir bilim dalıdır.",
+    "Sözcük olarak kökeni Almanca Kulturgeschichte kavramına dayanmaktadır.",
+    "Almancadan alınan bu kavram İngilizcede de \"\" olarak adlandırılmıştır.",
+    "Kültür tarihi çalışmaları aslında (kültür çalışmaları) adı altına yapılan çalışmalarla benzerlik göstermektedir.",
+    "Bu kavram ilk ortaya çıktığında daha çok minimalist anlayışla ele alınmış ve belirli nesnelerin antropoloji ve tarihin gözüyle yorumlanması olarak görülerek \"kahvenin kültür tarihi\", \"rakının kültür tarihi\", \"patatesin kültür tarihi\" gibi başlıklarla özetlenebilen alanlarda çalışmalar yapılmıştır.",
+    "Kültür tarihi siyasi gelişmeler ve ülkeler(uluslar)-arası ilişkilerle doğrudan ilgilenmez.",
+    "Bu nedenle hangi olayın hangi tarihte olduğunun bilinmesi kültür tarihi açısından çok önemli değildir.",
+    "Aslında, kültür tarihi kavramı 18. yüzyılda ortaya çıkan Aydınlanma döneminin (Kant, Voltaire) bir ürünü olan insanlığın sürekli ileriye doğru kültürel gelişimi anlayışına dayanmaktadır.",
+    "Almanya'da Romantik dönemde her tür bilinçsiz yaratıcılık kültür tarihinin bir parçası olarak görüldüğü için bu tür olgular \"halk ruhu\"nun bir ifadesi olarak anlaşılmıştır.",
+    "Bilgilerini insan topluluklarının karşılaştırmalı kültür tarihi çalışmalarından elde eden Arnold J.",
+    "Toynbee ve Oswald Spengler gibi 20. yüzyıl felsefecilerinin yaptığı çalışmalar ise kültür felsefesinin ortaya çıkmasına yol açmıştır.",
+    "Kavram, Alfred Weber tarafından kültür sosyolojisinin bir alt dalı olan düşünce tarihi doğrultusunda geliştirilmiştir.",
+    "Kültür tarihi kavramı altında daha çok sosyolojik açıdan aile, dil, gelenekler, din, sanat ve bilim alanlarında çalışmalar yapılır.",
+    "Bu nedenle kültür tarihi diğer bilim alanlardan farklı olarak \"günlük kaynaklar\"dan da yararlanır.",
+    "Tarih biliminin bir alt dalı olarak kültür tarihi.",
+    "Ancak, son yıllarda daha bütüncül bir anlayışla kavranan kültür tarihi çalışmaları belirli bir dönemde Tarih biliminde kültür tarihi denilince çok farklı anlayışlarla karşılaşılmaktadır.",
+    "Bunlar genel olarak iki farklı eğilimle özetlenebilir.",
+    "Bazı tarihçiler \"kültür tarihi\" kavramı altında siyasi tarihten tamamen bağımsız olarak belirli araştırma nesnelerinin incelenmesini anlamaktadırlar.",
+    "Son zamanlarda ortaya çıkan yeni eğilim ise kültür tarihi kavramını belirli nesnelerle ilişkilendirmekten özenle kaçınmaktadır.",
+    "Bu \"yeni\" kültür tarihi anlayışında, bütün nesnelerin belirli bir bakış açısından, yani kültür tarihi açısından yorumlanması önemlidir.",
+    "Böylece geleneksel kültür tarihi çalışmalarının ihmal ettiği ya da özenle kaçındığı alanlar da kültür tarihinin nesneleri arasına katılır; yani siyaset ve hukuk.",
+    "Ancak, siyaset ve hukuk alanında yapılan kültür tarihi çalışmalarının odağında iletişim süreçleri yer almaktadır.",
+    "Kültür tarihi açısından siyasi ve hukuksal kurumlar rasyonel olarak yapılandırılmış nesnel varlıklar değildir, bunlar iletişim aracığıyla talep, kabul ya da reddedilen iktidar isteklerinin yoğunlaşmış şekilleridir (Bkz. Jurgen Habermas).",
+    "Buradaki iletişimden işaretlerin değişimi anlaşılmaktadır ki bunun sonucu olarak özellikle imgeler, ritüeller ve törenler gibi işaretler yeni kültür tarihi çalışmalarında ilk sıralara yükselmiştir.",
+    "Neue Einblicke in eine alte Beziehung, Ditzingen: Reclam 1998 Ute Daniel, Kompendium Kulturgeschichte, 4., erw.",
+    "Ein Orientierungsversuch in der Debatte um Kulturgeschichte, in: Archiv für Kulturgeschichte, Bd.",
+    "87 (2005), S. 1-25 Michael Erbe: Die Erfindung der Antike - Das Altertum und der Aufbruch in die Neuzeit."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/K%C3%BClt%C3%BCr_tarihi?oldid=35880103",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:02:28Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Kültür tarihi](https://tr.wikipedia.org/wiki/K%C3%BClt%C3%BCr_tarihi?oldid=35880103) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Kültür tarihi",
+    "oldid": 35880103,
+    "revision_timestamp": "2025-08-21T21:53:44Z",
+    "permalink": "https://tr.wikipedia.org/wiki/K%C3%BClt%C3%BCr_tarihi?oldid=35880103",
+    "redirected_from": "Kültür tarihi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Kültür tarihi",
+        "oldid": 35880103,
+        "permalink": "https://tr.wikipedia.org/wiki/K%C3%BClt%C3%BCr_tarihi?oldid=35880103"
+      }
+    ],
+    "record_id": "kultur-tarihi"
+  }
+}

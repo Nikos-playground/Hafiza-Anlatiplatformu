@@ -1,0 +1,31 @@
+{
+  "record_id": "kasgar",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "cengiz-han",
+      "title": "Cengiz Han",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "heian-donemi",
+      "title": "Heian Dönemi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "mogollar-in-harezmsahlar-i-istilasi",
+      "title": "Moğollar'ın Harezmşahlar'ı istilası",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "song-hanedani",
+      "title": "Song Hanedanı",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

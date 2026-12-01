@@ -1,0 +1,38 @@
+{
+  "id": "refs-woodblock-593",
+  "record_id": "woodblock-593",
+  "status": "pending",
+  "created_at": "2026-11-22T21:21:26Z",
+  "Benzer Olaylar": [
+    {
+      "id": "printed-newspaper-700",
+      "type": "E5_Event",
+      "title": "İlk basılı gazete (700)",
+      "score": 0.5,
+      "reason": "Aynı ağaç oyma tekniğinin Pekin'de gazeteye uygulanması."
+    },
+    {
+      "id": "bi-sheng-1040",
+      "type": "E5_Event",
+      "title": "Bi Sheng'in dökme harfleri (1040)",
+      "score": 0.5,
+      "reason": "Kalıp bütününden tek tek harflere geçişin ilk adımı."
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "concept-muhur",
+      "type": "E55_Type",
+      "title": "Çin mühürleri",
+      "score": 0.62,
+      "reason": "Baskı fikrinden önce gelen damgalama geleneği."
+    },
+    {
+      "id": "concept-agac-oyMa",
+      "type": "E55_Type",
+      "title": "Ağaç oyma",
+      "score": 0.62,
+      "reason": "İlk matbaalarda kullanılan kalıp tekniği."
+    }
+  ]
+}

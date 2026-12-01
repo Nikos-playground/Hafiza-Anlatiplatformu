@@ -1,0 +1,54 @@
+{
+  "id": "hoelin",
+  "type": "E5_Event",
+  "title": "Höelin",
+  "time_span": {
+    "begin": "1159",
+    "end": "1159"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "antropoloji",
+  "core_sentence": "Höelin (veya Höelin Ujin, Moğolca: Өэлүн үжин, Өэлүн эх, Anne Höelin) sonraları Cengiz Han olarak anılacak olan Temuçin'in annesi ve Moğol kabile şefi Yesügey'in eşi.",
+  "detail_sentences": [
+    "Höelin (veya Höelin Ujin, Moğolca: Өэлүн үжин, Өэлүн эх, Anne Höelin) sonraları Cengiz Han olarak anılacak olan Temuçin'in annesi ve Moğol kabile şefi Yesügey'in eşi.",
+    "Höelin, Onggirat boyunun Olkunat kabilesindendir.",
+    "1159 Yılı civarında Yesügey tarafından kaçırıldı.",
+    "Höelin, Yesügey tarafından baş eşi yapıldı.",
+    "Böylece Yesügey'in varisleri Höelin'in çocuklarından olacaktı.",
+    "Höelin'in, Yesügey'den beş çocuğu oldu.",
+    "Bunlar, Temuçin, Hazar Kasar, Kaçiun, Temüge erkek çocukları, Temulin ise kız çocuğudur.",
+    "Ayrıca Yesügey'in diğer karısından olan Bekter ve Belgütey adında iki erkek üvey çocuğu vardır.",
+    "Yesügey'in Tatarlar tarafından öldürülmesinden sonra, kabiledeki birçok kişi obayı terk etmiş, Höelin çocuklarıyla birlikte yalnız kalmıştır.",
+    "Höelin ailesinin sorumluluğunu alarak bir arada tutmaya çalışmıştır.",
+    "Buna rağmen Temuçin ve Bekter arasındaki mücadele, Temuçin'in Bekter'i öldürmesiyle son bulmuştur.",
+    "Höelin bu duruma önceleri çok büyük tepki göstermesine rağmen aileyi bir arada tutabilmek için Temuçin ile birlikte yaşamaya devam etmiştir.",
+    "Temuçin (Cengiz Han) ile ilişkiler.",
+    "Cengiz Han'ın en önemli danışmanları karısı Börte ile birlikte annesi Höelin olmuştur."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/H%C3%B6elin?oldid=35876826",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:56:27Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Höelin](https://tr.wikipedia.org/wiki/H%C3%B6elin?oldid=35876826) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Höelin",
+    "oldid": 35876826,
+    "revision_timestamp": "2025-08-21T19:03:11Z",
+    "permalink": "https://tr.wikipedia.org/wiki/H%C3%B6elin?oldid=35876826",
+    "redirected_from": "Höelin",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Höelin",
+        "oldid": 35876826,
+        "permalink": "https://tr.wikipedia.org/wiki/H%C3%B6elin?oldid=35876826"
+      }
+    ],
+    "record_id": "hoelin"
+  }
+}

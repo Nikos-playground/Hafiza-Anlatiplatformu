@@ -1,0 +1,37 @@
+{
+  "record_id": "tatar-edebiyati",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "barok",
+      "title": "Barok",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "gargantua-ile-pantagruel",
+      "title": "Gargantua ile Pantagruel",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "gargantua-karakter",
+      "title": "Gargantua (karakter)",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "latin-amerika-edebiyati",
+      "title": "Latin Amerika edebiyatı",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "miguel-de-cervantes",
+      "title": "Miguel de Cervantes",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

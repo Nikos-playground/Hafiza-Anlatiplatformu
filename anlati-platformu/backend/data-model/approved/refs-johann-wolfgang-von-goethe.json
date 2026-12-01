@@ -1,0 +1,43 @@
+{
+  "record_id": "johann-wolfgang-von-goethe",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "beyteci-edebiyati",
+      "title": "Beyteci Edebiyatı",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bildungsroman",
+      "title": "Bildungsroman",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "cocuk-edebiyati",
+      "title": "Çocuk edebiyatı",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "edgar-allan-poe",
+      "title": "Edgar Allan Poe",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "karakter-sanat",
+      "title": "Karakter (sanat)",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "natty-bumppo",
+      "title": "Natty Bumppo",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

@@ -1,0 +1,45 @@
+{
+  "id": "felsefi-antropoloji",
+  "type": "E5_Event",
+  "title": "Felsefi antropoloji",
+  "time_span": {
+    "begin": "2000",
+    "end": "2000"
+  },
+  "actors": [],
+  "place": "Çin",
+  "discipline": "felsefe",
+  "core_sentence": "Felsefi antropoloji, genel olarak insanbilim ya da antropoloji olarak bilinen disiplinin ekseninde tanımlanan bir felsefe etkinliğidir.",
+  "detail_sentences": [
+    "Felsefi antropoloji, genel olarak insanbilim ya da antropoloji olarak bilinen disiplinin ekseninde tanımlanan bir felsefe etkinliğidir.",
+    "İnsanın özü ve bunun belirli somut yaşam içinde gerçekleştirilmek üzere kuruluşu ya da oluşturulması üzerine felsefi ve kuramsal etkinlikler ve öğretiler bu alana girer.",
+    "yüzyıl felsefesinde ise Max Scheler, William James, John Dewey felsefi antropolijinin önemli isimleridir.",
+    "Bu felsefe tutumu, bir yandan bilimlerin geliştirdiği bilgilerden yararlanarak belirgin bir insan fikrini şekillendirmeye çalışırken, bir yandan da doğa bilimleri ile insan bilimleri ya da tin bilimlerinin sonuçlarını ilişkilendirmeye çalışır.",
+    "Bütün bunlar insan varlığının temel niteliğini ya da özünü kavramaya ve daha da ötesi bu varlığın anlamını metafizik yönden değerlendirmeye yönelik bir ilginin ögelerini meydana getirir.",
+    "Bu felsefe tutumu, genel anlamda insan varlığının bir felsefesi olmak iddiasıyla ortaya çıkar."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Felsefi_antropoloji?oldid=30257936",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Felsefi antropoloji](https://tr.wikipedia.org/wiki/Felsefi_antropoloji?oldid=30257936) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Felsefi antropoloji",
+    "oldid": 30257936,
+    "revision_timestamp": "2023-09-18T16:11:17Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Felsefi_antropoloji?oldid=30257936",
+    "redirected_from": "Felsefi antropoloji",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Felsefi antropoloji",
+        "oldid": 30257936,
+        "permalink": "https://tr.wikipedia.org/wiki/Felsefi_antropoloji?oldid=30257936"
+      }
+    ]
+  }
+}

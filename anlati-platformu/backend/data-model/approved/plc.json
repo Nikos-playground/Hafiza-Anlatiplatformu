@@ -1,0 +1,68 @@
+{
+  "id": "plc",
+  "type": "E5_Event",
+  "title": "PLC",
+  "time_span": {
+    "begin": "1968",
+    "end": "1968"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "mantik",
+  "core_sentence": "PLC (Programlanabilir Mantıksal Denetleyici, İngilizce: programmable logic controller) fabrikalardaki imalat hatları veya makinelerin kontrolü gibi işleçlerin denetiminde kullanılan özel bilgisayar.",
+  "detail_sentences": [
+    "PLC (Programlanabilir Mantıksal Denetleyici, İngilizce: programmable logic controller) fabrikalardaki imalat hatları veya makinelerin kontrolü gibi işleçlerin denetiminde kullanılan özel bilgisayar.",
+    "İlk PLC 1968 yılında şimdiki adı Modicon olan Associates firması tarafından üretilmiştir.",
+    "Genel kullanımlı bilgisayarların aksine PLC birçok girişi ve çıkışı olacak şekilde düzenlenir ve elektriksel gürültülere, sıcaklık farklarına, mekanik darbe ve titreşimlere karşı daha dayanıklı tasarlanırlar.",
+    "PLC'lere denetleyeceği sistemin işleyişine uygun programlar yüklenir.",
+    "PLC programları, giriş bilgilerini milisaniyeler mertebesinde hızla tarayarak buna uygun çıkış bilgilerini gerçek zamanlıya yakın, cevap verecek şekilde çalışırlar.",
+    "İçinde bir mikroişlemcisi olup karmaşık sistemlerin programlanmasında kullanılabilir.",
+    "PC'lerden en temel farkı sinyal girişlerinin ve çıkışlarının (İng: Input/Output) çalışma ve işlenme şeklinde ortaya çıkmaktadır.",
+    "PLC'ler ilk olarak karmaşık röle sistemlerinin yükünü hafifletmek için çıkarılmış basit mantıksal (lojik) işlemleri yapan cihazlardı.",
+    "Daha az yer kaplar ve ekonomiktir Özellikleri.",
+    "Günümüzde diğer programlanabilir bilgisayarlarla arasındaki farklılıklar giderek azalmaktadır.",
+    "PLC bir bakıma monitörü ve klavyesi bulunmayan bir bilgisayar gibidir.",
+    "Bir diğer fark ise işletilecek verilerin gerçek ortamdan gelmesi ve sonuçların yine gerçek ortama analog veya sayısal (dijital) olarak gönderilmesidir.",
+    "Mikroişlemcilerin maliyeti daha düşük olmasına rağmen, PLC'lerin tercih edilmelerinin sebebi; elektronik tasarım için harcanacak zamanı en aza indirmesidir.",
+    "Aynı zamanda endüstriyel ortamların sahip olduğu zor koşullardan (manyetik alan, büyük sıcaklık farkları, toz vb.) etkilenmeden çalışabilen hazır çözümler olmalarıdır.",
+    "Bir fabrikanın tüm otomasyon işlerini yüklenebilecek kadar Giriş/Çıkış sayısına sahip PLC'ler bulunmaktadır.",
+    "Günümüzde geliştirilen modüler yapıdaki PLC'lere gerektiğinde ek giriş-çıkış modülleri, RS232, RS485, modem, ethernet gibi haberleşme modülleri eklenebilmektedir.",
+    "Bu gibi özelliklerle mevcut yapı geliştirilebilmektedir.",
+    "Ayrıca birçok modelde proses kontrolüne yönelik hazır ON-OFF (AÇ-KAPA), PID, Fuzzy (Bulanık) vb. tiplerdeki kontrolörler standart olarak bulunmaktadır.",
+    "Programlanabilir mantık denetleyicileri, programlama geçmişi olmayan mühendisler tarafından kullanılmak üzere tasarlanmıştır.",
+    "Bu nedenle ilk olarak Merdiven Diagramı (İngilizce: Ladder) (LD, LAD) adlı bir grafik programlama dili geliştirildi.",
+    "Elektromekanik rölelerle oluşturulmuş bir sistemin şematik diyagramına benzer ve birçok üretici tarafından benimsenmiş ve daha sonra IEC 61131-3 kontrol sistemleri programlama standardında standartlaştırılmıştır.",
+    "Piyasada bulunan farklı marka PLC'lerin Ladder yazılımları kendilerine özgü olmakla birlikte genel işleyiş mantıkları benzerdir.",
+    "Ladder dışında kullanılan PLC yazılımlarını da ST(Structured text), FBD(Function block diagram), SFC (Sequential function), IL (Instruction list) olarak sıralayabiliriz.",
+    "Günümüzde ise 5 farklı yazılımı da içeren IEC61131-3 standartlarına uygun yazılım paketi kullanıcılara kolaylık sağlamaktadır.",
+    "Endüstride oldukça fazla kullanım alanı olan PLC'lerin hafızaları ve işlem kapasiteleri karmaşık prosesler karşısında yetersiz kalabilmekte, bu yüzden de gelişen teknoloji ile birlikte daha güçlü yapıya sahip endüstriyel PC'lere geçiş söz konusu olmaktadır.",
+    "Günümüzde artık Endüstriyel PC olarak imal edilen PLC ler mevcuttur.",
+    "Bunlar hem dokunmatik paneli üzerinde montajlı olan aynı zamanda bilgisayar aracılığı ile veya kendi üzerindeki kontrol üniteleriyle programlanabilmektedir.",
+    "PLC dökümanları (Grand Valley State University) PLC Konuları PLC Dersleri Türkçe Bilgiler Animasyon ve Videolar"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/PLC?oldid=38017317",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:46:00Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - PLC](https://tr.wikipedia.org/wiki/PLC?oldid=38017317) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "PLC",
+    "oldid": 38017317,
+    "revision_timestamp": "2026-09-20T12:00:00Z",
+    "permalink": "https://tr.wikipedia.org/wiki/PLC?oldid=38017317",
+    "redirected_from": "PLC",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "PLC",
+        "oldid": 38017317,
+        "permalink": "https://tr.wikipedia.org/wiki/PLC?oldid=38017317"
+      }
+    ],
+    "record_id": "plc"
+  }
+}

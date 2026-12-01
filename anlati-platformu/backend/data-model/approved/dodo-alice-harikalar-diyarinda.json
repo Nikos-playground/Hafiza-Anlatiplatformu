@@ -1,0 +1,52 @@
+{
+  "id": "dodo-alice-harikalar-diyarinda",
+  "type": "E5_Event",
+  "title": "Dodo (Alice Harikalar Diyarında)",
+  "time_span": {
+    "begin": "1962",
+    "end": "1962"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "edebiyat",
+  "core_sentence": "Dodo, Lewis Carroll'un (Charles Lutwidge Dodgson) yazdığı Alice Harikalar Diyarında kitabının 2. ve 3. bölümlerinde yer alan hayali bir karakterdir.",
+  "detail_sentences": [
+    "Dodo, Lewis Carroll'un (Charles Lutwidge Dodgson) yazdığı Alice Harikalar Diyarında kitabının 2. ve 3. bölümlerinde yer alan hayali bir karakterdir.",
+    "Dodo'nun yazarın kendi karikatürü olduğu düşünülür.",
+    "Popüler ancak dayanaksız bir düşünceye göre; yazarın kendisini bu hayvanla özdeşleştirmesinin sebebi, kekemeliğinden ötürü kendisini \"Do-do-dodgson\" olarak tanıştırmasıdır.",
+    "Pasajda Lewis Carroll Alice Harikalar Diyarında hikâyesinin ilk anlattığı zamana, 4 Temmuz 1962'deki kayık gezisine atıfta bulunur.",
+    "Hikâyede Alice kendisi olarak ve diğerleri kuşlar olarak ortaya çıkar.",
+    "Lorina Liddell, Lory (papağan); Edith Liddell, Eaglet (kartal yavrusu); Dodgson, Dodo; ve Robinson Duckworth, Duck (ördek) olarak betimlenmiştir.",
+    "Dodo, yüzdükten sonra kuruyabilmek için bir grup yarışı düzenlemeyi teklif eder.",
+    "Bu yarışta yarışmacılar istedikleri yolu izleyerek koşma ve istedikleri yerden başlayıp istedikleri yerde yarışı bitirme hakkına sahip olacak ve dolayısı ile herkes birinci olacaktır.",
+    "Yarışın sonunda Alice ödül olarak cebinden çıkarttığı şekerlemeleri tüm kazananlara dağıtır, ancak kendisine şekerleme kalmaz.",
+    "Dodo cebinde başka ne olduğunu sorar ve Alice'in cebinden bir de yüksük çıkar.",
+    "Dodo Alice'den yüksüğü ister ve hemen arkasından onu aynı yüksükle ödüllendirir.",
+    "Hikâyedeki yarış, Carroll'un politik sistem ve partilerin karar mekanizmasını ve dürüstlüğünü eleştirmek için kullandığı, hicivli bir betimlemedir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Dodo_%28Alice_Harikalar_Diyar%C4%B1nda%29?oldid=37128411",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:02:00Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Dodo (Alice Harikalar Diyarında)](https://tr.wikipedia.org/wiki/Dodo_%28Alice_Harikalar_Diyar%C4%B1nda%29?oldid=37128411) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Dodo (Alice Harikalar Diyarında)",
+    "oldid": 37128411,
+    "revision_timestamp": "2026-05-06T12:43:55Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Dodo_%28Alice_Harikalar_Diyar%C4%B1nda%29?oldid=37128411",
+    "redirected_from": "Dodo (Alice Harikalar Diyarında)",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Dodo (Alice Harikalar Diyarında)",
+        "oldid": 37128411,
+        "permalink": "https://tr.wikipedia.org/wiki/Dodo_%28Alice_Harikalar_Diyar%C4%B1nda%29?oldid=37128411"
+      }
+    ],
+    "record_id": "dodo-alice-harikalar-diyarinda"
+  }
+}

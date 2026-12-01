@@ -1,0 +1,49 @@
+{
+  "record_id": "gezi-parki-olaylari",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "ahmet-ozkan-melasvili",
+      "title": "Ahmet Özkan Melaşvili",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ali-bulac",
+      "title": "Ali Bulaç",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ayhan-aktar",
+      "title": "Ayhan Aktar",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "cemil-meric",
+      "title": "Cemil Meriç",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "cuneyt-budak-mimar",
+      "title": "Cüneyt Budak (mimar)",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "emre-kongar",
+      "title": "Emre Kongar",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "galatasaray-universitesi",
+      "title": "Galatasaray Üniversitesi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

@@ -1,0 +1,37 @@
+{
+  "record_id": "derbent-dagistan",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "besarabya-daki-yahudilerin-tarihi",
+      "title": "Besarabya'daki Yahudilerin tarihi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "finlandiya-tarihi",
+      "title": "Finlandiya tarihi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kibris-taki-yahudilerin-tarihi",
+      "title": "Kıbrıs'taki Yahudilerin tarihi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "rusya-ukrayna-savasi-nin-tarihsel-gecmisi",
+      "title": "Rusya-Ukrayna Savaşı'nın tarihsel geçmişi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "taceddin-hatun",
+      "title": "Tâceddîn Hâtun",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

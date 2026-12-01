@@ -1,0 +1,50 @@
+{
+  "record_id": "genom-projesi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "crispr-gen-duzenleme",
+      "title": "CRISPR gen düzenleme",
+      "score": 0.99,
+      "reason": "Ortak kavram: genetik"
+    },
+    {
+      "id": "bilim-insangenomu-2003",
+      "title": "İnsan Genomu Projesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: üzerinde"
+    },
+    {
+      "id": "insan-genom-projesi",
+      "title": "İnsan Genom Projesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: tüm"
+    },
+    {
+      "id": "oyun-teorisi",
+      "title": "Oyun teorisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: üzerinde"
+    },
+    {
+      "id": "insan-proteom-projesi",
+      "title": "İnsan Proteom Projesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: eden"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "copernicus-1543",
+      "title": "Kopernik: heliosentrik model",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "sosyal-grup",
+      "title": "Sosyal grup",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

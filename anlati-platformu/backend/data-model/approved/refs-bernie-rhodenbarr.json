@@ -1,0 +1,49 @@
+{
+  "record_id": "bernie-rhodenbarr",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "behzat-c-karakter",
+      "title": "Behzat Ç. (karakter)",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bilbo-baggins",
+      "title": "Bilbo Baggins",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "guvenilmez-anlatici",
+      "title": "Güvenilmez anlatıcı",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "hatali-baskahraman",
+      "title": "Hatalı başkahraman",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kentsel-roman",
+      "title": "Kentsel roman",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kokserek",
+      "title": "Kökserek",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "komedi-romani",
+      "title": "Komedi romanı",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

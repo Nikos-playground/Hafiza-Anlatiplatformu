@@ -1,0 +1,50 @@
+{
+  "record_id": "siyasi-ekonomi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "bin-dokuz-yuz-seksen-dort",
+      "title": "Bin Dokuz Yüz Seksen Dört",
+      "score": 0.99,
+      "reason": "Ortak kavram: kez"
+    },
+    {
+      "id": "dorothy-e-smith",
+      "title": "Dorothy E. Smith",
+      "score": 0.99,
+      "reason": "Ortak kavram: almıştır"
+    },
+    {
+      "id": "sovyetler-birligi-nde-felsefe",
+      "title": "Sovyetler Birliği'nde felsefe",
+      "score": 0.99,
+      "reason": "Ortak kavram: kitabı"
+    },
+    {
+      "id": "viyana-ekonomi-universitesi",
+      "title": "Viyana Ekonomi Üniversitesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: üniversitesi"
+    },
+    {
+      "id": "bilim-tarihi-yaziciligi",
+      "title": "Bilim tarihi yazıcılığı",
+      "score": 0.99,
+      "reason": "Ortak kavram: yüzyılda"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "thomas-jefferson",
+      "title": "Thomas Jefferson",
+      "score": 0.86,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bilim-ve-teknoloji-tarihi",
+      "title": "Bilim ve teknoloji tarihi",
+      "score": 0.82,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

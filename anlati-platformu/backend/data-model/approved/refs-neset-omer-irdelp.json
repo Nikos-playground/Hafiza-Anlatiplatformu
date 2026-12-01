@@ -1,0 +1,49 @@
+{
+  "record_id": "neset-omer-irdelp",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "adana-arkeoloji-muzesi",
+      "title": "Adana Arkeoloji Müzesi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bursa-arkeoloji-muzesi",
+      "title": "Bursa Arkeoloji Müzesi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "istanbul-arkeoloji-muzeleri",
+      "title": "İstanbul Arkeoloji Müzeleri",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "konya-arkeoloji-muzesi",
+      "title": "Konya Arkeoloji Müzesi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "nephan-saran",
+      "title": "Nephan Saran",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "nermin-erdentug",
+      "title": "Nermin Erdentuğ",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "sevket-aziz-kansu",
+      "title": "Şevket Aziz Kansu",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

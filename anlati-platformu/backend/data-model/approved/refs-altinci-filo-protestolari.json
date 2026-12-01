@@ -1,0 +1,50 @@
+{
+  "record_id": "altinci-filo-protestolari",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "rus-1917",
+      "title": "Rus Devrimi",
+      "score": 0.99,
+      "reason": "Ortak kavram: amacıyla"
+    },
+    {
+      "id": "1968-kusagi-protestolari",
+      "title": "1968 kuşağı protestoları",
+      "score": 0.99,
+      "reason": "Ortak kavram: içindeki"
+    },
+    {
+      "id": "canakkale-1915",
+      "title": "Çanakkale Savaşı",
+      "score": 0.99,
+      "reason": "Ortak kavram: stanbul"
+    },
+    {
+      "id": "armada-1588",
+      "title": "İspanyol Armadası'nın yenilgisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: kuvvetleri"
+    },
+    {
+      "id": "protest-1968",
+      "title": "1968 protestoları",
+      "score": 0.99,
+      "reason": "Ortak kavram: abd"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "pamukkale-arkeoloji-muzesi",
+      "title": "Pamukkale Arkeoloji Müzesi",
+      "score": 0.97,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "troya-muzesi",
+      "title": "Troya Müzesi",
+      "score": 0.91,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

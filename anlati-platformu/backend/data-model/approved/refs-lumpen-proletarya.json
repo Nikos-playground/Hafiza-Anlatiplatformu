@@ -1,0 +1,49 @@
+{
+  "record_id": "lumpen-proletarya",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "bireycilik",
+      "title": "Bireycilik",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "edmund-kemper",
+      "title": "Edmund Kemper",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "grup-dinamigi",
+      "title": "Grup dinamiği",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ic-savas",
+      "title": "İç savaş",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ideal-tip",
+      "title": "İdeal tip",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kantitatif-psikoloji",
+      "title": "Kantitatif psikoloji",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kentsel-isi-adasi",
+      "title": "Kentsel ısı adası",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

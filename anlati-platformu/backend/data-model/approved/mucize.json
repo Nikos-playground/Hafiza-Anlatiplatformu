@@ -1,0 +1,54 @@
+{
+  "id": "mucize",
+  "type": "E5_Event",
+  "title": "Mucize",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "din",
+  "core_sentence": "Mucize ya da tansık; bilimsel yasalarla açıklanamayan ve ilâhî güçlere mâl edilen, inananları tarafından hoş karşılanan, sıra dışı olay. , yak.",
+  "detail_sentences": [
+    "Mucize ya da tansık; bilimsel yasalarla açıklanamayan ve ilâhî güçlere mâl edilen, inananları tarafından hoş karşılanan, sıra dışı olay. , yak.",
+    "Bazı mucizelere kaynaklık eden hikâyeler eski efsanelerin yeni sürümleri gibi durmaktadır.",
+    "İbrâhim’in ateşe atılması ve ateşin onu yakmaması, bir sepet içinde nehre bırakılan bebek Mûsâ’nın saraya alınması ve orada büyütülmesi, bastonunu Nil nehrine vurduğunda suların kızıla dönmesi, Îsâ'nın bakire bir anneden doğması, ölümünden sonra dirilmesi, su üzerinde yürümesi, Muhammed'in Mir'ac mucizesi, cennet ve cehennemi görmesi, Tanrı'yla görüşmesi hikayeleri eski kültürlerde bulunan anlatıların bazı ufak değişikliklerle tekrarlarından ibaret olan anlatılardır.",
+    "Mucize, İslami literatürde sadece peygamberlere atfedilen olağanüstü hallere denir.",
+    "Bir peygamberin, vahiy gelmeden yani peygamber olarak görevlendirilmeden önce, ileride peygamber olacağını gösteren, buna delil olan olağanüstü olaylara ise irhas denir.",
+    "İslami literatürde ayrıca veli olduğuna inanılan kişilere atfedilen olağanüstü durumlara kerâmet, veli olmayan müminlerden meydana gelirse firaset, fâsık olduğu düşünülen kişilere atfedilenine istidraç, kâfir olduğu düşünülen kişiye atfedilen olağan dışı hallere ise sihir ya da büyü denir.",
+    "İlâhiyatçı yazar İhsan Eliaçık Muhammed'in mucizelerinin anlatıldığı bir Nûr risalesi için şunları demiştir: \"Mucize-i Ahmediye'deki Mektubat'ta 19.",
+    "Neredeyse 150 sayfaya yaklaşan bir bölüm burası.",
+    "Peygamberimizin yüzlerce mucizesi olduğu anlatılıyor.",
+    "Peygamberi kitlelere olağanüstü gösterme amaçlı anlatılmış rivayetler.\" Prof. Dr. Mehmet Özdemir Siyer yazıcılığı ile ilgili makalesinde, İbni İshak-İbni Hişam örneklerine, bu kitap ve risalelerde anlatılan yüceltmeci, olağanüstücü ve \"mucize\" olarak anlatılan rivayetlerin zaman içerisinde artan sayılarına dikkat çekmektedir.",
+    "Bu tespitlerden bir diğeri de ilk yazılan siyer kitaplarında bulunmayan veya çok az bulunan, ancak zaman içerisinde siyer kitaplarında geniş yer işgal eden, Muhammed'in doğum mitosu, çocukluk ve gençlik dönemlerinde yaşadığı olağanüstülükleri anlatan irhasat rivayetleri ile ilgilidir.",
+    "İslam'da Muhammed'in el işaretiyle Ay'ın ikiye bölünmesi gibi olaylar mucize kavramına örnek verilebilir. (Kamer: 1) Yahudilik'te ve Hıristiyanlık'ta.",
+    "Kitâb-ı Mukaddes'te Mûsâ'nın Kızıldeniz'i yarıp İsrâiloğullarını karşıya geçirmesi, Mûsâ'nın asâsını yere bırakınca dev bir ejderhaya dönüşmesi ve elini göğsüne koyunca elinin bembeyaz bir şekilde çıkarak çevreyi aydınlatır hâle gelmesi (yed-i beyza mucizesi), Îsâ'nın ise bir ölüyü diriltmesi, körlerin gözünü görür hâle getirmesi, su üzerinde yürümesi gibi pek çok mucize bulunur.",
+    "Prof.Dr. Süleyman Ateş 19 mucizesi, Cifr, Ebced"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Mucize?oldid=36187761",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:19:26Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Mucize](https://tr.wikipedia.org/wiki/Mucize?oldid=36187761) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Mucize",
+    "oldid": 36187761,
+    "revision_timestamp": "2025-10-15T00:21:25Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Mucize?oldid=36187761",
+    "redirected_from": "Mucize",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Mucize",
+        "oldid": 36187761,
+        "permalink": "https://tr.wikipedia.org/wiki/Mucize?oldid=36187761"
+      }
+    ],
+    "record_id": "mucize"
+  }
+}

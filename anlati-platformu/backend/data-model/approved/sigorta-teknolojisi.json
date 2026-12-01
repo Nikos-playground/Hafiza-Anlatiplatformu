@@ -1,0 +1,55 @@
+{
+  "id": "sigorta-teknolojisi",
+  "type": "E5_Event",
+  "title": "Sigorta teknolojisi",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "bilim",
+  "core_sentence": "Sigorta teknolojisi (Insurtech), geleneksel sigorta endüstrisine dijital dönüşüm getiren ve teknoloji odaklı yenilikler sunan bir terimdir.",
+  "detail_sentences": [
+    "Sigorta teknolojisi (Insurtech), geleneksel sigorta endüstrisine dijital dönüşüm getiren ve teknoloji odaklı yenilikler sunan bir terimdir.",
+    "Bu yeni teknolojiler, büyük veri analitiği, yapay zeka, makine öğrenimi ve blok zinciri gibi alanları kapsar.",
+    "Bu sayede, sigorta süreçleri daha hızlı ve daha etkili bir şekilde gerçekleştirilirken, müşteri deneyimi ve hizmet kalitesi önemli ölçüde artırılır.",
+    "Büyük Veri Analitiği ile Müşteri Profillemesi ve Risk Değerlendirmesi.",
+    "Insurtech, sigorta şirketlerinin müşteri profillerini ve riskleri daha iyi anlamalarına olanak sağlar.",
+    "Büyük veri analitiği sayesinde, sigorta şirketleri müşteri davranışlarını ve taleplerini anlayarak daha uygun fiyatlı ve kişiselleştirilmiş sigorta ürünleri sunabilirler.",
+    "Yapay Zeka ve Makine Öğrenimi ile Hızlı ve Etkili Süreçler.",
+    "Yapay zeka ve makine öğrenimi, sigorta süreçlerini otomatikleştirir ve optimize eder.",
+    "Poliçe işlemleri, talep yönetimi ve risk değerlendirmeleri gibi süreçlerde, insan müdahalesine göre daha hızlı ve daha doğru sonuçlar elde edilir.",
+    "Blok Zinciri Teknolojisi ile Güvenli ve Şeffaf Süreçler.",
+    "Blok zinciri teknolojisi, sigorta sektöründe şeffaflığı artırır ve poliçe işlemlerini daha güvenli hale getirir.",
+    "Aynı zamanda, akıllı sözleşmeler ile sigorta taleplerinin otomatik olarak işlenmesi ve ödeme süreçlerinin hızlandırılması gibi önemli avantajlar sunar.",
+    "Insurtech ile Müşteri Odaklılık ve İşbirlikleri.",
+    "Insurtech, sigorta sektöründe hızlı bir şekilde büyümeye devam eden ve müşteriler, sigorta şirketleri ve teknoloji şirketleri arasında işbirlikleri ve ortaklıkların arttığı bir alandır.",
+    "Bu sayede, sigorta endüstrisi geleneksel sınırlarını aşarak daha yenilikçi ve müşteri odaklı bir yapıya doğru ilerlemektedir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Sigorta_teknolojisi?oldid=38049104",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:05:24Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Sigorta teknolojisi](https://tr.wikipedia.org/wiki/Sigorta_teknolojisi?oldid=38049104) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Sigorta teknolojisi",
+    "oldid": 38049104,
+    "revision_timestamp": "2026-09-23T19:03:23Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Sigorta_teknolojisi?oldid=38049104",
+    "redirected_from": "Sigorta teknolojisi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Sigorta teknolojisi",
+        "oldid": 38049104,
+        "permalink": "https://tr.wikipedia.org/wiki/Sigorta_teknolojisi?oldid=38049104"
+      }
+    ],
+    "record_id": "sigorta-teknolojisi"
+  }
+}

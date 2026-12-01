@@ -1,0 +1,60 @@
+{
+  "id": "svalbard-kuresel-tohum-deposu",
+  "type": "E5_Event",
+  "title": "Svalbard Küresel Tohum Deposu",
+  "time_span": {
+    "begin": "1730",
+    "end": "2009"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "bilim",
+  "core_sentence": "Svalbard Küresel Tohum Deposu, Norveç'te bir depoda dünyadaki bütün bitki tohumlarını muhafaza etmeyi amaçlayan projedir.",
+  "detail_sentences": [
+    "Svalbard Küresel Tohum Deposu, Norveç'te bir depoda dünyadaki bütün bitki tohumlarını muhafaza etmeyi amaçlayan projedir.",
+    "Depo, Norveç'in Longyearbyen şehrinde yer alır.",
+    "Kıyamet Ambarı (Doomsday Vault) adıyla da bilinen; \"Küresel Tohum Deposu\" projesidir.",
+    "Depoda dünyadaki bütün bitki tohumları yer almaktadır.",
+    "Büyük oranda gerçekleştirilmiş olan ve Küresel Ürün Çeşitliliği Örgütü (GDTC) ile ayrıca Norveç hükûmeti tarafından desteklenen proje, olası bir küresel afet halinde yeryüzündeki bitki türlerinin korunarak yeniden ekilebilmelerine olanak sağlamayı amaçlamaktadır.",
+    "Dünyadaki pek çok zengin kişinin bir dağın altında kurulan bu depoya finansman sağladıkları basındaki haberlerde yer aldı.",
+    "Faaliyete 2008 yılında geçen \"Küresel Tohum Deposu\" projesi 1983 yılından itibaren hazırlanmaya başlanmıştır.",
+    "Nükleer patlamalara dayanıklı olarak tasarlanan depo yaklaşık 9 milyon dolara mal olmuştur ve Norveç'in kuzeyinde yer alan Spitsbergen adasında bulunan bir dağın altında 130 metre aşağıya inşa edilmiştir.",
+    "Depoda yaklaşık 4 milyon adet tohum korunmaktadır.",
+    "Depodaki havanın sıcaklığı tohumların en uzun süre korunabileceği sıcaklık olarak tespit edilen eksi 18 dereceye sabitlenmiştir.",
+    "Bu özel soğutma sistemi sayesinde tohumların çeşidine göre değişiklik göstermekle birlikte tohumların dayanıklılık sürelerinin 55 yıldan 10 bin yıla kadar uzanacağı öngörülmektedir.",
+    "Depodaki eskiyen tohumlar sürekli yenileri ile değiştirilerek sağlıklı tohumların varlığı korunmaktadır.",
+    "Proje ABD, İngiltere, Norveç, Almanya, İsviçre ve Kanada'nın devlet fonlarından yıllık yaklaşık 125 -150 bin dolar mali destek aktarılmaktadır.",
+    "Projeye karşı sansasyonel ve hatta komplo teorisi denilebilecek itirazlar da bulunmaktadır.",
+    "Örneğin Amerikalı gazeteci 2007 yılında yayınlanan \"Ölüm Tohumları\" (Seeds of Destruction) adlı kitabında Spitsbergen Adası'nın buzullarının altında \"dünyayı ekonomik ve genetik olarak ele geçirme planları\" nın oluşturulduğunu öne sürmektedir.",
+    "Ayrıca Rockefeller Fonu'nun da bu tohum deposunun düzenli bağışçıları arasında yer alması bazı teorilerin ortaya çıkmasına neden olmuştur.",
+    "Örneğin depodan bütün insanların faydalanamayacağı konusunda teoriler ortaya atılmıştır.",
+    "Olası felaketlerden sonra hangi insanlara tohum verileceği de tartışmalı konulardan biridir.",
+    "Science 312 (5781): pp.&nbsp;1730–1731 Svalbard Global Seed Vault: Awarded the Norwegian Lighting Prize for 2009.",
+    "Svalbard Global Seed Vault: Management and Operations Kıyamet Ambarı, İnternethaber Kıyamet Ambarı, Milliyet İnternet"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Svalbard_K%C3%BCresel_Tohum_Deposu?oldid=35862360",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:09:59Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Svalbard Küresel Tohum Deposu](https://tr.wikipedia.org/wiki/Svalbard_K%C3%BCresel_Tohum_Deposu?oldid=35862360) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Svalbard Küresel Tohum Deposu",
+    "oldid": 35862360,
+    "revision_timestamp": "2025-08-18T15:38:11Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Svalbard_K%C3%BCresel_Tohum_Deposu?oldid=35862360",
+    "redirected_from": "Svalbard Küresel Tohum Deposu",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Svalbard Küresel Tohum Deposu",
+        "oldid": 35862360,
+        "permalink": "https://tr.wikipedia.org/wiki/Svalbard_K%C3%BCresel_Tohum_Deposu?oldid=35862360"
+      }
+    ],
+    "record_id": "svalbard-kuresel-tohum-deposu"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "record_id": "ikinci-dil-edinimi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "aktor-ag-teorisi",
+      "title": "Aktör-ağ teorisi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "alfa-kurt",
+      "title": "Alfa Kurt",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "antrozooloji",
+      "title": "Antrozooloji",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "avci-toplayici",
+      "title": "Avcı-toplayıcı",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "batadombalena",
+      "title": "Batadombalena",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bekar",
+      "title": "Bekâr",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bones",
+      "title": "Bones",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

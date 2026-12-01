@@ -1,0 +1,66 @@
+{
+  "id": "hans-grauert",
+  "type": "E5_Event",
+  "title": "Hans Grauert",
+  "time_span": {
+    "begin": "1930",
+    "end": "2011"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "mantik",
+  "core_sentence": "Hans Grauert (8 Şubat 1930, Haren - 4 Eylül 2011, Göttingen), Alman matematikçi.",
+  "detail_sentences": [
+    "Hans Grauert (8 Şubat 1930, Haren - 4 Eylül 2011, Göttingen), Alman matematikçi.",
+    "Çok değişkenli karmaşık analiz, karmaşık manifoldlar ve bu alanda daha sonraki cebirsel geometri çalışmalarını etkileyen demet teorisinin uygulanması üzerine yaptığı önemli çalışmalarla tanınır.",
+    "Reinhold Remmert ile birlikte karmaşık analitik uzaylar teorisini kurdu ve geliştirdi.",
+    "1958'de CL Siegel'in halefi olarak Göttingen Üniversitesi'nde profesör oldu.",
+    "Ölümüne kadar, Göttingen'de emekli profesördü.",
+    "Grauert, 1946'dan 1949'a kadar Meppen'de liseye gitti ve 1949'dan itibaren Münster'deki Vestfalya Wilhelm Üniversitesi'nde Heinrich Behnke'nin danışmanlığında matematik çalışmaya başladı.",
+    "1954'te Kähler metrikleri üzerinde çalışmaya başladı.",
+    "Doktorasını iki yıl sonra Kählersche Metrik in Holomorphiegebieten başlıklı teziyle aldı.",
+    "Behnke ekolünün bir üyesi olarak, o zamanlar Fransa'da, özellikle de Henri Cartan'la olan mükemmel bağlantılardan faydalanabildi.",
+    "Tezinden önce, 1953 yılında, ETH Zürih'te Beno Eckmann ile de çalıştı.",
+    "1955'te Münster'de yardımcı doçent oldu ve 1957/58'de bir yıllığına İleri Araştırmalar Enstitüsü'ne gitmeden önce 1957'de habilitasyonunu tamamladı.",
+    "1959'da Paris yakınlarındaki Institute des Hautes études Mathematiques'te (IHES) çalıştı.",
+    "Eylül 1959'dan emekliliğine kadar, Carl Ludwig Siegel'in halefi olarak Göttingen'de profesör olarak çalıştı.",
+    "Göttingen'de çok aktif, büyük bir karmaşık analiz ekolünün öncülüğünü yaptı.",
+    "Ayrıca, Princeton ve Paris dahil olmak üzere değişik enstitü ve üniversitelerde konuk profesör pozisyonlarında çalıştı.",
+    "Grauert, 1950'lerden bu yana yakın bir meslektaşı olan Henri Cartan ve Reinhold Remmert ile birlikte, İkinci Dünya Savaşı'ndan sonra çok değişkenli karmaşık analiz araştırmalarındaki yükselişin önemli temsilcilerinden biri olmuştur.",
+    "1965'te cebirsel fonksiyon cisimleri için Mordell varsayımının başka bir ispatını elde etti.",
+    "Ayrıca, hiperbolik geometri ve Arşimet dışı fonksiyon teorisi üzerine de çalıştı.",
+    "Grauert, fizikte kullanımı olan yeni geometrik yapıları da değerlendirdi ve biçimsel kuantum teorisi üzerine çalışmalar da yapmıştır.",
+    "1969'dan itibaren Mathematischen Annalen'in editörlüğünü yaptı.",
+    "1966'da Moskova'daki Uluslararası Matematikçiler Kongresi'nde ve 1958'de Edinburgh'da davetli konuşmacı olarak yer aldı.",
+    "1962'de Stockholm'deki Uluslararası Matematikçiler Kongresi'nde Levi Probleminin Analitik ve Cebirsel Geometri için Önemi başlıklı genel konferans verdi.",
+    "Kızı Ulrike Peternell de bir matematikçidir ve doktorasını Grauert'in yanında alan matematikçi Thomas Peternell ile evlidir.",
+    "Göttingen, Halle (Leopoldina), Mainz ve Münih'teki bilim akademilerinin üyesi 1990 Academia Europaea Üyesi Rusya Bilimler Akademisi'nin yabancı üyesi (2006) Bayreuth, Bochum ve Bonn Üniversitelerinden fahri doktora unvanı 1991 yılında Grauert, Staudt Ödülü'nün ilk kazananı oldu.",
+    "2008 Alman Matematik Derneği Onursal Üyesi 2008 Georg Cantor Madalyası Önemli yayınları.",
+    "Klaus Fritzsche ile: Klaus Fritzsche ile: Notlar."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Hans_Grauert?oldid=36325729",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T21:13:46Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Hans Grauert](https://tr.wikipedia.org/wiki/Hans_Grauert?oldid=36325729) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Hans Grauert",
+    "oldid": 36325729,
+    "revision_timestamp": "2025-11-02T04:17:42Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Hans_Grauert?oldid=36325729",
+    "redirected_from": "Hans Grauert",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Hans Grauert",
+        "oldid": 36325729,
+        "permalink": "https://tr.wikipedia.org/wiki/Hans_Grauert?oldid=36325729"
+      }
+    ],
+    "record_id": "hans-grauert"
+  }
+}

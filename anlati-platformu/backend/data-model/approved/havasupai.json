@@ -1,0 +1,52 @@
+{
+  "id": "havasupai",
+  "type": "E5_Event",
+  "title": "Havasupai",
+  "time_span": {
+    "begin": "1882",
+    "end": "2003"
+  },
+  "actors": [],
+  "place": "Amerika Birleşik Devletleri",
+  "discipline": "antropoloji",
+  "core_sentence": "Havasupai halkı (Havasupai dili: Havsuw' Baaja), en az 800 yıldır Amerika'daki Büyük Kanyon'da yaşayan bir Kızılderili halkı ve kabilesidir.",
+  "detail_sentences": [
+    "Havasupai halkı (Havasupai dili: Havsuw' Baaja), en az 800 yıldır Amerika'daki Büyük Kanyon'da yaşayan bir Kızılderili halkı ve kabilesidir.",
+    "Havasu kelimesi \"mavi-su\" ve pai kelimesi \"insanlar\" anlamına gelir.",
+    "Başlıca yerleşim yerleri Havasu Kanyonu olarak bilinen bir bölge olan ve Yuman dili konuşan bu insanlar, bir zamanlar Delaware büyüklüğünde bir alan üzerinde hak iddia ediyordu.",
+    "Ancak 1882'de Amerika Birleşik Devletleri Federal Hükûmeti, kabileyi 518 dönüm dışında topraklarının tamamını terk etmeye zorladı.",
+    "Gümüşe hücum hareketi ve Santa Fe Demiryolu verimli toprakları yok etti.",
+    "Dahası, Büyük Kanyon'un 1919'da milli park ilan edilmesi Havasupai halkını uçurumun eşiğine getirdi.",
+    "Kabile, 20. yüzyıl boyunca toprakların restorasyonu için ABD yargı sistemini kullandı.",
+    "1975 yılında Büyük Kanyon Ulusal Parkı Genişletme Yasası'nın kabul edilmesiyle birlikte kabile yaklaşık 185.000 akre (75.000 ha) toprak geri almayı başardı.",
+    "Kabile, hayatta kalmanın bir yolu olarak turizme yöneldi.",
+    "Her yıl binlerce insan Havasupai Kızılderili Koruma Alanı'ndaki dereleri ve şelaleleri ziyaret etmektedir.",
+    "Bölgedeki Havasu Şelalesi ünlü bir şelaledir.",
+    "2003 yılında Arizona Eyalet Üniversitesi tarafından Havasupai halkından alınan kan örnekleriyle yapılan genetik bir çalışma sonucu, halkın atalarının Asya'dan Kuzey Amerika'ya göç ettiği ortaya çıkmıştır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Havasupai?oldid=34162940",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:53:18Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Havasupai](https://tr.wikipedia.org/wiki/Havasupai?oldid=34162940) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Havasupai",
+    "oldid": 34162940,
+    "revision_timestamp": "2024-11-02T07:17:28Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Havasupai?oldid=34162940",
+    "redirected_from": "Havasupai",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Havasupai",
+        "oldid": 34162940,
+        "permalink": "https://tr.wikipedia.org/wiki/Havasupai?oldid=34162940"
+      }
+    ],
+    "record_id": "havasupai"
+  }
+}

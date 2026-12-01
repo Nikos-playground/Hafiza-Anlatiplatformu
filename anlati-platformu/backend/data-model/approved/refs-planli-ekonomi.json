@@ -1,0 +1,50 @@
+{
+  "record_id": "planli-ekonomi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "karma-ekonomi",
+      "title": "Karma ekonomi",
+      "score": 0.99,
+      "reason": "Ortak kavram: ekonomik"
+    },
+    {
+      "id": "ekonomi-bilim-dali",
+      "title": "Ekonomi (bilim dalı)",
+      "score": 0.99,
+      "reason": "Ortak kavram: görülen"
+    },
+    {
+      "id": "chicago-ekonomi-okulu",
+      "title": "Chicago ekonomi okulu",
+      "score": 0.99,
+      "reason": "Ortak kavram: bulunan"
+    },
+    {
+      "id": "ekonomi",
+      "title": "Ekonomi",
+      "score": 0.99,
+      "reason": "Ortak kavram: dağıtım"
+    },
+    {
+      "id": "endustri-ekonomi",
+      "title": "Endüstri (ekonomi)",
+      "score": 0.99,
+      "reason": "Ortak kavram: ekonomik"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "kazakistan-da-bilim-ve-teknoloji",
+      "title": "Kazakistan'da bilim ve teknoloji",
+      "score": 0.92,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "teknoloji-acigi-teoremi",
+      "title": "Teknoloji açığı teoremi",
+      "score": 0.8,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

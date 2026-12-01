@@ -1,0 +1,56 @@
+{
+  "id": "kanada-tarihi",
+  "type": "E5_Event",
+  "title": "Kanada tarihi",
+  "time_span": {
+    "begin": "1000",
+    "end": "2003"
+  },
+  "actors": [],
+  "place": "Fransa",
+  "discipline": "tarih",
+  "core_sentence": "Kanada tarihi bugünkü Kanada ülkesi sınırları içindeki toprakların tarihidir.",
+  "detail_sentences": [
+    "Kanada tarihi bugünkü Kanada ülkesi sınırları içindeki toprakların tarihidir.",
+    "Kanada'da en az 10.000 yıl boyunca İlk Halklar olarak tanınan yerliler yaşamıştır.",
+    "Avrupalılar tarafından ilk ziyaret 1000 yılı civarında kısa bir süre Newfoundland'e yerleşen Vikingler tarafından yapılmıştır.",
+    "Daha \"temelli\" Avrupalı ziyaretleri 16. ve 17. yüzyıllarda Fransızların yerleşimi ile başladı.",
+    "1763'te Yedi Yıl Savaşı'ndan sonra Fransa, Karayip Adaları'nı tutup Kuzey Amerikan kolonisi Yeni Fransa'yı İngiliz Krallığı'na bırakmaya karar verdi.",
+    "Amerikan Devrimi'nden sonra İngiliz Krallığı'na sadık olanlar Kanada'ya yerleştiler.",
+    "1 Temmuz 1867'de İngiliz Kuzey Amerika Yasası'nın geçmesiyle İngiliz Krallığı Kuzey Amerikan kolonisi dört eyaletinden oluşan federasyona yerel yönetim hakkı verdi.",
+    "Bu eyaletlerden “Kanada” ikiye ayrılıp Québec ve Ontario eyaletlerini meydana getirdi, diğer iki eyalet de New Brunswick ve Yeni İskoçya'ydı.",
+    "Kanada Konfederasyonu terimi bu birleşimi ifade eder ve genellikle sonuçlanan federasyon için de kullanılır.",
+    "Diğer İngiliz koloni ve bölgeleri de kısa zamanda Konfederasyon'a bağlandılar; 1880'de Kanada, Newfoundland ve Labrador dışında (1949'da katıldılar) şu anki alanını kaplıyordu.",
+    "Dominyon'un tüm ilişkilerinin kontrolü Westminster Tüzüğü ile 1931'de ve 1982'de Kanada Anayasası'nın kabulü ile sağlandı.",
+    "20. yüzyılın ikinci yarısında, çoğunluğu Fransızca konuşan Québec eyaletinin bazı vatandaşları 1980 ve 1995'teki iki referandum ile bağımsızlık kazanmaya çalıştılar.",
+    "Her iki referandum da Quebecois Partisi liderliğindeydi ve ilki %60, ikincisi %50,6 hayır oyu ile reddedildi.",
+    "Kanada 2003'te Amerika Birleşik Devletleri liderliğindeki 2003 Irak Savaşı'na katılmayı reddetmesiyle, eşcinsel evlililiği ve küçük miktarlarda marihuana bulundurmayı yasallaştırma yolundaki adımlarıyla uluslararası bir tartışmanın konusudur.",
+    "Birçok uluslararası gözlemci bu gelişmeleri Kanada'nın güney komşusundan toplumsal olarak daha serbestiyetçi olmasına bağlamaktadır.",
+    "Kanada'nın bu özellikleri ülke içinde de temelde Amerika Birleşik Devletleri'ne göre toplumun daha \"sol görüşlü\" olmasına bağlamaktadır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Kanada_tarihi?oldid=34754699",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:23:15Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Kanada tarihi](https://tr.wikipedia.org/wiki/Kanada_tarihi?oldid=34754699) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Kanada tarihi",
+    "oldid": 34754699,
+    "revision_timestamp": "2025-02-06T07:43:22Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Kanada_tarihi?oldid=34754699",
+    "redirected_from": "Kanada tarihi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Kanada tarihi",
+        "oldid": 34754699,
+        "permalink": "https://tr.wikipedia.org/wiki/Kanada_tarihi?oldid=34754699"
+      }
+    ],
+    "record_id": "kanada-tarihi"
+  }
+}

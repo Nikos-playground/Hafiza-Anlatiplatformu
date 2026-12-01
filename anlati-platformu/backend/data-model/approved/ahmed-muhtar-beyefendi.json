@@ -1,0 +1,53 @@
+{
+  "id": "ahmed-muhtar-beyefendi",
+  "type": "E5_Event",
+  "title": "Ahmed Muhtar Beyefendi",
+  "time_span": {
+    "begin": "1807",
+    "end": "1882"
+  },
+  "actors": [],
+  "place": "İstanbul",
+  "discipline": "din",
+  "core_sentence": "Ahmed Muhtar Molla Bey Efendi (1807-1882) Abdülaziz ve II.",
+  "detail_sentences": [
+    "Ahmed Muhtar Molla Bey Efendi (1807-1882) Abdülaziz ve II.",
+    "Abdülhamit dönemlerinde 2 kez Osmanlı Devleti'nin şeyhülislamı olarak görev yapmış bir din adamıydı.",
+    "1807 yılında İstanbul'da doğmuş olan Ahmed Molla Bey Efendi, Gürcü asıllı sadrazam Koca Yusuf Paşa'nın torunuydu.",
+    "Abdülhamid'in kızı Atiyyetullah Hanım Sultan'dı.",
+    "1848-1855 yılları arasında Takvim-i Vekayi gazetesinde çalıştı.",
+    "1856 yılında Haremeyn, 1861 yılında İstanbul, 1868 yılında da Anadolu kazaskeri oldu.",
+    "17 Eylül 1871 tarihinde Abdülaziz döneminde Mahmud Nedim Paşa'nın sadrazamlığa atanmasıyla birlikte ilk kez şeyhülislamlığa atandı.",
+    "Mahmud Nedim Paşa'nın görevinden alınmasından kısa bir süre sonra da bu görevden alındı.",
+    "Abdülhamit döneminde tekrar şeyhülislam oldu.",
+    "Bu seferki görev süresi sekiz ay sürdü ve 4 Araalık 1878 tarihinde görevinden alındı.",
+    "22 Aralık 1882 tarihinde İstanbul'da öldü.",
+    "Mezarı İstanbul'un Üsküdar semtindeki İnadiye tekkesindedir.",
+    "Paşa torunu olduğu için \"Bey efendi\" veya \"Molla Bey\" sıfatıyla anılırdı."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Ahmed_Muhtar_Beyefendi?oldid=38549801",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:10:16Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Ahmed Muhtar Beyefendi](https://tr.wikipedia.org/wiki/Ahmed_Muhtar_Beyefendi?oldid=38549801) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Ahmed Muhtar Beyefendi",
+    "oldid": 38549801,
+    "revision_timestamp": "2026-11-10T13:42:23Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Ahmed_Muhtar_Beyefendi?oldid=38549801",
+    "redirected_from": "Ahmed Muhtar Beyefendi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Ahmed Muhtar Beyefendi",
+        "oldid": 38549801,
+        "permalink": "https://tr.wikipedia.org/wiki/Ahmed_Muhtar_Beyefendi?oldid=38549801"
+      }
+    ],
+    "record_id": "ahmed-muhtar-beyefendi"
+  }
+}

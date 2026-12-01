@@ -1,0 +1,72 @@
+{
+  "id": "icerik-analizi",
+  "type": "E5_Event",
+  "title": "İçerik analizi",
+  "time_span": {
+    "begin": "1893",
+    "end": "1893"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "mantik",
+  "core_sentence": "İçerik analizi, metinler, fotoğraflar, konuşmalar veya kısa yazılar dahil olmak üzere belgeler ve iletişim araçlarının incelemesini yapan bir araştırma yöntemidir.",
+  "detail_sentences": [
+    "İçerik analizi, metinler, fotoğraflar, konuşmalar veya kısa yazılar dahil olmak üzere belgeler ve iletişim araçlarının incelemesini yapan bir araştırma yöntemidir.",
+    "Sosyal bilimciler, iletişimdeki kalıpları tekrarlanabilir ve sistematik bir şekilde incelemek için içerik analizini kullanır.",
+    "İçerik analizinin uygulamaları akademik disiplinler arasında farklılık gösterir.",
+    "Ancak bu yöntemin başarıya uygulanabilmesi için, çalışmada kullanılan kurallar, mesajın içeriğindeki her türlü değişimi hesaba katacak denli etraflı, ayrıntılı olmalı; tutarlı ve sabit bir şekilde uygulanmalıdırlar.",
+    "Bu yöntemde, metinlerin veya eserlerin sistematik olarak okumasını yaparken, ilginç ve anlamlı içerik parçalarının varlığını belirtmek için etiketler (bazen kodlar olarak da adlandırılır) atanır.",
+    "Böylece araştırmacılar, metnin içeriğini istatistiksel yöntemler kullanarak nicel olarak analiz edebilir veya nitel yöntemler kullanarak içeriğin anlamlarını sözel olarak analiz edebilir.",
+    "Bilgisayarlar, belgelerin etiketlenmesini (veya kodlanmasını) otomatikleştirmek için içerik analizinde giderek daha fazla kullanılmaktadır.",
+    "Basit hesaplama teknikleri, kelime sıklıkları ve belge uzunlukları gibi tanımlayıcı veriler sağlayabilir.",
+    "Makine öğrenimi sınıflandırıcıları, etiketlenebilen metinlerin sayısını büyük ölçüde artırabilir, ancak bunun bilimsel yararı tartışma konusudur.",
+    "Ayrıca, önceden belirlenmiş dilbilimsel, anlamsal ve psikolojik özellikler için metni analiz eden çok sayıda bilgisayar destekli metin analizi bilgisayar programı mevcuttur.",
+    "İçerik analizi, konuşma, yazılı metin, röportaj, görüntü veya diğer iletişim biçimlerinin kategorize edilmesi ve sınıflandırılması yoluyla yapılan araştırmadır.",
+    "Bu yaklaşımın kökeni, 1893 yılında Shakespeare edebiyatındaki kalıpları inceleyen çalışmalara kadar geri götürülebilir.",
+    "19. yüzyılın sonlarında çoğunlukla gazeteler bu amaçla kullanıldı.",
+    "Bu dönemde analiz bir konuya ayrılan sütun sayısını ölçerek manuel olarak yapılıyordu.",
+    "Yıllar içinde içerik analizi çeşitli alanlarda uygulanmıştır.",
+    "Hermenötik ve filoloji, kutsal ve dünyevi metinleri yorumlamak ve çoğu durumda metinlerin yazarlığını ve özgünlüğünü belirlemek için uzun süredir içerik analizini kullanmaktadır.",
+    "Son zamanlarda, özellikle kitle iletişiminin ortaya çıkmasıyla birlikte, içerik analizi medya içeriğini ve medya mantığını derinlemesine analiz etmek ve anlamak için giderek daha fazla kullanılmaktadır.",
+    "Bir araştırma sırasında araştırmacılar, önemli sorularını yanıtlamalarına en çok yardımcı olacak teknikleri seçerler.",
+    "İçerik analizi, farklı teknikleri birleştiren ve farklı disiplinlerde kullanılan geniş bir çerçeve olarak anlaşılabilir.",
+    "Klaus Krippendorff'a göre, her içerik analizinde altı soru ele alınmalıdır: Hangi veriler analiz edilir?",
+    "En basit ve en objektif içerik analizi biçimi, kelime sıklığı, gazete sütununda kapladığı sayfa alanı veya radyo ya da televizyon programının süresi gibi metnin belirli özelliklerini dikkate almaktır.",
+    "Analizin bir sonraki adımı, sözlük tabanlı (nicel) yaklaşımlar ile nitel yaklaşımlar arasındaki ayrımdır.",
+    "Sözlük tabanlı yaklaşımlar, kelimelerin sıklık listesinden türetilen bir kategori listesi oluşturur ve metinler üzerinde kelimelerin ve ilgili kategorilerin dağılımını kontrol eder.",
+    "Bu şekilde nicel içerik analizindeki yöntemler, bulunan kategorilerin gözlemlerini nicel istatistiksel verilere dönüştürürken, nitel içerik analizi daha çok niyet ve bunun sonuçlarına odaklanır.",
+    "Nitel içerik analizi ile tematik analiz arasında güçlü paralellikler vardır.",
+    "İçerik analizi, daha sağlam ve çok katmanlı bulgular elde etmek için sıklıkla diğer nitel yöntemlerle birleştirilebilir.",
+    "Söylem analizi, tematik analiz, Foucaultcu söylem analizi gibi yöntemler bunlardan bazılarıdır.",
+    "Her araştırma yönteminde olduğu içerik analizinin de çeşitli avantajlı ve dezavantajlı yanları bulunmaktadır.",
+    "Günümüzün raporlama standartlarına göre, nicel içerik analizleri eksiksiz kod kitaplarıyla birlikte yayınlanmalı ve kod kitabındaki tüm değişkenler veya ölçütler için, ampirik ön testlere dayalı olarak uygun kodlayıcılar arası veya değerlendiriciler arası güvenilirlik katsayıları raporlanmalıdır.",
+    "Ayrıca, kod kitabındaki tüm değişkenlerin veya ölçütlerin geçerliliği sağlanmalıdır.",
+    "Bu, önceki çalışmalarda geçerliliği kanıtlanmış yerleşik ölçütlerin kullanılmasıyla sağlanabilir.",
+    "Ayrıca, ölçümlerin içerik geçerliliği, kod kitabındaki kodlama talimatlarını, tanımları ve örnekleri inceleyip onaylayan veya düzelten alan uzmanları tarafından kontrol edilebilir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/%C4%B0%C3%A7erik_analizi?oldid=38514228",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:52:58Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - İçerik analizi](https://tr.wikipedia.org/wiki/%C4%B0%C3%A7erik_analizi?oldid=38514228) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "İçerik analizi",
+    "oldid": 38514228,
+    "revision_timestamp": "2026-11-07T21:44:45Z",
+    "permalink": "https://tr.wikipedia.org/wiki/%C4%B0%C3%A7erik_analizi?oldid=38514228",
+    "redirected_from": "İçerik analizi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "İçerik analizi",
+        "oldid": 38514228,
+        "permalink": "https://tr.wikipedia.org/wiki/%C4%B0%C3%A7erik_analizi?oldid=38514228"
+      }
+    ],
+    "record_id": "icerik-analizi"
+  }
+}

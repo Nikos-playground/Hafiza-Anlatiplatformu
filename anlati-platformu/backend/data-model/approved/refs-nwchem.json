@@ -1,0 +1,50 @@
+{
+  "record_id": "nwchem",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "matematikte-teorileri-birlestirmek",
+      "title": "Matematikte teorileri birleştirmek",
+      "score": 0.99,
+      "reason": "Ortak kavram: içinde"
+    },
+    {
+      "id": "termodinamik-tarihi",
+      "title": "Termodinamik tarihi",
+      "score": 0.99,
+      "reason": "Ortak kavram: teorisi"
+    },
+    {
+      "id": "sira-teorisi",
+      "title": "Sıra teorisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: içeren"
+    },
+    {
+      "id": "saf-kume",
+      "title": "Saf küme",
+      "score": 0.99,
+      "reason": "Ortak kavram: şekilde"
+    },
+    {
+      "id": "evrimsel-antropoloji",
+      "title": "Evrimsel antropoloji",
+      "score": 0.95,
+      "reason": "Ortak kavram: hem"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "radyo",
+      "title": "Radyo",
+      "score": 0.9,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "sanat-sosyolojisi",
+      "title": "Sanat sosyolojisi",
+      "score": 0.86,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

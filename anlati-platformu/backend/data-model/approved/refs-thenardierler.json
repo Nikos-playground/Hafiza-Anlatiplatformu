@@ -1,0 +1,49 @@
+{
+  "record_id": "thenardierler",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "arzi-kiz-efsanesi",
+      "title": "Arzı Kız Efsanesi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "buda-halala",
+      "title": "Buda Halala",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "danabas-koyunun-hikayeleri",
+      "title": "Danabaş Köyünün Hikayeleri",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "fatih-robur",
+      "title": "Fatih Robur",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "grendel",
+      "title": "Grendel",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "isvec-edebiyati",
+      "title": "İsveç edebiyatı",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kaptan-hook",
+      "title": "Kaptan Hook",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

@@ -1,0 +1,60 @@
+{
+  "id": "louis-neel",
+  "type": "E5_Event",
+  "title": "Louis Néel",
+  "time_span": {
+    "begin": "1904",
+    "end": "2000"
+  },
+  "actors": [],
+  "place": "Fransa",
+  "discipline": "bilim",
+  "core_sentence": "Louis Eugène Félix Néel (22 Kasım 1904, Lyon, Fransa - 17 Kasım 2000, Brive-la-Gaillarde, Fransa), özellikle antiferromanyetizma ve ferromanyetizma ile ilgili temel çalışmaları sonucunda, katı hal fiziğine yaptığı önemli katkılar nedeniyle 1970 yılında Nobel Fizik Ödülü'nü kazanan Fransız fizikçidir.",
+  "detail_sentences": [
+    "Louis Eugène Félix Néel (22 Kasım 1904, Lyon, Fransa - 17 Kasım 2000, Brive-la-Gaillarde, Fransa), özellikle antiferromanyetizma ve ferromanyetizma ile ilgili temel çalışmaları sonucunda, katı hal fiziğine yaptığı önemli katkılar nedeniyle 1970 yılında Nobel Fizik Ödülü'nü kazanan Fransız fizikçidir.",
+    "1924 ile 1928 yılları arasında Paris'te bulunan École Normale Supérieure'da eğitim gördü ve 1928 yılında eğitim görevlisi olarak atandı.",
+    "1931 yılında Hélène Hourticq ile evlendi.",
+    "1932 yılında Strasbourg Üniversitesi'ne geçiş yaptı.",
+    "1937 yılında Profesör oldu ve Bilim Doktoru unvanını aldı.",
+    "1945 yılına kadar Strasbourg Üniversitesi'nde görev yaptı.",
+    "1945 yılından itibaren Grenoble'de profesörlüğe devam etti.",
+    "1946 yılında elektrostatik araştırmalar için Ulusal Bilim Araştırmaları Merkezinde laboratuvar müdürü olarak görev yaptı.",
+    "1954 yılından 1970 yılına kadar Grenoble Ulusal Politeknik Enstitüsünde okulun müdürlüğünü yaptı.",
+    "1970 yılında başkanı olarak atandı.",
+    "Ayrıca 1956 ile 1970 yılları arasında Grenoble Nükleer Araştırmalar Merkezi direktörlüğü görevi ile 1952 yılında başladığı Fransız donanmasının bilimsel danışmanlığı görevlerini de yürüttü.",
+    "Yine 1949 yılı ile 1969 yılları arasında Kuzey Atlantik Antlaşması Örgütü Bilim Komitesinde Fransa temsilciliği görevlerini de yürütmüştür.",
+    "Louis Néel, Strasbourg Üniversitesi'nde 1928 ile 1939 yıllarında manyetizma üzerine çalışmalarına başladı.",
+    "1939 yılında Alman manyetik mayınlarına karşı Fransa gemilerinin korunması (nötralizasyon) için, gemilerin savunma mekanizmaları üzerine çalışmalar yaptı.",
+    "Bu çalışmasında yeni bir yöntem keşfetti.",
+    "1940 yılında yapılan antlaşmadan 6 yıl sonra Grenoble'ye gittiğinde Elektrostatik ve Metal Fizik Laboratuvarını kurdu.",
+    "Bu laboratuvar daha sonra büyük bir hızla gelişmiştir.",
+    "Néel, 1967 yılında Grenoble'de Alman - Fransız iş birliğiyle kurulan akıllı reaktörün kurulması katkılarda bulunmuştur.",
+    "1966 yılında Royal Society üyeliğine seçilmiştir.",
+    "Grenoble Neel Enstitüsü Louis Neel'in 100. doğumgünü kutlamaları hakkında Louis Neel ve sanayi Biyografisi"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Louis_N%C3%A9el?oldid=38708568",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:39:20Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Louis Néel](https://tr.wikipedia.org/wiki/Louis_N%C3%A9el?oldid=38708568) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Louis Néel",
+    "oldid": 38708568,
+    "revision_timestamp": "2026-11-26T21:23:47Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Louis_N%C3%A9el?oldid=38708568",
+    "redirected_from": "Louis Néel",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Louis Néel",
+        "oldid": 38708568,
+        "permalink": "https://tr.wikipedia.org/wiki/Louis_N%C3%A9el?oldid=38708568"
+      }
+    ],
+    "record_id": "louis-neel"
+  }
+}

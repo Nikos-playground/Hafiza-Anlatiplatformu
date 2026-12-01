@@ -1,0 +1,54 @@
+{
+  "id": "avci-toplayici",
+  "type": "E5_Event",
+  "title": "Avcı-toplayıcı",
+  "time_span": {
+    "begin": "2012",
+    "end": "2012"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "antropoloji",
+  "core_sentence": "Avcı ve toplayıcı, kültüre alınmış bitkilerin tarımını yapan ya da evcilleştirilmiş hayvanları yetiştiren toplumların aksine, tarım ve hayvancılıkla uğraşmayan, yabani bitkileri toplayıp yabani hayvanları avlayan toplumlardır.",
+  "detail_sentences": [
+    "Avcı ve toplayıcı, kültüre alınmış bitkilerin tarımını yapan ya da evcilleştirilmiş hayvanları yetiştiren toplumların aksine, tarım ve hayvancılıkla uğraşmayan, yabani bitkileri toplayıp yabani hayvanları avlayan toplumlardır.",
+    "Tarımın ve hayvancılığın gelişiminden önce bütün toplumların yaşam tarzı olan avcı ve toplayıcılık, bugün bu uğraşlarla geçimini sağlamayan toplumlarda görülür.",
+    "Avcılık daha çok erkeklerce yapılırken, yabani bitki ve meyve toplayıcılık da büyük ölçüde kadın ve çocuklarca yapılmaktadır.",
+    "Avcılık ve toplayıcılık muhtemelen yaklaşık 1,8 milyon yıl önce Homo erectus tarafından ve yaklaşık 200.000 yıl önce Homo sapiens tarafından ortaya çıkarılmasından itibaren insan toplumları tarafından kullanılan geçim stratejisiydi.",
+    "Tarih öncesi avcı-toplayıcılar, birkaç düzine insan büyüklüğünde birkaç aileden oluşan gruplar halinde yaşadılar.",
+    "Yaklaşık 10.000 yıl önce Mezolitik dönemin sonuna kadar avcılık ve toplayıcılık tek geçim biçimi olarak kaldı.",
+    "Bundan sonra ancak yavaş yavaş Neolitik Devrim'in yayılmasıyla değiştirildi.",
+    "Çoğu avcı ve toplayıcı halklar göçebedir, çünkü bir bölgedeki kaynaklar genellikle hızla tükenir ve insan gruplarının kalıcı yerleşimini imkansız hale getirir.",
+    "Barınakların yapımında sadece doğada bulunan malzemeleri kullanılırlar.",
+    "Bu barınaklar hava koşullarına ve yırtıcılara karşı koruma amaçlıdır.",
+    "Avcı ve toplayıcı halklar arasında Ơ Đular, Asya ve Amerika'daki Eskimo-Aleut halkları, Kızılderililerin Mayalar, Aztekler, İnkalar hariç büyük bir kısmı, Afrika'daki Buşmanlar, Avustralya'daki Avustralya Aborjinleri sayılabilir.",
+    "Tarih boyunca göçer oldukları varsayılan salt avcı ve toplayıcı toplulukların tarım yerleşim kurdukları, 2012 yılındaki arkeolojik araştırmalar sonunda ortaya çıkmıştır.",
+    "Tarihteki ilk amfitiyatronun Ürdün'ün Faynan Vadisi'nde MÖ 9600 yılı civarında yapıldığı, ayrıca kömünal binaların bulunduğu bir köy de ortaya çıkarılmıştır.",
+    "Tarımdan önce yerleşik hayata geçildiğinin ispatı, Neolitik Devrim kavramının yerleşik hayata geçme nedeninin tarım olduğu varsayımının sorgulanmasına da yol açmıştır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Avc%C4%B1-toplay%C4%B1c%C4%B1?oldid=38148157",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:21:41Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Avcı-toplayıcı](https://tr.wikipedia.org/wiki/Avc%C4%B1-toplay%C4%B1c%C4%B1?oldid=38148157) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Avcı-toplayıcı",
+    "oldid": 38148157,
+    "revision_timestamp": "2026-10-04T17:39:56Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Avc%C4%B1-toplay%C4%B1c%C4%B1?oldid=38148157",
+    "redirected_from": "Avcı-toplayıcı",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Avcı-toplayıcı",
+        "oldid": 38148157,
+        "permalink": "https://tr.wikipedia.org/wiki/Avc%C4%B1-toplay%C4%B1c%C4%B1?oldid=38148157"
+      }
+    ],
+    "record_id": "avci-toplayici"
+  }
+}

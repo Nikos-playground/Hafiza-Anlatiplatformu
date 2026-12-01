@@ -1,0 +1,60 @@
+{
+  "id": "toplumsal-tabakalasma",
+  "type": "E5_Event",
+  "title": "Toplumsal tabakalaşma",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "sosyoloji",
+  "core_sentence": "Toplum biliminde ve diğer sosyal bilimlerde, toplumsal tabakalaşma kavramı hiyerarşik bir düzene ve toplum içerisindeki güç ve refahın bölümlenmesine, bireylerin bu bölümlenmedeki konumlarına atıfta bulunur.",
+  "detail_sentences": [
+    "Toplum biliminde ve diğer sosyal bilimlerde, toplumsal tabakalaşma kavramı hiyerarşik bir düzene ve toplum içerisindeki güç ve refahın bölümlenmesine, bireylerin bu bölümlenmedeki konumlarına atıfta bulunur.",
+    "Kavram, sosyo-ekonomik bir içerik taşıyan sınıf kavramıyla ilişkilidir ve ekonomik, toplumsal, siyasi ve ideolojik eşitsizlikler ya da farklılıklar temelindeki sosyo-ekonomik koşulların farklı görüngüleri üzerine kuruludur.",
+    "Toplumda tabakalaşma süreci, en temelde insanoğlunun bir arada beraber yaşama güdüsüyle ortaya çıkan bir kavramdır.",
+    "Toplumların temelinde yer alan katmanlaşma, farklı toplumlarda farklı şekillerde bulunabilir.",
+    "Tabakalaşma, toplumun sosyal yapısından bağımsız değildir.",
+    "Toplumsal tabakalaşma, toplumda bazı sorunların varlığının da işareti olabilir.",
+    "Özellikle ekonomik açıdan temellendirilebilecek olan cinayet, çocuk ölümleri, obezite, çocuk yaşta hamilelik, depresyon ve mahkûm nüfusundaki artış gibi örnekler yüksek düzeyde toplumsal eşitsizliğin de göstergesi olabilir.",
+    "Sosyal tabakalaşma soyut bir ayrımdır Sosyal tabakalaşmada hiçbir tabaka diğerinden kesin çizgilerle ayrılmaz Tabakaların özellikleri zamanla ve toplumdan topluma değişebilir Endüstri ve modern toplumlardaki tabakalar daha çok ekonomik ağırlıklıdır Toplum içindeki her bireyin bir sosyal tabakası vardır Sosyal tabakalaşma tipleri.",
+    "Köle, yasa ve geleneğin bir başkasının mülkü olarak saydığı kimsedir.",
+    "Bu, köleliğin en uç noktasını oluşturur.",
+    "Çünkü bireyler tamamen ya da kısmen haklardan yoksundur.",
+    "Örnek olarak eski Yunan, Roma toplumları ve 18. yy.daki Kuzey Amerika'nın güneyindeki devletleri gösterebiliriz.",
+    "Aynı zamanda Hindistan'da kast sisteminin en altında bulunan ‘’Dalit’' buna örnektir.",
+    "Efendinin köle üzerindeki gücü sınırsızdır.",
+    "Feodal toplumlarda üç tabaka vardır.",
+    "Bunlar; elitler, zanaatkârlar ve köylülerdir.",
+    "Bir feodal sınıf üyesi diğerine geçemezdi.",
+    "Her feodal sınıf kendi içinde hak ve ayrıcalıklar bakımından ayrı bir kurallar takımı ile hüküm sürüyordu.",
+    "Aşağı feodal sınıfın, üstün feodal sınıfın yasalarına itaat etmek görevi vardır.",
+    "Dışarıya açılmamış bir toplum biçimidir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Toplumsal_tabakala%C5%9Fma?oldid=36855526",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:02:10Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Toplumsal tabakalaşma](https://tr.wikipedia.org/wiki/Toplumsal_tabakala%C5%9Fma?oldid=36855526) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Toplumsal tabakalaşma",
+    "oldid": 36855526,
+    "revision_timestamp": "2026-03-01T20:45:46Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Toplumsal_tabakala%C5%9Fma?oldid=36855526",
+    "redirected_from": "Toplumsal tabakalaşma",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Toplumsal tabakalaşma",
+        "oldid": 36855526,
+        "permalink": "https://tr.wikipedia.org/wiki/Toplumsal_tabakala%C5%9Fma?oldid=36855526"
+      }
+    ],
+    "record_id": "toplumsal-tabakalasma"
+  }
+}

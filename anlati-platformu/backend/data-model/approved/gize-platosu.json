@@ -1,0 +1,49 @@
+{
+  "id": "gize-platosu",
+  "type": "E5_Event",
+  "title": "Gize Platosu",
+  "time_span": {
+    "begin": "2000",
+    "end": "2000"
+  },
+  "actors": [],
+  "place": "Mısır",
+  "discipline": "antropoloji",
+  "core_sentence": "Gize Platosu; Kahire, Mısır'ın eteklerinde yer alan ve Gize'de bulunan bir platodur. Keops, Kefren ve Mikerinos büyük piramitlerini, Büyük Sfenks ile çeşitli mezarlıkları ve bir işçi köyü ile bir sanayi kompleksinden Dördüncü Hanedan Gize Nekropolü'nü içermektedir.",
+  "detail_sentences": [
+    "Gize Platosu; Kahire, Mısır'ın eteklerinde yer alan ve Gize'de bulunan bir platodur. Keops, Kefren ve Mikerinos büyük piramitlerini, Büyük Sfenks ile çeşitli mezarlıkları ve bir işçi köyü ile bir sanayi kompleksinden Dördüncü Hanedan Gize Nekropolü'nü içermektedir.",
+    "Gize piramit kompleksi (مجمع أهرامات الجيزة), Gize'deki Gize Platosu'nda yer alan Büyük Gize Piramidi, Kefren Piramidi ve Mikerinos Piramidi ile ilişkili piramit kompleksleri ve Büyük Gize Sfenksi'ni içeren sitedir.",
+    "Modern Gize'ye iki ana yoldan ulaşılmaktadır.",
+    "Hepsi Eski Mısır Krallığı'nın Dördüncü Hanedanlığı döneminde, MÖ 2600 ile 2500 arasında inşa edildi.",
+    "Sfenks, Mısır'daki bilinen en eski anıtsal heykel ve dünyanın en tanınmış heykellerinden biridir.",
+    "Arkeolojik kanıtlar, eski Mısırlılar tarafından Eski Krallık'ın Kefren hükümdarlığı sırasında (yaklaşık MÖ &thinsp;2558–2532) yapıldığını gösteriyor.",
+    "Kuzeyden gelen yol Keops'un piramidine çıkarken diğeri doğudan Sfenks'in ön avlusuna yakındır.",
+    "Bu yollar, Nil Nehri'ni doğu yakasından geçer ve batıya doğru olan geçidi takip eder.",
+    "Plato, deniz seviyesinden yaklaşık 60 metre yüksekliktedir.",
+    "Site ayrıca birkaç mezarlık ve bir işçi köyünün kalıntılarını da içeriyor."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Gize_Platosu?oldid=32236246",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Gize Platosu](https://tr.wikipedia.org/wiki/Gize_Platosu?oldid=32236246) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Gize Platosu",
+    "oldid": 32236246,
+    "revision_timestamp": "2024-03-22T18:07:36Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Gize_Platosu?oldid=32236246",
+    "redirected_from": "Gize Platosu",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Gize Platosu",
+        "oldid": 32236246,
+        "permalink": "https://tr.wikipedia.org/wiki/Gize_Platosu?oldid=32236246"
+      }
+    ]
+  }
+}

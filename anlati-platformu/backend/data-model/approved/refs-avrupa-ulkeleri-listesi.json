@@ -1,0 +1,50 @@
+{
+  "record_id": "avrupa-ulkeleri-listesi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "islam-dunyasi",
+      "title": "İslam dünyası",
+      "score": 0.99,
+      "reason": "Ortak kavram: yaklaşık"
+    },
+    {
+      "id": "balkan-1912",
+      "title": "Balkan Savaşları",
+      "score": 0.91,
+      "reason": "Ortak kavram: avrupa"
+    },
+    {
+      "id": "buhran-1929",
+      "title": "Büyük Buhran",
+      "score": 0.75,
+      "reason": "Ortak kavram: avrupa"
+    },
+    {
+      "id": "yedinci-hacli-seferi",
+      "title": "Yedinci Haçlı Seferi",
+      "score": 0.71,
+      "reason": "Ortak kavram: ini"
+    },
+    {
+      "id": "uluslararasi-iliskiler",
+      "title": "Uluslararası ilişkiler",
+      "score": 0.7,
+      "reason": "Ortak kavram: devlet"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "mogollar-in-harezmsahlar-i-istilasi",
+      "title": "Moğollar'ın Harezmşahlar'ı istilası",
+      "score": 0.69,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "klasik-arkeoloji",
+      "title": "Klasik arkeoloji",
+      "score": 0.61,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

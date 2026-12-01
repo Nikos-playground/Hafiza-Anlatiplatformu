@@ -1,0 +1,50 @@
+{
+  "record_id": "aleksey-konstantinovic-tolstoy",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "dmitri-mendeleyev",
+      "title": "Dmitri Mendeleyev",
+      "score": 0.99,
+      "reason": "Ortak kavram: daki"
+    },
+    {
+      "id": "lev-tolstoy",
+      "title": "Lev Tolstoy",
+      "score": 0.99,
+      "reason": "Ortak kavram: tolstoy"
+    },
+    {
+      "id": "lev-tolstoy-2",
+      "title": "Lev Tolstoy",
+      "score": 0.99,
+      "reason": "Ortak kavram: tolstoy"
+    },
+    {
+      "id": "aleksey-nikolayevic-tolstoy",
+      "title": "Aleksey Nikolayeviç Tolstoy",
+      "score": 0.98,
+      "reason": "Ortak kavram: tolstoy"
+    },
+    {
+      "id": "kafka-1915",
+      "title": "Kafka: Dönüşüm",
+      "score": 0.97,
+      "reason": "Ortak kavram: dünyaya"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "ask-mantik-intikam",
+      "title": "Aşk Mantık İntikam",
+      "score": 0.93,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "freud-1899",
+      "title": "Freud: Rüyaların Yorumu",
+      "score": 0.92,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

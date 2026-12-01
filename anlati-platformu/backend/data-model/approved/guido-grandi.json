@@ -1,0 +1,61 @@
+{
+  "id": "guido-grandi",
+  "type": "E5_Event",
+  "title": "Guido Grandi",
+  "time_span": {
+    "begin": "1671",
+    "end": "1780"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "felsefe",
+  "core_sentence": "S. B Cam. (1 Ekim 1671 &#x2013; 4 Temmuz 1742) İtalyan keşiş, rahip, filozof, ilahiyatçı, matematikçi ve mühendisti.",
+  "detail_sentences": [
+    "S. B Cam. (1 Ekim 1671 &#x2013; 4 Temmuz 1742) İtalyan keşiş, rahip, filozof, ilahiyatçı, matematikçi ve mühendisti.",
+    "Gül ve çiçeklere benzeyen eğriler üzerinden uzun bir zaman dilim içerisinde çalışarak bugün birçok alanda kendi isminin duyulduğu Grandi'nin gülleri teorisini kabul ettirmeyi başardı.",
+    "Grandi, 1 Ekim 1671'de İtalya'nın Cremona kentinde doğdu ve Luigi Francesco Lodovico olarak vaftiz edildi.",
+    "Reşit olduğunda oradaki Cizvit kolejinde eğitim gördü.",
+    "Orada eğitimini 1687'de tamamladıktan sonra Ferrara'daki Camaldol rahiplerinin müritliğine girdi ve Guido adını aldı.",
+    "1693'te Kutsal Tarikatlara hazırlanmak için felsefe ve teoloji eğitimini tamamlamak üzere Roma'daki Camaldolese evi olan Büyük St. Gregory Manastırına gönderildi.",
+    "Bir yıl sonra Grandi, Floransa'daki Meleklerin Meryem Ana Camaldolese Manastırı'nda her iki alanın profesörü olarak atandı.",
+    "Hayatının bu döneminde matematiğe ilgi duyduğu anlaşılıyor.",
+    "Ancak 1700 yılında Aziz Gregory Manastırı'na felsefe profesörü olarak atandığı ve daha sonra Pisa'da aynı alanda görev yaptığı için araştırmasını özel olarak yaptı.",
+    "Ancak 1707'de Dom Grandi matematik alanında öyle bir ün kazandı ki, Toskana Büyük Dükü Cosimo III de Medici'nin mahkeme matematikçisi olarak adlandırıldı.",
+    "Bu görevde, aynı zamanda bir mühendis olarak çalıştı, Dükalık için Su Müfettişi olarak atandı ve bu kapasitede Chiana Vadisi'nin drenajına katıldı.",
+    "1709'da İngiltere'yi ziyaret etti ve burada Kraliyet Cemiyeti Üyesi seçildiği için oradaki meslektaşlarını açıkça etkiledi.",
+    "Pisa Üniversitesi, 1714'te onu Matematik Profesörü olarak adlandırdı.",
+    "1701'de Grandi, konik loxodrom üzerine bir çalışma yayınladı, ardından 1703'te Latinceden versiera adını verdiği eğrinin bir incelemesini yayınladı: vertere (dönmek).",
+    "Bu eğri daha sonra, bir akademik dereceye ulaşmak için birkaç kadın bilim insanından biri olan Maria Gaetana Agnesi tarafından incelenmiştir.",
+    "Grandi, bu eğri üzerindeki çalışmaları sayesinde Leibniz'in matematikle ilgili fikirlerini İtalya'ya tanıtmasına yardımcı oldu.",
+    "Matematikte Grandi, en çok, petaled çiçek şeklindeki bir eğri olan gül eğrisini inceleyen Flores geometrici (1728) adlı çalışmasıyla ve Grandi serisiyle tanınır.",
+    "Ayrıca Galileo Galilei'nin çalışmalarının ilk Floransa baskısındaki Galileo'nun Doğal Hareketle İlgili İncelemesi Üzerine Not (Note on the Treatise of Galileo Concerning Natural Motion) adlı eserine de katkıda bulunmuştur.",
+    "Elements of Euclid's Geometry adlı eserin yazarıydı, bu eser ölümünden sonra Venedik'te yayınlandı (Savioni, 1780).",
+    "İtalya'da sonsuzlukların analizini kullanan ve yayan ilk kişiydi.",
+    "Leibniz ve Newton'un yöntemlerini İtalya'daki ilkler arasında uyguladığı De infinitis infinitorum adlı eseri yazdı."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Guido_Grandi?oldid=38639598",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T21:15:31Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Guido Grandi](https://tr.wikipedia.org/wiki/Guido_Grandi?oldid=38639598) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Guido Grandi",
+    "oldid": 38639598,
+    "revision_timestamp": "2026-11-20T15:48:09Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Guido_Grandi?oldid=38639598",
+    "redirected_from": "Guido Grandi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Guido Grandi",
+        "oldid": 38639598,
+        "permalink": "https://tr.wikipedia.org/wiki/Guido_Grandi?oldid=38639598"
+      }
+    ],
+    "record_id": "guido-grandi"
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "id": "bilim-yapayzekaderin-1956",
+  "type": "E5_Event",
+  "title": "Yapay Zekâ: Dartmouth Konferansı",
+  "time_span": {
+    "begin": "1956",
+    "end": "1956"
+  },
+  "actors": [
+    "John McCarthy",
+    "Marvin Minsky"
+  ],
+  "place": "ABD",
+  "discipline": "bilim",
+  "core_sentence": "Dartmouth Konferansı, yapay zekâyı bir disiplin olarak kurdu.",
+  "detail_sentences": [
+    "Dartmouth Yapay Zeka Yaz Araştırma Projesi, bir alan olarak yapay zekanın kurucu olayı olarak kabul edilen 1956 yaz çalıştayıdır.",
+    "Katılımcılar: Marvin Minsky, Nathaniel Rochester ve Claude Shannon (atölyeyi öneren kişi) ve diğerleri",
+    "1950'lerin başında, \"düşünen makineler\" için , otomata teorisi ve karmaşık bilgi işleme gibi çeşitli isimler vardı.",
+    "1955 yılında, Dartmouth Koleji- Matematik dalında genç bir Yardımcı Doçent olan John McCarthy, düşünen makineler hakkında fikirlerini açıklığa kavuşturmak ve geliştirmek için bir grup kurmaya karar verdi.",
+    "Ayrıca potansiyel olarak iddialı olan Norbert Wiener'ı bir nebze lider olarak kabul edip onunla tartışma şansı olduğu için Yapay Zeka tanımlaması seçilmiş oldu.",
+    "1955'in başlarında McCarthy, Rockefeller Vakfı'na başvurarak Dartmouth'ta yaklaşık 10 katılımcı için bir yaz semineri için fon talep etti.",
+    "Haziran ayında, John McCarthy ve Bell Labs'da bilgi teorisinin kurucusu olan Claude Shannon, fikri ve olası finansmanı tartışmak üzere Biyolojik ve Tıbbi Araştırma Direktörü Robert Morison ile bir araya geldi.",
+    "2 Eylül 1955'te proje, John McCarthy, Marvin Minsky, Nathaniel Rochester ve Claude Shannon tarafından resmen önerildi.",
+    "1956 yazında Hanover, New Hampshire'daki Dartmouth Koleji’nde 2 aylık, 10 kişilik bir yapay zeka çalışmasının yapılmasını öneriyoruz.",
+    "18 Haziran 1956 civarında, ilk katılımcılar (belki sadece Ray Solomonoff, belki Tom Etter ile birlikte), bir dairesi olan John McCarthy'ye katılmak için Hanover, N.H.'deki Dartmouth kampüsüne geldiler.",
+    "Dartmouth Konferansı'nın 1956 yazında ortalama altı hafta sürdüğü söylenmektedir.",
+    "Ray Solomonoff'un Dartmouth çalıştay notları 22 Haziran'da başlar; 28 Haziran'da Marvin Minsky'den bahseder, 1 Temmuz'da Tom Etter'den bahseder ve 17 Ağustos'ta Ray Solomonoff son bir konuşma yapar.",
+    "Ray Solomonoff, Marvin Minsky ve John McCarthy tam zamanlı olarak kalan tek üç kişiydi.",
+    "Yapay zekâ (İngilizce: Artificial intelligence, AI); hesaplama sistemlerinin öğrenme, akıl, problem çözme, algılama ve karar verme gibi tipik olarak insan zekâsıyla ilişkilendirilen görevleri yerine getirme yeteneğidir.",
+    "Güçlü yapay zeka genellikle yapay genel zekâ (İngilizce: Artificial general intelligence kelimelerinin kısaltılmışı olarak: AGI) olarak etiketlenirken, doğal zekayı taklit etme girişimleri yapay biyolojik zekâ (İngilizce: Artificial biological intelligence: ABI) olarak adlandırılır.",
+    "Önde gelen yapay zekâ ders kitapları, alanı zeki etmenlerin çalışması olarak tanımlar: Çevresini algılayan ve hedeflerine başarıyla ulaşma şansını en üst düzeye çıkaran eylemleri gerçekleştiren herhangi bir cihaz.",
+    "Toplum arasında, yapay zekâ kavramı genellikle insanların insan zihni ile ilişkilendirdiği öğrenme ve problem çözme gibi bilişsel eylemleri taklit eden makineleri tanımlamak için kullanılır.",
+    "Makineler daha becerikli hâle geldikçe, zekâ gerektirdiği düşünülen görevler genellikle yapay zekâ etkisi olarak bilinen bir fenomen olan yapay zekâ tanımından çıkarılır.",
+    "Tesler'in teoremindeki bir espri, \"Yapay zekâ henüz yapılmamış şeydir\" der.",
+    "Örneğin, optik karakter tanıma yapay zekâ olarak değerlendirilen şeylerin dışında tutulur, rutin teknoloji hâline gelir.",
+    "Genellikle yapay zekâ olarak sınıflandırılan modern makine yetenekleri satranç ve Go gibi stratejik oyun sistemlerinde, en üst düzeyde rekabet eden insan konuşmasını anlama, poker ya da otonom arabalar gibi kusurlu-bilgi oyunlarını içerik dağıtım ağındaki akıllı yönlendirmeyi ve askeri simülasyonları kapsar.",
+    "Yapay zekâ çalışmaları sıklıkla insanın düşünme yöntemlerini taklit eden yapay algoritmalar geliştirmeye yöneliktir, ancak bununla sınırlı değildir.",
+    "Bu düş, 1920'li yıllarda yazılan ve sonraları Isaac Asimov'u etkileyen modern bilimkurgu edebiyatının öncü yazarlarından Karel Čapek'in eserlerinde dışa vurmuştur.",
+    "adlı tiyatro oyununda yapay zekâya sahip robotlar ile insanlığın ortak toplumsal sorunlarını ele alarak 1920 yılında yapay zekânın insan aklından bağımsız gelişebileceğini öngörmüştür.",
+    "24 Ocak 2016), yapay zekâ alanında yaptığı çalışmalarla bilinen Yahudi bilim insanıdır.",
+    "1927'de ABD'nin New York kentinde dünyaya gelen Marvin Minsky, Massachusetts'teki Phillips Academy'deki eğitiminin ardından 2.",
+    "Marvin Minsky, 1968 yılında kurucusu olduğu MIT'nin yapay zekâ laboratuvarında çalışmalar yaptı.",
+    "Terhisinin ardından Harvard'a Matematik üzerine eğitim alan Minsky, Princeton Üniversitesi'ndeki doktorasını 1954 yılında tamamladıktan sonra MIT'ye katıldı ve uzun yıllar bu üniversitede ders verdi.",
+    "Bilimkurgu yazarı Isaac Asimov'un \"benden zeki olduğunu kabul ettiğim iki kişiden biri\" (Diğer kişi 1996 yılında hayatını kaybeden Amerikalı gök bilimci Carl Sagan'dır) sözleriyle tanımladığı Minsky, henüz bilgisayar fikrinin yeni yeni yaygınlaştığı dönemde yaptığı araştırmalarla bilgisayar biliminin ilerlemesinde önemli katkıda bulunmuştu.",
+    "1959 yılında MIT'nin yapay zekâ laboratuvarını kuran Minsky, yapay zekâ alanında eserler yayınlamış, 1968 yılında Stanley Kubrick tarafından yönetilen bilimkurgu filmi 2001: A Space Odyssey'in (2001: Bir Uzay Destanı) danışmanlığını yapmış olan ünlü bilim insanı 24 Ocak 2016'da ölmüştür.",
+    "Dartmouth Matematik Bölümünün en üst katının tamamı kendilerine aitti ve katılımcıların çoğu ile hafta içi ana matematik sınıfında buluşup burada içlerinden birisinin moderatör olup, fikirlere odaklanılan ya da genel tartışmalar yapılırdı.",
+    "Proje esasen uzun bir beyin fırtınası seansı olarak yaklaşık altı ile sekiz hafta arasında sürmüştür.",
+    "Başlangıçta 11 kişilik matematikçi ve bilim insanının katılması planlanmıştır fakat çalıştayın hepsine bütün katılımcılar katılamamıştır; onun yerine on kişiden fazlası kısa süreliğine gelmiştir.",
+    "Bu isimlerin çeşitliliği, tartışmadaki kavramsal yönelimlerin çeşitliliğini göstermektedir.",
+    "Tarafsızlığı, dar otomata teorisine odaklanmadan ve ağırlıklı olarak analog geri beslemeye odaklanan sibernetikten kaçındığından gelmektedir.",
+    "Ancak Morison para verilmesi konusunda böyle bir projenin yeteri düzeyde vizyoner olup olmadığından emin değildi.",
+    "Çalışma, öğrenmenin her yönünün veya zekanın diğer herhangi bir özelliğinin, prensipte makinenin onu simüle edebileceği kadar kesin bir şekilde tanımlanabileceği varsayımı temelinde ilerleyecektir.",
+    "Makinelerin dili nasıl kullanacaklarını, soyutlamaları ve kavramları nasıl oluşturacaklarını, insanlar için ayrılmış problem türlerini nasıl çözeceklerini ve kendilerini nasıl geliştireceklerini bulmaya çalışılacaktır.",
+    "Bir yaz boyunca dikkatle seçilmiş bir grup bilim insanı üzerinde birlikte çalışırsa bu sorunlardan bir veya daha fazlasında önemli bir ilerleme sağlanabileceğini düşünüyoruz.",
+    "Önerge içindeki tartışmalarda bilgisayarlar, doğal dil işleme, sinir ağları, hesaplama teorisi, soyutlama ve yaratıcılık gibi konular ele alınmıştır (Halen yapay zeka alanındaki çalışmalar bu alanlarla ilgili kabul görmekte).",
+    "McCarthy şunu ekledi; \"Kavramlar ve genellemeler oluşturmak için bir hesap makinesi programlamanın tasarlama sorununa odaklanacağız.",
+    "Bu tanımlayıcı ismi kısmen tarafsız olduğu için seçti.",
+    "'e göre, önerideki yazarlarının yanı sıra konferansa katılanlar arasında , ve de vardı.",
+    "Tüm dönem katılımcıları, çoğunlukla çok daha kısa zamanlarda olmak üzere farklı zamanlarda geldi.",
+    "Trenchard More, üç hafta boyunca Nathanial Rochester'in yerini aldı ve Profesör D.M.",
+    "Ray Solomonoff's notes written during the Workshop, however, say it ran for roughly eight weeks, from about June 18 to August 17.",
+    "Atölye çalışmasının ardından McCarthy, Ray Solomonoff'e katılımcı ve ziyaretçilerin yanı sıra konuyla ilgilenenlerin bir ön listesini gönderdi.",
+    "Daha çok birçok konuyu kapsayan ancak konferansla sembolik yöntemler (symbolic methods), sınırlı alanlara odaklanan sistemler- erken Uzman Sistemler (early Expert Systems), tümdengelimli sistemler ve tümevarımlı sistemler (deductive systems versus inductive systems) gibi araştırma projelerinin başlatıldığı veya teşvik edildiği düşünülmektedir.",
+    "Arthur Samuel, konferans için, \"Çok ilginçti, çok uyarıcıydı, çok heyecan vericiydi\" demiştir.",
+    "Ayrıca Ray Solomonoff, görüşmeler ve çeşitli tartışmalardan elde edilen fikirlere ilişkin izlenimlerini veren notlar tutmuştur."
+  ],
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Dartmouth_Konferans%C4%B1?oldid=35858502",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-23T18:53:55Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Dartmouth Konferansı](https://tr.wikipedia.org/wiki/Dartmouth_Konferans%C4%B1?oldid=35858502), [Vikipedi - Yapay zekâ](https://tr.wikipedia.org/wiki/Yapay_zek%C3%A2?oldid=38231134) ve [Vikipedi - Marvin Minsky](https://tr.wikipedia.org/wiki/Marvin_Minsky?oldid=38211148) sayfalarından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Dartmouth Konferansı",
+    "oldid": 35858502,
+    "revision_timestamp": "2026-11-23T18:53:55Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Dartmouth_Konferans%C4%B1?oldid=35858502",
+    "redirected_from": "Dartmouth Konferansı",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Dartmouth Konferansı",
+        "oldid": 35858502,
+        "permalink": "https://tr.wikipedia.org/wiki/Dartmouth_Konferans%C4%B1?oldid=35858502"
+      },
+      {
+        "article": "Yapay zekâ",
+        "oldid": 38231134,
+        "permalink": "https://tr.wikipedia.org/wiki/Yapay_zek%C3%A2?oldid=38231134"
+      },
+      {
+        "article": "Marvin Minsky",
+        "oldid": 38211148,
+        "permalink": "https://tr.wikipedia.org/wiki/Marvin_Minsky?oldid=38211148"
+      }
+    ]
+  }
+}

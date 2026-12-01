@@ -1,0 +1,59 @@
+{
+  "id": "medih",
+  "type": "E5_Event",
+  "title": "Medîh",
+  "time_span": {
+    "begin": "2017",
+    "end": "2020"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "edebiyat",
+  "core_sentence": "Medîh (Arapça: مديح), klasik Arap şiirinde, şiirin temel konularından birisi olarak kabul görmektedir.",
+  "detail_sentences": [
+    "Medîh (Arapça: مديح), klasik Arap şiirinde, şiirin temel konularından birisi olarak kabul görmektedir.",
+    "Methiye sanatı için kullanılan tabirlerden birisidir ve aynı anlama gelmektedir.",
+    "Klasik Arap edebiyatında, övgü şiirleri oldukça erken bir dönemde yaygın şekilde icra edilen bir tür haline gelmiştir.",
+    "Medîh terimi, Arapçada övmek manasına gelen medeha fiilinden türetilmiştir.",
+    "Türkçede kullanılan methiye terimi ile kökteştir.",
+    "Medîh, methiye ve övgü aynı manayı ihtiva etmektedir.",
+    "Medih tabiri TDK sözlüğünde, övme şeklinde karşılık bulmaktadır.",
+    "Klasik Arap şiirinde methiye sanatı, yaygın şekilde işlenmiş temaların başında gelmektedir.",
+    "Câhiliye döneminden itibaren şairler tarafından yoğun bir ilgi görmüştür.",
+    "Nitekim şairler şiir sanatını profesyonel olarak icra etmek istediklerinde, genellikle medîh sanatına alaka göstermişlerdir.",
+    "Çünkü şairler geçimlerini sağlamak maksadıyla, güç ve servet sahibi kimseleri övdükleri methiyeler nazmetmiş, bu hizmetlerinin karşılığında belirli bağış ve hibelerle mükafaatlandırılmışlardır.",
+    "Dolayısıyla İslam öncesi dönemdeki tarihî vakalara dair malumatların günümüze ulaşabilmiş olmasında, medîh şiirlerinin önemli bir rolü vardır.",
+    "Klasik Arap şiirinde methedilen unsurlar, genellikle belirli erdemlerden meydana gelmektedir.",
+    "Cesaret, mertlik, yiğitlik, yardımseverlik, kararlılık, sebat, doğruluk gibi özellikler, methiye şiirlerinde sık şekilde övgüsel unsur olarak kullanılmıştır.",
+    "Sâbit, el-Mutenebbî, el-Ahtal, Arap edebiyatında ön plana çıkan medîh şairlerinden yalnızca birkaçıdır.",
+    "Esat Ayyıldız, Klasik Arap Methiyelerinde Yaygın Şekilde Övülen Özellikler, Filoloji Alanında Teori ve Araştırmalar II, Ankara: Gece Kitaplığı, 2020. s.67-95.",
+    "Esat Ayyıldız, el-Ahtal'ın Emevilere Methiyeleri , Ankara Üniversitesi Dil ve Tarih-Coğrafya Fakültesi Dergisi, 2017, 57(2).",
+    "ICHES Uluslararası İnsani Bilimler ve Eğitim Bilimleri Kongresi.",
+    "Esat Ayyıldız, el-Mutenebbî’nin Seyfüddevle’ye Methiyeleri (Seyfiyyât) ."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Med%C3%AEh?oldid=34665833",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:09:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Medîh](https://tr.wikipedia.org/wiki/Med%C3%AEh?oldid=34665833) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Medîh",
+    "oldid": 34665833,
+    "revision_timestamp": "2025-01-18T12:45:46Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Med%C3%AEh?oldid=34665833",
+    "redirected_from": "Medîh",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Medîh",
+        "oldid": 34665833,
+        "permalink": "https://tr.wikipedia.org/wiki/Med%C3%AEh?oldid=34665833"
+      }
+    ],
+    "record_id": "medih"
+  }
+}

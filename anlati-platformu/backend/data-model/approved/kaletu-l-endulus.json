@@ -1,0 +1,46 @@
+{
+  "id": "kaletu-l-endulus",
+  "type": "E5_Event",
+  "title": "Kaletü'l-Endülüs",
+  "time_span": {
+    "begin": "2020",
+    "end": "2020"
+  },
+  "actors": [],
+  "place": "Dünya",
+  "discipline": "sosyoloji",
+  "core_sentence": "Kaletü'l-Endülüs , Tunus'un Aryana ilinde bulunan bir şehir ve belediyedir.",
+  "detail_sentences": [
+    "Kaletü'l-Endülüs , Tunus'un Aryana ilinde bulunan bir şehir ve belediyedir.",
+    "Kentin adı \"Endülüslerin kalesi\" anlamına gelmekte olup Endülüs'ten sürülen Müslümanların verimli Mecerda Nehri vadisine yerleştiği 17.",
+    "Yüzölçümü 189,4 km² olan belediyenin nüfusu 2020 yılı itibarı ile 27.979'dur.",
+    "Belediye, başkent Tunus'un kuzeyinde yer almakta olup Tunus metropolitan alanının bir parçasıdır.",
+    "Bölgedeki baskın faaliyet, Tunus'un en uzun olan Mecerda Nehri'ne yakınlığından yararlanan tarımdır.",
+    "Tunus kentinin yakınlığı kuzey sınırını oluşturur ve sahil şeridinin güzelliği onu başkentin gelecekteki turistik bölgelerinden biri yapar.",
+    "Şehir, bir balıkçı limanına ev sahipliği yapan bir köy kıyısı ile bölünmüştür."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Kalet%C3%BC%27l-End%C3%BCl%C3%BCs?oldid=36919031",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Kaletü'l-Endülüs](https://tr.wikipedia.org/wiki/Kalet%C3%BC%27l-End%C3%BCl%C3%BCs?oldid=36919031) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Kaletü'l-Endülüs",
+    "oldid": 36919031,
+    "revision_timestamp": "2026-03-15T16:01:19Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Kalet%C3%BC%27l-End%C3%BCl%C3%BCs?oldid=36919031",
+    "redirected_from": "Kaletü'l-Endülüs",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Kaletü'l-Endülüs",
+        "oldid": 36919031,
+        "permalink": "https://tr.wikipedia.org/wiki/Kalet%C3%BC%27l-End%C3%BCl%C3%BCs?oldid=36919031"
+      }
+    ]
+  }
+}

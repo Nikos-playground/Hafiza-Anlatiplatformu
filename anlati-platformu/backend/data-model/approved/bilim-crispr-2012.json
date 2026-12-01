@@ -1,0 +1,101 @@
+{
+  "id": "bilim-crispr-2012",
+  "type": "E5_Event",
+  "title": "CRISPR-Cas9: Gen Düzenleme",
+  "time_span": {
+    "begin": "2012",
+    "end": "2012"
+  },
+  "actors": [
+    "Jennifer Doudna",
+    "Emmanuelle Charpentier"
+  ],
+  "place": "ABD/Fransa",
+  "discipline": "bilim",
+  "core_sentence": "CRISPR-Cas9, genetik mühendisliğine yeni bir boyut kazandırdı.",
+  "detail_sentences": [
+    "CRISPR (Clustered Regularly Interspaced Short Palindromic Repeats), DNA dizilimleri kümesidir.",
+    "Düzenli aralıklarla bölünmüş palindromik tekrar kümeleri (CRISPR ), kısa tekrarı baz dizileri içeren prokaryot DNA segmentleridir.",
+    "CRISPR, bakterilerin kendilerini virüslerden kaynaklanan saldırılara karşı korumak için kullandıkları bir savunma sistemi olarak işlev görmektedir.",
+    "CRISPR gen teknolojisi insan geleceği için önemli olsa da bazı ülkeler karşı çıkmıştır.",
+    "CRISPR gen teknolojisi tarım alanında büyük ölçüde katkıda bulunmaktadır.",
+    "Ancak 2005 yılında CRISPR genleri ile çalışan 3 farklı grubun keşifleriyle CRISPR'nin canlının savunma mekanizmasındaki rolünü kanıtlanmıştır.",
+    "Araştırmaların sonucu CRISPR kümelerinde bulunan aralık genlerin canlıyı enfekte eden bazı virüsler ile aynı dizilime sahip olduğunu göstermektedir.",
+    "Yıllarca süren araştırmalar sonucunda, CRISPR sisteminin bir bağışıklık mekanizması olabileceği hipotezi oluşturuldu ve bu hipotez büyük ölçüde doğrulandı.",
+    "2012 yılında Jennifer Doudna ve ekibi bir canlının DNA'sını kesebilecek ve düzenleyebilecek bir uygulama geliştirdi.",
+    "CRISPR-Cas9 teknolojisi, istenilen DNA dizisi bölgesinden kesim yapabilmektedir.",
+    "CRISPR-Cas9 teknolojisi ile insan genomu düzenlenebilir ve istenmeyen genetik hastalıklar ortadan kalkabilmektedir.",
+    "Bilim insanları evrimin temel mekanizmalarından biri olan seçilimle birlikte çeşitliliğe müdahale etmenin genetik düzenlemelerden geçtiğine inanmaktadır.",
+    "1.Genetik Hastalıkların Tedavisi - CRISPR, genetik hastalıkların altında yatan mutasyonları düzeltmek için kullanılmaktadır.",
+    "5.Sentetik Biyoloji - CRISPR, sentetik biyoloji uygulamalarında genetik materyalin yeniden programlanması ve hücrelerin özel görevler için optimize edilmesinde kullanılır.",
+    "6.Biyogüvenlik ve Genetik Kontrol - CRISPR, özellikle gen sürücü teknolojisi ile vektör kaynaklı hastalıkların (örneğin sıtma) kontrol edilmesinde kullanılmaktadır.",
+    "1.Farmasötik Ürünler ve Tedaviler - CRISPR teknolojisi, genetik hastalıkların tedavisi ve biyolojik ilaçların üretiminde kullanılmaktadır.",
+    "Tarımda Genetik Geliştirmeler - CRISPR, tarımda daha dayanıklı ve verimli ürünler geliştirmek için yaygın olarak kullanılmaktadır.",
+    "Etik Boyutlar: İnsan Embriyosu ve Germ Hattı Düzenlemeleri, Bireysel Haklar ve Genetik Modifikasyon.",
+    "Hukuki Boyutlar: Genetik Mülkiyet ve Patentler, Genetik Verilerin Gizliliği ve Güvenliği.",
+    "Sosyal Boyutlar: Erişim Eşitsizlikleri ve Toplumsal Adalet, Genetik “Sınıflar” ve Toplumsal Etkiler.",
+    "CRISPR teknolojisinin kullanımına yönelik tartışmalar süregelirken 2018 yılında He Jiankui, CRISPR teknolojisini insan embriyosunda kullanılmasıyla insanlık tarihinin ilk genetik tasarımlı bebekleri olan Lulu ve Nana'nın dünyaya geldiğini duyurmuştur.",
+    "HIV'i hücre içerisine almakla görevli CCR5 yüzey reseptörünü, CRISPR-CAS9 teknolojisi ile insan embriyolarında işlevsiz hâle getiren He Jiankui, 26 Kasım 2018 tarihinde YouTube aracılığıyla HIV'e dirençli ikiz bebeklerin sağlıklı bir şekilde dünyaya geldiğini iddia etmiştir.",
+    "Jennifer Doudna (doğum 19 Şubat 1964), CRISPR gen düzenleme alanındaki öncü çalışmaları nedeniyle Emmanuelle Charpentier ile birlikte 2020 Nobel Kimya Ödülü'ne layık görülen Amerikalı biyokimyager.",
+    "2012'de Doudna ile Emmanuelle Charpentier, bakterilerin dış etmenlere bağışıklığında rol oynayan enzimler olan CRISPR/Cas9'un programlanabilir bir şekilde genomun değiştirilip düzenlenmesinde kullanılabileceğini öneren ilk bilim insanları oldular.",
+    "Doudna ile Charpentier'in çalışmaları daha sonra çeşitli araştırma ekipleri tarafından geliştirildi ve temel biyoloji ve protein araştırmalarından, orak hücreli anemi, kistik fibrozis gibi hastalıkların tedavisine yönelik araştırmalara uzanan bir yelpazede araştırmacılar tarafından kullanılmaya başlandı.",
+    "2015'te CRISPR/Cas9 teknolojisini geliştirmeleri nedeniyle Charpentier ile birlikte Breakthrough Prize in Life Sciences'a layık görüldü.",
+    "Aldığı diğer ödüller arasında Gruber Genetik Ödülü (2015), Gairdner Vakfı Uluslararası Ödülü (2016) ve Japonya Ödülü (2017) bulunmaktadır.",
+    "2015'te Charpentier ile birlikte Time dergisinin dünyadaki en fazla etki sahibi insanları listelediği Time 100 listesinde yer aldı.",
+    "11 Aralık 1968), mikrobiyoloji, genetik ve biyokimya alanlarında çalışan Fransız profesör ve araştırmacıdır.",
+    "2020'de Charpentier ve Jennifer Doudna, \"genom düzenlemede bir yöntemin geliştirilmesi nedeniyle\" Nobel Kimya Ödülü'ne layık görüldü.",
+    "Yapılan çalışmalar, CRISPR-Cas9 teknolojisinin birçok tıbbi hastalığın (kanser, hepatit B, talesemi, lösemi, orak hücreli anemi vb.) tedavisinde umut vadettiğini göstermektedir.",
+    "CRISPR-Cas9 teknolojisi ile istenmeyen kalıtsal hastalık genlerini genomumuzdan kesip atılabilir veya düzenlenebilir.",
+    "2.Kanser Araştırmaları ve Tedavisi - CRISPR, kanser genetiğini anlamak, onkogenlerin işlevini incelemek ve immünoterapiler geliştirmek için kullanılmaktadır.",
+    "CAR-T hücre tedavilerinin CRISPR ile daha etkili hale getirilmesi bu alandaki önemli uygulamalardan biridir.",
+    "4.Mikrobiyoloji ve Biyoyakıt Üretimi - CRISPR, mikroorganizmaların metabolik yollarını optimize ederek biyoyakıt üretiminde verimliliği artırmak için kullanılmaktadır.",
+    "Üreme hücrelerinin düzenlenmesinde CRISPR-Cas9 teknolojisinin kullanılma fikri bazı etik tartışmalara yol açmaktadır.",
+    "CRISPR-Cas9 teknolojisinin kullanılmasında erken gelişim süreçlerini anlamak ve tüp bebek işlemlerinde embriyoların kültür durumlarının düzeltilmesine yardımcı olabileceğine yönelik çalışmalar sürdürülmektedir.",
+    "CRISPR-Cas9 teknolojisi dikkatle takip edilmesi gereken etkili bir genom düzenleme yöntemidir.",
+    "29 Kasım 2018'de Çinli yetkililer, Çin yasalarını ihlal ettiği gerekçesiyle He Jiankui'nin tüm araştırma faaliyetlerini askıya almıştır.",
+    "Her tekrarı daha önce maruz kalınan bakteriyofaj veya plazmid kaynaklı kısa \"aralayıcı DNA\" segmentleri takip etmektedir.",
+    "Bir virüs DNA'sı ile aynı dizilimde olan aralık genine sahip olmak, o virüse karşı direnç oluşumunun göstergesidir.",
+    "Bundan hareketle DNA dizisine denk gelen bir RNA molekülü oluşturuldu ve bu molekül Cas9 proteini ile birleştirildi.",
+    "Moleküler bir makas görevini gerçekleştiren Cas9, genomun belirli yerlerinden iki DNA iplikçiğini kesmektedir.",
+    "Uzun RNA iskeleti DNA'ya bağlanarak Cas9'un genomun doğru noktasına gitmesine rehberlik etmektedir.",
+    "Genomdaki hedef DNA dizilimin bütünleyici RNA bazlarına sahip olan rehber RNA, DNA'daki belirli bir dizilimi bulup bağlanmak için tasarlanmaktadır.",
+    "Kısaca rehber RNA Cas9'a rehberlik ederek DNA'daki ilgili yere gitmesini ve DNA'nın iki iplikçiğinde kesik oluşturmasını sağlamaktadır.",
+    "DNA dizisini yüksek hassaslıkta kesebilecek bir makasa ihtiyaçları vardı.",
+    "Uzun bir RNA iskeletin içindeki yaklaşık 20 bazlık bir RNA dizilimidir.",
+    "Bu sayede Cas9 enzimi genomdaki doğru noktaları kesmektedir.",
+    "Kesik oluştuğu sırada hücre DNA'nın hasar aldığını fark ederek onu onarmaya çalışmaktadır."
+  ],
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/CRISPR?oldid=37809535",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-23T18:51:48Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - CRISPR](https://tr.wikipedia.org/wiki/CRISPR?oldid=37809535), [Vikipedi - Jennifer Doudna](https://tr.wikipedia.org/wiki/Jennifer_Doudna?oldid=38678500) ve [Vikipedi - Emmanuelle Charpentier](https://tr.wikipedia.org/wiki/Emmanuelle_Charpentier?oldid=38331786) sayfalarından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "CRISPR",
+    "oldid": 37809535,
+    "revision_timestamp": "2026-11-23T18:51:48Z",
+    "permalink": "https://tr.wikipedia.org/wiki/CRISPR?oldid=37809535",
+    "redirected_from": "CRISPR",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "CRISPR",
+        "oldid": 37809535,
+        "permalink": "https://tr.wikipedia.org/wiki/CRISPR?oldid=37809535"
+      },
+      {
+        "article": "Jennifer Doudna",
+        "oldid": 38678500,
+        "permalink": "https://tr.wikipedia.org/wiki/Jennifer_Doudna?oldid=38678500"
+      },
+      {
+        "article": "Emmanuelle Charpentier",
+        "oldid": 38331786,
+        "permalink": "https://tr.wikipedia.org/wiki/Emmanuelle_Charpentier?oldid=38331786"
+      }
+    ]
+  }
+}

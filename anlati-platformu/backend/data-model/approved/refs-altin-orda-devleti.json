@@ -1,0 +1,50 @@
+{
+  "record_id": "altin-orda-devleti",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "semerkant",
+      "title": "Semerkant",
+      "score": 0.99,
+      "reason": "Ortak kavram: altın"
+    },
+    {
+      "id": "mogollar-in-harezmsahlar-i-istilasi",
+      "title": "Moğollar'ın Harezmşahlar'ı istilası",
+      "score": 0.99,
+      "reason": "Ortak kavram: devleti"
+    },
+    {
+      "id": "kazan-tataristan",
+      "title": "Kazan, Tataristan",
+      "score": 0.99,
+      "reason": "Ortak kavram: kaldı"
+    },
+    {
+      "id": "buhara",
+      "title": "Buhara",
+      "score": 0.99,
+      "reason": "Ortak kavram: oğlu"
+    },
+    {
+      "id": "cengiz-han",
+      "title": "Cengiz Han",
+      "score": 0.99,
+      "reason": "Ortak kavram: kurdu"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "turkiye-de-arkeoloji",
+      "title": "Türkiye'de arkeoloji",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ii-mehmed-2",
+      "title": "II. Mehmed",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "off-the-record-messaging",
+  "type": "E5_Event",
+  "title": "Off-the-Record Messaging",
+  "time_span": {
+    "begin": "1536",
+    "end": "2017"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "sosyoloji",
+  "core_sentence": "Off-the-Record Messaging (kısaca OTR), anlık mesajlaşmalara şifreleme sağlayan bir kriptografik protokoldür.",
+  "detail_sentences": [
+    "Off-the-Record Messaging (kısaca OTR), anlık mesajlaşmalara şifreleme sağlayan bir kriptografik protokoldür.",
+    "OTR; 128 bit anahtar uzunluğuna sahip AES simetrik anahtar algoritmasını, 1536 bit grup boyutuna sahip Diffie–Hellman anahtar değişimini ve SHA-1 hash fonksiyonunu bir arada kullanır.",
+    "OTR protokolü, kriptograflar Ian Goldberg ve Nikita Borisov tarafından tasarlandı ve 26 Ekim 2004'te yayımlandı.",
+    "Protokolü uygulamak isteyen mesajlaşma istemcilerine bir yazılım kütüphanesi sundular.",
+    "Protokolün 4. sürümü, 2017'den beri Sofía Celi liderliğinde geliştirilmekte olup Nik Unger ve Ian Goldberg tarafından gözden geçirilmektedir.",
+    "28 Aralık 2014 tarihli Der Spiegel haberinde yayımlanan gizli NSA belgelerine göre, NSA iki kişi arasındaki sohbeti ele geçirmiş, ancak kullanıcılar OTR protokolünü kullandığı için mesajlar NSA tarafından çözülememiştir.",
+    "Protokolün çalışma mantığı şu şekilde özetlenebilir: Anahtar Değişimi(Diffie–Hellman):.",
+    "İki kullanıcı arasında ortak bir gizli anahtar üretmek için 1536 bitlik Diffie–Hellman anahtar değişimi kullanılır.",
+    "Bu yöntem, kriptografik anahtarların değişiminde kullanılan özel bir yöntemdir.",
+    "Oturum Anahtarı ve Simetrik Şifreleme:.",
+    "Üretilen gizli anahtardan, mesajların şifrelenmesi için AES-128 tabanlı bir oturum anahtarı üretilir.",
+    "Her konuşma için farklı anahtar kullanılır; oturum sona erdiğinde bu anahtar silinir.",
+    "Böylece, anahtar ele geçirilse bile geçmiş mesajların okunması mümkün olmaz.",
+    "OTR, mesajların değiştirilmediğinden emin olmak için SHA-1 tabanlı bir karma(hash) fonksiyonu kullanır.",
+    "Bu fonksiyon, mesaj şifrelenmeden önce özet değerini üretir ve mesajla birlikte gönderilir.",
+    "Alıcı taraf, mesajı çözdükten sonra aynı özet değerini hesaplar ve karşılaştırarak mesajın bütünlüğünü doğrular.",
+    "Her oturumda ve hatta her yeni mesajda yeni anahtarlar üretilmesi sayesinde, gelecekte oturum anahtarlarından biri ele geçirilse bile geçmiş konuşmaların açığa çıkması engellenir.",
+    "CodeCon 11.02.2005 sunumu (İngilizce) Protocol description (version 3) (İngilizce) Ek bilgiler (İngilizce)"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Off-the-Record_Messaging?oldid=36387844",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:57:51Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Off-the-Record Messaging](https://tr.wikipedia.org/wiki/Off-the-Record_Messaging?oldid=36387844) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Off-the-Record Messaging",
+    "oldid": 36387844,
+    "revision_timestamp": "2025-11-13T11:58:09Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Off-the-Record_Messaging?oldid=36387844",
+    "redirected_from": "Off-the-Record Messaging",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Off-the-Record Messaging",
+        "oldid": 36387844,
+        "permalink": "https://tr.wikipedia.org/wiki/Off-the-Record_Messaging?oldid=36387844"
+      }
+    ],
+    "record_id": "off-the-record-messaging"
+  }
+}

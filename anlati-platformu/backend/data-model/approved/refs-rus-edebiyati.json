@@ -1,0 +1,50 @@
+{
+  "record_id": "rus-edebiyati",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "sovyetler-birligi-nde-edebiyat",
+      "title": "Sovyetler Birliği'nde edebiyat",
+      "score": 0.99,
+      "reason": "Ortak kavram: sovyet"
+    },
+    {
+      "id": "rus-1917",
+      "title": "Rus Devrimi",
+      "score": 0.99,
+      "reason": "Ortak kavram: rus"
+    },
+    {
+      "id": "fyodor-dostoyevski-bibliyografyasi",
+      "title": "Fyodor Dostoyevski bibliyografyası",
+      "score": 0.99,
+      "reason": "Ortak kavram: rus"
+    },
+    {
+      "id": "senetli-kolelik",
+      "title": "Senetli kölelik",
+      "score": 0.99,
+      "reason": "Ortak kavram: göç"
+    },
+    {
+      "id": "escinsel-edebiyati",
+      "title": "Eşcinsel edebiyatı",
+      "score": 0.99,
+      "reason": "Ortak kavram: edebiyatı"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "bolsevikler",
+      "title": "Bolşevikler",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "mada-adasi",
+      "title": "Mada Adası",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

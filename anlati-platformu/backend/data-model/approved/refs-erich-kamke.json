@@ -1,0 +1,50 @@
+{
+  "record_id": "erich-kamke",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "ernst-zermelo",
+      "title": "Ernst Zermelo",
+      "score": 0.99,
+      "reason": "Ortak kavram: dan"
+    },
+    {
+      "id": "analiz-matematik",
+      "title": "Analiz (matematik)",
+      "score": 0.99,
+      "reason": "Ortak kavram: denklemler"
+    },
+    {
+      "id": "wac-aw-sierpi-ski",
+      "title": "Wacław Sierpiński",
+      "score": 0.99,
+      "reason": "Ortak kavram: üniversitesi"
+    },
+    {
+      "id": "kumeler-teorisi",
+      "title": "Kümeler teorisi",
+      "score": 0.95,
+      "reason": "Ortak kavram: yılları"
+    },
+    {
+      "id": "kuantum-mekanigi-tarihi",
+      "title": "Kuantum mekaniği tarihi",
+      "score": 0.9,
+      "reason": "Ortak kavram: alman"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "iran-tarihi",
+      "title": "İran tarihi",
+      "score": 0.89,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bilim-elektromanyetizma-1865",
+      "title": "Elektromanyetizma: Maxwell",
+      "score": 0.84,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

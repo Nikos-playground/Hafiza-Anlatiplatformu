@@ -1,0 +1,50 @@
+{
+  "record_id": "edward-sapir",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "franz-boas",
+      "title": "Franz Boas",
+      "score": 0.99,
+      "reason": "Ortak kavram: modern"
+    },
+    {
+      "id": "antonie-van-leeuwenhoek",
+      "title": "Antonie van Leeuwenhoek",
+      "score": 0.99,
+      "reason": "Ortak kavram: university"
+    },
+    {
+      "id": "george-dickie-filozof",
+      "title": "George Dickie (filozof)",
+      "score": 0.99,
+      "reason": "Ortak kavram: the"
+    },
+    {
+      "id": "ibn-abdulhakem",
+      "title": "İbn Abdülhakem",
+      "score": 0.99,
+      "reason": "Ortak kavram: the"
+    },
+    {
+      "id": "ismaililik",
+      "title": "İsmailîlik",
+      "score": 0.99,
+      "reason": "Ortak kavram: the"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "bilisim",
+      "title": "Bilişim",
+      "score": 0.89,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "mevlana-celaleddin-i-rumi",
+      "title": "Mevlânâ Celâleddîn-i Rûmî",
+      "score": 0.75,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

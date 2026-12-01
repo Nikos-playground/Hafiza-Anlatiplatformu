@@ -1,0 +1,49 @@
+{
+  "record_id": "mary-jo-nye",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "atmosfer-kimyasi",
+      "title": "Atmosfer kimyası",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bilimde-romantizm",
+      "title": "Bilimde Romantizm",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bilimsel-yontem",
+      "title": "Bilimsel yöntem",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bireysel-silahlanma-hakki",
+      "title": "Bireysel silahlanma hakkı",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bitki-bilim-kutuphanesi",
+      "title": "Bitki bilim kütüphanesi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "biyolog",
+      "title": "Biyolog",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "biyolojik-determinizm",
+      "title": "Biyolojik determinizm",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

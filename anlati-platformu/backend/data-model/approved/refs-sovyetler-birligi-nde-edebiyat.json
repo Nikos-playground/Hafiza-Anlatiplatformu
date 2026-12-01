@@ -1,0 +1,50 @@
+{
+  "record_id": "sovyetler-birligi-nde-edebiyat",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "rus-edebiyati",
+      "title": "Rus edebiyatı",
+      "score": 0.99,
+      "reason": "Ortak kavram: sovyet"
+    },
+    {
+      "id": "escinsel-edebiyati",
+      "title": "Eşcinsel edebiyatı",
+      "score": 0.99,
+      "reason": "Ortak kavram: edebiyatı"
+    },
+    {
+      "id": "islamiyet-etkisinde-gelisen-turk-edebiyati",
+      "title": "İslamiyet etkisinde gelişen Türk edebiyatı",
+      "score": 0.99,
+      "reason": "Ortak kavram: alanında"
+    },
+    {
+      "id": "marie-curie",
+      "title": "Marie Curie",
+      "score": 0.99,
+      "reason": "Ortak kavram: alanında"
+    },
+    {
+      "id": "lev-tolstoy-2",
+      "title": "Lev Tolstoy",
+      "score": 0.99,
+      "reason": "Ortak kavram: yıllarda"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "nobel-ekonomi-odulu-sahipleri-listesi",
+      "title": "Nobel Ekonomi Ödülü sahipleri listesi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "sovyetler-birligi-ulusal-ekonomi-yuksek-sovyeti",
+      "title": "Sovyetler Birliği Ulusal Ekonomi Yüksek Sovyeti",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

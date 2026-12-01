@@ -1,0 +1,49 @@
+{
+  "record_id": "felsefeciler",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "adam-smith",
+      "title": "Adam Smith",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "alman-felsefesi",
+      "title": "Alman felsefesi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bedenlenmis-bilis",
+      "title": "Bedenlenmiş Biliş",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "entelektuel",
+      "title": "Entelektüel",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "estetik",
+      "title": "Estetik",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "firtina-ve-cosku",
+      "title": "Fırtına ve Coşku",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kategorik-buyruk",
+      "title": "Kategorik buyruk",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

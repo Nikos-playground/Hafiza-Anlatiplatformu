@@ -1,0 +1,25 @@
+{
+  "record_id": "kazim-inanc",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "afet-inan",
+      "title": "Afet İnan",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "anadolu-medeniyetleri-muzesi",
+      "title": "Anadolu Medeniyetleri Müzesi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "cumhuriyet-1923",
+      "title": "Türkiye Cumhuriyeti'nin ilanı",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

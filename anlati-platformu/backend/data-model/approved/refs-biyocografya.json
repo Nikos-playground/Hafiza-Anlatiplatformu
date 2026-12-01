@@ -1,0 +1,37 @@
+{
+  "record_id": "biyocografya",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "jeoloji",
+      "title": "Jeoloji",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kitap",
+      "title": "Kitap",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "temel-fizik-kesifleri-zaman-cizelgesi",
+      "title": "Temel fizik keşifleri zaman çizelgesi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ters-kare-yasasi",
+      "title": "Ters kare yasası",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "varyasyon-prensibi",
+      "title": "Varyasyon prensibi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

@@ -1,0 +1,60 @@
+{
+  "id": "alexandre-koyre",
+  "type": "E5_Event",
+  "title": "Alexandre Koyré",
+  "time_span": {
+    "begin": "1892",
+    "end": "2002"
+  },
+  "actors": [],
+  "place": "Rusya",
+  "discipline": "bilim",
+  "core_sentence": "Alexandre Koyré (29 Ağustos 1892, Taganrog - 28 Nisan 1964, Paris), Rus Yahudisi asıllı Fransız filozof ve bilim tarihçisiydi.",
+  "detail_sentences": [
+    "Alexandre Koyré (29 Ağustos 1892, Taganrog - 28 Nisan 1964, Paris), Rus Yahudisi asıllı Fransız filozof ve bilim tarihçisiydi.",
+    "Koyré 29 Ağustos 1892 günü Rusya'nın Taganrog kentinde Yahudi bir ailenin çocuğu olarak dünyaya geldi.",
+    "Doğum adı Aleksandr Vladimiroviç (veya Volfoviç) Koyra idi.",
+    "Yurtdışında eğitimine devam etmeden önce Tiflis, Rostov-na-Donu ve Odessa kentlerinde çalışmalarını sürdürdü.",
+    "Göttingen'de bulunduğu sırada (1908-1911) Edmund Husserl ve David Hilbert'le birlikte çalışma imkanı buldu.",
+    "O da Collège de France ve Sorbonne'da Bergson, Brunschvicg, Lalande, Delbos ve Picavet ile çalışmak için Paris'e gitti.",
+    "Husserl'in Kartezyen Meditasyonlar 'ını takiben, Şubat 1929'da Paris'te bir dizi konferans verdi ve Husserl ile yeniden buluştu.",
+    "1914'te savaş patlak verince Fransız Yabancı Lejyonu'na katıldı.",
+    "1916'da gerçekleşen Fransız ve Rus hükûmetleri arasındaki işbirliğinin ardından Rus cephesinde gönüllü olarak savaştı.",
+    "Aynı yıl Paris'teki École pratique des hautes études (EPHE)'de hocalığa başladı.",
+    "Burada Alexandre Kojève ile çalışma imkanı buldu.",
+    "1932'de EPHE, başkanlık etmesi için Modern Avrupa'da Dinsel Düşünceler Tarihi Bölümü kurdu.",
+    "Bu görevini ölümüne kadar sürdürmüştür.",
+    "1932–34, 1936–38 ve 1940–41 yılları arasında Koyré, Fuad Üniversitesi'nde (sonraki adı Kahire Üniversitesi) ders vermiş ve burada André Lalande ve diğerleriyle birlikte, modern felsefe çalışmalarını Mısır akademisine tanıtmıştır.",
+    "Kahire'deki en önemli öğrencisi, ilk sistematik modern Arap filozofu kabul edilen Abdel Rahman Badawi (1917–2002) idi.",
+    "Dünya Savaşı boyunca Koyré New York'ta yaşadı ve oradaki bir okulda ders verdi.",
+    "Savaşın ardından ABD'yi sık sık ziyaret etti.",
+    "Princeton Üniversitesi'nde yarım yıl geçirdi.",
+    "Bunun yanında Harvard, Yale, Chicago, Winconsin ve Johns Hopkins üniversitelerinde misafir hoca olarak görev yaptı.",
+    "Johns Hopkins'te yaptığı konferanslar daha sonra Kapalı Dünya'dan Sonsuz Evren'e adlı kitabının temelini oluşturacaktır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Alexandre_Koyr%C3%A9?oldid=37074324",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:40:54Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Alexandre Koyré](https://tr.wikipedia.org/wiki/Alexandre_Koyr%C3%A9?oldid=37074324) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Alexandre Koyré",
+    "oldid": 37074324,
+    "revision_timestamp": "2026-04-27T16:50:57Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Alexandre_Koyr%C3%A9?oldid=37074324",
+    "redirected_from": "Alexandre Koyré",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Alexandre Koyré",
+        "oldid": 37074324,
+        "permalink": "https://tr.wikipedia.org/wiki/Alexandre_Koyr%C3%A9?oldid=37074324"
+      }
+    ],
+    "record_id": "alexandre-koyre"
+  }
+}

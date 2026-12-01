@@ -1,0 +1,49 @@
+{
+  "id": "azerbaycan-edebiyati-muzesi",
+  "type": "E5_Event",
+  "title": "Azerbaycan Edebiyatı Müzesi",
+  "time_span": {
+    "begin": "1413",
+    "end": "1945"
+  },
+  "actors": [],
+  "place": "Çin",
+  "discipline": "edebiyat",
+  "core_sentence": "Nizami Gencevi Azerbaycan Edebiyatı Müzesi , Bakü'de 12.",
+  "detail_sentences": [
+    "Nizami Gencevi Azerbaycan Edebiyatı Müzesi , Bakü'de 12.",
+    "1918'de kurulan Azerbaycan Demokratik Cumhuriyeti hükûmeti bu binada toplandı.",
+    "Müze binasının dış yüzeyine Azerbaycan edebiyatının altı seçkin temsilcisinin heykelleri ve çinilerin üzerine kaydedilmiş isimleri yerleştirildi: Fuzuli, Molla Penah Vâkıf, Mirza Fetali Ahundov, Hurşud Banu Natevan, Celil Mehmedkuluzade ve Cafer Cabbarlı.",
+    "yüzyıl şairi Nizami Gencevi'nin 800'üncü doğum yıldönümü münasebetiyle 1939 yılında kurulan, 1945'te ziyarete açılan edebiyat müzesidir.",
+    "1860'larda Meşedi Gasım Bey Hacıbababeyov'un projesi esasında ikinci katı; daha sonra Alexander Nikitin tarafından üçüncü katı inşa edildi ve 1915-1920'de Metropol Otel otel olarak kullanıldı.",
+    "Ancak cumhuriyet kısa ömürlü oldu ve kısa süre sonra ülke Sovyetler Birliği topraklarına katılınca bina, 1920-1930 arasında sendika binası olarak kullanıldı.",
+    "En önemli obje ise Nizami'nin 1413 yılında yazdığı İskendernâme'dir.",
+    "Müze binası 1850'de tek katlı bir kervansaray olarak inşa edilmişti.",
+    "1939'da müzeye dönüştürülmesine kararı verildi ve dördüncü kat eklendi.",
+    "Müzenin 30 ana ve 10 ek salonunda yazarların 3 binden fazla el yazması, ender kitapları, resimleri, portreleri, yontuları, minyatürleri, hatıraları ve diğer objeler sergilenir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Azerbaycan_Edebiyat%C4%B1_M%C3%BCzesi?oldid=35565658",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Azerbaycan Edebiyatı Müzesi](https://tr.wikipedia.org/wiki/Azerbaycan_Edebiyat%C4%B1_M%C3%BCzesi?oldid=35565658) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Azerbaycan Edebiyatı Müzesi",
+    "oldid": 35565658,
+    "revision_timestamp": "2025-06-26T15:44:07Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Azerbaycan_Edebiyat%C4%B1_M%C3%BCzesi?oldid=35565658",
+    "redirected_from": "Azerbaycan Edebiyatı Müzesi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Azerbaycan Edebiyatı Müzesi",
+        "oldid": 35565658,
+        "permalink": "https://tr.wikipedia.org/wiki/Azerbaycan_Edebiyat%C4%B1_M%C3%BCzesi?oldid=35565658"
+      }
+    ]
+  }
+}

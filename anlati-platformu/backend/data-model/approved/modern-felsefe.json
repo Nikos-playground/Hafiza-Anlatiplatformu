@@ -1,0 +1,45 @@
+{
+  "id": "modern-felsefe",
+  "type": "E5_Event",
+  "title": "Modern felsefe",
+  "time_span": {
+    "begin": "2000",
+    "end": "2000"
+  },
+  "actors": [],
+  "place": "Çin",
+  "discipline": "felsefe",
+  "core_sentence": "Modern felsefe, modern dönemde geliştirilen ve modernite ile alakalı felsefedir.",
+  "detail_sentences": [
+    "Modern felsefe, modern dönemde geliştirilen ve modernite ile alakalı felsefedir.",
+    "Modern felsefe, büyük bölümü için ortak ve kendisinden önce gelen felsefelerden ayırmaya yardımcı olan belli varsayımlar olmasına rağmen belli bir doktrin veya ekol değildir (ve bu nedenle Modernizm ile karıştırılmamalıdır).",
+    "Kişinin bu sorulara vereceği cevaplar, \"modern felsefe\" teriminin kapsamını belirleyecektir.",
+    "yüzyılın başları, sırasıyla kabaca modern felsefenin başlangıç ve sonlanma tarihleridir. Rönesansın ne kadarının modern felsefeye dahil edilmesi gerektiği tartışma konusudur; benzer şekilde modernite de 20.",
+    "Indiana Philosophy Ontology Project: Modern philosophy",
+    "yüzyılda sona ermemiş olabileceği gibi, sona ermiş ve yerini postmoderniteye bırakmış olduğu varsayılabilir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Modern_felsefe?oldid=32963663",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Modern felsefe](https://tr.wikipedia.org/wiki/Modern_felsefe?oldid=32963663) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Modern felsefe",
+    "oldid": 32963663,
+    "revision_timestamp": "2024-05-31T15:24:30Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Modern_felsefe?oldid=32963663",
+    "redirected_from": "Modern felsefe",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Modern felsefe",
+        "oldid": 32963663,
+        "permalink": "https://tr.wikipedia.org/wiki/Modern_felsefe?oldid=32963663"
+      }
+    ]
+  }
+}

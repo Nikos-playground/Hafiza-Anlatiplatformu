@@ -1,0 +1,50 @@
+{
+  "record_id": "ekonomi-bakanligi-azerbaycan",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "sanayi-ve-teknoloji-bakanligi",
+      "title": "Sanayi ve Teknoloji Bakanlığı",
+      "score": 0.99,
+      "reason": "Ortak kavram: cumhuriyeti"
+    },
+    {
+      "id": "ekonomi-ve-sanayi-bakanligi-israil",
+      "title": "Ekonomi ve Sanayi Bakanlığı (İsrail)",
+      "score": 0.99,
+      "reason": "Ortak kavram: ticaret"
+    },
+    {
+      "id": "egitim-kultur-spor-bilim-ve-teknoloji-bakanligi",
+      "title": "Eğitim, Kültür, Spor, Bilim ve Teknoloji Bakanlığı",
+      "score": 0.99,
+      "reason": "Ortak kavram: ocak"
+    },
+    {
+      "id": "avrasya-ekonomi-toplulugu",
+      "title": "Avrasya Ekonomi Topluluğu",
+      "score": 0.99,
+      "reason": "Ortak kavram: kurulmuştur"
+    },
+    {
+      "id": "bilim-ve-egitim-bakanligi",
+      "title": "Bilim ve Eğitim Bakanlığı",
+      "score": 0.99,
+      "reason": "Ortak kavram: cumhuriyeti"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "kazakistan-da-bilim-ve-teknoloji",
+      "title": "Kazakistan'da bilim ve teknoloji",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "turkiye-cumhuriyeti-anayasasi",
+      "title": "Türkiye Cumhuriyeti Anayasası",
+      "score": 0.96,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

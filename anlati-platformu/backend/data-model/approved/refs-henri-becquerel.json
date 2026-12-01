@@ -1,0 +1,50 @@
+{
+  "record_id": "henri-becquerel",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "marie-curie",
+      "title": "Marie Curie",
+      "score": 0.99,
+      "reason": "Ortak kavram: ardından"
+    },
+    {
+      "id": "bilim-radyoaktivite-1896",
+      "title": "Radyoaktivite: Curie ve Becquerel",
+      "score": 0.99,
+      "reason": "Ortak kavram: şehrinde"
+    },
+    {
+      "id": "emmanuelle-charpentier",
+      "title": "Emmanuelle Charpentier",
+      "score": 0.99,
+      "reason": "Ortak kavram: fransa"
+    },
+    {
+      "id": "erwin-schrodinger",
+      "title": "Erwin Schrödinger",
+      "score": 0.99,
+      "reason": "Ortak kavram: aldı"
+    },
+    {
+      "id": "dmitri-mendeleyev",
+      "title": "Dmitri Mendeleyev",
+      "score": 0.99,
+      "reason": "Ortak kavram: fransa"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "nobel-edebiyat-odulu-sahipleri-listesi",
+      "title": "Nobel Edebiyat Ödülü sahipleri listesi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "einstein-1905",
+      "title": "Einstein'ın mucize yılı",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

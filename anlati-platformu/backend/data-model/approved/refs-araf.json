@@ -1,0 +1,31 @@
+{
+  "record_id": "araf",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "dini-sansur",
+      "title": "Dinî sansür",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "nogay-ordasi",
+      "title": "Nogay Ordası",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "thomas-wolsey",
+      "title": "Thomas Wolsey",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "yeni-hristiyan",
+      "title": "Yeni Hristiyan",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

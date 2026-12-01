@@ -1,0 +1,52 @@
+{
+  "id": "bernhard-rust",
+  "type": "E5_Event",
+  "title": "Bernhard Rust",
+  "time_span": {
+    "begin": "1883",
+    "end": "1945"
+  },
+  "actors": [],
+  "place": "Almanya",
+  "discipline": "bilim",
+  "core_sentence": "Dr. Bernhard Rust (30 Eylül 1883, Hannover - 8 Mayıs 1945), Nazi Almanyası'nda Bilim, Eğitim ve Ulusal Kültür Bakanı (Reichserziehungsminister).",
+  "detail_sentences": [
+    "Dr. Bernhard Rust (30 Eylül 1883, Hannover - 8 Mayıs 1945), Nazi Almanyası'nda Bilim, Eğitim ve Ulusal Kültür Bakanı (Reichserziehungsminister).",
+    "Daha erken yıllarda, tıbbi deney için mahkûmların kullanımına bakan ulusal bir araştırma merkezinin yöneticisiydi.",
+    "Bernhard Rust, Almanya'nın yenilgisinden sonra intihar etti ama Birleşmiş Milletler savaş suçu komisyonu, İnsan kobayı teşrihi olarak tanımlandığı suçlar için onu suçlu buldu.",
+    "Alman filolojisi ve felsefede bir doktora kazandı.",
+    "1908'de resmi öğretmen sınavını geçtikten sonra Hannover Ratsgymnasiumu'nda bir lise öğretmeni oldu.",
+    "Dünya Savaşı esnasında orduda hizmet etti ve gösterdiği cesaret için kendisine demir haç verildi.",
+    "Bernhard Rust 1922'de NSDAP'ye katıldı.",
+    "Hannover ve Braunschweig'nin Gauleiter'i (bölge lideri) oldu.",
+    "Hitler 1933'te şansölye olduğu zaman Prusya Eyaletinin Kültür Bakanlığına getirildi.",
+    "1 Haziran 1934'te Bilim, Eğitim ve Ulusal Kültür Bakanlığına (Reichsminister für Wissenschaft, Erziehung und Volksbildung) getirildi.",
+    "Nazizm ideallerine uymak için Alman eğitim sistemine tekrar şekil vermek üzere çalışmalar yaptı.",
+    "Rust 8 Mayıs 1945'te Almanya'nın Müttefik kuvvetlere teslim olmasından sonra intihar etti."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Bernhard_Rust?oldid=35499297",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:03:19Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Bernhard Rust](https://tr.wikipedia.org/wiki/Bernhard_Rust?oldid=35499297) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Bernhard Rust",
+    "oldid": 35499297,
+    "revision_timestamp": "2025-06-18T14:32:55Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Bernhard_Rust?oldid=35499297",
+    "redirected_from": "Bernhard Rust",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Bernhard Rust",
+        "oldid": 35499297,
+        "permalink": "https://tr.wikipedia.org/wiki/Bernhard_Rust?oldid=35499297"
+      }
+    ],
+    "record_id": "bernhard-rust"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": "korkuluk-mantik-hatasi",
+  "type": "E5_Event",
+  "title": "Korkuluk mantık hatası",
+  "time_span": {
+    "begin": "2000",
+    "end": "2000"
+  },
+  "actors": [],
+  "place": "Çin",
+  "discipline": "mantik",
+  "core_sentence": "Walton'a göre, korkuluk mantık hatası ile kez Stuart Chase'in 1956 tarihli Guides to Straight Thinking kitabında tanımlanmıştır.",
+  "detail_sentences": [
+    "Walton'a göre, korkuluk mantık hatası ile kez Stuart Chase'in 1956 tarihli Guides to Straight Thinking kitabında tanımlanmıştır.",
+    "Korkuluk mantık hatası, saman adam safsatası veya özgün adıyla straw man fallacy, tartışmalarda karşı tarafın argümanını çürütmek için kullanılan ama karşıt argümanı doğru şekilde ele alamadığı için çürütemeyen mantık hatasıdır.",
+    "Korkuluk mantık hatasında ilk önce tartışılan kişinin iddiası gizlice değiştirilir ve karşı taraf farklı bir şeyi savunuyormuş gibi gösterilir.",
+    "Sonrasında korkuluk mantık hatasını kullanan kişi kendi yarattığı argümanı çürütür.",
+    "Korkuluk mantık hataları tarih boyunca polemik tartışmalarda, özellikle duygusal konularda kullanılmıştır.",
+    "Bununla beraber Aristoteles de bu argümana benzer mantık hatalarına duyduğu endişeyi dile getirmiştir.",
+    "Bu tür argümanları kullanan kişilerin karşı tarafa değil de \"korkuluğa\" saldırdığı söylenir.",
+    "B: Hayır, sarhoş edici maddelere sınırsız erişim hakkı verilmesi toplumdaki iş ahlakının yok olmasına yol açar.",
+    "A: Yeni yapılan yolların ücreti çok fazla, yönetim burada daha farklı bir ücretlendirme politikası izleyebilir.",
+    "Straw Man Argümanları: Nasıl fark edilir, nasıl karşılık verilir ve ne zaman kullanılır",
+    "Bu şekilde karşı tarafın argümanı çürütülmüş gibi gözükür.",
+    "kişi, X önermesine yüzeysel olarak benzeyen Y önermesine karşı çıkar.",
+    "Böylece sanki X önermesine karşı çıkıyormuş gibi görünür.",
+    "A: Rakıyla ilgili yasaları gevşetmeliyiz.",
+    "A: Evrim teorisine göre insanlar ve maymunlar ortak atadan türemiştir.",
+    "B: Evrim doğruysa şimdiki maymunlar neden insan olmuyor?",
+    "B: Yeni yolların yapılmasına ve insanlığın gelişmesine neden karşısın?",
+    "Daha fazla straw man örneği (İngilizce)"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Korkuluk_mant%C4%B1k_hatas%C4%B1?oldid=37203914",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Korkuluk mantık hatası](https://tr.wikipedia.org/wiki/Korkuluk_mant%C4%B1k_hatas%C4%B1?oldid=37203914) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Korkuluk mantık hatası",
+    "oldid": 37203914,
+    "revision_timestamp": "2026-05-23T04:14:03Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Korkuluk_mant%C4%B1k_hatas%C4%B1?oldid=37203914",
+    "redirected_from": "Korkuluk mantık hatası",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Korkuluk mantık hatası",
+        "oldid": 37203914,
+        "permalink": "https://tr.wikipedia.org/wiki/Korkuluk_mant%C4%B1k_hatas%C4%B1?oldid=37203914"
+      }
+    ]
+  }
+}

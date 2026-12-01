@@ -1,0 +1,50 @@
+{
+  "record_id": "kazakistan-da-bilim-ve-teknoloji",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "sam-bahari",
+      "title": "Şam Baharı",
+      "score": 0.99,
+      "reason": "Ortak kavram: devlet"
+    },
+    {
+      "id": "birlesmis-milletler",
+      "title": "Birleşmiş Milletler",
+      "score": 0.99,
+      "reason": "Ortak kavram: amacıyla"
+    },
+    {
+      "id": "islam-cumhuriyeti",
+      "title": "İslam cumhuriyeti",
+      "score": 0.99,
+      "reason": "Ortak kavram: yılları"
+    },
+    {
+      "id": "rus-1917",
+      "title": "Rus Devrimi",
+      "score": 0.99,
+      "reason": "Ortak kavram: yılları"
+    },
+    {
+      "id": "ekonomi-bakanligi-azerbaycan",
+      "title": "Ekonomi Bakanlığı (Azerbaycan)",
+      "score": 0.99,
+      "reason": "Ortak kavram: devlet"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "planli-ekonomi",
+      "title": "Planlı ekonomi",
+      "score": 0.92,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "timur-imparatorlugu",
+      "title": "Timur İmparatorluğu",
+      "score": 0.9,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

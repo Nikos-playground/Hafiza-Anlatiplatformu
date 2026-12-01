@@ -1,0 +1,54 @@
+{
+  "id": "yurek-oglani",
+  "type": "E5_Event",
+  "title": "Yürek Oğlanı",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "edebiyat",
+  "core_sentence": "Yürek Oğlanı, Lewis Carroll'un Alice Harikalar Diyarında adlı kitabında yer alan kurgusal bir karakterdir.",
+  "detail_sentences": [
+    "Yürek Oğlanı, Lewis Carroll'un Alice Harikalar Diyarında adlı kitabında yer alan kurgusal bir karakterdir.",
+    "Yürek Oğlanı'ndan ilk defa 8. bölümde bölümde bahsedilmektedir ve daha sonra 11 ila 12. bölümlerde ortaya çıkmaktadır.",
+    "Bu bölümlerde Yürek Oğlanı çörek hırsızlığından yargılanmaktadır ve davayı Yürek Kralı yönetmektedir.",
+    "Alice, kanıtların giderek saçma hale gelmesinden ve tanık olarak adlandırılmasından sonra Yürek Oğlanı'nı savunur.",
+    "Beyaz Tavşan, suçlamaları şöyle ilan eder: Yürek Kraliçesi oturup bir yaz günü, Âlâ çörekler yaptı: Öyle bir göz koymuştu ki Yürek Oğlanı, Ne var ne yoksa kaptı!",
+    "Yürek Oğlanı dava sırasında pek konuşmaz.",
+    "Şapkacı, ilk tanık olarak mahkemeye çağrılır ve elinde bir elinde çay fincanı ile tereyağlı ekmekle gelir.",
+    "Şapkacı tüm zamanını Yürek Kralı ile Kraliçesi'nin karşısında gergin bir şekilde geçirir.",
+    "Ardından Düşes'in aşçısı ikinci tanık olarak davet edilir ve çöreklerin neyden yapıldığını anlatmaya başlar.",
+    "Yürek Oğlanı, Kral'ın karşısından iyi bir savunmaz yapamaz.",
+    "Sonraki tanık olarak Alice çağrılır.",
+    "Alice mahkemedeyken boyu gittikçe uzamaya başlar ve mahkemedekilerin dikkatini dağıtmayı başarır.",
+    "Alice, Kral ile Kraliçe'nin kendisinden mahkemeyi terk etmesi emredilince onlarla tartışır ve en nihâyetinde \"Bir deste iskambil kâğıdından başka bir şey değilsiniz ki siz!\" diyerek suçlamada bulunur.",
+    "Bunu der demez bütün deste havalanıp Alice'in üstüne dökülmeye başlar."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Y%C3%BCrek_O%C4%9Flan%C4%B1?oldid=37956109",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:59:08Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Yürek Oğlanı](https://tr.wikipedia.org/wiki/Y%C3%BCrek_O%C4%9Flan%C4%B1?oldid=37956109) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Yürek Oğlanı",
+    "oldid": 37956109,
+    "revision_timestamp": "2026-09-14T04:22:35Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Y%C3%BCrek_O%C4%9Flan%C4%B1?oldid=37956109",
+    "redirected_from": "Yürek Oğlanı",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Yürek Oğlanı",
+        "oldid": 37956109,
+        "permalink": "https://tr.wikipedia.org/wiki/Y%C3%BCrek_O%C4%9Flan%C4%B1?oldid=37956109"
+      }
+    ],
+    "record_id": "yurek-oglani"
+  }
+}

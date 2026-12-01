@@ -1,0 +1,25 @@
+{
+  "record_id": "hoelin",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "el-yanlilik-ve-cinsel-yonelim",
+      "title": "El yanlılık ve cinsel yönelim",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "seki-han-camii",
+      "title": "Şeki Han Camii",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "yesugey",
+      "title": "Yesügey",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

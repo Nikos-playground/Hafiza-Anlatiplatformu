@@ -1,0 +1,19 @@
+{
+  "id": "fixture-cc-by",
+  "type": "E5_Event",
+  "title": "CC-BY örnek olay",
+  "time_span": {"begin": "1500", "end": "1510"},
+  "actors": ["Örnek Yazar"],
+  "place": "İstanbul",
+  "discipline": "felsefe",
+  "core_sentence": "Bu kayıt CC-BY lisanslıdır; atıf zorunludur.",
+  "detail_sentences": ["Atıf metni korunarak kullanılmalıdır."],
+  "references": ["fixture-pd"],
+  "source_url": "https://example.org/cc-by-ornek",
+  "license": "CC-BY",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-22T00:00:00Z",
+  "language": "tr",
+  "attribution_text": "Örnek kayıt; dış kaynaktan veri çekilmedi."
+}

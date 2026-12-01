@@ -1,0 +1,59 @@
+{
+  "id": "baskinlik-etoloji",
+  "type": "E5_Event",
+  "title": "Baskınlık (etoloji)",
+  "time_span": {
+    "begin": "1946",
+    "end": "1947"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "antropoloji",
+  "core_sentence": "Baskınlık, psikolojide, başkalarıyla yüz yüze ilişkilerde baskın olma veya liderlik rolünü alma eğilimidir.",
+  "detail_sentences": [
+    "Baskınlık, psikolojide, başkalarıyla yüz yüze ilişkilerde baskın olma veya liderlik rolünü alma eğilimidir.",
+    "Kavramların baskınlık sırası, tecrübi psikolojide kullanılan bazı kavramların, diğer bazı kavramlara oranla, deneklerin ortalaması tarafından daha çabuk tanınabilmesi.",
+    "Genel psikolojide baskınlık kişinin teslim olması veya başkalarının hakimiyetine boyun eğmesi şeklinde tanımlanan altkınlık (submission) ile birlikte, toplum hayatına uymanın iki esas tarzı olarak kabul edilir.",
+    "Diğer kişilik nitelikleri gibi baskınlık ve altkınlık da her fert için her durumda her zaman sabit ve yerleşik değildir.",
+    "Fakat baskın ve altkın davranış keyfi olarak değişmez veya kesin bir uyarım ortamına bağlı kalmaz.",
+    "Bu niteliklerin ölçümlerine tam güvenilebilir ve genel davranışın önceden tahmini başarılıdır.",
+    "Kurala aykırı durumlar bulunsa da her ferdin kendine baskın-altkın yönde bir rahatlama düzeyi bulması ve bu düzeyi değişik ortamlarda devam ettirmesi bir kuraldır.",
+    "Allport, baskınlık ve altkınlık tek bir bölünmezlik içinde sınıflandırılmaya müsait ise de aynı nitelik olduğunu ve baskınlığın sadece altkınlığın yokluğu olmayıp, kendi başına bir yaşama tarzı olduğunu söyler.",
+    "Dougall da altkınlığının pozitif karakteri üzerinde durarak bunu asli bir içgüdü olarak tanımlanır.",
+    "Kavramların baskınlık sırası, psikolog E.",
+    "Heidbreder tarafından 1946 ve 1947'de ortaya kondu.",
+    "Heidbreder bu gerçeği “kavram oluşması” denen deneylere ve çok yönlü sınıflama denemelerine dayanarak göz önüne serdi.",
+    "Bu deneylerde kavram, bir şekiller grubunun ortak unsurudur.",
+    "Denek, bu unsuru başka unsurlarla karışmış olduğu vakit bulup çıkarmakla görevlidir.",
+    "Bu sınıflama deneylerinde, deneğin ilk önce aklına gelen konu sınıflama ilkesidir; şekli, rengi ve sayıyı daha sonra düşünür.",
+    "İster yazı ile ilgili tasarımlar, isterse bunlara tekabül eden kelimeler kullanılsın, baskınlık sırası değişmez.",
+    "Bu durum şunu gösterir: Kelimeler algı ile ilgili değerleriyle değil de, ancak anlamları yoluyla etkili olurlar.",
+    "Oysa anlamlar, en eski oldukları ve en kullanışlı olan düzenlere yöneldikleri için nesnelerle ilgilidirler (nesne, insanın ilkin, dokunduğu, ele alıp kullandığı şeydir).",
+    "İşte, nesne kavramının baskınlığını açıklanması bu gerçeğe dayanmaktadır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Bask%C4%B1nl%C4%B1k_%28etoloji%29?oldid=33851965",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:13:03Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Baskınlık (etoloji)](https://tr.wikipedia.org/wiki/Bask%C4%B1nl%C4%B1k_%28etoloji%29?oldid=33851965) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Baskınlık (etoloji)",
+    "oldid": 33851965,
+    "revision_timestamp": "2024-09-22T11:39:02Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Bask%C4%B1nl%C4%B1k_%28etoloji%29?oldid=33851965",
+    "redirected_from": "Baskınlık (etoloji)",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Baskınlık (etoloji)",
+        "oldid": 33851965,
+        "permalink": "https://tr.wikipedia.org/wiki/Bask%C4%B1nl%C4%B1k_%28etoloji%29?oldid=33851965"
+      }
+    ],
+    "record_id": "baskinlik-etoloji"
+  }
+}

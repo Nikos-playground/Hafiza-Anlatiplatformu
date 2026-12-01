@@ -1,0 +1,25 @@
+{
+  "record_id": "bilinc-akisi-anlatim-yontemi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "bildungsroman",
+      "title": "Bildungsroman",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kaptan-flint",
+      "title": "Kaptan Flint",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "krabat",
+      "title": "Krabat",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

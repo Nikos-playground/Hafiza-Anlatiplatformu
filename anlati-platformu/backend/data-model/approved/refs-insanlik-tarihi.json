@@ -1,0 +1,50 @@
+{
+  "record_id": "insanlik-tarihi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "islam-tarihi",
+      "title": "İslam tarihi",
+      "score": 0.99,
+      "reason": "Ortak kavram: tarihi"
+    },
+    {
+      "id": "iran-tarihi",
+      "title": "İran tarihi",
+      "score": 0.99,
+      "reason": "Ortak kavram: tarihi"
+    },
+    {
+      "id": "gobeklitepe-mo9600",
+      "title": "Göbeklitepe: bilinen en eski tapınak (MÖ 9600)",
+      "score": 0.99,
+      "reason": "Ortak kavram: çağ"
+    },
+    {
+      "id": "tarih-oncesi",
+      "title": "Tarih öncesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: yaklaşık"
+    },
+    {
+      "id": "insan-biyolojisi",
+      "title": "İnsan biyolojisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: şekilde"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "teleskobun-tarihi",
+      "title": "Teleskobun tarihi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "heterodoks-ekonomi",
+      "title": "Heterodoks ekonomi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

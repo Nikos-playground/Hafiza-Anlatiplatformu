@@ -1,0 +1,50 @@
+{
+  "record_id": "personlicher-stab-reichsfuhrer-ss",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "holokost-1941",
+      "title": "Holokost",
+      "score": 0.99,
+      "reason": "Ortak kavram: reich"
+    },
+    {
+      "id": "insan-proteom-projesi",
+      "title": "İnsan Proteom Projesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: eden"
+    },
+    {
+      "id": "buhara",
+      "title": "Buhara",
+      "score": 0.97,
+      "reason": "Ortak kavram: eski"
+    },
+    {
+      "id": "dunya-savasi",
+      "title": "Dünya savaşı",
+      "score": 0.92,
+      "reason": "Ortak kavram: eski"
+    },
+    {
+      "id": "friedrich-engels",
+      "title": "Friedrich Engels",
+      "score": 0.92,
+      "reason": "Ortak kavram: beraber"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "birlesmis-milletler",
+      "title": "Birleşmiş Milletler",
+      "score": 0.85,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "iran-tarihi",
+      "title": "İran tarihi",
+      "score": 0.76,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

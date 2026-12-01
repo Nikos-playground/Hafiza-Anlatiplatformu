@@ -1,0 +1,19 @@
+{
+  "record_id": "nikah",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "istanbul-arkeoloji-muzeleri",
+      "title": "İstanbul Arkeoloji Müzeleri",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "tibbi-antropoloji",
+      "title": "Tıbbi antropoloji",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

@@ -1,0 +1,52 @@
+{
+  "id": "mezarlik-kitabi",
+  "type": "E5_Event",
+  "title": "Mezarlık Kitabı",
+  "time_span": {
+    "begin": "2008",
+    "end": "2009"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "edebiyat",
+  "core_sentence": "Mezarlık Kitabı, (), Neil Gaiman'ın 2008 yılında yayımlanan bir çocuk kitabıdır.",
+  "detail_sentences": [
+    "Mezarlık Kitabı, (), Neil Gaiman'ın 2008 yılında yayımlanan bir çocuk kitabıdır.",
+    "Kitap, büyülü ve karanlık bir atmosferle yazılmıştır ve Gaiman'ın tipik tarzını yansıtır: hikâye, fantastik ögelerle harmanlanmış bir gerçekçilik sunar.",
+    "Kitap, bir çocuk olan Nobody Owens'ın (kısaca Bod) hikâyesini anlatır.",
+    "Bod, ailesi bir suikastçının elinden öldürülüp mezarlıkta büyütülen bir çocuk olarak, hem mezarlık sakinleri hem de dış dünya ile ilişkiler kurar.",
+    "Mezarlık Kitabı 'nın merkezinde, Bod'un maceraları, kişisel gelişimi ve mezarlık sakinlerinin ona verdiği öğretiler yer alır.",
+    "Bod, zamanla mezarlıkta yaşarken ve çeşitli gizemleri çözmeye çalışırken, hem büyümenin zorluklarıyla hem de dış dünyadaki tehlikelerle yüzleşir.",
+    "Kitap, Gaiman'a birçok ödül kazandırmıştır, bunlar arasında 2009 yılında Kazanılan Hugo, Nebula ve Newbery Madalyası gibi prestijli ödüller yer almaktadır.",
+    "Neil Gaiman, bu eseriyle hem genç okurlar hem de yetişkinler için ilgi çekici ve derinlikli bir hikâye yaratmıştır.",
+    "Ayrıca, Gaiman'ın eseri, pek çok dilde yayımlandı ve dünya çapında büyük bir okur kitlesi buldu.",
+    "Kitabın aynı zamanda çizgi roman uyarlaması da yayınladı.",
+    "Türkçe edisyonu 2009 yılında, İthaki tarafından yayımlanmıştır.",
+    "Mezarlık Kitabı, yayımlandığı yıl büyük bir beğeni topladı ve birçok ödül kazandı."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Mezarl%C4%B1k_Kitab%C4%B1?oldid=38717084",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:49:43Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Mezarlık Kitabı](https://tr.wikipedia.org/wiki/Mezarl%C4%B1k_Kitab%C4%B1?oldid=38717084) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Mezarlık Kitabı",
+    "oldid": 38717084,
+    "revision_timestamp": "2026-11-28T06:16:31Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Mezarl%C4%B1k_Kitab%C4%B1?oldid=38717084",
+    "redirected_from": "Mezarlık Kitabı",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Mezarlık Kitabı",
+        "oldid": 38717084,
+        "permalink": "https://tr.wikipedia.org/wiki/Mezarl%C4%B1k_Kitab%C4%B1?oldid=38717084"
+      }
+    ],
+    "record_id": "mezarlik-kitabi"
+  }
+}

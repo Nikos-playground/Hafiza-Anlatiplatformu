@@ -1,0 +1,73 @@
+{
+  "id": "frigce",
+  "type": "E5_Event",
+  "title": "Frigce",
+  "time_span": {
+    "begin": "MÖ 800",
+    "end": "2018"
+  },
+  "actors": [],
+  "place": "Anadolu",
+  "discipline": "antropoloji",
+  "core_sentence": "Frig dili ya da Frigce, klasik antik çağda (MÖ 8. yüzyıldan MS 5. yüzyıla kadar) Anadolu'da (günümüz Türkiyesinde) konuşulan ve Frig Uygarlığı'nın ana dili olan bir Hint-Avrupa diliydi.",
+  "detail_sentences": [
+    "Frig dili ya da Frigce, klasik antik çağda (MÖ 8. yüzyıldan MS 5. yüzyıla kadar) Anadolu'da (günümüz Türkiyesinde) konuşulan ve Frig Uygarlığı'nın ana dili olan bir Hint-Avrupa diliydi.",
+    "Antik Yunan yazarları, \"Frig\" kelimesini, tek bir \"kabile\" veya \"halk\" adından ziyade, esas olarak Anadolu'nun orta bölgelerinde yer alan geniş bir etno-kültürel kompleksi tanımlamak için bir şemsiye terim olarak kullanmışlardır.",
+    "Platon, bazı Frigce kelimelerin Yunanca kelimelere benzediğini gözlemlemiş ve bunu \"Diyaloglar\" eserinde yazmıştır.",
+    "Herodotus ve Hesychius gibi eski yazarlar, bize Frigce olduğu varsayılan birkaç düzine kelime, sözde tefsirler sağlamışlardı.",
+    "Modern zamanlarda, Ortaköy'de bulunan Frig metinli ilk anıt, 1752'de tanımlanmıştır.",
+    "1800'de Yazılıkaya'da (klasik Nakoleia) iki yazıt daha keşfedilmiştir.",
+    "Bir tanesinin üzerinde ΜΙΔΑΙ, 'Midas'a' yazısı okunabiliyordu, bu da onların efsanevi Frigya kralı Midas'ın bir binasının, muhtemelen mezarının parçası olduğu fikrini uyandırdı.",
+    "Daha sonra Batılı arkeologlar, tarihçiler ve diğer akademisyenler, Homeros'un dünyasının coğrafi arka planını ve Yeni Ahit'in bahsettiği eski dünyadan unutulmuş medeniyetleri bulmak için Anadolu'yu dolaşmaya başladıklarında, daha fazla anıt keşfedildi.",
+    "1862'ye gelindiğinde, aralarında birkaç Yunanca-Frig dili iki dilli olan on altı Frig yazıtı biliniyordu.",
+    "Bu, Alman bilim adamı Andreas David Mordtmann'ın yazıyı deşifre etmek için ilk ciddi girişimi üstlenmesine imkân verdi, ancak Frigce ile Ermenice arasındaki paralellikleri aşırı vurguladı ve bu da bazı yanlış sonuçlara yol açtı.",
+    "1880'den sonra İskoç Mukaddes Kitap bilgini William Mitchell Ramsay, daha birçok yazıt keşfetti.",
+    "20. yüzyılda, sürekli yeni metin akışı, daha güvenilir transkripsiyonlar ve Hint-Avrupa ses değiştirme yasalarının daha iyi bilinmesi nedeniyle Frigce anlayışı arttı.",
+    "Alfabe artık iyi biliniyor, ancak alfabenin daha nadir işaretlerinin küçük revizyonları hala mümkün olsa da, bir işaret (= /j/, transkripsiyonu y) görece daha yakın bir tarih olan 1969'da güvenli bir şekilde tanımlandı.",
+    "Frig epigrafik materyali, Eski Frig ve Yeni Frig olmak üzere iki ayrı alt gruba bölünmüştür.",
+    "Bunlar, Frig dilinin farklı aşamalarını gösterir, farklı alfabelerle ve farklı malzemeler üzerine yazılır ve farklı coğrafi dağılımlara sahiptir.",
+    "Eski Frig dili, Anadolu ve ötesindeki 395 yazıtta tasdik edilmektedir.",
+    "MÖ 800 ile 330 yılları arasında Frig alfabesiyle yazılmıştır.",
+    "Corpus des inscriptions paléo-phrygiennes (CIPPh) ve ekleri, birkaç grafiti dahil edilmemekle birlikte, bilinen Eski Frig yazıtlarının çoğunu içerir.",
+    "MÖ 8. yüzyılın ortalarından kalma en eski yazıtlar, Gordion'daki (Yassıhöyük ya da \" Midas Höyüğü \") ve Bayındır'daki (Doğu Likya) tümülüslerde (mezar höyükleri) gümüş, bronz ve kaymaktaşı nesneler üzerinde bulunmuştur.",
+    "Yeni Frigce dili ise, 117 cenaze yazıtında tasdik edilmiştir, çoğunlukla bir Yunan kitabesinden sonra eklenen saygısızlık yapanlara karşı lanetler eklenmiştir.",
+    "Yeni Frigce MS 1. ve 3. yüzyıllar arasında Yunan alfabesiyle yazılmıştır ve Orta Anadolu'daki eski Frigya'nın batı kısmı ile sınırlıdır.",
+    "Yeni Frig yazıtlarının çoğu kaybolmuştur, bu nedenle bunlar yalnızca ilk derleyicilerin tanıklıklarıyla bilinmektedir.",
+    "Yeni Frig yazıtları William M. Ramsay (yaklaşık 1900) ve Obrador-Cursach (2018) tarafından kataloglanmıştır.",
+    "Bazı uzmanlar, Dokimeion 'dan tek bir yazıtla temsil edilen üçüncü bir bölümü, Orta Frig dilini tanımlarlar.",
+    "Makedonya fethinden sonra MÖ 4. yüzyılın sonlarına tarihlenen, sekiz satırda yazılmış altı hekzametrik mısradan oluşan bir Frig kitabesidir.",
+    "Yunan alfabesiyle yazılmış ilk Frig metni olarak kabul edilir.",
+    "Deyiş biçimi, Bithynia'daki Eski Frig kitabesinin bazı yankılarını taşır, ancak Yeni Frigce'de bulunan fonetik ve imla özelliklerini önceden tahmin eder.",
+    "Gordion'dan MÖ 4. yüzyıldan 2. yüzyıla kadar uzanan üç grafiti, hem kullanılan alfabe hem de dilsel aşama açısından belirsizdir ve Orta Frigce olarak da kabul edilebilir.",
+    "Frigce diğer Anadolu dilleri gibi ilgi görmeye ve araştırılmaya devam etmektedir ve farklı kesimden farklı kişiler bu kadim dilleri öğrenmeye ve araştırmaya merak sarmıştır.",
+    "Bu dildeki kelimeler diğer Anadolu dillerinden çok Latin ve Yunan dilleri ile daha çok benzerlik göstermektedir.",
+    "Burada Frigçe cümle ve Türkçe anlamlarını bir arada verilmiştir : Frigçe : Βας ιοι βεκος μεβερετ (Yazım) Frigçe : Bas ioi bekos meberet (Okunuş) Türkçe : Bas ekmeğini elinden alacak.",
+    "Frigçe : ...Aυτος κε ουα κ' οροκα γεγαριτμενος ας Βαταν τευτους (Yazım) Frigçe : ...Autos ke oua k' oroka gegaritmenos as Batan teutos (Okunuş) Türkçe : ...Ve kendisi ve soyu Bas tarafından lanetlensin.",
+    "Corpus of Phrygian Inscriptions (İngilizce) Lubotsky's Phrygian Etymological Database (Incomplete) (İngilizce) Encyclopædia Britannica - Phrygian Language (İngilizce) Linguistic Bibliography Online (İngilizce) Palaeolexicon - Dictionary, History and Translations of the Phrygian Language (İngilizce) Midas and the Mushki, by Miltiades E."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Frigce?oldid=35751334",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:56:30Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Frigce](https://tr.wikipedia.org/wiki/Frigce?oldid=35751334) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Frigce",
+    "oldid": 35751334,
+    "revision_timestamp": "2025-08-02T08:45:26Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Frigce?oldid=35751334",
+    "redirected_from": "Frigce",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Frigce",
+        "oldid": 35751334,
+        "permalink": "https://tr.wikipedia.org/wiki/Frigce?oldid=35751334"
+      }
+    ],
+    "record_id": "frigce"
+  }
+}

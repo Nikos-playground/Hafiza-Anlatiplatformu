@@ -1,0 +1,31 @@
+{
+  "record_id": "kazim-nami-duru",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "ahmet-ozkan-melasvili",
+      "title": "Ahmet Özkan Melaşvili",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "cemil-meric",
+      "title": "Cemil Meriç",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "gezi-parki-olaylari",
+      "title": "Gezi Parkı olayları",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ismail-hakki-baltacioglu",
+      "title": "İsmail Hakkı Baltacıoğlu",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

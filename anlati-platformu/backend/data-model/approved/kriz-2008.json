@@ -1,0 +1,77 @@
+{
+  "id": "kriz-2008",
+  "type": "E5_Event",
+  "title": "2008 Küresel Finans Krizi",
+  "time_span": {
+    "begin": "2008",
+    "end": "2009"
+  },
+  "actors": [
+    "Bankalar",
+    "Devletler"
+  ],
+  "place": "ABD/Dünya",
+  "discipline": "sosyoloji",
+  "core_sentence": "2008 krizi, finansal sistemin kırılganlığını gösterir.",
+  "detail_sentences": [
+    "Büyük Durgunluk, 2008 yılının son aylarında ortaya çıkan ve birçok ülkeyi olumsuz yönde etkileyen ekonomik gelişmelerdir. 1929 Dünya Ekonomik Bunalımıyla kıyaslanan bu kriz özellikle Eylül 2008 ayında gözle görülür hale gelmiştir.",
+    "ABD'deki taşınmaz mal piyasasının birden değer kaybetmesi ve bunun sonucu olarak tutulu satışlardaki kişisel iflasların artmasının bu krizi tetiklediği sanılmaktadır.",
+    "2000'li yıllar boyunca başta petrol olmak üzere bütün emtia ve tarım ürünleri fiyatlarında büyük bir yükseliş gözlendi. Çin ve Hindistan gibi yüksek nüfuslu ülkelerde gözlenen ekonomik büyüme bu ürünlere olan talebi artırdı ve fiyatların yükselmesine neden oldu.",
+    "2008 yılında gıda fiyatları tarihin en yüksek düzeylerine ulaştı. Altın ve petrol gibi değerli maddeler de tarihinin en yüksek değerini kazanırken Amerikan dolarının değeri hemen hemen bütün diğer para birimleri karşısında önemli ölçüde düşmüştür.",
+    "Buna paralel olarak 2008 yılında Amerika Birleşik Devletlerindeki taşınmaz mal piyasasında (özellikle konut fiyatlarında) büyük bir düşüş yaşandı.",
+    "ABD'deki konut fiyatları 2000'li yıllar boyunca büyük bir yükselme göstermişti.",
+    "Bu yükselmenin bir nedeni de kolaylıkla elde edilebilen tutulu satışlar (mortgage) idi.",
+    "Sürekli olarak yükselen konut fiyatları piyasalarda aşırı derecede iyimser bir hava yaratmış, bankaların düşük gelirli ailelere konut almak için kolayca kredi sağlamalarına yol açmıştı.",
+    "Konut fiyatları inişe geçince birdenbire subprime mortgage (yüksek risk ve yüksek faizli kredi) denilen bu kredi piyasası çökmüş, kredi faizlerini ödeyemeyen düşük gelirli ailelerinin iflas etmelerine ve konutlarına el konmasına neden olmuştur.",
+    "Düşük gelirli ailelere yüksek riskli kredi açan bu kurumlar kredi akitlerini birleştirip paketleyerek borsalarda alınıp satılabilen tahviller haline getirmişler, yatırım bankaları ve ticaret bankalarına satmışlardı.",
+    "Elinde çok miktarda yüksek riskli konut kredisi tutan yatırım bankalarından Bear Stearns Mart ayında iflas ederek ABD hükûmeti tarafından diğer bir yatırım bankası olan JPMorgan Chase'e satıldı.",
+    "Bu iflası diğer bir yatırım bankası olan Lehman Brothers ve Merrill Lynch ve sigorta firması American International Group izledi. Washington Mutual ve Wachovia gibi bankalar iflas ederek diğer bankalara satıldılar.",
+    "Bu krizi durdurmak için Eylül ayı sonlarında ABD Kongresi 700 milyar dolarlık bir kurtarma paketini onayladı.",
+    "ABD'deki kriz kısa zamanda Avrupa'ya da sıçradı. İzlanda'nın 3 büyük bankası iflas etti.",
+    "2008 yılında İzlanda Kronası Euroya karşı %40 değer kaybetti ve İzlanda'daki enflasyon oranı %15'e ulaştı. Birleşik Krallık'taki taşınmaz mal piyasası da aynen ABD gibi büyük bir düşüşe geçti.",
+    "Resesyon, en az iki çeyrekte negatif ekonomik büyüme olarak tanımlanmaktadır.",
+    "Bazı ekonomi uzmanlarına göre, kişi başına gelirde düşüşün olmaması nedeniyle ABD ekonomisi resesyon içerisinde değildir.",
+    "Bazı uzmanlara göreyse, enflasyon rakamları katılırsa ABD'nin son iki çeyrektir küçülme içerisinde yer aldığını söylemektedirler.",
+    "What Lessons Can Be Learned?, Rothman Okulu Araştırma Makalesi, metni burada.",
+    "Hull, The Credit Crunch of 2007: What Went Wrong?",
+    "Financial Times - In depth: Global financial crisis",
+    "2007-2008 finansal krizi veya küresel finansal kriz (İngilizce: Global financial crisis, GFC), küresel ölçekte ciddi sonuçlar doğurmuş finansal bir krizdi.",
+    "Amerika Birleşik Devletleri konut balonunun patlamasıyla birlikte bankalara yüksek risk binmesine ve dolayısıyla Birleşik Devletler gayrimenkulüne bağlı tüm menkul mülklerin değerlerinin dibe inmesine, beraberinde küresel finans kuruluşlarının zarar görmesine, Lehman Brothers'ın 15 Eylül 2008'de iflas etmesine ve bankalarının krize girmesine sebep oldu.",
+    "Büyük Buhran'dan bu yana en şiddetli küresel durgunluk olan Büyük Durgunluğu ateşledi.",
+    "2009'un sonlarında Yunanistan'da ufak bir krizle başlayıp sonrasında büyüyen Avrupa borç krizi ve İzlanda'daki üç büyük bankanın üçünün de banka yığılmasını içeren 2008–2011 İzlanda finansal krizini izledi.",
+    "ABD'deki mortgage krizi yaklaşık 10 trilyon dolarlık bir büyüklüğe ulaşarak bu haliyle dünyanın en büyük piyasası görünümündeydi.",
+    "Başlangıçta mortagage kredilerinin büyük çoğunluğu yüksek kalite müşterilere verilen ve “prime mortgage” denilen kredilerden oluşuyordu.",
+    "Zaman içinde krediler daha düşük kaliteli müşterilere deyönlendirilerek “subprime mortgage” olarak isimlendirildi ve bu krediler 2008 ortalarında 1.5 trilyonluk bir hacme ulaştı.",
+    "ABD'de düşük seyreden faiz oranları, subprime mortgage kredilerini kullanan düşük gelirli grupları, değişken faizli kredileri tercih etmek konusunda cesaretlendirdi.",
+    "FED'in faiz oranlarını art arda artırması ve konut fiyatlarındaki hızlı düşüşle beraber, bu kişiler aldıkları kredileri ödemekte güçlük çekmeye başladılar."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/B%C3%BCy%C3%BCk_Durgunluk?oldid=36055708",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-23T14:43:46Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Büyük Durgunluk](https://tr.wikipedia.org/wiki/B%C3%BCy%C3%BCk_Durgunluk?oldid=36055708) ve [Vikipedi - 2008 finansal krizi](https://tr.wikipedia.org/wiki/2008_finansal_krizi?oldid=37986418) sayfalarından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Büyük Durgunluk",
+    "oldid": 36055708,
+    "revision_timestamp": "2026-11-23T14:43:46Z",
+    "permalink": "https://tr.wikipedia.org/wiki/B%C3%BCy%C3%BCk_Durgunluk?oldid=36055708",
+    "redirected_from": "Büyük Durgunluk",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Büyük Durgunluk",
+        "oldid": 36055708,
+        "permalink": "https://tr.wikipedia.org/wiki/B%C3%BCy%C3%BCk_Durgunluk?oldid=36055708"
+      },
+      {
+        "article": "2008 finansal krizi",
+        "oldid": 37986418,
+        "permalink": "https://tr.wikipedia.org/wiki/2008_finansal_krizi?oldid=37986418"
+      }
+    ]
+  }
+}

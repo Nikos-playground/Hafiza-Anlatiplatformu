@@ -1,0 +1,49 @@
+{
+  "record_id": "beilby-madalyasi-ve-odulu",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "atmosfer-kimyasi",
+      "title": "Atmosfer kimyası",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bates-yontemi",
+      "title": "Bates yöntemi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bicimbilim",
+      "title": "Biçimbilim",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bilimde-romantizm",
+      "title": "Bilimde Romantizm",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bilimsel-yontem",
+      "title": "Bilimsel yöntem",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "biyoenerji-parapsikoloji",
+      "title": "Biyoenerji (parapsikoloji)",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "dan-sehtman",
+      "title": "Dan Şehtman",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

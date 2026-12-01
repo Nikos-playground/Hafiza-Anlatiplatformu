@@ -1,0 +1,50 @@
+{
+  "record_id": "halep",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "islam-fetih-636",
+      "title": "Yermük Savaşı",
+      "score": 0.99,
+      "reason": "Ortak kavram: slam"
+    },
+    {
+      "id": "bagdat-kusatmasi-1258",
+      "title": "Bağdat Kuşatması (1258)",
+      "score": 0.99,
+      "reason": "Ortak kavram: slam"
+    },
+    {
+      "id": "armada-1588",
+      "title": "İspanyol Armadası'nın yenilgisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: muharebesi"
+    },
+    {
+      "id": "timur-imparatorlugu",
+      "title": "Timur İmparatorluğu",
+      "score": 0.99,
+      "reason": "Ortak kavram: slam"
+    },
+    {
+      "id": "perikles",
+      "title": "Perikles",
+      "score": 0.99,
+      "reason": "Ortak kavram: etmiştir"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "sputnik-krizi",
+      "title": "Sputnik Krizi",
+      "score": 0.93,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "arap-2010",
+      "title": "Arap Baharı",
+      "score": 0.92,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

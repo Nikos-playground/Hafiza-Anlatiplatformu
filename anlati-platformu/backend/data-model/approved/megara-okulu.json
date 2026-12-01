@@ -1,0 +1,61 @@
+{
+  "id": "megara-okulu",
+  "type": "E5_Event",
+  "title": "Megara okulu",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "Yunanistan",
+  "discipline": "mantik",
+  "core_sentence": "Megara okulu, Sokratesçi filozof Eukleides'in kurucusu olduğu felsefe okuludur.",
+  "detail_sentences": [
+    "Megara okulu, Sokratesçi filozof Eukleides'in kurucusu olduğu felsefe okuludur.",
+    "Megara Okulu, Antik Yunanistan'da MÖ 4. yüzyılda kurulan felsefi bir okuldur.",
+    "Megara, bugünkü Yunanistan'ın Attika bölgesindeki bir şehirdir.",
+    "Megara Okulu'nun öğretileri, sofist düşüncesine tepki olarak ortaya çıkmıştır.",
+    "Sofistler, gerçeğin göreceli olduğunu savunurken, Megara Okulu gerçeğin mutlak olduğunu iddia etmiştir.",
+    "Megara Okulu'nun düşüncesi, Elea Okulu'na yakın olmakla birlikte, belli farklılıklar da gösterir.",
+    "Megara Okulu'nun en ünlü üyeleri Philotheos, Eukleides ve Eubulides'tir.",
+    "Eukleides, birçok sofizm teorisine eleştirel yaklaşımıyla bilinir ve diğer okullar tarafından kabul edilen bazı felsefi kavramları eleştirerek yeni bir felsefi sistem oluşturmuştur.",
+    "Megara Okulu'nun en önemli öğretisi, mantık konusunda yoğunlaşmıştır.",
+    "Okul, özellikle dedüksiyon ve silogizm (çıkarım) konularında uzmandı.",
+    "Ayrıca, Megara Okulu'nun öğretileri, Aristoteles'in öğretilerinin de önemli bir etkisi oldu.",
+    "Ancak Megara Okulu öğretilerinin sadece bir kısmı günümüze ulaşabilmiştir ve bu nedenle bugün hakkında çok az şey bilinmektedir.",
+    "Eukleides Megaralı olduğundan okul bu isimle adlandırılmıştır.",
+    "Megara okulunda mantığa önem verildiği bilinmektedir.",
+    "Hatta Diodorus'un bir mantık sorusuna cevap veremediği için intihar ettiği söylenmektedir.",
+    "Elea okulunun etkisinde de kalmış olan Eukleides, hem bu okulun öğretisini hem de Sokrates'in ahlak ilkesini birleştirmeye çalışan bir sentez ortaya koymuştur.",
+    "Sofistik düşüncedeki eristik yaklaşımını geliştirmişlerdir.",
+    "İlginç paradoksal düşünüşü devam ettirmişler ve diyalektiği olumsuz anlamda kullanmışlardır.",
+    "Bir anlamda bu nedenle bu okula diyalektikçiler de denilmektedir.",
+    "Çok yaygın ve güçlü bir okul olmamış, etkili bir süreklilik sağlayamamıştır.",
+    "Diodoros Kronos ve Diyalektikçi Philon, Megara okulunda yetişen en önemli mantıkçılardır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Megara_okulu?oldid=35998973",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:55:45Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Megara okulu](https://tr.wikipedia.org/wiki/Megara_okulu?oldid=35998973) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Megara okulu",
+    "oldid": 35998973,
+    "revision_timestamp": "2025-09-09T18:24:59Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Megara_okulu?oldid=35998973",
+    "redirected_from": "Megara okulu",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Megara okulu",
+        "oldid": 35998973,
+        "permalink": "https://tr.wikipedia.org/wiki/Megara_okulu?oldid=35998973"
+      }
+    ],
+    "record_id": "megara-okulu"
+  }
+}

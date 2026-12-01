@@ -1,0 +1,71 @@
+{
+  "id": "idealizm",
+  "type": "E5_Event",
+  "title": "İdealizm",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "felsefe",
+  "core_sentence": "İdealizm, (metafizik açısından) gerçekliğin özünü yalnızca fenomen olarak kabul ettiği cisimler dünyasında değil, maddesel olma&shy;yan varlıkta arayan, nesnel gerçekliği; idea, us, tin olarak belirleyen ve maddeyi düşüncenin (tinin) bir görünüş biçimi olarak inceleyen görüş.",
+  "detail_sentences": [
+    "İdealizm, (metafizik açısından) gerçekliğin özünü yalnızca fenomen olarak kabul ettiği cisimler dünyasında değil, maddesel olma&shy;yan varlıkta arayan, nesnel gerçekliği; idea, us, tin olarak belirleyen ve maddeyi düşüncenin (tinin) bir görünüş biçimi olarak inceleyen görüş.",
+    "Duyulur dünyanın, fenomenlerin karşısında hiçbir koşula bağlı olmayanı, saltık olanı bulmaya çalışan öğretidir.",
+    "Böylece gerçekliğin asıl özünü, değişmez olan, zaman-dışı olan idealarda ya da ideaların nesnel alanında (Klasik Yunan idealiz&shy;mi); ya da tin, us ve onun yaratıcı biçimlendirme gücünde ve özgür&shy;lükte araştırır (Alman idealizmi).",
+    "Epistemolojik olarak, idealizm zihinden bağımsız herhangi bir şeyin varlığını bilme olasılığının reddiyle birlikte gelir.",
+    "Ontolojik olarak, idealizm tüm şeylerin varlığının zihne bağlı olduğunu ileri sürer; bu nedenle, ontolojik idealizm fizikselcilik ve düalizmin bakış açılarını reddeder.",
+    "Materyalizmin aksine, idealizm bilincin tüm fenomenlerin kökeni ve ön koşulu olarak önceliğini ileri sürer.",
+    "Felsefede idealizm, dünyanın temellendirilmesinde en önemli görevin, bilince ya da maddesel olmayan zihne yönelik bir gerçeklik kuramı geliştirmek olduğu düşüncesi üstüne kurulmuştur.",
+    "İdealizm anlayışının temelleri Platon'un \"İdealar Kuramı\" ile atılmış, daha sonra çeşitli düşünürler tarafından sunulan açıklamalarla güçlendirilmiştir.",
+    "Metafizikte idealizm, bütün fiziksel nesnelerin bütünüyle zihne bağımlı olduğu, onların bilincinde olan bir zihin olmaksızın metafizik anlamda hiçbir varlığın olmadığı anlayışına karşılık gelmektedir.",
+    "Bir başka deyişle, metafizik idealizme göre gerçeklik her durumda zihne bağımlı olduğu için gerçekliğin gerçek bilgisi ancak tinsel bir bilinç kaynağına başvurularak elde edilebilirdir.",
+    "Buna karşı, idealizm ile taban tabana zıt bir konuma yerleştirilip temellendirilen materyalizm, zihnin ya da bilincin bütünler hâlinde fiziksel ögeler ile süreçlere indirgenebileceğini savunmaktadır.",
+    "İdealistler, doğadaki şeyleri ya da nesneleri, her şeyin özünü oluşturan tek bir gücün ya da enerjinin geçici görünümleri olarak görür; varlığın tüm görünüşlerinde tek bir anlamın yattığını düşünür, varoluşu tek bir birlik olarak algılar; aklın sağladıklarının dışında gerçekliğe ulaşmanın olanaksız olduğunu öne sürer, gerçekliği \"idea\" olarak belirleyip maddeyi bunun bir yansıması sayarlar.",
+    "Felsefi anlamda idealizm dünyanın yalnızca düşüncelerin, zihnin, ruhun ya da daha doğrusu, fiziksel dünya var olmadan önce var olan ideanın bir yansıması olduğu görüşünden hareket eder.",
+    "Duyularımızla bildiğimiz maddi şeyler, kusursuz ideanın kusurlu kopyalarıdır.",
+    "Antik dönemde bu felsefenin en tutarlı savunucusu Platon'dur.",
+    "Ancak idealizmin başlangıcı MÖ 6. yüzyıla, İlk Çağ Yunan felsefesinde Ksenophanes'e kadar uzanır.",
+    "Ksenophanes, çok olanı Bir'e indirgemiş ve bu Bir'i \"tüm düşünme\" olarak belirlemiştir.",
+    "Ksenophanes'in öğretisi günümüzde metafiziğin kurucusu olarak gösterilen öğrencisi Parmenides'in kurduğu Elea Okulu eliyle daha bir gelişim göstermiştir: \"Varlık, değişmez ve birdir; özne ve nesne bir ve aynıdır.\" Platon'a göre gerçek varlık idea, \"düşünce varlığı\"dır.",
+    "Platon, \"düşünülür dünya\" (idealar dünyası) ile \"duyulur dünya\" (görüngüler dünyası) ayrımına gitmiş; duyulur dünyayı gölgelerden ibaret bir görünüşler dünyası olarak betimlerken, düşünülür dünyayı değişmez gerçeklikler diye gördüğü idealardan oluşan gerçek dünya olarak ilan etmiştir.",
+    "Aynı fikir Kant'dan önce İrlandalı rahip ve filozof George Berkeley ve klasik İngiliz ampiristlerinin sonuncusu David Hume tarafından ileri sürülmüştür.",
+    "Temelde şöyle özetlenebilir: \"Dünyayı duyumlarım aracılığıyla yorumlarım.",
+    "Bu nedenle, var olduğunu bildiğim tek şey duyu izlenimlerimdir.",
+    "Örneğin bu elmanın var olduğunu söyleyebilir miyim?",
+    "Tüm söyleyebileceğim onu gördüğüm, hissettiğim, kokladığım, tattığımdır.",
+    "Bu bakımdan, gerçekte bir maddi dünyanın var olduğunu hiçbir surette söyleyemem.\" Öznel idealizmin mantığına göre, eğer gözlerimi kaparsam dünya var olmaktan çıkar.",
+    "Her ne kadar Berkeley idealist düşünceye önemli katkılarda bulunduysa da, idealist düşünce asıl gelişimini Kant ile birlikte göstermiştir.",
+    "Kendi felsefesini \"madde tanımazcılık\" diye adlandıran Berkeley'e göre ise; iki tür gerçek varlık -tinler (zihinler) vkonusudur- söz konusudur; fiziksel nesneler ise duyusal ideaların toplamıdır.",
+    "Dolayısıyla, Berkeley'e göre, bir elmayı algıladığımızı söylediğimizde doğrudan farkına vardığımız duyusal görünüşlerin bir toplamıdır.",
+    "Bundan dolayı sınırlı bir zihin tarafından algılanmayan şeyler yokturlar; şeyler zihnimize sınırlı zihin tarafından algıladıklarında ulaşırlar: \"Var olmak algılanmış olmaktır (esse est percipi).\" Berkeley şeyleri, onlara atfettiğimiz niteliklere ilişkin duyu deneyimimizden soyutlayarak kavrayamayacağı düşüncesinden hareket ederek, fiziksel nesnelerin varoluşunun algılanmak olduğunu, fiziksel nesnelerin yalnızca idealar olarak var olduklarını ileri sürer.",
+    "Berkeley'in fiziksel şeylerin, onları algılayan kimse olmadığında da var gözükmeleri sorusuna yanıtı, onların Tanrı'nın hafızasında var olduklarıdır.",
+    "Düşüncemizde şeylerin varlığını yaratan yegane güç Tanrı'dır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/%C4%B0dealizm?oldid=35561652",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:00:12Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - İdealizm](https://tr.wikipedia.org/wiki/%C4%B0dealizm?oldid=35561652) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "İdealizm",
+    "oldid": 35561652,
+    "revision_timestamp": "2025-06-25T05:01:20Z",
+    "permalink": "https://tr.wikipedia.org/wiki/%C4%B0dealizm?oldid=35561652",
+    "redirected_from": "İdealizm",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "İdealizm",
+        "oldid": 35561652,
+        "permalink": "https://tr.wikipedia.org/wiki/%C4%B0dealizm?oldid=35561652"
+      }
+    ],
+    "record_id": "idealizm"
+  }
+}

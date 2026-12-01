@@ -1,0 +1,56 @@
+{
+  "id": "tevriye",
+  "type": "E5_Event",
+  "title": "Tevriye",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "edebiyat",
+  "core_sentence": "Tevriye, anlamla ilgili edebî sanatlardan biri.",
+  "detail_sentences": [
+    "Tevriye, anlamla ilgili edebî sanatlardan biri.",
+    "Sesteş bir kelimenin bir dizede, beyitte, dörtlükte iki gerçek anlama gelecek biçimde kullanılmasına ve bir sözcüğün yakın anlamını söyleyip uzak anlamını kastetmeye tevriye sanatı denir.",
+    "Bazı kaynaklarda tevriye ve iham sanatları eş anlamlı kabul edilirler.",
+    "Fakat ihamda, ikiden fazla anlamı olan kelimenin bir mısra veya beyitte bütün anlamları kastedilirken, tevriyede yakın anlamı verilerek uzak anlamı kastedilir.",
+    "Aşağıdaki örneklerde tevriye sanatı yapılmış sözcüklerin altı çizilidir: 1) Tahir efendi bana kelp demiş İltifatı bu sözde zahirdir, Maliki mezhebim benim zira, İtikadımca kelp tahirdir . (Nef'i) Tahir: 1.",
+    "Tahir Efendi - 2. temiz, pak Kelp: Köpek. (Hem, köpek temiz hayvandır hem de asıl köpek Tahir Efendi'dir anlamı var.",
+    "Maliki mezhebinde köpek, temiz hayvandır.) 2) Bir buse mi bir gül mü verirsin dedi gönlüm Bir nim tebessümle o afet gülüverdi .",
+    "Gül verdi 3) Havada yaprağa döndürdü rüzgâr beni (Muallim Naci) Burada \"rüzgâr\" hem gerçek anlamında hem de zaman anlamında kullanılmıştır.",
+    "4) Aşiyan-ı mürg-i dil zülf-i perişanındadır.",
+    "Kande olsam ey peri gönlüm senin yanındadır.",
+    "Nerede - 2.Kan içinde 5) Sert oldu hava çıkma koyundan kuzucağım Koyun: 1.",
+    "Kucak 6) Sarımsak da acı amma evde lazım bir dişi Dişi: 1.",
+    "Kadın 7) Baki kalır sahife-i alemde adımız Baki: 1.",
+    "Sonsuza dek 8) Bu kadar letafet çünkü sende var Beyaz gerdanında bir de ben gerek.",
+    "Birinci tekil kişi 9) Gül yağını eller sürünür, çatlasa bülbül El: 1.",
+    "Yabancı 10) Ulusun, korkma nasıl böyle bir imanı boğar."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Tevriye?oldid=37745251",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:05:39Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Tevriye](https://tr.wikipedia.org/wiki/Tevriye?oldid=37745251) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Tevriye",
+    "oldid": 37745251,
+    "revision_timestamp": "2026-08-12T16:12:31Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Tevriye?oldid=37745251",
+    "redirected_from": "Tevriye",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Tevriye",
+        "oldid": 37745251,
+        "permalink": "https://tr.wikipedia.org/wiki/Tevriye?oldid=37745251"
+      }
+    ],
+    "record_id": "tevriye"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "id": "dugum-matematik",
+  "type": "E5_Event",
+  "title": "Düğüm (matematik)",
+  "time_span": {
+    "begin": "1958",
+    "end": "1969"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "mantik",
+  "core_sentence": "Düğüm matematikte ve özellikle çizge teorisinde, bir çizgeyi oluşturan temel elemandır.",
+  "detail_sentences": [
+    "Düğüm matematikte ve özellikle çizge teorisinde, bir çizgeyi oluşturan temel elemandır.",
+    "Bir çizge temel olarak düğüm ve kenarlardan oluşur.",
+    "Çizge görselleştirilirken genellikle düğümler çember, kenarlar da çizgi (yönsüz çizge) veya ok (yönlü çizge) şeklinde gösterilir.",
+    "A düğümü ile B düğümü arasında bir kenar olduğu zaman A ile B birbirinin komşu düğümü olarak adlandırılır.",
+    "Bir düğümün komşuluk çizgesi bu düğümün komşu düğümlerinden oluşan alt-çizgedir.",
+    "Bir düğümün derecesi o düğüme bağlı kenarların sayısına eşittir.",
+    "Derecesi sıfır olan düğüme yalıtılmış düğüm denir, bu düğüm hiçbir kenarın uç noktası değildir.",
+    "Derecesi bir olan düğüme yaprak düğüm denir.",
+    "Yönlü çizgelerde dışaderece (düğümden çıkan oklar) ve içederece (düğüme gelen oklar) olarak iki farklı derece kullanılabilir.",
+    "İçederecesi sıfır olan düğüme kaynak düğüm, dışaderecesi sıfır olan düğüme çıkış düğümü denir.",
+    "Çizgedeki diğer tüm düğümlere komşu olan düğüme evrensel düğüm denir.",
+    "Kaldırıldığında çizgenin diğer düğümlerinin bağlantısını kesen düğüme kesici düğüm denir.",
+    "En az K düğüm kullanılarak bağlantısı kesilebilen çizgeye K düğümle bağlı çizge denir.",
+    "İçindeki hiçbir düğümün birbirine komşu olmadığı düğüm kümesine bağımsız küme denir.",
+    "Berge, Claude, Théorie des graphes et ses applications.",
+    "Collection Universitaire de Mathématiques, II Dunod, Paris 1958, viii+277 pp. (English edition, Wiley 1961; Methuen & Co, New York 1962; Russian, Moscow 1961; Spanish, Mexico 1962; Roumanian, Bucharest 1969; Chinese, Shanghai 1963; Second printing of the 1962 first English edition."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/D%C3%BC%C4%9F%C3%BCm_%28matematik%29?oldid=34652739",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T21:13:32Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Düğüm (matematik)](https://tr.wikipedia.org/wiki/D%C3%BC%C4%9F%C3%BCm_%28matematik%29?oldid=34652739) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Düğüm (matematik)",
+    "oldid": 34652739,
+    "revision_timestamp": "2025-01-15T19:38:05Z",
+    "permalink": "https://tr.wikipedia.org/wiki/D%C3%BC%C4%9F%C3%BCm_%28matematik%29?oldid=34652739",
+    "redirected_from": "Düğüm (matematik)",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Düğüm (matematik)",
+        "oldid": 34652739,
+        "permalink": "https://tr.wikipedia.org/wiki/D%C3%BC%C4%9F%C3%BCm_%28matematik%29?oldid=34652739"
+      }
+    ],
+    "record_id": "dugum-matematik"
+  }
+}

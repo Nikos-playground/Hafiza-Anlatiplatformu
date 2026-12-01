@@ -1,0 +1,50 @@
+{
+  "record_id": "jennifer-doudna",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "marie-curie",
+      "title": "Marie Curie",
+      "score": 0.99,
+      "reason": "Ortak kavram: üniversitesi"
+    },
+    {
+      "id": "emmanuelle-charpentier",
+      "title": "Emmanuelle Charpentier",
+      "score": 0.99,
+      "reason": "Ortak kavram: üniversitesi"
+    },
+    {
+      "id": "ernst-boris-chain",
+      "title": "Ernst Boris Chain",
+      "score": 0.99,
+      "reason": "Ortak kavram: tıp"
+    },
+    {
+      "id": "crispr-gen-duzenleme",
+      "title": "CRISPR gen düzenleme",
+      "score": 0.99,
+      "reason": "Ortak kavram: düzenleme"
+    },
+    {
+      "id": "francisco-mojica",
+      "title": "Francisco Mojica",
+      "score": 0.99,
+      "reason": "Ortak kavram: üniversitesi"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "erdal-oz-edebiyat-odulu",
+      "title": "Erdal Öz Edebiyat Ödülü",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kaliforniya-universitesi-los-angeles",
+      "title": "Kaliforniya Üniversitesi (Los Angeles)",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

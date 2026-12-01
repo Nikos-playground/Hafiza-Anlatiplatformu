@@ -1,0 +1,53 @@
+{
+  "id": "theofrastos",
+  "type": "E5_Event",
+  "title": "Theofrastos",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "Yunanistan",
+  "discipline": "mantik",
+  "core_sentence": "287, Atina, Yunanistan) botaniğin kurucusu olarak kabul edilen bilim insanı ve düşünürdür.",
+  "detail_sentences": [
+    "287, Atina, Yunanistan) botaniğin kurucusu olarak kabul edilen bilim insanı ve düşünürdür.",
+    "Hakkındaki biyografik bilgilerin çoğu Laertios Diogenes'in Theophrastos'un ölümünden dört yüz yıldan fazla bir süre sonra yazmış olduğu Ünlü Filozofların Yaşamları ve Öğretileri kitabına dayanmaktadır.",
+    "Theophrastos Midilli adasında doğmuş, oradan Atina'ya geçerek çalışmalarını burada yürütmüştür.",
+    "Aristoteles'in halefi olan Theophrastos, Aristoteles'in ölümünden sonra Peripatetik Okul'un başına geçmiştir.",
+    "Onun gibi sistemci olmaktan ziyade bir gözlemci ve koleksiyoncu olarak bilinir.",
+    "Daha çok botanik dalında önemli saptamalar yapan bir doğabilimci olan Theophrastos, felsefeci kimliği ve çok geniş morfoloji bilgisi sayesinde 500'e yakın bitkinin morfolojik özelliklerini, birçoğunu da resmederek ortaya koymuş, Atina'da bir botanik bahçesinde tıbbi bitkileri yetiştirmiştir.",
+    "Aristoteles'in hayvanlar dünyasıyla ilgili sınıflamasını, bitkileri de kapsayacak şekilde genişletmiştir.",
+    "Theophrastos, hipotetik ve ayrık tasımların formüllerini de vererek, mantık alanına da önemli katkılar yapmış olduğu için, bir yandan da Stoacı ve Epikürosçuluğa çıkan yolu hazırlamış biri olarak görülür.",
+    "Theophrastos bitkilerin dış görünüşüne bakarak ot, çalı ve yarı çalı kavramlarını ortaya atmıştır.",
+    "Botanikte kullandığı bazı terimler (vessel = kanal, karpos = meyve vb.) hâlâ geçerliliğini korumaktadır.",
+    "Theophrastos bitkileri tek çenekli (monokotiledon) ve çift çenekli (dikotiledon) olarak ayırmıştır.",
+    "Çiçeklerin tozlaşma biyolojisinde erkek ve dişi bireylerin bir araya gelmeden tozlaşmanın oluşamayacağını söylemiştir.",
+    "Myra şehrinde bir zehirli hayvanın ısırığıyla ölmüştür."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Theofrastos?oldid=37142133",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:18:38Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Theofrastos](https://tr.wikipedia.org/wiki/Theofrastos?oldid=37142133) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Theofrastos",
+    "oldid": 37142133,
+    "revision_timestamp": "2026-05-09T16:17:14Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Theofrastos?oldid=37142133",
+    "redirected_from": "Theofrastos",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Theofrastos",
+        "oldid": 37142133,
+        "permalink": "https://tr.wikipedia.org/wiki/Theofrastos?oldid=37142133"
+      }
+    ],
+    "record_id": "theofrastos"
+  }
+}

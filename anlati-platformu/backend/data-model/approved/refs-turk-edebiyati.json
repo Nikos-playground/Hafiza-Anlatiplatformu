@@ -1,0 +1,50 @@
+{
+  "record_id": "turk-edebiyati",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "cevdet-kudret-edebiyat-odulu",
+      "title": "Cevdet Kudret Edebiyat Ödülü",
+      "score": 0.99,
+      "reason": "Ortak kavram: türk"
+    },
+    {
+      "id": "tasavvuf-edebiyati",
+      "title": "Tasavvuf edebiyatı",
+      "score": 0.99,
+      "reason": "Ortak kavram: osmanlı"
+    },
+    {
+      "id": "fyodor-dostoyevski-bibliyografyasi",
+      "title": "Fyodor Dostoyevski bibliyografyası",
+      "score": 0.99,
+      "reason": "Ortak kavram: edebiyatı"
+    },
+    {
+      "id": "fars-edebiyati",
+      "title": "Fars edebiyatı",
+      "score": 0.99,
+      "reason": "Ortak kavram: fars"
+    },
+    {
+      "id": "islamiyet-etkisinde-gelisen-turk-edebiyati",
+      "title": "İslamiyet etkisinde gelişen Türk edebiyatı",
+      "score": 0.99,
+      "reason": "Ortak kavram: slam"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "islam-kulturu",
+      "title": "İslam kültürü",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "turkiye-de-mimarlik",
+      "title": "Türkiye'de mimarlık",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

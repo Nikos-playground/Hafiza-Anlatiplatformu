@@ -1,0 +1,53 @@
+{
+  "id": "yugoslavya-muzesi",
+  "type": "E5_Event",
+  "title": "Yugoslavya Müzesi",
+  "time_span": {
+    "begin": "1990",
+    "end": "2016"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "tarih",
+  "core_sentence": "Yugoslavya Müzesi, (Sırpça: Музеј Југославије, Muzej Jugoslavije) Belgrad'ın güneyinde Dedinje bölgesinde yer almaktadır.",
+  "detail_sentences": [
+    "Yugoslavya Müzesi, (Sırpça: Музеј Југославије, Muzej Jugoslavije) Belgrad'ın güneyinde Dedinje bölgesinde yer almaktadır.",
+    "Yugoslavya Kültür ve Medya Bakanlığı tarafından 1996 yılında Yugoslavya Halkları ve Milliyetleri Devrim Müzesi (Muzeja revolucije naroda i narodnosti Jugoslavije) ve Josip Broz Tito Anma Merkezi'nin (Memorijalni centar \"Josip Broz Tito\") birleştirilmesiyle kurulmuştur.",
+    "Müze, 2016 yılı sonuna kadar \"Yugoslavya Tarihi Müzesi\" (Muzej Istorije Jugoslavije) olarak bilinmekteydi, daha sonra bugünkü adını aldı.",
+    "Yugoslavya Müzesi'nin koleksiyonu, 20 farklı bölümde yaklaşık 200.000 eserden oluşmakta ve temel olarak iki koleksiyondan kaynaklanmaktadır: Tito'nun koleksiyonu, Yugoslavya'nın uzun süre görev yapan devlet başkanına ait çok çeşitli hatıra eşyalarını bir araya getiriyor.",
+    "Koleksiyonun sayı bakımından en büyük parçalarını, bir yandan kendisine ya da haleflerine adanmış 22.000'den fazla röle, diğer yandan da dünyanın dört bir yanına yaptığı resmî ziyaretlerinde ya da kendi ülkesindeki kişi ve kuruluşlardan aldığı sayısız hediye oluşturuyor.",
+    "Bu koleksiyonun büyük bir kısmı bağışlardan oluşmaktadır.",
+    "Devrim Müzesi'nin koleksiyonu çok daha küçüktür ve en başından beri Yugoslavya'nın 19. yüzyılın sonundan 1990'lara kadar olan tarihini - sosyalizm ve bağlantısızlık politikasına açık bir vurgu yaparak - belgeleme görevini üstlenmiştir.",
+    "Bu koleksiyonun büyük çoğunluğu satın almalardan oluşmaktadır.",
+    "Müze, Josip Broz Tito'nun hükümdarlığı sırasında aldığı hediyelerden oluşan kapsamlı bir koleksiyona sahip olmasına rağmen, yer eksikliği nedeniyle dönüşümlü olarak sadece bir kısmını sergilemektedir.",
+    "Müze ayrıca bir dizi özel sergi düzenlemekte ve kendisini bir araştırma yeri, bir sanat platformu ve bir eğitim kurumu olarak da hizmet vermektedir.",
+    "Müze küratörleri ayrıca Novi Beograd bölgesinde bisiklet gezileri gibi bina dışında da etkinlikler düzenlemektedir.",
+    "Müze 5253 m²'lik bir alana kuruludur ve 3 ana yapıdan oluşur.",
+    "Yugoslavya Müzesi resmî internet adresi"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Yugoslavya_M%C3%BCzesi?oldid=38640942",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:51:54Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Yugoslavya Müzesi](https://tr.wikipedia.org/wiki/Yugoslavya_M%C3%BCzesi?oldid=38640942) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Yugoslavya Müzesi",
+    "oldid": 38640942,
+    "revision_timestamp": "2026-11-20T19:19:04Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Yugoslavya_M%C3%BCzesi?oldid=38640942",
+    "redirected_from": "Yugoslavya Müzesi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Yugoslavya Müzesi",
+        "oldid": 38640942,
+        "permalink": "https://tr.wikipedia.org/wiki/Yugoslavya_M%C3%BCzesi?oldid=38640942"
+      }
+    ],
+    "record_id": "yugoslavya-muzesi"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "id": "galya",
+  "type": "E5_Event",
+  "title": "Galya",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "Fransa",
+  "discipline": "tarih",
+  "core_sentence": "Galya (Latince: Gallia ; Fransızca: La Gaule), günümüzde başta Fransa olmak üzere Batı Avrupa'nın büyük bir bölümüne tarihte verilen isimdi.",
+  "detail_sentences": [
+    "Galya (Latince: Gallia ; Fransızca: La Gaule), günümüzde başta Fransa olmak üzere Batı Avrupa'nın büyük bir bölümüne tarihte verilen isimdi.",
+    "Galya'nın sınırları Fransa'nın yanı sıra günümüzdeki Kuzey İtalya, Belçika, İsviçre'nin batısı, Hollanda'nın bazı kısımlarıyla Almanya'daki Ren Nehri'nin batı kıyısındaki bölgeleri de içeriyordu.",
+    "Galya'nın bilinen ilk halkı Keltler'dir.",
+    "Romalılar bu topraklara Galya, buraya yerleşen Keltlere de Galyalı adını verdi.",
+    "Galyalılar MÖ 1. yüzyılda siteler kurdular ve her site büyük mülk sahibi soylulardan oluşan senatonun denetiminde magistratus tarafından yönetilmeye başlandı.",
+    "Birbirlerinden bağımsız yaşayan Galyalılar arasında birlik ancak dinsel inançlarında görüldü.",
+    "Dinsel törenlerini druid denen din adamları yönetirdi.",
+    "Galyalılar hukuk işleriyle çocukların eğitimlerini de bunlara vermişlerdi.",
+    "Puta tapmazlar ve tapınak kurmazlar, din törenlerini açık havada yaparlardı, kutsal varlık olarak tanıdıkları hayallere tapınırlardı.",
+    "Galyalıların bu dönemine ilişkin birkaç yazılı tablet dışında heykeller, üzerine soyut biçimler çizilmiş paralar ve üstü yazılı olan çeşitli eşyalar bulundu.",
+    "Galya, on iki yıl süren savaşlar sonunda hemen hemen tümüyle Romalıların eline geçti.",
+    "Romalılar Latin kültürünü Galya'da yerleştirmek amacıyla okullar açtılar.",
+    "Bunu yaparken Kelt geleneklerine de karşı çıkmıyorlardı.",
+    "Sonuçta Galyalılar Latin kültürünü benimsediler; Galya - Roman adını verebileceğimiz bir uygarlık doğdu.",
+    "MS 69'da Batav Civilis'in önayak olduğu ayaklanma sonucunda Galyalılar Galya İmparatorluğu'nu kurdular.",
+    "Ancak Cermen tehdidi karşısında Roma'ya boyun eğmek zorunda kaldılar.",
+    "3. yüzyılda Hristiyanlık bu bölgeye yayılmaya başladı ve 5. yüzyılda Galya-Romalılar Hristiyanlığı tam olarak kabul ettiler.",
+    "406'dan başlayarak Galya başka kavimlerin istilasına uğradı.",
+    "Son gelen Franklar burada yerleşip öteki kavimlere karıştılar.",
+    "Batı Roma İmparatorluğu 476'da yıkıldıktan sonra Galya - Romalılar, Frank adını benimsediler.",
+    "Bugünkü Fransızların ataları oldular ve ülke de Fransa adını aldı.",
+    "Sezar'ın Galya ile ilgili yazdığı eser"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Galya?oldid=38112689",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:22:55Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Galya](https://tr.wikipedia.org/wiki/Galya?oldid=38112689) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Galya",
+    "oldid": 38112689,
+    "revision_timestamp": "2026-10-02T19:54:47Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Galya?oldid=38112689",
+    "redirected_from": "Galya",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Galya",
+        "oldid": 38112689,
+        "permalink": "https://tr.wikipedia.org/wiki/Galya?oldid=38112689"
+      }
+    ],
+    "record_id": "galya"
+  }
+}

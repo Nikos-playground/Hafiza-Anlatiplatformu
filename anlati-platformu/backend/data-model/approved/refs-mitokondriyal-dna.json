@@ -1,0 +1,50 @@
+{
+  "record_id": "mitokondriyal-dna",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "dna-1953",
+      "title": "DNA yapısının keşfi",
+      "score": 0.99,
+      "reason": "Ortak kavram: gösterir"
+    },
+    {
+      "id": "bilim-dna-1953",
+      "title": "DNA Yapısı: Watson ve Crick",
+      "score": 0.99,
+      "reason": "Ortak kavram: gösterir"
+    },
+    {
+      "id": "dunya",
+      "title": "Dünya",
+      "score": 0.9,
+      "reason": "Ortak kavram: olabilir"
+    },
+    {
+      "id": "penisilin-baglayici-proteinler",
+      "title": "Penisilin bağlayıcı proteinler",
+      "score": 0.85,
+      "reason": "Ortak kavram: başına"
+    },
+    {
+      "id": "kromozom-22-insan",
+      "title": "Kromozom 22 (insan)",
+      "score": 0.84,
+      "reason": "Ortak kavram: bulunan"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "speusippos",
+      "title": "Speusippos",
+      "score": 0.8,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bilim",
+      "title": "Bilim",
+      "score": 0.78,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

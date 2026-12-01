@@ -1,0 +1,31 @@
+{
+  "record_id": "kursat-basar",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "fusun-akatli",
+      "title": "Füsun Akatlı",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ihsan-fazlioglu",
+      "title": "İhsan Fazlıoğlu",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "orsan-oymen-1965-dogumlu",
+      "title": "Örsan Öymen (1965 doğumlu)",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "sahin-yenisehirlioglu",
+      "title": "Şahin Yenişehirlioğlu",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

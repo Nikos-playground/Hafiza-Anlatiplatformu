@@ -1,0 +1,31 @@
+{
+  "record_id": "kurgusal-olmayan-roman",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "arzi-kiz-efsanesi",
+      "title": "Arzı Kız Efsanesi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kokserek",
+      "title": "Kökserek",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "son-soru",
+      "title": "Son Soru",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "tefrika",
+      "title": "Tefrika",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

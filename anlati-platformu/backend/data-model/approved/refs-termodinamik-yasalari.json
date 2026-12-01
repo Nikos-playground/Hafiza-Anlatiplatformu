@@ -1,0 +1,50 @@
+{
+  "record_id": "termodinamik-yasalari",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "termodinamik-tarihi",
+      "title": "Termodinamik tarihi",
+      "score": 0.99,
+      "reason": "Ortak kavram: genel"
+    },
+    {
+      "id": "termodinamik-cevrim",
+      "title": "Termodinamik çevrim",
+      "score": 0.99,
+      "reason": "Ortak kavram: sistem"
+    },
+    {
+      "id": "bilim-termodinamik-1824",
+      "title": "Termodinamik: Carnot",
+      "score": 0.99,
+      "reason": "Ortak kavram: basit"
+    },
+    {
+      "id": "ekonomi-bilim-dali",
+      "title": "Ekonomi (bilim dalı)",
+      "score": 0.98,
+      "reason": "Ortak kavram: sistem"
+    },
+    {
+      "id": "philosophi-naturalis-principia-mathematica",
+      "title": "Philosophiæ Naturalis Principia Mathematica",
+      "score": 0.97,
+      "reason": "Ortak kavram: genel"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "pulse-jet-motoru",
+      "title": "Pulse jet motoru",
+      "score": 0.86,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "medeni-1926",
+      "title": "Medeni Kanun (1926)",
+      "score": 0.81,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

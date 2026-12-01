@@ -1,0 +1,62 @@
+{
+  "id": "teodise",
+  "type": "E5_Event",
+  "title": "Teodise",
+  "time_span": {
+    "begin": "1864",
+    "end": "2017"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "felsefe",
+  "core_sentence": "Teodise, din felsefesinde kötülük ile mutlak iyi olan Tanrı kavramının nasıl bağdaştığını açıklama çabasına verilen bir isimdir.",
+  "detail_sentences": [
+    "Teodise, din felsefesinde kötülük ile mutlak iyi olan Tanrı kavramının nasıl bağdaştığını açıklama çabasına verilen bir isimdir.",
+    "Başka bir ifade ile kötülük olgusu karşısında Tanrı'nın adaleti ve haklılığını savunmak \"kötülük problemi karşısında Tanrı'yı savunma\" anlamı taşır.",
+    "Kavramı ilk olarak kullanan Leibniz olmuştur.",
+    "Leibniz, Prusya Kraliçesi Charlotte'ye ithaf ettiği kitabının adını \"Theodizee\" (Alm.",
+    "İng. ) koymuş, kitabında Dünya'nın \"olası dünyaların en iyisi\" olduğu görüşünü savunmuştur.",
+    "Britanyalı filozof John Hick, 1966'da yayımlanan ' (Kötülük ve sevginin Tanrısı) adlı eserinde ahlâkî teodisenin tarihini izleyerek üç ana gelenek tespit etmiştir: Plotinus teodisesi Augustinus teodisesi (Hick bunu Augustinus'un yazılarına dayandırmıştır) İreneyus theodisesi (Hick İreneyus'un görüşlerine dayanarak geliştirmiştir) Başka filozoflar, teodisinin Eski Dünyanın tanrılarının çoğu zaman kusurlu olduğundan modern bir bilim dalı olduğunu ileri sürerler.",
+    "Alman filozofu Max Weber (1864-1920) teodiseyi Dünya'nın sırlı taraflarını açıklamak isteyen insanın bu ihtiyacından kaynaklanan sosyal bir problem olarak görmüştür.",
+    "Berger (1929-2017), dinin sosyal düzeni sağlama ihtiyacından ortaya çıktığını, teodiseninse onu dini devam ettirmek için meydana geldiğini ileri sürer.",
+    "Holocaust'tan sonra birtakım Yahudi teolog, kötülük problemine yeni bir cevap geliştirmiş, buna bazen antiteodise de denmiştir.",
+    "Bu görüşlere göre Tanrı, mânâlı bir şekilde haklı çıkarılamaz.",
+    "Teodiseye bir alternatif olarak Tanrı'nın varlığıyla sınırlı mantıkî imkânlarla sınırlı bir savunma yapılabilir.",
+    "Amerikalı filozof Alvin Plantinga (1932- ) cüz'î irade savunmasının bir sürümünü ileri sürerek Tanrı ve kötülüğün aynı zamanda mevcudiyetinin mantıken mümkün olmadığını ve cüz'î iradenin kötülüğün varlığını Tanrı'nın varlığı teorisini tehlikeye düşürmeden izah ettiğini yazar.",
+    "Teodiseye benzer şekilde kozmodisi, temel iyiliğin Kâinat'ta varlığını müdafaa eder ve insanlığın iyiliğini savunur.",
+    "Bu argüman, olası dünyaların en iyisi olarak da bilinir.",
+    "Leibniz ana argümanı, Monadoloji kitabındaki 53. - 56. maddelerinin arasında kompakt bir halde bulunur.",
+    "Tanrı'nın idealarında olası dünyaların sayısı sonsuz kadardır ve bununla ilişkili olarak bu dünyalardan sadece bir tanesi fiilen var olabilir, bu durumda Tanrı'nın bu sonsuz adet olan olası dünyalardan birini seçmesinde, yeter sebep ilkesi gereğince Tanrı'yı bu olası dünyayı seçmesine iten bir sebep bulunmak zorundadır.",
+    "Ve bu sebep, yalnız bahsi geçen olası dünyaların içerdikleri, uygunlukta yahut mükemmellik derecelerinde bulunabilir, her bir olası dünyanın bir mükemmellik ölçüsüne isabet ettiği sürece.",
+    "Ve olası dünyaların en iyisi; her şeyi bilen Tanrı sayesinde bilinmiş, sonsuz iyiyi üretebilmesinden ötürü yaratılmaya seçilmiş ve her şeye gücü yetmesi ile oluşturulmuştur...\" Bu argüman, şu 5 cümleyle daha açık ifade edilebilir: 1-Tanrı, her şeyi bilir, sonsuz iyiyi üretebilir ve her şeye gücü yeter.",
+    "2-Tanrı, aktüel olan (içinde yaşanılan) dünyayı yarattı.",
+    "3-Tanrı, sonsuz sayıda dünyalar yaratabilirdi veya bir tane bile yaratmayabilirdi.",
+    "4-Tanrı, her şeyi bilir ve her şeye gücü yeter olduğundan, hangi olası dünyanın en iyisi olduğunu bilir ve bu dünyayı yaratacak kudrete sahiptir, bununla birlikte, Tanrı, sonsuz iyiyi üretebildiğinden bu dünyayı yaratmayı tercih etti.",
+    "5-Öyleyse, aktüel dünya, olası dünyaların en iyisi ve Tanrı'nın yarattığı dünyadır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında. Artık cümleler denetimde kaldırıldı.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Teodise?oldid=38552884",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:28:06Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Teodise](https://tr.wikipedia.org/wiki/Teodise?oldid=38552884) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Teodise",
+    "oldid": 38552884,
+    "revision_timestamp": "2026-11-10T20:19:06Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Teodise?oldid=38552884",
+    "redirected_from": "Teodise",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Teodise",
+        "oldid": 38552884,
+        "permalink": "https://tr.wikipedia.org/wiki/Teodise?oldid=38552884"
+      }
+    ],
+    "record_id": "teodise"
+  }
+}

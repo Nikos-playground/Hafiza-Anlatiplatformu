@@ -1,0 +1,70 @@
+{
+  "id": "dunya-siyasi-tarihi",
+  "type": "E5_Event",
+  "title": "Dünya siyasi tarihi",
+  "time_span": {
+    "begin": "2000",
+    "end": "2000"
+  },
+  "actors": [],
+  "place": "Dünya",
+  "discipline": "tarih",
+  "core_sentence": "Dünya siyasi tarihinde, insanların bir araya getirdiği çeşitli siyasi oluşumlar ve bu oluşumlar sonucunda oluşan sınırlar incelenir.",
+  "detail_sentences": [
+    "Dünya siyasi tarihinde, insanların bir araya getirdiği çeşitli siyasi oluşumlar ve bu oluşumlar sonucunda oluşan sınırlar incelenir.",
+    "1299 yılında Aztek İmparatorluğu'nun üç yüz yıl sürecek güney Meksika hakimiyeti başladı.",
+    "Tarih boyunca insanlar, basit özyönetimsel ve monarşik sistemlerden günümüzdeki karmaşık demokratik ve totaliter sistemlere varan bir skalada yönetim şekilleri ürettiler.",
+    "Buna paralel olarak sınırlar da, eskiden var olan, belirsizliklerden muzdarip hallerinden, günümüzdeki kesin ulusal hatlara evrilmiştir.",
+    "Antik zamanlarda, uygarlıkların sınırları şimdilerdekiler gibi keskin değillerdi.",
+    "İlk dönem Sümer ve Mısır hanedanlıkları, sınırlarını belirli bir kesinlikte tanımlayan ilk devletlerdi.",
+    "yüzyıla varan bir süreçte- bazı halklar devlet formundan uzak topluluklar halinde, belki eşitlikçi gruplar ya da kabileler olarak, belki de çeşitli tek adama dayalı ağalık benzeri sistemlerde yaşadılar.",
+    "Uruk ve Tarih öncesi Mısır oluşumlarından, MÖ 3000'li yıllarda Sümer ve Mısır hanedanlıkları, yani ilk devletler ortaya çıkmaya başladı.",
+    "İlk Mısır hanedanlıkları, Nil Nehri etrafında konuşlanmışlardı ve sınırları civardaki vahalara uzanıyordu.",
+    "İlk Sümer hanedanlıkları ise Güney Mezopotamya'da konuşlanmışlardı ve sınırları Basra Körfezi ile Fırat, Dicle nehirlerine uzanıyordu.",
+    "MÖ 2500 yıllarında, İndus Vadisi Uygarlığı günümüz Pakistan topraklarında, Umman Denizi'nden 600 km içerilere uzanan sınırlarda bir devlet kurmuşlardı.",
+    "MÖ 336 yılında Büyük İskender, o dönemki çeşitli vassal devletleri fethederek, günümüzdeki Yunanistan'dan Hindistan'a varan bir imparatorluk ortaya koymuştu.",
+    "Bu, bir ucundan bir ucuna yüzlerce km mesafe olan imparatorlukla, Akdeniz halkı ile Orta ve Güney Asya halkı temas eder hale gelmişti.",
+    "Roma İmparatorluğu (MÖ 27 - MS 476), Batı dünyasındaki sınırlarını doğru bir şekilde, bazı yerlerde yeterince hassas olmasa da, tanımlamaya çalışan ilk devlet oldu.",
+    "Devlet olma konusundaki Roma ve Yunan idealleri günümüz Batı dünyasını da kuvvetli bir şekilde etkilemiştir; günümüz Batı dünyasındaki yönetim şekillerinin temel idealleri, birçok zaman antik Roma ve Yunanistan'da ortaya konmuş sistem ve fikirlere dayanır.",
+    "Çin, Sui Hanedanlığı'na geçtiğinde, farklı bayraklar altında yaşayan topluluklar hanedanlık bayrağı altında birleşmiş oldular.",
+    "Sui mirasını, 626 yılında Çin'i fetheden Liu Yan (Gaozu) ve onun Tang Hanedanlığı daha da ileriye götürdü.",
+    "Üç yüz yıl süren Tang hükmü, 907 yılında yıkıldı ve belirsiz sınırlı Beş Hanedan On Krallık dönemine girildi.",
+    "Bu dönemin sonunda tahtı kazanan Song Hanedanlığı, Tang Hanedanlığı kadar güçlü ve geniş sınırlı olamadı.",
+    "Orta Çağ'daki en etkin güçlerinden birçoğu İslami devletlerdi. Muhammed'in ölümünden sonra Halifeler Atlas Okyanusu'ndan Orta Asya'ya uzanan topraklarda hüküm sürdüler. Emevi, Abbasi, Fatımi, Gazne, Selçuklu, Safevi, Babür ve Osmanlı gibi devletleri içeren bu silsilede Orta Doğunun hakimi oldular.",
+    "Batı ve Orta Avrupa'da ise, Şarlman, oradaki devletleri Karolenj İmparatorluğu çatısına dahil etti.",
+    "from: 1825 till: 1922 shift:(-75,-4) text: (Victorian era)",
+    "from: 1825 till: 1922 shift:(35,-13) text:Great Britain and Ireland",
+    "from: 1918 till: 2013 shift:(10,-13) text:Great Britain and Northern Ireland",
+    "from: 1947 till: 1950 shift:(25,-5) text:Dominion of India",
+    "from: 1947 till: 1956 shift:(25,-15) text:Dominion of Pakistan",
+    "from: 1950 till: 2013 shift:(50,-5) text: Non-Aligned India",
+    "from: 1825 till: 1860 shift:(-5,-5) text:Atlantic slave trade",
+    "from: 1860 till: 1950 shift:(-55,-5) text:Scramble for Africa",
+    "Avrupa'nın ada devletleri ve Norveç birer ulus devlet haline gelmişti.",
+    "Toprakları 5000 km 2 gibi geniş bir alana yayılmıştı."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/D%C3%BCnya_siyasi_tarihi?oldid=36149799",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Dünya siyasi tarihi](https://tr.wikipedia.org/wiki/D%C3%BCnya_siyasi_tarihi?oldid=36149799) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Dünya siyasi tarihi",
+    "oldid": 36149799,
+    "revision_timestamp": "2025-10-08T15:05:56Z",
+    "permalink": "https://tr.wikipedia.org/wiki/D%C3%BCnya_siyasi_tarihi?oldid=36149799",
+    "redirected_from": "Dünya siyasi tarihi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Dünya siyasi tarihi",
+        "oldid": 36149799,
+        "permalink": "https://tr.wikipedia.org/wiki/D%C3%BCnya_siyasi_tarihi?oldid=36149799"
+      }
+    ]
+  }
+}

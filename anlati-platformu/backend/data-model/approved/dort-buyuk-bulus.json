@@ -1,0 +1,53 @@
+{
+  "id": "dort-buyuk-bulus",
+  "type": "E5_Event",
+  "title": "Dört Büyük Buluş",
+  "time_span": {
+    "begin": "1040",
+    "end": "1088"
+  },
+  "actors": [],
+  "place": "Çin",
+  "discipline": "bilim",
+  "core_sentence": "Dört Büyük Buluş (), Çin kültüründe tarihsel önemi nedeniyle ve antik Çin'in ileri bilim ve teknolojisinin sembolü olarak kutlanan antik Çin icatlarıdır.",
+  "detail_sentences": [
+    "Dört Büyük Buluş (), Çin kültüründe tarihsel önemi nedeniyle ve antik Çin'in ileri bilim ve teknolojisinin sembolü olarak kutlanan antik Çin icatlarıdır.",
+    "Dört Büyük Buluş kavramı barut, kâğıt, matbaa ve pusula icatlarından oluşur.",
+    "Bu dört keşfin dünya çapında medeniyetin gelişimi üzerinde derin bir etkisi olmuştur.",
+    "Bununla birlikte, bazı modern Çinli akademisyenler, diğer Çin icatlarının belki de daha sofistike olduğunu ve Çin medeniyeti üzerinde daha büyük bir etkiye sahip olduğunu düşünmektedir - bu görüşe göre, \"Dört Büyük Buluş\" kavramı sırf Doğu ile Batı arasındaki teknolojik etkileşimi vurgulamaya hizmet eder.",
+    "2. yüzyıl ile M.S. 1. yüzyıl arası Han Hanedanı Çini'nde \"güney buyurucusu\" (sīnán 司南) olarak bilinen, mıktanıs taşından yapılmış bir pusula kullanılırdı.",
+    "Navigasyondan çok, toprak falı ve diğer fal okuma eylemleri için kullanılırdı.",
+    "Navigasyon için manyetik bir cihazın kullanımına ilk yazılı atıf, 1040-1044 yıllarına dayanan bir Song Hanedanı kitabında yer alır; burada, bir kâse suyun içinde yüzen, kendisini güneye doğru yönelten ve demirden oluşan bir \"güneye dönük balık\" tasvir edilir.",
+    "Bu cihaz, \"gece karanlığında\" kullanılabilen bir yönlendirme aracı olarak önerilir.",
+    "Shen Kuo'nun 1088 yılında kâğıda aktardığı Rüya Akışı Denemelerinde asılı manyetik iğne barındıran ilk pusuladan bahsedilir.",
+    "Çin tarihinin çoğu boyunca kullanılan pusula çeşidi, bir kâse suyun içinde yüzen manyetik bir iğne idi.",
+    "Joseph Needham'a göre Song Hanedanı ve ondan sonraki Yuan Hanedanı'nda yaşayan bazı Çinliler, kuru bir pusula kullansa da, bu Çin çapında hiç ıslak pusula kadar yaygın kullanım görmedi.",
+    "Çin'de kullanılan kuru pusula türü kuru asma pusulasıydı; bir tahta tarafından baş aşağı asılı bir kaplumbağa şeklinde hazırlanmış ahşap bir çerçevenin içerisinde konulur, mıktanıs taşı ise balmumu ile kapatılır ve döndürüldüğünde kuyruktaki iğne her zaman kuzey yönüne işaret eder.",
+    "Avrupalıların 14. yüzyılda ürettiği kutu çerçeveli, içinde dönen kuru iğne içeren kart pusulası, 16. yüzyılda bunu Avrupalılardan alıp Çin'e getirmiş Japon korsanlar vasıtasıyla Çin'de kullanılmaya başlasa da, Çinlilerin ürettiği kuru asma pusulası 18. yüzyıla dek kullanılmaya devam etti."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/D%C3%B6rt_B%C3%BCy%C3%BCk_Bulu%C5%9F?oldid=37813707",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:07:27Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Dört Büyük Buluş](https://tr.wikipedia.org/wiki/D%C3%B6rt_B%C3%BCy%C3%BCk_Bulu%C5%9F?oldid=37813707) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Dört Büyük Buluş",
+    "oldid": 37813707,
+    "revision_timestamp": "2026-08-22T04:36:24Z",
+    "permalink": "https://tr.wikipedia.org/wiki/D%C3%B6rt_B%C3%BCy%C3%BCk_Bulu%C5%9F?oldid=37813707",
+    "redirected_from": "Dört Büyük Buluş",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Dört Büyük Buluş",
+        "oldid": 37813707,
+        "permalink": "https://tr.wikipedia.org/wiki/D%C3%B6rt_B%C3%BCy%C3%BCk_Bulu%C5%9F?oldid=37813707"
+      }
+    ],
+    "record_id": "dort-buyuk-bulus"
+  }
+}

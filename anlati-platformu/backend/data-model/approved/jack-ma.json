@@ -1,0 +1,67 @@
+{
+  "id": "jack-ma",
+  "type": "E5_Event",
+  "title": "Jack Ma",
+  "time_span": {
+    "begin": "1964",
+    "end": "2021"
+  },
+  "actors": [],
+  "place": "Çin",
+  "discipline": "mantik",
+  "core_sentence": "10 Eylül 1964), Çinli iş adamı ve hayırseverdir.",
+  "detail_sentences": [
+    "10 Eylül 1964), Çinli iş adamı ve hayırseverdir.",
+    "E-ticaret alanında faaliyet gösteren Alibaba Group'un kurucusu ve başkanıdır.",
+    "Forbes'in Eylül 2015 rakamlarına göre 62 milyar dolarlık servetiyle Çin'in ikinci, dünyanın ise 14. en zengin kişisidir.",
+    "Ma, 1964 yılında Çin'in güneydoğusundaki Hangzhou'da Yun Ma adıyla doğdu.",
+    "Kendisinden büyük bir erkek, bir de küçük kız kardeşi vardı.",
+    "12 yaşında İngilizce öğrenmeye ilgi duydu ve Hangzhou'daki otellere gelen turistlere rehber olarak şehri gezdirmeye başladı.",
+    "Sekiz yıl boyunca ücretsiz bir şekilde bu işi yapan Ma, Avustralyalı bir aileyle mektup arkadaşı oldu ve ailenin daveti üzerine bu ülkeyi ziyaret etti.",
+    "Bu faaliyetleri Ma'nın dış dünyaya daha duyarlı hale gelmesini sağladı.",
+    "Ma, gençliğinde birçok iş yeri başvurusundan ret cevabı aldı.",
+    "24 başvurudan 23'ünün işe alındığı kendi şehrindeki KFC şubesine alınmayan tek kişi oldu.",
+    "Üniversiteye giriş sınavını da iki kez kazanamadı.",
+    "1988'de Hangzhou Öğretmen Enstitüsünün İngiliz dili bölümünden mezun oldu ve yerel bir üniversitede öğretmen olarak çalışmaya başladı.",
+    "1995 yılında Çinli firmalara çevirmenlik yapmak için gittiği Seattle'a ziyaretine kadar bilgisayar ve internete karşı bir ilgisi olmayan Ma, internetin önemini kavrayarak ülkesine dönünce internet girişimlerine yöneldi.",
+    "Ma internetle tanıştıktan sonra aralarında China Pages adındaki internet sitesi de bulunan birkaç ticari deneme yaptıktan sonra Nisan 1999'da 17 arkadaşı ile birlikte Alibaba'yı kurdu.",
+    "Şirket kısa sürede büyük başarı elde etti ve SoftBank, Goldman Sachs gibi şirketlerden yatırım aldı.",
+    "2003 yılında eBay benzeri alışveriş sitesi Taobao'yu kurdu.",
+    "Taobao'nun gelişimini gören eBay, şirketi satın alma teklifinde bulundu ancak Ma bu teklifi reddetti.",
+    "90'ların sonlarına doğru Yahoo!'nun kurucusu Jerry Yang ile tanışan ve arkadaş olan Ma, internetin gelişimi hakkında Yang ile fikir alışverişinde bulundu.",
+    "Yahoo!, 2005 yılında Alibaba'nın yüzde 40 hissesini, 1 milyar dolara satın aldı.",
+    "Jack Ma şirketin kuruluşundan Mayıs 2013'e kadar hem başkan hem de CEO olarak görev yaptı.",
+    "Alibaba, 19 Eylül 2014'te New York Borsası'nda (NYSE) yaptığı 24.7 milyar dolarlık hacimli halka arz ile tüm zamanların en büyük halka arzını gerçekleştirdi.",
+    "Jack Ma üniversitedeyken tanıştığı Zhang Ying ile 80'lerin sonunda evlenmiştir.",
+    "Çiftin bir kız, bir de erkek olmak üzere iki çocukları vardır.",
+    "Ma, Alibaba'nın en büyük hissedarlarından biri olan Softbank'ın yönetim kurulu üyelerindendir.",
+    "Ocak 2021 tarihinde, Ma'nın Ant Group'un halka arzının başarısızlıkla sonuçlanmasından beridir kayıp olduğu ve kamuoyunun önüne hiçbir şekilde çıkmadığı bildirildi.",
+    "Kaybolma sebebinin, bilinen son konuşmasında yaptığı Çin Komünist Partisi eleştirisi olduğu iddia edilmektedir.",
+    "Alibaba Group sayfası Forbes profili Ma'nın 1999'da 17 arkadaşına yaptığı konuşma"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Jack_Ma?oldid=38675037",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:15:32Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Jack Ma](https://tr.wikipedia.org/wiki/Jack_Ma?oldid=38675037) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Jack Ma",
+    "oldid": 38675037,
+    "revision_timestamp": "2026-11-23T14:13:51Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Jack_Ma?oldid=38675037",
+    "redirected_from": "Jack Ma",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Jack Ma",
+        "oldid": 38675037,
+        "permalink": "https://tr.wikipedia.org/wiki/Jack_Ma?oldid=38675037"
+      }
+    ],
+    "record_id": "jack-ma"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "i-victor",
+  "type": "E5_Event",
+  "title": "I. Victor",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "Roma",
+  "discipline": "din",
+  "core_sentence": "Victor (d.??, Roma Kuzey Afrikası - ö.",
+  "detail_sentences": [
+    "Victor (d.??, Roma Kuzey Afrikası - ö.",
+    "198/199 Roma, Roma İmparatorluğu (günümüzde İtalya)) Afrika'da doğan ilk papadır.",
+    "Büyük olasılıkla doğum yeri Romalılar \"Afrika Eyaleti\"'nde (günümüzde Libya Trablusgarp'ta) bulunan Leptis Magna'dır.",
+    "Hakkında fazla ayrıntılı bilgi yoktur.",
+    "Papalığı döneminde \"Paskalya Bayramı\"nın kutlanmasını ve Hyginus'un koyduğu kurallara tamamen bağlı olmuştur.",
+    "Bu kurallara olan bağlılığı ile bazı din adamlarını görevlerinden düşürdüğü de bilinmektedir.",
+    "Onun döneminde Hristiyanlık ile ilgili önemli bir dönüm noktası da oluşmuştur: Latince dili, dinin anadili olmuştur.",
+    "Latince dini metinler yazmaya başlayan ilk din adamı da o'dur ve bunu da zorunlu kılmıştır .",
+    "Ancak, bu dil 4. yüzyıla kadar, bazı din adamlarınca hala kabul görülmediyse de sonradan tamamen kabul görmüştür.",
+    "198/199 veya 201 yılında öldüğü belirtilmektedir.",
+    "Çoğu kaynaklar ile ve Vatikan kayıtları çelişmektedir.",
+    "Bu nedenle, ölüm tarihi kesin değildir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/I._Victor?oldid=35542778",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:19:10Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - I. Victor](https://tr.wikipedia.org/wiki/I._Victor?oldid=35542778) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "I. Victor",
+    "oldid": 35542778,
+    "revision_timestamp": "2025-06-19T19:56:44Z",
+    "permalink": "https://tr.wikipedia.org/wiki/I._Victor?oldid=35542778",
+    "redirected_from": "I. Victor",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "I. Victor",
+        "oldid": 35542778,
+        "permalink": "https://tr.wikipedia.org/wiki/I._Victor?oldid=35542778"
+      }
+    ],
+    "record_id": "i-victor"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "record_id": "escinsel-edebiyati",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "turkiye-de-lgbti-tarihi",
+      "title": "Türkiye'de LGBTİ+ tarihi",
+      "score": 0.99,
+      "reason": "Ortak kavram: farklı"
+    },
+    {
+      "id": "fyodor-dostoyevski-bibliyografyasi",
+      "title": "Fyodor Dostoyevski bibliyografyası",
+      "score": 0.99,
+      "reason": "Ortak kavram: edebiyatı"
+    },
+    {
+      "id": "sovyetler-birligi-nde-edebiyat",
+      "title": "Sovyetler Birliği'nde edebiyat",
+      "score": 0.99,
+      "reason": "Ortak kavram: edebiyatı"
+    },
+    {
+      "id": "islam-ve-antisemitizm",
+      "title": "İslam ve antisemitizm",
+      "score": 0.99,
+      "reason": "Ortak kavram: değildir"
+    },
+    {
+      "id": "arap-kisi",
+      "title": "Arap Kışı",
+      "score": 0.99,
+      "reason": "Ortak kavram: terim"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "endustri-ekonomi",
+      "title": "Endüstri (ekonomi)",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "turkiye-milli-futbol-takimi",
+      "title": "Türkiye millî futbol takımı",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "record_id": "emrullah-efendi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "ismail-fenni-ertugrul",
+      "title": "İsmail Fenni Ertuğrul",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "nusret-hizir",
+      "title": "Nusret Hızır",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "riza-tevfik-bolukbasi",
+      "title": "Rıza Tevfik Bölükbaşı",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ziya-somar",
+      "title": "Ziya Somar",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

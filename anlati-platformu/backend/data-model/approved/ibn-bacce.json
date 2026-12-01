@@ -1,0 +1,66 @@
+{
+  "id": "ibn-bacce",
+  "type": "E5_Event",
+  "title": "İbn Bâcce",
+  "time_span": {
+    "begin": "1095",
+    "end": "1138"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "bilim",
+  "core_sentence": "İbn Bacce (1095, Zaragoza - 1138, Fas), Endülüslü Arap bir çok yönlü bilim insanıydı ve yazıları arasında astronomi, fizik ve müziğin yanı sıra felsefe, tıp, botanik ve şiirle ilgili eserler de bulunuyordu.",
+  "detail_sentences": [
+    "İbn Bacce (1095, Zaragoza - 1138, Fas), Endülüslü Arap bir çok yönlü bilim insanıydı ve yazıları arasında astronomi, fizik ve müziğin yanı sıra felsefe, tıp, botanik ve şiirle ilgili eserler de bulunuyordu.",
+    "Doğum tarihi tam olarak bilinmeyen İbn Bacce'nin Endülüs'teki Zaragoza (Saragosta) kentinde doğduğu bilinmektedir.",
+    "Asıl adı Ebû Bekr Muhammed bin es-Saigdir.",
+    "Hayatının ilk dönemlerine dair pek bir bilgi yoktur fakat sonraki dönemlerde yazdığı eserler sayesinde düşüncesi ve bilimsel araştırmaları bilinmektedir.",
+    "Akılcı (rasyonalist) bir filozof olan İbn Bacce, Meşşailik takımının önemli ismi Farâbî'den fazlasıyla etkilenmiştir.",
+    "Felsefe dışında astronomi, matematik ve musikî ile ilgilenmiştir.",
+    "Bunların dışında tıp'ta döneminin uzmanlarından olmuştur.",
+    "Metafizik ve felsefedeki çeşitli düşünceleri nedeniyle bazı gelenekçi dini otoriteler tarafından dinsizlikle suçlanmıştır.",
+    "Gazzali ve Eş'ariliğin düşüncelerini benimsememeyişinden Batı'ya göç eden İslam felsefesi Meşaiyye Endülüs Arapları arasında özellikle İbni Bacce taraflarından sürdürülmüştür.",
+    "Diğer filozoflarla karşılaştırıldığında kendi düşüncesini anlatan pek az eser kaleme almıştır.",
+    "Kaleme aldığı eserlerin çoğunluğu kendinden önceki Batılı ve Doğulu filozofların sistemlerine şerhdir.",
+    "Özellikle Aristo'nun felsefi sistemine dair şerh niteliğinde birçok eseri vardır.",
+    "İbn Bacce düşüncesinde varlıkları sayılar olarak nitelemiştir.",
+    "Sayılar da ikiye ayrılır: buut (boyut) sahibi olanlar ve buut sahibi olmayanlar.",
+    "İbn Bacce düşüncesinde hareketler de ikiye ayrılır: canlıların belirli olaylarla alakalı belirli hareketleri (insanın yürümesi gibi) ve mutlak hareketler (yıldızların dönüşü gibi).",
+    "İbn Bacce'ye göre mutlak hareketler ezelidir ve ikiye ayrılırlar; dairevi olanlar ve düz olanlar.",
+    "İbn Bacce'nin Tanrı düşüncesi tasavvufi bir görüştür.",
+    "Ayrıca ilahi bilgiye akıl ile ulaşabileceğini savunarak Gazzali düşüncesine karşı çıkmıştır.",
+    "İbn Bacce'ye göre ilim elde etmenin tek aracı akıldır.",
+    "Deney ile elde edilen bilginin, ilmin bir değeri yoktur.",
+    "Bunlardan da anlaşılabileceği gibi filozof akla büyük önem verir ve felsefesi fazlasıyla akılcı bir karaktere sahiptir.",
+    "İbn Bacce'nin akılcı düşüncesi kendisinden sonra gelen iki büyük Endülüs'lü filozofu, İbn Tufeyl ve İbn Rüşd'ü, büyük oranda etkilemiştir.",
+    "İbn Bacce siyasi felsefe ile de ilgilenmiş, siyasi felsefeye sisteminde yer vermiştir.",
+    "Siyasi düşüncesindeki ütopya bir seçkinler topluluğudur.",
+    "Ütopik toplumunda her fert sağlıklı bir yaşam sürmekte etrafındakilere güçlü sevgi bağlarıyla bağlanmıştır.",
+    "Bu noktadan yola çıkarak İbn Bacce düşündüğü bu toplumda hekimlere ve hakimlere ihtiyaç olmayacağını belirtmiştir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/%C4%B0bn_B%C3%A2cce?oldid=38548206",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:55:53Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - İbn Bâcce](https://tr.wikipedia.org/wiki/%C4%B0bn_B%C3%A2cce?oldid=38548206) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "İbn Bâcce",
+    "oldid": 38548206,
+    "revision_timestamp": "2026-11-10T10:05:06Z",
+    "permalink": "https://tr.wikipedia.org/wiki/%C4%B0bn_B%C3%A2cce?oldid=38548206",
+    "redirected_from": "İbn Bâcce",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "İbn Bâcce",
+        "oldid": 38548206,
+        "permalink": "https://tr.wikipedia.org/wiki/%C4%B0bn_B%C3%A2cce?oldid=38548206"
+      }
+    ],
+    "record_id": "ibn-bacce"
+  }
+}

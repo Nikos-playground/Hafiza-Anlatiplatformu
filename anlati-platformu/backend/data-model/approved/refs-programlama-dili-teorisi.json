@@ -1,0 +1,50 @@
+{
+  "record_id": "programlama-dili-teorisi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "matematiksel-mantik",
+      "title": "Matematiksel mantık",
+      "score": 0.99,
+      "reason": "Ortak kavram: bilimi"
+    },
+    {
+      "id": "analiz-matematik",
+      "title": "Analiz (matematik)",
+      "score": 0.99,
+      "reason": "Ortak kavram: ancak"
+    },
+    {
+      "id": "tubitak-bilim-odulu",
+      "title": "TÜBİTAK Bilim Ödülü",
+      "score": 0.99,
+      "reason": "Ortak kavram: edilir"
+    },
+    {
+      "id": "olasilik-teorisi",
+      "title": "Olasılık teorisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: ilgilenen"
+    },
+    {
+      "id": "bilgisayar-bilimi",
+      "title": "Bilgisayar bilimi",
+      "score": 0.99,
+      "reason": "Ortak kavram: bilimi"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "teknoloji-felsefesi",
+      "title": "Teknoloji felsefesi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "chicago-ekonomi-okulu",
+      "title": "Chicago ekonomi okulu",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

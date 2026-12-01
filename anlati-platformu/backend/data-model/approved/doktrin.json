@@ -1,0 +1,57 @@
+{
+  "id": "doktrin",
+  "type": "E5_Event",
+  "title": "Doktrin",
+  "time_span": {
+    "begin": "2008",
+    "end": "2008"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "felsefe",
+  "core_sentence": "Doktrin veya öğreti (, Sanskrit: dukrn), belirli bir konu ya da inanç sistemine ilişkin kabul, ilke ve kurallar bütünü.",
+  "detail_sentences": [
+    "Doktrin veya öğreti (, Sanskrit: dukrn), belirli bir konu ya da inanç sistemine ilişkin kabul, ilke ve kurallar bütünü.",
+    "Dini bağlamda sıkça kullanılan öğreti kavramına önceki bilgilerden yararlanarak geliştirilmiş olan ortak hukuk ilkelerinde de rastlanmaktadır.",
+    "Meşru müdafaa, adil kullanım ve ilk elden satış öğretisi bu ilkelere örnek gösterilebilir.",
+    "Kimi kurumlarca \"öğretilen şey\" olarak tanımlanan doktrin, iş süreçlerine ilişkin bilgi paylaşımına vurgu yapmaktadır.",
+    "Tanımı gereği politik doktrin, toplumda yönetme veya idare etme yetkisinin kazanılması ve uygulanması ile ilgili olarak savunulan, öğretilen veya yürürlüğe konulan politika, konum veya ilke anlamına gelmektedir.",
+    "Ancak doktrin, ideolojinin etkin yönünden yoksundur ve bu nedenle temelde teorik bir söylemdir, \"belirli bir konunun ne olması gerektiğine dair tutarlı bir iddiayı ifade eder\" (Bernard Crick).",
+    "Politik doktrin, kendi başına bir siyasi kimliğin oluşmasından önce gelebilecek rasyonel olarak hazırlanmış bir değerler setine dayanır.",
+    "Meta-teorik düzeyde felsefi yönelimlerle ilgilenmektedir.",
+    "Askerî doktrin, savaşta karmaşık bir operasyon için oluşturulan bir prosedür gibi varsayılabilir.",
+    "Tipik örnek, bir tür saldırıya varsayılan bir yaklaşım olarak standart bir manevra, asker ve silah setinin kullanıldığı taktik doktrinidir.",
+    "Neredeyse her askeri örgütün bazen yazılı, bazen yazılı olmayan kendi öğretisi vardır.",
+    "Bazı askeri doktrinler eğitim programları aracılığıyla aktarılmaktadır.",
+    "Son zamanlarda, hem sivil hem de askerî operasyonları içeren, daha kapsamlı (sadece askerî olmayan) modern barışı koruma operasyonlarında doktrinler ortaya çıkabiliyor.",
+    "Örneğin; 2008 Birleşmiş Milletler barışı koruma operasyonlarında ortaya çıkan, hem sivil hem de askerî operasyonları birlikte barındıran Capstone Doktrini.",
+    "Askerî doktrin, zor ve hızlı kurallar yerine eylem için bir rehberdir.",
+    "Doktrin, ordu genelinde ortak bir referans çerçevesi sağlar.",
+    "Askerî görevleri yerine getirmenin ortak yollarını oluşturarak operasyonları standartlaştırmaya yardımcı olur."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Doktrin?oldid=32775139",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:36:03Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Doktrin](https://tr.wikipedia.org/wiki/Doktrin?oldid=32775139) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Doktrin",
+    "oldid": 32775139,
+    "revision_timestamp": "2024-05-14T11:57:30Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Doktrin?oldid=32775139",
+    "redirected_from": "Doktrin",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Doktrin",
+        "oldid": 32775139,
+        "permalink": "https://tr.wikipedia.org/wiki/Doktrin?oldid=32775139"
+      }
+    ],
+    "record_id": "doktrin"
+  }
+}

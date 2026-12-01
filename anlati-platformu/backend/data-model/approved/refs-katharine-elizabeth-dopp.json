@@ -1,0 +1,50 @@
+{
+  "record_id": "katharine-elizabeth-dopp",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "kathy-reichs",
+      "title": "Kathy Reichs",
+      "score": 0.99,
+      "reason": "Ortak kavram: antropoloji"
+    },
+    {
+      "id": "chicago-ekonomi-okulu",
+      "title": "Chicago ekonomi okulu",
+      "score": 0.99,
+      "reason": "Ortak kavram: ilgili"
+    },
+    {
+      "id": "ren-descartes",
+      "title": "René Descartes",
+      "score": 0.97,
+      "reason": "Ortak kavram: mart"
+    },
+    {
+      "id": "margaret-mead",
+      "title": "Margaret Mead",
+      "score": 0.96,
+      "reason": "Ortak kavram: ilgili"
+    },
+    {
+      "id": "irawati-karve",
+      "title": "Irawati Karve",
+      "score": 0.96,
+      "reason": "Ortak kavram: eğitim"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "farabi",
+      "title": "Fârâbî",
+      "score": 0.94,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "neil-armstrong",
+      "title": "Neil Armstrong",
+      "score": 0.88,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

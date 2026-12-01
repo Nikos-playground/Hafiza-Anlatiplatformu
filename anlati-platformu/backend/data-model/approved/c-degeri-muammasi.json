@@ -1,0 +1,63 @@
+{
+  "id": "c-degeri-muammasi",
+  "type": "E5_Event",
+  "title": "C değeri muamması",
+  "time_span": {
+    "begin": "1948",
+    "end": "2000"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "mantik",
+  "core_sentence": "C değeri muamması veya C değeri paradoksu, ökaryotik türlerin çekirdek genomu büyüklüğündeki büyük çeşitliliğe değinmek için kullanılan bir terimdir.",
+  "detail_sentences": [
+    "C değeri muamması veya C değeri paradoksu, ökaryotik türlerin çekirdek genomu büyüklüğündeki büyük çeşitliliğe değinmek için kullanılan bir terimdir.",
+    "C değeri muammasının temelinde yatan gözlem, genom büyüklüğünün organizma kompleksliği ile ilintili olmadığıdır; örneğin, bazı tek hücreli protistaların genomları insanınkinden çok daha büyüktür.",
+    "1948'de Roger ve Colette Vendrely, \"bir hayvan türündeki tüm hücrelerin çekirdek DNA'sındaki kayda değer aynılık\" olduğunu rapor ettiler.",
+    "Bu gözlemlerine dayanarak genlerin protein değil DNA'dan oluşması gerektiğini savundular.",
+    "C-değeri terimi bu gözlemlenen aynılığa değinmek için, H.",
+    "Swift tarafından, hücre çekirdeğindeki haploid DNA içeriği için kullanılmıştır.",
+    "Ancak, kısa süre sonra, türler arasında C değerinin (genom büyüklüğünün) çok farklılık gösterdiği bulundu.",
+    "Üstelik bu C değerinin (organizmanın kompleksliği ile orantılı olduğu varsayılan) gen sayısı ile ilişkisiz olduğu bulundu.",
+    "Örneğin bazı semenderlerdeki somatik hücrelerindeki DNA miktarı, insan hücrelerindekinden 40 kere daha çok olabilmektedir.",
+    "DNA eğer genlerin malzemesi ise ama DNA mitarı gen sayısı ile orantılı değilse bu bir paradoks oluşturuyordu.",
+    "1970 başlarında kodlamayan DNA'nın keşfi, C-değeri paradoksunun kısmen çözülmesini sağladı.",
+    "Çoğu ökaryotta (ama prokaryotlarda değil) DNA'nın büyük bir kısmı protein kodlamaz, dolayısıyla hücredeki toplam DNA miktarı ile DNA'dan üretilen proteinlerin çeşitliliği arasında bir bağlantı yoktur.",
+    "Örneğin insan genomunun %1,5'i protein kodlayıcı genlerden oluşur, geri kalan %98,5 ise çeşitli tipte kodlamayan DNA dizilerinden oluşur.",
+    "Bu kodlamayan DNA dizilerinin başında ötelenebilir elemanlar (ing.",
+    "Aynı kompleksiteye sahip türlerden bazılarının genomlarının diğerlerinden daha fazla miktarda kodlamayan diziler içerdiği halen bilinmemektedir.",
+    "Genomun sadece ufak bir bölümünün protein kodlayıcı genlerden oluştuğu bilinmekle beraber, paradoks daha çözülmemiştir.",
+    "Ryan Gregory tarafından yaklaşık 2000 yılı civarında türetilmiştir.",
+    "Genel şekliyle, C değeri muamması farklı ökaryotların genomlarında kodlamayan DNA miktarındaki çeşitlilik için kullanılır.",
+    "C değeri muamması, daha eski olan C değeri paradoksundan farklı olarak, birbirinden bağımsız ama eşit derecede önemli olan şu sorulardan oluşur: Farklı ökaryotik genomlarda hangi kodlamayıcı DNA tipleri bulunur?",
+    "Bu kodlamayan DNA'nın kaynağı nedir, zaman içinde genomda nasıl yayılır veya genomdan nasıl kaybolur?",
+    "Kromozomlar, hücre çekirdeği, hücreler ve organizmalar için bu kodlamayan DNA'nın etki veya işlevleri nelerdir?",
+    "Neden bazı organizmaların genomları başlıca protein kodlayan DNA dizilerinden oluşur, bazı organizmalar ise muazzam oranda kodlamayan DNA içerirler?",
+    "Hayvan genom büyüklükleri veritabanı Bitki DNA C-değeri Veritabanı Mantar DNA C-değeri Veritabanı"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/C_de%C4%9Feri_muammas%C4%B1?oldid=36336159",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T21:10:11Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - C değeri muamması](https://tr.wikipedia.org/wiki/C_de%C4%9Feri_muammas%C4%B1?oldid=36336159) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "C değeri muamması",
+    "oldid": 36336159,
+    "revision_timestamp": "2025-11-02T21:26:22Z",
+    "permalink": "https://tr.wikipedia.org/wiki/C_de%C4%9Feri_muammas%C4%B1?oldid=36336159",
+    "redirected_from": "C değeri muamması",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "C değeri muamması",
+        "oldid": 36336159,
+        "permalink": "https://tr.wikipedia.org/wiki/C_de%C4%9Feri_muammas%C4%B1?oldid=36336159"
+      }
+    ],
+    "record_id": "c-degeri-muammasi"
+  }
+}

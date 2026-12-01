@@ -1,0 +1,70 @@
+{
+  "id": "atesten-set-paradoksu",
+  "type": "E5_Event",
+  "title": "Ateşten set paradoksu",
+  "time_span": {
+    "begin": "2012",
+    "end": "2012"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "mantik",
+  "core_sentence": "Ateşten set paradoksu, kara deliklerin kuantum yapısını anlama yolunda gün yüzüne çıkmıştır.",
+  "detail_sentences": [
+    "Ateşten set paradoksu, kara deliklerin kuantum yapısını anlama yolunda gün yüzüne çıkmıştır.",
+    "Ahmed Almheiri, Donald Marolf, Joseph Polchinski ve James Sully'nin (kısaca AMPS) 13 Temmuz 2012 tarihinde'de yayınladıkları bir makale ile paradoks fizik camiasına sunulmuştur.",
+    "Paradoksun özü Einstein'ın genel görelilik kuramının temelini oluşturan eşdeğerlilik ilkesi ile kara deliklerin kuantum kuramıyla uyumlu şekilde buharlaşmaları hakkında kabul edilen savların (kara deliklerde tamamlayıcılık ilkesi) çeliştiğini göstermesidir.",
+    "Paradoksun temel aldığı bir sonuç Don N.",
+    "Page tarafından bulunan, bütün kuantum haller üzerinden ortalama alındığında bir sistemin küçük parçasının bütünün geri kalanıyla hemen hemen azami dolanıklık içinde bulunması.",
+    "Sonraki çalışmasında Page bunu buharlaşan kara delik sistemine uyguladığında elde edilen sonuç ilginçti: ortalama bir hesapta kara delik buharının ilk başta düzenli olarak artan von Neumann entropisi belirli bir andan sonra azalmaya başlıyor ve nihayetinde de sıfır oluyordu.",
+    "Kuantum mekaniğiyle uyum bunu gerektiriyor.",
+    "Öte yandan Stephen Hawking'in hesaplarına göre kara delik buharının entropisi düzenli olarak artmak zorunda.",
+    "Olay ufku etrafında uzayzaman'ın boş olması bunu gerektiriyor.",
+    "Yaşı Page zamanından büyük bir kara deliğe yaşlı diyelim.",
+    "AMPS yaşlı bir kara delik hayal ediyor ve sistemi üç parçaya ayırıyor: A) Page zamanına kadar yayılan kara delik buharı, B) Yeni yayılmaktan olan bir parçacık, C) Bu parçacığın kara deliğin içine düşen eşi.",
+    "Uzay-zamanın olay ufku etrafında düzlüğü bize B ve C'nin azami dolanıklık halinde olduğunu, kuantum mekaniğiyle uyum ise A ve B'nin azami dolanıklık içinde olduğunu söylüyor.",
+    "Dolayısıyla eğer kuantum mekaniğinin ihlal edilmesi arzu edilmiyorsa B ve C arasındaki kuantum dolanıklık bozulmak zorunda.",
+    "Bu ise olay ufku etrafının ateşten bir sedde dönüşmesine sebep oluyor.",
+    "Bu kısımda paradoksun çözümüne yönelik muhtemel çözüm yollarını listeliyoruz.",
+    "Bu yaklaşım paradoksu işlevsel bir bakış açısıyla çözmeye yöneliktir.",
+    "Kuantum mekaniğinin ihlal edilmesi için bir gözlemcinin A-B ve B-C arasındaki azami dolanıklığı gözlemlemesi gerekir.",
+    "A-B dolanıklığını gözlemlemek için B'nin A içinde dolanık halde bulunduğu kısmın damıtılması gerekmektedir.",
+    "Bu sanıda öne sürülense bunun için gereken sürenin \\exp(M^2) mertebesinde olduğudur.",
+    "Fakat kara delik M^3 mertebesinde bir sürede zaten buharlaşacağı için paradoks çözülmüş oluyor.",
+    "Çünkü A-B arasındaki dolanıklığı gözlemlemek için A'nın içindeki kısım damıtılana kadar kara delik ortadan kalkıyor.",
+    "Aralarında kuantum dolanıklık bulunan her şeyin birbirlerine solucan delikleriyle bağlı olduğu iddia ediliyor.",
+    "ER (Einstein-Rosen) solucan deliklerine; EPR (Einstein-Podolsky-Rosen) ise kuantum dolanıklığa işaret ediyor.",
+    "Bu fikir çerçevesinde kara delikten yayılan her Hawking parçacığı kara deliğe kuantum yapıda olduğu söylenen (ve detayları tamamen muğlak bırakılan) solucan delikleriyle bağlı olduğu ifade ediliyor.",
+    "Bu kuantum solucan deliklerinin olası bir bağlanış biçimi ile paradoksun çözülebileceği düşünülüyor.",
+    "Burada düşünülen kara deliklerde tamamlayıcılık ilkesinin daha serbest bir halidir.",
+    "Bu bakış açısına göre her gözlemcinin fizik teorileri aynı olmak zorunda değildir; sadece birbirlerinin sonuçlarını karşılaştırabilecekleri mekan ve zamanlarda uyum içinde olmaları tutartlı bir fizik tanımlamak için yeter denmektedir.",
+    "Bu durumda kara delikten içeri düşen kimse B-C arasındaki dolanıklığı, dışarıda duran kimse de A-B arasındaki dolanıklığı gözlemleyecektir.",
+    "Bunların ikisi de aynı anda olabilir, çünkü her gözlemcinin kuantum teorisi farklı olabilmektedir bu bakış açısında.",
+    "Bu görüş çoğu zaman fazla keyfî olarak görülmektedir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Ate%C5%9Ften_set_paradoksu?oldid=37430233",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T21:10:16Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Ateşten set paradoksu](https://tr.wikipedia.org/wiki/Ate%C5%9Ften_set_paradoksu?oldid=37430233) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Ateşten set paradoksu",
+    "oldid": 37430233,
+    "revision_timestamp": "2026-07-04T12:45:30Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Ate%C5%9Ften_set_paradoksu?oldid=37430233",
+    "redirected_from": "Ateşten set paradoksu",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Ateşten set paradoksu",
+        "oldid": 37430233,
+        "permalink": "https://tr.wikipedia.org/wiki/Ate%C5%9Ften_set_paradoksu?oldid=37430233"
+      }
+    ],
+    "record_id": "atesten-set-paradoksu"
+  }
+}

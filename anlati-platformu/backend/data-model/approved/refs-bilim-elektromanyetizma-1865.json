@@ -1,0 +1,19 @@
+{
+  "record_id": "bilim-elektromanyetizma-1865",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "bilim-evrim-1859",
+      "title": "Evrim Kuramı: Darwin ve doğal seçilim",
+      "score": 0.7
+    },
+    {
+      "id": "bilim-elektrik-1882",
+      "type": "E5_Event",
+      "title": "Elektrik: Edison ve Tesla",
+      "score": 0.6,
+      "reason": "Elektromanyetizma ve elektrik"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

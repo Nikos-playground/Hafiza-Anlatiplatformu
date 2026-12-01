@@ -1,0 +1,54 @@
+{
+  "id": "dogu-felsefesi",
+  "type": "E5_Event",
+  "title": "Doğu felsefesi",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "İran",
+  "discipline": "felsefe",
+  "core_sentence": "Doğu felsefesi denildiğinde genel olarak Hindistan ve Çin'de başlayan felsefe geleneği kastedilmektedir.",
+  "detail_sentences": [
+    "Doğu felsefesi denildiğinde genel olarak Hindistan ve Çin'de başlayan felsefe geleneği kastedilmektedir.",
+    "Ancak buna Afrika felsefesi, Japon felsefesi, İslam felsefesi, İran felsefesi gibi gelenekleri de eklemek gerekir.",
+    "Oryantalist düşünceyle (bkz. Oryantalizm) Batı felsefesi, kendi tarihini Antik Yunan felsefesi dönemiyle birlikte başlatmakta, rasyonel ve sistematik düşünce geleneğini kendisine ait kılarak kendisini bu eksende tanımlamaktadır.",
+    "Bu anlamda doğu felsefesi, batı felsefe tarihinin dışında kalan felsefe geleneklerini adlandırmaktadır.",
+    "Doğu düşüncesi bu anlamda felsefe-dışı olarak görülmektedir.",
+    "Doğu felsefesi mitolojik ve mistik ya da gizemci ve simgesel yanları olan bir felsefe geleneği olarak değerlendirilir.",
+    "Bu etki ve köken söz konusu olmakla birlikte, doğu felsefesinin felsefe-dışı sayılması ancak felsefenin belirli bir şekilde anlaşılması ve kategorize edilmesiyle olanaklı olmaktadır.",
+    "Bu anlayış ve kategorizasyon ise Batı düşüncesinin kendini tanımlamasıyla bağlantılıdır.",
+    "Oysa Doğu ve Batı felsefeleri olarak adlandırılan felsefe gelenekleri, farklılıklarıyla birlikte, karşılıklı etkileşim ve süreklilik halinde gelişim göstermiş felsefelerdir.",
+    "Vedacılık Brahmanizm Karma felsefesi Dharma Yoga Samkya Budizm Jainizm Nyāya Mokşa Nirvana Dukkha Samsara Atman Çin felsefesi.",
+    "Yin Yang Konfüçyus felsefesi Daoizm Çin Budizmi Zen Zen Budizmi Feng Shui Mensiyüs Zhuangzi Yang Zhu Japon felsefesi.",
+    "Şintoizm Japonya'da Budizm Legalizm İslam felsefesi.",
+    "Kelam İhvanü's-Safa Sufizm Eşarilik Dürzilik Mu'tezile Maturidilik İşrakilik Selefiyye Tabiiyyun Dehriyyun Meşşaîlik İran felsefesi.",
+    "Hurufilik Maniheizm Bahailik Zerdüştilik Afrika felsefesi."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Do%C4%9Fu_felsefesi?oldid=27364549",
+  "license": "CC-BY-SA-3.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:13:39Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Doğu felsefesi](https://tr.wikipedia.org/wiki/Do%C4%9Fu_felsefesi?oldid=27364549) sayfasından alınmış olup, CC-BY-SA-3.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Doğu felsefesi",
+    "oldid": 27364549,
+    "revision_timestamp": "2022-03-19T21:52:16Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Do%C4%9Fu_felsefesi?oldid=27364549",
+    "redirected_from": "Doğu felsefesi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Doğu felsefesi",
+        "oldid": 27364549,
+        "permalink": "https://tr.wikipedia.org/wiki/Do%C4%9Fu_felsefesi?oldid=27364549"
+      }
+    ],
+    "record_id": "dogu-felsefesi"
+  }
+}

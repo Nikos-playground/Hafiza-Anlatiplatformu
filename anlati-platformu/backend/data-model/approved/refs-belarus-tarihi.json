@@ -1,0 +1,31 @@
+{
+  "record_id": "belarus-tarihi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "alaiye-beyligi",
+      "title": "Alâiye Beyliği",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "aztekler",
+      "title": "Aztekler",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "buyuk-patlama",
+      "title": "Büyük Patlama",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "resuliler",
+      "title": "Resûlîler",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

@@ -1,0 +1,54 @@
+{
+  "id": "kizilkule",
+  "type": "E5_Event",
+  "title": "Kızılkule",
+  "time_span": {
+    "begin": "1950",
+    "end": "2005"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "antropoloji",
+  "core_sentence": "Kızıl Kule, Antalya'nın ilçesi Alanya'da Alanya Liman'nda bulunan Alanya Kalesi ile kentin simgelerinden biri olan kule.",
+  "detail_sentences": [
+    "Kızıl Kule, Antalya'nın ilçesi Alanya'da Alanya Liman'nda bulunan Alanya Kalesi ile kentin simgelerinden biri olan kule.",
+    "Kentin sembolü olan sekizgen planlı yapı 13. yüzyıl Selçuklu eseridir.",
+    "Alaeddin Keykubad tarafından Sinop Kalesi'ni yapan Halepli yapı ustası Ebu Ali Reha el Kettani'ye yaptırılmıştır.",
+    "İnşaat sırasında belli bir yükseklikten sonra taş blokları kaldırmak güç olduğu için üst kısmı pişmiş kırmızı tuğlalarla yapılmış ve bu nedenle Kızılkule adını almıştır.",
+    "Kule duvarlarında antik çağdan kalma mermer bloklar görülmektedir.",
+    "Sekizgen planlı ve her bir duvarı 12.5 metre genişliğinde olan kulenin yüksekliği 33 metre, çapı 29 metredir.",
+    "Kulenin üstüne yüksek aralıklı ve 85 basamaklı taş merdivenle çıkılır.",
+    "Kulenin tepeden aldığı güneş ışığı birinci kata kadar ulaşır.",
+    "Kulenin ortasında bir sarnıç bulunur.",
+    "Kulenin sağlamlığını artırmak için harcında yumurta akı kullanılmıştır.",
+    "Kırmızı rengini veren ise dış yüzeyine sürülmüş olan yumurta sarısıdır.",
+    "Kule denizden gelecek saldırılara karşı limanı ve tersaneyi korumak amacıyla yapılmış ve yüzyıllar boyunca askeri amaçla kullanılmıştır.",
+    "1950'li yıllarda onarılan kule 1979 yılında ziyarete açılarak birinci katı Alanya Etnografya Müzesi'ne dönüştürülmüştür.",
+    "Kızıl kule 1992'den 2005'e kadar bir dönem tedavülde olan 250.000 TL'lik banknotların arka yüzünde kullanılmıştır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/K%C4%B1z%C4%B1lkule?oldid=37222977",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:25:10Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Kızılkule](https://tr.wikipedia.org/wiki/K%C4%B1z%C4%B1lkule?oldid=37222977) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Kızılkule",
+    "oldid": 37222977,
+    "revision_timestamp": "2026-05-27T07:42:23Z",
+    "permalink": "https://tr.wikipedia.org/wiki/K%C4%B1z%C4%B1lkule?oldid=37222977",
+    "redirected_from": "Kızılkule",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Kızılkule",
+        "oldid": 37222977,
+        "permalink": "https://tr.wikipedia.org/wiki/K%C4%B1z%C4%B1lkule?oldid=37222977"
+      }
+    ],
+    "record_id": "kizilkule"
+  }
+}

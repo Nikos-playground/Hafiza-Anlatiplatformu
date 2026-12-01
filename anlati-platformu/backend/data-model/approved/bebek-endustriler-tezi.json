@@ -1,0 +1,52 @@
+{
+  "id": "bebek-endustriler-tezi",
+  "type": "E5_Event",
+  "title": "Bebek Endüstriler Tezi",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "mantik",
+  "core_sentence": "Bebek Endüstri Tezi, ilk olarak Alexander Hamilton tarafından ortaya atılmıştır.",
+  "detail_sentences": [
+    "Bebek Endüstri Tezi, ilk olarak Alexander Hamilton tarafından ortaya atılmıştır.",
+    "Rakiplerine karşı dezavantajlı konumda bulunan bir endüstrinin, gelişip karşılaştırmalı üstünlüğe sahip olmasını sağlayacak düzeye ulaşıncaya kadar dış rekabete karşı korunmasını öngören merkantalist bakış açısını savunan uluslararası politik ekonomi yaklaşımıdır.",
+    "Gelişmekte olan ülkelerde yeni kurulmuş bir endüstrinin uluslararası arenada, kapitalist piyasa koşullarından korunması gerektiğini vurgulamaktadır.",
+    "Bebek endüstrilerinin dış rekabete karşı vergi indirimi, teşvik, gümrük tarifesi gibi yöntemlerle korunmasıdır.",
+    "Amerikalı Alexsander Hamilton, ülkede güçlü bir sanayi ve üretim için, aktif bir devlet yardımına ve ülkenin yeni gelişmekte olan bebek endüstrileri için bir korumaya ihtiyaç olduğunu savunmaktadır.",
+    "19. yüzyılın meşhur Alman politik ekonomisti Friedrich List daha katı bir ekonomik milliyetçilik taraftarıydı.",
+    "Üretimi canlandırmak için devletin desteği olmalı görüşündeydi.",
+    "Bugün kalkınmış ülkelerde dahi, devletler yeni kurulan endüstrilerini (bebek endüstri) korumak için devletçi ekonomi politikaları uygulamaktadır.",
+    "Bebek endüstrisinin korunması politik tavsiye olarak tartışmalıdır.",
+    "Korumacılık için diğer ekonomik gerekçelerdeki gibi, çıkarlar tarafından kötüye kullanılabilir.",
+    "Devletlerin hangi bebek endüstrileri koruyacağına karar vermesi de bir hayli zordur.",
+    "Devletlerin korumacılık politikalarına rağmen gelişemeyen endüstriler çoğunluktadır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Bebek_End%C3%BCstriler_Tezi?oldid=38589792",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:25:45Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Bebek Endüstriler Tezi](https://tr.wikipedia.org/wiki/Bebek_End%C3%BCstriler_Tezi?oldid=38589792) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Bebek Endüstriler Tezi",
+    "oldid": 38589792,
+    "revision_timestamp": "2026-11-13T18:30:39Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Bebek_End%C3%BCstriler_Tezi?oldid=38589792",
+    "redirected_from": "Bebek Endüstriler Tezi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Bebek Endüstriler Tezi",
+        "oldid": 38589792,
+        "permalink": "https://tr.wikipedia.org/wiki/Bebek_End%C3%BCstriler_Tezi?oldid=38589792"
+      }
+    ],
+    "record_id": "bebek-endustriler-tezi"
+  }
+}

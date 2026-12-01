@@ -1,0 +1,52 @@
+{
+  "id": "yansima-dilbilgisi",
+  "type": "E5_Event",
+  "title": "Yansıma (dilbilgisi)",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "edebiyat",
+  "core_sentence": "Yansıma veya yansıma ses, doğadaki seslerin bir nesne, olay veya durum ile bağdaştırılmasına denir.",
+  "detail_sentences": [
+    "Yansıma veya yansıma ses, doğadaki seslerin bir nesne, olay veya durum ile bağdaştırılmasına denir.",
+    "Sesleri betimlemeye yarayarak bir söz sanatı olarak düzyazı, karikatür ve şiirlerde kullanılabilir.",
+    "Küçük çocukların ifadelerinde ve karikatürlerde sıkça rastlanılır.",
+    "Yansıma sözcükleri tek başına anlam taşımaz.",
+    "Kalıplaşmış yansıma sözcükler olduğu gibi (ai, bum, çat, güm, hav, miyav, pat, vs.) yazar tarafından söz konusu durumu belirtmek için yeni sözcükler de oluşturulabilir.",
+    "Gösterge olarak betimlenen ile betimleyen arasındaki ses benzerliği ilişkisinden ötürü ikon grubuna girer.",
+    "Hapşırmak Öksürmek Zırlamak Ağlamak Tükürmek Üflemek Patlamak Fırlamak...",
+    "Yansıma sözcüklerin cümle içinde kullanımı.",
+    "Çocuklar oyun oynarken top pat diye patladı.",
+    "Öğretmen, \"Aranızda fısıldayarak konuşmayın.\" dedi.",
+    "Sinek bütün gece boyunca vızıldayıp durdu.",
+    "Ben hapşurunca arkadaşım bana bir mendil verdi."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Yans%C4%B1ma_%28dilbilgisi%29?oldid=38049434",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:23:48Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Yansıma (dilbilgisi)](https://tr.wikipedia.org/wiki/Yans%C4%B1ma_%28dilbilgisi%29?oldid=38049434) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Yansıma (dilbilgisi)",
+    "oldid": 38049434,
+    "revision_timestamp": "2026-09-23T20:03:13Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Yans%C4%B1ma_%28dilbilgisi%29?oldid=38049434",
+    "redirected_from": "Yansıma (dilbilgisi)",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Yansıma (dilbilgisi)",
+        "oldid": 38049434,
+        "permalink": "https://tr.wikipedia.org/wiki/Yans%C4%B1ma_%28dilbilgisi%29?oldid=38049434"
+      }
+    ],
+    "record_id": "yansima-dilbilgisi"
+  }
+}

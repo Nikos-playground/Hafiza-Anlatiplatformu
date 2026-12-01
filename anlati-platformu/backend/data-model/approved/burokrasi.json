@@ -1,0 +1,72 @@
+{
+  "id": "burokrasi",
+  "type": "E5_Event",
+  "title": "Bürokrasi",
+  "time_span": {
+    "begin": "1745",
+    "end": "1745"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "sosyoloji",
+  "core_sentence": "Bürokrasi, bir toplumda tabandan yukarıya çıktıkça daralan bir yapı içinde örgütlenmiş olan; kişisel olmayan genel kurallar ve işleyiş ilkelerine göre çalışan sistem ve kurallar grubudur.",
+  "detail_sentences": [
+    "Bürokrasi, bir toplumda tabandan yukarıya çıktıkça daralan bir yapı içinde örgütlenmiş olan; kişisel olmayan genel kurallar ve işleyiş ilkelerine göre çalışan sistem ve kurallar grubudur.",
+    "Amacı resmî olarak idari işlevlerle olsa da uygulamada yorumlamalar nedeniyle bazen resmî olmayan etkilere açık olabilmektedir.",
+    "Kavram olarak özellikle politika ve sosyoloji alanlarında tartışmalara yol açmıştır.",
+    "Bunlardan en önemlilerinden biri Max Weber'in öne sürdüğü hiyerarşi ve ideoloji içerikli çalışmadır.",
+    "Günümüzde yaygın olan bürokratik sistemlere örnek olarak devlet, silahlı kuvvetler, hastaneler, bakanlıklar, okullar ve büyük şirketler verilebilir.",
+    "Kelimenin ilk olarak 1745 yılında Fransız fizyokrat ve dönemin ticaret bakanı Vincent de Gournay tarafından kullanıldığı konusunda görüş birliği vardır.",
+    "Bürokrasi yönetsel bir mekanizma olmakla birlikte hiyerarşik emir komuta zincirinin yer aldığı yapılardır.",
+    "Bu zincirin her halkasında kullanılan otorite, görevin yasal sorumluluk alanıyla ve amirlerin takdir yetkileriyle sınırlıdır.",
+    "Weber, patrimonyal bürokrasi ile modern (rasyonel) bürokrasiyi ayırt etmiş ve birinden diğerine geçiş süreci üzerinde çalışmıştır.",
+    "Patrimonyal bürokrasi, geleneksel toplumların belirgin bir özelliğidir ve idari işlerde hünkarın çevresinde toplanmış, çok sayıda ayrıcalığı olan ve bunun yanı sıra ‘adı ve sanı’ ile önem taşıyan kişilerden oluşur.",
+    "Modern bürokraside ise görevler birer fonksiyondur; kişiler bunları doldururlar; dolayısıyla hukuki statüleri temelinde, birer soyutlukturlar.",
+    "Gayri-şahsi bir yapının içinde, genel ve sistemli bir kurallar bütününe tabidirler.",
+    "Weber'e göre modern bürokrasinin karakterini belirleyen özellikler şunlardır: İdare'nin personeli şahsi statüsünde hürdür ve yalnız işinin tanımlanmış görevlerini yerine getirmekle yükümlüdür Memuriyet kesin bir hiyerarşiye göre kademelendirilmiştir.",
+    "Belli bir kadronun fonksiyonları açıkça tanımlanmıştır.",
+    "Memurlar bir akitle vazifeye alınırlar.",
+    "Memurlar işe alınışta mesleki ihtisas yeteneği göz önünde tutularak seçilirler.",
+    "Bunun en makbul göstergesi imtihan sonucu elde edilen diplomadır.",
+    "Memurlara yapılan ödeme ‘maaş’ şeklini alır ve bunlar genellikle emeklilik haklarına sahip olurlar.",
+    "Memur istediği zaman işi bırakabilir ve bazen de işine son verilebilir.",
+    "Memurun görevi tek veya ana işidir.",
+    "Memuriyet bir (kariyer)dir ve memurlar kıdem veya liyakata ve bir (üst)ün değerlendirmesine göre terfi ederler.",
+    "Memur ne bulunduğu mevkiye ne de o mevkinin gelirlerine el koyabilir.",
+    "Memur bütünleşmiş bir kontrol ve disiplin sistemine tabidir.",
+    "Marksist görüşe göre bürokrasi; halktan kopuk, emekçilerin denetiminden uzak ve egemen sınıfların çıkarlarına hizmet için var olan bir sistemdir ve yüksek memurların yönetimine olan bu sisteme bürokratizm denmektedir.",
+    "Marksist felsefeye göre işçi sınıfı tarihsel zorunluluk olarak bir devrimle iktidara gelecek ve proletarya diktatörlüğü adı verilen bir denetim mekanizmasıyla devlete hakim olacaklardır.",
+    "Denetimde olan bu sözü edilen devlet mekanizması ile bürokratizm taban tabana zıddır.",
+    "Fakat aralarındaki bu zıtlık, bürokratizmin işçi sınıfı iktidarı kurulduğunda hemen ortadan kalkacağı anlamına gelmez.",
+    "Bürokratizmin \"şekilcilik\", \"aldırmazlık\", \"yavaşlık\", \"kitlelerden kopukluk\" gibi özellikleri, proletarya diktatörlüğünde de varlığını sürdüreceği öngörülmüştür.",
+    "Çünkü bu durum kapitalist sistemin bir kalıntısıdır ve halkın küçük-burjuva kesimlerinin ruhsal özellikleri içinde zemin bulabilir.",
+    "Marksist düşünürler tüm bunların engellenebilmesi için, emekçi kitlelerin devlet aygıtı üzerindeki kontrolleri artarak devam etmesini gerekli görürler.",
+    "Dolayısıyla bürokrasinin oluşmasını engellemek için çözüm \"Giderek daha geniş kitlelerin yönetime katılmasının sağlanması\"dır.",
+    "Nitekim marksist yönetici ve Sovyetler Birliği'nin kurucusu olan Vladimir Lenin, bu konuya büyük önem vermiş ve bürokrasinin \"Sosyalizmi kuran toplumun en büyük iç düşmanı\" olduğunu belirtmiştir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/B%C3%BCrokrasi?oldid=38536567",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:50:05Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Bürokrasi](https://tr.wikipedia.org/wiki/B%C3%BCrokrasi?oldid=38536567) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Bürokrasi",
+    "oldid": 38536567,
+    "revision_timestamp": "2026-11-09T12:26:46Z",
+    "permalink": "https://tr.wikipedia.org/wiki/B%C3%BCrokrasi?oldid=38536567",
+    "redirected_from": "Bürokrasi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Bürokrasi",
+        "oldid": 38536567,
+        "permalink": "https://tr.wikipedia.org/wiki/B%C3%BCrokrasi?oldid=38536567"
+      }
+    ],
+    "record_id": "burokrasi"
+  }
+}

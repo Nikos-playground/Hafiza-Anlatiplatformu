@@ -1,0 +1,25 @@
+{
+  "record_id": "xv-benedictus",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "gec-antik-cag",
+      "title": "Geç Antik Çağ",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ljubljana",
+      "title": "Ljubljana",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "moldova-ulusal-tarih-muzesi",
+      "title": "Moldova Ulusal Tarih Müzesi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

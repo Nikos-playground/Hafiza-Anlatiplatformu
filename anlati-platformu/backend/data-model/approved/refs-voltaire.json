@@ -1,0 +1,37 @@
+{
+  "record_id": "voltaire",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "adam-smith",
+      "title": "Adam Smith",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "aydinlanmaci-mutlakiyet",
+      "title": "Aydınlanmacı mutlakiyet",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "felsefeciler",
+      "title": "Felsefeciler",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "sagduyu",
+      "title": "Sağduyu",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "tarih-felsefesi",
+      "title": "Tarih felsefesi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

@@ -1,0 +1,56 @@
+{
+  "id": "standardize-edilmis-moment",
+  "type": "E5_Event",
+  "title": "Standardize edilmiş moment",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "mantik",
+  "core_sentence": "Olasılık kuramı ve istatistik bilim dallarında bir olasılık dağılımı için kinci standardize edilmiş moment \\frac{\\mu_k}{\\sigma^k}\\!",
+  "detail_sentences": [
+    "Olasılık kuramı ve istatistik bilim dallarında bir olasılık dağılımı için kinci standardize edilmiş moment \\frac{\\mu_k}{\\sigma^k}\\!",
+    "Burada \\mu_k kinci ortalama etrafındaki moment ve σ standart sapma olur.",
+    "Bu kinci momentin standart sapma ya göre normalize edilmesidir. \\mu_k(\\lambda X) = \\lambda^k \\mu_k(X) olduğu için xin üssü kdir yani x^k olur.",
+    "Böylece normalize edilmiş momentler k dereceli homojen polinomdurlar.",
+    "Bu demektir ki standarize edilmiş momentler ölçeğe göre değişmez.",
+    "Bir olasılık dağılımı için diğer bir ölçeğe göre değişmez özellik varyasyon katsayısı; yani \\frac{\\sigma}{\\mu} olur.",
+    "Ancak bu özellik bir standarize edilmiş moment değildir.",
+    "Standardize edilmiş momentlerin diğer başka bir dikkat çeker özelliği de, boyutsuz sayı olmalarıdır.",
+    "Momentler için boyut vardır; ama bunlar standardize edilirlerken ayni boyutta olan standart sapmaya bölündükleri için orantının boyutu için birim yoktur; orantı, yani standardize edilmiş moment, boyutsuz bir sayı olur.",
+    "Birinci standarize edilmiş moment 0'a eşittir.",
+    "Çünkü ortalama etrafındaki birinci moment sıfırdır.",
+    "İkinci standarize edilmiş moment 1'e eşittir.",
+    "Çünkü ortalama etrafındaki ikinci moment, varyans yani standart sapmanin karesi olur.",
+    "Üçüncü standarize edilmiş moment çarpıklıktır.",
+    "Dördüncü standarize edilmiş moment basıklıktır.",
+    "Çarpıklık ve basıklık kavramları için üçüncü ve dördüncü kümülantlara dayanan geçerli diğer değişik tanımlamalar da bulunmaktadır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Standardize_edilmi%C5%9F_moment?oldid=35994169",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T21:13:43Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Standardize edilmiş moment](https://tr.wikipedia.org/wiki/Standardize_edilmi%C5%9F_moment?oldid=35994169) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Standardize edilmiş moment",
+    "oldid": 35994169,
+    "revision_timestamp": "2025-09-08T12:35:05Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Standardize_edilmi%C5%9F_moment?oldid=35994169",
+    "redirected_from": "Standardize edilmiş moment",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Standardize edilmiş moment",
+        "oldid": 35994169,
+        "permalink": "https://tr.wikipedia.org/wiki/Standardize_edilmi%C5%9F_moment?oldid=35994169"
+      }
+    ],
+    "record_id": "standardize-edilmis-moment"
+  }
+}

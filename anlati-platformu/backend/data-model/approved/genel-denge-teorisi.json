@@ -1,0 +1,61 @@
+{
+  "id": "genel-denge-teorisi",
+  "type": "E5_Event",
+  "title": "Genel denge teorisi",
+  "time_span": {
+    "begin": "2000",
+    "end": "2000"
+  },
+  "actors": [],
+  "place": "Çin",
+  "discipline": "mantik",
+  "core_sentence": "Bu nedenle genel denge teorisi geleneksel olarak mikroekonominin bir parçası olarak sınıflandırılır.",
+  "detail_sentences": [
+    "Bu nedenle genel denge teorisi geleneksel olarak mikroekonominin bir parçası olarak sınıflandırılır.",
+    "Genel olarak, genel denge; bireysel pazarları ve acenteler ile başlayan bir \"aşağıdan-yukarıya\" bir yaklaşım kullanarak, ekonomiyi bir bütün olarak anlama çabasıdır. Makroekonomi ise, \"yukarıda-aşağıya\" bir yaklaşım ile \"büyük resim\"e odaklanır.",
+    "\"Turnpike Theory, Discounted Utility, and the von Neumann Facet\", Journal of Economic Theory, 1983.",
+    "Mitra-Kahn, Benjamin H., 2008, \"Debunking the Myths of Computable General Equilibrium Models\", SCEPA Working Paper 01-2008",
+    "\"General equilibrium\", The New Palgrave; : A Dictionary of Economics, 1987, v.",
+    "Turnpike theory,\" The New Palgrave: A Dictionary of Economics, 1987, v.",
+    "Birkaç veya birçok piyasalar ile ekonomideki arz, talep ve fiyat davranışlarını bir bütün içinde açıklamaya çalışır.",
+    "Bir piyasa sisteminde, fiyatlar ve tüm malların üretimi, para ve faiz fiyatları da dahil olmak üzere hepsi birbiri ile ilişkilidir.",
+    "Neoklasik ekonomide, tüm bir ekonomideki fiyat modeli için ilk teşebbüs Léon Walras tarafından yapılmıştır.",
+    "Walras'ın Elements of Pure Economics (Saf Ekonomi Unsurları) adlı çalışması, her biri gerçek bir ekonominin yönlerini de hesaba katan, modellerin sıralamasını sağlamıştır (iki mal, birçok mal, üretim, büyüme, para).",
+    "\"Walras's Theory of Capital\", The New Palgrave: A Dictionary of Economics (Edited by Eatwell, J., Milgate, M., and Newman, P.), London: Macmillan.",
+    "\"Arrow-Debreu model of general equilibrium,\" The New Palgrave: A Dictionary of Economics, v.",
+    "\"Walras's Theory of Capital Formation in the Framework of his Theory of General Equilibrium\", Economie Appliquee, V.",
+    "\"Computation of general equilibria (new developments),\" The New Palgrave Dictionary of Economics.",
+    "Dilemmas in Economic Theory: Persisting Foundational Problems of Microeconomics, Oxford: Oxford University Press.",
+    "\"The Existence of an Equilibrium for a Competitive Economy\" Econometrica, vol.",
+    "Eaton, Eaton and Allen, \"Intermediate Microeconomics\" Chapters 13 and 18.",
+    "\"Methods in Economic Science\", Journal of Economic Issues, V.",
+    "\"The Classical Theorem on Existence of Competitive Equilibrium\", Econometrica.",
+    "\"Equilibrium, Trade, and Capital Accumulation\", Japanese Economic Review.",
+    "General Equilibrium, Capital, and Macroeconomics: A Key to Recent Controversies in Equilibrium Theory, Edward Elgar.",
+    "\"Computation of general equilibria,\" The New Palgrave Dictionary of Economics, 2nd Edition. Abstract."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Genel_denge_teorisi?oldid=32614162",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Genel denge teorisi](https://tr.wikipedia.org/wiki/Genel_denge_teorisi?oldid=32614162) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Genel denge teorisi",
+    "oldid": 32614162,
+    "revision_timestamp": "2024-04-28T08:48:58Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Genel_denge_teorisi?oldid=32614162",
+    "redirected_from": "Genel denge teorisi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Genel denge teorisi",
+        "oldid": 32614162,
+        "permalink": "https://tr.wikipedia.org/wiki/Genel_denge_teorisi?oldid=32614162"
+      }
+    ]
+  }
+}

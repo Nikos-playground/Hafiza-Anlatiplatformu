@@ -1,0 +1,47 @@
+{
+  "id": "refs-halley-1705",
+  "record_id": "halley-1705",
+  "status": "approved",
+  "created_at": "2026-11-22T21:37:52Z",
+  "Benzer Olaylar": [
+    {
+      "id": "organon-mo4",
+      "type": "E5_Event",
+      "title": "Organon: Aristoteles'in altı kitaplık mantık dizisi",
+      "score": 0.5,
+      "reason": "Kanıtlama ve akıl yürütme: Organon'da kıyas, Halley'de hesapla öngörü."
+    },
+    {
+      "id": "gutenberg-bible-1455",
+      "type": "E5_Event",
+      "title": "Gutenberg Kutsal Kitabı (1455)",
+      "score": 0.5,
+      "reason": "1705'te yayımlanan hesaplamalar, baskı kültürünün bilgiyi yayma zincirinin parçası."
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "concept-yorunge",
+      "type": "E55_Type",
+      "title": "Yörünge hesabı",
+      "score": 0.62,
+      "reason": "Halley'in aynı gök cismini üç görünüşte eşleştirmesi."
+    },
+    {
+      "id": "concept-giotto",
+      "type": "E55_Type",
+      "title": "Giotto görevi",
+      "score": 0.62,
+      "reason": "1986'da çekirdeği ayrıntılı inceleyen ESA uzay aracı."
+    },
+    {
+      "id": "concept-kirli-kartopu",
+      "type": "E55_Type",
+      "title": "Kirli kartopu modeli",
+      "score": 0.62,
+      "reason": "Whipple'ın buz ve toz karışımı öngörüsü."
+    }
+  ],
+  "approved_at": "2026-11-22T21:37:52Z",
+  "approval_note": "Yerel görüntüleme için kullanıcı onayı (2026-11-23)"
+}

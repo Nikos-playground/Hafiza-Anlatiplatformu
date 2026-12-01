@@ -1,0 +1,50 @@
+{
+  "record_id": "meiji-donemi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "meiji-1868",
+      "title": "Meiji Restorasyonu",
+      "score": 0.99,
+      "reason": "Ortak kavram: dönemi"
+    },
+    {
+      "id": "meiji-imparator",
+      "title": "Meiji (imparator)",
+      "score": 0.99,
+      "reason": "Ortak kavram: babası"
+    },
+    {
+      "id": "iskender-mo333",
+      "title": "İskender'in İssos zaferi",
+      "score": 0.99,
+      "reason": "Ortak kavram: yıllık"
+    },
+    {
+      "id": "japonya",
+      "title": "Japonya",
+      "score": 0.88,
+      "reason": "Ortak kavram: dönemi"
+    },
+    {
+      "id": "thomas-edison",
+      "title": "Thomas Edison",
+      "score": 0.83,
+      "reason": "Ortak kavram: yaşındaki"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "ii-mehmed",
+      "title": "II. Mehmed",
+      "score": 0.8,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "sovyetler-birligi-nde-edebiyat",
+      "title": "Sovyetler Birliği'nde edebiyat",
+      "score": 0.79,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

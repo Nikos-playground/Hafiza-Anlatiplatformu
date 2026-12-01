@@ -1,0 +1,50 @@
+{
+  "record_id": "sokrates-in-yargilanmasi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "sokrates-mo399",
+      "title": "Sokrates'in yargılanması",
+      "score": 0.99,
+      "reason": "Ortak kavram: edilen"
+    },
+    {
+      "id": "sirianos",
+      "title": "Sirianos",
+      "score": 0.99,
+      "reason": "Ortak kavram: adlı"
+    },
+    {
+      "id": "hippo-filozof",
+      "title": "Hippo (filozof)",
+      "score": 0.99,
+      "reason": "Ortak kavram: olduğunu"
+    },
+    {
+      "id": "arhelaos-filozof",
+      "title": "Arhelaos (filozof)",
+      "score": 0.99,
+      "reason": "Ortak kavram: atina"
+    },
+    {
+      "id": "sokratik-yontem",
+      "title": "Sokratik yöntem",
+      "score": 0.99,
+      "reason": "Ortak kavram: atina"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "malazgirt",
+      "title": "Malazgirt",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "turk-edebiyatinda-siir",
+      "title": "Türk edebiyatında şiir",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

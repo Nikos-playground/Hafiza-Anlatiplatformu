@@ -1,0 +1,63 @@
+{
+  "id": "sarki-edebiyat",
+  "type": "E5_Event",
+  "title": "Şarkı (edebiyat)",
+  "time_span": {
+    "begin": "2010",
+    "end": "2010"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "edebiyat",
+  "core_sentence": "Divan şiirine Türkler tarafından katılmış bir nazım şeklidir.",
+  "detail_sentences": [
+    "Divan şiirine Türkler tarafından katılmış bir nazım şeklidir.",
+    "Bestelenmek amacıyla yazıldığı için 3-5 dörtlük arası değişir.",
+    "Yeni edebiyatımızda Yahya Kemal Beyatlı, bu türü ustalıkla kullanmıştır.",
+    "Aruz ölçüsünün her kalıbı kullanılır.",
+    "Dörtlüklerden kurulan musammat da denebilir.",
+    "5 ya da 6 dizelik bentlerden de oluşabilir.",
+    "Üçüncü dizeye miyan, dördüncü dizeye nakarat denir.",
+    "Aşk, sevgili, ayrılık, içki ve eğlence konularında yazılır.",
+    "Divan edebiyatının ilk şarkı yazarı Nail-i Kadim'dir.",
+    "Lale Devri'nin en önemli temsilcisi ise Nedim'dir.",
+    "En çok şarkıyı Enderunlu Vasıf yazmıştır.",
+    "Müzikte, türkünün karşıtı olarak, Şarktan gelen, doğuya ilişkin, özgü, tarzında anlamında kullanılır.",
+    "Dörder mısralık 2-5 bendden meydana gelir.",
+    "Birinci bendin 2. ve 4., öbür bendlerin yalnız sonuncu mısraları hiç değişmeden tekrarlanır.",
+    "Şarkının ilk örneklerine, Divan edebiyatında, 11. yüzyılda rastlanır.",
+    "Bu edebiyatta şarkı özellikle 18. yüzyılda, Lâle Devri'nde çok gelişmiştir.",
+    "Divan edebiyatının en büyük şarkı şairi Nedim'dir.",
+    "Halk edebiyatında da şarkı türünde eserler veren şairler yetişmiştir.",
+    "Şarkının uyak düzeni şöyledir: abab, cccb, dddb...",
+    "Eğer bendin son dizesi aynen tekrarlanırsa buna murabba-i mütekerrir denir.",
+    "Felsefi konular ve aşk konusu işlenir.",
+    "Şair son dizede mahlasını kullanır.",
+    "Uzun, Mustafa, (2010) \"Şarkı\", Türkiye Diyanet Vakfı İslâm Ansiklopedisi."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/%C5%9Eark%C4%B1_%28edebiyat%29?oldid=34751788",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:14:53Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Şarkı (edebiyat)](https://tr.wikipedia.org/wiki/%C5%9Eark%C4%B1_%28edebiyat%29?oldid=34751788) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Şarkı (edebiyat)",
+    "oldid": 34751788,
+    "revision_timestamp": "2025-02-05T10:03:47Z",
+    "permalink": "https://tr.wikipedia.org/wiki/%C5%9Eark%C4%B1_%28edebiyat%29?oldid=34751788",
+    "redirected_from": "Şarkı (edebiyat)",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Şarkı (edebiyat)",
+        "oldid": 34751788,
+        "permalink": "https://tr.wikipedia.org/wiki/%C5%9Eark%C4%B1_%28edebiyat%29?oldid=34751788"
+      }
+    ],
+    "record_id": "sarki-edebiyat"
+  }
+}

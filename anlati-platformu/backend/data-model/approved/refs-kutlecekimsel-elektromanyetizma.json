@@ -1,0 +1,50 @@
+{
+  "record_id": "kutlecekimsel-elektromanyetizma",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "sicim-teorisi",
+      "title": "Sicim teorisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: temel"
+    },
+    {
+      "id": "bilim-elektromanyetizma-1865",
+      "title": "Elektromanyetizma: Maxwell",
+      "score": 0.99,
+      "reason": "Ortak kavram: klasik"
+    },
+    {
+      "id": "elektromanyetizma",
+      "title": "Elektromanyetizma",
+      "score": 0.99,
+      "reason": "Ortak kavram: elektromanyetizma"
+    },
+    {
+      "id": "termodinamik-tarihi",
+      "title": "Termodinamik tarihi",
+      "score": 0.99,
+      "reason": "Ortak kavram: temel"
+    },
+    {
+      "id": "philosophi-naturalis-principia-mathematica",
+      "title": "Philosophiæ Naturalis Principia Mathematica",
+      "score": 0.95,
+      "reason": "Ortak kavram: genel"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "kuantum-kutlecekimi",
+      "title": "Kuantum kütleçekimi",
+      "score": 0.83,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "elektromanyetizma-teorisinin-zaman-cizelgesi",
+      "title": "Elektromanyetizma teorisinin zaman çizelgesi",
+      "score": 0.74,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

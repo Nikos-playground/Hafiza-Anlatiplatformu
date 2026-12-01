@@ -1,0 +1,45 @@
+{
+  "id": "dilci-felsefe",
+  "type": "E5_Event",
+  "title": "Dilci felsefe",
+  "time_span": {
+    "begin": "2000",
+    "end": "2000"
+  },
+  "actors": [],
+  "place": "Çin",
+  "discipline": "felsefe",
+  "core_sentence": "Dilci felsefe, Felsefe problemlerini dilin çeşitli kullanımlarını inceleyerek çözmeyi amaçlayan felsefi tavırdır.",
+  "detail_sentences": [
+    "Dilci felsefe, Felsefe problemlerini dilin çeşitli kullanımlarını inceleyerek çözmeyi amaçlayan felsefi tavırdır.",
+    "Başka bir deyişle, yalnızca gözle görüleni anlatmaya çalışan dilin doğası gereği, sembollerin, gündelik kullanımların ötesine geçmenin imkânsız olduğunu, dili kullanarak, dilin ötesine geçmenin metafizik yapmaktan başka bir şey olmadığını savunan dilci felsefe, felsefenin geleneksel problemlerinin gerçeklikte bir temeli olmayan fakat dilsel karışıklık ve yanlışlara dayanan sözel ya da sözde problemler olduğunu iddia etmiştir.",
+    "Bize dünya hakkında bilimsel ya da metafiziksel bir bilgi veremeyen felsefenin görevinin kavramsal analiz ve kavramların anlamlarını açıklığa kavuşturmak olduğunu öne süren ve Wisdom, Ryle ve Wittgenstein tarafından savunulan dilci felsefe anlayışı, böylelikle felsefe problemlerini tümden ortadan kaldırmayı amaçlar.",
+    "Dilin dış dünya ile resimsel bir ilişki içinde olmadığı gibi, birebir bir tekabüliyet içinde de bulunmadığını; insandan bağımsız olarak var olan olgulara ad verme eylemi sırasında oluşturulmuş anlamlar sistemi olmadığını öne süren dilci felsefeye göre, dil çok özel ve gelişmiş bir araç olup, çeşitli görevleri olan sözcüklerle tümceler anlamlarını kullanıldıkları bağlamlardan alırlar.",
+    "Bu nedenle dilci felsefeye göre, sözcüklerin ve tümcelerin anlamlarının, sözcüklerin kullanımını belirleyen kural, alışkanlık ve uzlaşımlar bağlamında ele alınması gerekir.",
+    "Felsefi problemlerin özünü ve yapısını, gündelik dili analiz ettiğimiz zaman daha iyi anlayabileceğimizi savunan anlayış, dilin gündelik kullanımlarına uymayan anlatımları anlamsız sayma yöntemidir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Dilci_felsefe?oldid=38059097",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Dilci felsefe](https://tr.wikipedia.org/wiki/Dilci_felsefe?oldid=38059097) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Dilci felsefe",
+    "oldid": 38059097,
+    "revision_timestamp": "2026-09-24T20:30:15Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Dilci_felsefe?oldid=38059097",
+    "redirected_from": "Dilci felsefe",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Dilci felsefe",
+        "oldid": 38059097,
+        "permalink": "https://tr.wikipedia.org/wiki/Dilci_felsefe?oldid=38059097"
+      }
+    ]
+  }
+}

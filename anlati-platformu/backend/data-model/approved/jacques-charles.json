@@ -1,0 +1,52 @@
+{
+  "id": "jacques-charles",
+  "type": "E5_Event",
+  "title": "Jacques Charles",
+  "time_span": {
+    "begin": "1746",
+    "end": "1823"
+  },
+  "actors": [],
+  "place": "Paris",
+  "discipline": "bilim",
+  "core_sentence": "Jacques Alexandre César Charles (11 Aralık 1746, Beaugency - 7 Nisan 1823, Paris), Fransız mucit, bilim insanı, matematikçi ve baloncu.",
+  "detail_sentences": [
+    "Jacques Alexandre César Charles (11 Aralık 1746, Beaugency - 7 Nisan 1823, Paris), Fransız mucit, bilim insanı, matematikçi ve baloncu.",
+    "Charles, Beaugency-sur-Loire'da doğmuş ve balonla ilk uçuşunu 27 Ağustos 1783'te yapmıştır.",
+    "1 Aralık 1783'te Ainé Roberts'le birlikte, La Charlière adını verdiği balonuyla 550 metreye yükselmişlerdir.",
+    "Bir tür hidrometre ve gonyometre gibi birçok kullanışlı cihaz icat etmiştir.",
+    "Ayrıca Gravesand heliostatını ve Fahrenheit aerometresini de geliştirmiştir.",
+    "Ayrıca, Benjamin Franklin'in elektrik deneylerini doğrulamıştır.",
+    "1783 civarlarında Charles yasasını icat etmiştir.",
+    "Daha sonra Joseph-Louis Gay-Lussac bu bulgulardan yararlanmıştır.",
+    "Aslında Charles yasasını ilk basan insan Gay-Lussac'tır.",
+    "Ancak, Charles'ın yayımlanmamış işlerinden bu yasayı yayımladığı için, yasa, Charles'ın adıyla anılır.",
+    "Charles, 1793'te hem Institut Royal de France'a hem de Académie des sciences'a seçilmiştir.",
+    "Daha sonra Conservatoire des Arts et Métiersde fizik profesörlüğü yapmıştır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Jacques_Charles?oldid=38294313",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:44:44Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Jacques Charles](https://tr.wikipedia.org/wiki/Jacques_Charles?oldid=38294313) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Jacques Charles",
+    "oldid": 38294313,
+    "revision_timestamp": "2026-10-18T19:34:22Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Jacques_Charles?oldid=38294313",
+    "redirected_from": "Jacques Charles",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Jacques Charles",
+        "oldid": 38294313,
+        "permalink": "https://tr.wikipedia.org/wiki/Jacques_Charles?oldid=38294313"
+      }
+    ],
+    "record_id": "jacques-charles"
+  }
+}

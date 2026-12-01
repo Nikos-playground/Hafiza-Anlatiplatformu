@@ -1,0 +1,63 @@
+{
+  "id": "antal-szerb",
+  "type": "E5_Event",
+  "title": "Antal Szerb",
+  "time_span": {
+    "begin": "1901",
+    "end": "1945"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "edebiyat",
+  "core_sentence": "Antal Szerb (1 Mayıs 1901, Budapeşte – 27 Ocak 1945, Balf, Sopron), Macar yazar, akademisyen, edebiyat tarihçisi ve çevirmendir.",
+  "detail_sentences": [
+    "Antal Szerb (1 Mayıs 1901, Budapeşte – 27 Ocak 1945, Balf, Sopron), Macar yazar, akademisyen, edebiyat tarihçisi ve çevirmendir.",
+    "Macar edebiyatının en önemli yazar, eleştirmen ve yazın tarihçilerinden birisidir.",
+    "A Pendragon legenda (Pendangron Söylencesi, 1934) ve Utas és holdvilág (Yolcu ve Ay Işığı, 1937) adlı romanları ile uluslararası ün kazanmıştır.",
+    "1901 yılında Budapeşte'de Yahudilikten Katolikliğe geçmiş orta hâlli bir ailenin oğlu olarak dünyaya geldi.",
+    "Budapeşte Üniversitesi’nde Alman ve İngiliz edebiyatı okudu, 1924’te doktorasını tamamladı.",
+    "Yazarlığa 1921 yılında henüz öğrenci iken Nyugat dergisinde yayınladığı şiirlerle ve öykülerle başladı.",
+    "1924-1929 arasında sık sık İtalya ve Fransa’ya giderek ilk kitabı olan “Az angol irodalom kistükre” (İngiliz Edebiyatı’nın Ana Hatları 1929) adlı eseri üzerine çalıştı.",
+    "1929-1930’da bir yılını İngiltere’de geçirdi.",
+    "Öğretim üyesi, editör ve yazar olarak kısa sürede tanınan yazar 1933’te Macar Edebiyat Akademisi başkanı seçildi ve ertesi yıl “A magyar irodalom története” (Macar Edebiyat Tarihi, 1934) adlı eserini yayımladı.",
+    "Aynı yıl ilk romanı “A Pendragon legenda” (Pendangron Söylencesi, 1934) de yayımlandı.",
+    "British Museum’da başlayan bir dedektiflik öyküsü ile kültür tarihinin birleşimi olan bu eser, onun İngiltere’de geçirdiği yılın izlerini taşıyordu.",
+    "1935 yılında Macaristan’ın en önemli edebiyat ödüllerinden biri olan Baumgarten Ödülü’ne değer görüldü.",
+    "İki dünya savaşı arasında kaleme alınmış en önemli modernist metinlerden biri olarak kabul edilen “Utas és holdvilág” (Yolcu ve Ay Işığı, 1937) adlı romanını 1937’de yayımladı.",
+    "Yazar, aynı yıl Szeged Üniversitesi’nde Edebiyat Profesörü unvanını kazandı.",
+    "1937’de ikinci kez Baumgarten Ödülü’ne değer görüldü.",
+    "1938’de gazeteci –yazar Aladár Bálint’in kızı Klára Bálint ile evlendi.",
+    "1941’de üç ciltlik “A világirodalom története” (Dünya Edebiyat Tarihi, 1941) adlı eseri yayımladı.",
+    "Oliver, 1942) adlı romanı ise o tarihte bir Yahudinin kitabını yayınlamak olanaksız olduğu için İngilizceden çevrilmiş gibi gösterilerek yayınlandı.",
+    "1944'te Macaristan'ın Alman işgaline uğramasından sonra aile geçmişinden ötürü üniversitedeki görevinden alındı, kitapları yasaklandı ve Balf Toplama Kampı'na gönderildi.",
+    "Orada Rus tanklarının geçmesini engellemek için yapılan derin hendeklerin kazı işinde çalıştırıldı.",
+    "Macar ordusunun üst düzey yetkililerinin kamptan çıkarılması için girişimde bulundularsa da arkadaşları edebiyat tarihçisi Gábor Halász ve yazar György Sárközi olmadan kamptan ayrılmayı reddetti.",
+    "Ölümünden iki yıl sonra Balf kasabasına onun anısına bir anıt dikilmiştir.",
+    "Deneme ve hikâyeleri ölümünden sonra derlenip yayımlanmıştır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Antal_Szerb?oldid=36679185",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:52:18Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Antal Szerb](https://tr.wikipedia.org/wiki/Antal_Szerb?oldid=36679185) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Antal Szerb",
+    "oldid": 36679185,
+    "revision_timestamp": "2026-01-20T18:11:11Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Antal_Szerb?oldid=36679185",
+    "redirected_from": "Antal Szerb",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Antal Szerb",
+        "oldid": 36679185,
+        "permalink": "https://tr.wikipedia.org/wiki/Antal_Szerb?oldid=36679185"
+      }
+    ],
+    "record_id": "antal-szerb"
+  }
+}

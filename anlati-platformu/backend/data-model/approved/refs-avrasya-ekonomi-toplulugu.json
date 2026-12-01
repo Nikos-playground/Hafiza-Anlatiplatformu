@@ -1,0 +1,50 @@
+{
+  "record_id": "avrasya-ekonomi-toplulugu",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "baktriya-margiyana-arkeoloji-bolgesi",
+      "title": "Baktriya-Margiyana Arkeoloji Bölgesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: özbekistan"
+    },
+    {
+      "id": "ekonomi-bakanligi-azerbaycan",
+      "title": "Ekonomi Bakanlığı (Azerbaycan)",
+      "score": 0.99,
+      "reason": "Ortak kavram: kurulmuştur"
+    },
+    {
+      "id": "uluslararasi-iliskiler",
+      "title": "Uluslararası ilişkiler",
+      "score": 0.99,
+      "reason": "Ortak kavram: başlamıştır"
+    },
+    {
+      "id": "yesil-ekonomi",
+      "title": "Yeşil ekonomi",
+      "score": 0.99,
+      "reason": "Ortak kavram: ekonomik"
+    },
+    {
+      "id": "almanya-turkiye-iliskileri",
+      "title": "Almanya-Türkiye ilişkileri",
+      "score": 0.92,
+      "reason": "Ortak kavram: imzalanan"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "amerika-birlesik-devletleri",
+      "title": "Amerika Birleşik Devletleri",
+      "score": 0.9,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kume",
+      "title": "Küme",
+      "score": 0.87,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

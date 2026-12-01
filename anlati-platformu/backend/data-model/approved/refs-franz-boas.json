@@ -1,0 +1,50 @@
+{
+  "record_id": "franz-boas",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "edward-sapir",
+      "title": "Edward Sapir",
+      "score": 0.99,
+      "reason": "Ortak kavram: modern"
+    },
+    {
+      "id": "kaiser-wilhelm-antropoloji-enstitusu",
+      "title": "Kaiser Wilhelm Antropoloji Enstitüsü",
+      "score": 0.99,
+      "reason": "Ortak kavram: almanya"
+    },
+    {
+      "id": "eug-ne-pittard",
+      "title": "Eugène Pittard",
+      "score": 0.99,
+      "reason": "Ortak kavram: kurdu"
+    },
+    {
+      "id": "kuantum-mekanigi-tarihi",
+      "title": "Kuantum mekaniği tarihi",
+      "score": 0.99,
+      "reason": "Ortak kavram: modern"
+    },
+    {
+      "id": "kuzgun-siir",
+      "title": "Kuzgun (şiir)",
+      "score": 0.99,
+      "reason": "Ortak kavram: başladı"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "el-kaide",
+      "title": "El-Kaide",
+      "score": 0.96,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "nikola-tesla",
+      "title": "Nikola Tesla",
+      "score": 0.9,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

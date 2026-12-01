@@ -1,0 +1,50 @@
+{
+  "record_id": "malazgirt-meydan-muharebesi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "malazgirt-1071",
+      "title": "Malazgirt Savaşı",
+      "score": 0.99,
+      "reason": "Ortak kavram: orta"
+    },
+    {
+      "id": "malazgirt-meydan-muharebesi-2",
+      "title": "Malazgirt Meydan Muharebesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: muharebesi"
+    },
+    {
+      "id": "alp-arslan",
+      "title": "Alp Arslan",
+      "score": 0.99,
+      "reason": "Ortak kavram: selçuklu"
+    },
+    {
+      "id": "turk-kurtulus-savasi",
+      "title": "Türk Kurtuluş Savaşı",
+      "score": 0.99,
+      "reason": "Ortak kavram: muharebesi"
+    },
+    {
+      "id": "islam-fetih-636",
+      "title": "Yermük Savaşı",
+      "score": 0.99,
+      "reason": "Ortak kavram: orta"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "ninova-muharebesi-mo-612",
+      "title": "Ninova Muharebesi (MÖ 612)",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "istanbul-tarihi",
+      "title": "İstanbul tarihi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

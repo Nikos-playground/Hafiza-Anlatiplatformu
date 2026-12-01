@@ -1,0 +1,50 @@
+{
+  "record_id": "lil-mama",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "manga",
+      "title": "MaNga",
+      "score": 0.99,
+      "reason": "Ortak kavram: adlı"
+    },
+    {
+      "id": "magna-carta-holy-grail",
+      "title": "Magna Carta... Holy Grail",
+      "score": 0.99,
+      "reason": "Ortak kavram: records"
+    },
+    {
+      "id": "openai",
+      "title": "OpenAI",
+      "score": 0.97,
+      "reason": "Ortak kavram: yayımladı"
+    },
+    {
+      "id": "ampirik-sosyoloji",
+      "title": "Ampirik sosyoloji",
+      "score": 0.85,
+      "reason": "Ortak kavram: adlı"
+    },
+    {
+      "id": "harry-potter-ve-felsefe-tasi",
+      "title": "Harry Potter ve Felsefe Taşı",
+      "score": 0.84,
+      "reason": "Ortak kavram: şekilde"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "filolaos",
+      "title": "Filolaos",
+      "score": 0.67,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kahire",
+      "title": "Kahire",
+      "score": 0.62,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

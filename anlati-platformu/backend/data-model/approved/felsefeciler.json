@@ -1,0 +1,61 @@
+{
+  "id": "felsefeciler",
+  "type": "E5_Event",
+  "title": "Felsefeciler",
+  "time_span": {
+    "begin": "1740",
+    "end": "1793"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "felsefe",
+  "core_sentence": "Felsefeciler, Fransızca \"philosophes\", \"filozoflar\" anlamına gelse de, aslında 18. yüzyıl Aydınlanma sının entelektüelleri için kullanılan bir ifadedir.",
+  "detail_sentences": [
+    "Felsefeciler, Fransızca \"philosophes\", \"filozoflar\" anlamına gelse de, aslında 18. yüzyıl Aydınlanma sının entelektüelleri için kullanılan bir ifadedir.",
+    "Esasen \"felsefeciler\" arasında pek az filozof vardır, bunlar daha çok felsefe, bilim, tarih, ekonomi, siyaset ve sosyal bilimler gibi alanlarda akılcı bir yaklaşımı benimseyen aydınlardır.",
+    "Çalışma konularına eleştirel bir perspektiften bakmışlar, söz konusu alanlarda geliştirilmesi, iyileştirilmesi gereken zayıflıkları ve hataları ortaya koymaya çalışmışlardır.",
+    "Sayıları erkeklere göre az olmakla birlikte felsefecilerin arasında kadınlar da vardır.",
+    "Hoşgörüyü ve ilerlemeyi şiddetle savunmuşlar, hakim dini yapılara ve feodal kurumlara güvenmemişlerdir.",
+    "Birçoğu Diderot'nun Ansiklopedisine katkıda bulunmuştur.",
+    "Fransız Devrimi'nin 1793 yılında şiddetini arttırmasıyla birlikte kaybolup gitmişlerdir.",
+    "Hayatlarını dünyayı derinden etkileyen sorunları çözmeye adamış bu halk aydınları güncel olaylardan sanat eleştirisine birçok alanda ve konuda ve akla gelebilecek her türde yazılar yazmışlardır.",
+    "Örneğin İsviçreli filozof Jean-Jacques Rousseau, politik bir broşür, eğitim üzerine bir inceleme, Polonya ve Korsika için anayasalar, tiyatronun kamu ahlakı üzerindeki etkilerinin bir analizi çok satan bir roman, bir opera ve son derece etkili otobiyografi yazmıştır.",
+    "Hükümdarların ve kiliselerin çalışmalarını sansürlemek veya ortadan kaldırmak yönündeki tüm çabalarına karşı koyan \"felsefeciler\", ulaşabildikleri kitapçılarsa satılan her Aydınlanma kitabını hevesle okuyan eğitimli bir okur kitlesi için yazmaya devam etmişlerdir.",
+    "1740-1789 arasında, \"felsefeciler\" ile dini ve siyasi otoriteler arasındaki hararetli çatışmalar sürerken Aydınlanma hareketi hükûmetin üst kademelerinden destek görmeye başlamıştır.",
+    "Felsefeciler, kendilerini ulusal sınırların ötesine erişen bir \"edebiyat cumhuriyetinin\" üyeleri olarak görüyorlardı.",
+    "1784'te Alman filozof Immanuel Kant, Aydınlanma Nedir?",
+    "Miadını doldurmuş kurumların, kavramların, yapıların reformuna engel olan bağnazlık ve dini fanatizme karşı aklı kullanan \"felsefeciler\" özgür düşünceye büyük önem vermişlerdir.",
+    "Voltaire, dini fanatizmi ana hedefi olarak aldı: \"Bir kez fanatizm bir zihni yozlaştırdığında, hastalık neredeyse tedavi edilemezdir\" ve \"bu salgın hastalığın tek çaresi felsefi ruhtur\".",
+    "Aydınlanma yazarları belki örgütlü dine her zaman karşı çıkmamışlardır ama dini hoşgörüsüzlükle çetin bir mücadeleye girdikleri söylenebilir.",
+    "Dinin dogmaları yerine aklın rehberliğini benimseyen bir toplum yaratmanın mümkün olduğuna, eğitimle insanların düşünce yapılarının değiştirilebileceğine, sosyal sorunların eleştirel, bilimsel bir perspektiften çözümlenebileceğine inanıyorlardı.",
+    "İnsanların bilgiye erişimi arttığında, tahıl ticaretinden ceza sistemine kadar hayatın her alanında reformların birbirini izleyeceğini düşünüyorlardı.",
+    "Özgür düşünce ise bu reformların başında geliyordu.",
+    "Felsefeciler, \" doğal hukuk \" tarafından güvence altına alınan \"doğal haklar\" olarak gördükleri basın ve din özgürlüğünü istiyorlardı.",
+    "Onlara göre ilerleme bu özgürlüklere bağlıydı."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Felsefeciler?oldid=34759479",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:05:02Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Felsefeciler](https://tr.wikipedia.org/wiki/Felsefeciler?oldid=34759479) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Felsefeciler",
+    "oldid": 34759479,
+    "revision_timestamp": "2025-02-07T17:38:04Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Felsefeciler?oldid=34759479",
+    "redirected_from": "Felsefeciler",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Felsefeciler",
+        "oldid": 34759479,
+        "permalink": "https://tr.wikipedia.org/wiki/Felsefeciler?oldid=34759479"
+      }
+    ],
+    "record_id": "felsefeciler"
+  }
+}

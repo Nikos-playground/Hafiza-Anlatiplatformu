@@ -1,0 +1,49 @@
+{
+  "record_id": "sosyal-ogrenme-sosyal-pedagoji",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "burokrasi",
+      "title": "Bürokrasi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "incel",
+      "title": "Incel",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "isgal",
+      "title": "İşgal",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kisisel-gelisim",
+      "title": "Kişisel gelişim",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kitle-kaynak",
+      "title": "Kitle kaynak",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "orgutsel-davranis",
+      "title": "Örgütsel davranış",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "sosyokulturel-evrim",
+      "title": "Sosyokültürel evrim",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

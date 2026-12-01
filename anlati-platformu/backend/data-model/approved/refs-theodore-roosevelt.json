@@ -1,0 +1,49 @@
+{
+  "record_id": "theodore-roosevelt",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "aden-protektorasi",
+      "title": "Aden Protektorası",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "amerika-birlesik-devletleri-nde-lgbti-tarihi",
+      "title": "Amerika Birleşik Devletleri'nde LGBTİ+ tarihi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "cevresel-determinizm",
+      "title": "Çevresel determinizm",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "dilin-kokeni",
+      "title": "Dilin kökeni",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ekonomi-tarihi",
+      "title": "Ekonomi tarihi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "falkland-adalari-nin-posta-tarihi-ve-posta-pullari",
+      "title": "Falkland Adaları'nın posta tarihi ve posta pulları",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "gazne-minareleri",
+      "title": "Gazne Minareleri",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

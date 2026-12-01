@@ -1,0 +1,64 @@
+{
+  "id": "ikna",
+  "type": "E5_Event",
+  "title": "İkna",
+  "time_span": {
+    "begin": "1937",
+    "end": "1985"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "sosyoloji",
+  "core_sentence": "İkna bir toplumsal etkileme biçimidir.",
+  "detail_sentences": [
+    "İkna bir toplumsal etkileme biçimidir.",
+    "İnsanlara akılcı ve simgesel (ki her zaman mantıklı olmayan) yollarla bir fikir, tutum veya eylemin benimsetilmesine doğru kılavuzluk etme sürecidir.",
+    "İknanın amacına ulaşmada kullandığı yöntem amaca doğru zorlamak yerine amacı ilgi çekici kılmaktır.",
+    "Manipülasyon iknayı bir insan ya da grubun diğerinin zarar görmesi pahasına en uç noktaya taşımasıdır.",
+    "Aristoteles “Retorik bir açıdan iknanın mevcut araçlarını keşfetme sanatıdır” demiştir.",
+    "İkna hakkındaki kitabında yer alanlar açısından Robert Cialdini “İknanın altı silahını” şöyle tanımlamaktadır: Karşılıklılık – İnsanlar iyiliği iyilikle karşılama eğilimindeler.",
+    "Buna örnek pazarlamada ücretsiz örneklerin hızla yayılmasıdır.",
+    "Konferanslarında sık sık o sıralarda açlıktan kırılan ve iç savaş yaşayan Etiyopya'nın 1985'teki depremden sonra Meksika'ya yapılan insani yardıma binlerce dolarla katılmasını örneğini vermektedir.",
+    "Bu hareketiyle Etiyopya 1937'de İtalya’nın ülkesini işgal etmesi sırasında Meksika’nın verdiği diplomatik desteği unutmadığını göstermiş oluyordu.",
+    "Söz verme ve Bağlılık - Eğer insanlar söz verirse; sözlü veya yazılı olarak, çoğunlukla bu sözlerine sadık kalmaktadırlar.",
+    "Eğer esas teşvik veya harekete geçirici üzerinde anlaşıldıktan sonra ortadan kalksa/kaldırılsa bile onlar sözlerine sadık davranmaya devam etmektedirler.",
+    "Örnek, araba satışlarında, son dakikada araba bedelinin artırılması işe yarar çünkü alıcı arabayı almaya karar vermiştir.",
+    "Toplumsal Kanıt – İnsanlar diğer insanların yaptığını gördükleri şeyleri yapar.",
+    "Örnek, bir deneyde, bir veya daha fazla katılımcı gökyüzüne bakar; yoldan geçenler de bir süre sonra durup onların neye baktığını görmek için gökyüzüne bakar.",
+    "Bir noktadan sonra bu deneye bir son verilir çünkü durup bakan insanların kalabalığı yüzünden trafik tıkanır.",
+    "Bakınız Konformistlik (Uyarlık) ve Asch konformizm (uyarlık) deneyleri Otorite – İnsanlar kendilerinden sakıncalı hareketler yapılması istense bile otorite figürlerine uyma eğilimindedir.",
+    "Cialdini, 1960’ların başında yapılan Milgram deneyleri ve My Lai katliamını örnek gösterir.",
+    "Beğenmek – İnsanlar beğendikleri insanlar tarafından kolaylıkla ikna edilebilmektedir.",
+    "Cialdini, günümüzde viral pazarlama olarak adlandırılanTupperware’in pazarlamasını, buna misal vermektedir.",
+    "İnsanlar eğer bir şeyi satanı beğeniyorlarsa almaya daha istekli oluyorlar.",
+    "Daha çekici insanlar kullanmayı öneren birçok çalışma tartışılmaktadır.",
+    "Bakınız fiziksel çekicilik stereotipi (stereotip; basmakalıp yargı) Sınırlılık – Algılatılan sınırlılık talebi artıracaktır.",
+    "Mesela “çok kısa bir süre” için ibaresi satışları yükseltecektir.",
+    "Influence: The Psychology of Persuasion."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/%C4%B0kna?oldid=36509802",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:14:55Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - İkna](https://tr.wikipedia.org/wiki/%C4%B0kna?oldid=36509802) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "İkna",
+    "oldid": 36509802,
+    "revision_timestamp": "2025-12-12T04:42:51Z",
+    "permalink": "https://tr.wikipedia.org/wiki/%C4%B0kna?oldid=36509802",
+    "redirected_from": "İkna",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "İkna",
+        "oldid": 36509802,
+        "permalink": "https://tr.wikipedia.org/wiki/%C4%B0kna?oldid=36509802"
+      }
+    ],
+    "record_id": "ikna"
+  }
+}

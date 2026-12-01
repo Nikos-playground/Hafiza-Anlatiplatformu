@@ -1,0 +1,54 @@
+{
+  "id": "charles-le-brun",
+  "type": "E5_Event",
+  "title": "Charles Le Brun",
+  "time_span": {
+    "begin": "1661",
+    "end": "1690"
+  },
+  "actors": [],
+  "place": "Roma",
+  "discipline": "tarih",
+  "core_sentence": "Charles Le Brun (Fransızca Charles Le Brun) (d.",
+  "detail_sentences": [
+    "Charles Le Brun (Fransızca Charles Le Brun) (d.",
+    "22 Şubat 1690, Paris), Fransız ressam, Fransa Kralı XIV.",
+    "On bir yaşında Simon Vouet'nin öğrencisi oldu.",
+    "On beş yaşına geldiğinde Richelieu'nin siparişleri üzerinde çalıştı.",
+    "Poussin Charles Le Brun'i beraberinde Roma'ya götürdü.",
+    "Pierre Séguier'den aldığı bursla Romada 4 yıl kalan Charles La Brun Paris'e dönünce Nicolas Fouquet ve Kardinal Mazarin tarafından himaye edildi.",
+    "Daha sonra göreve gelen Jean-Baptiste Colbert'in de saygısını kazandı.",
+    "Colbert döneminde Kraliyet Resim ve Heykel Akademisi'nin ve Roma Fransız Akademisi'nin kurulmasında ve yönetiminde önemli rol oynadı.",
+    "Döneminin Fransız ressamlar kuşağı üzerinden büyük bir etki bıraktı.",
+    "1661 yılında asilzade sanı ve \"Sarayın Baş Ressamı\" (Premier Peintre du Roi) adını aldı ve kendisine ömürlük maaş bağlandı.",
+    "Louvre, Saint-Germain-en-Laye, Versay saraylarının süslemeleri üzerinde çalıştı.",
+    "Colbert'in düşüşünden sonra Markiz Louvois Charles Le Brun'i saraydaki görevinden uzaklaştırmak istedi.",
+    "Bunu başaramadıysa da, saray entrikaları yaşlı ressamın sağlığını olumsuz etkiledi ve Charles Le Brun Versailles'in süslemelerini tamamlayamadan öldü.",
+    "Versailles sarayındaki çalışmaları daha sonra Charles Le Brun'in eksizlerine göre Noël Coypel tarafından tamamlandı."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Charles_Le_Brun?oldid=38116697",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:57:07Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Charles Le Brun](https://tr.wikipedia.org/wiki/Charles_Le_Brun?oldid=38116697) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Charles Le Brun",
+    "oldid": 38116697,
+    "revision_timestamp": "2026-10-03T11:38:12Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Charles_Le_Brun?oldid=38116697",
+    "redirected_from": "Charles Le Brun",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Charles Le Brun",
+        "oldid": 38116697,
+        "permalink": "https://tr.wikipedia.org/wiki/Charles_Le_Brun?oldid=38116697"
+      }
+    ],
+    "record_id": "charles-le-brun"
+  }
+}

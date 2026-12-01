@@ -1,0 +1,60 @@
+{
+  "id": "simule-gerceklik",
+  "type": "E5_Event",
+  "title": "Simüle gerçeklik",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "felsefe",
+  "core_sentence": "Simüle gerçeklik, \"gerçek\" gerçekliğin simülasyonundan ayırt edilemez bir derecede simüle edilebileceğini -belki bilgisayar simülasyonu ile- öne süren şüpheci bir hipotezdir.",
+  "detail_sentences": [
+    "Simüle gerçeklik, \"gerçek\" gerçekliğin simülasyonundan ayırt edilemez bir derecede simüle edilebileceğini -belki bilgisayar simülasyonu ile- öne süren şüpheci bir hipotezdir.",
+    "Bu gerçeklik bir simülasyonun içerisinde yaşadıklarının tam olarak farkında olan veya olmayan bilinçli zihinler içerebilir.",
+    "Bu konsept günümüzdeki teknolojik seviyeyle yakalanan sanal gerçeklik konseptinden oldukça farklıdır.",
+    "Sanal gerçeklik deneyim ile kolayca ayırt edilebilir; katılımcılar asla deneyimledikleri şeylerin doğası hakkında şüpheye düşmezler fakat simüle gerçeklik ile \"gerçek\" gerçekliği ayırt etmek oldukça zordur.",
+    "Bu konu hakkında felsefe alanından bilgisayar alanına kadar geniş bir yelpazede tartışmalar vardır.",
+    "Beyin-bilgisayar arayüzlü simülasyonlarda, her katılımcı simülasyona bilgisayarla beyni arasındaki bağlantıyı kurarak girer.",
+    "Bilgisayar algısal verileri kullanıcıya iletir ve aynı zamanda kullanıcının istek ve hareketlerini okur ve simüle edilmiş bir dünyada karşılıklı etkileşim içinde bulunurlar.",
+    "Katılımcılar birkaç farklı sebepten dolayı sanal bir dünyada olduklarını unutabilirler.",
+    "Simülasyonun içinde katılımcının zihni gerçekte olduğundan farklı görünüşte bir avatar ile de temsil edilebilir.",
+    "Sanal varlık simülasyonunda, her sakin simüle edilen dünyanın yerli halkıdır.",
+    "Fiziksel dünyada \"gerçek\" bir vücutları yoktur.",
+    "Hepsi simülasyonun kendi kuralları içerisinde farklı bir zihin seviyesini temsil eden simüle edilmiş varlıklardır.",
+    "Bunlar bir simülasyondan başka bir simülasyona kopyalanabilir veya başka bir zaman tekrar diriltilmek üzere arşivlenebilir.",
+    "Bu sanal varlık simülasyonun dışında sentetik bir vücuda bile transfer edilebilir.",
+    "Göç simülasyonunda, beyin-bilgisayar arayüzü simülasyonunda olduğu gibi katılımcı simülasyona bilgisayarlarla etkileşime girerek bağlanır fakat bu biraz daha yüksek seviyede olur.",
+    "Girişte, katılımcılar zihinsel süreçlerini zihin transferi gibi farklı varsayımsal metotları kullanarak sanal bir varlığa aktarırlar.",
+    "Simülasyon bittikten sonra, katılımcının zihni yeni hatıra ve deneyimlerle yenilenir.",
+    "İç içe geçmiş simülasyon bilincin iki türünü de destekler: fiziksel dünyadan simülasyona gelen katılımcı ve simülasyonda yaşayan ama fiziksel bir vücuda sahip olmayan sanal varlıklar.",
+    "Matrix filminde bu tür bir simülasyona yer verilir: filmde simülasyona girenlerin vücutları dışarıda ama zihinleri simülasyondadır ve aynı zamanda simülasyonda yaşayan fakat gerçekte vücut sahibi olmayan bilgisayar programları vardır.",
+    "Epistemoloji Sanal dünya Simulakrum Simülasyon argümanı Yapay yaşam Zenginleştirilmiş gerçeklik Zenon'un paradoksları"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Sim%C3%BCle_ger%C3%A7eklik?oldid=33571179",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:50:39Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Simüle gerçeklik](https://tr.wikipedia.org/wiki/Sim%C3%BCle_ger%C3%A7eklik?oldid=33571179) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Simüle gerçeklik",
+    "oldid": 33571179,
+    "revision_timestamp": "2024-07-28T01:19:43Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Sim%C3%BCle_ger%C3%A7eklik?oldid=33571179",
+    "redirected_from": "Simüle gerçeklik",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Simüle gerçeklik",
+        "oldid": 33571179,
+        "permalink": "https://tr.wikipedia.org/wiki/Sim%C3%BCle_ger%C3%A7eklik?oldid=33571179"
+      }
+    ],
+    "record_id": "simule-gerceklik"
+  }
+}

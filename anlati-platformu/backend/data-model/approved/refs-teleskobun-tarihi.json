@@ -1,0 +1,50 @@
+{
+  "record_id": "teleskobun-tarihi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "akiskanlar-mekanigi-tarihi",
+      "title": "Akışkanlar mekaniği tarihi",
+      "score": 0.99,
+      "reason": "Ortak kavram: den"
+    },
+    {
+      "id": "insanlik-tarihi",
+      "title": "İnsanlık tarihi",
+      "score": 0.99,
+      "reason": "Ortak kavram: tarihi"
+    },
+    {
+      "id": "stuttgart-bilimsel-illustratorler-veritabani-1450-1950",
+      "title": "Stuttgart Bilimsel İllüstratörler Veritabanı 1450-1950",
+      "score": 0.98,
+      "reason": "Ortak kavram: den"
+    },
+    {
+      "id": "mevlana-celaleddin-i-rumi",
+      "title": "Mevlânâ Celâleddîn-i Rûmî",
+      "score": 0.88,
+      "reason": "Ortak kavram: the"
+    },
+    {
+      "id": "johannes-gutenberg",
+      "title": "Johannes Gutenberg",
+      "score": 0.85,
+      "reason": "Ortak kavram: erken"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "edebiyat-teorisi",
+      "title": "Edebiyat teorisi",
+      "score": 0.83,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "gercek-utopik-sosyoloji",
+      "title": "Gerçek ütopik sosyoloji",
+      "score": 0.72,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

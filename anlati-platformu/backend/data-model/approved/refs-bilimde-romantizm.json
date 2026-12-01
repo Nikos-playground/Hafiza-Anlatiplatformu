@@ -1,0 +1,49 @@
+{
+  "record_id": "bilimde-romantizm",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "bates-yontemi",
+      "title": "Bates yöntemi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bireysel-silahlanma-hakki",
+      "title": "Bireysel silahlanma hakkı",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "biyolog",
+      "title": "Biyolog",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "biyolojik-determinizm",
+      "title": "Biyolojik determinizm",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "gozun-evrimi",
+      "title": "Gözün evrimi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kutlecekimsel-dalgalarin-ilk-gozlemi",
+      "title": "Kütleçekimsel dalgaların ilk gözlemi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "osteopati",
+      "title": "Osteopati",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

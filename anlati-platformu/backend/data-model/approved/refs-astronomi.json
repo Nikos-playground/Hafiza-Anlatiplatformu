@@ -1,0 +1,50 @@
+{
+  "record_id": "astronomi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "copernicus-1543",
+      "title": "Kopernik: heliosentrik model",
+      "score": 0.99,
+      "reason": "Ortak kavram: üzerinde"
+    },
+    {
+      "id": "bilisim",
+      "title": "Bilişim",
+      "score": 0.99,
+      "reason": "Ortak kavram: biçimde"
+    },
+    {
+      "id": "dunya",
+      "title": "Dünya",
+      "score": 0.99,
+      "reason": "Ortak kavram: üzerinde"
+    },
+    {
+      "id": "halley-1705",
+      "title": "Halley'in kuyruklu yıldız öngörüsü (1705)",
+      "score": 0.99,
+      "reason": "Ortak kavram: sistemi"
+    },
+    {
+      "id": "kuyruklu-yildiz",
+      "title": "Kuyruklu yıldız",
+      "score": 0.99,
+      "reason": "Ortak kavram: sistemi"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "islam-kulturu",
+      "title": "İslam kültürü",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "tibbi-antropoloji",
+      "title": "Tıbbi antropoloji",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

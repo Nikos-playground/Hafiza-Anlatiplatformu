@@ -1,0 +1,53 @@
+{
+  "id": "trablus-antlasmasi",
+  "type": "E5_Event",
+  "title": "Trablus Antlaşması",
+  "time_span": {
+    "begin": "1783",
+    "end": "1931"
+  },
+  "actors": [],
+  "place": "Osmanlı",
+  "discipline": "tarih",
+  "core_sentence": "Trablus Antlaşması veya ABD - Osmanlı Sözleşmesi, 4 Kasım 1796 tarihinde ABD ile Osmanlı İmparatorluğu arasında imzalanan yardımlaşma ve ticaret antlaşmasıdır.",
+  "detail_sentences": [
+    "Trablus Antlaşması veya ABD - Osmanlı Sözleşmesi, 4 Kasım 1796 tarihinde ABD ile Osmanlı İmparatorluğu arasında imzalanan yardımlaşma ve ticaret antlaşmasıdır.",
+    "1783 yılında, Avrupa standartlarına göre mütevazı da olsa, yeni bir denizci devlet olan ABD, denizlerde tek başına bayrak gezdirmeye başladı.",
+    "25 Temmuz 1785'te, Atlas Okyanusu'nda Cadiz açıklarında, bu yeni bayrağı taşıyan ilk gemi Cezayir açıklarında Osmanlı gemileri tarafından ele geçirildi.",
+    "Bu gemi, Boston limanına bağlı, Kaptan Isaak Stevens'in idaresindeki Maria idi.",
+    "Arkasından, Philadelphia limanına bağlı, Kaptan O'Brien'in Dauphin'i de aynı akıbete uğradı.",
+    "1793 Ekim ve Kasım aylarında 11 ABD gemisi daha Osmanlıların eline geçti.",
+    "Amerikan Kongresi, 27 Mart 1794 tarihinde, Osmanlı denizcilerine karşı koyacak güçte savaş gemileri inşa edilmesi veya satın alınması için, Başkan George Washington'a 700.000 altına yakın harcama yetkisi verdi.",
+    "5 Eylül 1795'te ABD bu tehdide karşı bir anlaşma yapmayı kabul etti.",
+    "Bu anlaşmaya göre ABD, Cezayir'deki esirlerin iadesi ve gerek Atlas Okyanusu'nda, gerekse Akdeniz'de ABD sancağı taşıyan hiçbir gemiye dokunulmaması karşılığında, tek sefer mahsus 642.000 altın ve yılda 12.000 Osmanlı altını (21.600 dolar) ödeyecekti.",
+    "Dili Türkçe olan ve 22 maddeden oluşan anlaşmaya, Amerika Birleşik Devletleri adına Joseph Donaldson ve Osmanlı adına Cezayir Beylerbeyi , namıdiğer Sidi Hassan, imza attı.",
+    "Bu, ABD'nin iki asrı aşkın tarihinde, yabancı bir dille imzalanan tek anlaşması olduğu gibi, yabancı bir devlete vergi ödenmesini kabul eden tek ABD belgesidir.",
+    "ABD, 22 maddelik bu antlaşmaya 1818 yılına kadar bağlı kalmıştır.",
+    "Hunter Miller, ed. (1931), Treaties and Other International Acts of the United States of America."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Trablus_Antla%C5%9Fmas%C4%B1?oldid=38240558",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T21:07:34Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Trablus Antlaşması](https://tr.wikipedia.org/wiki/Trablus_Antla%C5%9Fmas%C4%B1?oldid=38240558) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Trablus Antlaşması",
+    "oldid": 38240558,
+    "revision_timestamp": "2026-10-13T16:47:43Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Trablus_Antla%C5%9Fmas%C4%B1?oldid=38240558",
+    "redirected_from": "Trablus Antlaşması",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Trablus Antlaşması",
+        "oldid": 38240558,
+        "permalink": "https://tr.wikipedia.org/wiki/Trablus_Antla%C5%9Fmas%C4%B1?oldid=38240558"
+      }
+    ],
+    "record_id": "trablus-antlasmasi"
+  }
+}

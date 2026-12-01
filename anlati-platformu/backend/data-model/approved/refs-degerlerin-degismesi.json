@@ -1,0 +1,25 @@
+{
+  "record_id": "degerlerin-degismesi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "beklenti-etkisi",
+      "title": "Beklenti etkisi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ekolojik-sistemler-teorisi",
+      "title": "Ekolojik sistemler teorisi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "film-teorisi",
+      "title": "Film Teorisi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

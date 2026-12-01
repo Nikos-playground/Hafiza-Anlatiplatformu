@@ -1,0 +1,64 @@
+{
+  "id": "kirpi-ikilemi",
+  "type": "E5_Event",
+  "title": "Kirpi ikilemi",
+  "time_span": {
+    "begin": "1788",
+    "end": "1909"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "antropoloji",
+  "core_sentence": "Kirpi ikilemi, yakın ilişkinin zorlukları hakkında bir metafordur.",
+  "detail_sentences": [
+    "Kirpi ikilemi, yakın ilişkinin zorlukları hakkında bir metafordur.",
+    "Soğuk havalarda bir grup kirpinin ısıyı paylaşmak için birbirine yaklaşmaya çalıştığı bir durumu tanımlar.",
+    "Ancak keskin dikenleriyle birbirlerine zarar vermekten kaçınamayacakları için ayrı kalmaları gerekir.",
+    "Hepsi yakın bir karşılıklı ilişki niyetini paylaşsalar da, kaçınamayacakları nedenlerden dolayı bu gerçekleşmeyebilir.",
+    "Hem Arthur Schopenhauer hem de Sigmund Freud, bu durumu, bireyin toplumdaki diğerlerine göre durumu olarak hissettiklerini tanımlamak için kullandılar.",
+    "Kirpi ikilemi, iyi niyete rağmen, insan yakınlığının önemli karşılıklı zarar olmadan gerçekleşemeyeceğini öne sürer.",
+    "Kirpi ikilemi, içe dönüklüğü ve kendi kendine empoze edilen izolasyonu açıklamak için kullanılır.",
+    "Arthur Schopenhauer (22 Şubat 1788, Danzig - 21 Eylül 1860, Frankfurt) Alman filozof, yazar ve eğitmendir.",
+    "Soğuk bir kış günü, birkaç kirpi, donmalarını önlemek için karşılıklı sıcaklıkları aracılığıyla oldukça sıkı bir şekilde birbirine sokuldu.",
+    "Ama kısa süre sonra dikenlerinin birbirleri üzerindeki etkisini hissettiler ve bu da onları tekrar uzaklaştırdı.",
+    "Şimdi, ısınma ihtiyacı onları bir kez daha bir araya getirdiğinde, birbirleri için en uygun mesafeyi bulana kadar tekrarlandı.",
+    "Böylece, insanların hayatlarının boşluğundan ve monotonluğundan doğan toplum ihtiyacı onları bir araya getirir; ancak nahoş ve itici nitelikleri onları bir kez daha birbirlerinden ayırır.",
+    "Sonunda keşfettikleri ve bir arada olmalarını sağlayan ortalama mesafe, nezaket ve görgü kurallarıdır.",
+    "Buna uymayanlara İngiltere'de \"mesafeni koru!\" deniyor.",
+    "Bu sayede, karşılıklı sıcaklık ihtiyacının yalnızca kusurlu bir şekilde karşılanacağı doğrudur, ancak diğer yandan, tüylerin dikeni hissedilmeyecektir.",
+    "Yine de kendi iç sıcaklığı çok olan kimse, sıkıntı ve sıkıntı vermekten veya almaktan kaçınmak için toplumdan uzak durmayı tercih edecektir.",
+    "Sigmund Freud psikolojinin en önemli alt dallarından biri olan psikanaliz biliminin kurucusu olan Avusturya doğumlu Yahudi nörologdur.",
+    "Freud, 1909 yılında Amerika Birleşik Devletleri'ne yaptığı geziyi şöyle ifade etmiştir: \"Bir yabanıl kirpiyi görmek ve bazı dersler vermek için ABD'ye gidiyorum.\" Sosyal psikolojik araştırma.",
+    "İkilem, çağdaş psikolojide ampirik bir ilgi görmüştür.",
+    "Jon Maner ve meslektaşları (Nathan DeWall, Roy Baumeister ve Mark Schaller), insanların dışlanmaya nasıl tepki verdiğini inceleyen birtakım deneyin sonuçlarını yorumlarken Schopenhauer'ın kirpi ikilemine atıfta bulundular.",
+    "Çalışma, sosyal dışlanma yaşayan katılımcıların başkalarıyla yeni sosyal bağlar arama olasılıklarının daha yüksek olduğunu gösterdi.",
+    "Kirpi ikilemine Neon Genesis Evangelion da dahil olmak üzere birçok eserde atıfta bulunulmuştur.",
+    "Ödüllü kısa film Henry, kirpi ikileminin modernist bir versiyonudur: Bu hikâyede kirpi, sonunda sosyal rahatlığı bir kaplumbağa, yani kirpinin omurgalarına karşı savunmasız olan bir sosyal yaratık aracılığıyla bulur.",
+    "Orijinal ikilem bağlamında, bu, insanın sosyal tercihlerindeki değişkenlik ihtiyacını temsil etmek için alınabilir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Kirpi_ikilemi?oldid=35080512",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:52:35Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Kirpi ikilemi](https://tr.wikipedia.org/wiki/Kirpi_ikilemi?oldid=35080512) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Kirpi ikilemi",
+    "oldid": 35080512,
+    "revision_timestamp": "2025-03-06T10:12:09Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Kirpi_ikilemi?oldid=35080512",
+    "redirected_from": "Kirpi ikilemi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Kirpi ikilemi",
+        "oldid": 35080512,
+        "permalink": "https://tr.wikipedia.org/wiki/Kirpi_ikilemi?oldid=35080512"
+      }
+    ],
+    "record_id": "kirpi-ikilemi"
+  }
+}

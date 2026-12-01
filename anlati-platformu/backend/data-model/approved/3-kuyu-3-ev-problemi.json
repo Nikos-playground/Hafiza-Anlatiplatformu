@@ -1,0 +1,67 @@
+{
+  "id": "3-kuyu-3-ev-problemi",
+  "type": "E5_Event",
+  "title": "3 kuyu 3 ev problemi",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "mantik",
+  "core_sentence": "3 kuyu – 3 ev problemi (), grafik teorisinde klasik bir örnek olarak ele alınan ve düzlem üzerinde çözülemediği matematiksel olarak kanıtlanmış bir problemdir.",
+  "detail_sentences": [
+    "3 kuyu – 3 ev problemi (), grafik teorisinde klasik bir örnek olarak ele alınan ve düzlem üzerinde çözülemediği matematiksel olarak kanıtlanmış bir problemdir.",
+    "Problem, grafik teorisinde tam iki parçalı grafik olan K₃,₃ ile modellenir ve düzlemsel olmayan grafiklerin temel örneklerinden biri olarak kabul edilir.",
+    "Problem, üç adet kuyu ve üç adet evin bulunduğu bir düzeni konu alır.",
+    "Her evin her kuyuya bağlanması gerekmekte, çizilen bağlantı çizgilerinin birbirini kesmemesi ve bağlantıların ortak kullanılmaması şart koşulmaktadır.",
+    "Amaç, bu koşullar altında tüm evleri kuyulara bağlayan bir düzen kurmaktır.",
+    "Bu kurallar altında problemin düz bir yüzey üzerinde çözülemediği gösterilmiştir.",
+    "Problem grafik teorisi kullanılarak modellenebilir.",
+    "Evler ve kuyular iki ayrı köşe kümesi olarak ele alındığında, her evin her kuyuya bağlanması gerektiği için ortaya çıkan yapı tam iki parçalı bir grafiktir.",
+    "Bu grafik literatürde K₃,₃ olarak adlandırılır.",
+    "K₃,₃ grafiği altı köşeden (üç ev ve üç kuyu) ve dokuz kenardan oluşur.",
+    "Temel soru, bu grafiğin düzlem üzerinde kenarları kesişmeden çizilip çizilemeyeceğidir.",
+    "Bu problem, düzlemsel olmayan çizgelerin karakterizasyonunu veren Kuratowski teoremi ile doğrudan ilişkilidir.",
+    "Düzlemsel grafikler için geçerli olan Euler formülü şu şekildedir: V − E + F = 2 Burada V köşe sayısını, E kenar sayısını ve F yüz sayısını ifade eder.",
+    "K₃,₃ grafiği tek sayılı çevrimler içermez.",
+    "Bu nedenle grafikte oluşabilecek her yüz en az dört kenarla çevrilidir.",
+    "Düzlemsel bir grafikte her kenar iki yüzü sınırladığı için aşağıdaki eşitsizlik elde edilir: 4F ≤ 2E Buradan F ≤ E/2 sonucu elde edilir.",
+    "Bu eşitsizlik Euler formülünde yerine konulduğunda: V − E + E/2 ≥ 2 eşitsizliği ortaya çıkar.",
+    "K₃,₃ grafiği için V = 6 ve E = 9 değerleri kullanıldığında: 6 − 9/2 = 1,5 sonucu elde edilir.",
+    "Bu değer Euler formülünün gerektirdiği 2 değerinden küçüktür ve bir çelişki oluşturur.",
+    "Ortaya çıkan bu çelişki, K₃,₃ grafiğinin düzlemsel olmadığını gösterir.",
+    "Dolayısıyla 3 kuyu – 3 ev problemi, düz bir yüzey üzerinde ve çizgiler kesişmeden çözülemez.",
+    "Bu durum, bireysel çizim yöntemlerinden bağımsız olarak matematiksel yapının doğasından kaynaklanmaktadır.",
+    "Problem, düzlem dışına çıkıldığında çözülebilir.",
+    "Üç boyutlu uzayda bağlantılardan birinin alttan geçirilmesi, yüzeyin delinerek arka tarafın kullanılması veya küresel bir yüzey üzerinde çizim yapılması durumunda çözüm mümkündür.",
+    "Ancak bu yaklaşımlar, problemin klasik tanımında yer alan kuralları ihlal eder.",
+    "3 kuyu – 3 ev problemi, Kuratowski teoreminin bilinen örneklerinden biridir.",
+    "Bu teoreme göre bir grafik, K₅ veya K₃,₃ grafiğini altgraf olarak içeriyorsa düzlemsel değildir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/3_kuyu_3_ev_problemi?oldid=37157960",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T21:10:34Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - 3 kuyu 3 ev problemi](https://tr.wikipedia.org/wiki/3_kuyu_3_ev_problemi?oldid=37157960) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "3 kuyu 3 ev problemi",
+    "oldid": 37157960,
+    "revision_timestamp": "2026-05-13T18:41:54Z",
+    "permalink": "https://tr.wikipedia.org/wiki/3_kuyu_3_ev_problemi?oldid=37157960",
+    "redirected_from": "3 kuyu 3 ev problemi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "3 kuyu 3 ev problemi",
+        "oldid": 37157960,
+        "permalink": "https://tr.wikipedia.org/wiki/3_kuyu_3_ev_problemi?oldid=37157960"
+      }
+    ],
+    "record_id": "3-kuyu-3-ev-problemi"
+  }
+}

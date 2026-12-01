@@ -1,0 +1,26 @@
+{
+  "record_id": "irak-2003",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "vietnam-1955",
+      "title": "Vietnam Savaşı",
+      "score": 0.7
+    },
+    {
+      "id": "dokuzeylul-2001",
+      "type": "E5_Event",
+      "title": "11 Eylül saldırıları",
+      "score": 0.6,
+      "reason": "Terör ve savaş"
+    },
+    {
+      "id": "arap-2010",
+      "type": "E5_Event",
+      "title": "Arap Baharı",
+      "score": 0.6,
+      "reason": "Orta Doğu"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

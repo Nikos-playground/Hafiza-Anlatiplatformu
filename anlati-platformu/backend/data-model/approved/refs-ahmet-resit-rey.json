@@ -1,0 +1,25 @@
+{
+  "record_id": "ahmet-resit-rey",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "amanvermez-avni",
+      "title": "Amanvermez Avni",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "namik-kemal",
+      "title": "Nâmık Kemal",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "turk-edebiyatinda-roman",
+      "title": "Türk edebiyatında roman",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

@@ -1,0 +1,50 @@
+{
+  "record_id": "theodore-maiman",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "nobel-edebiyat-odulu-sahipleri-listesi",
+      "title": "Nobel Edebiyat Ödülü sahipleri listesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: alanında"
+    },
+    {
+      "id": "nobel-ekonomi-odulu-sahipleri-listesi",
+      "title": "Nobel Ekonomi Ödülü sahipleri listesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: alanında"
+    },
+    {
+      "id": "bilim-radyo-1895",
+      "title": "Radyo: Marconi",
+      "score": 0.99,
+      "reason": "Ortak kavram: ödülü"
+    },
+    {
+      "id": "nikola-tesla",
+      "title": "Nikola Tesla",
+      "score": 0.99,
+      "reason": "Ortak kavram: etti"
+    },
+    {
+      "id": "kathy-reichs",
+      "title": "Kathy Reichs",
+      "score": 0.99,
+      "reason": "Ortak kavram: etti"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "alfred-radcliffe-brown",
+      "title": "Alfred Radcliffe-Brown",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kaliforniya-universitesi-los-angeles",
+      "title": "Kaliforniya Üniversitesi (Los Angeles)",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

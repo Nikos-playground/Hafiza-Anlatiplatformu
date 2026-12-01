@@ -1,0 +1,49 @@
+{
+  "record_id": "romantizm",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "beowulf",
+      "title": "Beowulf",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "karakter-sanat",
+      "title": "Karakter (sanat)",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kirmizi-ringa-baligi",
+      "title": "Kırmızı ringa balığı",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "korku-kurgu",
+      "title": "Korku kurgu",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "natty-bumppo",
+      "title": "Natty Bumppo",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "pamuk-prenses-ve-yedi-cuceler",
+      "title": "Pamuk Prenses ve Yedi Cüceler",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "viktorya-edebiyati",
+      "title": "Viktorya edebiyatı",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

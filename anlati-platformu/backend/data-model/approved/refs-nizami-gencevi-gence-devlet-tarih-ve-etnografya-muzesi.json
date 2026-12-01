@@ -1,0 +1,37 @@
+{
+  "record_id": "nizami-gencevi-gence-devlet-tarih-ve-etnografya-muzesi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "genel-kriz",
+      "title": "Genel Kriz",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "sigiliografya",
+      "title": "Sigiliografya",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "tarih-resmi",
+      "title": "Tarih resmi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "tufan-tarih",
+      "title": "Tufan (tarih)",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "vasa-gemi",
+      "title": "Vasa (gemi)",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

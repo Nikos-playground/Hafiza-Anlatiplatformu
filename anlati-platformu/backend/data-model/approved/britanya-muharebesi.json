@@ -1,0 +1,53 @@
+{
+  "id": "britanya-muharebesi",
+  "type": "E5_Event",
+  "title": "Britanya Muharebesi",
+  "time_span": {
+    "begin": "1940",
+    "end": "1940"
+  },
+  "actors": [],
+  "place": "İngiltere",
+  "discipline": "tarih",
+  "core_sentence": "Britanya Savaşı (İngilizce: Battle of Britain), Alman Hava Kuvvetleri olan Luftwaffe'nin Kraliyet Hava Kuvvetlerine karşı, Birleşik Krallık'a yönelik planlanmış çıkarma ve işgal harekâtını gerçekleştirmek için hava üstünlüğü elde etmek amacıyla giriştiği hava savaşlarıdır.",
+  "detail_sentences": [
+    "Britanya Savaşı (İngilizce: Battle of Britain), Alman Hava Kuvvetleri olan Luftwaffe'nin Kraliyet Hava Kuvvetlerine karşı, Birleşik Krallık'a yönelik planlanmış çıkarma ve işgal harekâtını gerçekleştirmek için hava üstünlüğü elde etmek amacıyla giriştiği hava savaşlarıdır.",
+    "Alman Hava Kuvvetleri (Luftwaffe), Britanya Adaları'na saldırılara 10 Temmuz 1940 tarihinde başladı.",
+    "Kraliyet Hava Kuvvetlerini (RAF) imha edemeyen Alman Hava Kuvvetleri (Luftwaffe), 31 Ekim 1940 tarihinde saldırılarına son verdi.",
+    "Kraliyet Hava Kuvvetlerinin imha edilememesi üzerine Almanya'nın hazırlamış olduğu İngiltere'ye karadan saldırı planı olan Denizaslanı Harekâtı iptal edildi.",
+    "Hitler ve Wehrmacht, Kraliyet Hava Kuvvetleri etkisiz hale getirilmeden Büyük Britanya adasına amfibik bir saldırı yapmanın olanaksız olduğunu biliyorlardı.",
+    "Britanya Savaşı'nın ikincil amaçları ise İngiliz uçak üretim tesislerini yok etmek, yer hedeflerine zarar vermek, politik önemi olan alanlara saldırmak ve İngiliz halkını korkutarak teslimiyet sürecini hızlandırmaktı.",
+    "Birleşik Krallık Ordusu radar sistemini henüz kullanmaya başlamıştır.",
+    "Bu radarlar düşman uçağını 4–5&nbsp;km öteden görebilmiş, böylece Birleşik Krallık birlikleri hazırlıklı olmuştur.",
+    "Dünya tarihinde radarın kullanıldığı ilk savaş olarak tarihe geçmiştir.",
+    "Havada kazanılan zafer sonrasında Winston Churchill, RAF pilotları için şunları söylemiştir; Savaş tarihinde hiçbir vakit bu kadar çok kişi bu kadar az kişiye bu kadar şey borçlu olmamıştır.",
+    "Birleşik Krallık'ın ada konumunda olması ve o dönemin en büyük donanmasına sahip olması ülkenin güvenliğini sağlamıştır.",
+    "Britanya Savaşının başarısızlığı adanın işgal edilemeyeceğini göstermiştir.",
+    "Daha sonra Hitler gözünü doğuya, Sovyetler Birliği'ne çevirmiş ve Barbarossa Harekatını başlatmıştır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Britanya_Muharebesi?oldid=36890361",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:44:17Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Britanya Muharebesi](https://tr.wikipedia.org/wiki/Britanya_Muharebesi?oldid=36890361) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Britanya Muharebesi",
+    "oldid": 36890361,
+    "revision_timestamp": "2026-03-10T16:48:39Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Britanya_Muharebesi?oldid=36890361",
+    "redirected_from": "Britanya Muharebesi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Britanya Muharebesi",
+        "oldid": 36890361,
+        "permalink": "https://tr.wikipedia.org/wiki/Britanya_Muharebesi?oldid=36890361"
+      }
+    ],
+    "record_id": "britanya-muharebesi"
+  }
+}

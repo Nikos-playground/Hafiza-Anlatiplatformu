@@ -1,0 +1,26 @@
+{
+  "record_id": "islam-ms610",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "hicret-ms622",
+      "title": "Hicret: Medine'ye göç",
+      "score": 0.7
+    },
+    {
+      "id": "milano-ms313",
+      "type": "E5_Event",
+      "title": "Milano Fermanı: din özgürlüğü",
+      "score": 0.6,
+      "reason": "Din ve devlet"
+    },
+    {
+      "id": "endulus-711",
+      "type": "E5_Event",
+      "title": "Endülüs'ün fethi",
+      "score": 0.6,
+      "reason": "İslam ve Avrupa"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

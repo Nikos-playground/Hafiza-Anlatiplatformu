@@ -1,0 +1,52 @@
+{
+  "id": "cogito-ergo-sum",
+  "type": "E5_Event",
+  "title": "Cogito ergo sum",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "felsefe",
+  "core_sentence": "Cogito, ergo sum (Fransızca: Je pense, donc je suis; Türkçe: Düşünüyorum, öyleyse varım), René Descartes'ın Batı rasyonalizminin kurucu elementi olan felsefi sözünün Latince hâlidir.",
+  "detail_sentences": [
+    "Cogito, ergo sum (Fransızca: Je pense, donc je suis; Türkçe: Düşünüyorum, öyleyse varım), René Descartes'ın Batı rasyonalizminin kurucu elementi olan felsefi sözünün Latince hâlidir.",
+    "Descartes önce dört kural saptadı: Açık seçik ve belirgin fikirler dışında hiçbir şeyi kabul etmemek.",
+    "Her sorunu çözümü için gerekli sayıda parçalara ayırmak.",
+    "Düşünceleri basitten karmaşığa doğru sıralamak.",
+    "Gözden kaçmış bir şey olup olmadığını sürekli kontrol etmek.",
+    "Sonra bu kuralları izleyerek şöyle düşündü: Duyularımız bazen bizi aldattığına göre, hiçbir şeyin göründüğü gibi olmadığını farz etmeliyim.",
+    "Burada sobanın karşısında oturduğumu nasıl bilebilirim.",
+    "Rüya ya da hayal görüyor olabilirim.",
+    "Ya da muzip bir şeytan benimle oyun oynuyor olabilir.",
+    "Kuşku duymayacağım tek şey, bir şey düşünüyor olmam.",
+    "Rüya gördüğümü, benimle alay edildiğini ya da bir bedenim olmadığını düşünsem bile bu böyle.",
+    "Descartes düşünmek için var olmak gerektiğinin kanâtine vardı."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında. Artık cümleler denetimde kaldırıldı.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Cogito_ergo_sum?oldid=38382921",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:22:04Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Cogito ergo sum](https://tr.wikipedia.org/wiki/Cogito_ergo_sum?oldid=38382921) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Cogito ergo sum",
+    "oldid": 38382921,
+    "revision_timestamp": "2026-10-31T17:17:38Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Cogito_ergo_sum?oldid=38382921",
+    "redirected_from": "Cogito ergo sum",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Cogito ergo sum",
+        "oldid": 38382921,
+        "permalink": "https://tr.wikipedia.org/wiki/Cogito_ergo_sum?oldid=38382921"
+      }
+    ],
+    "record_id": "cogito-ergo-sum"
+  }
+}

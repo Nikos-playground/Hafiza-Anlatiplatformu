@@ -1,0 +1,50 @@
+{
+  "record_id": "george-orwell",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "bin-dokuz-yuz-seksen-dort",
+      "title": "Bin Dokuz Yüz Seksen Dört",
+      "score": 0.99,
+      "reason": "Ortak kavram: adlı"
+    },
+    {
+      "id": "katalonya-ya-selam",
+      "title": "Katalonya'ya Selam",
+      "score": 0.99,
+      "reason": "Ortak kavram: karşı"
+    },
+    {
+      "id": "diyalektik-materyalizm",
+      "title": "Diyalektik materyalizm",
+      "score": 0.99,
+      "reason": "Ortak kavram: kez"
+    },
+    {
+      "id": "mustafa-kemal-ataturk-3",
+      "title": "Mustafa Kemal Atatürk",
+      "score": 0.99,
+      "reason": "Ortak kavram: adlı"
+    },
+    {
+      "id": "kuantum-mekanigi-tarihi",
+      "title": "Kuantum mekaniği tarihi",
+      "score": 0.99,
+      "reason": "Ortak kavram: şeklinde"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "korkuluk-mantik-hatasi",
+      "title": "Korkuluk mantık hatası",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "seksen-yil-savasi",
+      "title": "Seksen Yıl Savaşı",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

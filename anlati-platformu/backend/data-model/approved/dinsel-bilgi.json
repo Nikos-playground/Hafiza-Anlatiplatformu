@@ -1,0 +1,69 @@
+{
+  "id": "dinsel-bilgi",
+  "type": "E5_Event",
+  "title": "Dinsel bilgi",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "din",
+  "core_sentence": "Dinsel bilgi, bilenle bilinen arasındaki bağın, bu iki unsurun dışında aşkın bir varlığa olan itikatla, inançla kurulan bilgi türüdür.",
+  "detail_sentences": [
+    "Dinsel bilgi, bilenle bilinen arasındaki bağın, bu iki unsurun dışında aşkın bir varlığa olan itikatla, inançla kurulan bilgi türüdür.",
+    "Bu bilgi, tanrı ile inanan arasında bir inanç bağı olması bakımından özneldir.",
+    "Fizik yasalarının ötesinde bir yaklaşım olduğu için metafizik (Fizikötesi) bilgiler olarak da değerlendirilirler.",
+    "Din bilgisinin temel mantığı; evreni ve beni yaratan aşkın varlık (genellikle tanrı) en doğru bilgiye sahiptir, \"O halde doğru bilgi için onu dinlemeliyim, ona yönelmeliyim.\" düşüncesinden kaynaklanır.",
+    "İnanç esasına dayanan din bilgisi dogmatiktir.",
+    "Yani dogmalar, tartışılmaz, kendilerinden kuşku duyulamaz.",
+    "Ancak mutlaklık o inanç sistemine inananlar arasındadır.",
+    "Bir başka inanç nüansı için yine ve ancak kendi inançları mutlaktır.",
+    "Bu açıdan bakıldığında, tüm mutlaklık iddialarına karşın, din bilgisi de görelidir.",
+    "Din bilgisinin doğruluk değeri; doğaya uygunlukta aranmaz.",
+    "Doğa din bilgisine uymuyorsa, yanlış, bilgide değil doğadadır.",
+    "Kendi içinde mantıksal bir tutarlılık taşımaktadır.",
+    "Ayrıca düzenleyici, yaptırımcı bir güce de sahiptir.",
+    "Aşkın varlık ve evrene ait temel dogmalar vardır.",
+    "Bunlar tartışmasız ve kuşkusuz kabul edilmek zorundadır.",
+    "İnançlar sistemi dinin, en durağan, en sabit, en mutlak bilgilerini oluşturur.",
+    "Aynı dine ait mezhep arasında bile genel bir uzlaşı söz konusudur.",
+    "Aşkın varlığa karşı kulluk görevinin yerine getirilmesi için yapılması gerekenlerdir.",
+    "Aynı mezhep ve tarikatlar bazında mutlak olan ibadet bilgileri, farklı tarikat ve mezheplerde çelişen davranışlar bile içerebilmektedir.",
+    "Bunun da ötesinde, zaman içinde de ibadetlere ilişkin değişiklikler söz konusu olabilmektedir.",
+    "Yani din bilgisinin az çok mutlaklık içeren ama aynı ölçüde değişebilen kesimidirler.",
+    "Aşkın varlığa inanmanın, ona ibadetin yanı sıra dinler; insanlara kendi kurallarına göre bir toplumsal düzen (hukuk) ve vicdani tavır (ahlak) önerirler.",
+    "Hatta önermekle de kalmaz bunu yaşama geçirmek için zorlayıcı da olurlar.",
+    "Hukuk ve ahlaka ait bilgiler din bilgileri içinde en az mutlak olanlardır.",
+    "Çünkü din yaygınlaştığı ölçüde farklı toplumsal kültürlerin etkisiyle, farklı yaşam biçimlerine dönüşür.",
+    "Hem yer, hem de zamana göre değişerek mutlak olmaktan uzaklaşırlar.",
+    "Özellikle de günümüz laik toplumlarında din, bir yaşam biçimi olmaktan çok, vicdan olayı biçimine dönüşerek tanrı ile insan arasında bir ilişki ve bilgi biçimine dönüşmüştür.",
+    "Ancak değişmez değil tersine görelidir.",
+    "Bilgi Gündelik bilgi Teknik bilgi Sanat bilgisi Bilimsel bilgi Felsefi bilgi"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Dinsel_bilgi?oldid=23726009",
+  "license": "CC-BY-SA-3.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:47:48Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Dinsel bilgi](https://tr.wikipedia.org/wiki/Dinsel_bilgi?oldid=23726009) sayfasından alınmış olup, CC-BY-SA-3.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Dinsel bilgi",
+    "oldid": 23726009,
+    "revision_timestamp": "2020-10-11T23:51:38Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Dinsel_bilgi?oldid=23726009",
+    "redirected_from": "Dinsel bilgi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Dinsel bilgi",
+        "oldid": 23726009,
+        "permalink": "https://tr.wikipedia.org/wiki/Dinsel_bilgi?oldid=23726009"
+      }
+    ],
+    "record_id": "dinsel-bilgi"
+  }
+}

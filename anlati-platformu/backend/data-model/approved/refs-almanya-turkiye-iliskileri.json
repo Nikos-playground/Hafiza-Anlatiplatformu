@@ -1,0 +1,50 @@
+{
+  "record_id": "almanya-turkiye-iliskileri",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "azerbaycan-turkiye-iliskileri",
+      "title": "Azerbaycan-Türkiye ilişkileri",
+      "score": 0.99,
+      "reason": "Ortak kavram: süregelen"
+    },
+    {
+      "id": "izmir-ekonomi-universitesi",
+      "title": "İzmir Ekonomi Üniversitesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: avrupa"
+    },
+    {
+      "id": "cin-turkiye-iliskileri",
+      "title": "Çin-Türkiye ilişkileri",
+      "score": 0.99,
+      "reason": "Ortak kavram: ilişkileri"
+    },
+    {
+      "id": "soguk-1947",
+      "title": "Soğuk Savaş",
+      "score": 0.99,
+      "reason": "Ortak kavram: süregelen"
+    },
+    {
+      "id": "turkiye-yugoslavya-iliskileri",
+      "title": "Türkiye-Yugoslavya ilişkileri",
+      "score": 0.99,
+      "reason": "Ortak kavram: arasındaki"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "arap-birligi",
+      "title": "Arap Birliği",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "tobb-ekonomi-ve-teknoloji-universitesi",
+      "title": "TOBB Ekonomi ve Teknoloji Üniversitesi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

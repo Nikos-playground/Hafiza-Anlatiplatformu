@@ -1,0 +1,49 @@
+{
+  "record_id": "ukrayna-tarihi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "antikaci",
+      "title": "Antikacı",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "hirvatistan-tarihi",
+      "title": "Hırvatistan tarihi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "mayapan",
+      "title": "Mayapán",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "nekropol",
+      "title": "Nekropol",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "sovyetler-birligi-nde-lgbti-tarihi",
+      "title": "Sovyetler Birliği'nde LGBTİ+ tarihi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "sozlu-tarih",
+      "title": "Sözlü tarih",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ziriler",
+      "title": "Zîrîler",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

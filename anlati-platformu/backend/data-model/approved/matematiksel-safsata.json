@@ -1,0 +1,55 @@
+{
+  "id": "matematiksel-safsata",
+  "type": "E5_Event",
+  "title": "Matematiksel safsata",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "mantik",
+  "core_sentence": "Matematiksel safsata, aslında ilk bakışta ispatlanmış gibi görünmesine rağmen incelendiğinde hatalı şekilde ispatlandığı ve aslında doğru olmadığı görülen yanılgılardır.",
+  "detail_sentences": [
+    "Matematiksel safsata, aslında ilk bakışta ispatlanmış gibi görünmesine rağmen incelendiğinde hatalı şekilde ispatlandığı ve aslında doğru olmadığı görülen yanılgılardır.",
+    "Bazı örneklerde hatalı muhakeme yapıldığı halde doğru sonuca ulaşıldığı durumlar olabilir.",
+    "Her iki örnekte de, paydaki sayının birler basamağı ile paydadaki sayının onlar basamağı sadeleştirilmiş ve rastlantısal olarak doğru sonuca varılmıştır.",
+    "Lakin bu işlemin herhangi bir matematiksel dayanağı ya da mantıklı bir izahı yoktur.",
+    "Eşitliğin her iki tarafı a ile çarpılırken, b'nin karesi çıkarılır.",
+    "Denklemde iki kare farkı ve ortak paranteze alma uygulanır; böylelikle en büyük ortak bölenler sadeleştirilmek istenir.",
+    "Sadeleştirme sırasında sıfıra bölme kuralı ihlal edilince 2=1\\!",
+    "Öncelikle, bu denklemin zaman içinde çoğu matematikçi tarafından değeri kaybettirilmiştir ve bu denklem kesinlikle doğru bilgiler içermez .",
+    "Bu denklem bazı matematiksel sabitler ile de sağlanmaktadır; ancak doğruluğu kanıtlanmamıştır.",
+    "Çünkü, bir sayının sıfıra bölümü tanımsız olduğundan ve eşitliğin her iki tarafı, a-b=0\\!",
+    "Bir denklem eğerki hiçbir veri olmadan başlatılırsa (örneğin: a=b\\! ) denkleme sayı geldiği dizede eğer matematiksel bir yanlış var ise bu denkleme devam edilemez.",
+    "Buradaki denklem de sayısal veri olmadan başlatılmaktadır.",
+    "Yine a ve b bilinmezlerine 0 (sıfır) konduğunda denklik sağlanıyorsa da 3. dizeden itibaren denklem bozulmaktadır.",
+    "Doğrusu: 1 > -1\\, Yanlışlar. \\textstyle\\sqrt{xy} = \\sqrt{x}\\sqrt{y} ifadesi yalnızca x ve y notasyonlarının reel sayı olduğu durumlarda geçerlidir.",
+    "Notasyonlar negatif olduğunda denklem işlemez hale gelmektedir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Matematiksel_safsata?oldid=32950309",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T21:06:18Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Matematiksel safsata](https://tr.wikipedia.org/wiki/Matematiksel_safsata?oldid=32950309) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Matematiksel safsata",
+    "oldid": 32950309,
+    "revision_timestamp": "2024-05-30T19:23:43Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Matematiksel_safsata?oldid=32950309",
+    "redirected_from": "Matematiksel safsata",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Matematiksel safsata",
+        "oldid": 32950309,
+        "permalink": "https://tr.wikipedia.org/wiki/Matematiksel_safsata?oldid=32950309"
+      }
+    ],
+    "record_id": "matematiksel-safsata"
+  }
+}

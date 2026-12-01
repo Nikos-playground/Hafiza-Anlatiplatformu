@@ -1,0 +1,68 @@
+{
+  "id": "ic-grup-ve-dis-grup",
+  "type": "E5_Event",
+  "title": "İç grup ve dış grup",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "sosyoloji",
+  "core_sentence": "Sosyoloji ve sosyal psikolojide, iç gruplar, bir kişinin kendisini psikolojik olarak özdeşleştirdiği toplumsal gruplardır.",
+  "detail_sentences": [
+    "Sosyoloji ve sosyal psikolojide, iç gruplar, bir kişinin kendisini psikolojik olarak özdeşleştirdiği toplumsal gruplardır.",
+    "Dış gruplar ise tersine, bireyin kendini özdeşleştirmediği toplumsal gruplardır.",
+    "İnsanlar; akran grupları, aileler, spor takımları, siyasi partiler, cinsiyetler, dinler veya milletlerle kendini özdeşleştirebilir.",
+    "Toplumsal gruplarla ve kategorilerle psikolojik olarak özdeşleşme ile çeşitli olgular arasında ilişkiler bulgulanmıştır.",
+    "İç grup ve dış grup kavramlarının kullanımı, sosyal kimlik teorisini formüle etme çalışmaları sırasında Henri Tajfel ve arkadaşları tarafından popüler hale getirilmiştir.",
+    "İç grup ve dış grup kategorilerinin önemi, minimal grup paradigması adı verilen bir yöntem kullanılarak belirlenmektedir.",
+    "Tajfel ve meslektaşları, yaptıkları çalışmalarda, insanların belli bir tabloyu daha fazla beğenme gibi keyfi veya uydurulmuş özellikler temelinde oluşturulan gruplaştırmalarda bile dakikalar içinde kendi grubundan olanları diğerlerine tercih etme, kendi grubunu kayırma gibi eğilimleri ortaya çıkarabildiklerini bulgulamışlardır.",
+    "İnsanların iç grup ve dış grup üyeler olarak sınıflandırılması, çeşitli olgularla ilişkilendirilir.",
+    "İnsanların kişinin zihninde iç grup ve dış grup olarak sınıflandırılmasının ardından yapılacak olan herhangi bir karşılaştırma durumunda bireyler iç grupları ile dış gruplar arasındaki farklılıkları, iç grupları lehine algılamaktadır.",
+    "Kişi iç grup yanlılığı sebebiyle üyesi olduğu grubu daha üstün olarak görmekte, böylece dolaylı yoldan kendi üstünlüğünü vurgulamaktadır.",
+    "Bunun sonucunda, kişi kendisini daha olumlu değerlendirmekte ve benlik saygısı yükselmektedir.",
+    "Dış Grubu Küçük Görme ve Dış Gruba Yönelik Düşmanca Tutumlar.",
+    "Bireyler iç gruplarını olduğundan daha olumlu değerlendirme eğiliminde olmakla birlikte, dış grupları ise olduklarından daha olumsuz değerlendirme eğilimine sahiptirler.",
+    "Dış grup, iç grubun üyeleri için tehdit edici bir unsur olarak algılandığında ise dış gruba yönelik düşmanca tutumlar ortaya çıkmaktadır.",
+    "Bazı araştırmalar, dış gruba yönelik küçümseyici ya da düşmanca tutumların, bir dış grubun bir iç grubun hedeflerini engellediği veya engelliyor gibi algılandığı durumlarda meydana geldiğini ileri sürmektedir.",
+    "Hem iç grup yanlılığının hem de dış gruba yönelik küçümseme ve düşmanca tutumların ortaya çıkması bireyin iç grupla özdeşleşme derecesine bağlıdır.",
+    "Sosyal etki. (Ana madde: Sosyal etki) İnsanların iç grup üyelerinden etkilenme biçiminin, diğer insanlardan etkilenme biçimlerinden farklı olduğu bulgulanmıştır.",
+    "Yani, grup sınıflandırmasının psikolojik olarak belirgin olduğu koşullar altında, insanlar inançlarını grup içi sosyal normlara göre değiştireceklerdir.",
+    "Grup kutuplaşması kavramı, grup içerisinde yer almadan ya da grup ile etkileşime geçmeden önce daha çekingen ya da ılımlı olan bireylerin, grup içerisinde yer aldıktan sonra daha tepki vermeye eğilimli ve risk almaya açık hale geldiklerini ifade eden bir kavramdır.",
+    "İnsanların sosyal gruplara ayrılması, grup üyelerinin birbirine benzer olduğu algısını artırır.",
+    "Bunun bir sonucu, dış grup homojenliği etkisidir.Kişiler dış grup üyelerinin birbirine benzer kişilerden oluştuğunu ancak kendi grubunun üyelerinin çeşitlilik taşıdığını düşünme eğilimindedir; örneğin \"onların hepsi aynı\".",
+    "Bu etkinin, özellikle olumsuz özelliklerle ilgili olarak ortaya çıkması daha büyük olasılıktır.",
+    "Bazı durumlarda iç grup üyeleri de, olumlu özellikler bakımından birbirlerine benzer olarak algılanabilir.",
+    "Bu etkiye grup içi homojenlik etkisi denir.",
+    "Evrimsel psikolojide, grup içi kayırmacılık, grup seçilimi açısından avantaj sağladığı için gelişmiş bir mekanizma olarak görülmektedir.",
+    "Bu bağlamda, toplumsal grupların cinsiyet veya etnik köken gibi özellikler ile belirlenmesinin kültürel olmadığı ve bu kategorilerin grup süreçlerinin özünde olduğu öne sürülmüştür.",
+    "Bununla birlikte, bu kategorilerin toplumsal olduğunu ve toplumdaki kültürel değişikliklerle birlikte değişim gösterebildiği fikrini destekleyen karşıt bulgular da mevcuttur.",
+    "Davranışsal genetik alanında yapılan güncel çalışmalar, hem esnek hem de özcü sistemlerin bir arada bulunabilesini mümkün kılan biyolojik mekanizmaların var olabileceği fikri üzerinde durmaktadır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/%C4%B0%C3%A7_grup_ve_d%C4%B1%C5%9F_grup?oldid=38484337",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:14:55Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - İç grup ve dış grup](https://tr.wikipedia.org/wiki/%C4%B0%C3%A7_grup_ve_d%C4%B1%C5%9F_grup?oldid=38484337) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "İç grup ve dış grup",
+    "oldid": 38484337,
+    "revision_timestamp": "2026-11-05T23:14:05Z",
+    "permalink": "https://tr.wikipedia.org/wiki/%C4%B0%C3%A7_grup_ve_d%C4%B1%C5%9F_grup?oldid=38484337",
+    "redirected_from": "İç grup ve dış grup",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "İç grup ve dış grup",
+        "oldid": 38484337,
+        "permalink": "https://tr.wikipedia.org/wiki/%C4%B0%C3%A7_grup_ve_d%C4%B1%C5%9F_grup?oldid=38484337"
+      }
+    ],
+    "record_id": "ic-grup-ve-dis-grup"
+  }
+}

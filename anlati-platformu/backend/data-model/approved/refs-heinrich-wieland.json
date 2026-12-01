@@ -1,0 +1,49 @@
+{
+  "record_id": "heinrich-wieland",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "altun-tamgan-tarkan-yaziti",
+      "title": "Altun Tamgan Tarkan Yazıtı",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "atmosfer-kimyasi",
+      "title": "Atmosfer kimyası",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bates-yontemi",
+      "title": "Bates yöntemi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "beilby-madalyasi-ve-odulu",
+      "title": "Beilby Madalyası ve Ödülü",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bicimbilim",
+      "title": "Biçimbilim",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bilimde-romantizm",
+      "title": "Bilimde Romantizm",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bilimsel-yontem",
+      "title": "Bilimsel yöntem",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

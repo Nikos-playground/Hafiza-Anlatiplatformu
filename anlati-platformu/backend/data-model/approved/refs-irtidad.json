@@ -1,0 +1,50 @@
+{
+  "record_id": "irtidad",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "sam-bahari",
+      "title": "Şam Baharı",
+      "score": 0.99,
+      "reason": "Ortak kavram: hapis"
+    },
+    {
+      "id": "roma-cumhuriyeti",
+      "title": "Roma Cumhuriyeti",
+      "score": 0.99,
+      "reason": "Ortak kavram: örgütler"
+    },
+    {
+      "id": "uluslararasi-iliskiler",
+      "title": "Uluslararası ilişkiler",
+      "score": 0.99,
+      "reason": "Ortak kavram: edilen"
+    },
+    {
+      "id": "budizm",
+      "title": "Budizm",
+      "score": 0.99,
+      "reason": "Ortak kavram: kişi"
+    },
+    {
+      "id": "islam-dunyasi",
+      "title": "İslam dünyası",
+      "score": 0.99,
+      "reason": "Ortak kavram: slam"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "john-locke",
+      "title": "John Locke",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "tevhit-edebiyat",
+      "title": "Tevhit (edebiyat)",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

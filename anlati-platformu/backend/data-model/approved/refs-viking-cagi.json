@@ -1,0 +1,50 @@
+{
+  "record_id": "viking-cagi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "viking-ms793",
+      "title": "Viking çağı: Lindisfarne baskını",
+      "score": 0.99,
+      "reason": "Ortak kavram: boyunca"
+    },
+    {
+      "id": "bizans-imparatorlugu",
+      "title": "Bizans İmparatorluğu",
+      "score": 0.99,
+      "reason": "Ortak kavram: boyunca"
+    },
+    {
+      "id": "epik-dongu",
+      "title": "Epik Döngü",
+      "score": 0.99,
+      "reason": "Ortak kavram: boyunca"
+    },
+    {
+      "id": "avrupa-tarihi",
+      "title": "Avrupa tarihi",
+      "score": 0.99,
+      "reason": "Ortak kavram: çağı"
+    },
+    {
+      "id": "orta-cag-islam-dunyasinda-bilim",
+      "title": "Orta Çağ İslam dünyasında bilim",
+      "score": 0.99,
+      "reason": "Ortak kavram: boyunca"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "kadin-haklari",
+      "title": "Kadın hakları",
+      "score": 0.82,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "islam-kulturu",
+      "title": "İslam kültürü",
+      "score": 0.78,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

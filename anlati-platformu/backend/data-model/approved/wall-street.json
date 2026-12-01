@@ -1,0 +1,48 @@
+{
+  "id": "wall-street",
+  "type": "E5_Event",
+  "title": "Wall Street",
+  "time_span": {
+    "begin": "1653",
+    "end": "1703"
+  },
+  "actors": [],
+  "place": "Çin",
+  "discipline": "edebiyat",
+  "core_sentence": "2013 yapımı Para Avcısı (The Wolf of Wall Street) filmi, New Yorklu bir borsacı olan Jordan Belfort'un hikâyesini anlatan kara mizah türünde bir filmdir.",
+  "detail_sentences": [
+    "2013 yapımı Para Avcısı (The Wolf of Wall Street) filmi, New Yorklu bir borsacı olan Jordan Belfort'un hikâyesini anlatan kara mizah türünde bir filmdir.",
+    "Belfort, 1987'den 1998'e kadar Wall Street'te menkul kıymet dolandırıcılığı ve yolsuzluk yapan Lake Success, New York merkezli bir firma olan Stratton Oakmont'u yönetmiştir.",
+    "Wall Street faaliyetlerinin ekonomik etkileri dünya çapındadır.",
+    "Batıda Broadway ile doğuda South Street ve East River arasında sekiz şehir bloğu boyunca uzanır ve uzunluğu yaklaşık 600 metredir.",
+    "yüzyılda, burası köle pazarı ve menkul kıymet ticareti yeri olarak hizmet verdi ve 1703'ten itibaren New York'un belediye binasının (daha sonra Federal Hall oldu) bulunduğu yer oldu.",
+    "1653'ten 1699'a kadar caddede gerçek bir şehir duvarı vardı.",
+    "yüzyılda New Amsterdam'ın bir parçasıyken Hollandaca'da Het Cingel (\"Kemer\") olarak biliniyordu.",
+    "Birçok aracı kurum, borsalardaki işlerini desteklemek için yakınlarda ofisler açmıştı.",
+    "Cadde, birçok metro istasyonuna ve feribot terminaline yakındır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Wall_Street?oldid=37476118",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Wall Street](https://tr.wikipedia.org/wiki/Wall_Street?oldid=37476118) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Wall Street",
+    "oldid": 37476118,
+    "revision_timestamp": "2026-07-17T08:51:48Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Wall_Street?oldid=37476118",
+    "redirected_from": "Wall Street",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Wall Street",
+        "oldid": 37476118,
+        "permalink": "https://tr.wikipedia.org/wiki/Wall_Street?oldid=37476118"
+      }
+    ]
+  }
+}

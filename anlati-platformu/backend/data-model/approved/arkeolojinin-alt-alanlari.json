@@ -1,0 +1,67 @@
+{
+  "id": "arkeolojinin-alt-alanlari",
+  "type": "E5_Event",
+  "title": "Arkeolojinin alt alanları",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "Roma",
+  "discipline": "antropoloji",
+  "core_sentence": "Çoğu akademik disiplinde olduğu gibi, tipik olarak belirli bir yöntem veya malzeme türüne, coğrafi veya kronolojik odağa veya diğer tematik kaygılara odaklanarak betimlenen bir dizi arkeolojik alt disiplin vardır.",
+  "detail_sentences": [
+    "Çoğu akademik disiplinde olduğu gibi, tipik olarak belirli bir yöntem veya malzeme türüne, coğrafi veya kronolojik odağa veya diğer tematik kaygılara odaklanarak betimlenen bir dizi arkeolojik alt disiplin vardır.",
+    "Bazı uygarlıklar o kadar ilgi çekmiştir ki, bu uygarlıkların incelenmesi özel olarak adlandırılmıştır.",
+    "Bu alt disiplinler arasında Asuroloji (Mezopotamya), Hindoloji (Hindistan), Klasik arkeoloji (Yunan ve Roma) sayılabilir, Etrüskoloji (Etrürya), Mısıroloji (Mısır), Fenike-Kartaca arkeolojisi (Fenikeliler ve kolonileri) ve Sinoloji (Çin).",
+    "Arkeolojinin bir başka ana bölümü de aşağıdaki şekilde ayırt edilir: tarihsel arkeoloji, geride yazılı kayıtlar bırakan uygarlıkları inceler.",
+    "Bununla birlikte, bu terim genellikle yalnızca okuryazar toplumların sömürge etkisi olmadan ortaya çıktığı Avrupa ve Asya'da geçerlidir.",
+    "Okuryazarlığın nispeten geç ortaya çıktığı bölgelerde, arkeolojik kayıtları bölmek için başka terimler kullanmak daha uygundur.",
+    "Yarı okuryazarlık alanlarında kullanılan terimler ise; protohistorik arkeoloji, çok sınırlı yazılı kayıtlara sahip toplumların incelenmesini kapsayacak şekilde benimsenebilir.",
+    "Protohistorik sit alanlarına bir örnek, okuma yazma bilen Rusların ve okuma yazma bilmeyen Amerikan yerlileri ve Alaska yerlileri yerleşimlerini içeren kuzey Kaliforniya kıyısındaki Fort Ross'tur.",
+    "Etnoarkeoloji, arkeolojik açıdan ilgi çekici olan soyu tükenmiş toplumlara benzeyen modern toplumların arkeolojik amaçlarla incelenmesidir.",
+    "Eski toplumların yapısı ve değerleri hakkında maddi kalıntılarından sağlam sonuçlar çıkarmak genellikle zordur, çünkü sadece nesneler dilsizdir ve onları işleyen ve kullananlar hakkında çok az şey söyler, aynı zamanda tüm nesneler daha sonraki bir çağın bilim adamları tarafından ortaya çıkarılmak üzere hayatta kalmaz.",
+    "Etnoarkeoloji, örneğin, yaşayan bir yerleşimde kullanılan ne tür nesnelerin lerde veya korunabilecekleri diğer yerlerde biriktirildiğini ve bir nesnenin kullanıldığı yerin yakınına atılma olasılığının ne kadar olduğunu belirlemeye çalışır.",
+    "Tafonomi, nesnelerin zaman içinde nasıl çürüdüğü ve bozulduğunun incelenmesidir.",
+    "Bu bilgi eserlerin ve diğer nesnelerin yorumlanmasında kritik öneme sahiptir, böylece eski insanların çalışmaları daha sonra canlı yaratıkların ve ilkel güçlerin çalışmalarından ayırt edilebilir.",
+    "Zaman dönemi veya çalışma bölgesine göre ayırt edilen alt disiplinlerin seçici bir listesi şunları içerebilir: Afrika arkeolojisi, Amerika arkeolojisi, Avustralya arkeolojisi, Avrupa arkeolojisi: Bulguların bulunduğu yerle ilgili arkeolojik çalışmalara odaklanır.",
+    "Endüstriyel arkeoloji, Sanayi Devrimi'nin maddi kalıntılarının korunmasına veya işin arkeolojisine odaklanır.",
+    "Yakın Doğu arkeolojisi (bazen Orta Doğu arkeolojisi olarak da bilinir).",
+    "Yakın Doğu arkeolojisinin sonuçlarını İncil çalışmalarına uygulayan İncil arkeolojisi'ne de bakınız.",
+    "Ortaçağ arkeolojisi, on altıncı yüzyıla kadar Roma sonrası Avrupa arkeolojisinin incelenmesidir.",
+    "Ortaçağ sonrası arkeoloji, 16. yüzyıldan itibaren Avrupa'daki maddi kültürün incelenmesidir.",
+    "Modern arkeoloji modern toplumun arkeolojik yöntemler kullanılarak incelenmesidir, örneğin Tucson Çöp Projesi.",
+    "Tarihsel arkeoloji, hem maddi kanıtlar (yani eserler ve bağlamları) hem de belgesel kanıtlar (haritalar, fotoğraflar ve filmler dahil) kullanılarak geçmişin incelenmesidir.",
+    "Genellikle Amerika kıtası ile ilişkilendirilir.",
+    "Klasik arkeoloji geçmişin hem maddi kanıtlar (yani eserler ve bağlamları) hem de belgesel kanıtlar (haritalar, dönemin edebiyatı, diğer birincil kaynaklar vb. dahil) kullanılarak incelenmesidir.",
+    "Klasik arkeoloji özellikle Akdeniz bölgesi ile Yunanistan ve çevresindeki bölgelerin arkeolojisiyle ilgilidir.",
+    "Aşağıda diğer alt disiplinlerin bir listesi yer almaktadır.",
+    "Bunlardan bazıları kendi başlarına çalışma alanları değildir ve yalnızca daha büyük projelerde kullanılacak yöntemlerdir.",
+    "Özellikle savaş suçları ile ilişkili toplu katliamların araştırılmasında öne çıkmıştır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Arkeolojinin_alt_alanlar%C4%B1?oldid=35858758",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:52:47Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Arkeolojinin alt alanları](https://tr.wikipedia.org/wiki/Arkeolojinin_alt_alanlar%C4%B1?oldid=35858758) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Arkeolojinin alt alanları",
+    "oldid": 35858758,
+    "revision_timestamp": "2025-08-18T14:51:25Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Arkeolojinin_alt_alanlar%C4%B1?oldid=35858758",
+    "redirected_from": "Arkeolojinin alt alanları",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Arkeolojinin alt alanları",
+        "oldid": 35858758,
+        "permalink": "https://tr.wikipedia.org/wiki/Arkeolojinin_alt_alanlar%C4%B1?oldid=35858758"
+      }
+    ],
+    "record_id": "arkeolojinin-alt-alanlari"
+  }
+}

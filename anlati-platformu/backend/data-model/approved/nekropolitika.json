@@ -1,0 +1,52 @@
+{
+  "id": "nekropolitika",
+  "type": "E5_Event",
+  "title": "Nekropolitika",
+  "time_span": {
+    "begin": "1976",
+    "end": "2019"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "sosyoloji",
+  "core_sentence": "Nekropolitika, toplum bireylerinin yani insanların nasıl yaşayabileceğini ve nasıl ölmesi gerektiğini dikte etmek için sosyal ve politik gücün kullanılmasını içeren siyasal temelli bir kavramdır.",
+  "detail_sentences": [
+    "Nekropolitika, toplum bireylerinin yani insanların nasıl yaşayabileceğini ve nasıl ölmesi gerektiğini dikte etmek için sosyal ve politik gücün kullanılmasını içeren siyasal temelli bir kavramdır.",
+    "Nekropolitika teriminin ilk detaylı incelemeleri, yazar Achille Mbembe tarafından, 2003 tarihli bir makalesinde ve daha sonra 2019 tarihli bir kitabında incelenmiştir.",
+    "Genellikle, temeli Michel Foucault'a dayanan, insanların hayatlarını kontrol etmek için sosyal ve politik gücün kullanımıyla alakalı terim olan biyoiktidarın bir uzantısı olarak tartışılır.",
+    "Foucault biyo-iktidar ve biyopolitika kavramlarını ilk olarak 1976 tarihli The Will to Knowledge: The History of Sexuality Volume I adlı eserinde tartışır.",
+    "Biyo-iktidarı bir tür koruma mekanizması olarak sunar, ancak bu korumanın kendisini çoğu zaman normatif olmayan nüfuslara boyun eğdirme olarak gösterdiğinin altını çizer.",
+    "Foucault'a göre, belirli nüfusları daha değerli olarak önceliklendiren kurumların yaratılması ve sürdürülmesi, nüfus kontrolünün nasıl normalleştirildiğidir.",
+    "Mbembe'nin nekropolitika kavramı, çağdaş devlet tarafından destekli ölümün biyoiktidar ve biyopolitika teorileriyle açıklanamayacağını kabul eder ve \"nekroiktidar koşulları altında direniş, intihar, fedakarlık, kefaret, şehitlik ve özgürlük arasındaki çizgilerin bulanık olduğunu\" belirtir.",
+    "Jasbir Puar, \"ikincisi, varlığını birincinin sınırlarında ve aşırılığı aracılığıyla bilinir kılar; birincisi, ölüm ve öldürmeyle olan ilişkilerinin çokluğunu, ikincisinin çoğalmasını sağlamak için maskeler\" diyerek, biyopolitika ve nekropolitika tartışmalarının iç içe geçmesi gerektiğini savunur.",
+    "Mbembe, nekropolitikanın bir tür öldürme hakkından (Foucault'un droit de glaive) daha fazlası olduğu konusunda açıktı, aynı zamanda diğer insanları (bir ülkenin kendi vatandaşları dahil) ölüme maruz bırakma hakkı konusunda da açıktı.",
+    "Nekropolitika görüşüne sosyal veya sivil ölüm dayatma hakkı, başkalarını köleleştirme hakkı ve diğer siyasi şiddet biçimleri de dahildir.",
+    "Nekropolitika, teknik olarak yürüyen ölüler teorisidir, yani \"yaşamın ölümün gücüne tabi kılınmasının çağdaş biçimlerinin bazı bedenleri yaşam ve ölüm arasında farklı konumlarda kalmaya nasıl zorladığını\" analiz etmenin bir yoludur.",
+    "Mbembe; köleliği, Filistin'in işgalini ve intihar bombacılarını öne sürerek, nekropolitikanın insan üzerindeki farklı etkilerine dikkat çekmektedir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Nekropolitika?oldid=38231574",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:32:11Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Nekropolitika](https://tr.wikipedia.org/wiki/Nekropolitika?oldid=38231574) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Nekropolitika",
+    "oldid": 38231574,
+    "revision_timestamp": "2026-10-13T07:28:44Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Nekropolitika?oldid=38231574",
+    "redirected_from": "Nekropolitika",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Nekropolitika",
+        "oldid": 38231574,
+        "permalink": "https://tr.wikipedia.org/wiki/Nekropolitika?oldid=38231574"
+      }
+    ],
+    "record_id": "nekropolitika"
+  }
+}

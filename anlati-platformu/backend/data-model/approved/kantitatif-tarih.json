@@ -1,0 +1,52 @@
+{
+  "id": "kantitatif-tarih",
+  "type": "E5_Event",
+  "title": "Kantitatif tarih",
+  "time_span": {
+    "begin": "1960",
+    "end": "1969"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "sosyoloji",
+  "core_sentence": "Kantitatif tarih ya da nicel tarih tarih araştırmalarında istatistiksel veriler ve bilgisayar araçlarının kullanılması olarak genellenebilir.",
+  "detail_sentences": [
+    "Kantitatif tarih ya da nicel tarih tarih araştırmalarında istatistiksel veriler ve bilgisayar araçlarının kullanılması olarak genellenebilir.",
+    "Değişen tarih yazımlarında özellikle toplumsal tarihe olan ilginin artmasıyla sıradan insanlar veyahut \"kitleler\" de tarihin kapsam ve ilgi alanına dahil oldular.",
+    "Ekonomi tarihi ile doğrudan ilinti olan bu yöntemin ortaya çıkmasında ekonomik büyüme ve toplumsal değişimler başat rolü üstlendi.",
+    "1960'lardan sonra bilgisayar teknolojisinin gelişmesi ve bilgisayara erişimin kolaylaşması sürece ivme kazandırdı.Böylece tarihyazımındaki sayısal alana ilişkin veriler insan yardımı olmaksızın ortaya konulabilir hale geldi.",
+    "Bu yaklaşımda evvelki tarihyazımlarında tahmini olarak verilen kitle sayıları daha mutlak halde verilmesine olanak tanındı.",
+    "Örneğin Yeni Dünya'ya göç ettirilen kölelerin 15-20 milyon arasında olduğu düşünülürken Philip Curtin Atlantik Köle Ticareti: Bir Sayım adlı 1969 tarihli sayısal eserinde bu sayısının fazlasıyla abartılı olduğu sonucuna vardı.",
+    "Bu çalışmada ortaya konan değerler Amerika ve Afrika'nın demografik ve sosyal yapısı üzerine yapılacak araştırmacılar için sağlam bir dayanak oldu.",
+    "Kantitaf araştırma yönteminin amacı tarihyazımında verilen sayısal değerlere ilişkin şüpheyi asgari düzeye indirgemektir.",
+    "Verilen değerler kimi zaman teknik ve her okuyucunun anlayabileceği türden değildir.",
+    "Buna örnek olarak Economic History Review ve The Journal of Economic Historyde sunulan ciltler verilebilir.",
+    "Hülâsa kantitatif tarihçiler geçmiş hakkında öne sürülecek olgusal önermelerde daha fazla kesinlik kazandırmışlar ve tarihin bir bilim dalı olarak görülmesine ciddi bir katkı yapmışlardır.",
+    "Demografi, iktisat ve kent tarihi başta olmak üzere muhtelif tarihyazımlarında kantitatif araştırma yöntemi önemini korumaktadır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Kantitatif_tarih?oldid=37985700",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:18:05Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Kantitatif tarih](https://tr.wikipedia.org/wiki/Kantitatif_tarih?oldid=37985700) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Kantitatif tarih",
+    "oldid": 37985700,
+    "revision_timestamp": "2026-09-17T12:57:41Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Kantitatif_tarih?oldid=37985700",
+    "redirected_from": "Kantitatif tarih",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Kantitatif tarih",
+        "oldid": 37985700,
+        "permalink": "https://tr.wikipedia.org/wiki/Kantitatif_tarih?oldid=37985700"
+      }
+    ],
+    "record_id": "kantitatif-tarih"
+  }
+}

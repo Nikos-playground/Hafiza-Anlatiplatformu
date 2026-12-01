@@ -1,0 +1,50 @@
+{
+  "record_id": "thomas-edison",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "nikola-tesla",
+      "title": "Nikola Tesla",
+      "score": 0.99,
+      "reason": "Ortak kavram: yılları"
+    },
+    {
+      "id": "dorothy-e-smith",
+      "title": "Dorothy E. Smith",
+      "score": 0.99,
+      "reason": "Ortak kavram: nedeniyle"
+    },
+    {
+      "id": "bilim-elektrik-1882",
+      "title": "Elektrik: Edison ve Tesla",
+      "score": 0.99,
+      "reason": "Ortak kavram: yaptı"
+    },
+    {
+      "id": "el-kaide",
+      "title": "El-Kaide",
+      "score": 0.99,
+      "reason": "Ortak kavram: ekim"
+    },
+    {
+      "id": "mevlana-celaleddin-i-rumi",
+      "title": "Mevlânâ Celâleddîn-i Rûmî",
+      "score": 0.99,
+      "reason": "Ortak kavram: öldü"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "troya-muzesi",
+      "title": "Troya Müzesi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "aleksey-konstantinovic-tolstoy",
+      "title": "Aleksey Konstantinoviç Tolstoy",
+      "score": 0.92,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

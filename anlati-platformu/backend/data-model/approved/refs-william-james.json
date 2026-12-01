@@ -1,0 +1,19 @@
+{
+  "record_id": "william-james",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "albert-schweitzer",
+      "title": "Albert Schweitzer",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "sembolizm",
+      "title": "Sembolizm",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

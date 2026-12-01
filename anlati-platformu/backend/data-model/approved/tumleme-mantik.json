@@ -1,0 +1,46 @@
+{
+  "id": "tumleme-mantik",
+  "type": "E5_Event",
+  "title": "Tümleme (mantık)",
+  "time_span": {
+    "begin": "2000",
+    "end": "2000"
+  },
+  "actors": [],
+  "place": "Dünya",
+  "discipline": "mantik",
+  "core_sentence": "Dolayısıyla, tümleme birli (tek argümanlı) bir mantık bağlacıdır.",
+  "detail_sentences": [
+    "Dolayısıyla, tümleme birli (tek argümanlı) bir mantık bağlacıdır.",
+    "Mantıkta tümleme ya da değilleme, verilen bir P önermesini \" P değil\" ( \\neg P ) önermesine dönüştüren bir işlemdir.",
+    "Bu yeni önerme P doğru olduğunda yanlış, yanlış olduğunda doğru değerine sahip olur.",
+    "Ancak, klasik mantıkta verilen bir mantıksal değeri, genellikle bir önermeyi, değiştiren bir işlem olarak tanımlanır.",
+    "İşlenen değer doğru ise çıktısı yanlış, işlenen değer yanlış ise çıktısı doğru olur.",
+    "Tümleyen işlemi elektronik devrelerde DEĞİL kapısı ile gerçekleştirilir.",
+    "Tümlemenin tanımı konusunda bir fikir birliğine varılamamıştır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/T%C3%BCmleme_(mant%C4%B1k)?oldid=37475509",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Tümleme (mantık)](https://tr.wikipedia.org/wiki/T%C3%BCmleme_(mant%C4%B1k)?oldid=37475509) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Tümleme (mantık)",
+    "oldid": 37475509,
+    "revision_timestamp": "2026-07-17T04:23:32Z",
+    "permalink": "https://tr.wikipedia.org/wiki/T%C3%BCmleme_(mant%C4%B1k)?oldid=37475509",
+    "redirected_from": "Tümleme (mantık)",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Tümleme (mantık)",
+        "oldid": 37475509,
+        "permalink": "https://tr.wikipedia.org/wiki/T%C3%BCmleme_(mant%C4%B1k)?oldid=37475509"
+      }
+    ]
+  }
+}

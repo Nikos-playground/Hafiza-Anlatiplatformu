@@ -1,0 +1,73 @@
+{
+  "id": "rusya-tarihi",
+  "type": "E5_Event",
+  "title": "Rusya tarihi",
+  "time_span": {
+    "begin": "1237",
+    "end": "1991"
+  },
+  "actors": [],
+  "place": "Rusya",
+  "discipline": "tarih",
+  "core_sentence": "Rusya tarihi, Doğu Slavları'nın tarihleriyle başlar.",
+  "detail_sentences": [
+    "Rusya tarihi, Doğu Slavları'nın tarihleriyle başlar.",
+    "Özellikle Rus tarihinin geleneksel başlangıç tarihi 862 yılında kuzeyde Vikingler tarafından yönetilen Rus devletinin kuruluşuna dayanmaktadır.",
+    "Staraya Ladoga ve Novgorod İskandinavya'dan gelen göçmenler ile birlikte Slav ve Fin-Ugorlar'ın yeni birliğinin büyük şehirleri oldular.",
+    "Novgorod prensi Oleg 882 yılında Kiev'i elegeçirdi, böylece Doğu Slavları'nın kuzey ve güney topraklarını tek bir otorite altında birleştirmiş oldu.",
+    "Devlet, 988 yılında Bizans aracılığıyla Hristiyanlık'ı benimsedi bu gelecek milenyum boyunca Bizans ve Slav kültürlerinin sentezi olan Ortodoks Slav kültürünün başlangıcı oldu.",
+    "Kiev Rus 1237-1240 Moğol istilaları ile bölündü ve bu istilaların sonucu olarak nüfusunun önemli bir kısmını kaybetti.",
+    "13. yüzyıldan sonra Moskova politik ve kültürel bir merkez oldu.",
+    "Moskova Rus topraklarının birleşmesi için bir merkez haline geldi.",
+    "15. yüzyılın sonlarında Moskova kuzeydoğu ve kuzeybatı Rus prensliklerini birleştirdi ve 1480 yılında sonunda Moğol boyunduruğunu yıktı.",
+    "Moskova Knezliği'nin toprakları 1547 yılında Rusya Çarlığı oldu.",
+    "Petro, politikalarının Batı Avrupa'ya eğilimli olmasının tersine, Kiev Rus'un tarihi ve kültürel başarıları ile bağdaştırmayı umarak devletini Rus İmparatorluğu olarak yeniden adlandırdı.",
+    "İmparatorluk şimdi doğuda topraklarını genişleterek Polonya-Litvanya Birliği'nin doğu sınırlarından Pasifik Okyanusu'na dek uzanmaktaydı.",
+    "Rusya büyük bir güçtü ve Napolyon'a karşı kazanılan zaferden sonra Avrupa'yı domine etti.",
+    "Köylülerin ayaklanmaları yaygındı ve bu ayaklanmalar sıklıkla şiddetle bastırılıyordu.",
+    "Aleksandr 1861 yılında köylü serfliğini kaldırdı ancak bu reform çeşitli nedenlerle başarısızlığa uğradı ve devrimci baskılar arttı.",
+    "Sonraki yıllarda ekonomik ve politik sistemi açmak ve liberalize etmek için 1906-1914 Stolypin reformları, 1906 Rus Anayasası, Devlet Duması gibi reform çabaları oldu ancak İmparatorlar otokratik yönetimlerinden feragat etmeyi reddettiler ve güçlerini paylaşmaya karşı direndiler.",
+    "Dünya Savaşı'nı savaşmaktayken monarşiden hoşnut olmayan Bolşevikler işçi ve köylü kitlelerini yanlarına alarak 1917 yılında Ekim Devrimini yaptılar.",
+    "Bu tarihten sonra Rusya sosyalizme dayalı bir devlet yapısı oluşturdu.",
+    "Eski Rusya İmparatorluğu'nun sömürgeleri olan birçok devleti de kapsayan Sovyetler Birliği'ni ilan etti.",
+    "Josef Stalin döneminde birçok muhalif ve Stalin'e rakip olabilecek kişiler Stalin'in emriyle öldürüldü.",
+    "Ayrıca dinlerin tamamen ortadan kaldırılması için bir kampanya başlattı.",
+    "Birçok din adamını öldürttü. ; Sovyetler Birliği'ni endüstriyel ve askeri bir süper güce dönüştürdü, fakat bunu gerçekleştirirken totaliter politikalar uyguladı ve milyonlarca Sovyet vatandaşı diktatörlüğü sırasında öldü.",
+    "Stalin döneminde; 3 ila 20 milyon arasında insan çalışma kampları, zorunlu kolektivizasyon, kıtlık ve yargısız infazlardan dolayı ölmüştür.",
+    "1991'de Sovyetler Birliği'nin dağılmasından önce, Stalin rejimi altında öldürülen insan sayısını hesaplamaya çalışan araştırmacılar 3 ila 60 milyon arasında değişen tahminlerde bulundu.",
+    "Sovyetler Birliği'nin dağılmasından sonra 799.455 (1921-1953) kişinin infazını içeren resmî kayıtlar gibi Sovyet arşivlerinden elde edilen kanıtlar da mevcuttu.",
+    "Yaklaşık 1.7&nbsp;milyon kişi Gulag'da, 390.000 kişi ise zorunlu göç sırasında öldü.",
+    "Dünya Savaşını Soğuk Savaş yılları izledi.",
+    "Rusya'nın başını çektiği Sovyetler Birliği Doğu Avrupa'daki birçok devletle Varşova Paktını imzalayarak Doğu Bloku'nun önderliğini üstlendi.",
+    "Batı Bloku ülkeleri de NATO örgütünü kurdular.",
+    "Ancak ekonomik ve askeri açıdan Batı Bloku'nun gerisinde kalan Doğu Bloku 1990'lı yıllarda parçalandı.",
+    "Bu parçalanmayı Sovyetler Birliği'nin kendisi de izledi.",
+    "Bütün Sovyet Cumhuriyetleri birer birer bağımsızlıklarını ilan ettiler.",
+    "1991 yılının Aralık ayında da Rusya Sovyet Federatif Sosyalist Cumhuriyeti de bağımsız bir ülke haline gelerek Rusya Federasyonu'nu oluşturdu."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Rusya_tarihi?oldid=36377057",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:14:23Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Rusya tarihi](https://tr.wikipedia.org/wiki/Rusya_tarihi?oldid=36377057) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Rusya tarihi",
+    "oldid": 36377057,
+    "revision_timestamp": "2025-11-10T18:46:00Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Rusya_tarihi?oldid=36377057",
+    "redirected_from": "Rusya tarihi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Rusya tarihi",
+        "oldid": 36377057,
+        "permalink": "https://tr.wikipedia.org/wiki/Rusya_tarihi?oldid=36377057"
+      }
+    ],
+    "record_id": "rusya-tarihi"
+  }
+}

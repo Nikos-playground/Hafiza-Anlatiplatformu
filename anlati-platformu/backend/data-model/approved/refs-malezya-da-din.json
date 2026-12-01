@@ -1,0 +1,49 @@
+{
+  "record_id": "malezya-da-din",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "ali",
+      "title": "Ali",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bagdat-kusatmasi-1258",
+      "title": "Bağdat Kuşatması (1258)",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bedir-muharebesi",
+      "title": "Bedir Muharebesi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "budizm",
+      "title": "Budizm",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "buhara",
+      "title": "Buhara",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "cahiliye-donemi",
+      "title": "Cahiliye Dönemi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "cami",
+      "title": "Cami",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

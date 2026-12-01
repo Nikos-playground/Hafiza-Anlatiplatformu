@@ -1,0 +1,64 @@
+{
+  "id": "mavri-mira",
+  "type": "E5_Event",
+  "title": "Mavri Mira",
+  "time_span": {
+    "begin": "1919",
+    "end": "1927"
+  },
+  "actors": [],
+  "place": "İstanbul",
+  "discipline": "tarih",
+  "core_sentence": "Mavri Mira, Mustafa Kemal Atatürk'ün Nutuk adlı eserindeki 1 numaralı belgeye göre İstanbul Rum Patrikhanesi'nde kurulmuş heyetin adıdır.",
+  "detail_sentences": [
+    "Mavri Mira, Mustafa Kemal Atatürk'ün Nutuk adlı eserindeki 1 numaralı belgeye göre İstanbul Rum Patrikhanesi'nde kurulmuş heyetin adıdır.",
+    "Başkanı, İstanbul Rum Patrik Vekili Droteos'tur.",
+    "Yunan hükûmetinden nakdi yardım almakta olup temel görevi Osmanlı vilayetleri içerisinde çeteler oluşturmak, bu çeteleri idare etmek, miting ve propaganda faaliyeti yürütmektir.",
+    "Ayrıca insani (tıbbi ilaç vb.) yardım adı altında Osmanlı ülkesine silah ve cephane taşımakla görevlidir.",
+    "Yunan Kızılhaçı ile Rum okullarındaki izci teşkilatları da bu heyete bağlıdır.",
+    "2 numaralı belgeye göre ise Trabzon, Samsun ve bütün Karadeniz sahillerinde faaliyet gösteren \"Pontus Cemiyeti\" de merkeze bağlı olarak işlemektedir.",
+    "Erzurum – 22.08.35 (1919) Gayet mahrem tutulacaktır Tamim Kanıta dayalı elde edilen bilgiye göre İstanbul Rum Patrikhanesinde “Mavri Mira” isminde bir cemiyet kurulmuştur.",
+    "Azaları: Atinegora, İnoz Metropolidi, Yunan Kaymakamı Giritli Katehakis, Katelopolos, Dipasimas, Ayinpa, Polimitis, Siyari ismindeki zevattır.",
+    "Heyet doğrudan doğruya Venizelos'tan talimat alıyor.",
+    "Rumların ve Yunan Hükûmetinin muavenet-i nakdiyesiyle pek azim bir sermayesi vardır.",
+    "Vazifesi; Osmanlı vilayetleri dâhilinde çeteler teşkil ve idare eylemek, mitingler ve propaganda yapmaktır.",
+    "Yunan salib-i ahmeri de bu “Mavri Mira” heyetine merbuttur.",
+    "Vazifesi suretâ muhacirlere bakmak gibi insani bir perde altında çete teşkilatı yapmak, tertibat-ı ihtilâliyeyi ihzar eylemektir.",
+    "Bu suretle eczâ-i tıbbîye ve levâzım-ı sıhhiye nâmı altında silah, cephane ve teçhizatı Memâlik-i Osmanîyeye ithaldir.",
+    "Hatta resmi muhacirin komisyonu da “Mavri Mira” heyetine tabidir.",
+    "İstanbul Patrikhanesi ve Yunan Konsoloshanesi esliha ve cephâne deposu halini almıştır ve hatta kiliseler ibadet yerinden ziyade askeri ambarlar gibi kullanılmaktadır.",
+    "Ermeni Patriği “Zaven” Efendi de “Mavri Mira” heyeti tarafından satın alınmıştır.",
+    "Rum mekteplerinin evvelce bizim yapıp da tam şimdi sırası iken maalesef terk ettiğimiz izci teşkilatları tamamen “Mavri Mira” heyeti tarafından idare olunmaktadır.",
+    "İstanbul, Bursa, Bandırma, Kırkkilise, Tekirdağ ve mülhakatında izci teşkilatı itmam olunmuştur.",
+    "Yirmi yaşını mütecaviz gençler de dahildir.",
+    "Anadolu'da Samsun ve Trabzon cephane tevzi mahallidir.",
+    "Müsait bir halde bir yelkenli Yunan sefinesi istasyon halinde cephane ve eslihayı hâmilen bu mahallerde bulundurulacaktır.",
+    "Ermeni hazırlığı da tamamen Rum hazırlığı gibidir.",
+    "Gazi Mustafa Kemal, Nutuk, Ankara, 1927 (Osmanlıca), Vesika 1."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Mavri_Mira?oldid=37748577",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:26:36Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Mavri Mira](https://tr.wikipedia.org/wiki/Mavri_Mira?oldid=37748577) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Mavri Mira",
+    "oldid": 37748577,
+    "revision_timestamp": "2026-08-13T16:13:41Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Mavri_Mira?oldid=37748577",
+    "redirected_from": "Mavri Mira",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Mavri Mira",
+        "oldid": 37748577,
+        "permalink": "https://tr.wikipedia.org/wiki/Mavri_Mira?oldid=37748577"
+      }
+    ],
+    "record_id": "mavri-mira"
+  }
+}

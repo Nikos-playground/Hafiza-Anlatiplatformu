@@ -1,0 +1,55 @@
+{
+  "id": "noetik",
+  "type": "E5_Event",
+  "title": "Noetik",
+  "time_span": {
+    "begin": "1970",
+    "end": "2009"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "felsefe",
+  "core_sentence": "Felsefede noetik, aklın yanı sıra aklın incelenmesiyle ilgilenen bir metafizik dalıdır.",
+  "detail_sentences": [
+    "Felsefede noetik, aklın yanı sıra aklın incelenmesiyle ilgilenen bir metafizik dalıdır.",
+    "Ayrıca, yazılı sözcüğün verileri aracılığıyla düşünme ve bilme, düşünce ve bilgi alanlarının yanı sıra zihinsel işlemleri, süreçleri, durumları ve ürünleri kapsayan noetik bilimine bir gönderme de vardır.",
+    "Terimin kendisi \"nous'un uygun kullanımı\" anlamına gelirken, nous (\"zihin, anlayış, akıl\"), \"insandaki en yüksek yetenek olarak\" tanımlanır ve bu sayede - saflaştırılması şartıyla - \"Tanrı'yı veya içsel özleri bilir veya doğrudan kavrama veya manevi algı yoluyla yaratılan şeylerin ilkelerini\".",
+    "Antik Yunan ve ortaçağ felsefesinde, noetik konular aktif zeka öğretisini, (Aristoteles, Averroes ) ve İlahi Akıl (Plotinus ) öğretisini içeriyordu.",
+    "Immanuel Kant, John Locke, René Descartes, Georg Wilhelm Friedrich Hegel ve Jean-Paul Sartre'ın fikirlerini içeren tüm noetik felsefesi, diğerlerinin yanı sıra, vizyonla benzeşim yoluyla akıl düşüncesiyle ilgilidir.",
+    "Saf Aklın Eleştirisi'nde Kant, dünyayı bilimsel olarak incelemenin Newton sistemine göre olması gerektiğini savunur.",
+    "Bu sözde \"noetik şüpheciliği\" oluşturur çünkü Newton dünyasının gerçekten doğru olup olmadığını belirleyemeyiz.",
+    "Geç modern filozof ve fenomenolog Franz Brentano, duyusal ve noetik bilinç arasında bir ayrım yaptı: İlki duyusal nesnelerin veya sezgilerin sunumlarını açıklarken, ikincisi kavramların düşüncesini açıklıyor. (Ayrıca bkz Noesis (fenomenoloji) .) Diğer kullanımlar.",
+    "Lawrence Krader gibi düşünürler noetiği bir bilim, uzay ve zamanın gerçek dünyasındaki süreçler, durumlar ve olaylarla ilgilenen deneysel bir disiplin olarak görürler.",
+    "Noetik, düşüncemizi ve bilmemizi etkileyen bir dizi fenomeni (duygular ve hisler dahil) ele alan Jamesian psikolojisi ile örtüşme şekli gibi psikolojide de yararlıdır.",
+    "Noetik Bilimler Enstitüsü (1973'te kuruldu) noetik bilimleri \"inançların, düşüncelerin ve niyetlerin fiziksel dünyayı nasıl etkilediği\" olarak tanımlar.",
+    "1970'lerden ve NASA astronotu Edgar Mitchell ve diğerleri tarafından Noetik Bilimler Enstitüsü'nün kurulmasından bu yana, \"noetik\" terimi, Christian de Quincey gibi birçok yazar tarafından benimsenmiştir: Deep Spirit: Cracking the Noetic Code (2008)ve Dan Brown Kayıp Sembol (2009), bilinç ve maneviyatı hakkında yazıyor.",
+    "Davidson, HA, Alfarabi, Avicenna ve Averroes, Akıl: Kozmolojileri, Aktif Akıl Teorileri ve İnsan Aklı Teorileri üzerine, New York-Oxford, Oxford University Press, 1992. de Quincey, C., Radikal Bilme: İlişki Yoluyla Bilinci Anlamak, Rochester, VT: Park Street Press, 2005.",
+    "Kenny, Anthony, Aquinas on Mind, Routledge, 1994.",
+    "Zarkadakis, G. (2001), \" Noetikler: Bilince teorik bir yaklaşım önerisi \", Uluslararası Konferans Bildirileri \"Bilinç Bilimine Doğru: İsveç 2001; Bilinç ve Doğadaki Yeri \", Skovde Üniversitesi, İsveç, 7 –11 Ağustos 2001."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Noetik?oldid=36660404",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:35:56Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Noetik](https://tr.wikipedia.org/wiki/Noetik?oldid=36660404) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Noetik",
+    "oldid": 36660404,
+    "revision_timestamp": "2026-01-17T19:37:03Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Noetik?oldid=36660404",
+    "redirected_from": "Noetik",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Noetik",
+        "oldid": 36660404,
+        "permalink": "https://tr.wikipedia.org/wiki/Noetik?oldid=36660404"
+      }
+    ],
+    "record_id": "noetik"
+  }
+}

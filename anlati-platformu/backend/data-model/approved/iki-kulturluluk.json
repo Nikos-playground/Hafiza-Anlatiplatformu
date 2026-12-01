@@ -1,0 +1,52 @@
+{
+  "id": "iki-kulturluluk",
+  "type": "E5_Event",
+  "title": "İki kültürlülük",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "antropoloji",
+  "core_sentence": "İki kültürlülük göçler sonucu baş gösteren, göçmenlerin hem kendi toplum kültürlerini koruması hem de göçtükleri toplumun kültürünü benimsemesi ile ortaya çıkmış bir kavramdır.",
+  "detail_sentences": [
+    "İki kültürlülük göçler sonucu baş gösteren, göçmenlerin hem kendi toplum kültürlerini koruması hem de göçtükleri toplumun kültürünü benimsemesi ile ortaya çıkmış bir kavramdır.",
+    "Göçtükleri toplumun kültürlerini öğrenirken kendi kültürlerini de korumaları, iki kültürü de bünyelerinde barındırarak gelecek nesilleri aktarmaları iki kültürün birleşiminden doğan yeni bir kültür oluşturur.",
+    "Grosjean, iki kültürlü olabilmenin uzun bir süreç olduğundan bahseder.",
+    "Birey kendi kültürel kimliğini oluştururken ikinci bir kültüre aidiyet hissetmesi ve o kültürü benimseyebilmesi, hangi kültüre aidiyet göstereceği yine bireyin kendi bireysel unsurlarını göz önünde bulundurmasıyla sağlanır.",
+    "Her iki kültürü benimseyebileceği gibi hiçbir kültüre aidiyet hissetmemesi de bir hayli olasıdır.",
+    "Çocukluk yaşlardan itibaren iki kültüründe birey üzerindeki etkisi, bireyin kültürel kimliğini belirler.",
+    "Çocuk yaşlarda bireyin girdiği sosyal ortam, bulunduğu kesim, sahip olduğu aile, bireyin hangi kültüre ait hissedeceği ve nasıl bir kültürel kimliğe bürüneceği konusunda başat rol oynar.",
+    "Bireyin aile ve yakın çevresinde kullandığı dil, benimsediği kültür büyük oranda bireyin sahip olacağı kültürel kimliği oluşturur.",
+    "Göç eden aile hala kendi kültürlerini sürdürüyorsa çocuk da hem aile içerisinden hem de yaşadığı toplumdan öğrendiği kültürü öğrenip, kendi kimliğini oluşturacaktır.",
+    "Diğer yandan yeni topluma asimile olan göçmenlerin kendi dillerini, kendi kültürlerini unutması ile yeni bir kültür benimsenir.",
+    "İki kültürlülük uzun süreçler sonucu ortaya çıkan yeni bir kültür yaratır.",
+    "İki kültürlülük her ne kadar mümkün olsa da zamanla, nesilden nesle aktarılmasıyla tek bir kültüre dönüşebilir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/%C4%B0ki_k%C3%BClt%C3%BCrl%C3%BCl%C3%BCk?oldid=37478079",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:02:28Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - İki kültürlülük](https://tr.wikipedia.org/wiki/%C4%B0ki_k%C3%BClt%C3%BCrl%C3%BCl%C3%BCk?oldid=37478079) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "İki kültürlülük",
+    "oldid": 37478079,
+    "revision_timestamp": "2026-07-17T18:48:06Z",
+    "permalink": "https://tr.wikipedia.org/wiki/%C4%B0ki_k%C3%BClt%C3%BCrl%C3%BCl%C3%BCk?oldid=37478079",
+    "redirected_from": "İki kültürlülük",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "İki kültürlülük",
+        "oldid": 37478079,
+        "permalink": "https://tr.wikipedia.org/wiki/%C4%B0ki_k%C3%BClt%C3%BCrl%C3%BCl%C3%BCk?oldid=37478079"
+      }
+    ],
+    "record_id": "iki-kulturluluk"
+  }
+}

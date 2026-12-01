@@ -1,0 +1,31 @@
+{
+  "record_id": "cengiz-aytmatov",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "erich-auerbach",
+      "title": "Erich Auerbach",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "herta-muller",
+      "title": "Herta Müller",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "walter-benjamin",
+      "title": "Walter Benjamin",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "yikim-edebiyati",
+      "title": "Yıkım edebiyatı",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

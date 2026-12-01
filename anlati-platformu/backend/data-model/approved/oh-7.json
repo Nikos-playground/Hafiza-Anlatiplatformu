@@ -1,0 +1,54 @@
+{
+  "id": "oh-7",
+  "type": "E5_Event",
+  "title": "OH 7",
+  "time_span": {
+    "begin": "1960",
+    "end": "1970"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "antropoloji",
+  "core_sentence": "OH 7 (Olduvai Hominidi № 7), \"Johnny'nin Çocuğu\" olarak da bilinir, Homo habilis'in tip örneğidir.",
+  "detail_sentences": [
+    "OH 7 (Olduvai Hominidi № 7), \"Johnny'nin Çocuğu\" olarak da bilinir, Homo habilis'in tip örneğidir.",
+    "Fosiller 4 Kasım 1960'ta Tanzanya, Olduvai Vadisi'nde Jonathan ve Mary Leakey tarafından keşfedildi.",
+    "Kalıntılar yaklaşık 1.75 milyon yıl öncesine tarihleniyor ve alt çene kemiğinin parçalanmış parçalarından (hala on üç dişin yanı sıra çıkmamış yirmilik dişleri de tutuyor), izole bir üst azı dişi, iki parietal kemik ve yirmi bir parmak ile bilek kemiklerinden oluşan bir eli içeriyor.",
+    "OH 7 eli, insanlarınkine benzer şekilde geniş bir başparmak ve geniş parmak uçlarıyla geniştir; bununla birlikte, insanların aksine parmaklar nispeten uzundur ve şempanze benzeri bir eğrilik sergiler.",
+    "Ayrıca, başparmağın diğer parmaklara göre oryantasyonu büyük insansıların anatomisine benzer.",
+    "Parietal kemikler - neredeyse tam bir sol paryetal ve parçalanmış sağ paryetal - fosillerin 12 veya 13 yaşındaki bir erkek çocuğa ait olması nedeniyle 663 cc'ye yerleştirilen hominidin kafatası kapasitesini belirlemek için kullanıldı.",
+    "Bu, Phillip Tobias tarafından hominidin tam yetişkin potansiyeli için 674 cc tahmin edildi.",
+    "Bununla birlikte, diğer bilim insanları, kafatası kapasitesini 590 cc ila 710 cc olarak tahmin etmişlerdir.",
+    "Louis Leakey, John Napier ve Phillip Tobias, fosilleri kapsamlı bir şekilde inceleyen ilk kişiler arasındaydı.",
+    "Leakey ekibi ve diğerleri, genişletilmiş kraniyal kapasite, gnatik küçülme, nispeten küçük post-köpek dişleri (Paranthropus boisei ile karşılaştırıldığında), Homo benzeri kraniyofasiyal gelişim modeli ve el parçalarında hassas bir kavrama becerisi olduğunu (ki bu alet kullanımı yeteneğini gösterdi) savundu.",
+    "OH 7'yi Australopithecus africanus ve Homo erectus arasında bir geçiş türü olarak ayırdılar.",
+    "Leakey ekibi, Nature dergisinin Nisan 1964 sayısında yeni Homo habilis türünü duyurdu ve antropoloji topluluğu arasında 1970'ler boyunca süren tartışmayı ateşledi.",
+    "Daha 1964 Mayısı gibi erken bir tarihte Kenneth Oakley ve Bernard Campbell, Nature'da kendi yayınlarıyla Leakey ekibinin bulguları hakkında endişelerini dile getirmişlerdi ve aynı yılın Temmuz ayında Sir Wilfrid Le Gros Clark, H.",
+    "Yeni adlandırılan türe karşı olan ihtilaf ve önyargı, bazı antropologların H."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında. Artık cümleler denetimde kaldırıldı.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/OH_7?oldid=37419494",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:21:36Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - OH 7](https://tr.wikipedia.org/wiki/OH_7?oldid=37419494) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "OH 7",
+    "oldid": 37419494,
+    "revision_timestamp": "2026-07-02T03:31:32Z",
+    "permalink": "https://tr.wikipedia.org/wiki/OH_7?oldid=37419494",
+    "redirected_from": "OH 7",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "OH 7",
+        "oldid": 37419494,
+        "permalink": "https://tr.wikipedia.org/wiki/OH_7?oldid=37419494"
+      }
+    ],
+    "record_id": "oh-7"
+  }
+}

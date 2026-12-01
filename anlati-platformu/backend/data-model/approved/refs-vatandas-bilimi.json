@@ -1,0 +1,25 @@
+{
+  "record_id": "vatandas-bilimi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "bilim-penisilin-1928",
+      "title": "Penisilin: Fleming'in Keşfi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bilim-ucak-jet-1939",
+      "title": "Jet Motoru: Whittle",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "karl-shuker",
+      "title": "Karl Shuker",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

@@ -1,0 +1,60 @@
+{
+  "id": "wiser-org",
+  "type": "E5_Event",
+  "title": "Wiser.org",
+  "time_span": {
+    "begin": "2010",
+    "end": "2010"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "sosyoloji",
+  "core_sentence": "Site, iklim değişikliği yoksulluk, çevre, barış, su, açlık, sosyal adalet, koruma, insan hakları ve daha fazla küresel sorunu ele alan sivil toplum kuruluşlarının (STKlar), şirketlerin, devletlerin, grupların ve bireylerin konumlarını belirler ve onları bir araya getirir.",
+  "detail_sentences": [
+    "Site, iklim değişikliği yoksulluk, çevre, barış, su, açlık, sosyal adalet, koruma, insan hakları ve daha fazla küresel sorunu ele alan sivil toplum kuruluşlarının (STKlar), şirketlerin, devletlerin, grupların ve bireylerin konumlarını belirler ve onları bir araya getirir.",
+    "WISER, World of Social and Environmental Responsibility (Dünya Sosyal ve Çevresel Sorumluluk Endeksi)’nin kısaltmasıdır.",
+    "WiserEarth, Natural Capital Institute’ün maddi olarak desteklemekte olduğu bir projesidir, Tarihçe.",
+    "Yıllar içinde binlerce kuruluştan topladığı kartvizitlerin bir koleksiyona dönüştüğünü fark eden yazar, sosyal adalet ve çevre alanında faaliyet gösteren sivil toplum kuruluşlarının tamamının listelendiği kapsamlı bir rehberin olmadığını gördü.",
+    "Uygulama Programlama Arayüzü(API) ve içeriği, ticarî olmayan kullanım için lisanslı olsa da (bkz. sayfanın devamı) WiserEarth, kurumlar rehberini ticarî kurumlar ve devlet dairelerini de kapsayacak şekilde genişletmiştir.",
+    "2010 Nisan ayı itibarıyla, WiserEarth dünya çapında 111.000’den fazla kuruluş, 37.000’den fazla kayıtlı kullanıcı ve 1.900’den fazla grup için bir rehber hizmeti sağlamaktadır.",
+    "İçerik olarak 46 ilgi alanı ve 379 alt-alan bulunmaktadır.",
+    "WiserEarth hâlihazırda Ingilizce, Fransızca, Portekizce ve İspanyolca dillerinde kullanıma açıktır.",
+    "WiserEarth Rehber, temel bir sorunlar listesi etrafında düzenlenmiştir.",
+    "Bu sorunların ağ üzerine yerleştirilme şekilleri, kayıtlı kullanıcıların her bir soruna ait bağlantıyı, kurumlar, kaynaklar, iş imkânları, etkinlikler ve gruplar arasında kurmasına olanak tanır.",
+    "Sitenin, grafiksel \"ağ haritaları\" da dahil olmak üzere, grup yazılımları ve sosyal ağ unsurları gibi özellikleri vardır.",
+    "Benzeri bulunmayan \" \"çözüm formu \" sayesinde, sistemdeki herhangi bir kullanıcı, önemli bir sosyal ya da çevresel sorunu dile getirip çözümü için bir yöntem önerebilir.",
+    "Bu şekilde ortaya çıkan çözüm, paylaşılan, değiştirilebilen ve önerilen çözümün gerçek hayatta uygulanmasıyla da harekete geçiren, adlandırılmış bir ögeye dönüşür.",
+    "Çözüm formunda sonuçları ve gözlemleri kaydetmek için bir alan da bulunmaktadır.",
+    "Her çözüme ait bir yayınlama ve ağ oluşturma sayfası ve tartışma forumu bulunur.",
+    "Taşıdığı coğrafî veriyle birlikte sisteme gömülü bulunan Google Maps de WiserEarth'ün özelliklerindendir.",
+    "Site, kâr amacı gütmeyen bir girişim olup ücretsizdir.",
+    "WiserEarth Uygulama Programlama Arayüzü (API).",
+    "WiserEarth API'i Kurumlar, Gruplar, İş İmkânları, Etkinlikler, Kaynaklar ve Çözümler gibi pek çok başlıktan oluşan geniş bir veri tabanına erişim sağlamaktadır.",
+    "Konuyla ilgili bir Sıkça Sorulan Sorular ve Yazılım Geliştiriciler İçin Dokümantasyon sayfası bulunmaktadır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Wiser.org?oldid=35637937",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:29:12Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Wiser.org](https://tr.wikipedia.org/wiki/Wiser.org?oldid=35637937) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Wiser.org",
+    "oldid": 35637937,
+    "revision_timestamp": "2025-07-08T22:18:03Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Wiser.org?oldid=35637937",
+    "redirected_from": "Wiser.org",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Wiser.org",
+        "oldid": 35637937,
+        "permalink": "https://tr.wikipedia.org/wiki/Wiser.org?oldid=35637937"
+      }
+    ],
+    "record_id": "wiser-org"
+  }
+}

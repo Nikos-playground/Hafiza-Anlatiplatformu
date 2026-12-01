@@ -1,0 +1,64 @@
+{
+  "id": "zombi",
+  "type": "E5_Event",
+  "title": "Zombi",
+  "time_span": {
+    "begin": "1907",
+    "end": "2009"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "antropoloji",
+  "core_sentence": "Zombi, vudunun Afro-Caribbean ve Creole ruhani inanç sistemlerinde ölümsüz bir insandır.",
+  "detail_sentences": [
+    "Zombi, vudunun Afro-Caribbean ve Creole ruhani inanç sistemlerinde ölümsüz bir insandır.",
+    "Bu folklorik zombiler doğaüstü güçler ve şamanistik hekimliği vasıtasıyla, yaşayanlar arasında korku yaratmak amacı ile ölü insan bedenlerinin yeniden canlandırılmasıdır.",
+    "Zombilerin daha korkunç versiyonları yamyamlık ögesi kullanılarak korku sinemasında sıkça sergilenmektedir.",
+    "Ayrıca bu tür varlıklar hortlaklar ile aynı kapasitededir.",
+    "Vudu inancına göre ölü, bir insan ya da Mambo tarafından yeniden diriltilebilir.",
+    "Zombilerin kendi bilinçleri ya da istekleri olmadığı için Bokor ya da Mambo'nun kontrolü altındadırlar.",
+    "Zombi aynı zamanda vudu yılan tanrısı Niger-Congo'nun adıdır.",
+    "Kongo dilinde kullanılan ve tanrı anlamına gelen \"nzambi\" sözcüğüne benzemektedir.",
+    "1937 yıılında Haiti'deki gelenek ve adetler üzerinde yapılan bir araştırma sırasında Zora Neale Hurston, 1907 yılında 29 yaşındayken ölmüş ve gömülmüş Felicia Felix-Mentor ile ilgili bir söylentiyle karşılaştı.",
+    "Köylüler ölümünden 30 yıl sonra Felicia'yı yollarda sersem bir şekilde ve yanında birkaç kişi ile birlikte yürürken gördüklerini söylüyorlardı.",
+    "Hurtson, bu bahsedilen insanlara çok güçlü ilaçlar verilmiş olduğu söylentilerinin peşine düştüysede daha fazla bilgi vermeye istekli bireyler bulamadı.",
+    "80'li yıllarda Kanadalı etnobotanist Wade Davis zombilerin farmakolojik durumu ile ilgili iki kitap yayınladı; The Serpent and the Rainbow (Yılan ve Gökkuşağı) (1985) ve Passage of Darkness: The Ethnobiology of the Haitian Zombie (Karanlığın pasajı: Haitili zombilerin etnobiyolojisi) (1988).",
+    "Davis 1982 yılında Haiti'ye gitmiş ve orada yaptığı araştırmalar sonucunda, yaşayan bir insanın iki özel tür tozu almasıyla bir zombiye dönüştürülebileceğini iddia etmişti.",
+    "Birincisi coup de poudre (Fransızca: 'toz çarpması') içerisinde bulunan tetrodotoxin (TTX) maddesi nedeniyle ölü benzeri duruma neden olur.",
+    "Tetrodotoxin Japonların yemek zevkini oluşturan, fugu ya da kirpi balığı içinde bulunan zehirli toksin ile aynı özelliklere sahiptir.",
+    "İkinci toz ise (şaşkınlık veren halüsinasyon etkisi vardır) insanı bilinçsiz ve kendi istemi dışında hareket eden zombi benzeri bir duruma sokar.",
+    "Davis aynı zamanda bu deneyimleri yaşamış Clairvius Narcisse‘ın hikâyesini de popülerleştirmişti.",
+    "David'in yaptığı çalışmaların gerçekliği ve doğruluğu üzerinde hâlen şüpheci görüşler bulunmaktadır.",
+    "Bazı modern filmlerde zombiler yaşayan ölüler değil, salgın bir hastalığa yakalanmış hasta insanlar olarak gösterilmektedir.",
+    "Popüler kültürde zombilere korku ve fantastik temalı, kurgu ve eğlencede düzenli olarak rastlanmaktadır.",
+    "Zombiler genellikle akılsız, aç, insan eti düşkünü ve bazı durumlarda insan beyni düşkünü olan bozulmaya yüz tutmuş cesetler olarak tasvir edilir.",
+    "2009 itibarıyla, zombiler popülerlikleri açısından vampirlerle kıyaslanabilir.",
+    "Filmlerdeki zombi kavramına göre, zombiler öldükten sonra dirilir ve beyin fonksiyonları sadece et ihtiyacını gidermeye programlanır.",
+    "Zombileri öldürmek için kafa bölgesine sert bir vuruş yapmak yeterlidir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Zombi?oldid=37061001",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:56:32Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Zombi](https://tr.wikipedia.org/wiki/Zombi?oldid=37061001) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Zombi",
+    "oldid": 37061001,
+    "revision_timestamp": "2026-04-23T09:09:47Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Zombi?oldid=37061001",
+    "redirected_from": "Zombi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Zombi",
+        "oldid": 37061001,
+        "permalink": "https://tr.wikipedia.org/wiki/Zombi?oldid=37061001"
+      }
+    ],
+    "record_id": "zombi"
+  }
+}

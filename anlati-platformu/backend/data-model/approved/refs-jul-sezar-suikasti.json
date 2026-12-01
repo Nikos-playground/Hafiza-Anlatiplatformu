@@ -1,0 +1,50 @@
+{
+  "record_id": "jul-sezar-suikasti",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "sezar-mo44",
+      "title": "Sezar'ın öldürülmesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: karşı"
+    },
+    {
+      "id": "gaius-cassius-longinus",
+      "title": "Gaius Cassius Longinus",
+      "score": 0.99,
+      "reason": "Ortak kavram: roma"
+    },
+    {
+      "id": "roma-cumhuriyeti",
+      "title": "Roma Cumhuriyeti",
+      "score": 0.99,
+      "reason": "Ortak kavram: karşı"
+    },
+    {
+      "id": "augustus-mo30",
+      "title": "Augustus ve Pax Romana",
+      "score": 0.99,
+      "reason": "Ortak kavram: mparatorluğu"
+    },
+    {
+      "id": "marcus-junius-brutus",
+      "title": "Marcus Junius Brutus",
+      "score": 0.99,
+      "reason": "Ortak kavram: sırasında"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "evrim",
+      "title": "Evrim",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "jul-sezar-in-rubicon-u-gecisi",
+      "title": "Jül Sezar'ın Rubicon'u geçişi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

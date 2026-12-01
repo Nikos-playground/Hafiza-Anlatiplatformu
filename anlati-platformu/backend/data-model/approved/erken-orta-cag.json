@@ -1,0 +1,60 @@
+{
+  "id": "erken-orta-cag",
+  "type": "E5_Event",
+  "title": "Erken Orta Çağ",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "Roma",
+  "discipline": "tarih",
+  "core_sentence": "Erken Orta Çağ ile birlikte Avrupa Tarihi'nde Orta Çağ başlamış oldu.",
+  "detail_sentences": [
+    "Erken Orta Çağ ile birlikte Avrupa Tarihi'nde Orta Çağ başlamış oldu.",
+    "MS 6. yüzyıldan 10. yüzyıla kadar sürmüştür.",
+    "Erken Orta Çağ, Batı Roma İmparatorluğu'nun çöküşünün devamındaki ve Yüksek Orta Çağ'dan (yaklaşık MS 10. yüzyıl-13. yüzyıl) önceki dönemdir.",
+    "Erken Orta Çağ dönemi Geç Antik Çağ ile üst üste gelir.",
+    "Geç Antik Çağ, Roma İmparatorluğu'nun devam unsurlarına vurgu yapmak için kullanılırken, \"Erken Orta Çağ\" daha sonraki dönemin özelliklerine vurgu için kullanılır.",
+    "Bu dönemde Geç Klasik Çağ'da başlayan eğilimlerin devam ettiği görülmüştür.",
+    "Bunlardan bazıları nüfusun azalması, özellikle şehirleşmiş merkezlerde, ticaretin azalması ve göçün artmasıdır.",
+    "Edebi ve kültürel üretimin kıtlığına (Özellikle Kuzeybatı Avrupa'da) dikkat çekmek için bu dönem \"Karanlık Çağ\" olarak da adlandırılmıştır.",
+    "Doğu Roma ya da Bizans İmparatorluğu bu dönemde varlığını sürdürmüş ve 7. yüzyılda Hilâfet devletleri eski Roma topraklarını fethetmştir.",
+    "Bu eğilimlerin birçoğu daha sonraki dönemde tersine dönmüştür.",
+    "800 yılında \"İmparator\" unvanı Batı Avrupa'da Şarlman tarafından diriltilmiştir.",
+    "Şarlman daha sonra Avrupa toplumunun yapısına ve tarihine büyük etki edecek olan Karolenj İmparatorluğu'nunda kurucusudur.",
+    "Avrupa, Nadas ve Ağır pulluk gibi yenilikleri getiren Feodal sistem yapısıyla sistematik tarıma geri dönüş geçirmiştir.",
+    "Barbar göçleri Avrupa'nın önemli bir kısmında dengelenmişti, ancak Kuzey Avrupa, Viking İlerlemesinden büyük ölçüde etkilenmeye devam etti.",
+    "2. yüzyıl ile birlikte Roma Medeniyeti'nin çeşitli göstergelerinde gerileme başladı, bunlar şehirleşme, denizyolu ticareti ve nüfus'u içerir.",
+    "Arkeologlar Akdeniz'de 1. yüzyıla kıyasla 3. yüzyıldan kalma daha fazla gemi batığı keşfetmiştir.",
+    "Roma İmparatorluğu'nun 150'den 400' e kadar olan nüfus tahminleri 65 milyondan 50 milyona yüzde 20'lik bir düşüş izlenimi yaratmaktadır.",
+    "Bazı akademisyenler bu nüfus eğilimini küresel sıcaklıkların düşüşünün tarımsal ürünleri azaltmasıyla ilişkilendirmektedirler(M.S. 300-700).",
+    "3.yüzyılın başlarında İskandinavya'dan güneye göç eden Cermenik halklar Karadeniz'e ulaşarak Sarmatlar karşısında güçlü konfederasyonlar kurdular.",
+    "Daçya'da ve Karadeniz'in kuzeyindeki steplerde Gotlar, Cermenik bir halk, Therving ve Greuthung adında iki krallık kurdular."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Erken_Orta_%C3%87a%C4%9F?oldid=38622698",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T21:11:27Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Erken Orta Çağ](https://tr.wikipedia.org/wiki/Erken_Orta_%C3%87a%C4%9F?oldid=38622698) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Erken Orta Çağ",
+    "oldid": 38622698,
+    "revision_timestamp": "2026-11-18T13:43:55Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Erken_Orta_%C3%87a%C4%9F?oldid=38622698",
+    "redirected_from": "Erken Orta Çağ",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Erken Orta Çağ",
+        "oldid": 38622698,
+        "permalink": "https://tr.wikipedia.org/wiki/Erken_Orta_%C3%87a%C4%9F?oldid=38622698"
+      }
+    ],
+    "record_id": "erken-orta-cag"
+  }
+}

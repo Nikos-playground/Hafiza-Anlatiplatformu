@@ -1,0 +1,50 @@
+{
+  "record_id": "saf-aklin-elestirisi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "kant-1781",
+      "title": "Kant'ın Eleştiri'si",
+      "score": 0.99,
+      "reason": "Ortak kavram: saf"
+    },
+    {
+      "id": "ahlak-metafiziginin-temellendirilmesi",
+      "title": "Ahlak Metafiziğinin Temellendirilmesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: temel"
+    },
+    {
+      "id": "kopernik-devrimi",
+      "title": "Kopernik Devrimi",
+      "score": 0.99,
+      "reason": "Ortak kavram: saf"
+    },
+    {
+      "id": "eduard-bernstein",
+      "title": "Eduard Bernstein",
+      "score": 0.99,
+      "reason": "Ortak kavram: tanımlanır"
+    },
+    {
+      "id": "tarih",
+      "title": "Tarih",
+      "score": 0.99,
+      "reason": "Ortak kavram: sonuç"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "yucelik",
+      "title": "Yücelik",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "musluman",
+      "title": "Müslüman",
+      "score": 0.92,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

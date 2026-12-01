@@ -1,0 +1,46 @@
+{
+  "id": "turkiye-de-sosyoloji",
+  "type": "E5_Event",
+  "title": "Türkiye'de sosyoloji",
+  "time_span": {
+    "begin": "1940",
+    "end": "1940"
+  },
+  "actors": [],
+  "place": "Osmanlı İmparatorluğu",
+  "discipline": "sosyoloji",
+  "core_sentence": "Bu çalışmada sosyolojinin Türkiye'ye gelişi ve 1940'lara kadar olan dönem göz önünde bulundurularak, Türkiye'deki sosyoloji çalışmalarına etkileri bağlamında bir değerlendirme yapılmıştır.",
+  "detail_sentences": [
+    "Bu çalışmada sosyolojinin Türkiye'ye gelişi ve 1940'lara kadar olan dönem göz önünde bulundurularak, Türkiye'deki sosyoloji çalışmalarına etkileri bağlamında bir değerlendirme yapılmıştır.",
+    "Türkiye'de sosyoloji alanında çalışmalar Türkiye'de sosyolojinin önderi olan Ziya Gökalp ile başlamıştır. Osmanlı'nın şekil olarak dağılmasıyla birlikte yaşanan sorunların olduğu dönemde sosyoloji fark edilmiştir.",
+    "Türkiye'de Ziya Gökalp'in temsilciliğinde kurulan sosyoloji, Cumhuriyet'in yeni bilgilerle gelişmesine önemli bir konu olmuştur.",
+    "Türkiye'deki sosyoloji ve genel sosyoloji karşılaştırıldığında ilk fark edilen Türk sosyolojisinin batılı olan sosyolojiyi neredeyse aynı biçimde takip etmesidir fakat Türk sosyolojisi, ne tamamen batıya benzeyebilmiş ne de kendi özelliklerine has bir sosyoloji anlayışı geliştirebilmiştir.",
+    "Bu noktada sosyoloji toplumu anlama ve çözümlemede bir yardımcı kaynak olarak görülmüştür.",
+    "Türkiye'de sosyolojiyi ele alırken toplum yapısına ve olaylara daha geniş bakmamız gerekir.",
+    "Sadece sosyoloji alanındaki gelişmeler değil, Türk toplumunun da tarihsel zamanlar içerisinde yaşadığı değişimler önemlidir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27de_sosyoloji?oldid=36460902",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Türkiye'de sosyoloji](https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27de_sosyoloji?oldid=36460902) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Türkiye'de sosyoloji",
+    "oldid": 36460902,
+    "revision_timestamp": "2025-11-30T11:48:44Z",
+    "permalink": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27de_sosyoloji?oldid=36460902",
+    "redirected_from": "Türkiye'de sosyoloji",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Türkiye'de sosyoloji",
+        "oldid": 36460902,
+        "permalink": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27de_sosyoloji?oldid=36460902"
+      }
+    ]
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "id": "saklayacak-bir-sey-yok",
+  "type": "E5_Event",
+  "title": "Saklayacak bir şey yok",
+  "time_span": {
+    "begin": "2003",
+    "end": "2003"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "mantik",
+  "core_sentence": "Saklanacak hiçbir şey yok argümanı, bireylerin kendi yasa dışı faaliyetlerini ortaya çıkaracağından korkmadıkça, gözetim programlarından korkmak veya bunlara karşı çıkmak için hiçbir nedenleri olmadığını belirtir.",
+  "detail_sentences": [
+    "Saklanacak hiçbir şey yok argümanı, bireylerin kendi yasa dışı faaliyetlerini ortaya çıkaracağından korkmadıkça, gözetim programlarından korkmak veya bunlara karşı çıkmak için hiçbir nedenleri olmadığını belirtir.",
+    "Bu argümanı kullanan bir kişi, ortalama bir insanın \"saklayacak hiçbir şeyi olmayacağı\" için devlet gözetimi konusunda endişelenmemesi gerektiğini iddia edebilir.",
+    "Bu argüman, gizlilikle ilgili tartışmalarda yaygın olarak kullanılır.",
+    "Hukuk bilgini Geoffrey Stone, argümanın kullanımının \"çok yaygın\" olduğunu söyledi.",
+    "Bir veri güvenliği uzmanı ve kriptograf olan Bruce Schneier, bunu \"gizlilik savunucularına karşı en yaygın tepki\" olarak nitelendirdi.",
+    "The Privacy Advocates'in yazarı Colin J.",
+    "Bennett, bir mahremiyet savunucusunun genellikle argümanı \"sürekli olarak reddetmesi\" gerektiğini söyledi.",
+    "Bennett, çoğu insanın \"günlük yaşamlarını, gözetim süreçlerinin kendilerine değil, zalimlere ve yanlış yapanlara yönelik olduğuna inanarak yaşadıklarını\" ve \"egemen yönelimin, gözetim mekanizmalarının başkalarına yöneltilmesi olduğunu\" açıkladı.",
+    "Ana Viseu, Andrew Clement ve Jane Aspinal tarafından yapılan etnografik bir çalışma, daha yüksek sosyoekonomik statüye sahip bireylerin, meslektaşları kadar gözetim ile ilgilenmediğini ortaya koydu.",
+    "Gizliliği artıran teknolojiyle ilgili başka bir çalışmada, Viseu ve diğerleri, kullanıcı gizliliğiyle ilgili bir uyumluluk fark ettiler.",
+    "Her iki çalışma da bu tutumu gizleyecek hiçbir şey argümanına bağladı.",
+    "Birleşik Krallık hükûmeti için 2003 yılında yapılan nitel bir araştırma, serbest meslek sahibi erkeklerin, sürveyansı bir tehdit yerine sıkıntı olarak algıladıkları bir argümana geçmeden önce \"saklayacak bir şey yok\" argümanını kullandıklarını buldu.",
+    "Viseu ve diğerleri, argümanın \"mahremiyet literatüründe pragmatik mahremiyet koruma stratejilerinin geliştirilmesine engel olarak iyi bir şekilde belgelendiğini ve bunun da 'mahremiyet' teriminin belirsiz ve sembolik doğasıyla ilgili olduğunu söyledi.",
+    "Ayrıca, mahremiyet kaybını, ozon tabakasının incelmesi ve küresel ısınmanın olumsuz gelişmeler olduğunu bilen insanlarla karşılaştırıyorlar, ancak \"arabayı işe sürmenin veya saç spreyi sıkmanın ani kazanımları, çevreyi kirletmenin genellikle görünmez kayıplarından daha ağır basıyor.\" Eleştiri.",
+    "Edward Snowden, \"Gizleyecek bir şeyiniz olmadığı için mahremiyet hakkını umursamadığınızı iddia etmek, söyleyecek bir şeyiniz olmadığı için özgür konuşmayı umursamadığınızı söylemekten farksızdır\" dedi.",
+    "Ona göre, saklayacak bir şeyi olmamak, hükûmetin korumak zorunda olduğu gizlilik hakkından vazgeçmek anlamına geliyordu.",
+    "Solove , The Chronicle of Higher Education için bir makalesinde bu argümana karşı olduğunu belirtti.",
+    "Bir hükûmetin bir kişi hakkında bilgi sızdırabileceğine ve o kişiye zarar verebileceğine veya bir kişi hakkındaki bilgileri, bir kişi fiilen yanlış bir şey yapmamış olsa bile hizmetlere erişimi reddetmek için kullanabileceğine inanıyordu.",
+    "Bir hükûmet hata yaparak kişinin özel hayatına zarar verebilir.",
+    "Solove, \"Doğrudan dahil edildiğinde, saklanacak bir şey yok argümanı tuzağa düşebilir, çünkü tartışmayı dar gizlilik anlayışına odaklanmaya zorlar.",
+    "Ancak, gözetim ve ifşanın ötesinde hükûmet verilerinin toplanması ve kullanılmasının içerdiği çok sayıda gizlilik sorunuyla karşı karşıya kalındığında, saklanacak hiçbir şey yok argümanının sonunda söyleyecek hiçbir şeyi yoktur.\" Privacy Rights: Moral and Legal Foundations kitabının yazarı Adam D.",
+    "Moore, “hakların maliyet/faydaya veya sonuçsalcı türden argümanlara dirençli olduğu görüşüdür.",
+    "Burada, gizlilik çıkarlarının güvenlik için takas edilebilecek türden şeyler olduğu görüşünü reddediyoruz.\" Ayrıca gözetimin toplumdaki belirli grupları görünüş, etnik köken, cinsellik ve din temelinde orantısız bir şekilde etkileyebileceğini belirtti.",
+    "Bir bilgisayar güvenliği ve kriptografi uzmanı olan Bruce Schneier , Kardinal Richelieu'nun \"Eğer biri bana en dürüst adamın eliyle yazılmış altı satırı verse, onlarda onu astıracak bir şey bulurdum\" şeklindeki ifadesine atıfta bulunarak muhalefetini dile getirdi.",
+    "Schneier ayrıca asıl seçimin \"güvenliğe karşı mahremiyet\" yerine \"özgürlüğe karşı kontrol\" arasında olduğunu savundu.",
+    "Silverglate, sıradan bir kişinin ABD'de ortalama olarak bilmeden günde üç suç işlediğini tahmin ediyor.",
+    "Filozof ve psikanalist Emilio Mordini, \"saklanacak hiçbir şey yok\" argümanının doğası gereği paradoksal olduğunu savundu.",
+    "İnsanların \"bir şeyi\" gizlemek için \"saklayacak bir şeyleri olması\" gerekmez.",
+    "Mordini, neyin saklanacağının da o kadar önemli olmadığını iddia ediyor.",
+    "Bunun yerine, hem gizli hem de erişim kısıtlı olabilen mahrem bir alanın gerekli olduğunu savunuyor, çünkü psikolojik olarak konuşursak, başkalarına bir şeyler saklayabileceğimizin keşfiyle bireyler oluyoruz.",
+    "Julian Assange, Jacob Appelbaum ile aynı fikirdeydi ve \"Toplu gözetleme, toplu yapısal değişimdir.",
+    "Toplum kötüye gittiğinde, dünyanın en yavan insanı olsanız bile sizi de beraberinde götürecektir.” Bir hukuk profesörü olan Ignacio Cofone, argümanın kendi terimleriyle yanlış olduğunu savundu, çünkü insanlar ne zaman ilgili bilgileri başkalarına açıklasa, aynı zamanda alakasız bilgileri de ifşa ediyorlar.",
+    "Bu alakasız bilgilerin gizlilik maliyetleri vardır ve ayrımcılık gibi başka zararlara yol açabilir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında. Artık cümleler denetimde kaldırıldı.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Saklayacak_bir_%C5%9Fey_yok?oldid=34269272",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:25:45Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Saklayacak bir şey yok](https://tr.wikipedia.org/wiki/Saklayacak_bir_%C5%9Fey_yok?oldid=34269272) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Saklayacak bir şey yok",
+    "oldid": 34269272,
+    "revision_timestamp": "2024-11-22T21:02:32Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Saklayacak_bir_%C5%9Fey_yok?oldid=34269272",
+    "redirected_from": "Saklayacak bir şey yok",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Saklayacak bir şey yok",
+        "oldid": 34269272,
+        "permalink": "https://tr.wikipedia.org/wiki/Saklayacak_bir_%C5%9Fey_yok?oldid=34269272"
+      }
+    ],
+    "record_id": "saklayacak-bir-sey-yok"
+  }
+}

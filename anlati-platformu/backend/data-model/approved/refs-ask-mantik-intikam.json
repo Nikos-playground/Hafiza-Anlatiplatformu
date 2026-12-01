@@ -1,0 +1,50 @@
+{
+  "record_id": "ask-mantik-intikam",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "lale-devri-dizi",
+      "title": "Lale Devri (dizi)",
+      "score": 0.99,
+      "reason": "Ortak kavram: dizi"
+    },
+    {
+      "id": "mandira-filozofu",
+      "title": "Mandıra Filozofu",
+      "score": 0.94,
+      "reason": "Ortak kavram: komedi"
+    },
+    {
+      "id": "aleksey-konstantinovic-tolstoy",
+      "title": "Aleksey Konstantinoviç Tolstoy",
+      "score": 0.93,
+      "reason": "Ortak kavram: komedi"
+    },
+    {
+      "id": "mantik",
+      "title": "Mantık",
+      "score": 0.82,
+      "reason": "Ortak kavram: mantık"
+    },
+    {
+      "id": "turkish-journal-of-mathematics",
+      "title": "Turkish Journal of Mathematics",
+      "score": 0.79,
+      "reason": "Ortak kavram: türk"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "dizi-televizyon",
+      "title": "Dizi (televizyon)",
+      "score": 0.79,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "harry-potter-ve-felsefe-tasi-film",
+      "title": "Harry Potter ve Felsefe Taşı (film)",
+      "score": 0.74,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

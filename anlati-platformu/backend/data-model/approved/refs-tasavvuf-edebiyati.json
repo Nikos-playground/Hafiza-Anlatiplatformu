@@ -1,0 +1,50 @@
+{
+  "record_id": "tasavvuf-edebiyati",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "turk-edebiyati",
+      "title": "Türk edebiyatı",
+      "score": 0.99,
+      "reason": "Ortak kavram: osmanlı"
+    },
+    {
+      "id": "lirik-siir",
+      "title": "Lirik şiir",
+      "score": 0.99,
+      "reason": "Ortak kavram: din"
+    },
+    {
+      "id": "turk-edebiyatinda-siir",
+      "title": "Türk edebiyatında şiir",
+      "score": 0.99,
+      "reason": "Ortak kavram: türk"
+    },
+    {
+      "id": "milli-edebiyat",
+      "title": "Millî Edebiyat",
+      "score": 0.99,
+      "reason": "Ortak kavram: edebiyat"
+    },
+    {
+      "id": "divan-edebiyati",
+      "title": "Divan edebiyatı",
+      "score": 0.99,
+      "reason": "Ortak kavram: osmanlı"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "islam-kulturu",
+      "title": "İslam kültürü",
+      "score": 0.82,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "tasavvuf",
+      "title": "Tasavvuf",
+      "score": 0.82,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

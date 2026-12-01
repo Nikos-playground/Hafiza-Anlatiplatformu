@@ -1,0 +1,54 @@
+{
+  "id": "biyomuhendislik",
+  "type": "E5_Event",
+  "title": "Biyomühendislik",
+  "time_span": {
+    "begin": "1966",
+    "end": "1966"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "bilim",
+  "core_sentence": "Biyomühendislik veya biyoloji mühendisliği, kullanılabilir, somut ve ekonomik olarak uygulanabilir ürünler yaratmak için biyoloji ilkelerinin ve mühendislik araçlarının kullanımıdır.",
+  "detail_sentences": [
+    "Biyomühendislik veya biyoloji mühendisliği, kullanılabilir, somut ve ekonomik olarak uygulanabilir ürünler yaratmak için biyoloji ilkelerinin ve mühendislik araçlarının kullanımıdır.",
+    "Biyolojik yapıların mühendislik bakış açısıyla birleştirilip sağlık, çevre, gıda ve tarım gibi birçok alanda yaşanan problemlere çözüm arar.",
+    "Biyomühendislik, kütle ve ısı aktarımı, kimyasal kinetik, biyokatalizörler, biyomekanik, biyoenformatik, ayırma ve saflaştırma süreçleri, biyoreaktör tasarımı, yüzey bilimi, akışkanlar mekaniği, termodinamik ve polimer bilimi gibi bir dizi kuramsal ve uygulamalı bilim dalının bilgisini ve uzmanlığını kullanır.",
+    "Tıbbi cihazlar, teşhis aletleri, biyouyumlu malzemeler ve kataliz tasarımında, yenilenebilir enerji, ekoloji mühendisliği, ziraat mühendisliği, proses mühendisliğinde ve toplumların yaşam standartlarını iyileştiren diğer alanlarda biyomühendislik uygulamaları kullanılmaktadır.",
+    "Biyomühendislik araştırmalarına çeşitli kimyasalları üretmek için tasarlanmış bakteriler, yeni tıbbi görüntüleme teknolojileri, taşınabilir ve hızlı teşhis cihazları, protezler, biyofarmasötikler ve doku mühendisliğiyle üretilmiş organlar örnek verilebilir.",
+    "Biyomühendislik, diğer mühendislik ve teknoloji alanlarının çeşitli bilim dallarıyla (uzay mühendisliği ve uzay teknolojilerinin kinetik ve astrofizikle ilişkisi gibi) ilişkisine benzer bir şekilde biyoteknoloji ve biyomedikal bilimlerle büyük ölçüde örtüşmektedir.",
+    "Biyomühendisler genel olarak çeşitli ürünleri üretmek için biyolojik sistemleri taklit etmeye ya da biyolojik sistemleri değiştirmeye ve kontrol etmeye çalışmaktadır.",
+    "Doktorlar, klinisyenler ve araştırmacılarla birlikte çalışan biyomühendisler, kimyasal ve mekanik süreçleri değiştirme, büyütme, sürdürme veya tahmin etme yolları da dahil olmak üzere biyolojik süreçleri ele almak için geleneksel mühendislik ilkelerini ve tekniklerini kullanır.",
+    "İkinci dünya savaşı zamanında mühendisliğin alt dallarından biri olarak çok az bilinen biyomühendislik savaştan sonra hızla ilerleyerek bir bilim dalı olamaya başlamıştır.",
+    "Biyomühendislik terimi ilk defa bilim adamı Heinz Wolff tarafından Tıbbi Araştırma Enstitüsü'nde ortaya atılmıştır.",
+    "Wolff aynı yıl mezun olduktan sonra üniversitede Biyoloji Mühendisliği Bölümünde müdür olarak işe başlamıştır.",
+    "Böylece biyomühendislik bir üniversitede bilim dalı olarak ilk kez kabul edilmiştir.",
+    "Amerika Birleşik Devletleri'nin ilk biyolojik mühendislik programı 1966'da San Diego'daki California Üniversitesi'nde okutulmaya başlanmıştır.",
+    "Bioengineering Society Biomedical Engineering Society Institute of Biological Engineering Benjoe Institute of Systems Biological Engineering American Institute of Medical and Biological Engineering American Society of Agricultural and Biological Engineers Society for Biological Engineering AIChE'nin bir parçasıdır Journal of Biological Engineering, JBE Biological Engineering Transactions Munich School of BioEngineering"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Biyom%C3%BChendislik?oldid=35889060",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:25:46Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Biyomühendislik](https://tr.wikipedia.org/wiki/Biyom%C3%BChendislik?oldid=35889060) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Biyomühendislik",
+    "oldid": 35889060,
+    "revision_timestamp": "2025-08-23T10:29:11Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Biyom%C3%BChendislik?oldid=35889060",
+    "redirected_from": "Biyomühendislik",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Biyomühendislik",
+        "oldid": 35889060,
+        "permalink": "https://tr.wikipedia.org/wiki/Biyom%C3%BChendislik?oldid=35889060"
+      }
+    ],
+    "record_id": "biyomuhendislik"
+  }
+}

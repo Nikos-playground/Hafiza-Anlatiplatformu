@@ -1,0 +1,50 @@
+{
+  "record_id": "ismail-pasa",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "harf-1928",
+      "title": "Harf Devrimi",
+      "score": 0.99,
+      "reason": "Ortak kavram: kasım"
+    },
+    {
+      "id": "meiji-imparator",
+      "title": "Meiji (imparator)",
+      "score": 0.98,
+      "reason": "Ortak kavram: kasım"
+    },
+    {
+      "id": "holokost-1941",
+      "title": "Holokost",
+      "score": 0.97,
+      "reason": "Ortak kavram: yaklaşık"
+    },
+    {
+      "id": "friedrich-engels",
+      "title": "Friedrich Engels",
+      "score": 0.91,
+      "reason": "Ortak kavram: kasım"
+    },
+    {
+      "id": "tarih-vakfi",
+      "title": "Tarih Vakfı",
+      "score": 0.86,
+      "reason": "Ortak kavram: kurulan"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "tanzimat",
+      "title": "Tanzimat",
+      "score": 0.81,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "abdulmecid",
+      "title": "Abdülmecid",
+      "score": 0.79,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

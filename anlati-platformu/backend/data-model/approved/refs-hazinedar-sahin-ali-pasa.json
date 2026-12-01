@@ -1,0 +1,43 @@
+{
+  "record_id": "hazinedar-sahin-ali-pasa",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "belgrad-antlasmasi",
+      "title": "Belgrad Antlaşması",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "hoca-ibrahim-pasa",
+      "title": "Hoca İbrahim Paşa",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kuveyt-in-posta-tarihi-ve-posta-pullari",
+      "title": "Kuveyt'in posta tarihi ve posta pulları",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "lale-1718",
+      "title": "Lale Devri",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "nisanci-mehmed-pasa",
+      "title": "Nişancı Mehmed Paşa",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ortakoy-camii-silivri",
+      "title": "Ortaköy Camii (Silivri)",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

@@ -1,0 +1,63 @@
+{
+  "id": "toplum",
+  "type": "E5_Event",
+  "title": "Toplum",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "sosyoloji",
+  "core_sentence": "Toplum ya da cemiyet, bir arada yaşayan canlıların oluşturduğu topluluktur.",
+  "detail_sentences": [
+    "Toplum ya da cemiyet, bir arada yaşayan canlıların oluşturduğu topluluktur.",
+    "Sosyolojide toplum, onu oluşturan canlıların basit bir toplamından ziyade, farklı biçimler ve özellikler gösterip özgün olan ve nesnel yasalar gereğince insanların maddi üretim içindeki gündelik hayat faaliyetleriyle ve sınıfsal savaşımıyla değiştirilen ve gelişen ilişkilerden oluşan sisteme denir.",
+    "Toplumların sahip oldukları davranış kalıpları vardır.",
+    "Bu davranış kalıpları; eylemlerin veya dil, kültür gibi kalıpların kabul edilmesi veya edilmemesiyle oluşur.",
+    "Bu davranış kalıpları toplumsal norm olarak bilinir.",
+    "Toplumun sahip olduğu normlar zamanla değişebilir.",
+    "Toplum, insanın çalışma temeli üzerinde, hayvansal aleminden kopmasıyla doğmuştur.",
+    "Bu süreç, doğal gelişen bir süreç olmakla beraber özel mülkiyet hakkı sayesinde gelişmeye başlamıştır.",
+    "Toplumun gelişimi, ileriye doğru bir değişmeyi (sosyal, siyasal, kültürel, ekonomik vb. alanlarda) ifade eder.",
+    "Toplumsal gelişme, toplumsal yapıyı oluşturan birçok öğenin ileriye doğru değişip bir araya gelmesiyle oluşur.",
+    "Bu öğeler tek başına değil, hep birlikte gerçekleştiği zaman toplumsal gelişmeden söz edilebilir.",
+    "Toplumsal gelişmeye örnek olarak; yıllara göre milli gelir artışındaki değişim verilebilir.",
+    "İnsan veya birey, toplumu egemenliği altında tutmaz, tersine; toplumun sahip olduğu yasalar, insanı veya bireyi egemenliği altında tutar.",
+    "Toplumun sahip olduğu yasalar; o topluluğa mensup insanların sahip olduğu psikolojik olguları, tarihsel ve politik özel konuları, hukuksal kanıtları ya da manevi, ahlaksal durum veya durumların incelenip üzerinde tartışılmasıyla ortaya çıkar.",
+    "Bir toplumda kanun ve kurallara uygun olan yapı bütününe verilen ad.",
+    "Toplumun gündelik yaşamında sahip olduğu görüşleri, kavramları, düşünceleri, siyasal, sanatsal veya geleneksel olguları oluşturan biçimlerin tamamına denir.",
+    "Toplumsal bilinç, toplumun sahip olduğu veya etkilendiği bir mirastan kaynaklanan davranış ve düşünme biçimlerinin sonucudur.",
+    "Bunlar, toplumdaki çoğunluk tarafından kabul edilmiştir.",
+    "Söz konusu bilinç bireyden önce de vardır, bireyden sonra da olmaya devam edecektir.",
+    "Toplumsal bilinç ayrıca, bir toplumun diğerinden ayıran yegane unsurlardan birisidir.",
+    "Bireylerin kendi kişisel çıkar arayışlarının mümkün olmasına olanak sağlayan, onları koruyan, beşeri kurum, kuruluş veya kuralların yaşamasına ve yaşatılmasına denir.",
+    "Liberal Düşünce Topluluğu kurucularından Atilla Yayla, özel mülkiyet haklarının hukuki olarak koruma altında olmasının toplumun faydasına olduğunu, toplumsal düzenin korunmasına, toplumsal hayatın savaşa dönüşmesine engel olduğunu savunur.",
+    "Türkçe toplu \"mecmu\" sözcüğünden +Im sonekiyle türetilmiştir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Toplum?oldid=38655014",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:35:59Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Toplum](https://tr.wikipedia.org/wiki/Toplum?oldid=38655014) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Toplum",
+    "oldid": 38655014,
+    "revision_timestamp": "2026-11-22T08:05:39Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Toplum?oldid=38655014",
+    "redirected_from": "Toplum",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Toplum",
+        "oldid": 38655014,
+        "permalink": "https://tr.wikipedia.org/wiki/Toplum?oldid=38655014"
+      }
+    ],
+    "record_id": "toplum"
+  }
+}

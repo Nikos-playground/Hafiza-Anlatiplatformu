@@ -1,0 +1,57 @@
+{
+  "id": "grelling-nelson-paradoksu",
+  "type": "E5_Event",
+  "title": "Grelling-Nelson paradoksu",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "mantik",
+  "core_sentence": "Grelling-Nelson paradoksu veya heterolojik paradoks olarak da bilinen Grelling paradoksu, heterolojik kelimesinin \"kendini tanımlamayan bir kelime\" olduğunun belirtilmesiyle ortaya çıkan anlamsal bir paradokstur.",
+  "detail_sentences": [
+    "Grelling-Nelson paradoksu veya heterolojik paradoks olarak da bilinen Grelling paradoksu, heterolojik kelimesinin \"kendini tanımlamayan bir kelime\" olduğunun belirtilmesiyle ortaya çıkan anlamsal bir paradokstur.",
+    "Dolayısıyla \"heterolojik\" kelimesi, eğer heterolojik değilse heterolojiktir.",
+    "Yani, eğer bir norm evrimsel kökeninde kendini tanımlayamıyorsa kendini tanımlayamıyordur.",
+    "Bu durumun devam etmesi durumunda paradoks ibaresi Greeling-Nelson için gerçekleşir.",
+    "Grelling'in Paradoksu, heterolojikliğin, bir işaret edenin işaret ettiği kelime özelliğini taşımadığı zaman ve sadece o zaman sahip olduğu kelime özelliğinin, 'heterolojiklik' tarafından sahiplenilip sahiplenilmediğinin düşünülmesinden kaynaklanan paradokstur.",
+    "Çözümü üzerine bazı felsefi tartışmalar olmasına rağmen, Grelling Paradoksu neredeyse tekdüze bir şekilde Yalancı Paradoksu ya da Russell Paradoksu'nun bir varyantı olarak ele alınmaktadır; bu paradoks, daha iyi bilinen iki paradoks tarafından zaten sunulmayan herhangi bir felsefi zorluk sunmamaktadır.",
+    "Hein de Haan tartışma yazısında bu paradoxun içerisinden farklı bir şekilde çıkmaya çalışmıştır; Heterolojik otolojik bir kelime midir yoksa heterolojik midir?",
+    "Eğer heterolojik otolojik ise, kendini tanımlar.",
+    "Ama o zaman - kısa nasıl kısa bir sözcükse - heterolojik de heterolojik bir sözcük olmalıdır.",
+    "Yani eğer heterolojik otolojik ise, heterolojiktir.",
+    "O zaman heterolojik heterolojik midir?",
+    "Eğer durum buysa, o zaman kendini tanımlamıyor demektir.",
+    "Bu da, tıpkı uzun kelimesinin uzun olmaması gibi, heterolojik kelimesinin de heterolojik değil, otolojik olduğu anlamına gelir.",
+    "Yine bir çelişkimiz var: heterolojik tam da heterolojikse otolojiktir.",
+    "Dolayısıyla heterolojik ne heterolojik ne de otolojik olabilir gibi görünüyor.",
+    "Buna karşılık, otolojik bunlardan herhangi biri olabilir: eğer otolojikse, o zaman otolojiktir.",
+    "Her ikisi de tutarlı \"seçeneklerdir\"."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Grelling-Nelson_paradoksu?oldid=37126030",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:50:42Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Grelling-Nelson paradoksu](https://tr.wikipedia.org/wiki/Grelling-Nelson_paradoksu?oldid=37126030) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Grelling-Nelson paradoksu",
+    "oldid": 37126030,
+    "revision_timestamp": "2026-05-05T20:22:31Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Grelling-Nelson_paradoksu?oldid=37126030",
+    "redirected_from": "Grelling-Nelson paradoksu",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Grelling-Nelson paradoksu",
+        "oldid": 37126030,
+        "permalink": "https://tr.wikipedia.org/wiki/Grelling-Nelson_paradoksu?oldid=37126030"
+      }
+    ],
+    "record_id": "grelling-nelson-paradoksu"
+  }
+}

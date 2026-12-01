@@ -1,0 +1,37 @@
+{
+  "record_id": "rudi-dutschke",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "frankfurt-okulu",
+      "title": "Frankfurt Okulu",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "jessica-benjamin",
+      "title": "Jessica Benjamin",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "johann-wolfgang-goethe-universitesi",
+      "title": "Johann Wolfgang Goethe Üniversitesi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kurt-heinrich-wolff",
+      "title": "Kurt Heinrich Wolff",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "rus-karsitligi",
+      "title": "Rus karşıtlığı",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

@@ -1,0 +1,59 @@
+{
+  "id": "terminus",
+  "type": "E5_Event",
+  "title": "Terminus",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "bilim",
+  "core_sentence": "Terminus (Latince’de daha ender kullanılan hâliyle Terminus technikus veya çoğul hâliyle Termini, Termini Techniki, Terme) sözcüğünün anlamı, belirginleştirilmiş veya kendi alanında netleştirilmiş bir kavramın artık konuşma boyutunda uzmanca kullanılmasından kaynaklanır.",
+  "detail_sentences": [
+    "Terminus (Latince’de daha ender kullanılan hâliyle Terminus technikus veya çoğul hâliyle Termini, Termini Techniki, Terme) sözcüğünün anlamı, belirginleştirilmiş veya kendi alanında netleştirilmiş bir kavramın artık konuşma boyutunda uzmanca kullanılmasından kaynaklanır.",
+    "Orada artık spesifik tanımlamasına kavuşur.",
+    "Terminus, aynı zamanda anlam itibarıyla günlük genel konuşmanın sınırlarını zorlar.",
+    "Çünkü onun geldiği içerik, bilginin ve o uzmanlık alanının öncelikle ilk türediği kavram olarak tanınmasına sürekli olarak sağlama yaptırır.",
+    "Ve sürekliliği önceki çıktısındaki uzmanlaşmayı yad eder.",
+    "Yoksa anlamın daha sonraki uzlaşması eksilecektir.",
+    "Tanımlamanın ilk anahtar sözcüğü olmak ve anlamın kaldığı yerdeki devam onunla vardır.",
+    "İçeriğinde tamamen kendisiyle olan anlamın yükünü taşır.",
+    "Ve buradan başka bir yere aktarılamaz.",
+    "Karşılaştırmalı örnekleme yapmak zorunda olursak, tanımlaması \"uzmanlık dili\"dir ki, orada özel bir anlam taşır.",
+    "Öyle ki, Terminus kendine uygun düşen kavramın formundan ve onun sadece bu anlaşılması gereken uzmanlaşmış anlam boyutundan çıkar ve daha çok anlamlar yüklenen kavramını bize sunar.",
+    "Her uzmanlık gerektiren \"Termini (Terminus)\" bize terimbilimin mitolojisini sunar.",
+    "Bunun da öğretisini inceleyen bilim dalı \"Terimbilim Öğretisi - Terminoloji -\" dir.",
+    "Ki terimbilim olanında Terminus (mitoloji) bizi Roma’ya götürür; o ki, Roma mitolojisi tanrı ve taşların sınırındadır, kendiyle özdeşleşirken.",
+    "Geçerli olan ve sonradan kabul gören kullanım latinceden olma „kesinleştirilmiş sınır, nokta“ anlamındadır.",
+    "Ve ilk ortaya çıktığı kullanım formu 17. yüzyıla kadar uzanır.",
+    "Sınırları belli olan kesinleştirilmiş kavramsal anlamı 18. yüzyıldan sonra gelişim göstermiştir.",
+    "Günümüzde Terminus, uzmanlık dili, birbirine ait olan veya birbirleriyle kavram olarak ilişkileri bulunan kavramların aynı zamanda bir element olarak semiyotiklerinde „Terimbilim“e zaten ait olduklarını inkâr edemez hâliyledir.",
+    "Ve Terminus, Terimbilimin sebebi, onun düşünce hâlidir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Terminus?oldid=32859009",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:26:54Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Terminus](https://tr.wikipedia.org/wiki/Terminus?oldid=32859009) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Terminus",
+    "oldid": 32859009,
+    "revision_timestamp": "2024-05-21T12:17:40Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Terminus?oldid=32859009",
+    "redirected_from": "Terminus",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Terminus",
+        "oldid": 32859009,
+        "permalink": "https://tr.wikipedia.org/wiki/Terminus?oldid=32859009"
+      }
+    ],
+    "record_id": "terminus"
+  }
+}

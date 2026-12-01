@@ -1,0 +1,58 @@
+{
+  "id": "milat",
+  "type": "E5_Event",
+  "title": "Milat",
+  "time_span": {
+    "begin": "MÖ 153",
+    "end": "1576"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "tarih",
+  "core_sentence": "Milat Pazartesi 1 Ocak Milat, tarih hesaplamalarında İsa'nın doğduğu kabul edilen gün.",
+  "detail_sentences": [
+    "Milat Pazartesi 1 Ocak Milat, tarih hesaplamalarında İsa'nın doğduğu kabul edilen gün.",
+    "İsa'nın doğum tarihine dair net bir bilgi olmamakla birlikte, miladi takvime göre oluşturulmuş zaman çizelgesinde başlangıç noktası yani 1 Ocak 1 tarihi olarak kabul edilir.",
+    "Bu takvimde 0 yılı tanımlanmamıştır.",
+    "Bu tarihten önceki tarihler milattan önce (MÖ), bu tarihten sonraki tarihler milattan sonra (MS) olarak tanımlanır.",
+    "Ayrıca İsa'dan önce (İÖ) ve İsa'dan sonra (İS) terimleri de aynı anlamda kullanılır.",
+    "Tarihi metinlerde 1 yılından sonraki tarihlerin MÖ tarihler ile karıştırılmaması için MS tabiri özellikle ilk birkaç yüzyıl için veya özellikle belirtilmesi gereken durumlarda kullanılır.",
+    "Günümüze yakın tarihler için MS tabiri kullanmaya gerek yoktur.",
+    "Milat, veladet (doğum) sözcüğünden gelen Arapça kökenli bir sözcüktür.",
+    "İsa'nın MÖ 6 ila MÖ 2 yılları arasında doğduğu düşünülmektedir.",
+    "İtalyan doktor Aloysius Lilius (yak.",
+    "1510-1576) tarafından hazırlanan ve Papa XIII.",
+    "Gregory tarafından yürürlüğe konulan Gregoryen takvimine göre milat, 1 Ocak 1 olarak kabul edilmiştir.",
+    "1 Ocak tarihi Gregoryen takvimin bir önceki versiyonu olan Jülyen takvimine göre de yılbaşı idi.",
+    "1 Ocak tarihi MÖ 153 yılından beri Romalılarca yılbaşı kabul edilmiştir.",
+    "Orta Çağ Latincesinde \"Anno Domini\", \"Efendimizin yılında\" anlamına gelir.",
+    "Batılı dillerde Anno Domini sözcüğünün kısaltması olan AD \"milattan sonra\" anlamında kullanılır.",
+    "Benzer şekilde CE (Common Era/Christian Era) kısaltması da MS ile eşanlamlıdır.",
+    "BC (before Christ) ve BCE (before Common Era/before Christian Era) kısaltmaları ise MÖ anlamına gelirler."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Milat?oldid=38134454",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:35:24Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Milat](https://tr.wikipedia.org/wiki/Milat?oldid=38134454) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Milat",
+    "oldid": 38134454,
+    "revision_timestamp": "2026-10-03T19:05:58Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Milat?oldid=38134454",
+    "redirected_from": "Milat",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Milat",
+        "oldid": 38134454,
+        "permalink": "https://tr.wikipedia.org/wiki/Milat?oldid=38134454"
+      }
+    ],
+    "record_id": "milat"
+  }
+}

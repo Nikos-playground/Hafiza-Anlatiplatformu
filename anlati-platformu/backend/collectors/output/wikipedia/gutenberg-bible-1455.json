@@ -1,0 +1,43 @@
+{
+  "id": "gutenberg-bible-1455",
+  "type": "E5_Event",
+  "title": "Gutenberg Kutsal Kitabı (1455)",
+  "time_span": {
+    "begin": "1455",
+    "end": "1455"
+  },
+  "actors": [
+    "Johannes Gutenberg",
+    "Johann Fust"
+  ],
+  "place": "Mainz",
+  "discipline": "tarih",
+  "core_sentence": "1455'te Mainz'de basılan Gutenberg Kutsal Kitabı, yüksek baskı kalitesi ve göreli düşük fiyatıyla yeni buluşun Avrupa'da kabul görmesini sağladı.",
+  "detail_sentences": [
+    "Kitap, 1450'de Gutenberg ve ortağı Fust'un metal harflerle kurduğu düzeneğin ilk büyük ürünüydü.",
+    "42 Satırlı Kutsal Kitap ya da Mazarin Kutsal Kitabı olarak da anılan eser, Kore'deki Jikji'den 78 yıl sonra yayımlandı.",
+    "Kısa sürede başarılı olması, matbaanın yalnızca bir zanaat değil, metinleri geniş kitlelere ulaştıran bir sistem olduğunu gösterdi.",
+    "Bu sistem daha sonra tipo baskı adını aldı; sanayi devriminin baskı makineleri ve matbaacılık endüstrisi onun üzerine kuruldu.",
+    "Gutenberg'in üretimi, 20. yüzyıl sonlarına kadar basım teknolojisinin ana çizgisini belirledi."
+  ],
+  "references": [
+    "sample-matbaa-1450",
+    "jikji-1377",
+    "bi-sheng-1040"
+  ],
+  "source_url": "https://tr.wikipedia.org/wiki/Matbaac%C4%B1l%C4%B1k?oldid=37442107",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-22T20:55:13Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Matbaacılık](https://tr.wikipedia.org/wiki/Matbaac%C4%B1l%C4%B1k?oldid=37442107) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Matbaacılık",
+    "oldid": 37442107,
+    "revision_timestamp": "2026-07-07T15:54:53Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Matbaac%C4%B1l%C4%B1k?oldid=37442107",
+    "redirected_from": "Matbaa",
+    "text_modified": true
+  }
+}

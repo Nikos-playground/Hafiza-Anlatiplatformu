@@ -1,0 +1,50 @@
+{
+  "record_id": "gaius-cassius-longinus",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "jul-sezar-suikasti",
+      "title": "Jül Sezar suikastı",
+      "score": 0.99,
+      "reason": "Ortak kavram: roma"
+    },
+    {
+      "id": "sezar-mo44",
+      "title": "Sezar'ın öldürülmesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: iyi"
+    },
+    {
+      "id": "augustus-mo30",
+      "title": "Augustus ve Pax Romana",
+      "score": 0.99,
+      "reason": "Ortak kavram: yılları"
+    },
+    {
+      "id": "alp-arslan",
+      "title": "Alp Arslan",
+      "score": 0.99,
+      "reason": "Ortak kavram: yılları"
+    },
+    {
+      "id": "lale-devri-dizi",
+      "title": "Lale Devri (dizi)",
+      "score": 0.99,
+      "reason": "Ortak kavram: adlı"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "apollonios-yeni-pisagorcu-filozof",
+      "title": "Apollonios (Yeni Pisagorcu filozof)",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "jul-sezar-in-kulturel-tasviri",
+      "title": "Jül Sezar'ın kültürel tasviri",
+      "score": 0.98,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

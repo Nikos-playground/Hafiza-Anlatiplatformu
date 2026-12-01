@@ -1,0 +1,49 @@
+{
+  "record_id": "yahya-akengin",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "besir-ayvazoglu",
+      "title": "Beşir Ayvazoğlu",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bilge-karasu",
+      "title": "Bilge Karasu",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "fazil-husnu-daglarca",
+      "title": "Fazıl Hüsnü Dağlarca",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "hilmi-yavuz",
+      "title": "Hilmi Yavuz",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "istanbul-universitesi-edebiyat-fakultesi",
+      "title": "İstanbul Üniversitesi Edebiyat Fakültesi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "mustafa-isen",
+      "title": "Mustafa İsen",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "nevzat-yalcin",
+      "title": "Nevzat Yalçın",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

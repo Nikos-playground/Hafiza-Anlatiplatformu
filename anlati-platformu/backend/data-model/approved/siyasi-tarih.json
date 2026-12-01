@@ -1,0 +1,56 @@
+{
+  "id": "siyasi-tarih",
+  "type": "E5_Event",
+  "title": "Siyasi tarih",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "tarih",
+  "core_sentence": "Siyasi tarih, devletlerden, devletlerin ortaya çıkışından, değişme, gelişme, yıkılışlarından ve devletler arasındaki siyasal ve bir dereceye kadar ekonomik ilişkilerinden söz eden tarih disiplinidir.",
+  "detail_sentences": [
+    "Siyasi tarih, devletlerden, devletlerin ortaya çıkışından, değişme, gelişme, yıkılışlarından ve devletler arasındaki siyasal ve bir dereceye kadar ekonomik ilişkilerinden söz eden tarih disiplinidir.",
+    "Bu disipline özellike Batı'da uluslararası ilişkiler tarihi de denmektedir.",
+    "Siyasi Tarih ile Siyaset Tarihini ya da \"Türk Siyasal Hayatı Tarihi\"ni birbirine karıştırmamak gerekir.",
+    "Genel olarak baktığımızda \"siyasi tarih\" terimi Türkçede iki kavramı içermektedir: Devletlerin kuruluşlarını, geçirdikleri değişiklikleri, gelişmelerini, devlet içindeki insanların, sınıfların, grupların birbirleriyle çatışmalarını ve devletlerin genel dünya tarihi ve dünya devletler mozaiği içindeki yer ve önemini inceleyen siyasi tarih.",
+    "Buna İngilizcede \"political history\" denilmektedir.",
+    "Bağımsız devletlerin, yani uluslararası sistemin temel birimlerinin birbirleriyle olan ilişkilerinin tarihini inceleyen siyasi tarih.",
+    "Buna İngilizcede \"diplomatic history\" denilmektedir.",
+    "Siyasi Tarih çalışmalarının en temel kaynağı, arşiv belgeleridir.",
+    "Bu bağlamda, Dışişleri Bakanlığı Arşivleri henüz açılmadığından, Türkiye'de siyasi tarih çalışması yapanlar genellikle yabancı ülkelerin arşivlerinde araştırma yapmak zorunda kalırlar.",
+    "Türkiye'nin önde gelen siyasi tarihçileri arasında, Ahmet Şükrü Esmer, Fahir Armaoğlu, Oral Sander, Haluk Ülman, Şükrü Sina Gürel, Hikmet Özdemir, Ömer Kürkçüoğlu, Rifat Uçarol, İlber Ortaylı, Çağrı Erhan, Bilal Şimşir, Mehmet Seyitdanlıoğlu, Cemil Koçak, Ali Birinci, İsmail Soysal gibi isimler sayılabilir.",
+    "Siyasi Tarih disiplininin Batı'daki kurucusu Leopold von Ranke'dir.",
+    "20. yüzyılda, David Fromkin, Paul W.",
+    "Schroeder, Rene Albrecht Carrie, A.J.",
+    "Massie, Serge Berstein, Robert Holland önemli siyasi tarih eserleri vermişlerdir.",
+    "Uluslararası İlişkiler teorisi çalışanlar Siyasi Tarih çalışmalarından büyük ölçüde yararlanırlar.",
+    "Siyasi Tarih, uluslararası ilişkilercilere gerekli somut bilgi ve verileri sunar."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Siyasi_tarih?oldid=35152992",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:12:59Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Siyasi tarih](https://tr.wikipedia.org/wiki/Siyasi_tarih?oldid=35152992) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Siyasi tarih",
+    "oldid": 35152992,
+    "revision_timestamp": "2025-03-27T08:49:25Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Siyasi_tarih?oldid=35152992",
+    "redirected_from": "Siyasi tarih",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Siyasi tarih",
+        "oldid": 35152992,
+        "permalink": "https://tr.wikipedia.org/wiki/Siyasi_tarih?oldid=35152992"
+      }
+    ],
+    "record_id": "siyasi-tarih"
+  }
+}

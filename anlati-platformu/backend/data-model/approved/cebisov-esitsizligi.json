@@ -1,0 +1,63 @@
+{
+  "id": "cebisov-esitsizligi",
+  "type": "E5_Event",
+  "title": "Çebışov eşitsizliği",
+  "time_span": {
+    "begin": "1230",
+    "end": "2001"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "mantik",
+  "core_sentence": "Olasılık kuramı ve istatistik bilim dallarında Çebışov eşitsizliği veya Bienaymé-Çebışov eşitsizliği özellikle olasılık ve daha nadiren gerçek veri setleri için bir teori sonucu olarak kullanılır.",
+  "detail_sentences": [
+    "Olasılık kuramı ve istatistik bilim dallarında Çebışov eşitsizliği veya Bienaymé-Çebışov eşitsizliği özellikle olasılık ve daha nadiren gerçek veri setleri için bir teori sonucu olarak kullanılır.",
+    "Bu eşitsizliğin önemi herhangi bir örneklem verisi veya olasılık dağılımı için veri değerlerinin \"hemen tümü\"nün ortalama değerine \"yakın\" olduğunu sağlamasındandır.",
+    "Daha matematiksel bir ifade ile bir veri veya olasılık dağılımı değerlerinin (1/k 2 ) oranından daha büyük olmayan oranının ortalamadan artı ve eksi k standart sapma açıklığı dışında bulunamayacağını bildirir.",
+    "Bu eşitsizliğin geniş bir kapsamı vardır; zira sadece ortalama ve standart sapma verilirse, diğer her türlü niteliği hiç bilinmeyen veri veya olasılık dağılımlarına uygulanabilir.",
+    "Beklenen değeri μ ve sonsuz olmayan varyansı σ 2 olan bir rassal değişken olan X değişkenini ele alalım.",
+    "O zaman, herhangi bir gerçel sayı olan k&nbsp;>&nbsp;0, için \\Pr(\\left|X-\\mu\\right|\\geq k\\sigma)\\leq\\frac{1}{k^2}.",
+    "Burada sadece k > 1 koşuluna uyan değerler kullanışlı bilgi sağlamaktadır.",
+    "Bunun diğer eşit bir şekilde ifade edilmesi şöyle olur: \\Pr(\\left|X-\\mu\\right|\\geq \\alpha)\\leq\\frac{\\sigma^2}{\\alpha^2}.",
+    "Örnek olarak k = √2 değerini alırsak; değerlerin asgari yarısının şu açıklık içinde bulunduğunu bu eşitsizliğe göre kabul ederiz: (μ&nbsp;−&nbsp;√2&nbsp;σ,&nbsp;μ&nbsp;+&nbsp;√2&nbsp;σ).",
+    "Sadece ortalaması ve standart sapması bilinen ve her türlü diğer nitelikleri hiç bilinmeyen dağılım veya verilere uygulandığı için ortaya çıkan sonuç, dağılımı daha tam olarak bilinen veri dağılımlardan ortaya çıkarabileceğimiz sonuçlardan daha fena sınırlar şeklinde olmaktadır.",
+    "Örneğin, elle yapılan dolum ortalama olarak 1.000 gram ağırlık vermektedir ve dolum ağırlığının standart dağılımı da 200 gramdır.",
+    "O zaman bu tip bir dolum ağırlığını 600 ile 1400 gm arasında (yani ortalamadan artı eksi k&nbsp;=&nbsp;2 SDs açıklıkta) olması oranının (3/4)den daha küçük veya ( {1}/{k^2}=1/4) den daha büyük olamayacağı Çebışov eşitsizliği dolayısıyla bilinir.",
+    "Fakat bu bir dolum ağırlığının dağılımının normal dağılım olduğunu bilirsek o zaman dolumlardan %75'inin 770 ile 1230 gm arasında olduğu bilinir.",
+    "Görülmektedir ki ekstra bilgi, verilen sınırları daha da sıkılaştırmaktadır.",
+    "Örneğinde de görüldüğü gibi bu eşitsizlik tipik olarak gevşek sınırlar ortaya çıkartmaktadır Fakat bilinmektedir ki Çebışov eşitsizliği ortaya çıkan sınırlar fazla değişemez.",
+    "Örneğin herhangi bir k&nbsp;≥&nbsp;1, için σ&nbsp;=&nbsp;1/k olan bir örnek için sınırlar tamamıyla tarif edilmiştir: \\begin{align} & {} \\Pr(X=-1) = \\frac{1}{2k^2}, \\\\ & {} \\Pr(X=0) = 1 - \\frac{1}{k^2}, \\\\ & {} \\Pr(X=1) = \\frac{1}{2k^2}. \\end{align} Bu dağılım için, \\mathrm{Pr}\\left(\\left|X-\\mu\\right| \\ge k\\sigma\\right) = \\frac{1}{k^2}.",
+    "Bu dağılımın bir doğrusal dönüşümü olan herhangi bir dağılım için de aynen uygulanır.",
+    "Eşitsizlik verilen dağılımın doğrusal dönüşümü olmayan herhangi bir dağılım için aynen uygulanır.",
+    "Ölçme teorisi ile ifadesi. (X, Σ, μ) bir ölçme uzayı olsun ve f ise X üzerinde tanımlanan bir genişletilmiş gerçek değerli ölçülebilir fonksiyon olsun.",
+    "Daha genel olarak, eğer g, f açıklığı içinde, negatif-olmayan genişletilmiş gerçek değerli ölçülebilir fonksiyon olsun; o zaman \\mu(\\{x\\in X\\,:\\,\\,f(x)\\geq t\\}) \\leq {1\\over g(t)} \\int_X g\\circ f\\, d\\mu.",
+    "Eğer g(t) ifadesini şöyle tanımlarsak g(t)=\\begin{cases}t^2&\\mbox{eger }t\\geq0\\\\0&\\mbox{diger halde,}\\end{cases} ve ƒ yerine |ƒ| ele alırsak, daha önce verdiğimiz ifade ortaya çıkar.",
+    "Papoulis (1991), Probability, Random Variables, and Stochastic Processes, 3. ed.",
+    "Stirzaker (2001), Probability and Random Processes, 3. ed."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/%C3%87eb%C4%B1%C5%9Fov_e%C5%9Fitsizli%C4%9Fi?oldid=34447774",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T21:17:20Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Çebışov eşitsizliği](https://tr.wikipedia.org/wiki/%C3%87eb%C4%B1%C5%9Fov_e%C5%9Fitsizli%C4%9Fi?oldid=34447774) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Çebışov eşitsizliği",
+    "oldid": 34447774,
+    "revision_timestamp": "2024-12-05T22:22:50Z",
+    "permalink": "https://tr.wikipedia.org/wiki/%C3%87eb%C4%B1%C5%9Fov_e%C5%9Fitsizli%C4%9Fi?oldid=34447774",
+    "redirected_from": "Çebışov eşitsizliği",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Çebışov eşitsizliği",
+        "oldid": 34447774,
+        "permalink": "https://tr.wikipedia.org/wiki/%C3%87eb%C4%B1%C5%9Fov_e%C5%9Fitsizli%C4%9Fi?oldid=34447774"
+      }
+    ],
+    "record_id": "cebisov-esitsizligi"
+  }
+}

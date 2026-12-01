@@ -1,0 +1,67 @@
+{
+  "id": "yahudi-aramicesi",
+  "type": "E5_Event",
+  "title": "Yahudi Aramicesi",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "sosyoloji",
+  "core_sentence": "Ana Madde: Aramice Yahudi Aramicesi (veya Yahudi Aramcası) üzerinde İbranice etkisi bulunan Aramice dillerinin genel adıdır.",
+  "detail_sentences": [
+    "Ana Madde: Aramice Yahudi Aramicesi (veya Yahudi Aramcası) üzerinde İbranice etkisi bulunan Aramice dillerinin genel adıdır.",
+    "Aramice, İbranice gibi Kuzeybatı Sami dil ailesine mensup bir dildir ve bu iki dilin birçok ortak özelliği vardır.",
+    "7. yüzyıldan başlayarak Aramice Orta Doğu'nun Lingua franca'sı oldu.",
+    "Ticaret ve diplomaside kullanılan bu dili İbraniler henüz kullanmaya başlamamışlardı.",
+    "Eski Ahit'te anlatıldığına göre Yehuda kralı Hezekiah Asur elçisine Aramice konuşmasını ister çünkü halkın ne konuştuklarını anlamasını istemez.",
+    "Belgesel kanıtlar İbraniceden Aramice'ye geçiş sürecindeki kademeleri şöyle açıklar: Toplumda anadil İbraniceydi ve diğer Kenan dilleri de anlaşılırdı.",
+    "Aramice uluslararası diplomaside ve dış ticarette kullanıldı.",
+    "Devlet işlerinde Aramice kullanılmaya başlandı.",
+    "Anadil durumuna geldi ve İbranice sadece dinsel amaçlı kullanıldı.",
+    "Bu uzun süren geçiş döneminde geçişin süresini belirleyen etkenlerden bazıları ise toplumun sosyal, politik ve dini durumuydu.",
+    "331'de Büyük İskender'in fetihleriyle bölgedeki Mezopotamya egemenliği sona erdi ve dominant dil Grekçe oldu.",
+    "Bölgedeki bazı gruplar ise Aramice dilinden vazgeçmemek için direndi.",
+    "Bu gruplar arasında zamanında Yehuda toprakları denen Filistin'deki ve Babil'deki Yahudiler de vardı.",
+    "Dini metinler halk tarafından anlaşılmasını kolaylaştırmak için İbraniceden Aramice'ye çevrildi.",
+    "Ölü Deniz parşömenleri, Mişna ve Tosefta'nın büyük bir kısmı Aramice yazılmıştır.",
+    "M.S. 1. ve 2. yüzyılda Yahudi Aramicesi standart Aramice'den kopmaya ve kendi şeklini oluşturmaya başladı.",
+    "Babil Talmud'u Yahudi Aramicesiyle yazılan dini metinlerden bir tanesidir.",
+    "Diasporadaki Yahudiler bulundukları bölgedeki insanların kültürlerine adapte olup onların dillerini kullanmaya başlayınca, aynı İbranicede olduğu gibi, Yahudi Aramicesi sadece dini çalışmalar için kullanılır oldu.",
+    "13. yüzyılda Yahudi Aramicesi halkın dili olmasından çıktıktan sonra bile Zohar İspanya'da yine bu dille basıldı.",
+    "Sadece Aramice konuşan toplumların arasında kalan Yahudiler dillerini koruyabildiler.",
+    "Bu kişiler Urmiye Gölü ile Musul arasındaki bölgelere yayılmışlardır.",
+    "Senendec'de de bu dili konuşan Yahudiler bulunur.",
+    "Bu adı geçen bölgelerde Aramice konuşan Hristiyan gruplar da vardır.",
+    "Örneğin, Zaho'daki Aramice konuşan Yahudi ve Hristiyanlar birbirlerini anlayabilirlerken, bu durum Senendec'deki Aramice konuşan Yahudi ve Hristiyanlar için geçerli değildir.",
+    "Bu dili konuşanların büyük bir kısmı bugün İsrail'de yaşamakta ve dillerini kaybetme riskiyle karşı karşıyadırlar.",
+    "Bijili lehçesiyle konuşan son kişi 1998'de Kuzey Irak'ta öldü; buna en yakın lehçe olan Barzani lehçesini konuşan 20 kişi kalmıştır ve bunların hiçbirinin anadili değildir.",
+    "Diğer Yahudi Aramicesi lehçelerini konuşan insanların nüfusunun 26.000 kişi olduğu tahmin edilir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Yahudi_Aramicesi?oldid=37545569",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:52:32Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Yahudi Aramicesi](https://tr.wikipedia.org/wiki/Yahudi_Aramicesi?oldid=37545569) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Yahudi Aramicesi",
+    "oldid": 37545569,
+    "revision_timestamp": "2026-07-24T14:18:27Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Yahudi_Aramicesi?oldid=37545569",
+    "redirected_from": "Yahudi Aramicesi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Yahudi Aramicesi",
+        "oldid": 37545569,
+        "permalink": "https://tr.wikipedia.org/wiki/Yahudi_Aramicesi?oldid=37545569"
+      }
+    ],
+    "record_id": "yahudi-aramicesi"
+  }
+}

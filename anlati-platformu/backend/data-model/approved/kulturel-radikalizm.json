@@ -1,0 +1,54 @@
+{
+  "id": "kulturel-radikalizm",
+  "type": "E5_Event",
+  "title": "Kültürel radikalizm",
+  "time_span": {
+    "begin": "1870",
+    "end": "1956"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "sosyoloji",
+  "core_sentence": "Kültürel radikalizm, önce Danimarka'da, daha sonra genel olarak Kuzey Avrupa kültüründe etkili olan bir hareketti.",
+  "detail_sentences": [
+    "Kültürel radikalizm, önce Danimarka'da, daha sonra genel olarak Kuzey Avrupa kültüründe etkili olan bir hareketti.",
+    "Özellikle İkinci Dünya Savaşı döneminde güçlüydü, ancak felsefesi 1870'lerde ortaya çıktı.",
+    "Günümüzde hala modern toplumsal yorumlarda referans alınan birçok unsuru bulunmaktadır.",
+    "Kültürel radikal hareketin yükseliş döneminde, o zamanlar modern olarak adlandırılıyordu.",
+    "Kültürel radikal ve kültürel radikalizm terimleri ilk kez Elias Bredsdorff tarafından 1956 yılında Politiken gazetesinde yayımlanan bir makalede kullanıldı.",
+    "Bredsdorff, kültürel radikalleri toplumsal sorumluluk sahibi ve uluslararası bir bakış açısına sahip insanlar olarak tanımladı.",
+    "Kültürel radikalizm genellikle Georg Brandes'in Modern Çıkışı'nın mirası olarak tanımlanmıştır.",
+    "Politiken gazetesinin kuruluşu ve erken dönem editöryalleri, Radikale Venstre siyasi partisinin kuruluşu ve Poul Henningsen (PH) tarafından çıkarılan Kritisk Revy dergisi gibi unsurlar kültürel radikalizmin temelini oluşturur.",
+    "Kültürel radikalizmle en sık ilişkilendirilen değerler arasında din eleştirisi, toplumsal normlara karşı çıkma, Viktorya dönemi cinsel ahlakının eleştirisi, anti-militarizm ve klasik batı kültürü dışında yeni kültürel etkilere (örneğin caz, modern mimari, sanat, edebiyat ve tiyatro) açıklık bulunur.",
+    "Kültürel radikalizm terimi Danimarka dışında da kullanılmaktadır.",
+    "İskandinavya'da genellikle Danimarka hareketine atıfta bulunurken, başka yerlerde ise sadece kökenini paylaşabilir.",
+    "İsveç'te kültürel radikalizm, İsveç Kilisesi'ne ve Neo-Viktorya cinsel ahlakına karşıtlık olarak görülmüştür.",
+    "Norveç'te ise hareket, 1930'larda Mot Dag dergisi ve yazarları Sigurd Hoel ve Arnulf Øverland ile ilişkilendirilmiştir.",
+    "ABD'de kültürel radikalizm bazen kültürel muhafazakarlığın zıddı olarak kullanılır, özellikle kültür savaşları bağlamında."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında. Artık cümleler denetimde kaldırıldı.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/K%C3%BClt%C3%BCrel_radikalizm?oldid=33580599",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:09:40Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Kültürel radikalizm](https://tr.wikipedia.org/wiki/K%C3%BClt%C3%BCrel_radikalizm?oldid=33580599) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Kültürel radikalizm",
+    "oldid": 33580599,
+    "revision_timestamp": "2024-07-28T07:41:16Z",
+    "permalink": "https://tr.wikipedia.org/wiki/K%C3%BClt%C3%BCrel_radikalizm?oldid=33580599",
+    "redirected_from": "Kültürel radikalizm",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Kültürel radikalizm",
+        "oldid": 33580599,
+        "permalink": "https://tr.wikipedia.org/wiki/K%C3%BClt%C3%BCrel_radikalizm?oldid=33580599"
+      }
+    ],
+    "record_id": "kulturel-radikalizm"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "record_id": "bilim-elektrik-1882",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "bilim-transistor-1947",
+      "type": "E5_Event",
+      "title": "Transistör: Bell Labs",
+      "score": 0.6,
+      "reason": "Elektrik ve elektronik"
+    },
+    {
+      "id": "bilim-elektromanyetizma-1865",
+      "type": "E5_Event",
+      "title": "Elektromanyetizma: Maxwell",
+      "score": 0.6,
+      "reason": "Elektromanyetizma ve elektrik"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

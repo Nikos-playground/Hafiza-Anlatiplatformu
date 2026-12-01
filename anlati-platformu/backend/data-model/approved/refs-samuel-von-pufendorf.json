@@ -1,0 +1,31 @@
+{
+  "record_id": "samuel-von-pufendorf",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "egilim",
+      "title": "Eğilim",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "istatistik",
+      "title": "İstatistik",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "sakalavalar",
+      "title": "Sakalavalar",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "toplumsal-sozlesme",
+      "title": "Toplumsal sözleşme",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

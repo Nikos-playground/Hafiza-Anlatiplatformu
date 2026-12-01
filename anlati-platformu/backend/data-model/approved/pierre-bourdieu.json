@@ -1,0 +1,53 @@
+{
+  "id": "pierre-bourdieu",
+  "type": "E5_Event",
+  "title": "Pierre Bourdieu",
+  "time_span": {
+    "begin": "1930",
+    "end": "2002"
+  },
+  "actors": [],
+  "place": "Paris",
+  "discipline": "antropoloji",
+  "core_sentence": "1 Ağustos 1930, Denguin, Pyrénées-Atlantiques - ö.",
+  "detail_sentences": [
+    "1 Ağustos 1930, Denguin, Pyrénées-Atlantiques - ö.",
+    "23 Ocak 2002, Paris), Fransız sosyolog, antropolog ve felsefeci.",
+    "Dünya Savaşı sonrasının en yaratıcı ve en verimli araştırmacılarından olan Bourdieu günümüz sosyolojisinin temel kuramcılarından biridir.",
+    "Orta öğrenimini Paris'in Louis Le Grand lisesinde tamamladıktan sonra École Normale Supérieure'de felsefe eğitimi gördü.",
+    "Askerliğini yapmak üzere gittiği Cezayir'de Fransız sömürgeciliğini yakından tanıma fırsatı bulan düşünür, bu deneyiminin de etkisiyle felsefi yaklaşımını sosyolojik ve antropolojik açılımlarla pekiştirdi.",
+    "1959 ve 1962 yıllarında Sorbonne'da felsefe dersleri verdikten sonra, École des Hautes Études en Sciences Sociales'in müdürlüğüne getirildi; ayrıca Avrupa Sosyolojisi'nin de yöneticiliğini yaptı.",
+    "1982'de, Collège de France'ta, kendisini akademiye kazandıran Raymond Aron'un ölümü sonrası sosyoloji kürsüsüne seçilen Bourdieu, aynı dönemde Actes de la Recherche en Sciences Sociales dergisinin yayın yönetmenliğini üstlendi.",
+    "Eğitimden başlayarak çeşitli kültürel alanlardaki üretim, yeniden üretim, ayrışım mekanizmalarını inceleyen ve pek çok önemli çalışması bulunmaktadır.",
+    "21. yüzyıl sosyolojisine miras kalacak en sistematik ve kapsamlı epistemolojik girişimin sahibidir.",
+    "Farklı dönemde yaptığı çalışmaları esasen sosyolojisinin iki temel sorunu olan yeniden-üretim ve alan sorununun kapsamını derinleştirdiği çalışmalar olarak okunabilir.",
+    "Ürettiği ekolün en ciddi temsilcisi aynı zamanda öğrencisi olan Loic J.",
+    "Bu yaklaşımın Anglo-Sakson dünyadaki bir benzeri eleştirel realizmdir.",
+    "Bourdieu, ayrıca kültürel yeniden üretim adlı yeni bir terimi literatüre kazandırmıştır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Pierre_Bourdieu?oldid=38412856",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:04:06Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Pierre Bourdieu](https://tr.wikipedia.org/wiki/Pierre_Bourdieu?oldid=38412856) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Pierre Bourdieu",
+    "oldid": 38412856,
+    "revision_timestamp": "2026-11-01T19:48:55Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Pierre_Bourdieu?oldid=38412856",
+    "redirected_from": "Pierre Bourdieu",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Pierre Bourdieu",
+        "oldid": 38412856,
+        "permalink": "https://tr.wikipedia.org/wiki/Pierre_Bourdieu?oldid=38412856"
+      }
+    ],
+    "record_id": "pierre-bourdieu"
+  }
+}

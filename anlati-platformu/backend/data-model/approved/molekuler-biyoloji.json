@@ -1,0 +1,55 @@
+{
+  "id": "molekuler-biyoloji",
+  "type": "E5_Event",
+  "title": "Moleküler biyoloji",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "bilim",
+  "core_sentence": "Moleküler biyoloji, canlılardaki olayları moleküler seviyede inceleyen biyoloji dalıdır.",
+  "detail_sentences": [
+    "Moleküler biyoloji, canlılardaki olayları moleküler seviyede inceleyen biyoloji dalıdır.",
+    "Moleküler biyoloji, prokaryotik ve ökaryotik hücre yapılarını ile işlevlerini ve hücreler arasındaki etkileşimi moleküler seviyede laboratuvarda inceleyerek ortaya çıkaran bir bilim dalıdır.",
+    "Bu bağlamda, canlı sistemlerdeki evrensel makromoleküller olan DNA, RNA ve protein lerin hedef alınarak incelendiği bir bilim dalı olarak öne çıkmış ve son yıllarda genetik mühendisliği ile geliştirilen pek çok yeni teknikle işlev kazanarak, biyolojinin genetik, biyokimya, mikrobiyoloji, botanik, zooloji, ekoloji, hücre biyolojisi ve biyofizik gibi pek çok anabilim dalında moleküler seviyede ilerleme sağlanmasına neden olmuştur.",
+    "Biyolojik bilimleri bütünleştirici özelliğe sahiptir.",
+    "Moleküler biyolojinin bu bağlayıcı özelliği, temel ilgi alanı olarak canlı organizmalarda hayati önemleri olan nükleik asitler, proteinler ve enzim lerin yapılarının tamamen aydınlatılması üzerine odaklanmasından kaynaklanır.",
+    "Moleküler biyoloji son yıllarda önem kazanan genetik, biyokimya, hücre biyolojisi ve biyofizik gibi dalların gelişmesiyle ortaya çıktı.",
+    "Canlı organizmada hayati önemleri oldukça fazla olan nükleik asitler, proteinler ve enzimlerin yapılarının tamamen aydınlatılması moleküler biyolojinin ilgi alanıdır.",
+    "Bu maksatla X ışınları difraksiyonu ve elektron mikroskobu gibi ileri tekniklerden faydalanılırdı.",
+    "İnsan ve diğer canlıların genomlari aydınlanmaya başladıktan sonra moleküler biyolojinin genel ilgi alanı canlılardaki proteinleri ve onlarin üstlendikleri görevleri ve birbirleriyle olan etkileşimleri anlamaya yönlenmiştir.",
+    "Bu günlerde moleküler biyoloji ortaya çıkan yeni yöntemlerin yardımıyla hızlı bir gelişme sürecine girmiş ve hem hastalıkların gerçek nedenleri anlaşılmaya başlanmış hem de biyoteknolojik ve biyonik gelişmelerin yolu açılmıştır.",
+    "DNA mikroçipleri ile genlerin ifade profillerinin alınması olası hale gelmiş, gerçek zamanlı PCR ile gen ifadesinin incelenebilmesine olanak vermiştir.",
+    "Floresan antikor ve protein teknolojileri, bu floresan proteinlerin hücre içinde sentezlenmesiyle veya ilgilenilen proteinlere kaynaştırılmasıyla proteinlerin hücre içinde takibi mümkün olmuş ve hangi hücrelerin hangi şartlar altında bu proteinleri nasıl ve nerede kullandığının anlaşılmasını sağlamıştır.",
+    "Birçok hücre türünün kültüre edilmesi genetik hayvan deneylerinde hangi genetik etkenlerin hangi sorunlara yol açtığını anlamayı kolaylaştırmıştır.",
+    "Rekombinant DNA teknolojileri ile canlılar arası gen alış verişi mümkün olmuş ve birçok alanda yeni ürünlerin üretilme yolu açılmıştır.",
+    "Kök hücre ve transgenik hayvan modellerindeki çalışmalar birçok hastalığın tedavisi için umut vermektedir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Molek%C3%BCler_biyoloji?oldid=38719882",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:31:47Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Moleküler biyoloji](https://tr.wikipedia.org/wiki/Molek%C3%BCler_biyoloji?oldid=38719882) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Moleküler biyoloji",
+    "oldid": 38719882,
+    "revision_timestamp": "2026-11-28T15:33:28Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Molek%C3%BCler_biyoloji?oldid=38719882",
+    "redirected_from": "Moleküler biyoloji",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Moleküler biyoloji",
+        "oldid": 38719882,
+        "permalink": "https://tr.wikipedia.org/wiki/Molek%C3%BCler_biyoloji?oldid=38719882"
+      }
+    ],
+    "record_id": "molekuler-biyoloji"
+  }
+}

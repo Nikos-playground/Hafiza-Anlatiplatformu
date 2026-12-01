@@ -1,0 +1,40 @@
+{
+  "id": "birinci-mesrutiyet-2",
+  "type": "E5_Event",
+  "title": "Birinci Meşrutiyet",
+  "time_span": {
+    "begin": "1876",
+    "end": "1876"
+  },
+  "actors": [],
+  "place": "Osmanlı İmparatorluğu",
+  "discipline": "edebiyat",
+  "core_sentence": "I. Meşrutiyet, kaynak metinde belgelenen bir konudur.",
+  "detail_sentences": [
+    "I. Meşrutiyet, kaynak metinde belgelenen bir konudur."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Birinci_Me%C5%9Frutiyet?oldid=38594824",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Birinci Meşrutiyet](https://tr.wikipedia.org/wiki/Birinci_Me%C5%9Frutiyet?oldid=38594824) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Birinci Meşrutiyet",
+    "oldid": 38594824,
+    "revision_timestamp": "2026-11-14T12:26:49Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Birinci_Me%C5%9Frutiyet?oldid=38594824",
+    "redirected_from": "I. Meşrutiyet",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Birinci Meşrutiyet",
+        "oldid": 38594824,
+        "permalink": "https://tr.wikipedia.org/wiki/Birinci_Me%C5%9Frutiyet?oldid=38594824"
+      }
+    ]
+  }
+}

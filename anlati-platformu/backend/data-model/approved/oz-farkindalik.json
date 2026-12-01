@@ -1,0 +1,54 @@
+{
+  "id": "oz-farkindalik",
+  "type": "E5_Event",
+  "title": "Öz farkındalık",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "felsefe",
+  "core_sentence": "Öz farkındalık, iç gözlem yapabilme yeteneği ve kendini çevre ile diğer bireylerden ayırıp bir birey olarak görebilme kabiliyetidir.",
+  "detail_sentences": [
+    "Öz farkındalık, iç gözlem yapabilme yeteneği ve kendini çevre ile diğer bireylerden ayırıp bir birey olarak görebilme kabiliyetidir.",
+    "Öz farkındalık teorisi, bireyin kendi üzerinde odaklandığında davranışlarını kendi iç standartları ve değerleri ile kıyaslayıp değerlendirmesi olduğunu belirtir.",
+    "Birey kendisini objektif olarak değerlendirebildiğinde kendi durumunu ölçebilir hâle gelir.",
+    "Ancak öz farkındalık, kendine odaklanma olan öz bilinçlilik ile karıştırılmamalıdır.",
+    "Çeşitli duygusal durumlar öz farkındalık ile pekiştirilir.",
+    "Genellikle insanlar öz farkındalıklarını geliştirdiklerinde davranışlarını kendi standartlarına uydurmaya çalışır.",
+    "Kişi, kendi standartlarına uygun yaşamıyorsa bundan olumsuz olarak etkilenebilir.",
+    "Aynalar, topluluğun önüne çıkma, bir cihaz ile kaydedilme gibi çeşitli çevresel koşullar ve durumlar farkındalığı tetikler.",
+    "Bu işaretler aynı zamanda kişisel belleğin doğruluğunu da artırır.",
+    "Bilişsel gelişimin Yeni Piagetçi teorilerinden biri olan Andreas Demetriou'nun teorisine göre öz farkındalık doğumda başlayarak yaşam süresince gelişir ve genel dolaylı süreçlerin gelişiminde önemli bir rol oynar.",
+    "Ayrıca son zamanlarda yapılan çalışmalarda işler bellek, bilgi işleme hızı ve muhakeme yeteneği gibi süreçlerde öz farkındalığın genel zekâ kadar etkisi olduğunu da göstermiştir.",
+    "Bugüne kadar, insan dışında afalinalar, bazı insansılar ve filler gibi hayvanlarda da öz farkındalığın olduğuna dair kanıtlar bulunmuştur.",
+    "Frankfurt'ta Goethe Üniversitesinde yapılan araştırmalarda saksağanların da öz farkındalığa sahip olabileceği gösterilmiştir.",
+    "Diğer hayvanların da öz farkındalığa sahip olduğu yaygın bir spekülasyondur."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/%C3%96z_fark%C4%B1ndal%C4%B1k?oldid=35965813",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:59:46Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Öz farkındalık](https://tr.wikipedia.org/wiki/%C3%96z_fark%C4%B1ndal%C4%B1k?oldid=35965813) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Öz farkındalık",
+    "oldid": 35965813,
+    "revision_timestamp": "2025-09-03T04:58:19Z",
+    "permalink": "https://tr.wikipedia.org/wiki/%C3%96z_fark%C4%B1ndal%C4%B1k?oldid=35965813",
+    "redirected_from": "Öz farkındalık",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Öz farkındalık",
+        "oldid": 35965813,
+        "permalink": "https://tr.wikipedia.org/wiki/%C3%96z_fark%C4%B1ndal%C4%B1k?oldid=35965813"
+      }
+    ],
+    "record_id": "oz-farkindalik"
+  }
+}

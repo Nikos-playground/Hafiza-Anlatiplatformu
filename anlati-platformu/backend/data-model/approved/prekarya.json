@@ -1,0 +1,56 @@
+{
+  "id": "prekarya",
+  "type": "E5_Event",
+  "title": "Prekarya",
+  "time_span": {
+    "begin": "2003",
+    "end": "2020"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "sosyoloji",
+  "core_sentence": "Prekarya ya da prekarite, 20. yüzyılda tanımlanmış bir çalışan sınıfıdır.",
+  "detail_sentences": [
+    "Prekarya ya da prekarite, 20. yüzyılda tanımlanmış bir çalışan sınıfıdır.",
+    "Ağırlıklı olarak; sınırlı-kontratlı, yarı zamanlı, proje bazlı sözleşmeler ile işgücü piyasalarına iş yapan sınıftır.",
+    "Tanımlanmadaki esas etken, sürekli iş güvencesi ve sürekliliği bulunmayan işlerde çalışan bir sınıf olarak görülmesidir.",
+    "Genelde yaratıcı sektörler içerisinde (reklam, yazılım, program, oyun...",
+    "Emek yoğun (kas gücü-mavi yakalı) çalışan sınıfından ziyade, bilgi yoğun (bilişsel- cognitive) çalışan sınıfa ait bir terim olarak kullanılmaktadır.",
+    "Genelde serbest zamanlı (freelance) çalışanlar olan prekaryaların, sözleşmeleri sürekli iş güvencesi içermez.",
+    "Prekarite Sınıfı temsil eden çalışan grubu, çeşitli sosyolojik hareketlerde gözlemlenmiştir.",
+    "Japonya'da 2003 yılındaki Irak Savaşı protestoları sırasında yoğun katılımı görünmüş olan ve kendilerine “Freeter” ismini veren çalışan grubu, bir \"prekarite\" örneğidir.",
+    "Kendilerini tanımlamak için kullandıkları \"freeter\" kelimesi, İngilizce freelance (serbest çalışan) ve Almanca arbeiter (işçi) sözcüklerinden türetilmişti.",
+    "2008 Amerika Krizi etkisiyle yaşanan, Ekim 2011 protestolarında da, gerek internet üzerinden organize olmaları, gerekse ocuppy hareketini oluşumunda prekarite sınıfının etkin olduğu iddia edilmektedir.",
+    "2013'te İstanbul'da yaşanan Gezi Olayları için, diğer örneklerde olduğu gibi, eylemin ekonomik tepki olarak gözükmesinde prekarite sınfının etkili olduğu iddia edilmektedir.",
+    "Prekarite sınıfı, sürekli çalışma saatleri dışında kalan, eğitimli ve kültürel birikim sahibi olma eğilimdeki kişilerden olması dolayısıyla; ana akım medya ağından bağımsız olarak tanınır hale gelmiş; internet ünlüleri, trend belirleyiciler, internet paylaşımı yönlendiricileri ve benzerlerinin, yoğun olarak bu sınıfın mensubu olduğu iddia edilmektedir.",
+    "Yaratıcı endüstrilerde çalışanların toplam istihdam içerisindeki payı 2011 yılında %2, toplam çalışan sayısı ise 191.634 olarak hesaplanmıştır.",
+    "Noam Chomsky'e göre; hem ekonomik, hem sosyal olarak tarif edilen güvencesizlik hâli prekarite, (çalışma kültürünün cazibesiyle) insanlığın %99'unu güvencesizlikle tehdit etmektedir.",
+    "2014: Prekarya, Yeni Tehlikeli Sınıf.",
+    "Çeviren: Ergin Bulut. (İletişim Yayınları) 2020: Artık Hepimiz Prekaryayız."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Prekarya?oldid=36944846",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:16:32Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Prekarya](https://tr.wikipedia.org/wiki/Prekarya?oldid=36944846) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Prekarya",
+    "oldid": 36944846,
+    "revision_timestamp": "2026-03-18T07:16:28Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Prekarya?oldid=36944846",
+    "redirected_from": "Prekarya",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Prekarya",
+        "oldid": 36944846,
+        "permalink": "https://tr.wikipedia.org/wiki/Prekarya?oldid=36944846"
+      }
+    ],
+    "record_id": "prekarya"
+  }
+}

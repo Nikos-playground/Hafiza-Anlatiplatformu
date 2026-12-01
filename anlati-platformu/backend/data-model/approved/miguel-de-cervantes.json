@@ -1,0 +1,58 @@
+{
+  "id": "miguel-de-cervantes",
+  "type": "E5_Event",
+  "title": "Miguel de Cervantes",
+  "time_span": {
+    "begin": "1547",
+    "end": "2015"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "edebiyat",
+  "core_sentence": "Miguel de Cervantes Saavedra (29 Eylül 1547 - 22 Nisan 1616), İspanyol romancı, şair ve oyun yazarıdır.",
+  "detail_sentences": [
+    "Miguel de Cervantes Saavedra (29 Eylül 1547 - 22 Nisan 1616), İspanyol romancı, şair ve oyun yazarıdır.",
+    "Modern Avrupa'nın ilk romanı olarak kabul edilen başyapıtı Don Kişot, Batı edebiyatının klasikleri arasında yer alır ve bugüne kadar yazılmış en iyi kurgusal eserlerden biri sayılır.",
+    "Genç yaşta başladığı edebiyat hayatında denemeleri ve tiyatro eserleri ile kısa sürede tanınan bir yazar olmuştur.",
+    "Ayrıca İspanyol edebiyatında roman geleneğinin başlatıcısı olarak kabul edilir.",
+    "15 Eylül 1569'da Madrid'de bir yaralama iddiasıyla Miguel de Cervantes adlı biri hakkında tutuklama kararı çıkarıldı.",
+    "Verilen cezaya göre sağ eli kesilecek ve 10 yıl sürgünde kalacaktı.",
+    "Bir ad benzerliği söz konusu değilse bu olay Cervantes'in İtalya'ya gidişinin nedeni olabilir.",
+    "Selim Kıbrıs'ı ele geçirince Papa V.",
+    "Pius Osmanlılara karşı birlik çağrısında bulundu.",
+    "Çağrıya yalnızca İspanya ve Venedik karşılık verdi.",
+    "Cervantes Roma'daki İspanyol birliğine katıldı.",
+    "7 Ekim 1571'de Osmanlı donanmasıyla Lepanto (İnebahtı) Körfezi'nde yapılan İnebahtı Deniz Savaşı'na katılan Marquesa adlı kadırgada bulunan Cervantes, iki kez göğsünden yaralandı ve bir top güllesiyle sol elini kullanamaz hale geldi.",
+    "26 Eylül 1575'te Akdeniz'de Cezayir korsanları tarafından esir alınan Cervantes, 1575-1580 yılları arasında Cezayir'de yaşadı.",
+    "Yaşamının sonlarına doğru ünlü eseri Don Quijote (Don Kişot)'u hapishanede kaleme almıştır ve bu eseri sayesinde tüm dünyada tanınmıştır.",
+    "Eserde yazarın kendi hayatıyla alay ettiği ve kahramanla aralarında çokça benzerlikler olduğu görülür.",
+    "Don Kişot dünyanın en çok okunan eserlerinden biridir ve 38 dile çevrilmiştir.",
+    "Bu eser hâlâ dünyanın en çok okunan romanları arasındadır.",
+    "2015 yılında Cervantes ve eşi Catalina de Salazar'a ait olduğu iddia edilen mezar yerleri Trinitarian Manastırı'nda bulundu."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Miguel_de_Cervantes?oldid=38085479",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:05:44Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Miguel de Cervantes](https://tr.wikipedia.org/wiki/Miguel_de_Cervantes?oldid=38085479) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Miguel de Cervantes",
+    "oldid": 38085479,
+    "revision_timestamp": "2026-09-29T04:48:06Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Miguel_de_Cervantes?oldid=38085479",
+    "redirected_from": "Miguel de Cervantes",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Miguel de Cervantes",
+        "oldid": 38085479,
+        "permalink": "https://tr.wikipedia.org/wiki/Miguel_de_Cervantes?oldid=38085479"
+      }
+    ],
+    "record_id": "miguel-de-cervantes"
+  }
+}

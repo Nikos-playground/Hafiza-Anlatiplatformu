@@ -1,0 +1,50 @@
+{
+  "record_id": "genetik",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "bilim-genetik-1900",
+      "title": "Genetik: Mendel'in Kanunları",
+      "score": 0.99,
+      "reason": "Ortak kavram: nda"
+    },
+    {
+      "id": "evrim",
+      "title": "Evrim",
+      "score": 0.99,
+      "reason": "Ortak kavram: yapılan"
+    },
+    {
+      "id": "tibbi-antropoloji",
+      "title": "Tıbbi antropoloji",
+      "score": 0.99,
+      "reason": "Ortak kavram: ilgili"
+    },
+    {
+      "id": "bilim-radyo-1895",
+      "title": "Radyo: Marconi",
+      "score": 0.99,
+      "reason": "Ortak kavram: yaptığı"
+    },
+    {
+      "id": "teknoloji-tarihi",
+      "title": "Teknoloji tarihi",
+      "score": 0.99,
+      "reason": "Ortak kavram: terimi"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "cizge-teorisi",
+      "title": "Çizge teorisi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "chicago-ekonomi-okulu",
+      "title": "Chicago ekonomi okulu",
+      "score": 0.92,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

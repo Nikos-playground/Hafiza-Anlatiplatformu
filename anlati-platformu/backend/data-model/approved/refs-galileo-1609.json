@@ -1,0 +1,21 @@
+{
+  "record_id": "galileo-1609",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "copernicus-1543",
+      "type": "E5_Event",
+      "title": "Kopernik: heliosentrik model",
+      "score": 0.6,
+      "reason": "Kozmoloji ve gözlem"
+    },
+    {
+      "id": "newton-1687",
+      "type": "E5_Event",
+      "title": "Newton'un Principia'sı",
+      "score": 0.6,
+      "reason": "Bilimsel devrim"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

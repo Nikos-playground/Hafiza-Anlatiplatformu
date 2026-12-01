@@ -1,0 +1,40 @@
+{
+  "id": "refs-gobeklitepe-mo9600",
+  "record_id": "gobeklitepe-mo9600",
+  "status": "approved",
+  "created_at": "2026-11-22T21:37:52Z",
+  "Benzer Olaylar": [
+    {
+      "id": "organon-mo4",
+      "type": "E5_Event",
+      "title": "Organon: Aristoteles'in altı kitaplık mantık dizisi",
+      "score": 0.5,
+      "reason": "Sembolik anlam üretiminin iki ucu: ritüel mekân ve kavramsal sınıflandırma."
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "concept-neolitik",
+      "type": "E55_Type",
+      "title": "Neolitik Çağ",
+      "score": 0.62,
+      "reason": "Göbeklitepe'nin tarihlendirildiği dönem."
+    },
+    {
+      "id": "concept-megalit",
+      "type": "E55_Type",
+      "title": "Megalit",
+      "score": 0.62,
+      "reason": "Dünyanın bilinen en eski örnekleri Göbeklitepe'deki taş sütunlardır."
+    },
+    {
+      "id": "concept-sembol",
+      "type": "E55_Type",
+      "title": "Sembolizm",
+      "score": 0.62,
+      "reason": "Dikilitaşlardaki hayvan ve insan motiflerinin anlam taşıdığı düşünülür."
+    }
+  ],
+  "approved_at": "2026-11-22T21:37:52Z",
+  "approval_note": "Yerel görüntüleme için kullanıcı onayı (2026-11-23)"
+}

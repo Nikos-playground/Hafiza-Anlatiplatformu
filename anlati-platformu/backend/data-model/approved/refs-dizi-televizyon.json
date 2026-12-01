@@ -1,0 +1,50 @@
+{
+  "record_id": "dizi-televizyon",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "bilim-kurgudaki-bilim-imkansizin-ardindaki-fizik",
+      "title": "Bilim Kurgudaki Bilim: İmkânsızın Ardındaki Fizik",
+      "score": 0.99,
+      "reason": "Ortak kavram: oluşan"
+    },
+    {
+      "id": "cumhuriyet-bilim-ve-teknoloji",
+      "title": "Cumhuriyet Bilim ve Teknoloji",
+      "score": 0.99,
+      "reason": "Ortak kavram: uzun"
+    },
+    {
+      "id": "bilim-elektrik-1882",
+      "title": "Elektrik: Edison ve Tesla",
+      "score": 0.99,
+      "reason": "Ortak kavram: dizi"
+    },
+    {
+      "id": "lale-devri-dizi",
+      "title": "Lale Devri (dizi)",
+      "score": 0.9,
+      "reason": "Ortak kavram: dizi"
+    },
+    {
+      "id": "heterodoks-ekonomi",
+      "title": "Heterodoks ekonomi",
+      "score": 0.83,
+      "reason": "Ortak kavram: dizi"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "bilim-internet-1991",
+      "title": "World Wide Web: Berners-Lee",
+      "score": 0.81,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bilim-web-1991",
+      "title": "World Wide Web: Tim Berners-Lee",
+      "score": 0.81,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

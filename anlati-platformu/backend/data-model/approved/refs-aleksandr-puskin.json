@@ -1,0 +1,19 @@
+{
+  "record_id": "aleksandr-puskin",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "cerkes-edebiyati",
+      "title": "Çerkes edebiyatı",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "nikolay-karamzin",
+      "title": "Nikolay Karamzin",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

@@ -1,0 +1,64 @@
+{
+  "id": "beyteci-edebiyati",
+  "type": "E5_Event",
+  "title": "Beyteci Edebiyatı",
+  "time_span": {
+    "begin": "1725",
+    "end": "1725"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "edebiyat",
+  "core_sentence": "Beyteci, (Arnavutça tekil bejtexhi, çoğul bejtexhinj) kelimenin tam anlamıyla \"beyit yapıcılar\" anlamına gelmektedir.",
+  "detail_sentences": [
+    "Beyteci, (Arnavutça tekil bejtexhi, çoğul bejtexhinj) kelimenin tam anlamıyla \"beyit yapıcılar\" anlamına gelmektedir.",
+    "Arnavut edebiyatında da aynı anlama gelir; başta Müslüman şairler olmak üzere beyit şiiri ile uğraşanlardır.",
+    "Bu edebiyat türü 18. yüzyılda Arnavutluk'ta yaratıldı ve günümüzde Arnavutluk, Kosova, Çamlık olarak bilinen bölgelerin farklı şehirlerinde ve dini merkezlerde hakim olmuştur.",
+    "Dini uygulamalarda Arnavutça yazılması ve yabancı etkilerden arındırılması yönündeki talep Beyteci Edebiyatı'nın yayılmasına neden olmuştur.",
+    "Arnavutluk yöneticileri birçok Beyteci şairinin katılımıyla kendi okullarını açmışlardır Tarih.",
+    "Beyteci şairler,Arnavutçayı Osmanlı alfabesinin bir uyarlaması olan Elifba alfabesiyle ve genellikle Osmanlı Türkçesinden alıntı sözcükler biçiminde yazmışlardır.",
+    "Beyteci Edebiyatı'nın iki gelişim aşaması vardı.",
+    "İlki 18. yüzyılın sonuna kadar sürmüş ve laik temalarla karakterize edilmiştir.",
+    "18. yüzyılın sonundan 19. yüzyıla kadar olan ikinci aşama, ağırlıklı olarak dini bir karaktere sahip olmuştur.",
+    "Laik eserlerden pek çok Beyteci şair, sevginin, doğal ve kadınsı güzelliğin, erdemlerin, eserlerin, bilginin olumlu değerleri hakkında yazdı ve aynı zamanda hırs ve ikiyüzlülüğün olumsuz özelliklerine de değinmiştir.",
+    "Bu doğrultuda çalışan Beyteci şairler Nezim Frakulla, Sulejman Naibi ve Muhamet Kyçyku'ydu.",
+    "Hasan Zyko Kamberi ve Zenel Bastari gibi diğer Beyteci'lerin, yoksulların zorlu yaşamlarını, geleceğin güvensizliklerini ve feodalizmin koşullarından duydukları hoşnutsuzlukları anlatarak dönemin olaylarını yansıtmasıyla edebiyatta bir sonraki adım atılmıştır.",
+    "Beyteci Edebiyatı tek başına ulusal prestij kazanmadı, ancak şairler Arnavut edebiyatına değerli bir katkı sağlamışlardır.",
+    "Dini temaların yanı sıra, Beyteci Edebiyatı seküler temaları yaygın olarak kullanan ilk edebiyattır.",
+    "Bu türdeki bazı yazarlar, halka daha yakın olmuş ve gerçekçi toplumsal temaları güçlü bir eleştirel duyarlılıkla kullanarak şiirlerinde günlük hayatın unsurlarına yer vermişlerdir.",
+    "1725 yıllarında Muçi Zâde'nin ileri yaşlarında kaleme aldığı tespit edilen bu şiirde kendisinin bir kahve tiryakisi olduğu da anlaşılmaktadır ve dini unsurları kullanarak bunu dua şeklinde söylemektedir: Dhe kȅtȅ muaj mubareq Falna gjynahet se jemi pleq Pȅr gjithȅ sa janȅ meleq İmzot, mos mȅ lerȅ pa kahve!",
+    "Për ismitë që je Gafur Për Muhamednë q‘është meshhur Mos më lerë po me bullgur İmzot, mos mȅ lerȅ pa kahve!",
+    "Bu mübarek ay hürmetine Yaşlıyız nail eyle mağfiretine Meleklerin sayısınca Rabbim beni kahvesiz bɪrakma!",
+    "Gafûr olan isminin azametine Meşhur Muhammed hürmetine Beni sadece bulgur ile koma Rabbim beni kahvesiz bırakma!",
+    "Beyteci eserleriyle Arnavut şiiri sanatsal açıdan bir adım daha atmış, gerçekten sanatsal değer taşıyan ifadeler ve imgelerden oluşmuştur.",
+    "Beyteci yazarları ayrıca Arnavutluk'un geleneksel şiirini, özellikle de tüm şairlerin kullandığı sekiz satırlık şiirleri harmanladılar.",
+    "Eserleri yazılı veya sözlü olarak yayıldı.",
+    "Bu çağın yetiştirdiği şairlerin sayısı oldukça fazladır; bunlar Berat, Elbasan, İşkodra, Yakova, Priştine gibi şehirlerden ve Kolonya, Fraşer ve Konispol gibi daha küçük kasabalardan gelmektedir.",
+    "Beyteci Edebiyatı'nın akışı 19. yüzyılın başında etkisini yitirdi, ancak Kosova gibi bazı yerlerde bu gelenek Malik Rakoveci ve Recep Voka gibi yazarlardan daha da uzun sürmüştür."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Beyteci_Edebiyat%C4%B1?oldid=33485510",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:16:27Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Beyteci Edebiyatı](https://tr.wikipedia.org/wiki/Beyteci_Edebiyat%C4%B1?oldid=33485510) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Beyteci Edebiyatı",
+    "oldid": 33485510,
+    "revision_timestamp": "2024-07-11T21:50:14Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Beyteci_Edebiyat%C4%B1?oldid=33485510",
+    "redirected_from": "Beyteci Edebiyatı",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Beyteci Edebiyatı",
+        "oldid": 33485510,
+        "permalink": "https://tr.wikipedia.org/wiki/Beyteci_Edebiyat%C4%B1?oldid=33485510"
+      }
+    ],
+    "record_id": "beyteci-edebiyati"
+  }
+}

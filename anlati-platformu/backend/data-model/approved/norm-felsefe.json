@@ -1,0 +1,50 @@
+{
+  "id": "norm-felsefe",
+  "type": "E5_Event",
+  "title": "Norm (felsefe)",
+  "time_span": {
+    "begin": "2000",
+    "end": "2000"
+  },
+  "actors": [],
+  "place": "Çin",
+  "discipline": "felsefe",
+  "core_sentence": "Norm kelimesi Latince erese/çekül sicimi, kural ve talimat anlamlarına gelen norma kelimesinden gelir ve Yunanca κανόνας kelimesinin mukabili olarak kullanılan ve mimari alanından ödünç alınan kavram ilk dönemlerden itibaren soyut ve manevi bağlamada taşınmıştır. Cicero, hukuk felsefesinde kural kavramını ifade etmek için regula yanında norma kavramını da kullanmıştır.",
+  "detail_sentences": [
+    "Norm kelimesi Latince erese/çekül sicimi, kural ve talimat anlamlarına gelen norma kelimesinden gelir ve Yunanca κανόνας kelimesinin mukabili olarak kullanılan ve mimari alanından ödünç alınan kavram ilk dönemlerden itibaren soyut ve manevi bağlamada taşınmıştır. Cicero, hukuk felsefesinde kural kavramını ifade etmek için regula yanında norma kavramını da kullanmıştır.",
+    "Norm kelimesi çok geniş bir alanda kullanılır. Ahlak, hukuk ve nezaket kurallarını kapsayan toplumsal normların yanında, teknik ve bilim alanında norm kavramı kullanılır.",
+    "Aristoteles'in yaptığı teorik ve pratik felsefe ayrımından itibaren, felsefe de olanı ifade eden olgusal ve gerekliliği ifade eden normatif alanın farklılığı konusunda bir bilinç geliştirilmiştir.",
+    "Norm belirli bir ölçüyü gerektirir.",
+    "Norm kavramı, Pratik felsefeye ait bir kavramdır.",
+    "Bu anlamda belirli bir ideal ve örneği içinde barındırır ve olması gerekini tanımlamak için kullanılır.",
+    "Kısaca, nasıl yapılması ve üretilmesi gerektiğine dair metodu olan her eylem kategorisinde normlardan söz edilir.",
+    "Fakat bu konudaki farkındalığı artırma konusundaki en büyük katkı, Hume tarafından ortaya konmuştur.",
+    "Normlar, tarif eden, açıklayan ve ifade eden kavramsal soyutlamalardan ziyade, bir eylemi gerçekleştirmeye yönelik pratik anlam kavramlarıdır (cümlelerdir).",
+    "Normatif cümleler, tanım yapan düze cümlelerden farklı olarak, \"zorunludur\" ifadeleri ve iddialarını ima ederler.",
+    "Yaygın normatif cümleler komutlar, izinler ve yasaklar; samimiyet, gerekçe ve dürüstlüğü içeren ortak normatif soyut kavramlar içerir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Norm_(felsefe)?oldid=33002826",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Norm (felsefe)](https://tr.wikipedia.org/wiki/Norm_(felsefe)?oldid=33002826) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Norm (felsefe)",
+    "oldid": 33002826,
+    "revision_timestamp": "2024-06-03T19:54:13Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Norm_(felsefe)?oldid=33002826",
+    "redirected_from": "Norm (felsefe)",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Norm (felsefe)",
+        "oldid": 33002826,
+        "permalink": "https://tr.wikipedia.org/wiki/Norm_(felsefe)?oldid=33002826"
+      }
+    ]
+  }
+}

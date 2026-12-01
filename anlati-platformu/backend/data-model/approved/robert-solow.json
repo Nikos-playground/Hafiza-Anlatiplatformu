@@ -1,0 +1,72 @@
+{
+  "id": "robert-solow",
+  "type": "E5_Event",
+  "title": "Robert Solow",
+  "time_span": {
+    "begin": "1924",
+    "end": "2023"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "antropoloji",
+  "core_sentence": "Robert Solow (23 Ağustos 1924, New York - 21 Aralık 2023, Lexington, Massachusetts), özellikle ekonomik büyüme üzerine yaptığı çalışmalarıyla bilinen ABD'li ekonomist.",
+  "detail_sentences": [
+    "Robert Solow (23 Ağustos 1924, New York - 21 Aralık 2023, Lexington, Massachusetts), özellikle ekonomik büyüme üzerine yaptığı çalışmalarıyla bilinen ABD'li ekonomist.",
+    "1961 yılında John Bates Clark Ödülü'nü, 1987 yılında da Nobel Ekonomi Ödülü'nü kazanmıştır.",
+    "Robert Solow, 23 Ağustos 1924'te New York Brooklyn'de, üç çocuğun en büyüğü olarak doğdu.",
+    "Evlerinin yakınında olan bir devlet okuluna gönderildi ve başarılı bir öğrencilik hayatı geçirdi.",
+    "1940'ın Eylül ayında Solow, burslu olarak Harvard Koleji'ne girdi.",
+    "Sosyoloji, antropoloji eğitimi alıyordu ve aynı zamanda da ekonomi eğitimi almaya başladı.",
+    "1942 yılının sonlarına doğru, ABD ordusuna katılmak için üniversiteden ayrılan Solow ,Kuzey Afrika ve Sicilya'da görev yaptı.",
+    "Daha sonra terhis olana dek İtalya'da görevini sürdürdü.",
+    "1945 yılında tekrar Harvard’a döndü ve Wassily Leontief'in altında araştırma yapmaya başladı ve girdi-çıktı hesapları için ilk sermaye-katsayısılarını (capital-coefficients) hazırladı.",
+    "Daha sonra ilgisi, olasılık ve istatistik alanına kaydı.",
+    "1949-1950 yılları arasında Columbia Üniversitesi'nden bir burs kazanarak, yoğun bir şekilde istatistik çalışmaya başladı.",
+    "Aynı zamanda işsizlik ve maaş oranları için gelir dağılımı’nda Markov süreçleri’ni kullanarak yeni veriler elde etmeye çalıştı.",
+    "1949’da Columbia Üniversitesi'ne gitmeden önce asistan profesörlük için \"Massachusetts Teknoloji Enstitüsü\" Ekonomi Bölümü’ne başvurdu ve kabul aldı.",
+    "Massachusetts Institute of Technology’de istatistik ve ekonometri üzerine çalıştı.",
+    "Solow’un ilgisi giderek makroekonomi’ye kayıyordu.",
+    "Neredeyse 40 yıl boyunca beraber çalıştığı Paul Samuelson ile birçok teori ortaya attılar; von Neumann büyüme teorisi (1953), sermaye teorisi (1956), dogrusal programlama (1958) ve Phillips Eğrisi (1960) .",
+    "Solow birçok ABD Federal hükûmet projesinde de görev aldı, özellikle işsizlik, büyüme politikaları ve para teorisi üzerine eğildi.",
+    "1961 yılında Amerikan Ekonomik Birliği’nin (American Economic Association) 40 yaşın altındaki en iyi ekonomistlere verilen John Bates Clark Ödülü’nü kazandı.",
+    "1987’de Ekonomik Büyüme üzerine yaptığı çalışmalardan ötürü Ekonomi dalında Nobel Ödülü’nü kazandı.",
+    "1999’da Ulusal Bilim Madalyası (National Medal of Science) ile ödüllendirildi.",
+    "Solow'un en ünlü eserlerinin listesi şöyle verilebilir: 1956.",
+    "Linear Programming and Economic Analysis.",
+    "McGraw Hill, New York (Robert Dorfman ve Paul Samuelson birlikte).",
+    "Capital Theory and the Rate of Return.",
+    "Sources of Unemployement in the United States.",
+    "1967 \"The New Industrial State or Son of Affluence\"; The Public Interest 108.",
+    "Price Expectations and the Behavior of the Price Level.",
+    "What is Labor Market Flexibility: What is it good for?.",
+    "The Nature of Consumer Price Indices.",
+    "Growth Theory: An Exposition, Oxford University Press.",
+    "2007 \"The Last 50 years in Growth Theory and the Next 10.\" Oxford Review of Economic Policy 23(1):3-14.",
+    "Nobel Ekonomi Ödülü sahipleri listesi"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Robert_Solow?oldid=38677112",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:18:26Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Robert Solow](https://tr.wikipedia.org/wiki/Robert_Solow?oldid=38677112) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Robert Solow",
+    "oldid": 38677112,
+    "revision_timestamp": "2026-11-23T17:56:53Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Robert_Solow?oldid=38677112",
+    "redirected_from": "Robert Solow",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Robert Solow",
+        "oldid": 38677112,
+        "permalink": "https://tr.wikipedia.org/wiki/Robert_Solow?oldid=38677112"
+      }
+    ],
+    "record_id": "robert-solow"
+  }
+}

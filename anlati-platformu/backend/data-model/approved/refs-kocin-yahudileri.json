@@ -1,0 +1,19 @@
+{
+  "record_id": "kocin-yahudileri",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "baburluler",
+      "title": "Babürlüler",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "timur-imparatorlugu",
+      "title": "Timur İmparatorluğu",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

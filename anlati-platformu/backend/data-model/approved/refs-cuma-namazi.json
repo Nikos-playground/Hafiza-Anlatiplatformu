@@ -1,0 +1,50 @@
+{
+  "record_id": "cuma-namazi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "islam-tarihi",
+      "title": "İslam tarihi",
+      "score": 0.99,
+      "reason": "Ortak kavram: slam"
+    },
+    {
+      "id": "kible",
+      "title": "Kıble",
+      "score": 0.99,
+      "reason": "Ortak kavram: arapça"
+    },
+    {
+      "id": "muhammed",
+      "title": "Muhammed",
+      "score": 0.99,
+      "reason": "Ortak kavram: arapça"
+    },
+    {
+      "id": "arapca",
+      "title": "Arapça",
+      "score": 0.99,
+      "reason": "Ortak kavram: slam"
+    },
+    {
+      "id": "kur-an",
+      "title": "Kur'an",
+      "score": 0.99,
+      "reason": "Ortak kavram: muhammed"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "dorothy-e-smith",
+      "title": "Dorothy E. Smith",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "fasizm-ekonomisi",
+      "title": "Faşizm ekonomisi",
+      "score": 0.89,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "record_id": "parlamento",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "mesrutiyet-1876",
+      "title": "I. Meşrutiyet",
+      "score": 0.99,
+      "reason": "Ortak kavram: kanun"
+    },
+    {
+      "id": "birinci-mesrutiyet",
+      "title": "Birinci Meşrutiyet",
+      "score": 0.98,
+      "reason": "Ortak kavram: kanun"
+    },
+    {
+      "id": "turkiye-siyasi-tarihi",
+      "title": "Türkiye siyasi tarihi",
+      "score": 0.97,
+      "reason": "Ortak kavram: teşkilat"
+    },
+    {
+      "id": "sicim-teorisi",
+      "title": "Sicim teorisi",
+      "score": 0.83,
+      "reason": "Ortak kavram: dört"
+    },
+    {
+      "id": "ali",
+      "title": "Ali",
+      "score": 0.83,
+      "reason": "Ortak kavram: dört"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "siir",
+      "title": "Şiir",
+      "score": 0.77,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "turkiye-cumhurbaskani",
+      "title": "Türkiye cumhurbaşkanı",
+      "score": 0.73,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

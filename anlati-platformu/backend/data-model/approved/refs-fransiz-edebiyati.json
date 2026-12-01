@@ -1,0 +1,50 @@
+{
+  "record_id": "fransiz-edebiyati",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "fars-edebiyati",
+      "title": "Fars edebiyatı",
+      "score": 0.99,
+      "reason": "Ortak kavram: birçok"
+    },
+    {
+      "id": "italyan-edebiyati",
+      "title": "İtalyan edebiyatı",
+      "score": 0.99,
+      "reason": "Ortak kavram: avrupa"
+    },
+    {
+      "id": "pastoral-siir",
+      "title": "Pastoral şiir",
+      "score": 0.93,
+      "reason": "Ortak kavram: adlı"
+    },
+    {
+      "id": "platon-mo387",
+      "title": "Platon'un Akademia'sı",
+      "score": 0.9,
+      "reason": "Ortak kavram: avrupa"
+    },
+    {
+      "id": "lirik-siir",
+      "title": "Lirik şiir",
+      "score": 0.9,
+      "reason": "Ortak kavram: edebiyat"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "osmanli-imparatorlugu",
+      "title": "Osmanlı İmparatorluğu",
+      "score": 0.8,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "reform-1517",
+      "title": "Protestan Reformu: Luther'in 95 tezi",
+      "score": 0.75,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

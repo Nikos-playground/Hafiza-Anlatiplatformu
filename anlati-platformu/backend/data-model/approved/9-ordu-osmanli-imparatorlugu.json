@@ -1,0 +1,69 @@
+{
+  "id": "9-ordu-osmanli-imparatorlugu",
+  "type": "E5_Event",
+  "title": "9. Ordu (Osmanlı İmparatorluğu)",
+  "time_span": {
+    "begin": "1918",
+    "end": "1919"
+  },
+  "actors": [],
+  "place": "Osmanlı",
+  "discipline": "tarih",
+  "core_sentence": "Ordu, Osmanlı İmparatorluğu tarafından 7 Haziran 1918 tarihinde kuruldu ve 3 Nisan 1919 tarihinde lağvedildi.",
+  "detail_sentences": [
+    "Ordu, Osmanlı İmparatorluğu tarafından 7 Haziran 1918 tarihinde kuruldu ve 3 Nisan 1919 tarihinde lağvedildi.",
+    "Haziran 1918'de ordu, aşağıdaki şekilde yapılandırıldı: 9.",
+    "Ordu, (Mirliva Yakup Şevki Paşa) 1.",
+    "Kafkas Kolordusu (Mirliva Kâzım Karabekir Paşa) 9.",
+    "Kolordu (Mirliva Ali İhsan Paşa) 5.",
+    "Tümen Bağımsız Süvari Tugayı Eylül 1918 Savaş Düzeni.",
+    "Eylül 1918'de ordu, aşağıdaki şekilde yapılandırıldı: 9.",
+    "Ordu, (Mirliva Yakup Şevki Paşa) 9.",
+    "Tümen, Bağımsız Süvari Tugayı Mondros Sonrası.",
+    "Kasım 1918'de ordu, aşağıdaki şekilde yapılandırıldı: 9.",
+    "Ordu, (Mirliva Yakup Şevki Paşa) 3.",
+    "Kafkas Tümeni (Erzincan iliniin güneyinde) 10.",
+    "Kafkas Tümeni (Batum'dan İstanbul'a hareket etti.) 11.",
+    "Tümen (Serdarabad) Bağımsız Süvari Tugayı 9.",
+    "Nisan 1919 tarihinde Şevket Turgut Paşa, Cevat Paşa ve Kavaklı Mustafa Fevzi Paşa İstanbul'da gizli bir toplantı düzenledi.",
+    "Bu toplantıda \"Üçlü Yemin\" adlı bir rapor hazırlandı (Üçler Mısakı) ve vatan savunması için ordu müfettişliği kurulmasına için karar verildi.",
+    "Nisan ayı sonunda, Kavaklı Mustafa Fevzi Paşa, Harbiye Hazırı Şakir Paşa'ya bu raporu sundu.",
+    "30 Nisan 1919 tarihinde, Harbiye Nezareti ve Sultan VI.",
+    "Mehmed Genelkurmay Başkanı tarafından önerilen ordu müfettişlikleri kurulması hakkındaki kararı onayladı.",
+    "Müfettişlikler kuruldu ve başlarına şu komutanlar getirildi; 1.",
+    "Ordu Askeri Müfettişliği (İstanbul'da konuşlu, Kavaklı Mustafa Fevzi Paşa), Yıldırım Ordusu Askeri Müfettişliği (Konya'da konuşlu, Mersinli Cemal Paşa, daha sonra 2.",
+    "Ordu Askeri Müfettişliği (Erzurum konuşlu, Mustafa Kemal Paşa, daha sonra 3.",
+    "Ayrıca, Rumeli Askeri Müfettişliği (Nurettin Paşa) kurulacak, 13.",
+    "Kolordu Harbiye Nazırlığı'nın idaresi altında olacaktı.",
+    "Mayıs 1919'da, ordu müfettişliği aşağıdaki şekilde yapılandırıldı: 9.",
+    "Ordu Müfettişliği (Dokuzuncu Ordu Kıt'aatı Müfettişliği, Erzurum, Müfettiş: Mirliva Mustafa Kemal Paşa, 15 Haziran 1919 tarihinde, 3.",
+    "Ordu Müfettişliği olarak değiştirildi) 3.",
+    "Kolordu (Sivas, Miralay Refet Bey) 5.",
+    "Kolordu (Erzurum, Mirliva Kâzım Karabekir Paşa) 3."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/9._Ordu_%28Osmanl%C4%B1_%C4%B0mparatorlu%C4%9Fu%29?oldid=37193549",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:52:20Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - 9. Ordu (Osmanlı İmparatorluğu)](https://tr.wikipedia.org/wiki/9._Ordu_%28Osmanl%C4%B1_%C4%B0mparatorlu%C4%9Fu%29?oldid=37193549) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "9. Ordu (Osmanlı İmparatorluğu)",
+    "oldid": 37193549,
+    "revision_timestamp": "2026-05-20T14:19:38Z",
+    "permalink": "https://tr.wikipedia.org/wiki/9._Ordu_%28Osmanl%C4%B1_%C4%B0mparatorlu%C4%9Fu%29?oldid=37193549",
+    "redirected_from": "9. Ordu (Osmanlı İmparatorluğu)",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "9. Ordu (Osmanlı İmparatorluğu)",
+        "oldid": 37193549,
+        "permalink": "https://tr.wikipedia.org/wiki/9._Ordu_%28Osmanl%C4%B1_%C4%B0mparatorlu%C4%9Fu%29?oldid=37193549"
+      }
+    ],
+    "record_id": "9-ordu-osmanli-imparatorlugu"
+  }
+}

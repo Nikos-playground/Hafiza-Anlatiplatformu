@@ -1,0 +1,37 @@
+{
+  "record_id": "yoshinori-ohsumi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "ardem-patapoutian",
+      "title": "Ardem Patapoutian",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "biyoritim",
+      "title": "Biyoritim",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "isidor-isaac-rabi",
+      "title": "Isidor Isaac Rabi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ulusal-bilim-madalyasi",
+      "title": "Ulusal Bilim Madalyası",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "unesco",
+      "title": "UNESCO",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

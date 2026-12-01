@@ -1,0 +1,57 @@
+{
+  "id": "horatius",
+  "type": "E5_Event",
+  "title": "Horatius",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "Roma",
+  "discipline": "edebiyat",
+  "core_sentence": "Quintus Horatius Flaccus (8 Aralık MÖ 65 - 27 Kasım MÖ 8), Augustus döneminin en önemli Romalı şairiydi.",
+  "detail_sentences": [
+    "Quintus Horatius Flaccus (8 Aralık MÖ 65 - 27 Kasım MÖ 8), Augustus döneminin en önemli Romalı şairiydi.",
+    "Horatius o dönemki ismiyle Venosa ya da Venusia isimli Apulia ve Lucania arasındaki küçük bir kasabada doğdu.",
+    "Köleyken özgürlüğüne kavuşmuş bir adamın oğluydu, ama kendisi özgür doğmuştu.",
+    "Babası açık arttırma işlerinde çalışıyordu, Horatius da babasını fakir ama onurlu bir çiftçi olarak anlatıyordu.",
+    "Babası bütün parasını oğlu Horatius'un eğitimine harcamıştı ve ilköğretimini alması için onu Roma'ya gönderdi.",
+    "Ardından Atina'ya Yunanca ve felsefe çalışması için yolladı.",
+    "Şair, babasına olan saygısını şiirlerinde de gösterdi.",
+    "Sezar'ın öldürülmesinden sonra Horatius orduya katıldı ve Brutus için Philippi Savaşı'nda savaştı.",
+    "Brutus savaşı kaybetmişti ve bu savaş sonrasında Horatius kalkanını bırakıp kaçtığını anlatmıştır.",
+    "Augustus, kendisine karşı savaşanlara karşı genel af ilan ettikten sonra İtalya'ya geri döndü.",
+    "Bu dönüşünde, babası tahminen ölmüştü ve sahip oldukları da başkalarının eline geçmişti.",
+    "Horatius'un tanımına göre fakirliğe düşmüştü.",
+    "Ancak eserleriyle göze girince, ülkenin hazinesi tarafından desteklenmiş ve şiir sanatını uygulamasına oldukça rahat koşullarda devam etmiştir.",
+    "Horatius; Vergilius ve Lucius Varius Rufus ile beraber çalışıyordu ve Augustus'un arkadaşı Maecenas ile tanışmasına aracı oldular.",
+    "Maecenas bundan sonra arkadaşı ve patronu oldu.",
+    "Horatius'a Tibur'un Sabine tepelerinde bir arazi verdi.",
+    "Ölmeden önce, bir akrabası olmayan Horatius; malvarlığını Maecenas ve İmparator Augustus'a imparatorluk içinde kullanılması için verdi."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Horatius?oldid=37776894",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:05:44Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Horatius](https://tr.wikipedia.org/wiki/Horatius?oldid=37776894) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Horatius",
+    "oldid": 37776894,
+    "revision_timestamp": "2026-08-16T11:24:47Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Horatius?oldid=37776894",
+    "redirected_from": "Horatius",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Horatius",
+        "oldid": 37776894,
+        "permalink": "https://tr.wikipedia.org/wiki/Horatius?oldid=37776894"
+      }
+    ],
+    "record_id": "horatius"
+  }
+}

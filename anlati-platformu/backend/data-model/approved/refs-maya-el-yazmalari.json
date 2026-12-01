@@ -1,0 +1,50 @@
+{
+  "record_id": "maya-el-yazmalari",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "maya-dilleri",
+      "title": "Maya dilleri",
+      "score": 0.99,
+      "reason": "Ortak kavram: orta"
+    },
+    {
+      "id": "maya-uygarligi",
+      "title": "Maya uygarlığı",
+      "score": 0.99,
+      "reason": "Ortak kavram: orta"
+    },
+    {
+      "id": "amerika-1492",
+      "title": "Amerika'nın keşfi ve Kolomb",
+      "score": 0.91,
+      "reason": "Ortak kavram: orta"
+    },
+    {
+      "id": "osmanli-imparatorlugu",
+      "title": "Osmanlı İmparatorluğu",
+      "score": 0.82,
+      "reason": "Ortak kavram: orta"
+    },
+    {
+      "id": "penn-muzesi",
+      "title": "Penn Müzesi",
+      "score": 0.77,
+      "reason": "Ortak kavram: orta"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "ogrenci",
+      "title": "Öğrenci",
+      "score": 0.74,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "antik-cag-felsefesi",
+      "title": "Antik Çağ felsefesi",
+      "score": 0.71,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

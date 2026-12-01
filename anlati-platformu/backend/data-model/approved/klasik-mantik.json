@@ -1,0 +1,48 @@
+{
+  "id": "klasik-mantik",
+  "type": "E5_Event",
+  "title": "Klasik mantık",
+  "time_span": {
+    "begin": "2000",
+    "end": "2000"
+  },
+  "actors": [],
+  "place": "Dünya",
+  "discipline": "mantik",
+  "core_sentence": "Klasik mantık (veya standart mantık) veya Frege-Russell mantığı, en yoğun biçimde incelenmiş ve en yaygın kullanılan tümdengelimli mantık sınıfıdır.",
+  "detail_sentences": [
+    "Klasik mantık (veya standart mantık) veya Frege-Russell mantığı, en yoğun biçimde incelenmiş ve en yaygın kullanılan tümdengelimli mantık sınıfıdır.",
+    "Yukarıdaki özelliklerden çıkmasa da, çağdaş klasik mantık tartışmaları genellikle yalnızca önermeler ve birinci dereceden mantıkları kapsar.",
+    "Başka bir deyişle, klasik mantık üzerine yapılan çalışmaların büyük çoğunluğu, klasik mantığın diğer biçimlerine değil, özellikle önermeler mantığına ve birinci dereceden mantığa ayrılmıştır.",
+    "Klasik mantığın anlambilimlerinin çoğu iki değerlidir; yani önermelerin alabileceği tüm anlam değerleri doğru ya da yanlış olarak sınıflandırılabilir.",
+    "Klasik mantığın analitik felsefe üzerinde büyük etkisi olmuştur.",
+    "De Morgan ikiliği: her mantık bağlacı başka bir bağlacın ikilisidir",
+    "Üçüncü hâlin imkânsızlığı ilkesi ve çifte olumsuzlamanın kaldırılması",
+    "Çelişmezlik ilkesi ve ex falso quodlibet",
+    "Gerektirmenin monotonluğu ve gerektirmenin idempotentliği"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Klasik_mant%C4%B1k?oldid=38697712",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Klasik mantık](https://tr.wikipedia.org/wiki/Klasik_mant%C4%B1k?oldid=38697712) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Klasik mantık",
+    "oldid": 38697712,
+    "revision_timestamp": "2026-11-25T08:41:29Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Klasik_mant%C4%B1k?oldid=38697712",
+    "redirected_from": "Klasik mantık",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Klasik mantık",
+        "oldid": 38697712,
+        "permalink": "https://tr.wikipedia.org/wiki/Klasik_mant%C4%B1k?oldid=38697712"
+      }
+    ]
+  }
+}

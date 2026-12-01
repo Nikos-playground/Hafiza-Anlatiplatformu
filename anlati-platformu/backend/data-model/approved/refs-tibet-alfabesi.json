@@ -1,0 +1,50 @@
+{
+  "record_id": "tibet-alfabesi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "harf-1928",
+      "title": "Harf Devrimi",
+      "score": 0.99,
+      "reason": "Ortak kavram: genel"
+    },
+    {
+      "id": "arkeoloji",
+      "title": "Arkeoloji",
+      "score": 0.84,
+      "reason": "Ortak kavram: genel"
+    },
+    {
+      "id": "internet",
+      "title": "İnternet",
+      "score": 0.83,
+      "reason": "Ortak kavram: genel"
+    },
+    {
+      "id": "renesans-1400",
+      "title": "Rönesans: insan merkezli dönüşüm",
+      "score": 0.82,
+      "reason": "Ortak kavram: genel"
+    },
+    {
+      "id": "orwell-1949",
+      "title": "Orwell: 1984",
+      "score": 0.82,
+      "reason": "Ortak kavram: olup"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "carlos-veiga",
+      "title": "Carlos Veiga",
+      "score": 0.82,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "sezar-mo44",
+      "title": "Sezar'ın öldürülmesi",
+      "score": 0.82,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

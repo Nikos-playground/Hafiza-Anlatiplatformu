@@ -1,0 +1,55 @@
+{
+  "id": "adli-tip",
+  "type": "E5_Event",
+  "title": "Adli tıp",
+  "time_span": {
+    "begin": "1374",
+    "end": "1650"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "bilim",
+  "core_sentence": "Adli tıp, tıp biliminin ceza hukuku ve medeni kanunlara, özellikle de ceza hukuku tarafında, kabul edilebilir kanıtların ve ceza usulünün yasal standartlarına uygun olarak, ceza soruşturması sırasında uygulanmasıdır.",
+  "detail_sentences": [
+    "Adli tıp, tıp biliminin ceza hukuku ve medeni kanunlara, özellikle de ceza hukuku tarafında, kabul edilebilir kanıtların ve ceza usulünün yasal standartlarına uygun olarak, ceza soruşturması sırasında uygulanmasıdır.",
+    "Adli bilim insanları, araştırma sırasında bilimsel kanıtları toplar, muhafaza eder ve analiz eder.",
+    "Bazı adli bilim insanları delilleri toplamak için suç mahalline seyahat ederken diğerleri başkalarının kendilerine getirdiği nesneler üzerinde analiz yaparak laborant rolünü üstlenirler.",
+    "Yaralanma, ölüm ya da hukuki ihtilafla sonuçlanan durumlara ait adli soruşturmalarda, olayların tıbbi yönlerini aydınlatmak; kurban, şüpheli ve olaydan etkilenen üçüncü şahısların tıbbi durumunu belgelemek ve bu kapsamdaki haklarının korunmasını sağlamak için hekimlere gereksinim duyulur.",
+    "Adli tıp uzmanları bu konuda eğitim almış uzmanlardır.",
+    "Olayın niteliğine göre, bir uzman ya da birden fazla uzmanı bir araya getiren bir kurul, \"adli tıbbi rapor\" hazırlar.",
+    "Adli tıp raporunun her durumda adli tıp uzmanı tarafından hazırlanması şart değildir, diğer tıp branşlarından görevliler tarafından da hazırlanabilir.",
+    "Yine olayın niteliğine göre, diğer sahalarda uzman kişiler, diş hekimleri ya da pratisyen hekimler genel olarak tıbbı ya da kendi branşlarını ilgilendiren konularda rapor hazırlayabilir.",
+    "Eski Mısırlılar günümüzden 5.000 yıl önce cinayet ve benzeri olaylarda doktorlara danışıyorlardı.",
+    "Adil tıp konusu, Hammurabi Kanunları ile Tevrat'ta da yer alır.",
+    "İÖ 40'ta öldürülen Jül Sezar'ın vücudundaki 23 yaranın yerini ve etkilerini gösteren rapor ilk adli tıp raporu sayılır.",
+    "Gerçek ölüm nedeninin anlaşılabilmesi için cesedin açılarak incelenmesi gerekebilir.",
+    "İlk otopsi 1374'te Fransa'da uygulanmıştır.",
+    "Adli tıp günümüzde hukuk ve tıp fakültelerinde bir ders olarak okutulmaktadır.",
+    "Adli tıbba ilk kez 1650'de Leipzig Üniversitesi'nin ders programında yer verilmiştir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Adli_t%C4%B1p?oldid=37206384",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:27:24Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Adli tıp](https://tr.wikipedia.org/wiki/Adli_t%C4%B1p?oldid=37206384) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Adli tıp",
+    "oldid": 37206384,
+    "revision_timestamp": "2026-05-23T13:14:24Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Adli_t%C4%B1p?oldid=37206384",
+    "redirected_from": "Adli tıp",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Adli tıp",
+        "oldid": 37206384,
+        "permalink": "https://tr.wikipedia.org/wiki/Adli_t%C4%B1p?oldid=37206384"
+      }
+    ],
+    "record_id": "adli-tip"
+  }
+}

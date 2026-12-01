@@ -1,0 +1,50 @@
+{
+  "record_id": "fyodor-dostoyevski-bibliyografyasi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "dostoyevski-1866",
+      "title": "Dostoyevski: Suç ve Ceza",
+      "score": 0.99,
+      "reason": "Ortak kavram: kitabı"
+    },
+    {
+      "id": "turk-edebiyati",
+      "title": "Türk edebiyatı",
+      "score": 0.99,
+      "reason": "Ortak kavram: edebiyatı"
+    },
+    {
+      "id": "cevdet-kudret-edebiyat-odulu",
+      "title": "Cevdet Kudret Edebiyat Ödülü",
+      "score": 0.99,
+      "reason": "Ortak kavram: roman"
+    },
+    {
+      "id": "escinsel-edebiyati",
+      "title": "Eşcinsel edebiyatı",
+      "score": 0.99,
+      "reason": "Ortak kavram: edebiyatı"
+    },
+    {
+      "id": "rus-edebiyati",
+      "title": "Rus edebiyatı",
+      "score": 0.99,
+      "reason": "Ortak kavram: rus"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "vladimir-solovyov-filozof",
+      "title": "Vladimir Solovyov (filozof)",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "iran-tarihi",
+      "title": "İran tarihi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

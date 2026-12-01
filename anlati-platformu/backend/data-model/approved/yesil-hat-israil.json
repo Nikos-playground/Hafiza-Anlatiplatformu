@@ -1,0 +1,52 @@
+{
+  "id": "yesil-hat-israil",
+  "type": "E5_Event",
+  "title": "Yeşil Hat (İsrail)",
+  "time_span": {
+    "begin": "1947",
+    "end": "1979"
+  },
+  "actors": [],
+  "place": "Mısır",
+  "discipline": "tarih",
+  "core_sentence": "Yeşil Hat ya da 1947 Öncesi Sınırlar ya da 1949 Ateşkes Sınırları, 1948 Arap-İsrail Savaşı sonrası İsrail ile 4 Arap devleti (Suriye, Mısır, Ürdün ve Lübnan) arasında yapılan 1949 Ateşkes Anlaşmaları neticesinde çekilen sınır çizgisidir.",
+  "detail_sentences": [
+    "Yeşil Hat ya da 1947 Öncesi Sınırlar ya da 1949 Ateşkes Sınırları, 1948 Arap-İsrail Savaşı sonrası İsrail ile 4 Arap devleti (Suriye, Mısır, Ürdün ve Lübnan) arasında yapılan 1949 Ateşkes Anlaşmaları neticesinde çekilen sınır çizgisidir.",
+    "Bu sınır hattı ile Araplara ait olan Batı Şeria ve Gazze şeridi İsrail'den ayrılmıştır.",
+    "Oluşturulan bu hat ile birlikte sınırların durumu 1967 yılındaki Altı Gün Savaşı'na kadar devam etmiştir.",
+    "Yeşil Hat ismi ateşkes görüşmeleri devam ederken harita üzerinde hat çekmek için kullanılan yeşil mürekkepten gelmektedir.",
+    "Altı Gün Savaşı'ndan sonra, İsrail'in Yeşil Hattın ötesinde ele geçirdiği bölgeler, Doğu Kudüs, Batı Şeria, Gazze Şeridi, Golan Tepeleri ve Sina Yarımadasıdır (Sina Yarımadası 1979 barış antlaşması kapsamında Mısır'a iade edildi).",
+    "Bu bölgeler genellikle İsrail'in işgal ettiği bölgeler olarak adlandırılır.",
+    "Yeşil Hat, kalıcı bir sınırdan ziyade bir sınır çizgisi olarak planlanmıştır.",
+    "1949 Ateşkes Antlaşmalarında (Arapların ısrarıyla ) kalıcı sınırların oluşturulmaması açık bir şekilde ifade edilmiştir.",
+    "Örneğin Mısır-İsrail anlaşmasında, \"Ateşkes Sınır Çizgisi'nin hiçbir şekilde siyasi veya bölgesel bir sınır olarak yorumlanmaması ve Filistin sorununun nihai çözümü bağlamında Ateşkese taraf olan her iki tarafın haklarına, hak iddialarına ve pozisyonlarına halel getirilmeksizin çizildiği” belirtilmiştir.",
+    "Benzer hükümler Ürdün ve Suriye ile yapılan Ateşkes Antlaşmalarında da yer almaktadır.",
+    "Lübnan'la yapılan ve İsrail ile Lübnan arasındaki uluslararası sınır olarak kabul edilen anlaşmada bu hükümlere yer verilmeyerek sadece kuvvetlerin İsrail-Lübnan sınırına çekileceği şart koşulmuştur.",
+    "Yeşil Hat, Amerika Birleşik Devletleri Eski Başkanı Barack Obama ve Filistin Devlet Başkanı Mahmud Abbas dâhil olmak üzere pek çok ulusal lider ve uluslararası kurum tarafından “1967 öncesi sınırları” veya “1967 sınırları” kapsamında değerlendirilmektedir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Ye%C5%9Fil_Hat_%28%C4%B0srail%29?oldid=37487836",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:34:58Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Yeşil Hat (İsrail)](https://tr.wikipedia.org/wiki/Ye%C5%9Fil_Hat_%28%C4%B0srail%29?oldid=37487836) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Yeşil Hat (İsrail)",
+    "oldid": 37487836,
+    "revision_timestamp": "2026-07-20T03:36:34Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Ye%C5%9Fil_Hat_%28%C4%B0srail%29?oldid=37487836",
+    "redirected_from": "Yeşil Hat (İsrail)",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Yeşil Hat (İsrail)",
+        "oldid": 37487836,
+        "permalink": "https://tr.wikipedia.org/wiki/Ye%C5%9Fil_Hat_%28%C4%B0srail%29?oldid=37487836"
+      }
+    ],
+    "record_id": "yesil-hat-israil"
+  }
+}

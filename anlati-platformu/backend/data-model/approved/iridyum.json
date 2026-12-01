@@ -1,0 +1,53 @@
+{
+  "id": "iridyum",
+  "type": "E5_Event",
+  "title": "İridyum",
+  "time_span": {
+    "begin": "1803",
+    "end": "2000"
+  },
+  "actors": [],
+  "place": "İngiltere",
+  "discipline": "bilim",
+  "core_sentence": "İridyum, sembolü Ir, atom numarası 77 olan kimyasal element.",
+  "detail_sentences": [
+    "İridyum, sembolü Ir, atom numarası 77 olan kimyasal element.",
+    "Çok sert, kırılgan, gümüş beyazı ve platin ailesinden bir geçiş metali olan iridyum en yoğun ikinci elementtir ve 2000&nbsp;°C gibi sıcaklıklarda bile korozyona karşı yüksek dayanıklılık gösterir.",
+    "Her ne kadar sadece belli ergimiş tuzlar ve halojenler blok halindeki iridyumu aşındırabilse de, bölünmüş toz halindeki iridyum çok daha reaktif ve hatta yanıcı olabilmektedir.",
+    "Ir 191 ve Ir 193 tek doğal kararlı izotopudur, bunlardan ikincisi daha bol bulunur.",
+    "İridyum, 1803 yılında İngiltere, Londra'da Smithson Tennant tarafından, Güney Amerika'dan gelen çözünmeyen doğal platin cevherinden elde edilmiştir.",
+    "Yıllık üretim ve tüketimi sadece 3 ton olan, buna rağmen özel endüstriyel ve bilimsel uygulamalarda kullanılan bir numaralı metaldir.",
+    "İridyum, asteroitlerin yapısında bol oranda bulunur.",
+    "Yeryüzünde asteroitlerin çarptığı bölgelerde bol oranda rastlanılır.",
+    "Buna karşın astreoitlerin çarpmadığı yüzeylerde ise az oranda bulunur.",
+    "İridyum, 1803 yılında İngiliz bilim insanı Smithson Tennant tarafından Londra'da keşfedildi.",
+    "Osmiyum parçalarının HCl ve nitrik asitle birleştirilmeleri sonucu elde edildi.",
+    "Latince gökkuşağı anlamına gelen iris adı verildi.",
+    "Pusula yapımında Elektrik kontaklarının yapımında Otomobil ve motosiklet ateşleme bujisinde Kuyumculuk imaltı sektöründe tane küçültücü olarak"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/%C4%B0ridyum?oldid=32954856",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:40:57Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - İridyum](https://tr.wikipedia.org/wiki/%C4%B0ridyum?oldid=32954856) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "İridyum",
+    "oldid": 32954856,
+    "revision_timestamp": "2024-05-31T03:21:54Z",
+    "permalink": "https://tr.wikipedia.org/wiki/%C4%B0ridyum?oldid=32954856",
+    "redirected_from": "İridyum",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "İridyum",
+        "oldid": 32954856,
+        "permalink": "https://tr.wikipedia.org/wiki/%C4%B0ridyum?oldid=32954856"
+      }
+    ],
+    "record_id": "iridyum"
+  }
+}

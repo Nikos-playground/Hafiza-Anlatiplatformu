@@ -1,0 +1,25 @@
+{
+  "record_id": "amasya-protokolu",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "ahmed-naim-baban",
+      "title": "Ahmed Naim Baban",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "huseyin-batuhan",
+      "title": "Hüseyin Batuhan",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "teo-grunberg",
+      "title": "Teo Grünberg",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

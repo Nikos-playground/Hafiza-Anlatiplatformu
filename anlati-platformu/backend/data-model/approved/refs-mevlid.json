@@ -1,0 +1,25 @@
+{
+  "record_id": "mevlid",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "dunya-kitap-gunu",
+      "title": "Dünya Kitap Günü",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "gilles-de-rais",
+      "title": "Gilles de Rais",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kont-drakula",
+      "title": "Kont Drakula",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

@@ -1,0 +1,72 @@
+{
+  "id": "dini-savas",
+  "type": "E5_Event",
+  "title": "Dinî savaş",
+  "time_span": {
+    "begin": "1763",
+    "end": "1851"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "din",
+  "core_sentence": "Din savaşları, farklı dini görüşlerin çıkar çakışmaları yüzünden çıkan savaşlardır.",
+  "detail_sentences": [
+    "Din savaşları, farklı dini görüşlerin çıkar çakışmaları yüzünden çıkan savaşlardır.",
+    "Bir dine mensup grubun diğer dinden olan insanları bastırmayı amaçlaması veya kendi dinini yaymak istemesi savaşların genel nedenidir.",
+    "İslam fetihleri, Fransız Din Savaşları, Haçlı Seferleri, Reconquista tarihte görülen din savaşlarına örnektir.",
+    "Augustinus, adil savaş teorisini Hristiyanlık içinde tanımlayan ve din savaşları kavramının temelini oluşturan ilk kişidir.",
+    "7. yüzyılda ortaya çıkan cihad ve gaza kavramı da İslamiyet'te din savaşları için kullanılan kavramlardır.",
+    "Alan Axelrod ve Charles Phillips'in hazırlamış olduğu Savaş Ansiklopedisinde yer alan 1763 savaşın %7'lik kısmı yani 123'ü din savaşlarıdır.",
+    "Bu 123 savaşın 66'sı İslamiyet ve Hristiyanlık arasındadır.",
+    "Hristiyanlar savaşları Tanrı adına yapmışlardır.",
+    "Savaşçı birliklere de genel olarak Mesih'in Askerleri veya Mesih'in Şövalyeleri ismini takmışlardır.",
+    "Hristiyan askerleri savaşta Tanrı'nın ve ilahi güçlerin kendilerine yardım edeceğine inanmışlardı.",
+    "Haçlı Seferleri, Papa dolayısıyla Vatikan'ın desteğiyle 11. ve 13. yüzyıllar boyunca devam eden Hristiyan akınlarıdır.",
+    "Seferlerin başlangıcında amaç Müslümanların elinde olan Kutsal Topraklar'ı yani Kudüs'ü ele geçirmek ve Müslüman olan Selçuklu Hanedanının genişlemesini durdurmaktı.",
+    "Daha sonra ise Albigeois Haçlı Seferi, Baltık Haçlı Seferi ve Aragon Haçlı Seferi gibi farklı amaçlar üzerine seferler devam etti.",
+    "Haçlı Seferleri'nin kaynağı Clermont Konsili'nde yaptığı konuşma ile II.",
+    "Urbanus'un haklı savaş (bellum iustum) ve kutsal savaş (bellum sacrum) gerekçesiyle Hristiyanlar'ı savaşa çağırmasıdır.",
+    "16. yüzyıl Fransa'sında Katolikler ve Protestanlar (Huguenotlar) arasında çıkan savaştır.",
+    "17. yüzyılın ilk yarısında Alman devletleri, İskandinav devletleri ve Polonya arasında başlamış olan din savaşlarıdır.",
+    "Fransa savaşın gidişatına göre saf belirlemiştir.",
+    "Katolik bir devlet olmasına rağmen Protestanlar ile birlikte savaşmıştır.",
+    "19. yüzyılda Çin'de meydana gelen dini bir ayaklanmadır.",
+    "Ayaklanmanın önderi Hong Xiuquan adlı yoksul bir köylüydü.",
+    "Hristiyanlık öğretilerinden esinlenmiş yeni bir dinle ortaya çıkarak İsa'nın kardeşi ve Tanrı'nın oğlu olduğunu, Çin'e reformlar yapmak üzere gönderildiğini öne süren Hong'un yakın arkadaşlarından Feng Yunshan, onun düşünceleri doğrultusunda, özellikle Guangxi'nin yoksul köylülerine dayanarak Bai Shangdi Hui (Tanrıya Tapanlar Birliği) adlı dinsel bir topluluk kurdu.",
+    "Feng ile Bai Shangdi Hui'e 1847'de katılan Hong, üç yıl sonra yandaşlarını harekete geçirerek bir ayaklanma başlattılar.",
+    "1 Ocak 1851'de Tanrısal Büyük Barış Krallığı'nı (Taiping Tianguo) kurduğunu ilan eden Hong, Tanrısal Kral (Tianwang) unvanını aldı.",
+    "Taiping, Hristiyan öğretisi Yeni Ahit'teki iyilikseverlik, bağışlayıcılık ve kefaret gibi ilkelere pek az yer veriyordu.",
+    "Daha çok Eski Ahit'te yer alan, ibadet ve itaati emreden anlayışı vurguluyordu.",
+    "Yeni dinde fahişelik, zina, ayak bağlama, kölelik, kumar, afyon, tütün ve şarap içmek yasaktı.",
+    "Ordunun son derece düzenli bir örgütlenmesi vardı; askerler hem kışlalarda, hem de savaş sırasında sıkı kurallara bağlıydı.",
+    "Bu kurallara uyanların öbür dünyada ödüllendirileceğine ilişkin inanç o kadar güçlüydü ki Nanjing kuşatmasında 100 bin Taiping yandaşı teslim olmaktansa ölmeyi tercih etti.",
+    "Cihad, kelime anlamı olarak Allah'ın yolunda mücadele anlamına gelir ve İslam'ın altıncı şartı olarak görülür.",
+    "Batı da Kutsal Savaş olarak tanımlanmakla beraber İslam teolojisi içinde daha geniş açıdan incelenir.",
+    "Wars of Religion Maps of War, History of Religion"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Din%C3%AE_sava%C5%9F?oldid=35646036",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:14:09Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Dinî savaş](https://tr.wikipedia.org/wiki/Din%C3%AE_sava%C5%9F?oldid=35646036) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Dinî savaş",
+    "oldid": 35646036,
+    "revision_timestamp": "2025-07-09T00:00:10Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Din%C3%AE_sava%C5%9F?oldid=35646036",
+    "redirected_from": "Dinî savaş",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Dinî savaş",
+        "oldid": 35646036,
+        "permalink": "https://tr.wikipedia.org/wiki/Din%C3%AE_sava%C5%9F?oldid=35646036"
+      }
+    ],
+    "record_id": "dini-savas"
+  }
+}

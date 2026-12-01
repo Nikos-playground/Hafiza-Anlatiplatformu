@@ -1,0 +1,55 @@
+{
+  "id": "snapchat",
+  "type": "E5_Event",
+  "title": "Snapchat",
+  "time_span": {
+    "begin": "2011",
+    "end": "2024"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "sosyoloji",
+  "core_sentence": "Kullanıcıların birbirlerine yazılı metin, fotoğraf, ses ve video göndermesini sağlar.",
+  "detail_sentences": [
+    "Kullanıcıların birbirlerine yazılı metin, fotoğraf, ses ve video göndermesini sağlar.",
+    "Kişiye özel gönderilen dosyalar, gönderen kişinin daha önceden belirlediği süre boyunca (1 veya 10 saniye arası) 2 defa görüntülenebilir.",
+    "Hikâyeye eklenen fotoğraf ve videolar ise gönderen kişinin daha önceden belirlediği süre boyunca (1 veya 10 saniye arası) istenildiği kadar görüntülenebilir.",
+    "Ücretsiz olan bu uygulama iOS ve Android platformları üzerinde çalışabilmektedir.",
+    "Uygulamanın ilk sürümü Eylül 2011 tarihinde yayınlanmıştır.",
+    "Kullanıcılarının %70'ini kadınların oluşturduğu uygulama en çok ABD ve İngiltere'de tercih edilmektedir.",
+    "Sosyal medya için yeni, mobil öncelikli bir yönü temsil eder ve sanal çıkartmalar ve artırılmış gerçeklik nesneleriyle etkileşime giren kullanıcılara önemli bir vurgu yapıyor.",
+    "Aralık 2024 itibarıyla, Snapchat 453 milyon günlük aktif kullanıcıya sahipti.",
+    "Her gün ortalama 4 milyardan fazla Snap gönderiliyor.",
+    "Snapchat genç nesiller arasında, özellikle 16 yaşından küçük kişiler arasında popülerdir ve ebeveynler için birçok gizlilik endişesine yol açıyor.",
+    "Snapchat'ın uyguladığı en popüler özelliklerden biri Ekim 2013 tarihinde getirdiği \"Hikayeler\" (Snapchat Stories) özelliği idi.",
+    "Bu, kullanıcıların filtre ve eklemeler kullanarak 24 saat bir süre içinde görüntülenebilen sınırsız sayıda içerik zincirleri oluşturmasına olanak tanıdı.",
+    "Bu özelliği sonradan 2 Ağustos 2016 tarihinde Instagram, Şubat 2017'de WhatsApp, Mart 2017'de Facebook, Aralık 2017'de YouTube (YouTube Reels), Mart 2020'de Twitter (Twitter Fleets) kendi ürünlerinde uyguladı.",
+    "Facebook, Snapchat uygulamasını satın almak için 3.9 milyar Dolar teklif etmiştir.",
+    "Fakat Snapchat yöneticileri bu teklifi reddetmiştir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Snapchat?oldid=38094724",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:57:51Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Snapchat](https://tr.wikipedia.org/wiki/Snapchat?oldid=38094724) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Snapchat",
+    "oldid": 38094724,
+    "revision_timestamp": "2026-09-30T19:58:01Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Snapchat?oldid=38094724",
+    "redirected_from": "Snapchat",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Snapchat",
+        "oldid": 38094724,
+        "permalink": "https://tr.wikipedia.org/wiki/Snapchat?oldid=38094724"
+      }
+    ],
+    "record_id": "snapchat"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "record_id": "siilik-karsitligi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "ahmet-hamdi-akseki",
+      "title": "Ahmet Hamdi Akseki",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "cagatay-hanligi",
+      "title": "Çağatay Hanlığı",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "camiu-t-tevarih",
+      "title": "Câmiu't-Tevârîh",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ibrahim-zahid-i-geylani",
+      "title": "İbrahim Zahid-i Geylanî",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "iii-muhammed-hashasi",
+      "title": "III. Muhammed (Haşhaşi)",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "nasiruddin-tusi",
+      "title": "Nasîrüddin Tûsî",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "papaz",
+      "title": "Papaz",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

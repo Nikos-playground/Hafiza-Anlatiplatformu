@@ -1,0 +1,50 @@
+{
+  "record_id": "bulanik-mantik",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "mantik",
+      "title": "Mantık",
+      "score": 0.99,
+      "reason": "Ortak kavram: mantık"
+    },
+    {
+      "id": "oyun-teorisi",
+      "title": "Oyun teorisi",
+      "score": 0.97,
+      "reason": "Ortak kavram: zek"
+    },
+    {
+      "id": "ask-mantik-intikam",
+      "title": "Aşk Mantık İntikam",
+      "score": 0.74,
+      "reason": "Ortak kavram: mantık"
+    },
+    {
+      "id": "matematiksel-mantik",
+      "title": "Matematiksel mantık",
+      "score": 0.74,
+      "reason": "Ortak kavram: mantık"
+    },
+    {
+      "id": "askeri-teknoloji",
+      "title": "Askerî teknoloji",
+      "score": 0.66,
+      "reason": "Ortak kavram: sonuç"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "bilim-yapayzekaderin-1956",
+      "title": "Yapay Zekâ: Dartmouth Konferansı",
+      "score": 0.65,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bilim-yapayzeka-2022",
+      "title": "Yapay Zekâ: ChatGPT ve LLM'ler",
+      "score": 0.57,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

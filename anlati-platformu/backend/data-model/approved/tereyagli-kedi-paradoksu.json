@@ -1,0 +1,52 @@
+{
+  "id": "tereyagli-kedi-paradoksu",
+  "type": "E5_Event",
+  "title": "Tereyağlı kedi paradoksu",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "mantik",
+  "core_sentence": "Tereyağlı kedi paradoksu bir paradoks şakası ve düşünce deneyidir.",
+  "detail_sentences": [
+    "Tereyağlı kedi paradoksu bir paradoks şakası ve düşünce deneyidir.",
+    "Genel gözlenen bir doğa olayı ve bir Murphy yasasından oluşur: 1.",
+    "Kediler her zaman dört ayak üstüne düşer.",
+    "Yere düşen tereyağlı ekmeğin hep yağlı kısmı halıya denk gelir.",
+    "Bu şakada, bir kedinin sırtına, yağlı kısmı üste bakacak şekilde bağlanacak bir ekmek dilimi bağlanır ve yere düşmeye bırakılır.",
+    "Kedi dört ayak üstüne düşmeye çalışacak, ancak Murphy yasasına göre tereyağlı ekmeğin yağlı yüzü de aynı şeyi deneyecektir.",
+    "Bu şakanın devamı olarak, kedi-tereyağlı ekmek sisteminin yere yakın bir mesafede havada asılı kalacağı, enerjinin korunumu dolayısıyla da sistemin kendi ekseni çevresinde dönmesine sebep olacağı iddia edilir.",
+    "Bu şekilde bir anti-yerçekimi alanı oluşturulabileceği de söylenebilir.",
+    "Ancak bazı iddialar, bu sistemin çalışmayacağını söylemektedir.",
+    "Murphy kanunları arasında bulunan \"Yanlış gidebilecek her şey yanlış gider\" ve \"yanlış gidebilecek şeylerin tamamı asla kestirilemez\" yasaları sebebiyle bu sistemin bir noktada sorun yaşayacağı ve çökeceği iddia edilmektedir.",
+    "Tübitak Bilim Teknik dergisi açıklaması (Tübitak sitesi yeniden yapılandırıldığından link artık geçerli değildir.",
+    "New Scientist Science Frontiers Online The Usenet Oracle Paradoks için mazgallar"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Tereya%C4%9Fl%C4%B1_kedi_paradoksu?oldid=32856142",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:02:16Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Tereyağlı kedi paradoksu](https://tr.wikipedia.org/wiki/Tereya%C4%9Fl%C4%B1_kedi_paradoksu?oldid=32856142) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Tereyağlı kedi paradoksu",
+    "oldid": 32856142,
+    "revision_timestamp": "2024-05-21T11:45:17Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Tereya%C4%9Fl%C4%B1_kedi_paradoksu?oldid=32856142",
+    "redirected_from": "Tereyağlı kedi paradoksu",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Tereyağlı kedi paradoksu",
+        "oldid": 32856142,
+        "permalink": "https://tr.wikipedia.org/wiki/Tereya%C4%9Fl%C4%B1_kedi_paradoksu?oldid=32856142"
+      }
+    ],
+    "record_id": "tereyagli-kedi-paradoksu"
+  }
+}

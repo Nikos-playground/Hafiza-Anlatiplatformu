@@ -1,0 +1,52 @@
+{
+  "id": "tarih-i-devlet-i-aliyye-i-osmaniyye",
+  "type": "E5_Event",
+  "title": "Târîh-i Devlet-i Aliyye-i Osmâniyye",
+  "time_span": {
+    "begin": "1854",
+    "end": "1875"
+  },
+  "actors": [],
+  "place": "Osmanlı",
+  "discipline": "tarih",
+  "core_sentence": "Tarih-i Devlet-i Aliyye-i Osmaniyye, tıp ve ilahiyat âlimi Hayrullah Bey tarafından yazılan ve 1854-1864 yılları arasında yayımlanan Osmanlı tarihi kitabıdır.",
+  "detail_sentences": [
+    "Tarih-i Devlet-i Aliyye-i Osmaniyye, tıp ve ilahiyat âlimi Hayrullah Bey tarafından yazılan ve 1854-1864 yılları arasında yayımlanan Osmanlı tarihi kitabıdır.",
+    "Toplam 18 ciltten oluşan eserin Osman Bey'den I.",
+    "Ahmet'e kadar olan dönemi anlatan ilk 15 cildi Hayrullah Bey tarafından kaleme aldı.",
+    "Tamamının 32 cilt olması düşünülmüştü ancak Hayrullah Bey'in ölümü ile eser yarım kaldı.",
+    "Eseri tamamlamaya çalışan Divan-i Ahkam-i Adliye müfettişi Ali Şevki Bey, İbrahim devrine kadar gelen 3 cilt daha çıkarabildi.",
+    "Bu ciltler 1872-1875 arasında yayımlandı.",
+    "Hayrullah Efendi'ye kitabı yazma görevinin ikinci başkanı olduğu Encümen-i Daniş tarafından verildiği düşünülür.",
+    "Aynı dönemde Encümen-i Daniş, Ahmet Cevdet Paşa'ya Osmanlı tarihi üstüne bir kitap yazma görevini vermişti.",
+    "İki kitap aşağı yukarı aynı tarihlerde yazılıp yayınlandı.",
+    "Tarih-i Devlet-i Aliyye-i Osmaniyye'nin özelliği, Osmanlı tarihini dünya tarihinin bir parçası olarak ele alması; her bir cüzde ayrı bir sultanı anlatırken aynı devirde yaşayan diğer İslam ve Hristiyan hükümdarlar hakkında da bilgi vermesidir.",
+    "Osmanlı tarihi ile dünya tarihi arasında bağlantılar kurarak yapılan çalışmaların ilklerinden olması açısından önemli bir eserdir Gayri Müslüm milletlerin uygarlıklarına karşı tutucu bir düşmanlıktan uzak bir anlayışla yazılmştır.",
+    "Hayrullah Efendi eseri kaleme alırken ağırlıklı olarak Fransızca kaynaklardan yararlanmış; eseri sade ve açık bir üslupla kaleme almıştır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/T%C3%A2r%C3%AEh-i_Devlet-i_Aliyye-i_Osm%C3%A2niyye?oldid=35043185",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:25:32Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Târîh-i Devlet-i Aliyye-i Osmâniyye](https://tr.wikipedia.org/wiki/T%C3%A2r%C3%AEh-i_Devlet-i_Aliyye-i_Osm%C3%A2niyye?oldid=35043185) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Târîh-i Devlet-i Aliyye-i Osmâniyye",
+    "oldid": 35043185,
+    "revision_timestamp": "2025-02-27T17:28:19Z",
+    "permalink": "https://tr.wikipedia.org/wiki/T%C3%A2r%C3%AEh-i_Devlet-i_Aliyye-i_Osm%C3%A2niyye?oldid=35043185",
+    "redirected_from": "Târîh-i Devlet-i Aliyye-i Osmâniyye",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Târîh-i Devlet-i Aliyye-i Osmâniyye",
+        "oldid": 35043185,
+        "permalink": "https://tr.wikipedia.org/wiki/T%C3%A2r%C3%AEh-i_Devlet-i_Aliyye-i_Osm%C3%A2niyye?oldid=35043185"
+      }
+    ],
+    "record_id": "tarih-i-devlet-i-aliyye-i-osmaniyye"
+  }
+}

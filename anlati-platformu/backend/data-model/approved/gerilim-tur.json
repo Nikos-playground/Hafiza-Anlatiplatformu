@@ -1,0 +1,56 @@
+{
+  "id": "gerilim-tur",
+  "type": "E5_Event",
+  "title": "Gerilim (tür)",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "edebiyat",
+  "core_sentence": "Gerilim; edebiyat, film, video oyunu ve televizyon türü.",
+  "detail_sentences": [
+    "Gerilim; edebiyat, film, video oyunu ve televizyon türü.",
+    "Endişe, gerilim ve ajitasyon duyguları bu türün ana öğeleridir.",
+    "Bu türün ana alt türü psikolojik gerilim türüdür.",
+    "Kennedy Suikastı sonrası politik gerilim ve paranoya gerilim türleri aşırı popülerlik kazanmıştır.",
+    "Gerilim filminin en iyi örneklerinden bazılarını gerilim ögesini ustaca kullanan Alfred Hitchcock vermiştir.",
+    "Gerilim tarzı seyirciyi bazı ruh hallerine girmeye teşvik eder.",
+    "Bunlar; yüksek seviyede beklenti veya ümit etme, kararsızlık, anksiyete, endişe, heyecan, gerginlik ve dehşet gibi duygulardır.",
+    "Red herring ve Cliffhanger gibi edebi teknikler sıklıkla kullanılır.",
+    "En önemli bilgiyi seyirciden gizlemek, dövüş ve takip sahneleri tüm gerilim alt türlerinde sıklıkla kullanılan metotlardır.",
+    "Buna rağmen her alt kategori kendi karakteristiğine ve metotlarına da sahiptir.",
+    "Suç gerilim alt türünde genellikle; fidye, rehine, silahlı soygun, intikam ve adam kaçırmak gibi metotlar kullanılır.",
+    "Gizem gerilim alt türünde ise genellikle soruşturma ve polisiye gibi ögeler kullanılır.",
+    "Psikolojik gerilimlerde; akıl oyunları, psikolojik temalar, sinsice yaklaşmak, hapsedilme/ölüm tuzağı, takıntı ve dehşet saçan kişilik gibi metotlar vardır.",
+    "Paranoya, işlenmeyen suçtan cezalandırma gibi ögeler ise paranoya gerilim alt türünde kullanım görürler.",
+    "Batı dünyasının en eski hikâyelerinden biri Homeros'un Odysseia eseri, gerilim türünün ilk örneklerinden biridir.",
+    "Bu; kahramanın, kötü adamın hareketlerinin üstesinden gelmesi gerektiğine dair bir gerilimdir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Gerilim_%28t%C3%BCr%29?oldid=38634888",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:27:40Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Gerilim (tür)](https://tr.wikipedia.org/wiki/Gerilim_%28t%C3%BCr%29?oldid=38634888) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Gerilim (tür)",
+    "oldid": 38634888,
+    "revision_timestamp": "2026-11-20T04:21:04Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Gerilim_%28t%C3%BCr%29?oldid=38634888",
+    "redirected_from": "Gerilim (tür)",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Gerilim (tür)",
+        "oldid": 38634888,
+        "permalink": "https://tr.wikipedia.org/wiki/Gerilim_%28t%C3%BCr%29?oldid=38634888"
+      }
+    ],
+    "record_id": "gerilim-tur"
+  }
+}

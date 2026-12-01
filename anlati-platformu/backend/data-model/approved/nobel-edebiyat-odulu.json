@@ -1,0 +1,59 @@
+{
+  "id": "nobel-edebiyat-odulu",
+  "type": "E5_Event",
+  "title": "Nobel Edebiyat Ödülü",
+  "time_span": {
+    "begin": "2000",
+    "end": "2000"
+  },
+  "actors": [],
+  "place": "Dünya",
+  "discipline": "edebiyat",
+  "core_sentence": "Amerikalı yazarların Nobel Edebiyat Ödülü'ne çok az seçilmeleri de eleştiri alan noktalardan biridir.",
+  "detail_sentences": [
+    "Amerikalı yazarların Nobel Edebiyat Ödülü'ne çok az seçilmeleri de eleştiri alan noktalardan biridir.",
+    "Nobel Edebiyat Ödülü'nü kazanan kadınlar: Selma Lagerlöf, Grazia Deledda, Sigrid Undset, Pearl S. Buck, Gabriela Mistral, Nelly Sachs, Nadine Gordimer, Toni Morrison, Wislawa Szymborska, Elfriede Jelinek, Doris Lessing, Herta Müller, Alice Munro, Svetlana Aleksiyeviç, Olga Tokarczuk, Louise Glück, Annie Ernaux, Han Kang, Anne Carson",
+    "En uzun yaşamış Nobel Edebiyat Ödülü sahibi, İngiliz mantıkçı ve düşünür Bertrand Russell.",
+    "En genç ölen Nobel Edebiyat Ödülü sahibi, Fransız düşünür, romancı, deneme ve oyun yazarı Albert Camus.",
+    "Nobel Edebiyat Ödülü sahipleri listesi",
+    "Nobel Edebiyat ödülleri, Nobel Ödülleri'nin bir parçası olarak, her yıl Alfred Nobel'in sözleri ile \"bir idealist eğilimi en farklı şekilde ifade eden yazara\" verilmektedir. İsveç Akademisi her yıl bu ödüle layık kişileri seçmektedir.",
+    "2016 yılında şarkıcı ve söz yazarı Bob Dylan'ın bu ödülü alması, şarkı sözü yazarlığının edebi bir çalışma olup olmaması tartışmasını açarken, 2019 yılında da Srebrenitsa Soykırımı'na dair görüşleri nedeniyle Peter Handke'nin bu ödülü kazanması eleştirilere konu oldu.",
+    "Nobel Edebiyat Ödülünü en genç yaşta alan yazar Rudyard Kipling.",
+    "İngiliz sömürgeciliğinden yana tutumuyla tanınan romancı, şair ve öykü yazarı Kipling, 1907 yılında Nobel'i aldığında 42 yaşındaydı.",
+    "Nobel Edebiyat Ödülünü en yaşlı alan yazar Doris Lessing.",
+    "Jean Paul Sartre Nobel Edebiyat ödülünü kabul etmeyen tek yazardır.",
+    "2007 yılında Nobel'i aldığında 88 yaşındaydı.",
+    "Bu da Lev Tolstoy ve Henrik İbsen gibi dünyaca tanınmış yazarların başlarda yazdıkları yeterince idealistik bulunmadığından ötürü bu ödülü alamamalarına yol açmıştır.",
+    "Alfred Nobel'in bu sözü aslında başta birçok tartışmaya neden olmuştur.",
+    "Ödülü alamayanlar kadar alanlar da tartışma konusu olmuştur.",
+    "1945'te Batı Felsefesi Tarihini yayımlayan, 1950 yılında ödüle değer bulunan Russell 1970'te öldüğünde 97 yaşında idi.",
+    "1957'de ödüle layık görülen Camus, 1960'ta bir trafik kazasında hayatını kaybettiğinde 46 yaşındaydı.",
+    "İlk olarak 1901 yılında verilmiştir.",
+    "İsveç dilinde 'idealisk' kelimesi 'idealistik' ve 'ideal' olarak çevrilmektedir.",
+    "Erik Axel Karlfeldt ölümünden sonra \"gıyabında\" kendisine sunulan ilk kişidir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Nobel_Edebiyat_%C3%96d%C3%BCl%C3%BC?oldid=38210378",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Nobel Edebiyat Ödülü](https://tr.wikipedia.org/wiki/Nobel_Edebiyat_%C3%96d%C3%BCl%C3%BC?oldid=38210378) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Nobel Edebiyat Ödülü",
+    "oldid": 38210378,
+    "revision_timestamp": "2026-10-08T16:48:44Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Nobel_Edebiyat_%C3%96d%C3%BCl%C3%BC?oldid=38210378",
+    "redirected_from": "Nobel Edebiyat Ödülü",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Nobel Edebiyat Ödülü",
+        "oldid": 38210378,
+        "permalink": "https://tr.wikipedia.org/wiki/Nobel_Edebiyat_%C3%96d%C3%BCl%C3%BC?oldid=38210378"
+      }
+    ]
+  }
+}

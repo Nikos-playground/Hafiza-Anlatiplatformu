@@ -1,0 +1,52 @@
+{
+  "id": "kulturel-evrim",
+  "type": "E5_Event",
+  "title": "Kültürel evrim",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "antropoloji",
+  "core_sentence": "Kültürel evrim, sosyal değişimin evrimsel bir teorisidir.",
+  "detail_sentences": [
+    "Kültürel evrim, sosyal değişimin evrimsel bir teorisidir.",
+    "Kültürün ne olduğu, tanımından, \"bireylerin davranışlarını etkileme yeteneğine sahip olan ve türlerinin diğer üyelerinden öğrenim, taklit ve diğer sosyal aktarım biçimleri yoluyla edindikleri bilgi\" olarak anlaşılmaktadır.",
+    "Kültürel evrim, bu bilgilerin zaman içindeki değişimidir.",
+    "Tarihî olarak sosyokültürel evrim olarak da bilinen kültürel evrim, ilk olarak 19. yüzyılda antropologlar tarafından Charles Darwin'in evrim araştırmasından yola çıkarak geliştirildi.",
+    "Günümüzde kültürel evrim, antropoloji, ekonomi, psikoloji ve organizyonel çalışmalar da dahil olmak üzere sosyal bilimlerde büyüyen bir bilimsel araştırma alanının temeli haline geldi.",
+    "Önceden sosyal değişimin biyolojik adaptasyonlardan kaynaklandığına inanılıyordu fakat antropologlar artık sosyal değişimlerin, sosyal, evrimsel ve biyolojik etkilerin toplamının bir sonucu olarak ortaya çıktığını kabul etmektedirler.",
+    "İkili kalıtım teorisi, sosyokültürel evrim, memetik, kültürel evrimcilik ve kültürel seçilim teorisinin diğer çeşitleri de dahil olmak üzere, kültürel evrim çalışmasına bir dizi farklı yaklaşım getirilmiştir.",
+    "Yaklaşımlar yalnızca gelişim tarihleri ve disiplinsel kökenleri açısından değil, kültürel evrim sürecini nasıl kavramsallaştırdıkları ve kültürel evrim üzerine çalışmaya uyguladıkları varsayımlar, teoriler ve yöntemler açısından da farklılık gösterir.",
+    "Son yıllarda, kültürel evrim ile ilgili teorilerde, kültürel evrimi kendi başına birleşik bir disiplin olarak görmeye yönelik bir yakınlaşma olmuştur.",
+    "Cultural evolution: how Darwinian theory can explain human culture and synthesize the social sciences.",
+    "University of Chicago Press Evrimsel ekonomide.",
+    "Evolution in Four Dimensions, revised edition: Genetic, Epigenetic, Behavioral, and Symbolic Variation in the History of Life."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/K%C3%BClt%C3%BCrel_evrim?oldid=38704025",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:52:50Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Kültürel evrim](https://tr.wikipedia.org/wiki/K%C3%BClt%C3%BCrel_evrim?oldid=38704025) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Kültürel evrim",
+    "oldid": 38704025,
+    "revision_timestamp": "2026-11-26T00:05:42Z",
+    "permalink": "https://tr.wikipedia.org/wiki/K%C3%BClt%C3%BCrel_evrim?oldid=38704025",
+    "redirected_from": "Kültürel evrim",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Kültürel evrim",
+        "oldid": 38704025,
+        "permalink": "https://tr.wikipedia.org/wiki/K%C3%BClt%C3%BCrel_evrim?oldid=38704025"
+      }
+    ],
+    "record_id": "kulturel-evrim"
+  }
+}

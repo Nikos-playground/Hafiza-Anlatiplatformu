@@ -1,0 +1,47 @@
+{
+  "id": "realizm-edebiyat",
+  "type": "E5_Event",
+  "title": "Realizm (edebiyat)",
+  "time_span": {
+    "begin": "2000",
+    "end": "2000"
+  },
+  "actors": [],
+  "place": "Dünya",
+  "discipline": "edebiyat",
+  "core_sentence": "Nasıl ki romantizm klasisizme bir başkaldırı niteliğinde ise gerçekçilik yani realizm, hem klasisizme hem de romantizme bir başkaldırıdır .",
+  "detail_sentences": [
+    "Nasıl ki romantizm klasisizme bir başkaldırı niteliğinde ise gerçekçilik yani realizm, hem klasisizme hem de romantizme bir başkaldırıdır .",
+    "Realizm felsefesinin altında güçlü bir felsefi belirlenimcilik yatar.",
+    "Amaç, sanatı klasik ve romantik akımların yapaylığından kurtarmak, yenilikçi eserler üretmek ve konularını öncelikle yüksek sınıflar ve temalarla ilgili değil, toplumsal sınıflar ve temalar arasından seçmekti.",
+    "Realizmin amacı, günlük yaşamın önyargısız, bilimsel bir tutumla incelenmesi ve edebi eserlerin bir bilim insanının klinik bulgularına benzer nesnel bir bakış açısıyla ortaya konmasıdır.",
+    "Örneğin, realizmin iki güçlü temsilcisi Gustave Flaubert'in Madame Bovary adlı romanı ile Emile Zola'nın Nana adlı romanında cinsellik ve şiddet edebi bir mikroskop altında incelenecek olursa çıplaklığıyla ortaya konulmuştur.",
+    "Fransız edebiyatında Flaubert ile Zola'nın yanı sıra Honore de Balzac, Stendhal, Rusya'da Lev Tolstoy, İvan Sergeyeviç Turgenyev, Dostoyevski, İngiltere'de Charles Dickens ve Anthony Trollope, Amerika'da Theodore Dreiser, Ernest Hemingway, John Steinbeck İrlanda'da James Joyce realizmin önemli temsilcileridir.",
+    "Ancak birçok sanat kuramcısı ve sanat eleştirmeni açısından Gustave Flaubert ve Emile Zola realist (gerçekçi) olmaktan çok natüralist (doğalcı) olarak tanımlanmaktadır. Türk edebiyatındaki temsilcileri ise Recaizade Mahmut Ekrem, Samipaşazade Sezai, Halit Ziya Uşaklıgil, Mehmet Rauf,Ömer Seyfettin, Yakup Kadri Karaosmanoğlu, Refik Halit Karay, Reşat Nuri Güntekin, Halide Edip Adıvar, Memduh Şevket Esendal...",
+    "yüzyıl romanının gelişimini de önemli ölçüde etkilemiştir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Realizm_(edebiyat)?oldid=38217805",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Realizm (edebiyat)](https://tr.wikipedia.org/wiki/Realizm_(edebiyat)?oldid=38217805) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Realizm (edebiyat)",
+    "oldid": 38217805,
+    "revision_timestamp": "2026-10-10T08:02:44Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Realizm_(edebiyat)?oldid=38217805",
+    "redirected_from": "Realizm (edebiyat)",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Realizm (edebiyat)",
+        "oldid": 38217805,
+        "permalink": "https://tr.wikipedia.org/wiki/Realizm_(edebiyat)?oldid=38217805"
+      }
+    ]
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "id": "dalma-tepe",
+  "type": "E5_Event",
+  "title": "Dalma Tepe",
+  "time_span": {
+    "begin": "1958",
+    "end": "2021"
+  },
+  "actors": [],
+  "place": "İran",
+  "discipline": "antropoloji",
+  "core_sentence": "Dalma Tepe (), İran'ın Batı Azerbaycan eyaletinde, Nekede (eski adıyla Solduz) şehrinin yaklaşık 2 km kuzeydoğusunda yer alan bir arkeolojik alandır.",
+  "detail_sentences": [
+    "Dalma Tepe (), İran'ın Batı Azerbaycan eyaletinde, Nekede (eski adıyla Solduz) şehrinin yaklaşık 2 km kuzeydoğusunda yer alan bir arkeolojik alandır.",
+    "MÖ 5. binyıldan kalma Dalma Tepe, kuzeybatı İran'ın tarih öncesi bir kültürü olan Dalma kültürünün tipik yerleşim yeridir.",
+    "Dalma Tepe, Urmiye Gölü'nün güneybatı ucunda, modern Dalma köyünün kuzeyinde yer almaktadır.",
+    "Yakınlarında, Agrab Tepe de dahil olmak üzere iki küçük höyük daha bulunmaktadır.",
+    "Hasanlı Tepe ören yeri ise Dalma'nın yaklaşık 5 km güneybatısında yer almaktadır.",
+    "Dalma Tepe, 2006 yılında İran'ın ulusal miras listesine dahil edildi.",
+    "2021 yılında, altmış yıllık bir aradan sonra Dalma Tepe'de arkeolojik araştırmalar yeniden başladı.",
+    "Tepe, çevredeki düzlükten yaklaşık 4 metre yüksekte yer almaktadır.",
+    "Alan, 1958 yılında Charles Burney tarafından ve ayrıca 1961 yılında Pennsylvania Üniversitesi Arkeoloji ve Antropoloji Müzesi'nin Hasanlı Projesi kapsamında T.",
+    "Höyükte el yapımı, saman katkılı büyük miktarda çömlek bulundu.",
+    "Bunlar arasında 'Dalma düz çömleği', 'Dalma baskılı çömleği' ve 'Dalma kırmızı sırlı çömleği' gibi buluntular da vardı ve bunlar tek tip koyu kırmızı boya tabakasıyla kaplanmıştı. 'Dalma boyalı seramikleri', kırmızı zemin üzerine koyu tonlarda büyük üçgen desenleriyle süslenmiştir.",
+    "Konik kil iplik eğirme aletleri de bulundu.",
+    "Dalma çömlekleri, Hasanlı Tepe'deki IX.",
+    "Dönemi temsil etmektedir ve yaklaşık MÖ 5000-4500 yıllarına tarihlenmektedir.",
+    "Kuzey Irak'ta Ubeyd III dönemini temsil eden Gavra Tepe'deki XVI.",
+    "Seh Gābī ve Godin Tepe'de de benzer çömlekler bulunmuş ve bunlar X.",
+    "Culfa Kultepe, aynı döneme ait bir diğer ilgili yerleşim yeridir.",
+    "Urmiye Gölü'nün kuzeyinde yer almaktadır.",
+    "2013 yılında, Orta Zağros'taki Songhor ve Koliyaei Ovaları'nda Dalma çömlek parçaları içeren dokuz antik yerleşim yeri tespit edildi.",
+    "Hasanlı IX tabakasına karşılık gelen Dalma çömlekleri, Urmiye Gölü çevresindeki çeşitli yerlerde bulunmuştur.",
+    "Margavar Vadisi'ndeki Tepe Seavan'da (Sīāvān) çok benzer çağdaş seramikler bulunmuştur.",
+    "Godin Tepe ve yakınındaki Şeh Gabi'de de benzer seramikler bulunmuştur.",
+    "Karbon 14 tarihleme yöntemin ve diğer karşılaştırmalar kullanılarak yapılan araştırmalar sonucunda, bölgenin kökeni MÖ 5. binyıl civarına tarihlendirilebilir.",
+    "Dalma Tepe'de ayrıca Tepe Gawra'dakine (kuzey Irak) benzer seramik eşyalar da bulunmuştur.",
+    "Bahranipoor'a (2021) göre, bu geleneğin dört coğrafi alt bölgesi bulunmaktadır: \"..."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Dalma_Tepe?oldid=36788841",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:23:56Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Dalma Tepe](https://tr.wikipedia.org/wiki/Dalma_Tepe?oldid=36788841) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Dalma Tepe",
+    "oldid": 36788841,
+    "revision_timestamp": "2026-02-10T15:05:53Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Dalma_Tepe?oldid=36788841",
+    "redirected_from": "Dalma Tepe",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Dalma Tepe",
+        "oldid": 36788841,
+        "permalink": "https://tr.wikipedia.org/wiki/Dalma_Tepe?oldid=36788841"
+      }
+    ],
+    "record_id": "dalma-tepe"
+  }
+}

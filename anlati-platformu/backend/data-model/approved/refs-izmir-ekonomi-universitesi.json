@@ -1,0 +1,50 @@
+{
+  "record_id": "izmir-ekonomi-universitesi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "tobb-ekonomi-ve-teknoloji-universitesi",
+      "title": "TOBB Ekonomi ve Teknoloji Üniversitesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: avrupa"
+    },
+    {
+      "id": "istanbul-saglik-ve-teknoloji-universitesi",
+      "title": "İstanbul Sağlık ve Teknoloji Üniversitesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: bulunan"
+    },
+    {
+      "id": "viyana-ekonomi-universitesi",
+      "title": "Viyana Ekonomi Üniversitesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: avrupa"
+    },
+    {
+      "id": "tarih-vakfi",
+      "title": "Tarih Vakfı",
+      "score": 0.99,
+      "reason": "Ortak kavram: tarih"
+    },
+    {
+      "id": "yesil-ekonomi",
+      "title": "Yeşil ekonomi",
+      "score": 0.99,
+      "reason": "Ortak kavram: uluslararası"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "almanya-turkiye-iliskileri",
+      "title": "Almanya-Türkiye ilişkileri",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "turk-tarih-kurumu",
+      "title": "Türk Tarih Kurumu",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

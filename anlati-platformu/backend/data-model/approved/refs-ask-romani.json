@@ -1,0 +1,37 @@
+{
+  "record_id": "ask-romani",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "bibliyofili-kitapsever",
+      "title": "Bibliyofili (kitapsever)",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "dunya-kitap-gunu",
+      "title": "Dünya Kitap Günü",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "gargantua-ile-pantagruel",
+      "title": "Gargantua ile Pantagruel",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "homunculus",
+      "title": "Homunculus",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "hypnerotomachia-poliphili",
+      "title": "Hypnerotomachia Poliphili",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

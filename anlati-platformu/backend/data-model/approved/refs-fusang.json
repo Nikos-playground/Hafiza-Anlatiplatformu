@@ -1,0 +1,25 @@
+{
+  "record_id": "fusang",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "alexander-fleming",
+      "title": "Alexander Fleming",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "katharine-elizabeth-dopp",
+      "title": "Katharine Elizabeth Dopp",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "muzaffer-senyurek",
+      "title": "Muzaffer Şenyürek",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

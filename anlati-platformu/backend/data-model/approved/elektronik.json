@@ -1,0 +1,68 @@
+{
+  "id": "elektronik",
+  "type": "E5_Event",
+  "title": "Elektronik",
+  "time_span": {
+    "begin": "1906",
+    "end": "1950"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "mantik",
+  "core_sentence": "Elektronik, elektronları ve diğer elektrik yüklü parçacıkları yönlendiren cihazları tasarlamak, oluşturmak ve çalıştırmak için fizik prensiplerini inceleyen ve uygulayan bir bilim ve mühendislik disiplinidir.",
+  "detail_sentences": [
+    "Elektronik, elektronları ve diğer elektrik yüklü parçacıkları yönlendiren cihazları tasarlamak, oluşturmak ve çalıştırmak için fizik prensiplerini inceleyen ve uygulayan bir bilim ve mühendislik disiplinidir.",
+    "Elektronik, transistörler, diyotlar ve entegre devreler gibi aktif cihazları kullanarak elektrik akımının akışını kontrol etmek ve yükseltmek ve onu bir formdan diğerine, örneğin alternatif akımdan (AC) doğru akıma (DC) veya analog sinyallerden dijital sinyallere dönüştürmek için kullanan fizik ve elektrik mühendisliğinin bir alt alanıdır.",
+    "Elektronik sözcüğü Türkçeye Fransızcadan geçmiştir, Elektronik sözcüğünün eş anlamlısı çıncalık sözcüğüdür.",
+    "Elektronik, özellikle serbest elektronların (valans elektron) denetimini konu alır.",
+    "Atom çekirdeğinin en dış yörüngesindeki elektronun atom çekirdeğine daha zayıf bir kuvvetle bağlı olmasından dolayı valans elektronun enerji seviyesinin arttırılması sonucu atom çekirdeğinden koparılması prensibidir.",
+    "Elektronik cihazların temel yapı taşlarında silisyum, germanyum ve galyum gibi yarıiletken malzemeler kullanılır.",
+    "Bilgisayarın ve elektronik cihazların temel çalışma prensibi bu ilkeye dayanır.",
+    "Elektronik devre elemanları bir hastanenin ameliyathanesinden bin kat daha temiz ortamlarda imal edilir.",
+    "Bunun nedeni gözle görünmeyen bir toz zerreciğinin bile mikroçip içindeki elektron etkileşimine olumsuz etkisidir.",
+    "Elektronik, kablo, motor, jeneratör, batarya, anahtar, röle, transformatör, direnç ve pasif elemanlar kullanarak enerji üretimi, dağıtımı, anahtarlaması, saklaması ve dönüşümü ile uğraşan elektrik ve elektromekanik bilim ve teknolojilerinden farklıdır.",
+    "Bu farklılık 1906 yılı civarında Lee De Forest'in zayıf radyo ve ses sinyallerinin kuvvetlendirilmesine yarayan ve mekanik bileşeni olmayan triyod'u bulması ile başlamıştır.",
+    "1950 yılına kadar bu alan radyo teknolojisi olarak anılmıştır.",
+    "Çünkü temel uygulaması radyo iletimi, alımı ve vakum tüplerinin tasarımı ve teorisiydi.",
+    "Günümüzde birçok elektronik alet elektron kontrolü için yarı iletken elemanlar kullanmaktadır.",
+    "Yarı iletken konusu katı hal fiziğinin bir dalıdır.",
+    "Bu başlık elektronik devre tasarımındaki pratik problemlerin çözümü ile ilgilenen elektronik mühendisliğine odaklanmaktadır.",
+    "Elektronik devre ve elemanları analog ve sayısal olarak 2 gruba ayrılabilir.",
+    "Bazı aletler her iki gruba da dahil olabilir.",
+    "Analog devreler sürekli sinyal kullanan devrelerdir.",
+    "Sayısal veya dijital devreler, birçok ayrı gerilim seviyesine dayanan elektrik devreleridir.",
+    "Dijital devreler, Boole cebirinin en yaygın fiziksel gösterimidir ve tüm dijital bilgisayarların temelini oluşturur.",
+    "Çoğu mühendis için, \"dijital devre\", \"dijital sistem\" ve \"mantık\" terimleri dijital devreler bağlamında birbirinin yerine kullanılabilir.",
+    "Çoğu dijital devre, \"0\" ve \"1\" olarak etiketlenen iki voltaj seviyesine sahip ikili sistem kullanır.",
+    "Genellikle mantık \"0\" daha düşük bir voltaj olacak ve \"Düşük\" olarak anılacakken mantık \"1\" \"Yüksek\" olarak anılacaktır.",
+    "Ancak, bazı sistemler ters tanımı kullanır (\"0\" \"Yüksek\"tir) veya akım tabanlıdır.",
+    "Mantık tasarımcısı, tasarımlarını kolaylaştırmak için uygun gördüklerinde bu tanımları bir devreden diğerine tersine çevirebilir.",
+    "Seviyelerin \"0\" veya \"1\" olarak tanımlanması keyfidir.",
+    "Günümüzde elektronik aletler birçok alanda kullanılmaktadır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Elektronik?oldid=37704760",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:15:30Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Elektronik](https://tr.wikipedia.org/wiki/Elektronik?oldid=37704760) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Elektronik",
+    "oldid": 37704760,
+    "revision_timestamp": "2026-08-07T14:00:06Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Elektronik?oldid=37704760",
+    "redirected_from": "Elektronik",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Elektronik",
+        "oldid": 37704760,
+        "permalink": "https://tr.wikipedia.org/wiki/Elektronik?oldid=37704760"
+      }
+    ],
+    "record_id": "elektronik"
+  }
+}

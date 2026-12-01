@@ -1,0 +1,53 @@
+{
+  "id": "ortakoy-camii-silivri",
+  "type": "E5_Event",
+  "title": "Ortaköy Camii (Silivri)",
+  "time_span": {
+    "begin": "1796",
+    "end": "2012"
+  },
+  "actors": [],
+  "place": "İstanbul",
+  "discipline": "tarih",
+  "core_sentence": "Ortaköy Tarihi Camii, eskiden Aziz Dimitri Kilisesi, İstanbul ili Silivri ilçesi Ortaköy Merkez Mahallesinde bulunmaktadır.",
+  "detail_sentences": [
+    "Ortaköy Tarihi Camii, eskiden Aziz Dimitri Kilisesi, İstanbul ili Silivri ilçesi Ortaköy Merkez Mahallesinde bulunmaktadır.",
+    "Ne zaman inşa edildiği net olarak bilinmemekle birlikte camide bulunan kitabelerden 1796-1831 yılları aralığında bölgede yaşayan Rumlar tarafından Aziz Dimitrios Kilisesi olarak inşa edildiği anlaşılmaktadır.",
+    "Yaklaşık 90 yıl kilise olarak faaliyet gösteren yapı, 1924 yılındaki mübadele ile Rumeliden gelen Türklerin Ortaköy'e yerleşmesiyle ortaya çıkan cami ihtiyacı nedeniyle camiye çevrilmiştir.",
+    "Üzerine eklenen ahşap bir minare ile yeni cami yapılıncaya kadar yaklaşık 40 küsur yıl cami olarak kullanılan yapı, daha sonra karakol ve okul gibi çeşitli amaçlarla kullanılmıştır.",
+    "Sonraları kendi kaderine bırakılan cami, bakımsızlıktan kısmen yıkılmıştır.",
+    "2008 yılında Kültür Varlıklarını Koruma Kurulu kararıyla caminin restore edilerek tekrar faaliyete geçirilmesine karar verilmiştir.",
+    "İstanbul Büyükşehir Belediyesi tarafından başlatılan restorasyon çalışmaları 2012 yılında tamamlanmış ve cami Ramazan ayında yeniden ibadete açılmıştır.",
+    "Taş kullanılarak inşa edilen cami dikdörtgen bir plana sahiptir.",
+    "Ana giriş kapısı da dâhil olmak üzere dört kapısı bulunmaktadır.",
+    "Günümüzde sadece son cemaat yerine açılan ana kapı aktif olarak kullanılmaktadır.",
+    "Çatı kısmı ve üst mahfel ise ahşaptandır.",
+    "Dışarıdan kurşunla kaplanmış olan çatı içerideki on sütunla taşınmaktadır.",
+    "Restorasyonla birlikte camiye taştan bir minare de eklenmiştir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Ortak%C3%B6y_Camii_%28Silivri%29?oldid=36772692",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:44:21Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Ortaköy Camii (Silivri)](https://tr.wikipedia.org/wiki/Ortak%C3%B6y_Camii_%28Silivri%29?oldid=36772692) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Ortaköy Camii (Silivri)",
+    "oldid": 36772692,
+    "revision_timestamp": "2026-02-06T19:53:03Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Ortak%C3%B6y_Camii_%28Silivri%29?oldid=36772692",
+    "redirected_from": "Ortaköy Camii (Silivri)",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Ortaköy Camii (Silivri)",
+        "oldid": 36772692,
+        "permalink": "https://tr.wikipedia.org/wiki/Ortak%C3%B6y_Camii_%28Silivri%29?oldid=36772692"
+      }
+    ],
+    "record_id": "ortakoy-camii-silivri"
+  }
+}

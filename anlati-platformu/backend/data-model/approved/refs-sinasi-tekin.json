@@ -1,0 +1,49 @@
+{
+  "record_id": "sinasi-tekin",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "ahmet-cemal",
+      "title": "Ahmet Cemal",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ali-asker-barut",
+      "title": "Ali Asker Barut",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "asim-bezirci",
+      "title": "Asım Bezirci",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "attila-ilhan",
+      "title": "Attilâ İlhan",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ayse-sevim",
+      "title": "Ayşe Sevim",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "aysel-gurel",
+      "title": "Aysel Gürel",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "cem-kucuk",
+      "title": "Cem Küçük",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

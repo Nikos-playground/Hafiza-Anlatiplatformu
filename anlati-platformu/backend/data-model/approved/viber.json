@@ -1,0 +1,53 @@
+{
+  "id": "viber",
+  "type": "E5_Event",
+  "title": "Viber",
+  "time_span": {
+    "begin": "2010",
+    "end": "2013"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "sosyoloji",
+  "core_sentence": "Viber, çoklu platform desteği sunan ve internet üzerinden anlık mesajlaşma ve sesli görüşme imkânı sunan bir iletişim aracıdır.",
+  "detail_sentences": [
+    "Viber, çoklu platform desteği sunan ve internet üzerinden anlık mesajlaşma ve sesli görüşme imkânı sunan bir iletişim aracıdır.",
+    "Metin mesajının yanı sıra kullanıcıların birbirlerine medya ve sesli mesaj göndermesine de imkân verir.",
+    "Program mobilde Android, iOS, BlackBerry, Windows Phone, Symbian ve Bada'yı; masaüstünde Windows, Mac OS X ve Linux'u desteklemektedir.",
+    "Viber kullanıcıların herhangi bir hesap açmasını gerektirmez, sadece telefon numarasını kullanarak kullanıcıyı sisteme kaydeder.",
+    "Viber'ı yükledikten sonra telefon rehberinizde kayıtlı olup Viber kullanan tüm kullanıcılarla iletişim kurmaya başlayabilirsiniz.",
+    "Viber'a ilk giriş yaptığınızda, telefon rehberine numaranızı kaydetmiş olup Viber kullanan tüm kullanıcılara otomatik olarak bir mesaj gönderilerek Viber'a katıldığınız bildirilmektedir.",
+    "Viber, Mayıs 2013 itibarıyla 200 milyondan fazla kullanıcıya sahiptir.",
+    "Viber ilk olarak 2 Aralık 2010 tarihinde Skype'a rakip olarak, bir iPhone uygulaması olarak piyasaya sürüldü.",
+    "Uygulamanın sınırlaması olmayan Android sürümü ise 19 Temmuz 2012 tarihinde piyasaya sürüldü.",
+    "BlackBerry ve Windows Phone cihazlar için Viber ise 8 Mayıs 2012 tarihinde piyasaya çıktı.",
+    "Uygulamanın mevcut işlevselliği farklı işletim sistemlerine göre değişiklik göstermektedir.",
+    "Viber tüm işletim sistemleri için metin, resim ve video mesajı gönderme özelliğine sahip olmakla birlikte, sesli arama özelliği sadece iPhone, Android ve Nokia Windows Phone cihazlarında bulunmaktadır.",
+    "Viber resmi sitesi Google Play'de Viber sayfası"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Viber?oldid=38351301",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:59:10Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Viber](https://tr.wikipedia.org/wiki/Viber?oldid=38351301) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Viber",
+    "oldid": 38351301,
+    "revision_timestamp": "2026-10-29T11:14:25Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Viber?oldid=38351301",
+    "redirected_from": "Viber",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Viber",
+        "oldid": 38351301,
+        "permalink": "https://tr.wikipedia.org/wiki/Viber?oldid=38351301"
+      }
+    ],
+    "record_id": "viber"
+  }
+}

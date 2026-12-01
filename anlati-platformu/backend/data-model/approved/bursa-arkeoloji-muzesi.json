@@ -1,0 +1,50 @@
+{
+  "id": "bursa-arkeoloji-muzesi",
+  "type": "E5_Event",
+  "title": "Bursa Arkeoloji Müzesi",
+  "time_span": {
+    "begin": "1899",
+    "end": "1904"
+  },
+  "actors": [],
+  "place": "Türkiye",
+  "discipline": "antropoloji",
+  "core_sentence": "Bursa Arkeoloji Müzesi, Bitinya ve Misya bölgelerinde bulunmuş MÖ 3000'den Bizans devri sonlarına kadar olan devirlere ait eserlerin sergilendiği arkeoloji müzesidir.",
+  "detail_sentences": [
+    "Bursa Arkeoloji Müzesi, Bitinya ve Misya bölgelerinde bulunmuş MÖ 3000'den Bizans devri sonlarına kadar olan devirlere ait eserlerin sergilendiği arkeoloji müzesidir.",
+    "1904 yılında İstanbul Arkeoloji Müzesi'nin bir şubesi olarak kurulan müze, İstanbul Arkeoloji Müzesi (1899) ve Konya Arkeoloji Müzesi'nden (1902) sonra Türkiye'nin en eski üçüncü müzesidir.",
+    "Müze, 1972 yılında mimar Ertem Yücel'in projesi uyarınca Bursa Kültürpark içinde inşa edilen yeni binaya taşındı 15 Temmuz 1972'de ziyarete açıldı.",
+    "Günümüzde Bursa Kültürparkı içinde yer alır. Kültür ve Turizm Bakanlığı'na bağlı müzede 25 bin eser bulunur, 2 bin kadarı sergilenmektedir.",
+    "1929'da lisedeki yapıtlar Yeşil Medrese'ye taşındı ve 8 Nisan 1930'dan itibaren bu yeni yerinde sergilenmeye başladı.",
+    "Müzenin MÖ 650 yılından MS 1453'e kadar ikibin yılık döneme ait sikkelerden oluşan “sikke teşhir kataloğu” 2007 yılında, Türkçe- İngilizce olarak arkeolog Recep Okçu tarafından hazırlandı.",
+    "2010-2013 arasında restorasyon nedeniyle kapalı bulunan müze, Mayıs 2013'te yeniden ziyarete açılmıştır.",
+    "1908 yılında basılan bu Fransızca katalog, 189 sayfadan oluşmaktaydı.",
+    "Müzeyi 1929'a değin içinde bulunduğu lisenin ilgilileri tarafından yönetildi.",
+    "Müzenin ilk kataloğu Fransız arkeolog Gustav Mandel tarafından hazırlandı.",
+    "Müze bahçesinde ise zengin bir stel koleksiyonu sergilenmektedir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Bursa_Arkeoloji_M%C3%BCzesi?oldid=38601721",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Bursa Arkeoloji Müzesi](https://tr.wikipedia.org/wiki/Bursa_Arkeoloji_M%C3%BCzesi?oldid=38601721) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Bursa Arkeoloji Müzesi",
+    "oldid": 38601721,
+    "revision_timestamp": "2026-11-15T02:56:28Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Bursa_Arkeoloji_M%C3%BCzesi?oldid=38601721",
+    "redirected_from": "Bursa Arkeoloji Müzesi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Bursa Arkeoloji Müzesi",
+        "oldid": 38601721,
+        "permalink": "https://tr.wikipedia.org/wiki/Bursa_Arkeoloji_M%C3%BCzesi?oldid=38601721"
+      }
+    ]
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "pedagoji",
+  "type": "E5_Event",
+  "title": "Pedagoji",
+  "time_span": {
+    "begin": "2005",
+    "end": "2005"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "bilim",
+  "core_sentence": "Pedagoji veya çocuk bilimi, çocuklarda davranış bozuklukları ve kökenini araştıran bilim dalıdır.",
+  "detail_sentences": [
+    "Pedagoji veya çocuk bilimi, çocuklarda davranış bozuklukları ve kökenini araştıran bilim dalıdır.",
+    "Bununla birlikte modern pedagoji, yalnızca davranış sorunlarını değil, genel anlamda öğrenme süreçlerini, öğretim yöntemlerini ve çocuk eğitiminin teorik temellerini kapsayan geniş bir disiplindir.",
+    "Kelimenin aslı, Yunanca παιδαγωγέω \"Paidagogeo\"'dur. (Paid=çocuk, ago=bilim).",
+    "Buna göre yalın anlamı ile pedagoji; çocuk bilimi demektir.",
+    "Anaokulu, okul, üniversite, eğitim merkezi, eğitim kurumu ve diğer kurumlarda yapılmakdadır.",
+    "Pedagojinin ilgi sahası, yenidoğan ile yetişkin arasındaki çocuktur.",
+    "Pedagoji bilimi Batı ülkelerinde uzun yıllar psikoloji bilimi altında devam etmiş, 19. yüzyıl sonlarında ayrı bir alan haline gelmiştir.",
+    "Pedagoji bilimi kendi altında farklı alanlara ayrılmaktadır, bunlardan bazıları; Eğitim pedagojisi = Eğitimde doğru stratejilerin uygulanması ile ilgilenir. (Pek çok ülkede pedagojinin ana branşıdır.) Okul pedagojisi - okullarda yapılan pedagoji.",
+    "Spor pedagojisi - spor eğitim'leri ile ilgili bir pedagoji altdalıdır.",
+    "Dil pedagojisi - dil öğretimi teorileri ve teknikleri ile ilgili disiplindir.",
+    "Orthopedagoji = Problemli çocuklar ve onların davranışları ile ilgilenir.",
+    "Transkültürelpedagoji = Kültürel etkenlerin çocuk davranışları üzerinde yansımaları ile ilgilenir.",
+    "Antropedagoji = (Güneş -2005) Pedagojik açıdan dikkate değer, tarihteki örnek şahsiyetlerin durumlarını inceler ve günümüz ile karşılaştırmalı veri alışverişi yapar.",
+    "Yaratıcı pedagoji, yaratıcı öğretimin bilimi.",
+    "Dijital pedagoji, öğretme ve öğrenmede çağdaş dijital teknolojilerin incelenmesi ve kullanılması.",
+    "Feminist pedagoji, feminist teoriye dayanan pedagojik bir çerçeve.",
+    "Geragoji - yaşlılar için pedagoji türü.",
+    "Andragoji - yetişkin eğitiminde kullanılan yöntem Psikopedagoji, iki ana çalışma dalının, pedagoji ve psikolojinin birleşimi.",
+    "Bunun yanı sıra pedagoji, medya pedagojisi, engelli çocuklar pedagojisi gibi alt başlıklara da ayırılmaktadır.",
+    "Pedagogların hizmet sahaları genelde şu başlıklar altında toparlanabilir, Eğitim Okullarda eğitim süreçlerini çocukların maksimum öğrenmesine göre programlamak Eğitim sürecinde yapılan yanlışlıkları gidermek Öğretmenlik, eğitmenlik ve rehberlik hizmetleri Okul başarısızlığı ve uyumsuzluğu olan çocuklara yardımcı olmak Okullarda disiplin kurulu danışmanlığı Öğrenme ve dikkat eksikliği Aktif öğrenme ve pasif öğrenme programları."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Pedagoji?oldid=38300753",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:18:00Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Pedagoji](https://tr.wikipedia.org/wiki/Pedagoji?oldid=38300753) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Pedagoji",
+    "oldid": 38300753,
+    "revision_timestamp": "2026-10-20T01:10:29Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Pedagoji?oldid=38300753",
+    "redirected_from": "Pedagoji",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Pedagoji",
+        "oldid": 38300753,
+        "permalink": "https://tr.wikipedia.org/wiki/Pedagoji?oldid=38300753"
+      }
+    ],
+    "record_id": "pedagoji"
+  }
+}

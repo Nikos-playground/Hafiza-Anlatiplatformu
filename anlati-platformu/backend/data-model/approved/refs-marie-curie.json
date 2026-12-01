@@ -1,0 +1,50 @@
+{
+  "record_id": "marie-curie",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "henri-becquerel",
+      "title": "Henri Becquerel",
+      "score": 0.99,
+      "reason": "Ortak kavram: ardından"
+    },
+    {
+      "id": "jennifer-doudna",
+      "title": "Jennifer Doudna",
+      "score": 0.99,
+      "reason": "Ortak kavram: üniversitesi"
+    },
+    {
+      "id": "emmanuelle-charpentier",
+      "title": "Emmanuelle Charpentier",
+      "score": 0.99,
+      "reason": "Ortak kavram: üniversitesi"
+    },
+    {
+      "id": "egitim-kultur-spor-bilim-ve-teknoloji-bakanligi",
+      "title": "Eğitim, Kültür, Spor, Bilim ve Teknoloji Bakanlığı",
+      "score": 0.99,
+      "reason": "Ortak kavram: uluslararası"
+    },
+    {
+      "id": "sovyetler-birligi-nde-edebiyat",
+      "title": "Sovyetler Birliği'nde edebiyat",
+      "score": 0.99,
+      "reason": "Ortak kavram: alanında"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "birlesmis-milletler-anit-mezarligi",
+      "title": "Birleşmiş Milletler Anıt Mezarlığı",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "svante-p-bo",
+      "title": "Svante Pääbo",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

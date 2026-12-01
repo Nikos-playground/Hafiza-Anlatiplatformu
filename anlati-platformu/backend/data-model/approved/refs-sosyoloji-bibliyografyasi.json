@@ -1,0 +1,50 @@
+{
+  "record_id": "sosyoloji-bibliyografyasi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "londra-ekonomi-okulu",
+      "title": "Londra Ekonomi Okulu",
+      "score": 0.99,
+      "reason": "Ortak kavram: tarihi"
+    },
+    {
+      "id": "sosyoloji-sosyolojisi",
+      "title": "Sosyoloji sosyolojisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: tarihi"
+    },
+    {
+      "id": "sapma-sosyoloji",
+      "title": "Sapma (sosyoloji)",
+      "score": 0.98,
+      "reason": "Ortak kavram: sosyal"
+    },
+    {
+      "id": "sosyoloji",
+      "title": "Sosyoloji",
+      "score": 0.98,
+      "reason": "Ortak kavram: sosyal"
+    },
+    {
+      "id": "sosyolojinin-onculeri",
+      "title": "Sosyolojinin öncüleri",
+      "score": 0.98,
+      "reason": "Ortak kavram: onun"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "matematik-konularinin-listesi",
+      "title": "Matematik konularının listesi",
+      "score": 0.94,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "fyodor-dostoyevski-bibliyografyasi",
+      "title": "Fyodor Dostoyevski bibliyografyası",
+      "score": 0.82,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

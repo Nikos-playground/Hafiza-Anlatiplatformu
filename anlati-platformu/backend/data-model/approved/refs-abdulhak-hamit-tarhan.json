@@ -1,0 +1,37 @@
+{
+  "record_id": "abdulhak-hamit-tarhan",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "celal-sahir-erozan",
+      "title": "Celâl Sahir Erozan",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ismail-hikmet-ertaylan",
+      "title": "İsmail Hikmet Ertaylan",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "mimesis-bati-edebiyatinda-gercekligin-tasviri",
+      "title": "Mimesis: Batı Edebiyatında Gerçekliğin Tasviri",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "turk-edebiyatinda-siir",
+      "title": "Türk edebiyatında şiir",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "yusuf-ziya-ortac",
+      "title": "Yusuf Ziya Ortaç",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

@@ -1,0 +1,59 @@
+{
+  "id": "werner-heisenberg",
+  "type": "E5_Event",
+  "title": "Werner Heisenberg",
+  "time_span": {
+    "begin": "1901",
+    "end": "1976"
+  },
+  "actors": [],
+  "place": "Çin",
+  "discipline": "bilim",
+  "core_sentence": "Karl Werner Heisenberg (5 Aralık 1901, Würzburg - 1 Şubat 1976, Münih), Alman teorik fizikçi dir.",
+  "detail_sentences": [
+    "Karl Werner Heisenberg (5 Aralık 1901, Würzburg - 1 Şubat 1976, Münih), Alman teorik fizikçi dir.",
+    "Ocak 1937'de Heisenberg, Elisabeth Schumacher ile özel bir müzik resitalinde tanıştı.",
+    "Kendi ismiyle anılan belirsizlik ilkesi'ni buldu. Atom yapısı bilgisine katkılarından dolayı 1932 yılında Nobel Fizik Ödülü'ne layık görüldü.",
+    "Bu teoriler 1928 senesinde İngiliz teori fizikçisi Paul Dirac tarafından genişletilip geliştirildi.",
+    "1961'e kadar Bilimsel Politika Komitesi üyesi ve 1963'e kadar konsey üyesi olarak CERN'e katkı vermeye devam etti.",
+    "Heisenberg klasik müziği seviyordu ve başarılı bir piyanistti.",
+    "Amerika'da AMC tarafından yayınlanan Breaking Bad dizisinin başrol karakteri Walter White, illegal uyuşturucu ticareti yaparken Heisenberg takma adını kullanmaya başlar.",
+    "Daha sonra Max Born, David Hilbert ve Niels Bohr gibi meşhur fizikçilerle çalıştı.",
+    "Bir elektronun yerini tespit edebilmek için dalga boyu kısa olan ışınlara ihtiyaç vardır.",
+    "Bu ışınlar da enerji paketlerinden (fotonlardan) ibaret olduğundan, elektrona çarparak onun yerini değiştirirler (Compton olayı).",
+    "Elektrona çarparak onu etkilememesi için fotonları çok küçük ve dalga boyu uzun olan ışınların kullanılması gerekir.",
+    "Fakat uzun dalgalı ışınlar kuvvetli bir görüntü sağlamadığından, ancak çok belirsiz bir görüntü elde edilir.",
+    "Genel ifadeyle; birbirine bağlı iki büyüklük aynı anda, yüksek duyarlılıkla ölçülemez (birinin ölçülmesindeki duyarlılık arttıkça diğerinin ölçülmesindeki duyarlılık azalır).",
+    "Enerji-zaman, açısal konum-açısal momentum, konum- momentum bu fiziksel büyüklükler olup, bu iki büyüklüğün ölçüm hatalarının çarpımı Planck sabitine büyükeşittir.",
+    "1938 yılında çift yumurta ikizleri Maria ve Wolfgang dünyaya geldi.",
+    "Münih Üniversitesi'nde Arnold Sommerfeld ile beraber araştırmalar yaptı.",
+    "Bu suretle elektronun hareketinde önemli bir değişme olmayacaktır.",
+    "Şu halde, bir elemanın yerini tespit etmek mümkün değildir.",
+    "Sonraki 12 yıl içinde Barbara, Christine, Jochen, Martin ve Verena adında beş çocuğu daha oldu.",
+    "Daha sonraları bu isimle yerel uyuşturucu ticaretinde en nüfuzlu kişi olarak tanınır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Werner_Heisenberg?oldid=37734533",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Werner Heisenberg](https://tr.wikipedia.org/wiki/Werner_Heisenberg?oldid=37734533) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Werner Heisenberg",
+    "oldid": 37734533,
+    "revision_timestamp": "2026-08-10T16:56:15Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Werner_Heisenberg?oldid=37734533",
+    "redirected_from": "Werner Heisenberg",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Werner Heisenberg",
+        "oldid": 37734533,
+        "permalink": "https://tr.wikipedia.org/wiki/Werner_Heisenberg?oldid=37734533"
+      }
+    ]
+  }
+}

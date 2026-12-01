@@ -1,0 +1,19 @@
+{
+  "record_id": "nufus-sagligi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "insan-haklari",
+      "title": "İnsan hakları",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "naymanlar",
+      "title": "Naymanlar",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

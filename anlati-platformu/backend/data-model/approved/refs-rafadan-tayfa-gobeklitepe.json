@@ -1,0 +1,50 @@
+{
+  "record_id": "rafadan-tayfa-gobeklitepe",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "ramazan",
+      "title": "Ramazan",
+      "score": 0.92,
+      "reason": "Ortak kavram: isimli"
+    },
+    {
+      "id": "liberya-turkiye-iliskileri",
+      "title": "Liberya-Türkiye ilişkileri",
+      "score": 0.85,
+      "reason": "Ortak kavram: kısa"
+    },
+    {
+      "id": "kriz-2008",
+      "title": "2008 Küresel Finans Krizi",
+      "score": 0.72,
+      "reason": "Ortak kavram: değer"
+    },
+    {
+      "id": "alp-arslan",
+      "title": "Alp Arslan",
+      "score": 0.71,
+      "reason": "Ortak kavram: yayınlanan"
+    },
+    {
+      "id": "selahaddin-eyyubi",
+      "title": "Selahaddin Eyyûbî",
+      "score": 0.68,
+      "reason": "Ortak kavram: isimli"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "bilim-penisilin-1928",
+      "title": "Penisilin: Fleming'in Keşfi",
+      "score": 0.67,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "marx-in-yabancilasma-teorisi",
+      "title": "Marx'ın yabancılaşma teorisi",
+      "score": 0.67,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": "ekonomi-tarihi",
+  "type": "E5_Event",
+  "title": "Ekonomi tarihi",
+  "time_span": {
+    "begin": "1867",
+    "end": "2003"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "tarih",
+  "core_sentence": "Ekonomi tarihi veya iktisat tarihi, geçmişte yaşanan ekonomik olguların nasıl geliştiği konusunda çalışan bilim dalı.",
+  "detail_sentences": [
+    "Ekonomi tarihi veya iktisat tarihi, geçmişte yaşanan ekonomik olguların nasıl geliştiği konusunda çalışan bilim dalı.",
+    "Ekonomi tarihinin analizi; tarihsel durumlara ekonomik teorilerin uygulanması, tarihsel yöntemler ve istatistiksel yöntemlerin bir kombinasyonu kullanılarak ele alınır.",
+    "Bu başlık, sosyal tarihin örtüşen bazı alanları (demografik tarih gibi) ve işletme tarihi konularını içerir.",
+    "Ekonomi tarihinin kantitatif incelenmesine, cliometri de denmektedir.",
+    "Ekonomi ve ekonomi tarihi arasındaki ilişki.",
+    "Yale Üniversitesi'nden ekonomist Irving Fisher'ın, ekonomi ve ekonomi tarihi arasındaki ilişki 1933 tarihli \"Debt-Deflation Theory of Great Depressions\" çalışmasında ele alınmış ve bu çalışmasında 1873 yılındaki ekonomik panik ele alınıp deflasyon ve diğer durumların, ekonomik buhranlardan nasıl etkileneceğini çalışmıştır.",
+    "Amerikalı ekonomi tarihçisi Charles P.",
+    "Kindleberger 1990 tarihli Historical Economics: Art or Science?.",
+    "Tarihsel ekonomi yaklaşımlarından biri de cliometri'dir.",
+    "Bu terimin anlamı, ekonomi tarihinin incelenmesinde ekonomik teori ve ekonometri tekniklerinin sistematik kullanımıdır.",
+    "Terim ilk kez 1960'ta Jonathan R.T.",
+    "Hughes ve Stanley Reiter tarafından kullanılmış ve Yunan mitolojisindeki ilham perilerinden biri Clio'dan esinlenilmiştir.",
+    "Cliometristler kendi yaklaşımlarının gereklilik arz ettiğini, çünkü sağlam ekonomi teorilerini formulayonunda tarihsel olayların incelenmesinin hayati olduğunu savunurlar.",
+    "Cliometri, karşıolgusal tarihin (counterfactual history) bir tipidir.",
+    "Nobel Ödülü kazanan ekonomi tarihçileri.",
+    "Milton Friedman, 1976 yılında \"tüketim analizi, para tarihi ve teorisi alanlarındaki başarısı için ve istikrar politikasının karmaşıklığını gösterdiği için\" Nobel Ekonomi Ödülü'ne layık görülmüştür.",
+    "Robert Fogel ve Douglass North 1993 yılındaki Nobel Ödülü'nü \"ekonomik ve kurumsal değişmeleri açıklamak için ekonomik teori ve kantitatif yöntemler uygulayarak ekonomi tarihi konusundaki araştırmaları yeniledikleri için\" kazanmıştır.",
+    "Akademik kariyerine Londra Ekonomi Okulu okulunda ekonomi tarihi konusunda okutmanlık yaparak başlayan Merton Miller, 1990 yılında Harry Markowitz ve William Sharpe ile birlikte Nobel Ödülü kazanmıştır.",
+    "Rondo Cameron and Larry Neal (2003, 4th ed.) A Concise Economic History of the World: From Paleolithic Times to the Present, 480 pp., Oxford.",
+    "Description and Table of Contents, N.F.R.",
+    "Milton Friedman ve Anna Jacobson Schwartz (1963).",
+    "A Monetary History of the United States, 1867-1960.",
+    "Page-searchable links to chapters on 1929-41 and 1948-60 A Monetary History of the United States, 1867-1960.",
+    "Joel Mokyr, ed. (2003), The Oxford Encyclopedia of Economic History.",
+    "Oxford, U.K.: Oxford University Press, 5 vols.",
+    "Economic History Society (UK) , publisher of the Economic History Review Economic History Association (US), publisher of the Journal of Economic History The European Association for Banking and Financial History e.",
+    "V. , publisher of the Financial History Review International Economic History Association (IEHA) Tarihsel istatistikler.",
+    "Maddison (2006), The World Economy, OECD, Paris."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında. Artık cümleler denetimde kaldırıldı.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Ekonomi_tarihi?oldid=38685119",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:12:59Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Ekonomi tarihi](https://tr.wikipedia.org/wiki/Ekonomi_tarihi?oldid=38685119) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Ekonomi tarihi",
+    "oldid": 38685119,
+    "revision_timestamp": "2026-11-24T09:44:22Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Ekonomi_tarihi?oldid=38685119",
+    "redirected_from": "Ekonomi tarihi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Ekonomi tarihi",
+        "oldid": 38685119,
+        "permalink": "https://tr.wikipedia.org/wiki/Ekonomi_tarihi?oldid=38685119"
+      }
+    ],
+    "record_id": "ekonomi-tarihi"
+  }
+}

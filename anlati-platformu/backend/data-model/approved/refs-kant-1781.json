@@ -1,0 +1,21 @@
+{
+  "record_id": "kant-1781",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "descartes-1637",
+      "type": "E5_Event",
+      "title": "Descartes: 'Düşünüyorum, öyleyse varım'",
+      "score": 0.6,
+      "reason": "Modern felsefe"
+    },
+    {
+      "id": "wittgenstein-1921",
+      "type": "E5_Event",
+      "title": "Wittgenstein: Tractatus",
+      "score": 0.6,
+      "reason": "Felsefe"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

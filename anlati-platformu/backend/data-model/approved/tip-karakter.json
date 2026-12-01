@@ -1,0 +1,57 @@
+{
+  "id": "tip-karakter",
+  "type": "E5_Event",
+  "title": "Tip karakter",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "edebiyat",
+  "core_sentence": "Tip, Türk edebiyatında da görülen, günlük yaşantının izlerini taşıyan ve tek bir özellikle (korkak, cimri, kötü ve iyi) karşımıza çıkan tiyatro ve roman kişisidir.",
+  "detail_sentences": [
+    "Tip, Türk edebiyatında da görülen, günlük yaşantının izlerini taşıyan ve tek bir özellikle (korkak, cimri, kötü ve iyi) karşımıza çıkan tiyatro ve roman kişisidir.",
+    "Tip bireysel özellikler taşımaz, bulunduğu toplumun ve dönemin özelliklerini yansıtır.",
+    "Hikâyenin tümünde tek bir özellikle tanınır ve olayın akışına yön verir.",
+    "Tip, modern edebiyatta anlatmaya bağlı metinlerin içinde bulunan tiyatro ve hikâye kişisidir.",
+    "Romanda görülen tipler ile toplumsal tabaka içinde yer etmiş olan gerçek kişiler arasında büyük benzerlikler bulunur ve bundan dolayı eser, okuyucuda gerçeklik duygusu uyandırır.",
+    "Alıcı, metni okuyunca, yazarın, çevresindeki kişileri anlattığını sanır.",
+    "Çünkü öncelikle ve yalnızca cimrilik özelliği ön plandadır ve okuyucuya sadece bu özelliği tanıtılmaktadır.",
+    "Ancak ne zaman onunla ilgili özel bir olgu öğrenirsek karakterleşmeye başlar.",
+    "Tip ve Karakterin Özellikleri ve Farklılıkları.",
+    "Tek bir özellik taşır Bulunduğu toplumun izlerini ve özelliklerini taşırlar Dramatik aksiyona etki eder Dramatik aksiyondan ya da çatışmalardan etkilenmez Değişmez ve gelişemezler, tüm hikâyede aynı görevi üstlenirler Karakter.",
+    "Birçok özelliği ve boyutları vardır Kendine özeldir Dramatik aksiyonun en önemli öğesidir Dramatik aksiyon ve çatışmalardan etkilenir Tip ile karakterin en önemli farkı temsil gücünde görülür; çünkü tip, toplumsal boyutu ile karşımıza çıkar ve ait olduğu sosyal durum, olay veya olgu onun üzerinden işlenir.",
+    "Oysa karakter birey olarak ele alınır; çelişkileri, acıları, mutlulukları, çıkmazları sadece kendisine aittir ve kendisiyle sınırlandırılmıştır.",
+    "Tip benzerlerine başka eserlerde de rastlanabilen karakter ise sadece o esere mahsus olan kişiliktir.",
+    "Tip geneldir, genel özellikler taşır.",
+    "Bütün bu özellikler çok belirginse karakter olur.",
+    "Tip karakter ilk olarak Aristoteles'in öğrencisi Theophrastus'un tarafından tasarlandı.",
+    "Antik Yunan'da tiyatro halk tarafından sevildiği gibi Aristo'nun döneminde büyük gelişmeler gösterdi."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Tip_karakter?oldid=33973880",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:35:31Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Tip karakter](https://tr.wikipedia.org/wiki/Tip_karakter?oldid=33973880) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Tip karakter",
+    "oldid": 33973880,
+    "revision_timestamp": "2024-10-09T03:58:40Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Tip_karakter?oldid=33973880",
+    "redirected_from": "Tip karakter",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Tip karakter",
+        "oldid": 33973880,
+        "permalink": "https://tr.wikipedia.org/wiki/Tip_karakter?oldid=33973880"
+      }
+    ],
+    "record_id": "tip-karakter"
+  }
+}

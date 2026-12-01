@@ -1,0 +1,59 @@
+{
+  "id": "thomas-wolsey",
+  "type": "E5_Event",
+  "title": "Thomas Wolsey",
+  "time_span": {
+    "begin": "1473",
+    "end": "1530"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "din",
+  "core_sentence": "Thomas Wolsey (Mart 1473 – 29 Kasım 1530; bazen Woolsey şeklinde yazılır.) Bir İngiliz Politik figür ve Kardinaldi.",
+  "detail_sentences": [
+    "Thomas Wolsey (Mart 1473 – 29 Kasım 1530; bazen Woolsey şeklinde yazılır.) Bir İngiliz Politik figür ve Kardinaldi.",
+    "Henry 1509'da kral olunca Wolsey de Kral'ın almonerı (sağlık sorumlusu) oldu.",
+    "Kısa zamanda Wolsey'nin ilişkileri kuvvetlendi ve 1514 yılına gelindiğinde ülkedeki her şeyi fiilen kontrol ediyordu ve Katolik Kilisesi'nde olağanüstü güce sahip olmuştu.",
+    "En yüksek siyasi pozisyon olan Lort Şansölye makamına atandı ve Kral'ın baş danışmanı oldu.",
+    "Bu mevkiyi hiçbir sınırlamaya maruz kalmadan idare etti ve sıklıkla alter rex yani diğer kral olarak adlandırıldı.",
+    "Henry'nin Aragonlu Catherine'le olan evliliğinin iptali için yaptığı görüşmelerde başarısız olunca gözden düştü ve devlet unvanları geri alındı.",
+    "Kilise işlerini yerine getirmek için siyasetten çekilerek, bir unvan olarak elinde tuttuğu ama hükûmette görevliyken ihmal ettiği York Başpiskopos'u görevine döndü.",
+    "Daha sonra Londra'ya ihanet suçlamalarına cevap vermek üzere çağrıldı —ihanet suçlaması Kral VIII.",
+    "Henry tarafından gözden düşmüş bakanlara karşı kullanılan bir yöntemdi— fakat Wolsey bu sebeple Londra'ya giderken doğal nedenlerle öldü.",
+    "Kilise içinde de Wolsey önemli bir kişiydi.",
+    "İngiltere'deki en önemli ikinci din adamı olan York Başpiskoposu oldu hatta 1515 yılında Kardinal olarak Canterbury Başpiskoposu'ndan öncelikli konuma erişti.",
+    "Thomas Wolsey, 1473 yılı dolaylarında doğdu, Ipswichli Robert Wolsey'nin ve eşi Joan Daundy'nin oğullarıdır.",
+    "Babasının genelde bir kasap ve bir sığır satıcısı olduğu düşünülür.",
+    "Thomas Wolsey, Ipswich Okulu'na yazıldı ve Oxford Üniversitesi'ndeki Magdalen Koleji'nde Teoloji öğrenimi almadan önce Magdalen Kolej Okulu'nda okudu.",
+    "10 Mart 1489'da Marlborough, Wiltshire'da Rahip olarak görevlendirildi.",
+    "1500-1509 yıllarında Somerset'deki Saint Mary Kilisesi'nde ikamet etti fakat büyük ihtimalle 1501'den sonra Centerbury Başpiskobosu'nun vaizi olduğu için burada yaşamamıştır.",
+    "1502'de Canterbury Başpiskoposu Henry Deane'in Vaizi oldu, Başpiskopos bir sonraki yıl öldü.",
+    "Bundan sonra Wolsey ona topraklarının idaresini bırakacak kadar güvenen Sir Richard Nanfan'ın hanesine alındı.",
+    "Nanfan'nın 1507'deki ölümünden sonra Wolsey, VII."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Thomas_Wolsey?oldid=35549393",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:40:19Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Thomas Wolsey](https://tr.wikipedia.org/wiki/Thomas_Wolsey?oldid=35549393) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Thomas Wolsey",
+    "oldid": 35549393,
+    "revision_timestamp": "2025-06-21T12:04:49Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Thomas_Wolsey?oldid=35549393",
+    "redirected_from": "Thomas Wolsey",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Thomas Wolsey",
+        "oldid": 35549393,
+        "permalink": "https://tr.wikipedia.org/wiki/Thomas_Wolsey?oldid=35549393"
+      }
+    ],
+    "record_id": "thomas-wolsey"
+  }
+}

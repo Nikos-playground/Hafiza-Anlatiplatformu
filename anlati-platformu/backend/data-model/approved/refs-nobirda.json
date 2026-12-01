@@ -1,0 +1,49 @@
+{
+  "record_id": "nobirda",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "alaiye-beyligi",
+      "title": "Alâiye Beyliği",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "arnavutluk-taki-yahudilerin-tarihi",
+      "title": "Arnavutluk'taki Yahudilerin tarihi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "aztekler",
+      "title": "Aztekler",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "belarus-tarihi",
+      "title": "Belarus tarihi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ermenistan-daki-yahudilerin-tarihi",
+      "title": "Ermenistan'daki Yahudilerin tarihi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ibn-kesir",
+      "title": "İbn Kesir",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ii-mursili",
+      "title": "II. Murşili",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

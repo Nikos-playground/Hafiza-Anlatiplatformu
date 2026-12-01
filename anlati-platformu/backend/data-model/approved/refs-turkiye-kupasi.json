@@ -1,0 +1,50 @@
+{
+  "record_id": "turkiye-kupasi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "turkiye-milli-futbol-takimi",
+      "title": "Türkiye millî futbol takımı",
+      "score": 0.99,
+      "reason": "Ortak kavram: itibaren"
+    },
+    {
+      "id": "turkiye-felsefe-kurumu",
+      "title": "Türkiye Felsefe Kurumu",
+      "score": 0.99,
+      "reason": "Ortak kavram: adıyla"
+    },
+    {
+      "id": "fifa-dunya-kupasi-tarihi",
+      "title": "FIFA Dünya Kupası tarihi",
+      "score": 0.99,
+      "reason": "Ortak kavram: sonraki"
+    },
+    {
+      "id": "fifa-dunya-kupasi",
+      "title": "FIFA Dünya Kupası",
+      "score": 0.99,
+      "reason": "Ortak kavram: sonraki"
+    },
+    {
+      "id": "2006-fifa-dunya-kupasi",
+      "title": "2006 FIFA Dünya Kupası",
+      "score": 0.99,
+      "reason": "Ortak kavram: kupası"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "tubitak-bilim-odulu",
+      "title": "TÜBİTAK Bilim Ödülü",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "tevhit-edebiyat",
+      "title": "Tevhit (edebiyat)",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

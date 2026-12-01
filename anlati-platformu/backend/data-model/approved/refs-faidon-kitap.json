@@ -1,0 +1,50 @@
+{
+  "record_id": "faidon-kitap",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "speusippos",
+      "title": "Speusippos",
+      "score": 0.99,
+      "reason": "Ortak kavram: antik"
+    },
+    {
+      "id": "platon-mo387",
+      "title": "Platon'un Akademia'sı",
+      "score": 0.99,
+      "reason": "Ortak kavram: antik"
+    },
+    {
+      "id": "crotone",
+      "title": "Crotone",
+      "score": 0.99,
+      "reason": "Ortak kavram: antik"
+    },
+    {
+      "id": "deksippos-filozof",
+      "title": "Deksippos (filozof)",
+      "score": 0.99,
+      "reason": "Ortak kavram: antik"
+    },
+    {
+      "id": "aristoteles",
+      "title": "Aristoteles",
+      "score": 0.99,
+      "reason": "Ortak kavram: antik"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "pisagor-mo530",
+      "title": "Pisagor ve sayıların felsefesi",
+      "score": 0.89,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "truva-savasi",
+      "title": "Truva Savaşı",
+      "score": 0.88,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

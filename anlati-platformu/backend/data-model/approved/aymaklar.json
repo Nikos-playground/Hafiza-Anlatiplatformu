@@ -1,0 +1,54 @@
+{
+  "id": "aymaklar",
+  "type": "E5_Event",
+  "title": "Aymaklar",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "Çin",
+  "discipline": "antropoloji",
+  "core_sentence": "Aymak (Moğolca: Аймаг, []), Türkçe ve Moğolcada kullanılan bölge ve toplumu ifade eder terimdir.",
+  "detail_sentences": [
+    "Aymak (Moğolca: Аймаг, []), Türkçe ve Moğolcada kullanılan bölge ve toplumu ifade eder terimdir.",
+    "Aymak sözü, ayırmak, ayrı bölmeler, grup, kabile, toplum anlamlarına gelir.",
+    "Günümüz Moğol coğrafyasında ve Türk coğrafyalarından Kazakistan, Kırgızistan, Altay, Hakasya, Şorya ve Türklerin yaşadığı Çin'in batı ve kuzey kesiminde gibi yerlerde aymak kelimesi bölge, ilçe, yöre için idari anlamda kullanılmaktadır.",
+    "Türk kültürü etkisinde kalmış Fin kökenli Ural toplumları (mesela Mariler), Farslar, Buryatlar, bazı Kafkas halkları bu terimi kullanmaktadırlar.",
+    "Hakasya'da Şira aymağı örnek olarak verilebilir.",
+    "Aymak (zona; region, zone) — bölüm, bölge, ilçe, toplum, sayfa, siyasi birlik manalarına gelir.",
+    "Aymaklar (Farsça: ایماق), Afganistan'da farklı kökene sahip göçebe kabilelerden oluşan bir topluluk olmasına rağmen, topluluğu oluşturan neredeyse tüm kabileler günümüzde artık anadili olarak Farsçayı konuşmaktadır.",
+    "Yaşadıkları bölgeler Afganistan'ın orta bölgeleridir.",
+    "Yaklaşık olarak Afganistan nüfusunun %2'sini teşkil etmektedirler.",
+    "Aymak kelimesi Türkçe Oymak veya Moğolca Aimag kelimelerinden gelir ve boy demektir.",
+    "Afganistan'da daha ziyade dört oymak anlamına gelen Çohar-Aymaq (Farsça: چهار ایماق) olarak bilinmektedir.",
+    "Bu dört kabilenin adları şöyledir: Hazara (Türk-Moğol kökenli) Cemşidi (Fars kökenli) Teymuri (Fars kökenli) Taymani (Fars kökenli) Aymak-ı Hazara, Afganistan'da yaşayan diğer bir etnik grup olan Hazara'lar değildir.",
+    "İslam'ın Şiî itikadına mensup olan Hazara milletinden farklı olarak Aymak-ı Hazara milleti Sünnî Müslümanlardır.",
+    "Devlet dil ve Ansiklopedisi Merkezi yayını."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Aymaklar?oldid=38148155",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:56:27Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Aymaklar](https://tr.wikipedia.org/wiki/Aymaklar?oldid=38148155) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Aymaklar",
+    "oldid": 38148155,
+    "revision_timestamp": "2026-10-04T17:39:56Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Aymaklar?oldid=38148155",
+    "redirected_from": "Aymaklar",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Aymaklar",
+        "oldid": 38148155,
+        "permalink": "https://tr.wikipedia.org/wiki/Aymaklar?oldid=38148155"
+      }
+    ],
+    "record_id": "aymaklar"
+  }
+}

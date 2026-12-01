@@ -1,0 +1,49 @@
+{
+  "id": "turkish-journal-of-mathematics",
+  "type": "E5_Event",
+  "title": "Turkish Journal of Mathematics",
+  "time_span": {
+    "begin": "2006",
+    "end": "2009"
+  },
+  "actors": [],
+  "place": "Türkiye",
+  "discipline": "mantik",
+  "core_sentence": "Türk Matematik Dergisi, Turkish Journal of Mathematics, Türkiye Bilimsel ve Teknolojik Araştırma Kurumu (TÜBİTAK) tarafından elektronik ortamda ve iki ayda bir yayınlanan, açık erişimli, hakemli akademik bir dergidir.",
+  "detail_sentences": [
+    "Türk Matematik Dergisi, Turkish Journal of Mathematics, Türkiye Bilimsel ve Teknolojik Araştırma Kurumu (TÜBİTAK) tarafından elektronik ortamda ve iki ayda bir yayınlanan, açık erişimli, hakemli akademik bir dergidir.",
+    "Turkish Journal of Mathematics'de yayınlanan tüm yazılar CC BY 4.0 (Creative Commons lisansı) ile lisanslanmıştır.",
+    "Dergi, 2006 yılından itibaren Elsevier BV Scopus'ta ve 2009 yılından itibaren Science Citation Index Expanded (SCI-E)'de yer almaktadır.",
+    "Derginin amacı, ortak bir akademik platform sağlayarak araştırma kültürünü geliştirmek ve bilginin akademik dünyada hızla yayılmasına yardımcı olmaktır.",
+    "Makaleler ayrıca her zaman bulunabilmelerini sağlamak için CrossRef organizasyonundan Dijital Nesne Tanımlayıcıları (DOI'ler) alır.",
+    "Dergi, araştırma makalelerinin ve inceleme makalelerinin yayınlarını (yalnızca davetiye ile) kabul eder.",
+    "Genel Yayın Yönetmeni, Hacettepe Üniversitesi'nden Adnan Tercan ve Yardımcı Genel Yayın Yönetmeni ise Atatürk Üniversitesi'nden Aydın Gezer'dir.",
+    "Yalnızca yerel ilgi alanına giren ve güncelliğini yitirmiş veriler içeren makaleler yayın için değerlendirilmez.",
+    "İngilizce olarak yayınlanır ve ve adreslerinden ücretsiz olarak erişilebilir.",
+    "Derginin etki faktörünün yıllara göre değişimi aşağıda görüldüğü gibidir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Turkish_Journal_of_Mathematics?oldid=38671666",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Turkish Journal of Mathematics](https://tr.wikipedia.org/wiki/Turkish_Journal_of_Mathematics?oldid=38671666) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Turkish Journal of Mathematics",
+    "oldid": 38671666,
+    "revision_timestamp": "2026-11-23T05:56:23Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Turkish_Journal_of_Mathematics?oldid=38671666",
+    "redirected_from": "Turkish Journal of Mathematics",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Turkish Journal of Mathematics",
+        "oldid": 38671666,
+        "permalink": "https://tr.wikipedia.org/wiki/Turkish_Journal_of_Mathematics?oldid=38671666"
+      }
+    ]
+  }
+}

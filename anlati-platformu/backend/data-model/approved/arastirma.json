@@ -1,0 +1,55 @@
+{
+  "id": "arastirma",
+  "type": "E5_Event",
+  "title": "Araştırma",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "mantik",
+  "core_sentence": "Araştırma, en genel tanımıyla, birtakım olguların ortaya çıkarılması ve bilgi birikiminin arttırılması için yapılan her türlü sistematik çalışmayı içeren çok yönlü incelemedir.",
+  "detail_sentences": [
+    "Araştırma, en genel tanımıyla, birtakım olguların ortaya çıkarılması ve bilgi birikiminin arttırılması için yapılan her türlü sistematik çalışmayı içeren çok yönlü incelemedir.",
+    "Araştırma, önyargılı ve hatalı kaynakların kontrol altına alınmasına yönelik özel bir dikkat ile karakterize edilir ve bir konunun anlaşılmasını artırmak için kanıtların toplanmasını, düzenlenmesini ve analizini içerir.",
+    "UNESCO'nun tanımına göre araştırma, insan, kültür, toplum bilgilerinin birikimini artırmak ve bu bilgiyi yeni uygulamalar için kullanmak amacıyla girişilen sistematik yaratıcı eylemleri kapsar.",
+    "Herhangi bir konu hakkında araştırma yapan kişiye araştırmacı denir.",
+    "Araştırmalar için farklı veritabanı, kaynaklar, internet, dijital ortam, eksponatlar, eser, sanat eseri, belge, ansiklopedi, koleksiyon kataloğu, arşiv, nadire kabineleri kullanılır.",
+    "Bilim adamları, araştırma görevlileri, öğrenciler, ekonomistler, politikacılar, hukukçular, kolluk kuvveti elemanları, mühendisler, doktorlar, farklı meslek sahipleri ve uzmanlar araştırmalar yapabilirler.",
+    "Araştırmalar laboratuvar, araştırma enstitüsü, araştırma merkezi, kütüphane, müze, tıbbi merkezler, sanayi ve imalat tesisleri, enstitü ve eğitim kurumları, kamu kurumları ve açık alanlarda yapılabilir.",
+    "Araştırmalar buluş, keşif, patent, lisans, delil, tez savunması amacıyla yapılabilir.",
+    "Bir araştırma projesi, bu alandaki geçmiş çalışmaların genişletilmesi olabilir.",
+    "Araçların, prosedürlerin veya deneylerin geçerliliğini test etmek için araştırma, önceki projelerin veya bir bütün olarak projenin öğelerini kopyalayabilir.",
+    "İlkelerin anlaşılmasını amaçlayan temel araştırmaya kıyasla, uygulamalı araştırma daha çok insanın evren hakkındaki bilgisini ilerletmek için yöntem ve sistemlerin keşfedilmesini ve geliştirilmesini amaçlar.",
+    "Bir araştırmada bilimsel yöntem kullanılabilirse de, araştırma terimi bilimsel yöntemin kullanılmadığı araştırmaları da kapsar.",
+    "Bilimsel yöntemin kullanıldığı araştırmalar bilimsel araştırma adını alırlar.",
+    "Tarihsel araştırma bilimsel araştırmanın kapsamında yer alır.",
+    "Dokuz Eylül Üniversitesi B.A.P. (Bilimsel Araştırma Projeleri) Meslek gruplarına göre ücret araştırmaları SETAM Stratejik Ekonomik Toplumsal Araştırma Merkezi"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Ara%C5%9Ft%C4%B1rma?oldid=38569798",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:52:58Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Araştırma](https://tr.wikipedia.org/wiki/Ara%C5%9Ft%C4%B1rma?oldid=38569798) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Araştırma",
+    "oldid": 38569798,
+    "revision_timestamp": "2026-11-12T04:21:28Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Ara%C5%9Ft%C4%B1rma?oldid=38569798",
+    "redirected_from": "Araştırma",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Araştırma",
+        "oldid": 38569798,
+        "permalink": "https://tr.wikipedia.org/wiki/Ara%C5%9Ft%C4%B1rma?oldid=38569798"
+      }
+    ],
+    "record_id": "arastirma"
+  }
+}

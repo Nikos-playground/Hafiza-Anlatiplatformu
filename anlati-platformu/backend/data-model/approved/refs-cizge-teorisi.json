@@ -1,0 +1,50 @@
+{
+  "record_id": "cizge-teorisi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "sayilar-teorisi",
+      "title": "Sayılar teorisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: günümüzde"
+    },
+    {
+      "id": "kumeler-teorisi",
+      "title": "Kümeler teorisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: dalıdır"
+    },
+    {
+      "id": "genetik",
+      "title": "Genetik",
+      "score": 0.99,
+      "reason": "Ortak kavram: yapılan"
+    },
+    {
+      "id": "grup-teorisi",
+      "title": "Grup teorisi",
+      "score": 0.89,
+      "reason": "Ortak kavram: dalıdır"
+    },
+    {
+      "id": "sira-teorisi",
+      "title": "Sıra teorisi",
+      "score": 0.89,
+      "reason": "Ortak kavram: dalıdır"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "kuantum-termodinamigi",
+      "title": "Kuantum termodinamiği",
+      "score": 0.79,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "makroekonomi",
+      "title": "Makroekonomi",
+      "score": 0.77,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

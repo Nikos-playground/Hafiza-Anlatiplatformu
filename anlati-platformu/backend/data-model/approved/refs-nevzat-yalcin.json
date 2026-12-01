@@ -1,0 +1,49 @@
+{
+  "record_id": "nevzat-yalcin",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "besir-ayvazoglu",
+      "title": "Beşir Ayvazoğlu",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bilge-karasu",
+      "title": "Bilge Karasu",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "hilmi-yavuz",
+      "title": "Hilmi Yavuz",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "istanbul-universitesi-edebiyat-fakultesi",
+      "title": "İstanbul Üniversitesi Edebiyat Fakültesi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "mustafa-isen",
+      "title": "Mustafa İsen",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "salihli-siir-ikindileri",
+      "title": "Salihli Şiir İkindileri",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "samim-kocagoz",
+      "title": "Samim Kocagöz",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

@@ -1,0 +1,51 @@
+{
+  "id": "bilim-ve-teknoloji-tarihi",
+  "type": "E5_Event",
+  "title": "Bilim ve teknoloji tarihi",
+  "time_span": {
+    "begin": "2000",
+    "end": "2000"
+  },
+  "actors": [],
+  "place": "Çin",
+  "discipline": "bilim",
+  "core_sentence": "Bilim ve teknoloji tarihi, teknoloji ve bilimin, pratik yaşam gereksinimlerinin karşılanmasına ya da insanın çevresini denetleme, biçimlendirme ve değiştirme çabalarına yönelik uygulamaları. Yunanca tekhne (sanat, zanaat) ve logos (bilgi, söz, sözcük) sözcüklerinden oluşturulan teknoloji terimi, Antik Yunanistan'da \"bilgiden gelen zanaat\" anlamına geliyordu.",
+  "detail_sentences": [
+    "Bilim ve teknoloji tarihi, teknoloji ve bilimin, pratik yaşam gereksinimlerinin karşılanmasına ya da insanın çevresini denetleme, biçimlendirme ve değiştirme çabalarına yönelik uygulamaları. Yunanca tekhne (sanat, zanaat) ve logos (bilgi, söz, sözcük) sözcüklerinden oluşturulan teknoloji terimi, Antik Yunanistan'da \"bilgiden gelen zanaat\" anlamına geliyordu.",
+    "Bu niteliği nedeniyle insan, en başından beri teknoloji üreten bir varlıktır ve teknolojinin tarihi insanlığın tüm gelişimini içerir.",
+    "Kısa bir tanım getirilirse bilim tarihi: sistematize edilmiş pozitif bilginin betimlenmesi ve açıklanmasıdır.",
+    "Heilbronner (1706-yaklaşık 1747), Gotthelf Köstner (1719-1800), Joseph Priestly (1733-1804), Adam Smith (1723-1790), Olaf Celsius (1670-1756)Jean Sylvain Bailly (1736-1793) gibi öncü bilim tarihçileri vardır.",
+    "Cours de Philosophie Positive (1830-1842) adlı kitabında bilim tarihçiliğini tartışır. Antoine Augustin Cournot ve Paul Tannery Comte'un görüşlerini ilerletir.",
+    "Bu dönemde siyasi tarih, kültür tarihi denebilecek geniş bir şekle dönüştü.",
+    "Bilim tarihçiliğini kamuoyuna mal eden kişi Fransız düşünür Auguste Comte'dur.",
+    "Zaman içinde anlamı değişen sözcük, bilimsel araştırmalardan elde edilen somut ve yararlı sonuçları ve bunlara ilişkin araç, yöntem ve süreçlerin bütününü ifade eden bir anlam kazanmıştır.",
+    "Teknik, temel olarak alet yapımı ve alet kullanarak sonuç alma yöntemleri anlamına gelir.",
+    "18'inci yüzyıldan itibaren, Giovanni Battista Vico, Montesquieu ve Voltaire gibi tarihçiler ile tarih kavramı gittikçe daha kapsmlı bir hale geldi.",
+    "Önceleri çoğunlukla siyasi ve askeri tarihle meşgul olunurken sanat, edebiyat, din ve ekonomi tarihlerine de ilgi gösterildi.",
+    "Alet yapma yeteneği, insan türünü Öteki canlılardan ayıran temel niteliktir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Bilim_ve_teknoloji_tarihi?oldid=36154390",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Bilim ve teknoloji tarihi](https://tr.wikipedia.org/wiki/Bilim_ve_teknoloji_tarihi?oldid=36154390) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Bilim ve teknoloji tarihi",
+    "oldid": 36154390,
+    "revision_timestamp": "2025-10-09T20:07:58Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Bilim_ve_teknoloji_tarihi?oldid=36154390",
+    "redirected_from": "Bilim ve teknoloji tarihi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Bilim ve teknoloji tarihi",
+        "oldid": 36154390,
+        "permalink": "https://tr.wikipedia.org/wiki/Bilim_ve_teknoloji_tarihi?oldid=36154390"
+      }
+    ]
+  }
+}

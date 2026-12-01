@@ -1,0 +1,25 @@
+{
+  "record_id": "altyapi-ve-ustyapi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "animizm",
+      "title": "Animizm",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "felsefi-karamsarlik",
+      "title": "Felsefi karamsarlık",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "sozdefelsefe",
+      "title": "Sözdefelsefe",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

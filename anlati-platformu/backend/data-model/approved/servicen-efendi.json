@@ -1,0 +1,54 @@
+{
+  "id": "servicen-efendi",
+  "type": "E5_Event",
+  "title": "Serviçen Efendi",
+  "time_span": {
+    "begin": "1815",
+    "end": "1897"
+  },
+  "actors": [],
+  "place": "Osmanlı İmparatorluğu",
+  "discipline": "edebiyat",
+  "core_sentence": "Serviçen Efendi ya da Serovpe Viçenyan (1815-1897), Ermeni asıllı Osmanlı hekimdir.",
+  "detail_sentences": [
+    "Serviçen Efendi ya da Serovpe Viçenyan (1815-1897), Ermeni asıllı Osmanlı hekimdir.",
+    "1839'da Paris Üniversitesi Tıp Fakültesi'nden mezun olmuştur. İtalya'ya giderek 1840'ta Pisa Üniversitesi'nde doktorasını tamamlamış; Paris'e giderek idrar yolları hastalıkları konusunda da çalışmalar yapmıştır.",
+    "1848'de Mekteb-i Tıbbiye-i Şahane'de ilk Tıbbi Kanuni (Adli tıp) derslerini vermeye başlamıştır.",
+    "Gazette Médicale de Constantinople (1849-1852) adlı Fransızca tıp gazetesinin yazı işlerini yönetmiştir.",
+    "1856'da Cemiyet-i Tıbbiye-i Şahane'nin kurucuları arasında yer almış ve 1858-1859 ile 1865-1866 yılları arasında başkanlığını üstlenmiştir.",
+    "Sicill-i Ahval Komisyonu Azalığı’na ve 1887 yılı başında İntihab-ı Memurin Komisyonu Azalığı yapmıştır.",
+    "Aynı zamanda 1863'te Nizamnâme-i Millet-i Ermeniyân'nın ilan edilmesinde önemli bir figür olmuştur.",
+    "1853 ile 1856 yılları arasında Kırım Savaşı'na katılmıştır.",
+    "1878'de Tıp fakültesi'ndeki görevinden emekliye ayrılmış, 1891’de II.",
+    "Mekteb-i Tıbbiye-i Şahane'de ayrıca fizik dersleri vermiş ve iç hastalıkları konusunda özel kurslar düzenlemiştir.",
+    "Meclis-i Tıbbiye-i Mülkiye ve Sıhhiye-i Umumiye üyesi olarak uzun yıllar hizmet vermiştir.",
+    "Sivil eczacılar için çıkartılan Beledi İspençiyarlık Nizamnamesi'ni hazırlamış; Hilal-i Ahmer Cemiyeti'nin (Kızılay) kurucuları arasında yer almıştır.",
+    "Aynı yıl Bab-ı Seraskeri'ye başhekim olarak atanmıştır.",
+    "Uzun süre Askeri Tıbbiye'nin başhekimliğinde bulunmuştur.",
+    "dereceden Nişan-ı Ali-yi Osmani’ye layık görülmüştür."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Servi%C3%A7en_Efendi?oldid=37816624",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Serviçen Efendi](https://tr.wikipedia.org/wiki/Servi%C3%A7en_Efendi?oldid=37816624) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Serviçen Efendi",
+    "oldid": 37816624,
+    "revision_timestamp": "2026-08-22T13:24:38Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Servi%C3%A7en_Efendi?oldid=37816624",
+    "redirected_from": "Serviçen Efendi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Serviçen Efendi",
+        "oldid": 37816624,
+        "permalink": "https://tr.wikipedia.org/wiki/Servi%C3%A7en_Efendi?oldid=37816624"
+      }
+    ]
+  }
+}

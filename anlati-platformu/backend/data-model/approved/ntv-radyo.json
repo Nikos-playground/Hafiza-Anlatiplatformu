@@ -1,0 +1,49 @@
+{
+  "id": "ntv-radyo",
+  "type": "E5_Event",
+  "title": "NTV Radyo",
+  "time_span": {
+    "begin": "1001",
+    "end": "2000"
+  },
+  "actors": [],
+  "place": "Türkiye",
+  "discipline": "sosyoloji",
+  "core_sentence": "NTV Radyo, 13 Kasım 2000'de yayına başlayan radyo istasyonu.",
+  "detail_sentences": [
+    "NTV Radyo, 13 Kasım 2000'de yayına başlayan radyo istasyonu.",
+    "13 Kasım 2000'de yayına son verip NTV Radyo'ya bırakmıştır.",
+    "Türkiye’nin 53 merkezinden yaptığı yayınla dinleyiciye ulaşan NTV Radyo, gün boyu haber kuşaklarına, gece ve hafta sonu yayınlarında ise müzik ve spor programlarına yer veriyor.",
+    "NTV Radyo internet üzerinden de canlı olarak dinlenebiliyor.",
+    "Hafta sonları \"Klasik Müzik Gündemi\", klasik müzik, \"Cazın Büyüsü\" ve \"Müziğin Caz Hali\" programlarında caz müzik, \"Sahnedeki Ezgiler\" programında da müzikal, Cumartesi sabahları 09.10'da da \"Radyo Sineması\" programıyla sinema belgesellerine, her gece 01.10'da yayınlanan \"1001 Gece\" programıyla \"ölmeden önce dinlenmesi gereken 1001 albümün yayınlandığı\" müzik tarihinin önemli ezgilerine yer vermektedir.",
+    "1997'de, Radyo Pop adıyla Nergis Holding bünyesinde yayına başlayan radyo istasyonu, 1999'da Doğuş Grubu tarafından satın alınmıştır.",
+    "Ekonomiden spora, filmlerden konserlere, hayatın tüm alanlarından haberleri ve gelişmeleri mikrofona taşıyor.",
+    "Türkiye Futbol Ligi maçları, uzman yorumcular tarafından stattan canlı aktarılıyor.",
+    "Türkiye genelinde İstanbul, Ankara, İzmir, Bursa, Antalya, Bodrum, Fethiye, Marmaris, Zonguldak, Samsun, Kayseri, Erzincan, Eskişehir, Gaziantep, Karaman, Konya, Kırıkkale, Şırnak ve Mardin'den oluşan yayın ağının yapmıştır.",
+    "Ayrıca bu televizyon kanalını ilişkili bir de kanalla (Pop TV) vardır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/NTV_Radyo?oldid=36876925",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - NTV Radyo](https://tr.wikipedia.org/wiki/NTV_Radyo?oldid=36876925) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "NTV Radyo",
+    "oldid": 36876925,
+    "revision_timestamp": "2026-03-07T19:20:54Z",
+    "permalink": "https://tr.wikipedia.org/wiki/NTV_Radyo?oldid=36876925",
+    "redirected_from": "NTV Radyo",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "NTV Radyo",
+        "oldid": 36876925,
+        "permalink": "https://tr.wikipedia.org/wiki/NTV_Radyo?oldid=36876925"
+      }
+    ]
+  }
+}

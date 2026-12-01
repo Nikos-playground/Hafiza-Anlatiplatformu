@@ -1,0 +1,50 @@
+{
+  "record_id": "gize-platosu",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "piramitler-mo2600",
+      "title": "Gize Piramitleri: Mısır'ın taş anıtları",
+      "score": 0.99,
+      "reason": "Ortak kavram: mısır"
+    },
+    {
+      "id": "mogol-1206",
+      "title": "Moğol İmparatorluğu'nun kuruluşu",
+      "score": 0.99,
+      "reason": "Ortak kavram: nda"
+    },
+    {
+      "id": "misir-tarihi",
+      "title": "Mısır tarihi",
+      "score": 0.94,
+      "reason": "Ortak kavram: mısır"
+    },
+    {
+      "id": "yedinci-hacli-seferi",
+      "title": "Yedinci Haçlı Seferi",
+      "score": 0.93,
+      "reason": "Ortak kavram: bulunan"
+    },
+    {
+      "id": "sinop-arkeoloji-muzesi",
+      "title": "Sinop Arkeoloji Müzesi",
+      "score": 0.91,
+      "reason": "Ortak kavram: bulunan"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "kahire",
+      "title": "Kahire",
+      "score": 0.8,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "osmanli-imparatorlugu-nda-bilim-ve-teknoloji",
+      "title": "Osmanlı İmparatorluğu'nda bilim ve teknoloji",
+      "score": 0.79,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

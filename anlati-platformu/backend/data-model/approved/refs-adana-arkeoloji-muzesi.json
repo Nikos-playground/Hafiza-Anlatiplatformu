@@ -1,0 +1,50 @@
+{
+  "record_id": "adana-arkeoloji-muzesi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "troya-muzesi",
+      "title": "Troya Müzesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: verdi"
+    },
+    {
+      "id": "bursa-arkeoloji-muzesi",
+      "title": "Bursa Arkeoloji Müzesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: eski"
+    },
+    {
+      "id": "aydin-arkeoloji-muzesi",
+      "title": "Aydın Arkeoloji Müzesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: yıl"
+    },
+    {
+      "id": "pamukkale-arkeoloji-muzesi",
+      "title": "Pamukkale Arkeoloji Müzesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: biri"
+    },
+    {
+      "id": "ulusal-arkeoloji-muzesi-madrid",
+      "title": "Ulusal Arkeoloji Müzesi (Madrid)",
+      "score": 0.99,
+      "reason": "Ortak kavram: arkeoloji"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "freud-muzesi",
+      "title": "Freud Müzesi",
+      "score": 0.89,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "nikola-tesla",
+      "title": "Nikola Tesla",
+      "score": 0.88,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

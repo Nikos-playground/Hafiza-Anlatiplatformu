@@ -1,0 +1,71 @@
+{
+  "id": "ani",
+  "type": "E5_Event",
+  "title": "Anı",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "tarih",
+  "core_sentence": "Anı, edebiyatta kişisel yaşantının bütününü veya belli bölümlerini kapsayan, bu dönemlerdeki gözlemleri dile getirmek amacıyla yazılmış metinlerdir.",
+  "detail_sentences": [
+    "Anı, edebiyatta kişisel yaşantının bütününü veya belli bölümlerini kapsayan, bu dönemlerdeki gözlemleri dile getirmek amacıyla yazılmış metinlerdir.",
+    "Otobiyografi ile karıştırılabilen anı, ondan dışsal olaylara verdiği önem ile ayrılır.",
+    "Anıda kişisel yaşam izlenimlerinin yanı sıra bu izlenimlerin dış boyutları da geniş olarak yer alır.",
+    "Otobiyografide yazar öncelikle kendilerini konu edinirken anı yazarları çoğunlukla çeşitli tarihsel olaylarda rol oynamış veya bu olayların yakın gözlemcisi olmuş kişilerdir.",
+    "Anılar genellikle siyasi anı ve edebi anı olmak üzere iki kategoriye ayrılır ancak bunlar kesin sınırlandırmalar değildir.",
+    "Bir siyasi anı kitabında edebî anılar da olabilmektedir.",
+    "Kimi anı kitapları da toplum içinde belli özellikleriyle seçilmiş kişilerin portrelerinden oluşmaktadır.",
+    "Anı türünün en bilinen örnekleri Cevat Şakir Kabaağaçlı, Yakup Kadri Karaosmanoğlu, Halide Edib Adıvar ve Falih Rıfkı Atay vermiştir.",
+    "Mavi Sürgün, Falih Rıfkı'nın Çankaya, Halide Edib'in Mor Salkımlı Ev ile Türk'ün Ateşle İmtihanı ve Yakup Kadri'nin Gençlik ve Edebiyat Hatıraları anı türünün cumhuriyet dönemindeki en güzel örnekleridir.",
+    "Anılar iki başlık halinde incelenir: A) Olay merkezli anılar: Bu tür metinlerde yazar yaşadığı ya da tanık olduğu olayları anlatır.",
+    "B) Kişi merkezli anılar: Bazı kişilerin yazar üzerinde bıraktığı izlenimlerin ya da onlarla yaşanan bazı olayların anlatımı üzerinde kurulmuş kişilerin türlü özellikleri üzerinde yoğunlaşmış metinlerdir.",
+    "Yazar tanıdığı kişilerin portrelerini çizer onların kendisinde bıraktığı izlenimleri aktarır onlarla yaşanmış ilginç ve önemli olayları dile getirir.",
+    "Geçmiş, bir kişinin ağzından kişisel yargılar ve yorumlarla verilir.",
+    "Tarihsel gerçeklerin öğrenilmesine katkı yaptığı için tarihçilere ışık tutar.",
+    "Okur düşünülerek yazıldığından içtendir ve bu yönüyle çok tutulur.",
+    "Her zaman nesnel anlatım söz konusu değildir, genellikle öznel anlatım görülür.",
+    "Yazar, çoğu zaman geçmişte yaşadığı olayları anlatır.",
+    "Batı'da çok yaygın bir tür olup ilk örneğini eski Yunan sanatçısı Ksenophon’un “Anabasis” adlı eseriyle vermiştir.",
+    "Yunan filozofu Eflatun’un birçok eseri bu türdendir.",
+    "Rousseau’nun “ İtiraflar”, Goldoni’nin “İyilik Sever Somurtkan”, Goethe’nin “Şiir ve Gerçek”, Andre Gide’nin “Jurnaller” adlı eseri bu alanda önemli eserlerdir.",
+    "19. yüzyılda Fransız edebiyatında Victor Hugo’nun ”Gördüklerim”, Stendhal'ın “Bir Bencilin Anıları``, Verlaine’nın \"İtiraflar“ Rus yazar Tolstoy'un İtiraflarım” adlı eseri bu alanda önemli eserlerdir.",
+    "19. yüzyılda Osmanlı İmparatorluğu'nda büyük oranda Fransız etkisindeki Tanzimat Dönemi'nde ilk örnekler görülmeye başlandı.",
+    "Akif Paşa'nın Tabsıra, Namık Kemal'in Magosa Mektupları ve Ziya Paşa'nın Defter-i Amâl eserleri bu türün ilk örnekleri olarak kabul edilmiştir.",
+    "Yaşanmış, bitmiş olayların üzerinden uzunca bir zaman geçtikten sonra yazılan yazı türleridir.",
+    "Günlük ise içinde bulunulan zamana yöneliktir.",
+    "Anı da günlük gibi bir kişinin başından geçen gerçek yaşantılardan kaynaklanan yazı türüdür.",
+    "Günlük yaşanırken anı ise yaşandıktan sonra yazılır.",
+    "Anılar, yazarların yaşlılık çağlarında yazdıkları ve yaşamları boyunca karşılaştıkları olayları kafasında iz bırakmış olan olayları nesnel bir şekilde ortaya koyan yazılardır.",
+    "Günlükler ise daha öznel, derin, içten ve ruhun derinliklerinden kopup gelen anlık duygu ve düşünceler hakimdir.",
+    "Anı yazılarının anlatım açısından kurgusal niteliklere sahip olduğunu söyleyebiliriz.",
+    "Günlükler ise kurgudan uzak yoğun düşüncelerin toplamıdır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/An%C4%B1?oldid=36610508",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:54:12Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Anı](https://tr.wikipedia.org/wiki/An%C4%B1?oldid=36610508) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Anı",
+    "oldid": 36610508,
+    "revision_timestamp": "2026-01-05T20:58:56Z",
+    "permalink": "https://tr.wikipedia.org/wiki/An%C4%B1?oldid=36610508",
+    "redirected_from": "Anı",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Anı",
+        "oldid": 36610508,
+        "permalink": "https://tr.wikipedia.org/wiki/An%C4%B1?oldid=36610508"
+      }
+    ],
+    "record_id": "ani"
+  }
+}

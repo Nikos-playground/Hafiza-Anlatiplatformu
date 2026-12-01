@@ -1,0 +1,50 @@
+{
+  "record_id": "yazko-felsefe-yazilari",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "bizans-imparatorlugu-nda-felsefe",
+      "title": "Bizans İmparatorluğu'nda felsefe",
+      "score": 0.93,
+      "reason": "Ortak kavram: felsefe"
+    },
+    {
+      "id": "turkiye-felsefe-kurumu",
+      "title": "Türkiye Felsefe Kurumu",
+      "score": 0.86,
+      "reason": "Ortak kavram: felsefe"
+    },
+    {
+      "id": "bilim-ve-utopya",
+      "title": "Bilim ve Ütopya",
+      "score": 0.85,
+      "reason": "Ortak kavram: ifade"
+    },
+    {
+      "id": "organon-mo4",
+      "title": "Organon: Aristoteles'in altı kitaplık mantık dizisi",
+      "score": 0.72,
+      "reason": "Ortak kavram: kitap"
+    },
+    {
+      "id": "felsefe-arkivi",
+      "title": "Felsefe Arkivi",
+      "score": 0.71,
+      "reason": "Ortak kavram: felsefe"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "husun-ve-siir",
+      "title": "Hüsün ve Şiir",
+      "score": 0.66,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "sosyolojinin-dallari",
+      "title": "Sosyolojinin dalları",
+      "score": 0.66,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

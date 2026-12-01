@@ -1,0 +1,50 @@
+{
+  "record_id": "cahiliye-donemi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "hilafet-2",
+      "title": "Hilâfet",
+      "score": 0.99,
+      "reason": "Ortak kavram: slam"
+    },
+    {
+      "id": "islam-kulturu",
+      "title": "İslam kültürü",
+      "score": 0.99,
+      "reason": "Ortak kavram: slam"
+    },
+    {
+      "id": "abbasiler",
+      "title": "Abbâsîler",
+      "score": 0.95,
+      "reason": "Ortak kavram: slam"
+    },
+    {
+      "id": "siilik",
+      "title": "Şiilik",
+      "score": 0.95,
+      "reason": "Ortak kavram: slam"
+    },
+    {
+      "id": "sitya-arkeoloji-muzesi",
+      "title": "Sitya Arkeoloji Müzesi",
+      "score": 0.92,
+      "reason": "Ortak kavram: temel"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "orta-cag-islam-dunyasinda-bilim",
+      "title": "Orta Çağ İslam dünyasında bilim",
+      "score": 0.92,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "arap-kisi",
+      "title": "Arap Kışı",
+      "score": 0.88,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

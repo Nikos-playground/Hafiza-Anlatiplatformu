@@ -1,0 +1,54 @@
+{
+  "id": "hukuk-fakultesi",
+  "type": "E5_Event",
+  "title": "Hukuk fakültesi",
+  "time_span": {
+    "begin": "1839",
+    "end": "1982"
+  },
+  "actors": [],
+  "place": "Osmanlı",
+  "discipline": "bilim",
+  "core_sentence": "Hukuk fakültesi, hukuk biliminin öğretildiği ve bu bilim içindeki çeşitli dallarda araştırmalar yapılan fakülte.",
+  "detail_sentences": [
+    "Hukuk fakültesi, hukuk biliminin öğretildiği ve bu bilim içindeki çeşitli dallarda araştırmalar yapılan fakülte.",
+    "Mezunları, avukatlık, hâkimlik, savcılık, hukuk danışmanlığı, noterlik, kaymakamlık ile diğer pek çok alakalı mesleği yapabilmektedir.",
+    "Osmanlı İmparatorluğu'nda uzun bir dönem kadı olabilmek için medreselerde eğitimi başarıyla tamamlamak gerekiyordu.",
+    "Tanzimat sonrası başlayan modernleşme hareketinin etkisiyle 1839 yılında Mekteb-i Maarif-i Adliye kuruldu.",
+    "Sonrasında kurulan diğer modern okullarda da hukuk eğitimine geniş yer verildi.",
+    "İlk hukuk okulu, şeyhülislamlık tarafından Muallimhane-i Nüvvâb adıyla 1855'te kuruldu.",
+    "Bu okullarla beraber farklı eğitimler de verilse de dönemin şartları gereği fazla devam edemedileri.",
+    "Türkiye'deki ilk tam nitelikli hukuk fakültesi Mekteb-i Hukuk-ı Şâhâne ise 1880'de kendi binasında kurularak eğitim öğretime başladı.",
+    "Bu okul bugün İstanbul Üniversitesi Hukuk Fakültesi olarak devam etmektedir.",
+    "Türkiye'de hukuk fakültesi eğitim süreleri 4 yıldır.",
+    "Cumhuriyet Döneminde yeni açılan ilk fakülte 1925'te kurulan Ankara Üniversitesi Hukuk Fakültesi'dir.",
+    "Ankara Üniversitesi Hukuk Fakültesi, 5 Kasım 1925 tarihinde Ankara Adliye Hukuk Mektebi adıyla, Atatürk tarafından kurulmuştur.",
+    "Konya Hukuk Mektebi ise 1907 yılında alınan bir kararla kurulmuş, 1908 yılında da eğitime başlamıştır.",
+    "Ege Üniversitesi Hukuk Fakültesi ise 1978 yılında kurulmuştur, 1982 yılında Dokuz Eylül Üniversitesi kurulması ile hukuk eğitimi bu üniversiteye geçmiştir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Hukuk_fak%C3%BCltesi?oldid=36434062",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:31:11Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Hukuk fakültesi](https://tr.wikipedia.org/wiki/Hukuk_fak%C3%BCltesi?oldid=36434062) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Hukuk fakültesi",
+    "oldid": 36434062,
+    "revision_timestamp": "2025-11-23T02:09:11Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Hukuk_fak%C3%BCltesi?oldid=36434062",
+    "redirected_from": "Hukuk fakültesi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Hukuk fakültesi",
+        "oldid": 36434062,
+        "permalink": "https://tr.wikipedia.org/wiki/Hukuk_fak%C3%BCltesi?oldid=36434062"
+      }
+    ],
+    "record_id": "hukuk-fakultesi"
+  }
+}

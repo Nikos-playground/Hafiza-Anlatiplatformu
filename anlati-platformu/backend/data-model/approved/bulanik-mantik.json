@@ -1,0 +1,72 @@
+{
+  "id": "bulanik-mantik",
+  "type": "E5_Event",
+  "title": "Bulanık mantık",
+  "time_span": {
+    "begin": "1965",
+    "end": "1965"
+  },
+  "actors": [],
+  "place": "Çin",
+  "discipline": "mantik",
+  "core_sentence": "Bulanık mantık, bulanık eseme ya da puslu mantık, 1965 yılında Lütfü Aliasker Zade'nin yayınladığı bir makalenin sonucu oluşmuş bir mantık yapısıdır.",
+  "detail_sentences": [
+    "Bulanık mantık, bulanık eseme ya da puslu mantık, 1965 yılında Lütfü Aliasker Zade'nin yayınladığı bir makalenin sonucu oluşmuş bir mantık yapısıdır.",
+    "ŞEN, Zekai (2004), Mühendislikte Bulanık Mantık ile Modelleme Prensipleri, Su Vakfı, 190 s.",
+    "Bir bulanık mantık uygulamasındaki sonuç, aynı girdiler olsa bile değişik bir sonuç döndürebilir ve bir öbek halinde veriyi alabilir.",
+    "Bulanık mantık bir yapay zekâ uygulaması oluşturma prensibidir.",
+    "Bulanık mantık, kesin çıktıyı elde etmek için girdi olasılıklarının seviyeleri üzerinde çalışır.",
+    "Bulanık mantık, donanım, yazılım veya her ikisinin bir kombinasyonunda uygulanabilir.",
+    "Bulanık mantık ticari ve pratik amaçlar için kullanışlıdır; makineleri ve tüketici ürünlerini kontrol edebilir, doğru akıl yürütmeyebilir, ancak kabul edilebilir mantık yürütebilir.",
+    "Bulanık mantık, ayrıca mühendislikteki belirsizlikle başa çıkmaya yardımcı olur.",
+    "Bulanık mantığın esnekliğinden dolayı, sadece kurallar ekleyerek veya silerek bir FLS'yi (bulanık mantık sistemi) değiştirebilirsiniz.",
+    "Bulanık Mantık Sistemleri kesin olmayan, bozuk, gürültülü giriş bilgileri alabilir.",
+    "ÖZLEM, Doğan (2000), Mantık Klasik/Sembolik Mantık, Mantık Felsefesi, İnkılap Kitabevi, İstanbul, 398 s.",
+    "Bulanık Mantık (Fuzzy Logic) nedir, nasıl çalışır, tarihi",
+    "Bulanık küme yaklaşımında üyelik değerleri [0,1] aralığında değerler almaktadır.",
+    "Klasik kümelerin aksine bulanık kümelerde elemanların (nesnelerin) üyelik dereceleri [0, 1] aralığında sonsuz sayıda değişebilir.",
+    "Kesin kümelerdeki soğuk-sıcak, hızlı-yavaş, aydınlık-karanlık gibi ikili değişkenler, bulanık kümelerde biraz soğuk, biraz sıcak, biraz karanlık gibi esnek niteleyicilerle genişletilerek gerçek dünya problemlerine benzetilir.",
+    "ŞEN, Zekai (2003), Modern Mantık, Bilge Kültür Sanat, 168 s.",
+    "Bulanık mantığın temeli bulanık küme ve alt kümelere dayanır.",
+    "Bulanık kümede her bir nesnenin bir üyelik derecesi vardır.",
+    "Bulanık mantıktaki özellik bunun haricinde verilen verilerin örnekleme mantığı ile alınması ve tümü simgelediği varsayımı yapılması ve buna göre bir olasılık değerinin elde edilmesidir.",
+    "Bulanık akıl yürütme içindeki matematiksel kavramlar çok basittir.",
+    "Matematiksel olarak ifade edildiğinde nesne küme ile olan üyelik ilişkisi bakımından kümenin elemanı ise \"1\", kümenin elemanı değilse \"0\" değerini alır.",
+    "Nesnenin üyelik derecesi, (0, 1) aralığında herhangi bir değer olabilir ve üyelik fonksiyonu M(x) ile gösterilir.",
+    "Örneğin; normal oda sıcaklığını 23 derece olarak kabul edersek klasik küme kuramına göre 23 derecenin üzerindeki sıcaklık derecelerini sıcak olarak kabul ederiz ve bu derecelerin sıcak kümesindeki üyelik dereceleri \"1\" olur.",
+    "23 altındaki sıcaklık dereceleri ise soğuktur ve sıcak kümesindeki üyelik dereceleri \"0\" olur.",
+    "Örneğin 14 derecelik sıcaklık için üyelik derecesi \"0\", 23 sıcaklık derecesi için üyelik değeri \"0,25\" olabilir.",
+    "Kesin kümelerden farkı ise böyle bir çatıda bilginin kaynağındaki küme üyeliğinin, kesin tanımlanmış ön koşullarının olmayışı ve değişkenlerin belli bir aralıkta bulunmasıdır.",
+    "Evrendekilerin tamamı hem (ya) tek (1) hem de (ya da) sonsuz eksi tektir (sonsuz - 1).",
+    "Sayısı belli olmayan veri yığını → Program → Girdilere ve varsayıma göre değişken bir veya birden fazla sonuç şeklindedir.",
+    "Klasik yaklaşımda bir nesne ya kümenin elemanıdır ya da değildir.",
+    "Soğuk kümesini temel aldığımızda bu değerler tersine döner.",
+    "Bunlar üyelik derecelerinin devamlı ve aralıksız bütünüyle bir kümedir.",
+    "Temel girdiler → Program → Sabit bir sonuç şeklindedir.",
+    "Küçük mikro denetleyicilerden büyük, ağa bağlı, iş istasyonu tabanlı denetim sistemlerine kadar çeşitli boyut ve yeteneklere sahip sistemlerde uygulanabilir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Bulan%C4%B1k_mant%C4%B1k?oldid=38207432",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Bulanık mantık](https://tr.wikipedia.org/wiki/Bulan%C4%B1k_mant%C4%B1k?oldid=38207432) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Bulanık mantık",
+    "oldid": 38207432,
+    "revision_timestamp": "2026-10-08T01:06:25Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Bulan%C4%B1k_mant%C4%B1k?oldid=38207432",
+    "redirected_from": "Bulanık mantık",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Bulanık mantık",
+        "oldid": 38207432,
+        "permalink": "https://tr.wikipedia.org/wiki/Bulan%C4%B1k_mant%C4%B1k?oldid=38207432"
+      }
+    ]
+  }
+}

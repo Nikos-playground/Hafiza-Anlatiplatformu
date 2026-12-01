@@ -1,0 +1,22 @@
+{
+  "id": "fixture-fair-use",
+  "type": "E5_Event",
+  "title": "Adil kullanım örnek medya",
+  "time_span": {"begin": "1950", "end": "1950"},
+  "actors": ["Örnek"],
+  "place": "Bilinmiyor",
+  "discipline": "antropoloji",
+  "core_sentence": "Bu medya kaydı adil kullanım gerekçesiyle onay kuyruğunda bekler.",
+  "detail_sentences": ["Onay gelene kadar yayına alınmaz."],
+  "references": [],
+  "source_url": "https://example.org/fair-use-ornek",
+  "license": "fair-use",
+  "license_verified": false,
+  "anonymized": false,
+  "collected_at": "2026-11-22T00:00:00Z",
+  "language": "tr",
+  "attribution_text": "Örnek kayıt; dış kaynaktan veri çekilmedi.",
+  "file_name": "Ornek_Medya.jpg",
+  "source_article": "Örnek Madde",
+  "fair_use_reason": "Test amaçlı adil kullanım gerekçesi"
+}

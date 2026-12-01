@@ -1,0 +1,55 @@
+{
+  "id": "zeynep-tufekci",
+  "type": "E5_Event",
+  "title": "Zeynep Tüfekçi",
+  "time_span": {
+    "begin": "2014",
+    "end": "2017"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "sosyoloji",
+  "core_sentence": "Zeynep Tüfekçi, teknolojinin siyaset ve toplum üzerine etkileri hakkında çalışmalar yapan Türk sosyal bilimci ve yazar.",
+  "detail_sentences": [
+    "Zeynep Tüfekçi, teknolojinin siyaset ve toplum üzerine etkileri hakkında çalışmalar yapan Türk sosyal bilimci ve yazar.",
+    "Kuzey Karolina Üniversitesi, Chapel Hill'in Enformasyon ve Kütüphane Bilimi Bölümü'nde öğretim üyeliği yapıyor.",
+    "Zeynep Tüfekçi aynı zamanda Harvard Üniversitesi'nde danışman öğretim üyeliği ve Princeton Üniversitesi'nde de araştırmacı olarak görev yapmaktadır.",
+    "Tüfekçi'nin araştırmaları teknoloji ile toplumun kesişme noktalarına odaklanıyor.",
+    "Toplumsal hareketler ve sosyal medyanın ilişkisi, özel hayat ve elektronik izleme ve sosyal etkileşim alanlarında akademik çalışmalar yapıyor.",
+    "Tüfekçi, The New York Times gazetesine aylık köşe yazıları yazıyor.",
+    "Tüfekçi, lisans derecesini İstanbul Üniversitesi Sosyoloji bölümünde aldı.",
+    "Ayrıca Boğaziçi Üniversitesi'nde Bilgisayar Mühendisliği bölümünde eğitim gördü.",
+    "Akademik kariyerinden önce bilgisayar programcısı olarak çalıştı.",
+    "Yüksek lisans ve doktorasını ise Austin Teksas Üniversitesi'nde yaptı.",
+    "Twitter and Tear Gas: The Power and Fragility of Networked Protest (Twitter ve Biber Gazı: Bağlantılı Protestoların Gücü ve Kırılganlığı) adlı kitabı Yale University Press tarafından 2017 yılında yayımlandı.",
+    "Tüfekçi, bu kitapta Mısır ve Türkiye'de yaptığı saha çalışmalarına dayanarak, 21. yüzyıldaki toplumsal hareketlerin dinamiklerini, güçlü ve zayıf yanlarını inceliyor.",
+    "Kullanıcıları izleyen, yargılayan ve onaylayan algoritmalarla ilgili bir sonraki kitabı ise Penguin Random House tarafından yayımlanacak.",
+    "Ayrıca, 2014, 2015 ve 2016 yıllarında düzenlenen TED Konferansları'nda yapay zeka ve çevrimiçi toplumsal değişim konularında konuşmalar yaptı.",
+    "Kuzey Karolina Üniversitesi, Chapel Hill internet sitesindeki sayfası"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Zeynep_T%C3%BCfek%C3%A7i?oldid=38483409",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:15:19Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Zeynep Tüfekçi](https://tr.wikipedia.org/wiki/Zeynep_T%C3%BCfek%C3%A7i?oldid=38483409) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Zeynep Tüfekçi",
+    "oldid": 38483409,
+    "revision_timestamp": "2026-11-05T21:58:39Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Zeynep_T%C3%BCfek%C3%A7i?oldid=38483409",
+    "redirected_from": "Zeynep Tüfekçi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Zeynep Tüfekçi",
+        "oldid": 38483409,
+        "permalink": "https://tr.wikipedia.org/wiki/Zeynep_T%C3%BCfek%C3%A7i?oldid=38483409"
+      }
+    ],
+    "record_id": "zeynep-tufekci"
+  }
+}

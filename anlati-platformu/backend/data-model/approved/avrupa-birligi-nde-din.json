@@ -1,0 +1,53 @@
+{
+  "id": "avrupa-birligi-nde-din",
+  "type": "E5_Event",
+  "title": "Avrupa Birliği'nde din",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "Roma",
+  "discipline": "din",
+  "core_sentence": "Avrupa Birliği'nde din ve dinlere bakış açısı her bir üye ülkeye göre değişiklik gösterir.",
+  "detail_sentences": [
+    "Avrupa Birliği'nde din ve dinlere bakış açısı her bir üye ülkeye göre değişiklik gösterir.",
+    "Halkının büyük çoğunluğu Hristiyanlık inancına bağlı olan Avrupa Birliği, var olan hiçbir din ile bağlantısı olmayan ve yaptığı anlaşma ve aldığı kararlarda herhangi bir dine değinmeyen laik bir örgütlenmedir.",
+    "Buna karşın üye ülkelerde devlete bağlı kiliselere rastlanmaktadır.",
+    "Avrupa Birliği'nde Hristiyanlık inancı Güney ve Orta Avrupa'da Roma Katolik mezhebi, Kuzey ve Batı Avrupa'da Protestanlık mezhebi ve Doğu Avrupa'da Ortodoksluk mezhebi olarak üç ana bölüm altında incelenebilir.",
+    "Doğu Avrupa'da ayrıca İslam da geniş kitlelerce uygulanan bir inançtır.",
+    "Birliğin aday üyesi Türkiye de Müslüman nüfusun çoğunlukta olduğu yerlerin başında gelmektedir.",
+    "Birlik üyesi Balkan ülkelerinde de önemli ölçüde Müslüman nüfus yaşamaktadır.",
+    "Bunun dışında son yıllarda Avrupa'ya Orta Doğu ve Mağrip ülkelerinden yaşanan göçlerden ötürü birlik içindeki Müslümanların sayısı hızla artmaktadır.",
+    "Avrupa Birliği sınırları içinde yaklaşık 20 milyon Müslüman'ın yaşadığı sanılmaktadır.Tüm Avrupa Birliği başkentlerinde en az bir cami bulunmaktadır.",
+    "Avrupa içinde giderek artan Müslüman nüfusun yarattığı karşı akım da, zaman zaman terörizm olayları ile birlikte anılan ve İslam dinine karşı oluşan İslamofobi olgusudur.",
+    "Dünya Savaşı öncesi, Holokost olayları gerçekleşmeden önce Avrupa'da 9 milyon civarı olduğu sanılan Yahudi nüfusu günümüzde 1 milyonu biraz aşmaktadır.",
+    "Bunun yarısından fazlası Fransa'da, 270 bin kadarı Birleşik Krallık'ta yaşamaktadır.",
+    "İslamofobi olgusuna benzer olarak, Avrupa'da Yahudilere karşı da antisemitizm akımı gelişmiştir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Avrupa_Birli%C4%9Fi%27nde_din?oldid=37474384",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:12:58Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Avrupa Birliği'nde din](https://tr.wikipedia.org/wiki/Avrupa_Birli%C4%9Fi%27nde_din?oldid=37474384) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Avrupa Birliği'nde din",
+    "oldid": 37474384,
+    "revision_timestamp": "2026-07-16T19:42:04Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Avrupa_Birli%C4%9Fi%27nde_din?oldid=37474384",
+    "redirected_from": "Avrupa Birliği'nde din",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Avrupa Birliği'nde din",
+        "oldid": 37474384,
+        "permalink": "https://tr.wikipedia.org/wiki/Avrupa_Birli%C4%9Fi%27nde_din?oldid=37474384"
+      }
+    ],
+    "record_id": "avrupa-birligi-nde-din"
+  }
+}

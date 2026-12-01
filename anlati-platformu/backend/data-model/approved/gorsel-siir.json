@@ -1,0 +1,53 @@
+{
+  "id": "gorsel-siir",
+  "type": "E5_Event",
+  "title": "Görsel şiir",
+  "time_span": {
+    "begin": "2000",
+    "end": "2000"
+  },
+  "actors": [],
+  "place": "Dünya",
+  "discipline": "edebiyat",
+  "core_sentence": "Görsel şiir (Latince: carmina figurata), dizelerin ve sözcüklerin sayfa üzerinde tipografik olarak somut bir nesne, sembol veya figürün (örneğin bir kadeh, ağaç, kalp veya haç) dış hatlarını oluşturacak biçimde düzenlendiği bir şiir türüdür.",
+  "detail_sentences": [
+    "Görsel şiir (Latince: carmina figurata), dizelerin ve sözcüklerin sayfa üzerinde tipografik olarak somut bir nesne, sembol veya figürün (örneğin bir kadeh, ağaç, kalp veya haç) dış hatlarını oluşturacak biçimde düzenlendiği bir şiir türüdür.",
+    "Bu sanatta dil, geleneksel mısra yapısından sıyrılarak çizgisel, görsel veya resimsel bir boyut kazanır.",
+    "Görsel şiirde metnin biçimsel dizilimi, şiirin anlamsal içeriğiyle doğrudan bir paralellik gösterir.",
+    "Bu yönüyle dilin yapısöküme uğratıldığı ve dilsel malzemenin kendisinin nesneleştiği Somut şiir kavramından ayrılır.",
+    "Görsel şiirde sözcükler dış dünyadaki bir nesneyi doğrudan taklit eder veya onun şeklini alır.",
+    "Görsel şiirde klasik söz dizimi ve doğrusal okuma (cümle takibi) büyük oranda korunurken, somut şiirde geleneksel dil yapısı reddedilir; dilin sadece görsel ve işitsel maddeselliği öne çıkar.",
+    "Görsel şiirin kökeni Antik Yunan edebiyatına (Simmias'ın balta ve kanat şeklindeki şiirleri) ve Hint edebiyatına kadar uzanır.",
+    "Okuyucu metni sadece okumaz, aynı zamanda bir görsel sanat eseri gibi inceler.",
+    "Türkiye'de ise özellikle 1960 sonrasında İlhan Berk gibi İkinci Yeni şairlerinin deneysel çalışmalarıyla karşılık bulmuş, 2000'li yıllardan itibaren dijital yayıncılığın ve grafik tasarım araçlarının gelişmesiyle avangart dergiler etrafında bağımsız bir tür olarak gelişimini sürdürmüştür.",
+    "Bu şiirler, kelimelerin sadece anlamsal ve işitsel değerleriyle değil; sayfa üzerindeki harf, tipografi, boşluk ve grafik düzenlemeleriyle doğrudan göze hitap edecek şekilde kurgulanırlar.",
+    "Somut şiirde ise dil temsili değildir; harfler, noktalama işaretleri ve kelimeler kendi anlamsal bağlamlarından koparılarak soyut ve geometrik bir kompozisyon oluşturur.",
+    "260-335 yılları arasında Konstantinopolis'te yaşamış Publius Optatianus Porphyrius, Büyük Konstantin döneminde bu gibi şiirleri üreten bir şair olarak nam salmıştır.",
+    "Orta Çağ ve Barok döneminde özellikle dini temaları (haç, kadeh vb.) görselleştirmek amacıyla yoğun bir şekilde kullanılmıştır.",
+    "Türk edebiyatında ise Divan şiirindeki \"müşeccer\" (ağaç şeklinde) şiirler ve harflerle yapılan biçimsel oyunlar türün erken örnekleri sayılır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/G%C3%B6rsel_%C5%9Fiir?oldid=37440388",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Görsel şiir](https://tr.wikipedia.org/wiki/G%C3%B6rsel_%C5%9Fiir?oldid=37440388) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Görsel şiir",
+    "oldid": 37440388,
+    "revision_timestamp": "2026-07-07T07:02:24Z",
+    "permalink": "https://tr.wikipedia.org/wiki/G%C3%B6rsel_%C5%9Fiir?oldid=37440388",
+    "redirected_from": "Görsel şiir",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Görsel şiir",
+        "oldid": 37440388,
+        "permalink": "https://tr.wikipedia.org/wiki/G%C3%B6rsel_%C5%9Fiir?oldid=37440388"
+      }
+    ]
+  }
+}

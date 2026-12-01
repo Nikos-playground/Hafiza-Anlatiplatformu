@@ -1,0 +1,50 @@
+{
+  "record_id": "huari-bumedyen-fen-ve-teknoloji-universitesi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "avrupa-da-bilim-ve-teknoloji",
+      "title": "Avrupa'da bilim ve teknoloji",
+      "score": 0.99,
+      "reason": "Ortak kavram: birçok"
+    },
+    {
+      "id": "karlsruhe-teknoloji-enstitusu",
+      "title": "Karlsruhe Teknoloji Enstitüsü",
+      "score": 0.99,
+      "reason": "Ortak kavram: den"
+    },
+    {
+      "id": "georgia-teknoloji-enstitusu",
+      "title": "Georgia Teknoloji Enstitüsü",
+      "score": 0.99,
+      "reason": "Ortak kavram: eğitim"
+    },
+    {
+      "id": "istanbul-saglik-ve-teknoloji-universitesi",
+      "title": "İstanbul Sağlık ve Teknoloji Üniversitesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: eski"
+    },
+    {
+      "id": "gazi-universitesi-fen-edebiyat-fakultesi",
+      "title": "Gazi Üniversitesi Fen Edebiyat Fakültesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: olmak"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "nobel-edebiyat-odulu-sahipleri-listesi",
+      "title": "Nobel Edebiyat Ödülü sahipleri listesi",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "johannes-gutenberg",
+      "title": "Johannes Gutenberg",
+      "score": 0.98,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

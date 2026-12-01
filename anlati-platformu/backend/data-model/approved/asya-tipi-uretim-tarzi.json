@@ -1,0 +1,54 @@
+{
+  "id": "asya-tipi-uretim-tarzi",
+  "type": "E5_Event",
+  "title": "Asya tipi üretim tarzı",
+  "time_span": {
+    "begin": "1850",
+    "end": "1930"
+  },
+  "actors": [],
+  "place": "Osmanlı",
+  "discipline": "sosyoloji",
+  "core_sentence": "Asya tipi üretim tarzı, Karl Marx tarafından 1850'lerde geliştirilmiş, Asya toplumlarında merkezî şehirlerde yaşayan despot yönetici sınıfın, köylerde yaşayan genellikle farklılaşmamış ve büyük oranda otarşik toplulukların sermaye fazlasını direkt olarak istimlak ettiğini öne süren bir teoridir.",
+  "detail_sentences": [
+    "Asya tipi üretim tarzı, Karl Marx tarafından 1850'lerde geliştirilmiş, Asya toplumlarında merkezî şehirlerde yaşayan despot yönetici sınıfın, köylerde yaşayan genellikle farklılaşmamış ve büyük oranda otarşik toplulukların sermaye fazlasını direkt olarak istimlak ettiğini öne süren bir teoridir.",
+    "Toplumsal üretim ve bunun yeniden üretimi dünyadaki bütün topluluklar için farklı iki ana yoldan gelişmiştir.",
+    "Bu yollardan bir tanesi klasik yoldur ve Avrupa'ya ve Japonya'ya özgü bir yapısı vardır; bu yapıya göre Avrupa'da toprak beyleri kendi denetimi altındaki bölgede toprağın sahibi olmaları nedeniyle bulundukları bölgede Kralın yetkilerini paylaşır ve kendi kendilerini yönetirlerdi, Feodalizm olarak adlandırılan bu üretim yapısı kapitalizmin klasik gelişme yoludur ve kapitalist üretim süreci bu yapı içerisinde meydana gelmiştir.",
+    "Ancak toplumsal gelişim aşaması özellikle Asya toplumlarında bu yoldan farklı bir seyir izlemiştir.",
+    "Asya toplumlarında (Hindistan,Çin,Osmanlı İmparatorluğu vs.) Avrupa'dakinin aksine merkezi otorite, gücünü muhafaza etmek ve yetkilerini paylaşmamak için ülke topraklarını belirli bir bireye ya da aileye mülk olarak devretmez ancak onun belirli şartlar altında ve kendisine bağlı kalacağına inanması suretiyle kullanma hakkını devrederdi, kullanma hakkına sahip olan kişi bu hakkını miras yoluyla da çocuklarına devredemezdi.",
+    "Böylece merkezi otorite, kullanma hakkını devreden anlaşmayı feshedip bu hakkı bir başka kişiye verebilirdi.",
+    "Bu nedenle doğu toplumlarında toprak, bireyin değil, devletin mülkiyetindeydi.",
+    "Bu durum devletin doğu toplumlarında Batı toplumlarına göre farklı algılanmasına neden olmuştur, Doğu toplumlarında Devlet \"tanrısal bir güce\" sahiptir ve asla sarsılmaz bir yapısı vardır.",
+    "Bu iki üretim yapısındaki mülkiyet farklılığı bu toplumların sosyal ve psikolojik yapılarını da farklılaştırmıştır.",
+    "Bu üretim yapısının en belirgin özelliği toprağın mülkiyet yoluyla çocuklara devredilememesi nedeniyle bir sermaye birikimine müsaade etmemesidir, Avrupa, kapitalizmin gelişim süreci içerisinde miras hakkına sahip olmasından ötürü sermaye birikimini daha hızlı bir biçimde sağlayabilmiştir.",
+    "Asya tipi üretim tarzı (ATÜT), Marksist ve Marksist olmayan çeşitli kişilerce tartışılmış bir konudur.",
+    "ATÜT'nın örnek verilmiş toplumların gerçekliği ile uyuşup uyuşmadığı hususu tarzın geçerliliğinin sorgulanmasına neden olmuştur.",
+    "Tarihçiler, ATÜT'ın Çin ve Hint tarihini yorumlamasının doğruluğunu sorgulamıştır.",
+    "Teori Sovyetler Birliği'nde 1930'lardan itibaren reddedilmiş ve yasaklanmıştır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Asya_tipi_%C3%BCretim_tarz%C4%B1?oldid=32651346",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:49:09Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Asya tipi üretim tarzı](https://tr.wikipedia.org/wiki/Asya_tipi_%C3%BCretim_tarz%C4%B1?oldid=32651346) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Asya tipi üretim tarzı",
+    "oldid": 32651346,
+    "revision_timestamp": "2024-05-01T14:16:07Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Asya_tipi_%C3%BCretim_tarz%C4%B1?oldid=32651346",
+    "redirected_from": "Asya tipi üretim tarzı",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Asya tipi üretim tarzı",
+        "oldid": 32651346,
+        "permalink": "https://tr.wikipedia.org/wiki/Asya_tipi_%C3%BCretim_tarz%C4%B1?oldid=32651346"
+      }
+    ],
+    "record_id": "asya-tipi-uretim-tarzi"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "id": "norokimya",
+  "type": "E5_Event",
+  "title": "Nörokimya",
+  "time_span": {
+    "begin": "1856",
+    "end": "1972"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "bilim",
+  "core_sentence": "Nörokimya, sinir sisteminin fizyolojisini kontrol eden ve etkileyen nörotransmitterler ve psikofarmasötikler ve nöropeptitler gibi diğer molekülleri içeren kimyasalların incelenmesidir.",
+  "detail_sentences": [
+    "Nörokimya, sinir sisteminin fizyolojisini kontrol eden ve etkileyen nörotransmitterler ve psikofarmasötikler ve nöropeptitler gibi diğer molekülleri içeren kimyasalların incelenmesidir.",
+    "Sinirbilim içindeki bu alan nörokimyasalların nöronların, sinapsların ve sinir ağlarının çalışmasını nasıl etkilediğini inceler.",
+    "Nörokimyagerler, sinir sistemindeki organik bileşiklerin biyokimyasını ve moleküler biyolojisini ve bunların kortikal plastisite, nörogenez ve nöral farklılaşma gibi nöral süreçlerdeki rollerini analiz eder.",
+    "Nörokimya bir bilim olarak tanınması nispeten yeniyken, nörokimyanın ardındaki fikir 18. yüzyıldan bu yana vardır.",
+    "Başlangıçta, beynin periferik sinir sisteminden ayrı bir varlık olduğu düşünülüyordu.",
+    "1856'dan itibaren, bu fikri çürüten bir dizi araştırma vardı.",
+    "Beynin kimyasal yapısı, periferik sinir sisteminin yapısı ile neredeyse aynıydı.",
+    "Nörokimya çalışmasında ileriye doğru ilk büyük adım \"beyin kimyası\" alanındaki öncülerden biri olan Johann Ludwig Wilhelm Thudichum'dan geldi.",
+    "Birçok nörolojik hastalığın beyindeki kimyasal dengesizliğe katkıda bulunabileceğini öne süren ilklerden biriydi.",
+    "Ayrıca kimyasal yollarla nörolojik hastalıkların büyük çoğunluğunun tamamen iyileştirilebilmese bile tedavi edilebileceğine inanan ilk bilim adamlarından biriydi.",
+    "1950'lerde nörokimya tanınmış bir bilimsel araştırma disiplini haline geldi. .",
+    "Nörokimyanın bir disiplin olarak kurulması, 1954'te yayınlanan ilk sempozyum hacmi Gelişen Sinir Sisteminin Biyokimyası olarak adlandırılan bir dizi \"Uluslararası Nörokimyasal Sempozyuma\" dayanmaktadır.",
+    "Bu toplantılar Uluslararası Nörokimya Derneği ve Amerikan Nörokimya Derneği'nin kurulmasına yol açtı.",
+    "Bu erken toplantılar, asetilkolin, histamin, P maddesi ve serotonin gibi olası nörotransmiter maddelerin geçici doğasını tartıştı.",
+    "1972'ye gelindiğinde fikirler daha somutlaştı.",
+    "Beyin işlevini değiştirmek için kimyasalların kullanılmasındaki ilk büyük başarılardan biri L-DOPA deneyi idi.",
+    "1961'de Walter Burkmayer, Parkinson Hastalığı olan bir hastaya L-DOPA enjekte etti.",
+    "Enjeksiyondan kısa bir süre sonra hastanın titremelerde ciddi bir azalma oldu ve hasta kaslarını uzun süre yapamadıkları şekilde kontrol edebildi.",
+    "Etki 2.5 saat içinde zirve yaptı ve yaklaşık 24 saat sürdü."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/N%C3%B6rokimya?oldid=37118943",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:48:45Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Nörokimya](https://tr.wikipedia.org/wiki/N%C3%B6rokimya?oldid=37118943) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Nörokimya",
+    "oldid": 37118943,
+    "revision_timestamp": "2026-05-03T21:24:22Z",
+    "permalink": "https://tr.wikipedia.org/wiki/N%C3%B6rokimya?oldid=37118943",
+    "redirected_from": "Nörokimya",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Nörokimya",
+        "oldid": 37118943,
+        "permalink": "https://tr.wikipedia.org/wiki/N%C3%B6rokimya?oldid=37118943"
+      }
+    ],
+    "record_id": "norokimya"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "record_id": "ekonomi-sinifi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "fransiz-1789",
+      "title": "Fransız Devrimi",
+      "score": 0.88,
+      "reason": "Ortak kavram: avrupa"
+    },
+    {
+      "id": "endustri-ekonomi",
+      "title": "Endüstri (ekonomi)",
+      "score": 0.86,
+      "reason": "Ortak kavram: genellikle"
+    },
+    {
+      "id": "dorothy-e-smith",
+      "title": "Dorothy E. Smith",
+      "score": 0.82,
+      "reason": "Ortak kavram: dolayı"
+    },
+    {
+      "id": "abdulmecid",
+      "title": "Abdülmecid",
+      "score": 0.82,
+      "reason": "Ortak kavram: dışarıdan"
+    },
+    {
+      "id": "klasik-mantik",
+      "title": "Klasik mantık",
+      "score": 0.8,
+      "reason": "Ortak kavram: genellikle"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "divan-edebiyati",
+      "title": "Divan edebiyatı",
+      "score": 0.75,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bin-dokuz-yuz-seksen-dort",
+      "title": "Bin Dokuz Yüz Seksen Dört",
+      "score": 0.75,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

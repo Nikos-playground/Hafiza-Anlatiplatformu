@@ -1,0 +1,49 @@
+{
+  "record_id": "ciragan-sarayi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "abdurrahman-seref",
+      "title": "Abdurrahman Şeref",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ahmet-refik-altinay",
+      "title": "Ahmet Refik Altınay",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bezmialem-sultan",
+      "title": "Bezmiâlem Sultan",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "mehmed-kadri-pasa",
+      "title": "Mehmed Kadri Paşa",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "mesrutiyet-1876",
+      "title": "I. Meşrutiyet",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ortakoy-camii-silivri",
+      "title": "Ortaköy Camii (Silivri)",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "sabit-noyan",
+      "title": "Sabit Noyan",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

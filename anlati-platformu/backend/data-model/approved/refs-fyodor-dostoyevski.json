@@ -1,0 +1,50 @@
+{
+  "record_id": "fyodor-dostoyevski",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "dostoyevski-1866",
+      "title": "Dostoyevski: Suç ve Ceza",
+      "score": 0.99,
+      "reason": "Ortak kavram: kitabı"
+    },
+    {
+      "id": "fyodor-dostoyevski-bibliyografyasi",
+      "title": "Fyodor Dostoyevski bibliyografyası",
+      "score": 0.99,
+      "reason": "Ortak kavram: kitabı"
+    },
+    {
+      "id": "vladimir-solovyov-filozof",
+      "title": "Vladimir Solovyov (filozof)",
+      "score": 0.99,
+      "reason": "Ortak kavram: rusça"
+    },
+    {
+      "id": "sophie-piccard",
+      "title": "Sophie Piccard",
+      "score": 0.97,
+      "reason": "Ortak kavram: rusça"
+    },
+    {
+      "id": "rus-1917",
+      "title": "Rus Devrimi",
+      "score": 0.89,
+      "reason": "Ortak kavram: başladı"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "vladimir-lenin",
+      "title": "Vladimir Lenin",
+      "score": 0.79,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ispanya",
+      "title": "İspanya",
+      "score": 0.73,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

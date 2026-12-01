@@ -1,0 +1,50 @@
+{
+  "record_id": "azerbaycan-edebiyati-muzesi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "bursa-arkeoloji-muzesi",
+      "title": "Bursa Arkeoloji Müzesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: kurulan"
+    },
+    {
+      "id": "usak-arkeoloji-muzesi",
+      "title": "Uşak Arkeoloji Müzesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: müzesi"
+    },
+    {
+      "id": "aydin-arkeoloji-muzesi",
+      "title": "Aydın Arkeoloji Müzesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: kurulan"
+    },
+    {
+      "id": "bilim-muzesi",
+      "title": "Bilim müzesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: kurulan"
+    },
+    {
+      "id": "guney-kore",
+      "title": "Güney Kore",
+      "score": 0.99,
+      "reason": "Ortak kavram: cumhuriyeti"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "pamukkale-arkeoloji-muzesi",
+      "title": "Pamukkale Arkeoloji Müzesi",
+      "score": 0.96,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "turkiye-buyuk-millet-meclisi",
+      "title": "Türkiye Büyük Millet Meclisi",
+      "score": 0.81,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

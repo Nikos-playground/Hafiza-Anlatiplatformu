@@ -1,0 +1,67 @@
+{
+  "id": "dunya-mirasi",
+  "type": "E5_Event",
+  "title": "Dünya Mirası",
+  "time_span": {
+    "begin": "1972",
+    "end": "2024"
+  },
+  "actors": [],
+  "place": "Çin",
+  "discipline": "tarih",
+  "core_sentence": "Dünya Mirası, UNESCO tarafından listelenen, özel kültürel veya fiziksel öneme sahip yerlerden (orman, dağ, göl, ada, çöl, anıt, kompleks veya şehir gibi) her birine verilen addır.",
+  "detail_sentences": [
+    "Dünya Mirası, UNESCO tarafından listelenen, özel kültürel veya fiziksel öneme sahip yerlerden (orman, dağ, göl, ada, çöl, anıt, kompleks veya şehir gibi) her birine verilen addır.",
+    "Genel Kurul tarafından seçilen 21 UNESCO üyesi ülkenin oluşturduğu Dünya Miras Komitesi tarafından yönetilen uluslararası Dünya Mirası Programı bu listeyi güncellemektedir.",
+    "Ülkelere göre bakıldığında İtalya, sahip olduğu 60 Dünya Mirası ile ilk sırada yer almaktadır.",
+    "İki uluslararası kuruluş, Dünya Mirası Komitesine yeni belirlemeler için önerilerde bulunur.",
+    "Komite, Dünya Mirası Listesine hangi aday gösterilen özelliklerin ekleneceğini belirlemek için yılda bir kez toplanır; bazen kararını erteler veya alanı aday gösteren ülkeden daha fazla bilgi ister.",
+    "Program, 16 Kasım 1972'de UNESCO tarafından kabul edilen Dünya Kültürel ve Doğal Mirasının Korunmasına Dair Sözleşme ile kurulmuştur.",
+    "16 Kasım 1972'de UNESCO tarafından kabul edilen Dünya Kültürel ve Doğal Mirasının Korunmasına Dair Sözleşme, 17 Aralık 1975'te yürürlüğe girdi.",
+    "Program, insanlığın ortak mirası için kültürel veya doğal öneme sahip alanları listeler, adlandırır ve korur.",
+    "Listelenen alanlar, bazı koşullar altında Dünya Miras Fonu'ndan para alabilmektedir.",
+    "Daha sonra, bu listeden seçilen alanları Uluslararası Anıtlar ve Sitler Konseyi ve Dünya Doğa ve Doğal Kaynakları Koruma Birliği tarafından değerlendirilen bir Adaylık Dosyasına yerleştirebilir.",
+    "2024 yılı sonu itibarıyla 168 ülkede 952'si kültürel, 231'i doğal ve 40'ı karma olmak üzere listelenmiş 1.223 alan bulunmaktadır.",
+    "2004'ün sonuna kadar kültürel miraslar için altı kriter, doğal miraslar için dört kriter bulunmaktaydı.",
+    "18 Ağustos 2023 itibarıyla 195 devlet sözleşmenin tarafıdır.",
+    "Yaşamış canlıların kalıntıları, devam eden jeolojik olaylar ve yer şekillerinin gelişimi gibi Dünya'nın doğal tarihine ilişkin eşsiz önemde bilgilere sahip olması;",
+    "Günümüzde 195 devlet tarafından onaylanan sözleşme, en fazla devletin taraf olduğu uluslararası belgeler arasındadır.",
+    "Ardından, sırasıyla Çin (59), Almanya (54), Fransa (53), İspanya (50), Hindistan (43) ve Meksika (35) gelmektedir.",
+    "Bir ülke öncelikle Geçici Liste olarak bilinen bir belgede önemli kültürel ve doğal alanlarını tanımlamalıdır.",
+    "On seçim kriteri vardır - bir alan listeye dahil edilmek için en az birini karşılamalıdır.",
+    "Aday gösterilen alanlar \"üstün evrensel değere\" sahip olmalı ve on kriterden en az birini sağlamalıdır.",
+    "Belli bir zaman diliminde veya kültürel mekânda, mimarinin veya teknolojinin, anıtsal sanatların gelişiminde, şehirlerin planlanmasında veya peyzajların yaratılmasında, insani değerler arasındaki önemli etkileşimi göstermesi;",
+    "Bir ülke, ilk önce Geçici Listesine dahil edilmemiş alanları aday gösteremez.",
+    "Kültürel bir gelenek veya yaşayan ya da kayıp bir uygarlığın tek veya en azından istisnai tanıklığını yapması; İnsanlık tarihinin belli dönemi veya dönemlerini gösteren, üstün bir bina çeşidi, mimari veya teknolojik bütün veya tabiat örneği olması;",
+    "İnsanlık tarihinin bir veya birden fazla anlamlı dönemini temsil eden yapı tipinin ya da mimari veya teknolojik peyzaj topluluğunun değerli bir örneğini sunması;",
+    "Bir veya daha fazla kültürü temsil eden geleneksel insan yerleşimine veya toprağın kullanımına ilişkin önemli bir örnek sunması ve özellikle bu örneğin, geri dönüşü olmayan değişimlerin etkisiyle dayanıklılığını yitirmesi;",
+    "İstisnai düzeyde evrensel bir anlam taşıyan olaylar veya yaşayan gelenekler, fikirler, inançlar veya sanatsal ve edebî eserlerle doğrudan veya somut olarak bağlantılı olması.",
+    "Doğanın bir harikasına veya eşsiz bir güzelliğe ve estetik öneme sahip doğal alanlar olması;",
+    "Ekolojik ve biyolojik olarak hâlâ bozulmamış bir karasal, denizel veya tatlı su ekosistemine veya önemli hayvan ve bitki topluluklarına ev sahipliği yapması;",
+    "Özellikle tehlikedeki veya bilimsel açıdan önemli bir biyolojik çeşitlilik için en önemli ve en belirgin doğal habitatlara ev sahipliği yapması."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/D%C3%BCnya_Miras%C4%B1?oldid=38046474",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Dünya Mirası](https://tr.wikipedia.org/wiki/D%C3%BCnya_Miras%C4%B1?oldid=38046474) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Dünya Mirası",
+    "oldid": 38046474,
+    "revision_timestamp": "2026-09-23T06:33:27Z",
+    "permalink": "https://tr.wikipedia.org/wiki/D%C3%BCnya_Miras%C4%B1?oldid=38046474",
+    "redirected_from": "Dünya Mirası",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Dünya Mirası",
+        "oldid": 38046474,
+        "permalink": "https://tr.wikipedia.org/wiki/D%C3%BCnya_Miras%C4%B1?oldid=38046474"
+      }
+    ]
+  }
+}

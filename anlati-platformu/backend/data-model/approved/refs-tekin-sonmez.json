@@ -1,0 +1,49 @@
+{
+  "record_id": "tekin-sonmez",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "acik-metin",
+      "title": "Açık metin",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "adolfo-bioy-casares",
+      "title": "Adolfo Bioy Casares",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "agah-sirri-levend",
+      "title": "Agâh Sırrı Levend",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ahmet-necdet-sozer",
+      "title": "Ahmet Necdet Sözer",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "akbaba-dergi",
+      "title": "Akbaba (dergi)",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "alaaddin-in-lambasi",
+      "title": "Alâaddin'in Lambası",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "albert-camus",
+      "title": "Albert Camus",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

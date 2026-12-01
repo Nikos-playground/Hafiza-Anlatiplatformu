@@ -1,0 +1,50 @@
+{
+  "record_id": "turbofan",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "bilim-ucak-jet-1939",
+      "title": "Jet Motoru: Whittle",
+      "score": 0.99,
+      "reason": "Ortak kavram: test"
+    },
+    {
+      "id": "cernobil-faciasi",
+      "title": "Çernobil Faciası",
+      "score": 0.99,
+      "reason": "Ortak kavram: nedeniyle"
+    },
+    {
+      "id": "guney-afrika-cumhuriyeti-nde-covid-19-pandemisi",
+      "title": "Güney Afrika Cumhuriyeti'nde COVID-19 pandemisi",
+      "score": 0.99,
+      "reason": "Ortak kavram: bilinen"
+    },
+    {
+      "id": "yeni-ekonomi",
+      "title": "Yeni ekonomi",
+      "score": 0.99,
+      "reason": "Ortak kavram: eden"
+    },
+    {
+      "id": "fars-edebiyati",
+      "title": "Fars edebiyatı",
+      "score": 0.92,
+      "reason": "Ortak kavram: ancak"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "akiskanlar-mekanigi-tarihi",
+      "title": "Akışkanlar mekaniği tarihi",
+      "score": 0.9,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kuyruklu-yildiz",
+      "title": "Kuyruklu yıldız",
+      "score": 0.9,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

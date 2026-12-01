@@ -1,0 +1,58 @@
+{
+  "id": "sahelanthropus-tchadensis",
+  "type": "E5_Event",
+  "title": "Sahelanthropus tchadensis",
+  "time_span": {
+    "begin": "2001",
+    "end": "2020"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "antropoloji",
+  "core_sentence": "Sahelanthropus tchadensis (\"Sahel insanı\"), yaklaşık 7 milyon yıl önce, Çad'da yaşamış bir temel hominin türüdür.",
+  "detail_sentences": [
+    "Sahelanthropus tchadensis (\"Sahel insanı\"), yaklaşık 7 milyon yıl önce, Çad'da yaşamış bir temel hominin türüdür.",
+    "Sahelanthropusun şempanzeninkinden ayrılmış insan soy ağacının en eski temsilcisi olduğu düşünülmektedir.",
+    "Dik yürümek, bu türün ormanlar ve otlaklar da dahil olmak üzere çeşitli habitatlarda hayatta kalmasına yardımcı olmuş olabilir.",
+    "Paleoantropologlarca 2001'de Çad'ın kuzeyindeki Djurab (Curab) Çölü'ndeki zorlu çalışmalar sonrasında bulunan fosile yerel dilde kurak mevsimde doğan çocuklara takılan Toumai adı verilirken bilimsel ad olarak Sahelanthropus tchadensis ismi verilmiştir.",
+    "Tip örneğinin kafatası neredeyse tamamen düzleştirildi, bu nedenle orijinal hacmi ve sayısız kemik parçasının tam düzeni, Université de Poitiers'den Michel Brunet ve Patrick Vignaud'un etrafındaki grup tarafından yeniden inşa edilmek zorunda kaldı.",
+    "İlk tanımlandığında, yaklaşık olarak bugün yaşayan bir şempanzeninkine karşılık gelen 320 ila 380 santimetreküplük varsayılan bir iç hacim gösterildi.",
+    "George Washington Üniversitesi'nden paleoantropolog Bernard Wood, ilk tanımla ilgili bir yorumda, tip örneğini \"dikkate değer bir mozaik şekli\" olarak tanımladı: \"Arkadan bakıldığında bir şempanzeye benziyor, önden bakıldığında ise 1,75 milyon yaşında bir Australopithecus gibi görünebilir.\" 2005'teki bir analizde de kafatası hacmi 360–370&nbsp;cm³ olarak hesaplandı.",
+    "İnsan benzeri bir türün dik bir pozisyonda hareket ettiğinin en eski kanıtlarından bazıları Sahelanthropustan gelir.",
+    "Foramen magnum (omuriliğin beyinden kafatasından çıktığı büyük açıklık) insansı maymunlara veya insanlar dışındaki diğer primatlara göre daha ileride (kafatasının alt tarafında) bulunur.",
+    "Bu özellik, Sahelanthropusun başının muhtemelen iki ayak üzerinde yürümekle ilişkili olarak dik bir vücut üzerinde tutulduğunu gösterir.",
+    "Bununla birlikte, 2020'de örneğin femuru analiz edildi ve Sahelanthropusun iki ayaklı olmadığı bulundu.",
+    "Sahelanthropus tchadensis, muhtemelen kendisinden yaklaşık bir milyon yıl sonra yaşamış olan bir hominin türü olan Orrorin ile ilişkili olan şempanze-insan ayrışması zamanına yakın yaşadı.",
+    "Eskiden yaşamış ilk iki ayaklı avustralopitesin olduğu düşünülüyordu.",
+    "Bir başka olasılık da, Toumaï'nin ne insanların ne de şempanzelerin atası olmadığı, daha çok Gorillini (goriller ve Chororapithecus) soyunun erken bir temsilcisi olduğudur.",
+    "Orrorin tugenensisin kaşifleri Brigitte Senut ve Martin Pickford, S. tchadensisin özelliklerinin bir dişi ön-goril ile tutarlı olduğunu öne sürdüler.",
+    "Bu iddia desteklense bile bulgu önemini kaybetmeyecektir, çünkü şu anda Afrika'nın herhangi bir yerinde çok az şempanze, insan veya gorilin atası olabilecek fosil bulunmuştur.",
+    "Dolayısıyla S. tchadensis, şempanzelerin ve insanların veya sadece şempanzelerin ya da gorillerin bir atası/akrabasıysa, onların soyunun bilinen en eski üyesini temsil eder.",
+    "Guy ve meslektaşları tarafından yapılan analize göre oluşturulmuş kladogram: Galeri."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında. Artık cümleler denetimde kaldırıldı.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Sahelanthropus_tchadensis?oldid=33096181",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:18:23Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Sahelanthropus tchadensis](https://tr.wikipedia.org/wiki/Sahelanthropus_tchadensis?oldid=33096181) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Sahelanthropus tchadensis",
+    "oldid": 33096181,
+    "revision_timestamp": "2024-06-11T12:08:53Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Sahelanthropus_tchadensis?oldid=33096181",
+    "redirected_from": "Sahelanthropus tchadensis",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Sahelanthropus tchadensis",
+        "oldid": 33096181,
+        "permalink": "https://tr.wikipedia.org/wiki/Sahelanthropus_tchadensis?oldid=33096181"
+      }
+    ],
+    "record_id": "sahelanthropus-tchadensis"
+  }
+}

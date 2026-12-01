@@ -1,0 +1,49 @@
+{
+  "id": "alain-filozof",
+  "type": "E5_Event",
+  "title": "Alain (filozof)",
+  "time_span": {
+    "begin": "1868",
+    "end": "1951"
+  },
+  "actors": [],
+  "place": "Dünya",
+  "discipline": "felsefe",
+  "core_sentence": "Asıl adı Émile Chartier olan filozof Yüksek Öğretmen Okulu Felsefe Bölümü'nü bitirdi, yükseköğrenim kurumlarında öğretim görevlisi olma hakkını veren agresyon sınavlarını başarıyla verdi. Rouen'de ve Paris'teki IV.",
+  "detail_sentences": [
+    "Asıl adı Émile Chartier olan filozof Yüksek Öğretmen Okulu Felsefe Bölümü'nü bitirdi, yükseköğrenim kurumlarında öğretim görevlisi olma hakkını veren agresyon sınavlarını başarıyla verdi. Rouen'de ve Paris'teki IV.",
+    "Alain'in düşünceleri, somut gerçeklere dayalı Descartesçi bir hümanizma olarak tanıtlanabilir.",
+    "Émile-Auguste Chartier ( ; 3 Mart 1868 - 2 Haziran 1951), Fransız felsefeci, eğitimci ve yazardır.",
+    "1917 Quatre-vingt-un Chapitres sur l'esprit et les passions",
+    "1918 Petit Traité d'Harmonie pour les aveugles (in braille)",
+    "1925 Propos sur les pouvoirs - Eléments d'une doctrine radicale",
+    "1925 Souvenirs concernant Jules Lagneau",
+    "1926 Le citoyen contre les pouvoirs",
+    "Henri Lisesi'nde felsefe öğretmenliği yapmayı yeğledi, işini emeklilik yaşına kadar aksatmadan sürdürdü.",
+    "Modern dünyanın düzeninde gizlenen her çeşit baskıya kuşkuyla bakar; kudretin çekiciliğine karşı bireyin özgürlüğünü, iktidara karşı da yurttaşı savunur."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Alain_(filozof)?oldid=38412792",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Alain (filozof)](https://tr.wikipedia.org/wiki/Alain_(filozof)?oldid=38412792) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Alain (filozof)",
+    "oldid": 38412792,
+    "revision_timestamp": "2026-11-01T19:47:19Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Alain_(filozof)?oldid=38412792",
+    "redirected_from": "Alain (filozof)",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Alain (filozof)",
+        "oldid": 38412792,
+        "permalink": "https://tr.wikipedia.org/wiki/Alain_(filozof)?oldid=38412792"
+      }
+    ]
+  }
+}

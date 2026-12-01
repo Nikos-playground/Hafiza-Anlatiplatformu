@@ -1,0 +1,50 @@
+{
+  "record_id": "thomas-jefferson",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "bagimsizlik-1776",
+      "title": "Amerikan Bağımsızlık Bildirgesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: biri"
+    },
+    {
+      "id": "nancy-cartwright-filozof",
+      "title": "Nancy Cartwright (filozof)",
+      "score": 0.99,
+      "reason": "Ortak kavram: den"
+    },
+    {
+      "id": "irak-2003",
+      "title": "Irak Savaşı",
+      "score": 0.99,
+      "reason": "Ortak kavram: john"
+    },
+    {
+      "id": "bilim-uzay-1969",
+      "title": "Ay'a İniş: Apollo 11",
+      "score": 0.99,
+      "reason": "Ortak kavram: üçüncü"
+    },
+    {
+      "id": "dokuzeylul-2001",
+      "title": "11 Eylül saldırıları",
+      "score": 0.99,
+      "reason": "Ortak kavram: karşı"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "ay-1969",
+      "title": "Ay'a iniş",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kongre",
+      "title": "Kongre",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

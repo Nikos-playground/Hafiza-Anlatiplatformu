@@ -1,0 +1,50 @@
+{
+  "record_id": "malazgirt",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "sokrates-in-yargilanmasi",
+      "title": "Sokrates'in yargılanması",
+      "score": 0.99,
+      "reason": "Ortak kavram: adlı"
+    },
+    {
+      "id": "islam-tarihi",
+      "title": "İslam tarihi",
+      "score": 0.99,
+      "reason": "Ortak kavram: tarihi"
+    },
+    {
+      "id": "islamiyet-oncesi-turk-edebiyati",
+      "title": "İslamiyet öncesi Türk edebiyatı",
+      "score": 0.99,
+      "reason": "Ortak kavram: ait"
+    },
+    {
+      "id": "kaliforniya-teknoloji-enstitusu",
+      "title": "Kaliforniya Teknoloji Enstitüsü",
+      "score": 0.96,
+      "reason": "Ortak kavram: ağırlık"
+    },
+    {
+      "id": "bilim-climate-2023",
+      "title": "İklim Krizi: Küresel Isınma",
+      "score": 0.95,
+      "reason": "Ortak kavram: önceki"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "troya-tarihi-milli-parki",
+      "title": "Troya Tarihî Millî Parkı",
+      "score": 0.94,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kita-felsefesi",
+      "title": "Kıta felsefesi",
+      "score": 0.91,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

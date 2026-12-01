@@ -1,0 +1,50 @@
+{
+  "record_id": "mada-adasi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "rus-edebiyati",
+      "title": "Rus edebiyatı",
+      "score": 0.99,
+      "reason": "Ortak kavram: göç"
+    },
+    {
+      "id": "troya-tarihi-milli-parki",
+      "title": "Troya Tarihî Millî Parkı",
+      "score": 0.99,
+      "reason": "Ortak kavram: içerisinde"
+    },
+    {
+      "id": "chapultepec",
+      "title": "Chapultepec",
+      "score": 0.88,
+      "reason": "Ortak kavram: adıyla"
+    },
+    {
+      "id": "turkiye-de-arkeoloji",
+      "title": "Türkiye'de arkeoloji",
+      "score": 0.86,
+      "reason": "Ortak kavram: sınırları"
+    },
+    {
+      "id": "turkiye-cumhuriyeti-anayasasi",
+      "title": "Türkiye Cumhuriyeti Anayasası",
+      "score": 0.8,
+      "reason": "Ortak kavram: nda"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "japonya",
+      "title": "Japonya",
+      "score": 0.76,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "heterodoks-ekonomi",
+      "title": "Heterodoks ekonomi",
+      "score": 0.74,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

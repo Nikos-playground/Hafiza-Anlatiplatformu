@@ -1,0 +1,19 @@
+{
+  "record_id": "ivan-bunin",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "dostoyevski-1866",
+      "title": "Dostoyevski: Suç ve Ceza",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "tolstoy-1869",
+      "title": "Tolstoy: Savaş ve Barış",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

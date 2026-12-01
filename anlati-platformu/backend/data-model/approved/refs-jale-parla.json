@@ -1,0 +1,31 @@
+{
+  "record_id": "jale-parla",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "ahmet-hamdi-tanpinar",
+      "title": "Ahmet Hamdi Tanpınar",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "cevdet-kudret",
+      "title": "Cevdet Kudret",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "nesir",
+      "title": "Nesir",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "tahsin-yazici-akademisyen",
+      "title": "Tahsin Yazıcı (akademisyen)",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

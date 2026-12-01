@@ -1,0 +1,50 @@
+{
+  "record_id": "marcus-junius-brutus",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "jul-sezar-suikasti",
+      "title": "Jül Sezar suikastı",
+      "score": 0.99,
+      "reason": "Ortak kavram: sırasında"
+    },
+    {
+      "id": "roma-cumhuriyeti",
+      "title": "Roma Cumhuriyeti",
+      "score": 0.99,
+      "reason": "Ortak kavram: sonunda"
+    },
+    {
+      "id": "kore-1950",
+      "title": "Kore Savaşı",
+      "score": 0.9,
+      "reason": "Ortak kavram: savaşı"
+    },
+    {
+      "id": "tubitak-bilim-odulu",
+      "title": "TÜBİTAK Bilim Ödülü",
+      "score": 0.9,
+      "reason": "Ortak kavram: toplam"
+    },
+    {
+      "id": "amerika-birlesik-devletleri",
+      "title": "Amerika Birleşik Devletleri",
+      "score": 0.89,
+      "reason": "Ortak kavram: etti"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "ucak",
+      "title": "Uçak",
+      "score": 0.84,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "truva-savasi",
+      "title": "Truva Savaşı",
+      "score": 0.83,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "science",
+  "type": "E5_Event",
+  "title": "Science",
+  "time_span": {
+    "begin": "1880",
+    "end": "2015"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "bilim",
+  "core_sentence": "Science, Amerikan Bilimde İlerleme Derneği'nin akademik dergisidir ve dünyanın en prestijli bilimsel dergilerinden biri olarak kabul edilmektedir.",
+  "detail_sentences": [
+    "Science, Amerikan Bilimde İlerleme Derneği'nin akademik dergisidir ve dünyanın en prestijli bilimsel dergilerinden biri olarak kabul edilmektedir.",
+    "İlk kez 1880'de yayımlanan hakemli dergi haftalık olarak yayınlanmakta ve yaklaşık olarak 130.000 abonesi bulunmaktadır.",
+    "Uluslararası yayımı ve internet üzerinden görüntülenme ile geniş bir kitleye ulaşmakta ve bir milyona yakın okuyucusu olduğu tahmin edilmektedir.",
+    "Derginin esas odaklandığı alan önemli orijinal bilimsel araştırmalar ve araştırma eleştirileridir, ancak Science aynı zamanda bilim ile ilgili haberleri, bilim politikaları hakkındaki düşünceleri ve bilim insanlarını ilgilendiren diğer konuları ve bilim ve teknolojinin geniş etki alanındaki diğer konuları da yayımlamaktadır.",
+    "Birçok bilimsel dergi tek bir konuya odaklanmasına rağmen Science ve rakibi Nature bütün bilimsel disiplinler ile ilgilenmektedir.",
+    "Science son birkaç on yıl içinde biyoteknoloji ve genetik alanındaki ilerlemeler nedeniyle biyoloji ve yaşam bilimlerine ayrı bir önem vermektedir.",
+    "Sciencein 2014 için etki faktörü 33.611'di (Thomson ISI).",
+    "Science dergisi 1880 yılında gazeteci John Michels tarafından kurulmuştur.",
+    "Science dergisi kurulumunda Thomas Edison ve Alexander Graham Bell tarafından finansal olarak desteklenmiştir.",
+    "Dergi, yeterli miktarda aboneye ulaşamadığı için 1882 yılında yayınlarını sonlandırmıştır.",
+    "Yayınların sonlanmasından bir sene sonra derginin yayın hakları Alexander Graham Bell tarafından satın alınmıştır.",
+    "Satın alma işlemlerinden sonra derginin yayınları tekrar başlamıştır.",
+    "Devam eden maddi zorluklar sebebinden derginin yayın hakları psikiyatrist James McKeen Cattell'e satılmıştır.",
+    "Cattell'ın 1944'te vefatının ardından, dergi 1956'da Graham DuShane editör olarak göreve gelene kadar tutarlı bir editöryel varlık göstermedi.",
+    "1958'de, DuShane'ın liderliği altında, Science, The Scientific Monthly dergisini bünyesine katarak derginin tirajını %62'den fazla artırarak 38.000'den 61.000'e çıkardı.",
+    "Neptünyum'un ortak keşfedenlerinden biri olan fizikçi Philip Abelson, 1962'den 1984'e kadar editör olarak hizmet verdi.",
+    "Abelson döneminde, inceleme sürecinin verimliliği artırıldı ve yayın uygulamaları güncellendi.",
+    "Bu süre zarfında, Apollo programı misyonlarına dair makaleler ve AIDS ile ilgili ilk raporlardan bazıları yayımlandı.",
+    "Şubat 2001'de, insan genomu projesinin taslak sonuçları Nature ve Science tarafından eşzamanlı olarak yayımlandı; Science, Celera Genomics makalesini ve Nature, kamu fonlarıyla desteklenen İnsan Genom Projesi'ni yayımladı.",
+    "2007'de, Science (Nature ile birlikte) İletişim ve İnsanlık dalında Asturias Prensliği Ödülü'nü aldı.",
+    "2015'te, AAAS'ın baş icra direktörü ve Science'ın icra yayıncısı olan Rush D.",
+    "Holt Jr., derginin giderek daha uluslararası bir nitelik kazandığını belirtti."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Science?oldid=36866570",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:28:44Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Science](https://tr.wikipedia.org/wiki/Science?oldid=36866570) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Science",
+    "oldid": 36866570,
+    "revision_timestamp": "2026-03-04T17:54:50Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Science?oldid=36866570",
+    "redirected_from": "Science",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Science",
+        "oldid": 36866570,
+        "permalink": "https://tr.wikipedia.org/wiki/Science?oldid=36866570"
+      }
+    ],
+    "record_id": "science"
+  }
+}

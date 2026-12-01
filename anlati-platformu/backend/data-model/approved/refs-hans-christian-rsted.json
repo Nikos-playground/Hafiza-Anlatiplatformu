@@ -1,0 +1,49 @@
+{
+  "record_id": "hans-christian-rsted",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "astronom",
+      "title": "Astronom",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "avogadro-sayisi",
+      "title": "Avogadro sayısı",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bernoulli-ilkesi",
+      "title": "Bernoulli ilkesi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bireysel-silahlanma-hakki",
+      "title": "Bireysel silahlanma hakkı",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bitki-bilim-kutuphanesi",
+      "title": "Bitki bilim kütüphanesi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "biyolog",
+      "title": "Biyolog",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "biyolojik-determinizm",
+      "title": "Biyolojik determinizm",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

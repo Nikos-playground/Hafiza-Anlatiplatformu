@@ -1,0 +1,55 @@
+{
+  "id": "cagrisimcilik",
+  "type": "E5_Event",
+  "title": "Çağrışımcılık",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "felsefe",
+  "core_sentence": "Çağrışımcılık, felsefede ve spiritüalizmde, aklın genel işleyişini düşünce çağrışımlarına indirgemeye çalışan doktrinlere verilen genel addır.",
+  "detail_sentences": [
+    "Çağrışımcılık, felsefede ve spiritüalizmde, aklın genel işleyişini düşünce çağrışımlarına indirgemeye çalışan doktrinlere verilen genel addır.",
+    "Düşün çağrışımı, aklımızın içinde, bir imge veya düşüncenin başka bir şeyi çağırması, anımsatması anlamına gelir.",
+    "Bu düşüncelerin ve imlerin, hangi sebeplerden ötürü ve hangi bağlantılar dolayısıyle zihnimizde meydana geldikleri sorusunu ilk ortaya atan Aristoteles, hatırlatmaya yardımcı olan 3 çeşit çağrışım bağıntısını ayırt etmiştir: Benzerlik, bitişiklik ve karşıtlık.",
+    "Çağrışımcı filozoflar için, düşüncelerin çağrışımı, tekı düşünsel yenidir.",
+    "Karakter (kişilik), hatıraların bir çağrışımıdır; genel bir kavram (sözgelimi genel bir düşün) benzerliklerinin birbirine yaklaştırdığı (bir sıralı) tikel tasarıdır.",
+    "Özellikle Hume, sebep ve sonuç arasında hiçbir düşüncelilik gereklilik bulunmadığını söyler ve gerekliliğin, alışkanlıkla pekişmiş ve bitişikliğe dayanan yalın bir çağrışım olduğunu iddia eder.",
+    "Fransız filozof Hippolyte Taine, \"De l'intelligence\" isimli eserinde \"canlı bedenin, karşılıklı olarak birbirlerine bağımlı bir hücreler öbeği oluşu gibi, etkin zihin de, karşılıklı olarak bağımlı imgelerin bir öbeğidir ve her iki durumda da birlik, bir uyum ve sonuçtan başka bir şey değildir.\" demiştir.",
+    "Freud ise, yaygın olarak benimsenmiş olan çağrışımdan, gözü pek bir varsayımla değişikliğe uğratarak faydalanmıştır.",
+    "Ona göre, zihnimizdeki çağrışımsal zincirlenmeler kısmen bilincin yüzeyinde yayılan ögelerden oluşurlar, ancak bilinçaltına bastırılmış diğer ögelere bağlıdırlar ve birincilerden yola çıkılarak, psikanaliz uygulaması yoluyla ikincilere ulaşılabilir.",
+    "Lakin Freud, söz konusu zincirlenmeleri, bireyin savunma mekanizmasına uyarak oluşan ve çözülen, karmaşık ve esnek zincirler olarak görmektedir.",
+    "Modern ruhbilim, çağrışımcılığın önemine vurgu yapmak ile birlikte, indirgemeci adıyla nitelediği bakış açısını eleştirmektedir.",
+    "Reddedilmesi olanaksız bir olay olan çağrışım, zihinsel aktivitenin tümünü açıklayamaz.",
+    "Çağrışım, davranışın ilk basamağıdır ve buna dayanılarak kurulan yapılar, gelişme hallerinde ondan uzaklaşırlar.",
+    "Hayal kurmayı seven bir kişinin, kendini düşüncelerine bırakması ile zor bir sorunun çözümüne dikkatle yönelen bir kimsenin düşüncesi arasındaki fark, bunu açıkça gösterir.",
+    "Sade çağrışımın yerine, zihin geçer."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/%C3%87a%C4%9Fr%C4%B1%C5%9F%C4%B1mc%C4%B1l%C4%B1k?oldid=37428016",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:22:04Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Çağrışımcılık](https://tr.wikipedia.org/wiki/%C3%87a%C4%9Fr%C4%B1%C5%9F%C4%B1mc%C4%B1l%C4%B1k?oldid=37428016) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Çağrışımcılık",
+    "oldid": 37428016,
+    "revision_timestamp": "2026-07-04T08:06:40Z",
+    "permalink": "https://tr.wikipedia.org/wiki/%C3%87a%C4%9Fr%C4%B1%C5%9F%C4%B1mc%C4%B1l%C4%B1k?oldid=37428016",
+    "redirected_from": "Çağrışımcılık",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Çağrışımcılık",
+        "oldid": 37428016,
+        "permalink": "https://tr.wikipedia.org/wiki/%C3%87a%C4%9Fr%C4%B1%C5%9F%C4%B1mc%C4%B1l%C4%B1k?oldid=37428016"
+      }
+    ],
+    "record_id": "cagrisimcilik"
+  }
+}

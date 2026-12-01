@@ -1,0 +1,50 @@
+{
+  "record_id": "jul-sezar-in-kulturel-tasviri",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "jul-sezar-in-rubicon-u-gecisi",
+      "title": "Jül Sezar'ın Rubicon'u geçişi",
+      "score": 0.99,
+      "reason": "Ortak kavram: adlı"
+    },
+    {
+      "id": "sezar-mo44",
+      "title": "Sezar'ın öldürülmesi",
+      "score": 0.99,
+      "reason": "Ortak kavram: tarihinin"
+    },
+    {
+      "id": "bilim-tarihi",
+      "title": "Bilim tarihi",
+      "score": 0.99,
+      "reason": "Ortak kavram: kültürel"
+    },
+    {
+      "id": "gaius-cassius-longinus",
+      "title": "Gaius Cassius Longinus",
+      "score": 0.98,
+      "reason": "Ortak kavram: adlı"
+    },
+    {
+      "id": "ilahi-komedya-1321",
+      "title": "İlahi Komedya: yüz kantoluk yolculuk (1321)",
+      "score": 0.87,
+      "reason": "Ortak kavram: biri"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "augustus-mo30",
+      "title": "Augustus ve Pax Romana",
+      "score": 0.84,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kant-1781",
+      "title": "Kant'ın Eleştiri'si",
+      "score": 0.84,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

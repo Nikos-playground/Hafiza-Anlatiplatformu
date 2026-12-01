@@ -1,0 +1,54 @@
+{
+  "id": "gosta-mittag-leffler",
+  "type": "E5_Event",
+  "title": "Gösta Mittag-Leffler",
+  "time_span": {
+    "begin": "1865",
+    "end": "1922"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "mantik",
+  "core_sentence": "Magnus Gustaf Mittag-Leffler, İsveçli bir matematikçiydi.",
+  "detail_sentences": [
+    "Magnus Gustaf Mittag-Leffler, İsveçli bir matematikçiydi.",
+    "Matematiksel katkıları, esas olarak bugün karmaşık analiz olarak adlandırılan fonksiyonlar teorisi ile bağlantılıdır.",
+    "Mittag-Leffler, okul müdürü John Olof Leffler ve Gustava Wilhelmina Mittag 'ın oğlu olarak Stockholm'de doğdu; daha sonra babasının soyadına annesinin evlilik öncesi soyadını ekledi.",
+    "Kız kardeşi yazar Anne Charlotte Leffler'dı.",
+    "1865'te Uppsala Üniversitesi'ne kaydoldu, doktorasını tamamladı.",
+    "1872'de ve aynı yıl üniversitede doçent oldu.",
+    "Aynı zamanda Stockholms ulusunun (1872-1873) küratörü (başkanı) idi.",
+    "Daha sonra Paris, Göttingen ve Berlin'e gitti ve Weierstrass'ın yanında çalıştı.",
+    "Daha sonra 1877'den 1881'e kadar Helsinki Üniversitesi'nde matematik profesörü (Lorenz Lindelöf'ün halefi olarak) ve ardından Stockholm Üniversite Koleji'nde (daha sonra Stockholm Üniversitesi) ilk matematik profesörü olarak görev aldı; 1891'den 1892'ye kadar kolej başkanıydı ve 1911'de sandalyesinden emekli oldu.",
+    "Mittag-Leffler iş hayatına atıldı ve kendi başına başarılı bir iş insanı oldu, ancak Avrupa'daki ekonomik çöküş 1922'de servetini sildi.",
+    "İsveç Kraliyet Bilimler Akademisi (1883), Finlandiya Bilimler ve Edebiyat Derneği (1878, daha sonra Onursal üye), Uppsala'daki İsveç Kraliyet Bilimler Derneği, Lund'daki Kraliyet Fizyografi Derneği (1906) ve Londra Kraliyet Derneği (1896) ve Paris'teki Académie des sciences dahil olmak üzere yaklaşık 30 yabancı bilim Derneği üyesiydi.",
+    "Oxford Üniversitesi ve diğer bazı üniversitelerde fahri doktora yaptı.",
+    "Mittag-Leffler, kadın haklarının ikna edici bir savunucusuydu ve Sofya Kovalevskaya'yı Stockholm'de tam bir matematik profesörü haline getirmede etkili oldu.",
+    "1903'te Nobel ödülü Komitesinin bir üyesi olarak, Komiteyi sadece Pierre yerine Marie ve Pierre Curie'ye ortaklaşa Fizik ödülü vermeye teşvik etmekten sorumluydu."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/G%C3%B6sta_Mittag-Leffler?oldid=36177244",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T21:12:57Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Gösta Mittag-Leffler](https://tr.wikipedia.org/wiki/G%C3%B6sta_Mittag-Leffler?oldid=36177244) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Gösta Mittag-Leffler",
+    "oldid": 36177244,
+    "revision_timestamp": "2025-10-13T20:33:44Z",
+    "permalink": "https://tr.wikipedia.org/wiki/G%C3%B6sta_Mittag-Leffler?oldid=36177244",
+    "redirected_from": "Gösta Mittag-Leffler",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Gösta Mittag-Leffler",
+        "oldid": 36177244,
+        "permalink": "https://tr.wikipedia.org/wiki/G%C3%B6sta_Mittag-Leffler?oldid=36177244"
+      }
+    ],
+    "record_id": "gosta-mittag-leffler"
+  }
+}

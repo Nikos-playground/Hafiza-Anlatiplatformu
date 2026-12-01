@@ -1,0 +1,57 @@
+{
+  "id": "de-natura-deorum",
+  "type": "E5_Event",
+  "title": "De Natura Deorum",
+  "time_span": {
+    "begin": "1880",
+    "end": "1933"
+  },
+  "actors": [],
+  "place": "Roma",
+  "discipline": "din",
+  "core_sentence": "De Natura Deorum (Tanrıların Doğası Üzerine), Romalı akademik şüpheci filozof Cicero'nun MÖ 45 yılında yazdığı felsefi bir diyalogdur.",
+  "detail_sentences": [
+    "De Natura Deorum (Tanrıların Doğası Üzerine), Romalı akademik şüpheci filozof Cicero'nun MÖ 45 yılında yazdığı felsefi bir diyalogdur.",
+    "Epikürcülük, Stoacılık ve akademik şüphecilik gibi Helenistik felsefelerin teolojik görüşlerini ele alan üç kitaptan oluşmaktadır.",
+    "De Natura Deorum, Cicero'nun MÖ 43'teki ölümünden önceki iki yıl içinde yazdığı felsefi eserler grubuna aittir.",
+    "De Natura Deorum 'un başlangıcında, bunları hem Jül Sezar'ın egemenliğinin kendisini düşürdüğü siyasi hareketsizlikten kurtulmak hem de kızı Tullia'nın ölümünün neden olduğu üzüntüden uzaklaşmak için yazdığını belirtir.",
+    "Diyaloğun Roma'da Gaius Aurelius Cotta'nın evinde gerçekleştiği varsayılır.",
+    "Diyalogda bir konsül yerine bir pontifex olarak adlandırılmaktadır.",
+    "MÖ 82'den kısa bir süre sonra pontifex oldu ve MÖ 75'te konsül olarak atandı.",
+    "Diyalogda bir dinleyici olarak bulunan Cicero, Atina'dan MÖ 77'de döndüğüne göre, diyalogun geçtiği kurgusal vakit, Cicero'nun yaklaşık otuz yaşında, Cotta'nın ise kırk sekiz yaşlarında olduğu MÖ 77 ile 75 yılları arasına tarihlendirilebilir.",
+    "Kitap, Cicero tarafından hiç gözden geçirilmediğini ve ölümünden sonra yayımlandığını gösteren çeşitli belirsizlikler ve tutarsızlıklar içerir.",
+    "İçeriği açısından, Cicero büyük ölçüde daha önceki Yunan kaynaklarından alıntı yapmıştır ancak Cicero'nun bağımsız olarak yazan kaynakları aceleyle bir araya getirmesi, eserin bütünlükten yoksun olmasına yol açmıştır ve bir konuşmacının dile getirdiği noktalar, bazen sonraki konuşmacılar tarafından karşılık bulmaz.",
+    "Cicero, bu eserinde MÖ 1. yüzyılda bilinen gezegenleri, o zamanki adlarını kullanarak sıralamıştı: ...Yunanların Fainon (Aydınlatan) adını verdikleri, Saturnus’un yıldızı denilen şu yıldız dünyaya en uzak yıldızdır (...) Bunun altında ise dünyaya daha yakın olan Faeton (Işıltılı) adı verilen Iuppiter’in yıldızı hareket eder ve on iki burcun izlediği yörüngeyi on iki yılda tamamlar, seyri sırasında Saturnus yıldızının gösterdiği çeşitliliğin aynısını sergiler.",
+    "M. TVLLI CICERONIS DE NATVRA DEORVM AD M. BRVTVM LIBER PRIMVS M. TVLLI CICERONIS DE NATVRA DEORVM AD M. BRVTVM LIBER SECVNDVS M. TVLLI CICERONIS DE NATVRA DEORVM AD M. BRVTVM LIBER TERTIVS De natura deorum, libri tres (cilt 1) (Cambridge, Univ.",
+    "Press 1880–1885) De natura deorum, libri tres (cilt 2) (Cambridge, Univ.",
+    "Press 1880–1885) De natura deorum, libri tres (cilt 3) (Cambridge, Univ.",
+    "Francis Brooks (Londra: Methuen, 1896) De Natura Deorum; Academica, H.",
+    "Rackham'ın İngilizce çevirisiyle (1933) Loeb Klasik Kütüphanesi.",
+    "Yonge tarafından yapılmış kelimesi kelimesine çevirisi içinde yer almaktadır; çeviride bazı notlar ve Latinceden alıntılar da bulunmaktadır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/De_Natura_Deorum?oldid=33762080",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:51:09Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - De Natura Deorum](https://tr.wikipedia.org/wiki/De_Natura_Deorum?oldid=33762080) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "De Natura Deorum",
+    "oldid": 33762080,
+    "revision_timestamp": "2024-09-07T02:40:20Z",
+    "permalink": "https://tr.wikipedia.org/wiki/De_Natura_Deorum?oldid=33762080",
+    "redirected_from": "De Natura Deorum",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "De Natura Deorum",
+        "oldid": 33762080,
+        "permalink": "https://tr.wikipedia.org/wiki/De_Natura_Deorum?oldid=33762080"
+      }
+    ],
+    "record_id": "de-natura-deorum"
+  }
+}

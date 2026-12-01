@@ -1,0 +1,68 @@
+{
+  "id": "adli-bilimler",
+  "type": "E5_Event",
+  "title": "Adli bilimler",
+  "time_span": {
+    "begin": "1374",
+    "end": "1880"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "sosyoloji",
+  "core_sentence": "Adli bilimler veya kriminalistik, maddi gerçeğin ortaya çıkarılmasıyla suçların ve hukuki uyuşmazlıkların çözümüne çalışılan bilimler demeti.",
+  "detail_sentences": [
+    "Adli bilimler veya kriminalistik, maddi gerçeğin ortaya çıkarılmasıyla suçların ve hukuki uyuşmazlıkların çözümüne çalışılan bilimler demeti.",
+    "Kimi kaynaklarda \"bilimsel polislik\" olarak da nitelenmektedir.",
+    "Ceza hukuku ve medeni hukuk konularında hukuki karar almayı destekler.",
+    "Özellikle ceza soruşturması sırasında, kabul edilebilir delillere ve ceza muhakemesine ilişkin yasal standartlara tabidir.",
+    "DNA analizi, parmak izi, kan lekesi model analizi, ateşli silahlar, balistik, toksikoloji ve yangın enkazı analizi gibi çok sayıda uygulamanın kullanıldığı geniş bir alandır.",
+    "Kriminalistik adı, \"suç\" () sözcüğünden türetilmiştir ve her ne kadar kriminoloji ile karıştırılsa da bu iki saha, amaç ve nitelik bakımından birbirinden ayrılır.",
+    "Ne var ki adli bilimler, kriminolojiyi geniş kapsamlı olarak ele alan bazı kaynaklarca \"uygulamalı kriminoloji\" alanına da dahil edilir.",
+    "Adli bilimler kendi başına bir bilim dalı değil, adli amaçlar doğrultusunda pek çok farklı disiplinin bir araya geldiği bir çatı yapıdır.",
+    "Bunlar tıp, fizik, kimya, biyoloji, jeoloji gibi fen bilimleri ya da psikoloji, dilbilim gibi sosyal bilim alanlarından olabilirler.",
+    "Adli bilimler; suçlunun ortaya çıkarılması kadar, masumların hatalı biçimde suçlanmasını veya cezalandırılmasını önlemeye de yarar.",
+    "Suç ve uyuşmazlık konuları, adli bilimler çerçevesinde bir \"olay\" olarak ele alınır ve yalnızca gerçeğin ne olduğu araştırılır.",
+    "Bu gerçeğin hukuki yorum ve değerlendirmesi ise yargı faaliyeti çerçevesinde soruşturma ve kovuşturma makamlarının görev ve yetkisidir.",
+    "Bu çerçevede çalışmalar yürüterek gerçeğin ortaya çıkarılmasına çalışan kimselere ise \"bilirkişi\" veya \"uzman\" denilir.",
+    "Adli bilimler, hukuk ile çeşitli başka bilim dallarının ilişkisinden doğar ve ilk olarak Milattan Önce 3000 civarında, Antik Mısır'da adli tıp ile ortaya çıkmıştır.",
+    "Bugün adli bilimlerle ilgili olarak akla gelen ilk kavramın adli tıp olması da bu çok eski ve yaygın ilişki olarak ifade edilir.",
+    "Yeni yöntem, yaklaşım ve bilim dallarının adli bilimler çatısı altında kullanılması; geçen 5000 yıllık süreçte adli bilim uzmanlarının karşı karşıya kaldıkları olayların karmaşıklığının sonucudur.",
+    "Ne var ki bu ilerleme, doğrudan ve sadece adli bilimler yapısıyla ilgili değildir.",
+    "Bu çerçevede başvurulan, yöntemlerinden faydalanılan alanlardaki her bir gelişme, adli bağlamlarda da etkili olmaktadır.",
+    "Bugüne dek bilinen ilk otopsi, 1374 yılında Fransa'da yapıldı.",
+    "17. yüzyıl sonları itibarıyla adli tıp alanında gelişmeler kaydedildi ve 1785 yılında Prag Üniversitesi'nde \"adli tıp ve polis tıbbı\"na dair bir araştırma ve öğretim yapısı oluşturuldu.",
+    "Yine bu süreçte adli toksikoloji sahası ortaya çıktı.",
+    "Hindistan'da memur olarak çalışan William J.",
+    "Herschel, insanların parmak izlerinin birbirlerine benzemediğini ve bu izlerin zamanla değişmediğini tespit etti.",
+    "Bu süreçte Henry Faulds da Herschel'den ayrı olarak aynı tespiti yaptı ve keşfi, 1880 yılında Nature dergisinde yayımlandı.",
+    "Parmak izi çalışmalarının kurucularından biri olarak kabul edilen Francis Galton, mumyaların parmak izlerinin, ölümden sonra dahi değişmediğini keşfetti.",
+    "Avusturyalı avukat Hans Gross, tanık beyanlarının güvenilmezliği dolayısıyla gerçeğin bilimsel olarak ispatlanması gerektiğini savunarak; 1891 yılında delillerin değerlendirilmesiyle ilgili bilgiler içeren kılavuz niteliğindeki \"Adli Bilimlerin El Kitabı\" () kitabını yayımladı.",
+    "Fransız polis Alphonse Bertillon ise insanların fiziksel özelliklerini esas alarak kimlik tespitine yarayan antropometrik ölçüm sistemini ve sabıka fotoğrafı sistemini geliştirdi.",
+    "Edmond Locard, kendi adıyla anılan değişim prensibi gibi, 20. yüzyılın başlarında olay yeri inceleme ve kriminalistik konularında ilk sistemli çalışmaları yaptı."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Adli_bilimler?oldid=35681254",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:50:01Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Adli bilimler](https://tr.wikipedia.org/wiki/Adli_bilimler?oldid=35681254) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Adli bilimler",
+    "oldid": 35681254,
+    "revision_timestamp": "2025-07-13T15:12:53Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Adli_bilimler?oldid=35681254",
+    "redirected_from": "Adli bilimler",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Adli bilimler",
+        "oldid": 35681254,
+        "permalink": "https://tr.wikipedia.org/wiki/Adli_bilimler?oldid=35681254"
+      }
+    ],
+    "record_id": "adli-bilimler"
+  }
+}

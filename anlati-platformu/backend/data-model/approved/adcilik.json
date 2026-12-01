@@ -1,0 +1,66 @@
+{
+  "id": "adcilik",
+  "type": "E5_Event",
+  "title": "Adcılık",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "felsefe",
+  "core_sentence": "Adcılık veya nominalizm; kavramların, sözcüklerin, tanımların, tasarımların, hatta konuşulan dillerin yani tümellerin gerçek ya da nesnel hiçbir varlığının veya anlamının bulunmadığını öne süren felsefe anlayışı.",
+  "detail_sentences": [
+    "Adcılık veya nominalizm; kavramların, sözcüklerin, tanımların, tasarımların, hatta konuşulan dillerin yani tümellerin gerçek ya da nesnel hiçbir varlığının veya anlamının bulunmadığını öne süren felsefe anlayışı.",
+    "Bu anlayışa göre, yukarıda sözü geçen, kullandığımız tüm bu sınıflandırıcı semboller insanların onlara yüklediği anlamlar doğrultusunda varlık ve değer kazanır.",
+    "Başka bir deyişle tümellerin gerçek olmadığını birer addan ibaret olduklarını öne süren adcılık akımı, gerçekçilik karşıtı felsefe akımıdır.",
+    "Adcılığa göre tümeller seslerden ibarettir ve bu sesler düşünceleri adlandırmak için kullanılır, onların gerçeklikleri yoktur.",
+    "Tümellerin yalnızca birer imge ya da simge olarak anlaşılması mümkündür, dolayısıyla da onlara bir gerçeklik atfedilemez.",
+    "Latincede \"ad\" kelimesinin karşılığı olan \"nomen\" sözcüğünden türetilmiştir ve \"nominalizm\" kavramına denk düşer.",
+    "Adcılık anlayışı Antik Çağ felsefesinde Sofistler ile Antisthenes tarafından temellerinin atıldığı, sonrasında Stoacıların ve nihayet son dönem Orta Çağ düşünürlerinin geliştirdiği bir anlayış olmakla birlikte, 17. ve 18. yüzyıl İngiliz Deneycileri Locke, Berkeley ve Hume ile bazı 20. yüzyıl mantıkçı olgucularının da oldukça ilgilendiği bir öğretidir.",
+    "Adcılık anlayışı kapsamında özellikle Orta Çağ'da en çok tartışılan konuların başında \"Tümeller Tartışması\", bu tartışmaya damgasını vuran filozofların başında ise Petrus Abelardus gelir.",
+    "Nitekim Abelardus, asıl tartışmayı başlatan kişi olarak anılmaktadır.",
+    "Hocaları Champeauxlu Guillaume ile Compiègneli Roscelinus'un tümeller hakkındaki görüşlerini reddederek bu konuda kendine özgü bir anlayış ortaya koymuş, kavramcılık teorisini ortaya atmıştır.",
+    "Abelardus'tan sonra tümeller sorununa eğilen filozofların en önemlileri ise \"Nesneleri gerekmedikçe çoğaltmayınız\" sözüyle varlıkbilgisel tutumluluk ilkesini geliştiren Ockhamlı William, tümellerin gerçek dünyadaki şeylerin özelliklerine atıfta bulunan isimler dışında hiç var olmadıklarını savunan John Duns Scotus ve İngiliz filozof Thomas Hobbes sayılabilir.",
+    "Adcılığa göre gerçek olan bu dünyadaki tikel varlıklardır.",
+    "Adların ya da kavramların nesnelerle ilişkileri nedensiz ve rastlantısaldır.",
+    "Bu şekilde söz konusu tartışmaların ve felsefi eğiliminin günümüzdeki dilbilimsel ve felsefi tartışmalara uzandığı söylenebilir.",
+    "Bu düşünce ilk olarak Orta Çağ döneminde şekillenmiştir ve din tartışmalarında önemli bir yeri vardır.",
+    "Nitekim adcılığın tümeller üzerine kurulu Hristiyanlık düşüncesinde sarsıcı etkileri olmuştur.",
+    "Tümeller sorununa yönelik tartışmaların en iyi görülebileceği yerlerden biri Boethius'un tümellerin varlıkbilgisel değergesi bağlamında Porphyrios'un Isagoge'si üstüne yaptığı ayrıntılı yorumdur.",
+    "Gerçekçilik-adcılık tartışmasında adcılığın üstünlük kazanması ve güçlenmesi Ockhamlı William sayesinde olmuştur.",
+    "Ockhamlı William özellikle kavramsal adcılığın temsilcisidir.",
+    "Adcılık felsefi tartışmalarda gerçekçiliğin karşısına çıkar; bu anlamda Thomas Aquinas'ın kavramsal gerçekçiliğine karşılık Ockhamlı William kavramsal adcılığı öne sürer ve buna göre kavramların gerçeklikle doğrudan bağı kesilir.",
+    "Adcılık kavramlar ve gerçekler arasına kategorik bir ayrım koyduğundan dolayı, bilgi ile inanç, akıl ile iman arasına da ayrım getirmiş olur.",
+    "Böylece adcılık güçlendikçe hem felsefi hem de siyasi alanda etkili olmuştur.",
+    "Soyut inanıştan deneysel bilime doğru geçişte adcılığın felsefi müdahaleleri etkili olmuştur.",
+    "Öte yandan William, Papa'nın mutlak egemenliğine karşı çıkan bir düşünürdü ve Fransisken mezhebine mensuptu.",
+    "Adcılık ve Ockhamlı William bu anlamda Martin Luther'i ve Protestanlığın oluşumunu öncelemişlerdir.",
+    "Daha da ötesi sekülarizmin ve Rönesans'ın meydana gelişinde doğrudan etkili bir akımdır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Adc%C4%B1l%C4%B1k?oldid=35775087",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:16:53Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Adcılık](https://tr.wikipedia.org/wiki/Adc%C4%B1l%C4%B1k?oldid=35775087) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Adcılık",
+    "oldid": 35775087,
+    "revision_timestamp": "2025-08-07T11:42:29Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Adc%C4%B1l%C4%B1k?oldid=35775087",
+    "redirected_from": "Adcılık",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Adcılık",
+        "oldid": 35775087,
+        "permalink": "https://tr.wikipedia.org/wiki/Adc%C4%B1l%C4%B1k?oldid=35775087"
+      }
+    ],
+    "record_id": "adcilik"
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "id": "dusunce",
+  "type": "E5_Event",
+  "title": "Düşünce",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "felsefe",
+  "core_sentence": "Düşünce ya da fikir; dünya modellerinin var oluşuna izin veren, bireyin amaçlarına, planlarına ve arzularına bağlı olan zihinsel bir uğraştır.",
+  "detail_sentences": [
+    "Düşünce ya da fikir; dünya modellerinin var oluşuna izin veren, bireyin amaçlarına, planlarına ve arzularına bağlı olan zihinsel bir uğraştır.",
+    "Bu süreç; bilme, sezgi, bilinç, idealar ve imgelem gibi benzer bilişsel kavramları içerir.",
+    "Düşüncenin daha sistematik bir tanımını yapabilmek için öncelikle beyin ve zihin kavramlarını birbirinden ayırmak gerekir.",
+    "Zihin, beyindeki biyolojik aktivitenin bir yansıma alanı olarak görülebilir.",
+    "Bir diğer deyişle zihin, somut olan beyinden beslenen soyut bir karalama tahtasıdır.",
+    "Bu noktada soyut ve somut kavramlarını da değerlendirmek gerekir.",
+    "Kısaca, somut bir nesneyi evrende fiziksel olarak var olan, soyutu ise evrende fiziksel olarak bulunmayan şeklinde tanımlayabiliriz.",
+    "Örneğin, bu tanıma göre matematiksel anlamda üçgen soyut bir nesnedir.",
+    "Üçgen bir kalınlık boyutu içermez; kenarları yalnızca çizgilerden ibarettir.",
+    "Evrende bu nitelikte mükemmel bir üçgenin bulunması fizik yasaları gereğince mümkün değildir.",
+    "Diğer taraftan, somut nesnelere kolaylıkla örnek verilebilir (örneğin bir ağaç).",
+    "Bu tanımlara göre bir düşünce, soyut bir nesnenin insanın zihninde oluşturduğu faaliyettir.",
+    "Herhangi bir düşünce biyolojik olarak beyinde de bir faaliyete neden olur; fakat bu biyolojik faaliyet, bahsi geçen düşüncenin doğrudan bir parçası olarak nitelendirilmez.",
+    "Diğer taraftan, somut bir nesnenin insanın zihninde oluşturduğu faaliyet ise algı olarak nitelendirilebilir.",
+    "Benzer şekilde, bir algının oluşmasında beynin rolü büyüktür ancak algı zihinde gerçekleşir.",
+    "Örneğin bir ağaca gözlerimizle bakarız; ağaç bu bağlamda somut bir nesnedir.",
+    "Ağacı görürüz ancak görme ve algılama işlemi gözlerde değil, zihinde tamamlanır.",
+    "Elbette bu algının ortaya çıkabilmesi için gözlerdeki işlevler dahil olmak üzere beyinde birçok işlemin gerçekleşmesi gerekir.",
+    "Aynı benzetme beş duyu organına da uyarlanabilir.",
+    "Bir koku veya bir renk zihindeki bir algıdır, tek başına somut bir nesne olarak tanımlanamaz (örneğin, bazı renk körleri için yeşil veya kırmızı tamamen farklı bir algıya karşılık gelir).",
+    "Bu yaklaşıma karşı ileri sürülebilecek bir sav şu olabilir: \"Benim bu ağaçla (ya da genel olarak bir palmiye ağacıyla) ilgili düşüncelerim var.\" Ancak burada bahsi geçen \"ağaç\" acaba somut bir nesne midir, yoksa soyut mudur?",
+    "Kısacası savunulan görüş şudur: Somut bir nesne de insanın zihninde düşünce oluşturabilir.",
+    "Bu durum mümkündür, fakat süreçte gözden kaçan bir basamak vardır.",
+    "Bahsi geçen \"ağaç\" bir algılamanın ürünüdür; yani daha önceden doğrudan veya dolaylı yoldan (örneğin bir başkasının betimlemesiyle) algılanmıştır.",
+    "Dolayısıyla \"ağaç\" burada doğrudan somut nesnenin kendisinden ziyade, zihinde önceden yer etmiş soyut bir algıyı temsil eder.",
+    "Bu süreç kısaca şu şekilde özetlenebilir: Somut nesne $\\rightarrow$ Algılama $\\rightarrow$ Soyut nesne $\\rightarrow$ Düşünce.",
+    "Dolayısıyla düşünceye ulaşmadan önce algılama basamağının gerçekleşmesi gerekir.",
+    "Özetle düşünce, soyut bir nesnenin zihinde oluşturduğu faaliyettir; algı ise somut bir nesnenin zihindeki yansımasıdır.",
+    "Kavramları şekillendirme, problem çözme, neden-sonuç ilişkisi kurma ve karar verme süreçlerinde etkin olan düşünce, bilginin zihinsel ve beyinsel düzeyde işlenmesiyle ortaya çıkar."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/D%C3%BC%C5%9F%C3%BCnce?oldid=38357413",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:50:36Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Düşünce](https://tr.wikipedia.org/wiki/D%C3%BC%C5%9F%C3%BCnce?oldid=38357413) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Düşünce",
+    "oldid": 38357413,
+    "revision_timestamp": "2026-10-29T13:54:46Z",
+    "permalink": "https://tr.wikipedia.org/wiki/D%C3%BC%C5%9F%C3%BCnce?oldid=38357413",
+    "redirected_from": "Düşünce",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Düşünce",
+        "oldid": 38357413,
+        "permalink": "https://tr.wikipedia.org/wiki/D%C3%BC%C5%9F%C3%BCnce?oldid=38357413"
+      }
+    ],
+    "record_id": "dusunce"
+  }
+}

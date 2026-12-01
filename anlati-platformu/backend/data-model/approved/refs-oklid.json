@@ -1,0 +1,50 @@
+{
+  "record_id": "oklid",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "oklid-mo300",
+      "title": "Öklid: Geometrinin temelleri",
+      "score": 0.99,
+      "reason": "Ortak kavram: küçük"
+    },
+    {
+      "id": "perikles",
+      "title": "Perikles",
+      "score": 0.99,
+      "reason": "Ortak kavram: bazen"
+    },
+    {
+      "id": "kirene",
+      "title": "Kirene",
+      "score": 0.99,
+      "reason": "Ortak kavram: kurucusu"
+    },
+    {
+      "id": "mogollar-in-harezmsahlar-i-istilasi",
+      "title": "Moğollar'ın Harezmşahlar'ı istilası",
+      "score": 0.8,
+      "reason": "Ortak kavram: yılları"
+    },
+    {
+      "id": "sokrates-oncesi-filozoflar",
+      "title": "Sokrates öncesi filozoflar",
+      "score": 0.79,
+      "reason": "Ortak kavram: babası"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "ebu-bekir",
+      "title": "Ebû Bekir",
+      "score": 0.74,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "herakleia-pontiki",
+      "title": "Herakleia Pontiki",
+      "score": 0.74,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

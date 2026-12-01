@@ -1,0 +1,50 @@
+{
+  "record_id": "bir-bilim-adaminin-romani",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "bilim-evrim-1859",
+      "title": "Evrim Kuramı: Darwin ve doğal seçilim",
+      "score": 0.91,
+      "reason": "Ortak kavram: tüm"
+    },
+    {
+      "id": "dava-kafka-romani",
+      "title": "Dava (Kafka romanı)",
+      "score": 0.9,
+      "reason": "Ortak kavram: romanı"
+    },
+    {
+      "id": "darwin-1859",
+      "title": "Darwin'in Türlerin Kökeni",
+      "score": 0.79,
+      "reason": "Ortak kavram: tüm"
+    },
+    {
+      "id": "tanzimat",
+      "title": "Tanzimat",
+      "score": 0.74,
+      "reason": "Ortak kavram: mustafa"
+    },
+    {
+      "id": "bilim-tarihi",
+      "title": "Bilim tarihi",
+      "score": 0.71,
+      "reason": "Ortak kavram: içerisinde"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "hadis",
+      "title": "Hadis",
+      "score": 0.67,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "reform-1517",
+      "title": "Protestan Reformu: Luther'in 95 tezi",
+      "score": 0.67,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

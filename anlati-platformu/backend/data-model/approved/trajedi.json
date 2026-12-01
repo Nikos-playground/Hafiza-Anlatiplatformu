@@ -1,0 +1,67 @@
+{
+  "id": "trajedi",
+  "type": "E5_Event",
+  "title": "Trajedi",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "edebiyat",
+  "core_sentence": "Trajedi veya tragedya sözcüğü Yunanca tragoidia'dan gelir.",
+  "detail_sentences": [
+    "Trajedi veya tragedya sözcüğü Yunanca tragoidia'dan gelir.",
+    "Tragos (keçi) ve oidie (türkü) sözcüklerinin birleşmesiyle \"keçilerin türküsü\" anlamına gelir.",
+    "Dionysos şenliklerinde koro, tanrının ona bağlı kölelerini simgeliyordu.",
+    "Tanrının çevresinde hep doğanın yabancı güçlerini temsil eden teke ayaklı satyrler(satirler) bulunduğu için ilk başlarda, koro da satyrlerin biçimine giriyordu; ilk dönemlerde, korodaki oyuncular teke derileri (tragoi) giyerek oyun alanına çıkıyorlardı.",
+    "Tragedya türü de tragos'ların şarkılarından doğdu.",
+    "Zaten efsaneler Yunan şiirinin de kaynağı olmuştu.",
+    "Kendisinden sonra gelen yazarların bitmez tükenmez hazinesi olan Homeros efsaneleri güzel bir üslûp içinde tekrarlanmıştı.",
+    "Ancak dram sanatı, bu efsanelerden yepyeni bir biçimde esinlendi.",
+    "Efsaneler geleneksel bir süsleme sanatı gibi, tekrarlanmanın batağına tam düşecekken, dram sanatı bu efsanelere yeni bir soluk getirdi ve geniş bir ufuk açtı.",
+    "Çünkü efsanelerde idealize edilerek ya da süslenerek anlatılan olaylar ve bu olayların içindeki kahramanla dram sanatı yoluyla Atina halkının özelliği ve tavrı oluverdi; efsaneler yoluyla önemli gerçekler üzerinde duruldu.",
+    "Yunan tragedyasının özellik gösteren düşünce düzeyinden biri “gururlanma günahı” ve bu günahın kaçınılmaz cezasıydı.",
+    "Yunanlar bu cezayı tanrıça Nemesis'e bağlarlardı.",
+    "Nemesis, başarıları ve sürekli zenginlikleri yüzünden tanrıları unutan insanların kırbacı, onları cezalandıran bir yüce güçtü.",
+    "Yunan seyircisi için hiçbir şey gurur kadar kahramanın kötü bir duruma düşmesindeki acıya, gölge düşüremezdi.",
+    "Yunan tragedya yazarları, oyunlarında tekrar tekrar bu günah-ceza kavramları üzerinde dururlardı.",
+    "Hele Aiskhilos bu dinsel kavramlara her zaman dikkat etmişti.",
+    "Ancak antik tragedyadaki günah kavramı bugünkünden değişikti: bazen günah hafif olur, unutulurdu; bazen günahı işleyen farkına bile varmazdı; bazen de günahı işleyen cezaya çarptırılan değil, onun babası ya da atası olurdu.",
+    "Tragedya kahramanları günahlarından dolayı vicdan azabı çekmezlerdi.",
+    "Yunan tragedyasının yapısı konuşmalı ve şarkılı bölümlerle kuruludur.",
+    "Konuşmalı bölümler üçe ayrılır: Prologos (trgedyanın başlangıcı): Koronun ortaya çıkmasından önce söylenen bölümdü.",
+    "Oyun üzerine bazı açıklamaların yapıldığı yerdi.",
+    "Bu bölüm yalnız bir kişi tarafından seyirciye doğru söylenirdi.",
+    "Bu başlangıç bitince koro oyun alanına girer ve oyun bitinceye kadar kalırdı.",
+    "Epeisodion'lar: Bunlar koronun şarkıları arasındaki bölümlerdi.",
+    "MÖ 5. yüzyıldan itibaren her oyunda üç Epeisodion'un olması bir kural durumuna geldi.",
+    "Eksodos (tragedyanın bitişi): İlk dönemlerde koronun dışarı çıkması sırasında söylenen lirik bir şarkıydı.",
+    "En ünlü tragedya yazarları; Aiskhylos, Sophokles, Euripides, Pierre Corneille, Jean Racine"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Trajedi?oldid=34767643",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:24:25Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Trajedi](https://tr.wikipedia.org/wiki/Trajedi?oldid=34767643) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Trajedi",
+    "oldid": 34767643,
+    "revision_timestamp": "2025-02-09T11:11:12Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Trajedi?oldid=34767643",
+    "redirected_from": "Trajedi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Trajedi",
+        "oldid": 34767643,
+        "permalink": "https://tr.wikipedia.org/wiki/Trajedi?oldid=34767643"
+      }
+    ],
+    "record_id": "trajedi"
+  }
+}

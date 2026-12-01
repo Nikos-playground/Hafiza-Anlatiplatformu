@@ -1,0 +1,63 @@
+{
+  "id": "william-crookes",
+  "type": "E5_Event",
+  "title": "William Crookes",
+  "time_span": {
+    "begin": "1832",
+    "end": "1953"
+  },
+  "actors": [],
+  "place": "Londra",
+  "discipline": "bilim",
+  "core_sentence": "William Crookes (17 Haziran 1832 - 4 Nisan 1919), İngiliz fizikçi ve kimyacı, metapsişik araştırmacı, İngiliz Psişik Araştırma Derneği başkanlarından, spiritüalisttir.",
+  "detail_sentences": [
+    "William Crookes (17 Haziran 1832 - 4 Nisan 1919), İngiliz fizikçi ve kimyacı, metapsişik araştırmacı, İngiliz Psişik Araştırma Derneği başkanlarından, spiritüalisttir.",
+    "Sayısız buluşun sahibi olan Crookes, talyum elementini ve radyant maddeyi keşfetmiş, Crookes tüpü ve Crookes radyometresini icat etmiş ve atom fiziğinin gelişmesine temel olan katot ışınlarıyla ilgili çalışmaların öncülüğünü yapmıştır.",
+    "19. yüzyılın en büyük bilim adamlarından biri olarak kabul edilir.",
+    "15 yaşında Londra'daki Kraliyet Kimya Yüksekokulu'na kabul edildi.",
+    "1854'te Oxford’daki Radcliffe Gözlemevi’nin meteoroloji bölümünün başına getirildi.",
+    "1855'te Chester’daki Bilim Yüksekokulu’nda öğretim görevine başladı.",
+    "1856’da babasından yüklü bir miras kalınca öğretim görevinden ayrıldı ve Londra’daki özel laboratuvarında kendisini bütünüyle bilimsel araştırmalara adadı.",
+    "Seyreltik gazlar içindeki elektrik boşalmalarını incelerken, katodun çevresinde, bugün kendi adıyla anılan (crookes tüpü) karanlık bir bölge oluştuğunu gözlemledi.",
+    "Katot ışınlarının düz bir çizgi boyunca yol aldıklarını, bazı maddelere çarptıklarında fosfor ışıma ve ısı çıkardıklarını floresan etki kanıtladı.",
+    "Katot ışınlarının özelliklerini incelemek için birçok aygıt tasarladı.",
+    "Bu sırada Crookes tüpündeki (vakum tüpü) havayı milyonda biri kalıncaya kadar boşalttığında, tüpün içinde kalan havanın, bilinen maddeden çok daha değişik özellikler gösteren yeni bir hale dönüştüğünü gördü.",
+    "Radyant denilen bu akışkan maddede ağırlık, sertlik, biçim renk ve diğer çeşitli kaba özellikler kaybolmaktaydı.",
+    "Bunun üzerine maddenin katı, sıvı ve gazdan başka, dördüncü bir hali olduğu ve elde edilen bu süptil maddenin söz konusu dördüncü halin ilk basamağı olduğu konusunda bir kuram ortaya attı.",
+    "Bu varsayımı destek görmediyse de, günümüzde plazma adı verilen haller üzerinde ilk çalışmış bilim insanı unvanını almış oldu.",
+    "Bunsen ve Kirchhoff’un geliştirdikleri tayf çözümleme tekniğini selenyum bileşikleri üzerindeki çalışmalarda kullanan Crookes, 1861’de bazı selenyum-demir cevherlerinde talyum elementini keşfetti.",
+    "Keşfettiği yeni element üzerindeki çalışmalarını sürdürerek, talyumu arıttı, özelliklerini araştırdı ve 1873’te atom ağırlığını saptadı.",
+    "Bu çalışmalarında, ışık ışınlarını dönme hareketine dönüştüren Crookes, radyometresinin çalışma ilkesini ortaya koydu.",
+    "Duyarlı ölçüm aletlerinin geliştirilmesinde bu radyometre büyük yarar sağlamıştır.",
+    "Crookes 1875'te ilk madalyasını aldı, kendisine 1888'de Davy Medal verildi, 1897’de ise “şövalye” unvanı verildi.",
+    "Crookes bilimsel incelemelerini metapsişik alanda da sürdürmüş, medyumlar üzerinde uzun yıllar deneyler yapmış ve spiritüalist görüşlerini 1874'te yayımlanan “Spiritüalizm Olayları Üzerine Araştırmalar” adlı kitabında ortaya koymuştur.",
+    "1875'te yayımlanan seçme eseri “Research in Spiritualism” adıyla yayımlanmıştır.",
+    "Bu eser 1953'te Gayret Kitabevi tarafından “Ruh Kuvveti” adıyla yayımlanmıştır.",
+    "Diamonds, by Sir William Crookes Harpers Brothers, London & New York, 1909"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/William_Crookes?oldid=38154431",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:00:11Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - William Crookes](https://tr.wikipedia.org/wiki/William_Crookes?oldid=38154431) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "William Crookes",
+    "oldid": 38154431,
+    "revision_timestamp": "2026-10-05T02:45:03Z",
+    "permalink": "https://tr.wikipedia.org/wiki/William_Crookes?oldid=38154431",
+    "redirected_from": "William Crookes",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "William Crookes",
+        "oldid": 38154431,
+        "permalink": "https://tr.wikipedia.org/wiki/William_Crookes?oldid=38154431"
+      }
+    ],
+    "record_id": "william-crookes"
+  }
+}

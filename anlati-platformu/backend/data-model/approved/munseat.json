@@ -1,0 +1,56 @@
+{
+  "id": "munseat",
+  "type": "E5_Event",
+  "title": "Münşeat",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "edebiyat",
+  "core_sentence": "Münşeat, divan edebiyatında nesir yazarlarının yazdıkları yazılara ve bu yazıların toplandığı mecmualara (dergilere) denir.",
+  "detail_sentences": [
+    "Münşeat, divan edebiyatında nesir yazarlarının yazdıkları yazılara ve bu yazıların toplandığı mecmualara (dergilere) denir.",
+    "Halk için yazılan sade anlatımlı nesirlerdir.",
+    "Bu nesirle halka yönelik masal, efsane, öykü, destan, dini ve tasavvufi konular anlatılır.",
+    "Mercimek Ahmet'in Kabusname'si, Kul Mesut'un Kelile ve Dimne çevirisi bu nesrin önemli örnekleridir.",
+    "Tarih ve bilim kitaplarında gördüğümüz nesirdir.",
+    "Ustalık göstermek amacı güdülmediği halde dili sade nesirden ağırdır.",
+    "Katip Çelebi'nin bazı eserleri ve Naima'nın kendi adıyla anılan tarihi bu nesre örnektir.",
+    "Seciler, söz ve anlam sanatları, bağlaçlarla uzayıp giden cümleler bu nesrin ayırıcı özelliğidir.",
+    "Dili, yabancı söz ve tamlamalarla yüklüdür.",
+    "Süslü nesir, ahlak ve felsefe konularını işler ve bazı mektuplarda görülür.",
+    "Hoca Sinan Paşa'nın Tazarruname'si, Veysi ve Nergisi'nin nesirleri bu türün örnekleridir.",
+    "Nesir Türleri: Münşeat: Mektuplar ve düzyazı örnekleri.",
+    "Tarih: Olayların tarihini anlatan eserler.",
+    "Siyer: Muhammed'in hayatı ve savaşları.",
+    "Tezkire: Çeşitli sınıftan meşhur insanların biyografileri.",
+    "Seyahatname: Gezi yazıları Hilye: Muhammed'in iç ve dış özellikleri."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/M%C3%BCn%C5%9Feat?oldid=37758120",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:07:50Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Münşeat](https://tr.wikipedia.org/wiki/M%C3%BCn%C5%9Feat?oldid=37758120) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Münşeat",
+    "oldid": 37758120,
+    "revision_timestamp": "2026-08-14T14:26:09Z",
+    "permalink": "https://tr.wikipedia.org/wiki/M%C3%BCn%C5%9Feat?oldid=37758120",
+    "redirected_from": "Münşeat",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Münşeat",
+        "oldid": 37758120,
+        "permalink": "https://tr.wikipedia.org/wiki/M%C3%BCn%C5%9Feat?oldid=37758120"
+      }
+    ],
+    "record_id": "munseat"
+  }
+}

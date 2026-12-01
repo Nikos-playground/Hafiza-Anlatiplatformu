@@ -1,0 +1,49 @@
+{
+  "record_id": "kurtulus-savasi-muzesi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "ahmet-haluk-dursun",
+      "title": "Ahmet Halûk Dursun",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ankara-universitesi-dil-ve-tarih-cografya-fakultesi-tiyatro-bolumu",
+      "title": "Ankara Üniversitesi Dil ve Tarih-Coğrafya Fakültesi Tiyatro Bölümü",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "cin-turkiye-iliskileri",
+      "title": "Çin-Türkiye ilişkileri",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "cokparti-1946",
+      "title": "Çok partili hayata geçiş",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "dunya-bankasi",
+      "title": "Dünya Bankası",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ermeni-kirimi-nin-tarihyazimi",
+      "title": "Ermeni Kırımı'nın tarihyazımı",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "hayat-tarih-mecmuasi",
+      "title": "Hayat Tarih Mecmuası",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

@@ -1,0 +1,52 @@
+{
+  "id": "anadolu-avci-toplayicilar",
+  "type": "E5_Event",
+  "title": "Anadolu avcı-toplayıcılar",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "Anadolu",
+  "discipline": "antropoloji",
+  "core_sentence": "Anadolu avcı-toplayıcılar (AHG), MÖ 13.642-13.073 yılları arasında (epipaleolitik dönem) İç Anadolu'da yaşamış genetik insan soyunun adıdır.",
+  "detail_sentences": [
+    "Anadolu avcı-toplayıcılar (AHG), MÖ 13.642-13.073 yılları arasında (epipaleolitik dönem) İç Anadolu'da yaşamış genetik insan soyunun adıdır.",
+    "Bu popülasyon, günümüz Avrupalılarının bilinen genetik soylarının oluşumunda rol oynayan üç insan soyundan biri olan Anadolu neolitik-çiftçilerinin (ANF) atalarıdır.",
+    "Bu antik nüfusun varlığı İç Anadolu'nun Pınarbaşı mevkiinde (37 ° 29'N, 33 ° 02'E) yapılan kazılarda ortaya çıkan kemiklerin analiz edilmesiyle keşfedildi.",
+    "Bu popülasyon, Pleistosen Çağ'da yaşamış diğer popülasyonlardan farklıdır.",
+    "Anadolu avcı-toplayıcılarının zamanla çiftçiliği benimsediği ve Neolitik anadolu-çiftçilerini oluşturduğu düşünülmektedir.",
+    "Otozomal seviyede yapılan temel bileşen analizinde (PCA), bu popülasyonun Anadolu'da daha sonra ortaya çıkan Anadolu aseramik-çiftçileri (AAF) ve Anadolu seramik-çiftçileri (ACF) ile benzer bir genetik profile sahip olduğu tespit edildi.",
+    "Bu erken dönem Anadolu çiftçileri daha sonra Avrupa'ya yayılarak Avrupalı avcı-toplayıcılarla karıştı ve mevcut Avrupa halklarının genetiğine, özellikle de Akdenizlilerin genetiğine kayda değer etki etti.",
+    "Anadolu avcı-toplayıcıların bu analizdeki konumları Natufian çiftçileri ve Batı avcı-toplayıcıları (WHG) arasındadır.",
+    "Ayrıca ADMIXTURE ve qp-Adm analiz sonuçları, Geç Pleistosen dönemde Orta Anadolu'da hem Avrupa hem de Yakın Doğu kökenli avcı-toplayıcıların yaşadığını doğrular.",
+    "Bu popülasyonun 14.000 yıl önce Avrupa'da yaşayan Villabruna genetik kümesi ve özellikle Balkanlarda yaşamış Iron Gates HG popülasyonlarına genetik yakınlığı daha fazladır.",
+    "Analiz edilen erkek birey, bazı erken dönem Batılı avcı-toplayıcılarda bulunan Y-DNA haplogrubu C1a2'ye (C-V20) ve K2b mitokondriyal haplogrubuna sahipti.",
+    "Modern Avrasya popülasyonlarında her iki haplogrup da nadir olarak görülmektedir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Anadolu_avc%C4%B1-toplay%C4%B1c%C4%B1lar?oldid=32483086",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:03:56Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Anadolu avcı-toplayıcılar](https://tr.wikipedia.org/wiki/Anadolu_avc%C4%B1-toplay%C4%B1c%C4%B1lar?oldid=32483086) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Anadolu avcı-toplayıcılar",
+    "oldid": 32483086,
+    "revision_timestamp": "2024-04-13T19:27:08Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Anadolu_avc%C4%B1-toplay%C4%B1c%C4%B1lar?oldid=32483086",
+    "redirected_from": "Anadolu avcı-toplayıcılar",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Anadolu avcı-toplayıcılar",
+        "oldid": 32483086,
+        "permalink": "https://tr.wikipedia.org/wiki/Anadolu_avc%C4%B1-toplay%C4%B1c%C4%B1lar?oldid=32483086"
+      }
+    ],
+    "record_id": "anadolu-avci-toplayicilar"
+  }
+}

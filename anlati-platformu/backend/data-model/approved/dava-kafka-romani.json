@@ -1,0 +1,52 @@
+{
+  "id": "dava-kafka-romani",
+  "type": "E5_Event",
+  "title": "Dava (Kafka romanı)",
+  "time_span": {
+    "begin": "1925",
+    "end": "1962"
+  },
+  "actors": [],
+  "place": "Dünya",
+  "discipline": "edebiyat",
+  "core_sentence": "Gerçekdışı niteliğiyle Kafka'nın şaşırtıcı yapıtları arasında çok önemli bir yeri olan Dava; tamamlanmamış bölümleriyle birlikte yazarın ölümünden iki yıl sonra, yakın arkadaşı Max Brod'un katkılarıyla, 1925'te yayımlanmıştır.",
+  "detail_sentences": [
+    "Gerçekdışı niteliğiyle Kafka'nın şaşırtıcı yapıtları arasında çok önemli bir yeri olan Dava; tamamlanmamış bölümleriyle birlikte yazarın ölümünden iki yıl sonra, yakın arkadaşı Max Brod'un katkılarıyla, 1925'te yayımlanmıştır.",
+    "Dava, (Der Prozeß), bir sabah uyandığında kendisini sebebini anlamadığı bir suç nedeniyle dava edilmiş bulan Josef K.",
+    "adlı kahramanın absürt durumunun anlatıldığı bir Franz Kafka romanıdır.",
+    "Aslında ortada gerçek bir dava da yoktur.",
+    "Kafka'nın burada anlatmak istediği Bay K.",
+    "Roman 1962'de Orson Welles tarafından filme uyarlanmıştır.",
+    "Bir sabah ansızın tutuklandığını; ama normal yaşamına devam edebileceğini öğrenen Josef K., neyle suçlandığı bildirilmediği için önce bunu bir şaka sansa da, kısa sürede durumun ciddiyetini kavrar.",
+    "Çalıştığı bankada, kaldığı pansiyonda, gittiği yerlerde herkes, anlaşılmaz bir biçimde bu davadan haberdardır.",
+    "Yavaş yavaş bir saplantı haline getirdiği davasıyla arasında hiçbir aracı bulunmadığını, kaçınılmaz bir biçimde bu davanın tam merkezinde kendisinin yer aldığını anladığında ise, cezasını beklemeye başlar.",
+    "zaten yaşam ya da dünya tarafından tutuklanmış; fakat bunun bilincine hiçbir zaman varamamış olmasıdır.",
+    "Ancak ne mahkemeye çıkarılır ne de savcılarla görüşebilir.",
+    "Kaderin bir tür oyunuyla sürüklenir durur, savunma gücü yoktur, bir hiçtir o.",
+    "Le Monde'un Yüzyılın 100 Kitabı listesi"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Dava_(Kafka_roman%C4%B1)?oldid=37068758",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Dava (Kafka romanı)](https://tr.wikipedia.org/wiki/Dava_(Kafka_roman%C4%B1)?oldid=37068758) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Dava (Kafka romanı)",
+    "oldid": 37068758,
+    "revision_timestamp": "2026-04-25T18:09:25Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Dava_(Kafka_roman%C4%B1)?oldid=37068758",
+    "redirected_from": "Dava (Kafka romanı)",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Dava (Kafka romanı)",
+        "oldid": 37068758,
+        "permalink": "https://tr.wikipedia.org/wiki/Dava_(Kafka_roman%C4%B1)?oldid=37068758"
+      }
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "record_id": "aydin-adnan-menderes-universitesi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "beowulf",
+      "title": "Beowulf",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "buda-halala",
+      "title": "Buda Halala",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "fatih-robur",
+      "title": "Fatih Robur",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "isvec-edebiyati",
+      "title": "İsveç edebiyatı",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kirmizi-ringa-baligi",
+      "title": "Kırmızı ringa balığı",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "naturalizm-edebiyat",
+      "title": "Natüralizm (edebiyat)",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "pamuk-prenses-ve-yedi-cuceler",
+      "title": "Pamuk Prenses ve Yedi Cüceler",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

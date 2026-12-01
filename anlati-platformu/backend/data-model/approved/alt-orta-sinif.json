@@ -1,0 +1,57 @@
+{
+  "id": "alt-orta-sinif",
+  "type": "E5_Event",
+  "title": "Alt orta sınıf",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "sosyoloji",
+  "core_sentence": "Alt orta sınıf, toplumun orta sınıfının alt kategorilerinden biridir ve sosyal sınıf yapısında önemli bir role sahiptir.",
+  "detail_sentences": [
+    "Alt orta sınıf, toplumun orta sınıfının alt kategorilerinden biridir ve sosyal sınıf yapısında önemli bir role sahiptir.",
+    "Alt orta sınıf, genellikle beyaz yakalı çalışanlar, memurlar, işçiler ve küçük iş sahipleri gibi meslek gruplarını içerir.",
+    "Bu sınıf, gelir ve yaşam tarzı açısından orta sınıfın altında yer alır, ancak düşük gelirli veya yoksul sınıfın üzerindedir.",
+    "Alt orta sınıf bireyler, genellikle düzenli bir gelire sahiptirler ve maddi olarak kararlı bir durumda bulunurlar.",
+    "Ancak, üst sınıflardaki gibi büyük bir zenginlikleri veya mülkleri olmayabilir.",
+    "Kazandıkları geliri genellikle tüketim amaçlı kullanırlar ve yaşam standartlarını iyileştirmek için harcamalar yaparlar.",
+    "Bu, konut, eğitim, sağlık hizmetleri, ulaşım ve tatil gibi alanlarda harcamalarını içerebilir.",
+    "Alt orta sınıfın sosyal ve kültürel davranışları genellikle orta sınıfın değerlerine ve normlarına uygun olabilir.",
+    "Eğitimli olma eğiliminde olup, çocuklarının eğitimine önem verirler.",
+    "Ekonomik güvenliklerini koruma ve gelecekte daha iyi bir yaşam sağlama arzusu, alt orta sınıf bireylerin genellikle emekli olmadan önce tasarruf yapmalarını sağlar.",
+    "Alt orta sınıfın bir diğer önemli özelliği ise, sosyal hareketlilik potansiyeline sahip olmalarıdır.",
+    "Bazı alt orta sınıf bireyler, daha yüksek gelirli bir sınıfa yükselmek veya daha iyi bir yaşam standardı elde etmek için çaba harcayabilirler.",
+    "Bununla birlikte, bu sınıf içindeki hareketlilik genellikle sınırlı olabilir ve ekonomik, eğitimsel veya diğer faktörlere bağlı olabilir.",
+    "Alt orta sınıfın sosyal ve ekonomik yapısı, bir ülkenin politik, sosyal ve ekonomik sistemine ve diğer faktörlere bağlı olarak farklılık gösterebilir.",
+    "Bu nedenle, alt orta sınıfın özellikleri ve bileşimi her toplumda farklılık gösterebilir.",
+    "The Decline of the \"Middle\" and the Return of Class Politics.",
+    "The Transformation of Political Community (Vol."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Alt_orta_s%C4%B1n%C4%B1f?oldid=35144511",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:13:24Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Alt orta sınıf](https://tr.wikipedia.org/wiki/Alt_orta_s%C4%B1n%C4%B1f?oldid=35144511) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Alt orta sınıf",
+    "oldid": 35144511,
+    "revision_timestamp": "2025-03-24T13:11:59Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Alt_orta_s%C4%B1n%C4%B1f?oldid=35144511",
+    "redirected_from": "Alt orta sınıf",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Alt orta sınıf",
+        "oldid": 35144511,
+        "permalink": "https://tr.wikipedia.org/wiki/Alt_orta_s%C4%B1n%C4%B1f?oldid=35144511"
+      }
+    ],
+    "record_id": "alt-orta-sinif"
+  }
+}

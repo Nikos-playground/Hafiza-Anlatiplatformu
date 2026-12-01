@@ -1,0 +1,72 @@
+{
+  "id": "john-langshaw-austin",
+  "type": "E5_Event",
+  "title": "John Langshaw Austin",
+  "time_span": {
+    "begin": "1911",
+    "end": "1960"
+  },
+  "actors": [],
+  "place": "İngiltere",
+  "discipline": "mantik",
+  "core_sentence": "John Langshaw Austin, OBE, FBA (26 Mart 1911, Lancaster, İngiltere - 8 Şubat 1960, Oxford, İngiltere), gündelik dili incelemek suretiyle insan düşüncesini analiz etmeye çalışan ve söz eylem kuramını geliştiren İngiliz dil felsefecisidir.",
+  "detail_sentences": [
+    "John Langshaw Austin, OBE, FBA (26 Mart 1911, Lancaster, İngiltere - 8 Şubat 1960, Oxford, İngiltere), gündelik dili incelemek suretiyle insan düşüncesini analiz etmeye çalışan ve söz eylem kuramını geliştiren İngiliz dil felsefecisidir.",
+    "Lancester'da doğmuş ve Oxford'da Balliol Koleji'nde akademik eğitimini almıştır.",
+    "1952 yılından ölümüne kadar Oxford Üniversitesi'nde ahlak derslerine profesör olarak katılmıştır.",
+    "Oxford'da bulunan en hatırı sayılır ahlak profesörlerinden biridir.",
+    "Austin, esasında ahlak'tan daha çok dil felsefesiyle ilgilenmiştir.",
+    "Özellikle 1955 yılında How to Do Things with Words (tr.",
+    "Söylemek ve Yapmak) adlı eseri ve ölümünden sonra yayınlanan ders notları sayesinde Austin, söz eylem kuramının kurucusu olarak kabul görmüştür.",
+    "Austin, How to Do Things with Words eserinde doğru veya yanlış olarak nitelendirilebilecek cümlelerin genel ifadeler içinde sadece küçük bir yer kapladığını savunur.",
+    "Bazı ifadeler doğruluk-yanlışlık içermek yerine söylenmeleri ile beraber bir eylem haline gelirler.",
+    "İleri sürdüğü ilk teorisinde performatif (uygulayıcı) ve konstatif (oluşturucu) kavramları arasında fark olduğunu belirtmiştir.",
+    "Performatif ifadeler, başarı veya başarısızlık olarak adlandırılabilirken, konstantif ifadelerin doğru ya da yanlış olarak değerlendirilebileceğini belirtmiştir.",
+    "Daha sonraları Austin bu teorisini reddederek, her ifadenin eşzamanlı ve 3 boyutlu olduğunu ileri sürmüştür.",
+    "Bunlar: Düz söz, bir sözlüğe ait olup, dilbilgisine sahip kelimelerin ifadeleridir.",
+    "Bu aşamada kelimelerin gerçekliklerinin ölçümü yapılabilir.",
+    "Edim söz, ifadelerin görev ve rollerinden bahseder.",
+    "Örneğin, bir özür dileme, bir emir verme ya da tespit edilen bir şeyi söyleme gibi.",
+    "Örneğin; verilen bir sözün tutulması olgusu.",
+    "Austin'in edimsöz eylemi başarı koşullarının var olduğunu iddia etmiştir.",
+    "Bu koşullar, öncelikli şart olarak eylemlerin icra edilmesini gerektirir.",
+    "Austin, bu eylemlerin icrasının, belirli uzlaşılmış sonuçlara bağlı olduğunu belirtmiştir.",
+    "How to Do Things with Words (Söz-eylem kuramı) Austin'in asıl eseridir.",
+    "Ancak bunun yanı sıra Philosophical Papers (tr.",
+    "Felsefe Yazıları) ve Sense and Sensibilia (tr.",
+    "Algı ve Duyarlılık) eserleri de ölümünden sonra yayımlanmıştır.",
+    "Metnin orijinal basımı Austin'in el yazması şeklindedir (Bodleian Library, MS.",
+    "C. 394/5) ve aynı başlık altında derse misafir olarak katılan birinin tuttuğu, 1955 yılında Austin'in Harvard'da William James Lectures (tr.",
+    "William James Dersleri) ders notları da vardır.",
+    "Sense and Sensibilia (Austin)|Sense and sensibilia.",
+    "How to do things with Words: The William James Lectures delivered at Harvard University in 1955.",
+    "Levent Aysever), Metis Yayınları, 2009) Makaleleri.",
+    "Warnock], Oxford University Press, (Oxford), 1961 [Originally published in 1946].",
+    "In Austin, Philosophical Papers (ed."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/John_Langshaw_Austin?oldid=37798847",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:55:45Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - John Langshaw Austin](https://tr.wikipedia.org/wiki/John_Langshaw_Austin?oldid=37798847) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "John Langshaw Austin",
+    "oldid": 37798847,
+    "revision_timestamp": "2026-08-19T21:55:14Z",
+    "permalink": "https://tr.wikipedia.org/wiki/John_Langshaw_Austin?oldid=37798847",
+    "redirected_from": "John Langshaw Austin",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "John Langshaw Austin",
+        "oldid": 37798847,
+        "permalink": "https://tr.wikipedia.org/wiki/John_Langshaw_Austin?oldid=37798847"
+      }
+    ],
+    "record_id": "john-langshaw-austin"
+  }
+}

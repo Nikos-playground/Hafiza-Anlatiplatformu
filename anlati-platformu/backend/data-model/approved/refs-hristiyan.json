@@ -1,0 +1,25 @@
+{
+  "record_id": "hristiyan",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "jean-meslier",
+      "title": "Jean Meslier",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "mesih",
+      "title": "Mesih",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "misyonerlik",
+      "title": "Misyonerlik",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

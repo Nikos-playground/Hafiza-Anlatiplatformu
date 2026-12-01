@@ -1,0 +1,54 @@
+{
+  "id": "ilhan-tekeli",
+  "type": "E5_Event",
+  "title": "İlhan Tekeli",
+  "time_span": {
+    "begin": "1937",
+    "end": "2016"
+  },
+  "actors": [],
+  "place": "İstanbul",
+  "discipline": "bilim",
+  "core_sentence": "İlhan Tekeli (6 Kasım 1937, İzmir), Türk sosyal bilimci, şehir ve bölge plancısı, sosyolog.",
+  "detail_sentences": [
+    "İlhan Tekeli (6 Kasım 1937, İzmir), Türk sosyal bilimci, şehir ve bölge plancısı, sosyolog.",
+    "İlk ve ortaöğrenimini İzmir'de tamamladı.",
+    "İstanbul Teknik Üniversitesi İnşaat Mühendisliği Bölümü'nden mezun oldu.",
+    "1964'te Ortadoğu Teknik Üniversitesi'nde Şehir ve Bölge Planlama alanında; 1966'da Pennsylvania Üniversitesi'nde yüksek lisansını tamamladı.",
+    "1968'de İstanbul Teknik Üniversitesi'nde Şehir Planlama konusunda doktora yaptı.",
+    "1970'ten bu yana, Ortadoğu Teknik Üniversitesi'nde Şehir ve Bölge Planlama Bölümü'nde öğretim üyeliği yapmaktadır.",
+    "Yurt dışındaki çeşitli üniversitelerde konuk profesör olarak ders veren Tekeli, birçok belediyede ve kuruluşta danışma kurulu üyeliği de yapmıştır.",
+    "Tarih Vakfı'nın kurucusu ve başkanı olmasının yanı sıra, World Academy for Local Government and Democracy (Yerel Yönetim ve Demokrasi için Dünya Akademisi)'de İcra Heyeti'nin kurucusu ve üyesi olmuştur.",
+    "Değişik dillerde, elliden fazla kitabı, dört yüzden fazla makalesi ve konferans tebliği bulunan Tekeli, sosyal bilimler alanında birçok ödül kazanmıştır.",
+    "1964'ten bu yana, şehir ve bölge planlama, planlama teorisi, makro coğrafya, göç coğrafyası ve politik davranış, Türkiye'deki yerel yönetimlerin teorisi ve tarihi, kentleşme ve kentsel politika, ekonomi politikası, Türkiye'nin ekonomi tarihi, kent ve toplum tarihi gibi alanlarda yayımlanmış pek çok eseri vardır.",
+    "Mimarlığa Katkı Dalı Başarı Ödülü sahibidir.",
+    "2016'da Sakıp Sabancı Uluslararası Araştırma Ödülü'nü kazandı.",
+    "Sosyal bilimler alanında birçok ödüle sahiptir.",
+    "Vehbi Koç Ödülü'ne şehircilik ve sosyal bilimler konularındaki çalışmalarından dolayı layık görülmüştür."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/%C4%B0lhan_Tekeli?oldid=38337111",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:23:19Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - İlhan Tekeli](https://tr.wikipedia.org/wiki/%C4%B0lhan_Tekeli?oldid=38337111) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "İlhan Tekeli",
+    "oldid": 38337111,
+    "revision_timestamp": "2026-10-26T19:48:07Z",
+    "permalink": "https://tr.wikipedia.org/wiki/%C4%B0lhan_Tekeli?oldid=38337111",
+    "redirected_from": "İlhan Tekeli",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "İlhan Tekeli",
+        "oldid": 38337111,
+        "permalink": "https://tr.wikipedia.org/wiki/%C4%B0lhan_Tekeli?oldid=38337111"
+      }
+    ],
+    "record_id": "ilhan-tekeli"
+  }
+}

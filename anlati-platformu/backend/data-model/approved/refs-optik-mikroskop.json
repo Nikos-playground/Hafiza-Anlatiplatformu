@@ -1,0 +1,50 @@
+{
+  "record_id": "optik-mikroskop",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "bilim-mikroskop-1665",
+      "title": "Mikroskop: Hooke ve Leeuwenhoek",
+      "score": 0.99,
+      "reason": "Ortak kavram: küçük"
+    },
+    {
+      "id": "endustri-ekonomi",
+      "title": "Endüstri (ekonomi)",
+      "score": 0.99,
+      "reason": "Ortak kavram: genellikle"
+    },
+    {
+      "id": "platon-mo387",
+      "title": "Platon'un Akademia'sı",
+      "score": 0.99,
+      "reason": "Ortak kavram: genellikle"
+    },
+    {
+      "id": "siir",
+      "title": "Şiir",
+      "score": 0.89,
+      "reason": "Ortak kavram: temel"
+    },
+    {
+      "id": "civi-yazisi-hukuku",
+      "title": "Çivi yazısı hukuku",
+      "score": 0.89,
+      "reason": "Ortak kavram: genellikle"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "dunya-siyasi-tarihi",
+      "title": "Dünya siyasi tarihi",
+      "score": 0.85,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kuyruklu-yildiz",
+      "title": "Kuyruklu yıldız",
+      "score": 0.83,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

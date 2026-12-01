@@ -1,0 +1,54 @@
+{
+  "id": "otobiyografi",
+  "type": "E5_Event",
+  "title": "Otobiyografi",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "edebiyat",
+  "core_sentence": "Otobiyografi ya da öz yaşam öyküsü, yazarın kendi yaşam öyküsünü anlattığı edebiyat türüdür.",
+  "detail_sentences": [
+    "Otobiyografi ya da öz yaşam öyküsü, yazarın kendi yaşam öyküsünü anlattığı edebiyat türüdür.",
+    "Kaynak olarak kişi kendini ve aile büyüklerinden aldığı bilgileri kullanır.",
+    "Yazarın kendinden söz ederken nesnel olması zor olduğundan otobiyografi yazmak güçtür.",
+    "Otobiyografilerde yazar kendine ait sanat eserleri, düşünceleri ve yaptığı ya da katkısının olduğu önemli işleri okuyucuya aktarır.",
+    "Bu yazılı anlatım türü aynı zamanda iyi bir belgeseldir.",
+    "Bu alanda çalışacaklara ve yazarın yaşadığı dönemin özelliklerine kaynaklık eder.",
+    "Yazar daha çok kendisini öne çıkartabilir.",
+    "Otobiyografi kişinin şahsını kendi diliyle anlatmasıdır.",
+    "Gerçekler olduğu gibi aktarılmalı, kurmacaya gidilmemelidir.",
+    "Plutarkhos'un Romalıları anlattığı Hayatlar kitabı ilk biyografi kabul edilir.",
+    "Ancak Batı da bu türün yaygınlaşması 16. yüzyıldan sonradır.",
+    "Oto sözcüğü Eski Yunanca autós (αυτός, “kendi”) sözcüğünden alıntıdır.",
+    "Biyografi sözcüğü biyo ve grafi sözcüklerinin birleştirilmesi ile oluşturulmuştur.",
+    "Bio (βίος) Eski Yunanca \"hayat\" anlamına gelir, graf ise \"yazı, çizgi\" anlamındaki Eski Yunanca graphḗ (γραφή) kelimesine dayanır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Otobiyografi?oldid=37359053",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:21:00Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Otobiyografi](https://tr.wikipedia.org/wiki/Otobiyografi?oldid=37359053) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Otobiyografi",
+    "oldid": 37359053,
+    "revision_timestamp": "2026-06-19T11:58:25Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Otobiyografi?oldid=37359053",
+    "redirected_from": "Otobiyografi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Otobiyografi",
+        "oldid": 37359053,
+        "permalink": "https://tr.wikipedia.org/wiki/Otobiyografi?oldid=37359053"
+      }
+    ],
+    "record_id": "otobiyografi"
+  }
+}

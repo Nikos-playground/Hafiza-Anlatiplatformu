@@ -1,0 +1,49 @@
+{
+  "record_id": "hawthorne-etkisi",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "amator-telsizcilik",
+      "title": "Amatör telsizcilik",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "anomi",
+      "title": "Anomi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "baskin-azinlik",
+      "title": "Baskın azınlık",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "beklenen-yasam-suresi",
+      "title": "Beklenen yaşam süresi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "beklenti-etkisi",
+      "title": "Beklenti etkisi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "beyaz-brezilyalilar",
+      "title": "Beyaz Brezilyalılar",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "burjuva-milliyetciligi",
+      "title": "Burjuva milliyetçiliği",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

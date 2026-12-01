@@ -1,0 +1,55 @@
+{
+  "id": "nukleer-savas",
+  "type": "E5_Event",
+  "title": "Nükleer savaş",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "Amerika Birleşik Devletleri",
+  "discipline": "tarih",
+  "core_sentence": "Nükleer savaş, nükleer silahların kullanıldığı savaşlara denir.",
+  "detail_sentences": [
+    "Nükleer savaş, nükleer silahların kullanıldığı savaşlara denir.",
+    "Tarihte nükleer silahlar sadece 2 kere ve tek taraflı olarak Amerika Birleşik Devletleri tarafından Japonya'ya karşı kullanılmıştır.",
+    "Nükleer silahların savaşlarda kullanılma olasılığı her biri değişik etkilere sahip olan ve değişik silahların kullanıldığı iki alt gruba ayrılır.",
+    "Bu savaş türünde az miktarda nükleer silah kullanılır ve sadece düşman askeri hedef alınır.",
+    "Yine de bu saldırı sivilleri etkiler ama asıl zarar gören grup askerlerdir.",
+    "Böyle bir savaşta kullanılmak üzere Soğuk Savaş sırasında birçok ülke tarafından küçük çaplı nükleer silah üretilmiştir.",
+    "İkinci olarak; büyük-ölçekli nükleer savaştır.",
+    "Bu savaş türünde büyük miktarlarda nükleer madde kullanılır ve asker de sivil de dahil olmak üzere bütün ülke hedef alınır.",
+    "Böyle bir saldırıda bir ülkenin ekonomik, sosyal ve askerî yapısı tamamen yok edilmeye çalışılır.",
+    "Bu iki tür arasında nasıl bir bağlantı olduğu bir tartışma konusudur.",
+    "İki silahlanmış ülke arasında sınırlı bir nükleer savaşın olabileceğini kabul eden savaş stratejisi uzmanları bile böyle bir savaşın kısa zamanda büyük ölçekli bir nükleer savaşa dönüşebileceğini tahmin etmektedir.",
+    "Hatta nükleer saldırı tamamen askerî bir bölgeye bile yapılsa, ortaya çıkacak radyoaktif maddeler, rüzgâr gibi doğal etmenlerle başka bölgelere taşınarak sivil nüfusta uzun süreli ve yok edici etkilerde bulunacaktır.",
+    "En iyimser tahminler bile gelecekteki büyük bir nükleer savaşta kısa sürede milyonlarca insanın öleceğini, daha kötümser olanlar ise insanlığın yok olacağını, ekosistemin çökeceğini ve küresel iklimin tamamen yok olacağını söylemektedir.",
+    "Dünya Savaşı'nın son günlerinde Japonya'ya karşı yapılan nükleer saldırılarla başlayan bir nükleer çağ son yirmi yıl içinde nükleer silahların bırakılması çalışmalarından sonra sanki önemini yitirmiş gibi gözükse de yine de büyük bir tehdit olarak önümüzde durmaktadır.",
+    "İkinci dünya savaşının son saldırıları olan Hiroşima ve Nagazaki'de yüzbinlerce insan ölmüş ve etrafa yayılan radyasyonun etkileri günümüzde de hala bölgede yaşayanları tehdit etmektedir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/N%C3%BCkleer_sava%C5%9F?oldid=37415802",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:40:35Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Nükleer savaş](https://tr.wikipedia.org/wiki/N%C3%BCkleer_sava%C5%9F?oldid=37415802) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Nükleer savaş",
+    "oldid": 37415802,
+    "revision_timestamp": "2026-07-01T09:32:28Z",
+    "permalink": "https://tr.wikipedia.org/wiki/N%C3%BCkleer_sava%C5%9F?oldid=37415802",
+    "redirected_from": "Nükleer savaş",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Nükleer savaş",
+        "oldid": 37415802,
+        "permalink": "https://tr.wikipedia.org/wiki/N%C3%BCkleer_sava%C5%9F?oldid=37415802"
+      }
+    ],
+    "record_id": "nukleer-savas"
+  }
+}

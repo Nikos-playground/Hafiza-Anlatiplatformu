@@ -1,0 +1,37 @@
+{
+  "record_id": "nesri",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "abhazya-prensligi",
+      "title": "Abhazya Prensliği",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ace-sultanligi",
+      "title": "Açe Sultanlığı",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "akce",
+      "title": "Akçe",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kosova-daki-yahudilerin-tarihi",
+      "title": "Kosova'daki Yahudilerin tarihi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "orta-avrupa-mutfagi",
+      "title": "Orta Avrupa mutfağı",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

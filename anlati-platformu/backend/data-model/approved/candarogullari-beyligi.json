@@ -1,0 +1,52 @@
+{
+  "id": "candarogullari-beyligi",
+  "type": "E5_Event",
+  "title": "Candaroğulları Beyliği",
+  "time_span": {
+    "begin": "1291",
+    "end": "1464"
+  },
+  "actors": [],
+  "place": "Anadolu",
+  "discipline": "tarih",
+  "core_sentence": "Candaroğulları Beyliği veya İsfendiyaroğulları Beyliği, Anadolu Selçuklu Devleti'nin yıkılışından sonra Kastamonu ve çevresinde kurulan bir Türkmen beyliğidir.",
+  "detail_sentences": [
+    "Candaroğulları Beyliği veya İsfendiyaroğulları Beyliği, Anadolu Selçuklu Devleti'nin yıkılışından sonra Kastamonu ve çevresinde kurulan bir Türkmen beyliğidir.",
+    "Denizci özellikleri, Sinop'ta kurdukları tersanenin Osmanlı Devleti'ne katılması ve geliştirilmesi, Osmanlı Donanması'na güç kattı.",
+    "Kastamonu'nun Küre ilçesindeki bakır ocakları, Beylik daha Osmanlı İmparatorluğu'na ilhak olmadan önce, Osmanlı İmparatorluğu'nun top üretimi için kullanılmıştır.",
+    "Oğuz Türkleri'nin Kayı şubesinden inen, Beylik, İlhanlı hükümdarı Geyhatu tarafından Eflani'nin Şemseddin Yaman Candar'a ikta verilmesi sonucu 1291 yılında kurulmuştur.",
+    "Yaman Candar'dan sonra tahta geçen Süleyman Paşa, Kastamonu ve Sinop'u fethederek beyliğin sınırlarını genişletmiştir.",
+    "Yıldırım Bayezid, Anadolu'daki birliği sağlama yolundaki çalışmaları sırasında Candaroğulları topraklarına sahip olmuş, fakat Sinop'ta Candaroğulları Beyliğini devam ettirmiştir.",
+    "İsfendiyar Bey Ankara Savaşı'ndan (1402) sonra Timur'un hakimiyetini tanıdı.",
+    "Bunun karşılığında da eski Candaroğulları toprakları kendisine verildi, böylece Kastamonu'ya yeniden hakim oldu.",
+    "İsmail Bey tahta geçtiğinde Kızıl Ahmed Beyin isyan etmesi sonucu beylik sona doğru sürüklendi.",
+    "Mehmed'in Trabzon seferi öncesinde Candaroğulları, Osmanlı İmparatorluğu topraklarına tamamen katıldı.",
+    "Yüzyılın ortalarında Sinop, Candaroğullarının ve Karadeniz'in en müstahkem kalelerinden biri olup, bir rivayete göre 400 topu vardı; kalede 10.000 muhafız ve 2.000 topçu bulunuyordu; limanında Candaroğullarına ait 900 tonluk bir gemi vardı ki bu gemi, Osmanlılar henüz bu büyüklükte gemi yoktu ve İsmâil Bey'e ait olan bu gemi Osmanlı denizciliğinde benzeri yapılmak üzere bir örnek olmuştu.",
+    "Beyliğin Kastamonu-Sinop kolunun sona ermesinin haricinde, Çankırı'nın Çelebi Mehmed tarafından 1417 yılında kendisine tahsis edilmesiyle burada bey olan İsfendiyar Beyin oğlu Kasım, ölümüne kadar (1464) berat yazdıran ve tuğra çektiren bir Bey olarak varlığını sürdürdü."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Candaro%C4%9Fullar%C4%B1_Beyli%C4%9Fi?oldid=38603560",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:06:43Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Candaroğulları Beyliği](https://tr.wikipedia.org/wiki/Candaro%C4%9Fullar%C4%B1_Beyli%C4%9Fi?oldid=38603560) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Candaroğulları Beyliği",
+    "oldid": 38603560,
+    "revision_timestamp": "2026-11-15T11:58:43Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Candaro%C4%9Fullar%C4%B1_Beyli%C4%9Fi?oldid=38603560",
+    "redirected_from": "Candaroğulları Beyliği",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Candaroğulları Beyliği",
+        "oldid": 38603560,
+        "permalink": "https://tr.wikipedia.org/wiki/Candaro%C4%9Fullar%C4%B1_Beyli%C4%9Fi?oldid=38603560"
+      }
+    ],
+    "record_id": "candarogullari-beyligi"
+  }
+}

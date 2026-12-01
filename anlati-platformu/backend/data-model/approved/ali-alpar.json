@@ -1,0 +1,59 @@
+{
+  "id": "ali-alpar",
+  "type": "E5_Event",
+  "title": "Ali Alpar",
+  "time_span": {
+    "begin": "1950",
+    "end": "2019"
+  },
+  "actors": [],
+  "place": "Ankara",
+  "discipline": "bilim",
+  "core_sentence": "Mehmet Ali Alpar (27 Kasım 1950, Malatya), Türk astrofizikçi ve Bilim Akademisi kurucu başkanı.",
+  "detail_sentences": [
+    "Mehmet Ali Alpar (27 Kasım 1950, Malatya), Türk astrofizikçi ve Bilim Akademisi kurucu başkanı.",
+    "Nötron yıldızları ve pulsarlar üzerine çalışır.",
+    "İlk ve ortaöğrenimini, tarih öğretmeni ve milli eğitim müdürlüğü yapan babası Nail Alpar ve Fransızca öğretmeni annesi Cemile Alpar'ın görev yaptığı Amasya, Sivas ve Ankara'da tamamladı.",
+    "1968'de Robert Akademi'den, 1972'de Orta Doğu Teknik Üniversitesi Fizik Bölümü'nden mezun oldu.",
+    "Doktorasını 1977 yılında Cambridge Üniversitesi'nde tamamladı.",
+    "Boğaziçi Üniversitesi Fizik Bölümü, Columbia Üniversitesi ve Illinois Üniversitesi'nde çalıştı.",
+    "TÜBİTAK Temel Bilimler Araştırma Enstitüsü'nde görev yaptı.",
+    "1990 yılında ODTÜ Fizik Bölümü'nde öğretim üyesi oldu ve 1994'te bölüm öğrencilerince \"en iyi öğretim üyesi\" seçildi.",
+    "Kuruluşundan itibaren Sabancı Üniversitesi Mühendislik ve Doğa Bilimleri Fakültesi kadrosunda yer aldı; üniversitenin \"Temel Geliştirme Programı \"nın ilk direktörü oldu (2004-2010).",
+    "2003 yılında Sabancı Üniversitesi öğrencileri tarafından da \"yılın en iyi öğretim üyesi\" seçildi.",
+    "Türkiye Bilimler Akademisi (TÜBA) Konseyi (1993-1997) ve TÜBİTAK Bilim Kurulu (1993-1997) üyeliklerinde bulundu.",
+    "TÜBİTAK Popüler Bilim Kitaplarını başlatan yayın kurulu üyesiydi.",
+    "Türk Astronomi Derneği (TAD) üyesidir, 1992-1994 ve 2006-2012 dönemlerinde TAD başkanlığını yaptı.",
+    "2010 yılında, Ali Alpar'ın 60. yaşı dolayısıyla İzmir, Çeşme'de \"Astrophysics of Neutron Stars 2010- A conference in honor of M.A.",
+    "Alpar\" (Nötron Yıldızları Astrofiziği 2010 - M. A.",
+    "Ali Alpar 2011'de, üyesi olduğu Türkiye Bilimler Akademisi'ne (TÜBA) üyelerin bilimsel çalışmaya göre değil, hükûmetçe seçilmesini öngören kanun hükmünde kararname üzerine TÜBA'dan istifa ederek Bilim Akademisi'ni kuran 17 bilim insanı arasında yer aldı ve Bilim Akademisi'nin kurucu başkanlığını yürüttü.",
+    "Halen Sabancı Üniversitesi'nde emeritus öğretim üyesidir.",
+    "Medyascope+ 'da \"Bilim, Bilgi ve Demokrasi\" söyleşileri ve NeoSkola'da \"Popüler Bilim Tarihi\" dersleri yayınlanmaktadır.",
+    "Türkiye İş Bankası Kültür Yayınları, 2019. (Ali Alpar'ın, Türkiye'nin ilk bilim insanlarından Remziye Hisar ile 1992 yılında yaptığı söyleşiler) Ödüller."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Ali_Alpar?oldid=38310411",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:03:13Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Ali Alpar](https://tr.wikipedia.org/wiki/Ali_Alpar?oldid=38310411) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Ali Alpar",
+    "oldid": 38310411,
+    "revision_timestamp": "2026-10-22T15:45:45Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Ali_Alpar?oldid=38310411",
+    "redirected_from": "Ali Alpar",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Ali Alpar",
+        "oldid": 38310411,
+        "permalink": "https://tr.wikipedia.org/wiki/Ali_Alpar?oldid=38310411"
+      }
+    ],
+    "record_id": "ali-alpar"
+  }
+}

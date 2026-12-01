@@ -1,0 +1,59 @@
+{
+  "id": "dogaya-basvurma",
+  "type": "E5_Event",
+  "title": "Doğaya başvurma",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "mantik",
+  "core_sentence": "Doğaya başvurma bir şeyin doğal olması nedeniyle iyi ve doğal olmaması nedeniyle kötü olduğunu savunan argüman veya retorik taktiktir.",
+  "detail_sentences": [
+    "Doğaya başvurma bir şeyin doğal olması nedeniyle iyi ve doğal olmaması nedeniyle kötü olduğunu savunan argüman veya retorik taktiktir.",
+    "Genel olarak \"Ne doğalsa o iyidir\" biçiminde bir önermeyi temele aldığı için kötü argüman olarak kabul edilir..",
+    "Bu tür argümalarının genel biçimi şudur: 1.",
+    "S. O halde, U kötüdür Kimi bağlamlarda, \"doğa\" ve \"doğal\" terimlerinin kullanımı belirsiz olabilir ve bu da diğer kavramlarla istenmeyen ilişkilere yol açar.",
+    "Bazen de örtük bir değer yargısı taşıyabilir.",
+    "Doğaya başvurma bu nedenle petitio principii doğuracaktır.",
+    "Çünkü sonuç ve öncüller birbirine çıkmaktadır.",
+    "Antik Yunanistan'da, \"Doğa kanunları, doğal dünyada gerçekte ne olduğunun genelleştirilmiş açıklamaları olarak değil, daha çok insanların izlemesi gereken normlar olarak görülüyordu.",
+    "Dolayısıyla doğaya başvurma, normlar için bir kaynak olarak ele alınan insanın doğasına başvurma eğilimindeydi.",
+    "Yunanllar için bu, tüm düşünce geleneklerine göre, davranış normlarının gerçek kaynağını oluşturan bir alana yönelik bilinçli bir araştırma ve keşif anlamına geliyordu Modern çağ filozofları 'özne' kavramını oluşturarak insanı doğa alanından ayırdılar.",
+    "Örneğin, Rousseau şunu öne sürmüştür: \"Doğamızın bize neye izin verdiğini bilmiyoruz.\" Bundan sonra \"doğa\" edilgen bir varlık olarak algılanagelmiştir.",
+    "Doğaya başvurmanın kimi popüler örnekleri, yiyecek, giyim, alternatif tıbbın etkisiyle kullanımı bir hayli artan bitkisel ilaçlar ve bunun gibi pek çok alanda reklamlarda bulunabilir.",
+    "Etiketler, ürünlerin çevre dostu ve güvenli olduğunu belirtmek için \"tamamen doğal\" ifadesini kullanabilir.",
+    "Bununla birlikte, bir ürünün \"doğal\" olup olmaması, kendi başına, güvenliğini veya etkililiğini belirlemede önemsizdir.",
+    "Sözgelimi, doğada birçok tehlikeli zehir bulunur.",
+    "İlaçların \"doğal olmadığını\" ve bu nedenle kullanılmaması gerektiğini ifade ederek doğaya başvurma medya ve internetin de etkisiyle yaygınlaşmış bir uygulamadır.",
+    "Bu, aşılama uygulamasına karşı kullanılan bir argüman olarak özellikle dikkate değerdir.",
+    "Et tüketimi konusunda Peter Singer \"doğal olan\"ın bir parçası olarak et yemekten kaçınmanın daha kabul edilebilir olduğu düşüncesinin safsata olduğunu söylüyor.",
+    "Bu nedenle Singer, et yemenin ahlaki olarak izin verilebilirlliğinin \"doğal\" olana başvurarak değil, kendi yararına göre değerlendirilmesi gerektiğini iddia ediyor."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında. Artık cümleler denetimde kaldırıldı.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Do%C4%9Faya_ba%C5%9Fvurma?oldid=37205123",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:13:21Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Doğaya başvurma](https://tr.wikipedia.org/wiki/Do%C4%9Faya_ba%C5%9Fvurma?oldid=37205123) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Doğaya başvurma",
+    "oldid": 37205123,
+    "revision_timestamp": "2026-05-23T08:51:58Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Do%C4%9Faya_ba%C5%9Fvurma?oldid=37205123",
+    "redirected_from": "Doğaya başvurma",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Doğaya başvurma",
+        "oldid": 37205123,
+        "permalink": "https://tr.wikipedia.org/wiki/Do%C4%9Faya_ba%C5%9Fvurma?oldid=37205123"
+      }
+    ],
+    "record_id": "dogaya-basvurma"
+  }
+}

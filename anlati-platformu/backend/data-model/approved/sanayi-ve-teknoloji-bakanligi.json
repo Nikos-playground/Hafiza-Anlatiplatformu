@@ -1,0 +1,59 @@
+{
+  "id": "sanayi-ve-teknoloji-bakanligi",
+  "type": "E5_Event",
+  "title": "Sanayi ve Teknoloji Bakanlığı",
+  "time_span": {
+    "begin": "2000",
+    "end": "2000"
+  },
+  "actors": [],
+  "place": "Türkiye",
+  "discipline": "bilim",
+  "core_sentence": "6 Temmuz 2011 tarihinde Ticaret Bakanlığının yeniden kurulmasıyla adı Bilim, Sanayi ve Teknoloji Bakanlığı olarak değiştirildi.",
+  "detail_sentences": [
+    "6 Temmuz 2011 tarihinde Ticaret Bakanlığının yeniden kurulmasıyla adı Bilim, Sanayi ve Teknoloji Bakanlığı olarak değiştirildi.",
+    "11 Aralık 1971 tarihinde Sanayi ve Teknoloji Bakanlığı adını aldı.",
+    "Türkiye Cumhuriyeti Sanayi ve Teknoloji Bakanlığı, Türkiye Cumhuriyeti Cumhurbaşkanlığına bağlı olarak çalışan, sanayi ve teknoloji işlerinden sorumlu olan bakanlık.",
+    "Anayasada yapılan değişikliklere uyum sağlanması amacıyla bazı kanun ve kanun hükmünde kararnamelerde değişiklik yapılması hakkındaki 703 sayılı KHK ile, Kalkınma Bakanlığıyla birleşerek Sanayi ve Teknoloji Bakanlığı adını aldı.",
+    "13 Aralık 1983 tarihinde Ticaret Bakanlığı ile birleştirilerek Sanayi ve Ticaret Bakanlığı adını aldı.",
+    "Bakanlık, 7 Haziran 1949'da Sanayi Bakanlığı adıyla kuruldu.",
+    "2 Eylül 1957 tarihinde yeniden Sanayi Bakanlığı adını aldı.",
+    "Sanayi politika ve stratejilerinin belirlenmesi amacıyla çalışmalar yapmak, sanayi ürünlerine yönelik idari ve teknik düzenlemeleri hazırlamak ve uygulanmasını sağlamak, sanayi işletmelerinin sicilini tutmak, sanayi istatistikleri ve analizleri üretmek.",
+    "Ekonominin verimlilik esaslarına uygun olarak gelişmesi amacıyla verimlilik politika ve stratejilerinin hazırlaması amacıyla çalışmalar yapmak, sanayi işletmelerinin verimliliğini artırmak, geliştirmek ve temiz üretim projelerini desteklemek.",
+    "Sanayi ürünleri güvenliği ve denetimine ilişkin politikaların hazırlanmasına yardımcı olmak, sanayi ürünlerinin ürün güvenliği ve teknik mevzuatına uygunluğuna yönelik piyasa gözetimi ve denetimi yapmak, risk analizleri yapmak, sanayi ürünlerinin denetimine ilişkin usul ve esasları belirlemek, ürün güvenliği bilgi sistemini oluşturmak.",
+    "Metroloji politikasını hazırlamak amacıyla gerekli çalışmaları yapmak, metroloji alanında stratejiler geliştirmek ve uygulanmasını sağlamak, metroloji alanında muayene, belgelendirme ve doğrulamaya ilişkin düzenlemeleri yapmak, denetimleri yapmak, uygulamaya konulması gerekli olan standartları ve hazır ambalajlamaya ilişkin teknik düzenlemeleri hazırlamak ve uygulanmasını sağlamak.",
+    "Bakanlığın görev ve faaliyet alanına giren konularda, uluslararası kuruluşlar, Avrupa Birliği ve yabancı ülkelerle ilişkilerini yürütmek, iki ve çok taraflı bilimsel, sınai ve teknik işbirliği anlaşmaları ve protokollerinin hazırlanmasına yardımcı olmak, Avrupa Birliği ve uluslararası kuruluşlarla yürüttüğü projelerin ve programların hazırlanmasını, koordinasyonunu ve kontrolünü sağlamak.",
+    "Yatırım teşviklerinin ülke ekonomisi yararına etkin bir şekilde düzenlenmesini temin amacıyla ihtiyaç duyulan mevzuatı hazırlanmasına yönelik çalışmalar yapmak, uygulamayı takip etmek, değerlendirmek ve gerekli tedbirleri almak.",
+    "Cumhurbaşkanınca belirlenen amaçlar doğrultusunda makroekonomik, sektörel (sosyal ve iktisadi) ve bölgesel gelişme alanlarında, ulusal ve yerel düzeyde analiz ve çalışmalar yapmak.",
+    "Kalkınma ajanslarının koordinasyonunu sağlamak ve bunlarla ilgili iş ve işlemleri yürütmek.",
+    "Kanunlarla ve Cumhurbaşkanlığı kararnameleriyle verilen diğer görevleri yapmak.",
+    "Küçük ve Orta Ölçekli İşletmeleri Geliştirme ve Destekleme İdaresi Başkanlığı",
+    "Kalkınma Ajansları Kovid-19 İle Mücadele ve Dayanıklılık Programı",
+    "Sosyal ve Beşeri Bilimler Odaklı KOVİD-19 Ve Toplum Çağrısı",
+    "Ar-Ge Merkezleri ve TGB'lere Uzaktan Çalışma ve Kira Desteği"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Sanayi_ve_Teknoloji_Bakanl%C4%B1%C4%9F%C4%B1?oldid=36488166",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Sanayi ve Teknoloji Bakanlığı](https://tr.wikipedia.org/wiki/Sanayi_ve_Teknoloji_Bakanl%C4%B1%C4%9F%C4%B1?oldid=36488166) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Sanayi ve Teknoloji Bakanlığı",
+    "oldid": 36488166,
+    "revision_timestamp": "2025-12-06T18:45:53Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Sanayi_ve_Teknoloji_Bakanl%C4%B1%C4%9F%C4%B1?oldid=36488166",
+    "redirected_from": "Sanayi ve Teknoloji Bakanlığı",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Sanayi ve Teknoloji Bakanlığı",
+        "oldid": 36488166,
+        "permalink": "https://tr.wikipedia.org/wiki/Sanayi_ve_Teknoloji_Bakanl%C4%B1%C4%9F%C4%B1?oldid=36488166"
+      }
+    ]
+  }
+}

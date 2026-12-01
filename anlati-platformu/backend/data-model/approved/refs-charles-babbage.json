@@ -1,0 +1,19 @@
+{
+  "record_id": "charles-babbage",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "eddington-deneyi",
+      "title": "Eddington deneyi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "william-crookes",
+      "title": "William Crookes",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

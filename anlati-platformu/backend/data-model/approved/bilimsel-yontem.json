@@ -1,0 +1,57 @@
+{
+  "id": "bilimsel-yontem",
+  "type": "E5_Event",
+  "title": "Bilimsel yöntem",
+  "time_span": {
+    "begin": "1830",
+    "end": "1850"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "bilim",
+  "core_sentence": "Doğa bilimlerinde, bilimsel yöntem yeni bir bilgi edinmek için kullanılan deneyci yaklaşıma sahip bir yöntemdir.",
+  "detail_sentences": [
+    "Doğa bilimlerinde, bilimsel yöntem yeni bir bilgi edinmek için kullanılan deneyci yaklaşıma sahip bir yöntemdir.",
+    "Bilim insanları bu yöntemle, zaman içinde bilgilerin üst üste binmesiyle evrendeki olayların doğru ve güvenilir bir şekilde betimlemesini amaçlar.",
+    "Yöntem, 17. yüzyıldan itibaren bilimin gelişmesini şekillendirmiştir.",
+    "Bilimsel yöntem, en basit haliyle aşağıdaki şekilde özetlenebilir: Evrendeki bir fenomenin gözlemlenmesi.",
+    "Bu fenomene dair, gözlemler ile tutarlı, ancak kesin olmayan, hipotez adında deneysel bir açıklama getirilmesi.",
+    "Hipotezin tahminlerde bulunmak için kullanılması.",
+    "Tahminlerin deneylerle veya ek gözlemlerle test edilmesi ve sonuçlar ışığında hipotezde gerekli değişikliklerin yapılması. (3) ve (4) numaralı adımların hipotez ve deney arasında tutarsızlık kalmayana kadar tekrarlanması.",
+    "Tam tutarlılık sağlandığı zaman hipotez, gözlemlerin açıklanabilip yeni akıl yürütmelerin yapılabileceği bir kuram haline gelir.",
+    "Böylelikle bir fenomen türünü açıklayan kolay anlaşılır ve tutarlı bir önermeler grubu oluşturulmuş olunur.",
+    "Bilim tarihinin önemli tartışmaları Dekart tarafından savunulan akılcılığı; Francis Bacon'un ortaya attığı ve Newton sayesinde tanınan tümevarımcılığı ve deneyciliği; ve 19. yüzyılın başında ortaya çıkan hipotetik tümdengelimciliği ilgilendirir.",
+    "Bu dönemde bilimsel ile bilimsel olmayan arasındaki ayrım belirginleşmiş, bilim insanı ve sahte bilim gibi diğer kavramlar da ortaya çıkmıştır.",
+    "Baconculuğun popüler olduğu 1830'larda ve 1850'lerde, William Whewell, John Herschel, John Stuart Mill gibi natüralistler bilginin üretilmesiyle ilgili \"tümevarım\" ve \"olgu\" gibi kavramlar üzerine tartışmalar yürütüyorlardı.",
+    "19. yüzyılın sonlarında ve 20. yüzyılın başlarında, gözlemlenebilir dünyanın ötesinde bilimsel tezlerin ortaya çıkmasıyla gerçekçilik ve karşı-gerçekçilik üzerine tartışmalar yapıldı.",
+    "Tartışmalar devam ediyor olsa da, \"Bilimsel yöntem\" terimi 20. yüzyılda popüler olarak sözlüklerde ve ders kitaplarında kullanılmaya başlanmıştır.",
+    "Bilim felsefesinin önemli isimlerinden Paul Feyerabend, bilimsel yöntemin genelleştirilmesi ve tek geçerli yöntem olarak mutlaklaştırılma girişimini eleştirmekte, bunun kuramsal-felsefi olarak temellendirilemez pozitivist bir tutum olduğunu öne sürmektedir.",
+    "Yönteme Hayır adlı ünlü kitabında bu şekilde mutlaklaştırılan bilimsel yöntem anlayışının yanlışlığını hem bilim tarihi içinden örneklerle göstermeye çalışmaktadır, hem de gözlem, deney, önerme, hipotez, kuram gibi terimlerin kendi eleştirisine uygun içerimlerini belirtmektedir.",
+    "Feyerabend'in itirazı esas olarak bilimsel yöntemin tek ve mutlak bir yöntem olarak kabul edilmesi ve dayatılmasına yönelik olarak görünmektedir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Bilimsel_y%C3%B6ntem?oldid=37883477",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:07:09Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Bilimsel yöntem](https://tr.wikipedia.org/wiki/Bilimsel_y%C3%B6ntem?oldid=37883477) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Bilimsel yöntem",
+    "oldid": 37883477,
+    "revision_timestamp": "2026-09-05T05:26:41Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Bilimsel_y%C3%B6ntem?oldid=37883477",
+    "redirected_from": "Bilimsel yöntem",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Bilimsel yöntem",
+        "oldid": 37883477,
+        "permalink": "https://tr.wikipedia.org/wiki/Bilimsel_y%C3%B6ntem?oldid=37883477"
+      }
+    ],
+    "record_id": "bilimsel-yontem"
+  }
+}

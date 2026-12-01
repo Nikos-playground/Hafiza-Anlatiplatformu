@@ -1,0 +1,67 @@
+{
+  "id": "atisma",
+  "type": "E5_Event",
+  "title": "Atışma",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "edebiyat",
+  "core_sentence": "Atışma, halk edebiyatında âşıkların karşılıklı şiir söylemesidir.",
+  "detail_sentences": [
+    "Atışma, halk edebiyatında âşıkların karşılıklı şiir söylemesidir.",
+    "Kelimenin kökeninde iki anlam vardır: 1.",
+    "Aytışmak: Karşılıklı konuşmak, deyişmek (Ayıtmak/Aytmak: Konuşmak).",
+    "Sözcüğün eski biçimi Aytışma şeklindedir.",
+    "En az iki âşık kendi kendilerine ya da bilirkişiler ve dinleyiciler karşısında belli kurallar çerçevesinde şiir yarışı yaparlar.",
+    "Birbirlerini denerler, ustalıklarıyla öne çıkmaya çalışırlar.",
+    "Atışmadaki yarışın yerini karşılıklı övgü ve tanışmanın aldığı buluşmalara ağırlama denir.",
+    "Deyişme şu sırayla yapılır: Merhabalaşma, giriş bölümüdür. Âşıklar, birbirlerini ve dinleyicileri \"Hoşgeldiniz\", \"Sefa geldiniz\", \"Merhaba\" gibi sözcüklerle rediflerine bağlanan kafiyelerle dörtlükler kurarak selamlar.",
+    "İkinci bölümde âşıklar kendi ustalarının şiirlerinden örnekler söyler.",
+    "Tekerleme bölümü denilen üçüncü bölüm asıl deyişme bölümüdür.",
+    "Ev sahibi ya da yaşlı bir kişi düz ya da geniş ayakla deyişmeyi açar. Âşıklar konu ve bend sınırlaması olmaksızın verilen oyun üzerinden deyişmeye başlar. Âşıklar asıl ustalıklarını ve sanatçılıklarını burada göstermeye çalışır.",
+    "İlk ayak bitince diğer âşık yeni bir ayak açar.",
+    "Deyişme sürdükçe ayaklar darayak halini alır.",
+    "Deyişme karşılıklı soru-yanıt şekline döner. Âşıklar böylece birbirlerinin bilgi ve sanatlarını ölçer.",
+    "Bir şekilde karşısındakini söz söylemez haline getiren âşık deyişmeyi kazanır.",
+    "Deyişmenin sonunda da âşıklar birbirlerini rahatlatmak, gönül almak için karşılıklı koşmalar söyler.",
+    "Birbirlerini överek hoşgörü örneğiyle deyişmeyi bitirirler.",
+    "Dudakların birbirine değmesiyle çıkan harfleri kullanmadan yapılan atışmaya \"lebdeğmez\" veya \"dudak değmez\" denir.",
+    "Aşıklar dudaklarının arasına, dik pozisyonda bir iğne yerleştirip \"doğaçlama\" olarak, içinde b, f, p, m, v harfleri bulunmayan sözcükler kullanarak hem çalarlar hem de atışırlar.",
+    "Örneğin; \"Çekil izzetle, uzlet kûşesinde Aziz ol, derd-i şöhretden cüdâ ol\"(Ahmed Remzi Akyürek) beytinde, sesli harflerden sonra dudakların birbirine dağmesiyle çıkabilecek olan b, f, p, m, v harleri kullanılmayarak lebdeğmez sanatı yapılmıştır.",
+    "Ayrıca Kazak ve Kırgız halk edebiyatında Aytış olarak bilinen, ( ), (, ), iki Akın (Âşık) arasında düzenlenen bir şarkı yarışması da vardır.",
+    "Her bir akın genellikle ulusal enstrümanları (Kırgızların kopuz, Kazakların dombra) tıngırdatıp bir dizi konuda kendiliğinden uyaklı koşukta birbirlerine yanıt verir.",
+    "Onlar (eğer karşı cinsten iseler) birbirlerinin tarzına, cinaslı siyasi açıklamalar yapmak ve düz bir şekilde atışarak birbirlerini, ama hepsi iyi mizahlı yapılır; Kırgızca akın sık sık bir iyi niyetli olması gerektiğinin söylemli atışı olabilir.",
+    "İftira gibi her türlü özel izne rağmen, Kazakistan'da devlet başkanına karşı siyasi açıklamalar yapılmış Akın Vakası'nın var olduğu bilinmektedir.",
+    "Kırgız Akınlar bu nedenle iyi bir canlandırmayla (ve onların izleyici tarafından farkında olmaları önemlidir) bazı zor soyutlamaları (örneğin, canlı seyirci olmadan bir stüdyoda) gerçekleştirmektedirler.",
+    "Seyirci genellikle bir yarışmada kazanan üzerinde oyu, bu resmi bir süreç olmasa da, birçok kişi \"hissediyor\" olabilir (herkes açıkça bunu ifade etmeden), seyirci hangi akının sadece kalabalık dinamikleri ile bir kazanan olduğu üzerine yakınlaşmıştır.",
+    "Genellikle Akınlar aynı milliyetten diğer Akınlarla yarışırlar, ancak Kırgız ve Kazak Türkçeleri arasında karşılıklı yüksek düzeyde anlaşılabilirlik nedeniyle, hatta son yıllarda, Kırgız ve Kazak Akınların birbirlerine karşı yarıştığı durumlar olmuştur."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/At%C4%B1%C5%9Fma?oldid=37093225",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:05:57Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Atışma](https://tr.wikipedia.org/wiki/At%C4%B1%C5%9Fma?oldid=37093225) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Atışma",
+    "oldid": 37093225,
+    "revision_timestamp": "2026-05-01T09:48:36Z",
+    "permalink": "https://tr.wikipedia.org/wiki/At%C4%B1%C5%9Fma?oldid=37093225",
+    "redirected_from": "Atışma",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Atışma",
+        "oldid": 37093225,
+        "permalink": "https://tr.wikipedia.org/wiki/At%C4%B1%C5%9Fma?oldid=37093225"
+      }
+    ],
+    "record_id": "atisma"
+  }
+}

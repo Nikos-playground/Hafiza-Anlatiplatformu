@@ -1,0 +1,26 @@
+{
+  "record_id": "bilim-transistor-1947",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "bilim-lazer-1960",
+      "title": "Lazer: Maiman",
+      "score": 0.7
+    },
+    {
+      "id": "bilim-internet-1991",
+      "type": "E5_Event",
+      "title": "World Wide Web: Berners-Lee",
+      "score": 0.6,
+      "reason": "Elektronik ve dijital"
+    },
+    {
+      "id": "bilim-elektrik-1882",
+      "type": "E5_Event",
+      "title": "Elektrik: Edison ve Tesla",
+      "score": 0.6,
+      "reason": "Elektrik ve elektronik"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

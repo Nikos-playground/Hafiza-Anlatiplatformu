@@ -1,0 +1,52 @@
+{
+  "id": "helenistik-felsefe",
+  "type": "E5_Event",
+  "title": "Helenistik felsefe",
+  "time_span": {
+    "begin": "2000",
+    "end": "2000"
+  },
+  "actors": [],
+  "place": "Dünya",
+  "discipline": "felsefe",
+  "core_sentence": "Antik Çağ Yunan Felsefesinde Aristoteles'ten itibaren Yeni Platonculuk'un ortaya çıkmasına kadar geçen döneme Helenistik felsefe adı verilir.",
+  "detail_sentences": [
+    "Antik Çağ Yunan Felsefesinde Aristoteles'ten itibaren Yeni Platonculuk'un ortaya çıkmasına kadar geçen döneme Helenistik felsefe adı verilir.",
+    "Pisagor tarafından geliştirilen ezoterik ve metafizik inançlar sistemi olan Pisagorculuk, Helenistik felsefedeki hemen hemen tüm okullar üzerinde bir etkiye sahiptir.",
+    "yüzyılın başlarına değin para karşılığı felsefe öğreten gezgin felsefecilerin (sofistler) oluşturdukları akıma bilgicilik denir.",
+    "Gökberk, Macit, Felsefe Tarihi, Remzi Kitabevi",
+    "Biri daha çok matematik ve bilime diğeri ise daha çok Pisagor'un ezoterik öğretilerine dayanan fakat ikisinde de ortaklıklar bulunan iki tip Pisagorculuk gelişmiştir.",
+    "Sofist Gorgias'ın ve daha sonra da Sokrates'in öğrencisi olan Antisthenes'in öğretisi olan Kinizm MÖ 4.",
+    "Kiniklerin temel etik ilkesi erdemdir ve onlara göre erdem insanın özgürlüğünü ve kendi iç bağımsızlığı ile yaşamını sürdürmesidir.",
+    "Bunun da zenginlik, güç, iktidar, şan, şöhret gibi tüm dünyevi hazlardan uzak durmakla sağlanabileceği görüşündedirler.",
+    "Antik Çağ Yunan filozofu olan Aristokles (Platon, Eflatun) ve hocası Sokrates'in felsefi düşüncelerini içine alan Sokrates sonrası felsefi bir akım.",
+    "Kiniklerin etik fikirlerine dayanarak, yaşamın amacının Doğaya uygun yaşamak olduğunu öğretti.",
+    "Yıkıcı duyguların üstesinden gelmenin bir yolu olarak özdenetim ve metanetin geliştirilmesini savundu.",
+    "yüzyılda Kitionlu Zenon tarafından kurulmuştur.",
+    "Marcus Aurelius (121-180) (En çok tanınanlardan biridir)"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Helenistik_felsefe?oldid=35100049",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Helenistik felsefe](https://tr.wikipedia.org/wiki/Helenistik_felsefe?oldid=35100049) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Helenistik felsefe",
+    "oldid": 35100049,
+    "revision_timestamp": "2025-03-11T08:41:42Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Helenistik_felsefe?oldid=35100049",
+    "redirected_from": "Helenistik felsefe",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Helenistik felsefe",
+        "oldid": 35100049,
+        "permalink": "https://tr.wikipedia.org/wiki/Helenistik_felsefe?oldid=35100049"
+      }
+    ]
+  }
+}

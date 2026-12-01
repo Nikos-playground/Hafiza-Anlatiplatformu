@@ -1,0 +1,49 @@
+{
+  "record_id": "dogu-perincek",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "2011-12-turkiye-deki-kurt-protestolari",
+      "title": "2011-12 Türkiye'deki Kürt protestoları",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "abidin-dino",
+      "title": "Abidin Dino",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "altinci-filo-protestolari",
+      "title": "Altıncı Filo protestoları",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "arap-birligi",
+      "title": "Arap Birliği",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "baskiya-karsi-direnme-hakki",
+      "title": "Baskıya karşı direnme hakkı",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "dicle-kogacioglu",
+      "title": "Dicle Koğacıoğlu",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "emil-galip-sandalci",
+      "title": "Emil Galip Sandalcı",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

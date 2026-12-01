@@ -1,0 +1,11 @@
+discipline: edebiyat
+tone: "anlatı yapısına duyarlı, betimleyici"
+lead: "{title}: anlatı ve yapı"
+core_pattern: "{core_sentence}"
+detail_intro: "Yapı, dil ve bağlam"
+detail_pattern: "{sentence}"
+closing: "Alıntılar kısa tutulur ve lisans/atıf ile birlikte verilir."
+citation_required: true
+forbidden:
+  - "Uzun alıntı ile fair-use riskine girme"
+  - "Eser yorumunu kaynak olgusu gibi sunma"

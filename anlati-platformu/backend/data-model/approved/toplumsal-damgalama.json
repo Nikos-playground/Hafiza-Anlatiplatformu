@@ -1,0 +1,63 @@
+{
+  "id": "toplumsal-damgalama",
+  "type": "E5_Event",
+  "title": "Toplumsal damgalama",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "sosyoloji",
+  "core_sentence": "Toplumsal damgalama, bir bireyi ya da grubu toplumun diğer bireylerinden ayırt etmeye yarayan algılanabilir özellikleri nedeniyle onaylamama ya da onlara karşı ayrımcılık yapma anlamına gelmektedir.",
+  "detail_sentences": [
+    "Toplumsal damgalama, bir bireyi ya da grubu toplumun diğer bireylerinden ayırt etmeye yarayan algılanabilir özellikleri nedeniyle onaylamama ya da onlara karşı ayrımcılık yapma anlamına gelmektedir.",
+    "Toplumsal damgalamalar genellikle kültür, cinsiyet, ırk, sosyoekonomik sınıf, yaş, cinsel yönelim, cinsellik, beden imajı, fiziksel engellilik, zeka veya bunların eksikliği ve sağlığıyla ilgilidir.",
+    "Bazı damgalamalar açık olabilirken diğerleri gizlenebilir damgalamalar olarak bilinir ve ifşa yoluyla ortaya çıkarılmaları gerekmektedir.",
+    "Damgalanma aynı zamanda kişinin kendisine karşı da yaptığı bir şekilde, olumsuz görülen kişisel niteliklerden kaynaklanarak kendini damgalamaya yol açabilir.",
+    "Toplumsal damgalamalar birçok farklı şekilde ortaya çıkabilir.",
+    "Bunlar arasında en yaygın olanları kültür, cinsiyet, ırk, din, hastalık ve rahatsızlıklarla ilişkilidir.",
+    "Damgalanmış bireyler genellikle kendilerini farklı hissederler ve başkaları tarafından değersiz görülürler.",
+    "Damgalama, bir kişiyi bir stereotip oluşturacak şekilde bir dizi istenmeyen özellikle bağdaştıran bir yafta olarak da tanımlanabilir.",
+    "İnsanlar bir kez kişinin farklılıklarını tespit edip etiketlediğinde, diğer bireyler de durumun böyle olduğunu varsayar ve kişi damgalayıcı özellik tespit edilemez hale gelene kadar damgalanmaya devam eder.",
+    "Grupların oluşturulması için önemli ölçüde genelleme yapılması gerekir; yani insanlar bir kişiyi, o kişinin gerçekte o gruba ne kadar uygun olduğuna bakmadan genel bir gruba dahil edeceklerdir.",
+    "Ancak, toplumun seçtiği özellikler zamana ve mekana göre değişmektedir.",
+    "Bir toplumda uygunsuz olarak kabul edilen bir şey, başka bir toplumda normal olabilir.",
+    "Toplumun bireyleri belirli gruplara ayırması, etiketlenmiş kişinin itibar kaybına ve ayrımcılığa maruz kalmasına yol açmaktadır.",
+    "Kültürel stereotipler sağlamlaştığında toplum bu gruplar hakkında bazı beklentiler oluşturmaya başlayacaktır.",
+    "Damgalanma, damgalanan kişilerin davranışlarını etkileyebilir.",
+    "Kalıplaşmış yargılara maruz kalanlar genellikle damgalayıcılarının kendilerinden beklediği şekilde hareket etmeye başlarlar.",
+    "Bu sadece davranışlarını değiştirmez, aynı zamanda duygularını ve inançlarını da şekillendirir.",
+    "Damgalanmış sosyal grupların üyeleri genellikle bunalıma yol açan ön yargılarla karşılaşmaktadır.",
+    "Bu damgalamalar, kişinin sosyal kimliğini düşük özgüven gibi tehdit edici durumlara sokar.",
+    "Bu nedenle kimlik teorileri zamanla araştırılmaya başlanmıştır.",
+    "Kimlik tehdidi teorileri etiketleme teorisiyle el ele gidebilmektedir.",
+    "Damgalanan grup üyeleri, kendilerine aynı şekilde muamele edilmediğinin farkına varmaya başlar ve kendilerine karşı ayrımcılık yapıldığını anlarlar.",
+    "Araştırmalar, \"10 yaşına kadar çoğu çocuğun toplumdaki farklı grupların kültürel tiplemelerin farkında olduğunu ve damgalanmış grupların üyesi olan çocukların daha da küçük yaşlarda kültürel tiplemelerin farkında olduğunu\" göstermiştir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Toplumsal_damgalama?oldid=36151424",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:29:00Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Toplumsal damgalama](https://tr.wikipedia.org/wiki/Toplumsal_damgalama?oldid=36151424) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Toplumsal damgalama",
+    "oldid": 36151424,
+    "revision_timestamp": "2025-10-08T22:33:21Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Toplumsal_damgalama?oldid=36151424",
+    "redirected_from": "Toplumsal damgalama",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Toplumsal damgalama",
+        "oldid": 36151424,
+        "permalink": "https://tr.wikipedia.org/wiki/Toplumsal_damgalama?oldid=36151424"
+      }
+    ],
+    "record_id": "toplumsal-damgalama"
+  }
+}

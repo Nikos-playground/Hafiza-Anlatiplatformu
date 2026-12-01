@@ -1,0 +1,31 @@
+{
+  "record_id": "istatistik",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "kitle-kaynak",
+      "title": "Kitle kaynak",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "sakalavalar",
+      "title": "Sakalavalar",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "sosyokulturel-evrim",
+      "title": "Sosyokültürel evrim",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "toplumsal-sozlesme",
+      "title": "Toplumsal sözleşme",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

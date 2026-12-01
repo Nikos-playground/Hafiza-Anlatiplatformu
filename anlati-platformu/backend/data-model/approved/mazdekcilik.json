@@ -1,0 +1,65 @@
+{
+  "id": "mazdekcilik",
+  "type": "E5_Event",
+  "title": "Mazdekçilik",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "din",
+  "core_sentence": "Mazdekçilik ya da mazdekizm, İranlı Zerdüşt din adamı Mazdek'in düşünce felsefesine verilen isimdir.",
+  "detail_sentences": [
+    "Mazdekçilik ya da mazdekizm, İranlı Zerdüşt din adamı Mazdek'in düşünce felsefesine verilen isimdir.",
+    "Mazdekizm, İsa'dan sonra 5. yüzyılın sonlarına doğru ortaya çıkan; insan eşitliği ve mal ortaklığını savunan bir akım olarak bilinmektedir.",
+    "Her türlü özel mülkiyetin kaldırılması ve evliliğin serbest aşk ile değiştirilmesini savunması ile ün saldı.",
+    "Hava ve su gibi, paranın, malın-mülkün de insanlar arasında eşit olarak paylaşılmasını savunan Mazdek'in gerçekleştirdiği reformlar bir tür erken komünizm örnekleri arasında gösterilmektedir.",
+    "Mazdek düşüncesine göre yeryüzü bütün insanların ortak yararına açık bir yaşam alanıdır.",
+    "Bu yaşama alanında çalışan geçinir, çalışmayanlar silinip gider.",
+    "Toplum bireylerin oluşturduğu ortaklaşa bir kuruluş olduğundan, kimsenin kimseyi baskı altına almaya, özgürlüğünü ortadan kaldırmaya ya da kısıtlamaya hakkı ve yetkisi yoktur.",
+    "Bu nedenle, Mazdek düşüncesinde kadın erkeğin tutsağı değil, özgür bir insandır; dolayısıyla, yeryüzündeki hayatın da ortağıdır.",
+    "Pasifizmi, din adamı karşıtlığını ve yoksul halka yardım dağıtılmasını sağlayan sosyal reformlar sırasında üçü hariç bütün Zerdüşt Ateş Tapınakları kapatıldı.",
+    "Mazdek'in yaşamına dair ne kadar yazıt varsa, bilgi ve belge varsa; Mazdek öldürüldüğü zaman imha edilmişlerdir.",
+    "Onun sadık eşi \"Hürrem Bint-i Kade\" tarafından sürdürülen inançları, dünyaya bakışı ve öğretisi daha sonra İslam tarihinde yerini bularak Hürremist hareketlerin temel öğretileri olmuştur.",
+    "Hûrremîyye meşhur Bâbek Hûrremî'in temsilciliği yaptığı önemli bir harekettir.",
+    "Hûrremîyye ismini Mazdek'in eşi Hürrem'den alır.",
+    "Kendisi de aslen bir Zerdüştî olan “Ebû İsâ Harûn’ûl-Verrak” bu düalist mezhep ve i'tikadları en ince ayrıntılarına kadar izâh etmişti.",
+    "Mezdekî i'tikadları daha “Mezdek” hayatta iken İran'ın dışına taşmıştı.",
+    "Yâkubî'nin Araplar'ın birkısmının “Zindik” olduğunu beyan etmesinden “Zindiklik” (yani “Manichéisme” ve “Mezdekisme”) dinlerinin Kureyşliler arasında birçok taraftarları olduğu anlaşılmaktadır.",
+    "İbn-i Kuteybe'ye göre de İslâm’dan önceki Arap dinleri arasında “Mezdekîlik” epey yaygındı.",
+    "Temimîler arasında yaşayan “Zerdüşt Mü’minler” arasında Zühare bin Udes'ût-Temimî, oğlu Hacib ve daha birçokları “Mezdekî” idi.",
+    "İran’da İslâmîyet öncesi dinlerden kalan ve hâlen yaşamakta olan bayramlar.",
+    "İslam fethinden sonra ise İranlılar’ın âdet ve âyinleri tamamen kaybolmayıp asırlarca hayâtiyetlerini sürdürmüştü.",
+    "Türkler, İran ve Arap medeniyeti tesirinde yaşadıkları için İran gibi kültüründen vazgeçemeyen, kendi nüfuz esaslı politikalar güden toplumdan daha çok etkilenerek, geleneklerini özümsemişlerdir.",
+    "Bilhassa “Nevruz” ve “Mihrguân” Bayramları bu gibi âdetlerin başında yer almaktaydılar.",
+    "Hattâ İran’ın İslâm öncesi bayramlarından en önemlisi olan “Nevruz Bayramı”, daha sonraları İslâm’ın an’anesi içinde kendisine çok ayrıcalıklı bir yer edinmiştir.",
+    "İran'da bütün eyaletlerde Araplar tarafından tahrip edilmemiş birçok “Ateşgâhlar” (pyrées) da mevcûttu.",
+    "Bunların başında en meşhurlarından olan “Azür Ferbegû”, “Azür Güşnasb” ve “'Azür Bürzin Mihr” adındaki üç büyük “Ateşgêde” gelmekteydi."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Mazdek%C3%A7ilik?oldid=37285961",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:51:11Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Mazdekçilik](https://tr.wikipedia.org/wiki/Mazdek%C3%A7ilik?oldid=37285961) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Mazdekçilik",
+    "oldid": 37285961,
+    "revision_timestamp": "2026-06-09T13:23:12Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Mazdek%C3%A7ilik?oldid=37285961",
+    "redirected_from": "Mazdekçilik",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Mazdekçilik",
+        "oldid": 37285961,
+        "permalink": "https://tr.wikipedia.org/wiki/Mazdek%C3%A7ilik?oldid=37285961"
+      }
+    ],
+    "record_id": "mazdekcilik"
+  }
+}

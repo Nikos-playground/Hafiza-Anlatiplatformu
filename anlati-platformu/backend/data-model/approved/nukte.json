@@ -1,0 +1,57 @@
+{
+  "id": "nukte",
+  "type": "E5_Event",
+  "title": "Nükte",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "edebiyat",
+  "core_sentence": "Nükte veya epigram, her türlü konuda yazılmış kısa manzumelere verilen addır.",
+  "detail_sentences": [
+    "Nükte veya epigram, her türlü konuda yazılmış kısa manzumelere verilen addır.",
+    "Ancak epigramlar daha çok kısa ve özlü eleştiriler için kullanılmıştır.",
+    "Epigramlar, kısa, keskin zekâ ürünü ve düşündürücü ifadelerdir.",
+    "Epigram kelimesi Yunanca ἐπίγραμμα epigramma yani \"yazıt\" kökünden gelmektedir.",
+    "Yazın tarihinde iki bin yıllık bir geçmişleri vardır.",
+    "Doğu edebiyatlarının temelini oluşturan selâse-i lisâniyye'de (Arapça, Türkçe, Farsça) bu terim nükte olarak karşılık bulmuştur.",
+    "Nükteler yalnızca manzume olarak yazılmamıştır.",
+    "Nasrettin Hoca fıkralarında olduğu gibi Doğu edebiyatlarına ait birçok mensur nükte örnekleri de vardır.",
+    "Nükte, Arapçada: ince manalı, zarif ve şakalı söz anlamına gelir.",
+    "Nükte, fıkra ve şaka kavramlarıyla bağlantılı olup aynı şeyi ifade etmez.",
+    "Yalnızca bazı fıkra ve şakalar nüktelidir.",
+    "İlk epigramlara Eski Yunan'da rastlanmaktadır.",
+    "Eski Yunan'da sporcu heykelleri dahil olmak üzere; adak sunulan tapınaklara ve mezar taşlarına epigram manzumeler işlenmiştir.",
+    "Zamanla bu manzumeler, kısa şekil özelliklerinin de etkisiyle küçük ve anlamlı sözler halinde kullanılmaya başlanmıştır.",
+    "Bu süreç sonucunda, anıştırma yoluyla oluşturulan eleştiri yazıları ortaya çıkmıştır.",
+    "Bugünkü epigram yazılar daha çok kısa ve üstü kapalı eleştiren yazılar olarak değerlendirilmektedir.",
+    "Hüseyin Gönel, Nükte ve Nüktenin Aracı Olan Edebî Sanatlar"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/N%C3%BCkte?oldid=33004646",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:27:10Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Nükte](https://tr.wikipedia.org/wiki/N%C3%BCkte?oldid=33004646) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Nükte",
+    "oldid": 33004646,
+    "revision_timestamp": "2024-06-03T20:59:56Z",
+    "permalink": "https://tr.wikipedia.org/wiki/N%C3%BCkte?oldid=33004646",
+    "redirected_from": "Nükte",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Nükte",
+        "oldid": 33004646,
+        "permalink": "https://tr.wikipedia.org/wiki/N%C3%BCkte?oldid=33004646"
+      }
+    ],
+    "record_id": "nukte"
+  }
+}

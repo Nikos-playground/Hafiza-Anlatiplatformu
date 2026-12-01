@@ -1,0 +1,51 @@
+{
+  "id": "tibbi-antropoloji",
+  "type": "E5_Event",
+  "title": "Tıbbi antropoloji",
+  "time_span": {
+    "begin": "1870",
+    "end": "1970"
+  },
+  "actors": [],
+  "place": "Türkiye",
+  "discipline": "antropoloji",
+  "core_sentence": "1870'lerde ortaya çıkan kültürel antropoloji, bugün tıbbî antropoloji altında incelenen çoğu konu, kavram ve sorunu ele almıştır.",
+  "detail_sentences": [
+    "1870'lerde ortaya çıkan kültürel antropoloji, bugün tıbbî antropoloji altında incelenen çoğu konu, kavram ve sorunu ele almıştır.",
+    "Tıbbî antropoloji terimi 1963 yılından bu yana antropologların sağlık, hastalık ve bunlarla ilgili hemşirelik / bakım uygulamalarının sosyal süreçleri ve kültürel temsilciliğine ilişkin deneysel araştırma ve teoriler geliştirmek için bir etiket olarak kullanılmıştır 1970'lerle birlikte tıbbî antropoloji odak noktasını yerli tıp anlayışlarından, çoğunlukla kendi toplumları içinde yer etmiş, biyomedikal kurumlara ve bu kurumlara ilişkin kavramlara çevirmiştir.",
+    "Tıbbî antropoloji (uygulamalı) antropolojinin alt dallarındandır. Tıbbî açılardan birey ve toplumu inceleyen tıbbî antropoloji nispeten yeni bir bilim dalıdır. Sağlık, hastalık, tedavi gibi fenomenlerin kültürel, toplumsal ve biyolojik izdüşümlerini inceler.",
+    "Tıbbî antropoloji, antropoloji ve tıbbın yanı sıra, sosyoloji, epidemiyoloji, etyoloji, ekoloji, ekonomi gibi farklı bilimlerden de kavram ve metodoloji açısından yararlanır.",
+    "Bugün birçok üniversitede bölümü bulunan tıbbî antropoloji, sosyal bilimlerle tıbbın incelenmesi hususunda önemli bir bilim dalıdır.",
+    "Ayrıca yakın bir gelecekte de hızla ilerlemekte olan moleküler antropoloji kavramı da gerek tıp hizmetlerinin daha çok insana uygun hale getirilmesinde gerekse ilaçların daha insana uygun şekilde üretilmesine olanak sağlayacak bir bilim dalıdır.Türkiye'de bu konuya giderek artan bir hassasiyetin olduğu bunun da gelecek kuşaklar için artı bir değişim olduğunun bilinmesinde büyük yarar vardır.",
+    "Moleküler Antropoloji insan ve de diğer canlıların evrimsel ilerleme ve değişim süreçlerini moleküler düzeyde inceleyerek olası moleküler bazda değişimin yönünü saptamaya ve de gelişen nesillerin olası moleküler altyapılarını tanımlayarak mevcut hastalıkların ve de tedavilerin incelenmesini amaçlamaktadır.",
+    "Society for Medical Anthropology (\"Tıbbî Antropoloji Cemiyeti\", İngilizce)",
+    "Bunun dışında çok farklı konuları da inceleyen tıbbî antropolojinin gelişimi çoğu antropolog tarafından 4 evrede tanımlanmaktadır.",
+    "Son dönemlerde ise tıbbî antropologlar tıbbın araştırma ile ilişkin konularını incelemeye başlamışlardır.",
+    "Sivil sağlık örgütlerinden, tıp sistemlerinin incelenmesi ve değerlendirilmesine kadar birçok çeşitli meseleyi konu almaktadır.",
+    "MedAnth - Medical Anthropology Web (İngilizce)"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/T%C4%B1bbi_antropoloji?oldid=34770306",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Tıbbi antropoloji](https://tr.wikipedia.org/wiki/T%C4%B1bbi_antropoloji?oldid=34770306) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Tıbbi antropoloji",
+    "oldid": 34770306,
+    "revision_timestamp": "2025-02-09T12:55:58Z",
+    "permalink": "https://tr.wikipedia.org/wiki/T%C4%B1bbi_antropoloji?oldid=34770306",
+    "redirected_from": "Tıbbi antropoloji",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Tıbbi antropoloji",
+        "oldid": 34770306,
+        "permalink": "https://tr.wikipedia.org/wiki/T%C4%B1bbi_antropoloji?oldid=34770306"
+      }
+    ]
+  }
+}

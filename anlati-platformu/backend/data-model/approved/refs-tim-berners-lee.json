@@ -1,0 +1,50 @@
+{
+  "record_id": "tim-berners-lee",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "bilim-web-1991",
+      "title": "World Wide Web: Tim Berners-Lee",
+      "score": 0.99,
+      "reason": "Ortak kavram: çapında"
+    },
+    {
+      "id": "bilim-internet-1991",
+      "title": "World Wide Web: Berners-Lee",
+      "score": 0.99,
+      "reason": "Ortak kavram: çapında"
+    },
+    {
+      "id": "internet-1991",
+      "title": "World Wide Web'in doğuşu",
+      "score": 0.99,
+      "reason": "Ortak kavram: çapında"
+    },
+    {
+      "id": "internetin-tarihi",
+      "title": "İnternetin tarihi",
+      "score": 0.99,
+      "reason": "Ortak kavram: web"
+    },
+    {
+      "id": "world-wide-web-konferansi",
+      "title": "World Wide Web Konferansı",
+      "score": 0.99,
+      "reason": "Ortak kavram: çapında"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "web-sunucusu",
+      "title": "Web sunucusu",
+      "score": 0.99,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bilgisayar",
+      "title": "Bilgisayar",
+      "score": 0.97,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

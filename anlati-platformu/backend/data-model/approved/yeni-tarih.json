@@ -1,0 +1,58 @@
+{
+  "id": "yeni-tarih",
+  "type": "E5_Event",
+  "title": "Yeni tarih",
+  "time_span": {
+    "begin": "1945",
+    "end": "2009"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "tarih",
+  "core_sentence": "Yeni tarih ifadesi (Fransızca, nouvelle histoire) Jacques Le Goff ve Annales Okulu'nun üçüncü nesil önderlerinden Pierre Nora tarafından 1970'lerde ortaya atılmıştır.",
+  "detail_sentences": [
+    "Yeni tarih ifadesi (Fransızca, nouvelle histoire) Jacques Le Goff ve Annales Okulu'nun üçüncü nesil önderlerinden Pierre Nora tarafından 1970'lerde ortaya atılmıştır.",
+    "Hareket \"temsil tarihi,\" histoire des mentalités ve kültür tarihi ile özdeşleştirilebilir.",
+    "Yeni tarih hareketinin tarihsel çalışmanın esas konusunu en geniş tanımı ile ele aldığı kullanılan bütüncül tarih etiketinden de anlaşılabilir.",
+    "Hareket ayrıca siyaset ve \"büyük adamlar\" üzerine odaklanmış geleneksel tarih yazma yöntemlerine de tezat oluşturur.",
+    "Yeni tarih tarihsel anlatının inşasındaki bütün ısrarları, idari belgelerin temel kaynak olarak görülmesi yönündeki aşırı vurguyu, bireylerin güdüleri ve niyetlerini tarihsel olayların açıklayıcı etmenleri olarak görüp ilgilenmeyi ve nesnellik hakkındaki eski inanışı reddeder.",
+    "Yaklaşım Marksist tarihçiler tarafından, Marksistlerin tarihin esas şekillendirici şeyi olduğuna inandığı sınıfın merkezi rolünü önemsiz göstermesi bakımından reddedilmiştir.",
+    "Fransa'daki okullarda tarih eğitimi 1960'lar ve 1970'lerde dağıtılan Cahiers pédagogiques (\"Pedagoji raporu\") Enseignement (\"Eğitim\") ve diğer öğretmen dergilerinden dolayı Yeni tarihten etkilenmiştir.",
+    "Öğretmen eğitimi genel müfettişi Joseph Leif, öğrencilerin gerçekler ve geçmiş kadar tarihçilerin yaklaşımlarını da öğrenmeleri gerektiğini söylemiştir.",
+    "Fransiz Milli Eğitim Müfettişiliği'nin Tarih-Coğrafya kolu başkanı Louis François, öğretmenlerin derslerde tarihî belgeler sunmaları ve öğrencilere \"keşfetmenin sonsuz mutluluğu\"nu verecek \"etkin yöntemler\" kullanmalarını tavsiye etmiştir.",
+    "Destekçiler bunun öğrencileri sıkan ve eğitimin karakterize hale gelmiş isim ve tarih ezberciliğine bir tepki olduğunu söylemişlerdir.",
+    "Gelenekselcilerse bunun gençliği Fransız milliyetçiliğinden ve ulusal kimlikten bihaber bırakacak bir postmodern icat olduğunu açıkça belirterek eleştirmişlerdir.",
+    "Alman Orta Çağ tarihyazımı çalışmalarında etkisi olan \"Yeni tarih\" Alman tarihyazımında 1945'ten sonra tartışmalı hale gelmiştir.",
+    "Ancak Alman tarihçilerin çoğuna göre yaklaşım kendi üsluplarına göre çok olgucudur ve yeterince felsefi değildir.",
+    "The Annales School: An Intellectual History (2009) Burke, Peter.",
+    "L'Histoire en miettes: Des “Annales” à la “nouvelle histoire” (Paris, 1987) Le Goff, Jacques, Roger Chartier, and Jacques Revel, eds.",
+    "La nouvelle histoire (Paris 1978), scholarly essays using the new methods Mucchielli, Larent.",
+    "Die Erben von Bloch und Febvre: Annales-Geschichtsschreibung und nouvelle histoire in Frankreich 1945–1980 (Stuttgart, 1986) Rubin, Miri.",
+    "The Work of Jacques Le Goff and the Challenges of Medieval History (1997)"
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Yeni_tarih?oldid=33255868",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:01:34Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Yeni tarih](https://tr.wikipedia.org/wiki/Yeni_tarih?oldid=33255868) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Yeni tarih",
+    "oldid": 33255868,
+    "revision_timestamp": "2024-06-17T21:09:48Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Yeni_tarih?oldid=33255868",
+    "redirected_from": "Yeni tarih",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Yeni tarih",
+        "oldid": 33255868,
+        "permalink": "https://tr.wikipedia.org/wiki/Yeni_tarih?oldid=33255868"
+      }
+    ],
+    "record_id": "yeni-tarih"
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "id": "fra-mauro-haritasi",
+  "type": "E5_Event",
+  "title": "Fra Mauro haritası",
+  "time_span": {
+    "begin": "1420",
+    "end": "2000"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "antropoloji",
+  "core_sentence": "Fra Mauro Haritası veya Rahip Mauro Haritası, 1450'li yıllarda Venedikli Rahip Mauro tarafından yapılan haritadır.",
+  "detail_sentences": [
+    "Fra Mauro Haritası veya Rahip Mauro Haritası, 1450'li yıllarda Venedikli Rahip Mauro tarafından yapılan haritadır.",
+    "Parşomen üzerine düzlemküre şeklinde çizilen harita yaklaşık iki metre çapında ve ağaç çerçevelidir.",
+    "Haritanın bir kopyası Rahip Mauro ve yardımcısı denizci-haritacı Andrea Bianco tarafından Portekiz Kralı V.",
+    "Çizilen harita 24 Nisan 1459 tarihinde tamamlanarak Portekiz' e gönderilmiştir.",
+    "Ancak harita günümüze kadar gelmemiştir.",
+    "Harita Venedik açıklarındaki Murano Adasındaki Isola kentinde San Michel manastırında bulunmuştur.",
+    "Harita şu anda Venedik'deki Correr Müzesinde sergilenmektedir.",
+    "Harita sıra dışıdır ancak Mauro'nun portolan haritalarına çok benzemektedir.",
+    "Harita dönemin müslüman haritaları gibi güneyi üstte göstermektedir ve kuzeyi üstte gösteren Batlamyus haritasından ayrılır.",
+    "Mauro, Batlamyus haritasının varlığından haberdardır ve bunun dünyayı tanımlamak için yetersizliğinden bahseder.",
+    "Bu haritada birçok yerin bilinmeyen topraklar (terra incognita) olarak tanımlandığını, bu dönem buraların keşfedilmemiş olduğunu aktarır.",
+    "Ayrıca Batlamyus haritasında Kudüs'ün merkez olarak alındığını, bunun enlem olarak doğru olsa da boylam olarak biraz batıda olduğunu, bunun da Avrupa'nın nüfus yoğunluğu düşünüldüğünde kabul edilebilir olduğunu belirtir.",
+    "Rahip Mauro dünyayı bir küre olarak kurgular ancak dünyanın büyüklüğüne dair bilgiye sahip değildir.",
+    "Haritada yerleşim yerlerinin resmedilmesi de ilginç ve önemli bir özelliktir.",
+    "Kaleler ve şehirler büyüklüklerine ve önemlerine göre burçlarla veya duvarlarla çevrilerek resmedilmiştir.",
+    "Haritada Afrika kıtası büyük ölçüde doğru resmedilmiştir.",
+    "Mauro Afrika kıtasının en güney kısmına Daib Burnu olarak adlandırdığı yere yazdığı yazıda 1420 yılında bir geminin Hint Okyanusundan gelerek Diab Burnu açıklarındaki Erkek ve Kadın Adalarına doğru seyahat ettiğini belirtir.",
+    "Buna göre gemi 40 gün güney batı istikametinde ilerlemiş ve hiçbir kara parçasına rastlamamıştır.",
+    "Seyahat eden kişilere göre rüzgâr ve su durumu müsaade ettiğince 2000 deniz mili ilerlemiş, daha sonra tekrar Diab Burnuna dönmüştür.",
+    "Mauro daha sonra bu gemileri açıklamaya başlar ve dört ya da beş mendirekli olduklarını ve dönemin Avrupalı gemilerinden çok daha büyük olduğunu belirtir.",
+    "Gemiler pusulasız seyahat edebilmektedir, bunu mürettebatın içinde bulunan astronomlar sayesinde gerçekleştirebilmektedirler.",
+    "Rahip Mauro bu bilgileri seyahate katılan güvenilir bir kişiden aldığını ekler.",
+    "Bu kişinin o dönemde Kalküta'da bulunan Venedikli kâşif Niccolò de' Conti olması kuvvetle muhtemeldir.",
+    "Rahip Mauro edindiği bu bilgilerin ışığında eskiden inanıldığı gibi Hint Okyanusunun bir iç deniz olmadığı ve güney ucundan dolaşılarak Hint Okyanusuna ulaşılabileceğini ileri sürmüştür.",
+    "Bu bilginin ve haritanın ışığında özellikle Portekizlilerin, karayolundan İpek Yolu sayesinde sağlanan ticaretin deniz yoluyla sağlanabileceğini düşünerek coğrafi keşiflere giriştikleri düşünülebilir.",
+    "Rahip Mauro haritası muhtemelen De Virga Haritasından sonra Japonya'nın gösterildiği ilk Avrupalı haritadır.",
+    "Adaya Cimpagu denmektedir. (Cipangu'nun değişik bir şekli) Haritanın kaynakları.",
+    "1411 ila 1415 yılları arasında yapıldığı düşünülen De Virga Haritası dünyayı Rahip Mauro Haritasındaki gibi resmeder.",
+    "İki harita arasında bağlantı olması kuvvetle muhtemeldir.",
+    "Rahip Mauro Arap kaynaklarından büyük oranda yararlanmıştır.",
+    "Özellikle Afrika'nın güneydoğu kıyılarının 1430'lu yıllarda Roma'ya ziyarette bulunan Etiyopya Elçisinin getirdiği ve 12.yüzyılda Arap haritacı Muhammad al-İdrisi'ye ait olan bir haritadan alındığı düşünülmektedir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Fra_Mauro_haritas%C4%B1?oldid=35377449",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:57:54Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Fra Mauro haritası](https://tr.wikipedia.org/wiki/Fra_Mauro_haritas%C4%B1?oldid=35377449) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Fra Mauro haritası",
+    "oldid": 35377449,
+    "revision_timestamp": "2025-05-20T13:34:19Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Fra_Mauro_haritas%C4%B1?oldid=35377449",
+    "redirected_from": "Fra Mauro haritası",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Fra Mauro haritası",
+        "oldid": 35377449,
+        "permalink": "https://tr.wikipedia.org/wiki/Fra_Mauro_haritas%C4%B1?oldid=35377449"
+      }
+    ],
+    "record_id": "fra-mauro-haritasi"
+  }
+}

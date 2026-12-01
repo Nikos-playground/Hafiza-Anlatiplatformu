@@ -1,0 +1,50 @@
+{
+  "record_id": "serbest-nazim-ve-toplumcu-siir",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "cumhuriyet-donemi-turk-edebiyati",
+      "title": "Cumhuriyet dönemi Türk edebiyatı",
+      "score": 0.99,
+      "reason": "Ortak kavram: yılları"
+    },
+    {
+      "id": "siir",
+      "title": "Şiir",
+      "score": 0.99,
+      "reason": "Ortak kavram: olmuştur"
+    },
+    {
+      "id": "diyalektik-materyalizm",
+      "title": "Diyalektik materyalizm",
+      "score": 0.99,
+      "reason": "Ortak kavram: görüşü"
+    },
+    {
+      "id": "gorsel-siir",
+      "title": "Görsel şiir",
+      "score": 0.99,
+      "reason": "Ortak kavram: türüdür"
+    },
+    {
+      "id": "tevhit-edebiyat",
+      "title": "Tevhit (edebiyat)",
+      "score": 0.92,
+      "reason": "Ortak kavram: hikmet"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "maturidilik",
+      "title": "Mâtürîdîlik",
+      "score": 0.83,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bilim-tarihi-yaziciligi",
+      "title": "Bilim tarihi yazıcılığı",
+      "score": 0.79,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

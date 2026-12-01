@@ -1,0 +1,53 @@
+{
+  "id": "james-dewey-watson",
+  "type": "E5_Event",
+  "title": "James Dewey Watson",
+  "time_span": {
+    "begin": "1928",
+    "end": "2025"
+  },
+  "actors": [],
+  "place": "Çin",
+  "discipline": "bilim",
+  "core_sentence": "DNA Interactive - This site from the Dolan DNA Learning Center (part of CSHL) commemorates the discovery of the structure of DNA and includes dozens of animations, as well as interviews with James Watson and others.",
+  "detail_sentences": [
+    "DNA Interactive - This site from the Dolan DNA Learning Center (part of CSHL) commemorates the discovery of the structure of DNA and includes dozens of animations, as well as interviews with James Watson and others.",
+    "NPR Science Friday: \"A Conversation with Genetics Pioneer James Watson\" - Ira Flatow interviews Watson on the history of DNA and his recent book A Passion for DNA: Genes, Genomes, and Society.",
+    "2000 yılında bir konferansta, Watson deri rengi ile cinsel dürtü arasında bağlantı bulunduğunu öne sürdü.",
+    "BBC Four Interviews - Watson and Crick speaking on the BBC in 1962, 1972, and 1974.",
+    "James Watson telling his life story at Web of Stories",
+    "New York'ta bulunan Cold Spring Harbor Laboratuvarı'nın başkanlığını yapan, yaşantısının ileri dönemlerinde ırkçı, homofobik ve kadınları aşağılayan ifadeleriyle dikkati çeken Watson, \"Afrikalıların daha düşük zekalı oldukları\" yolundaki açıklamaları ve \"farklı coğrafyalarda evrimleşen insanların zekâlarının aynı şekilde geliştiğini düşünmek için mantıklı bir sebep olmadığı\" yolundaki iddiaları nedeniyle önemli eleştirilerin hedefi oldu.",
+    "Tepkilerin artması üzerine Cold Spring Harbor Laboratuvarı'nın yönetim kurulu başkanı Bruce Stillman yönetim kurulunun Watson'un \"tüm idari yetkilerinin askıya alınmasına\" karar verdiğini açıkladı.",
+    "Watson Collection] at the Cold Spring Harbor Laboratory Library",
+    "NPR Science Friday \"DNA: The Secret of Life\" - Ira Flatow interviews Watson on his new book.",
+    "Discover \"Reversing Bad Truths\" - David Duncan interviews Watson.",
+    "Makale şöyle başlıyordu: \"Deoksiribo Nükleik Asit tuzu için bir yapı önermek isteriz...\"",
+    "Eğer 38 yaşında kanserden ölmeseydi o da verilecek Nobel Ödülünü paylaşabilirdi.",
+    "Genetik olarak Yahudilerin daha zeki, Çinlilerin yaratıcılık fukarası ve Hintlerin de köle tabiatlı insanlar olduğunu öne sürdü.",
+    "DNA from the Beginning - another DNA Learning Center site on the basics of DNA, genes, and heredity, from Mendel to the human genome project."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/James_Dewey_Watson?oldid=38625586",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - James Dewey Watson](https://tr.wikipedia.org/wiki/James_Dewey_Watson?oldid=38625586) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "James Dewey Watson",
+    "oldid": 38625586,
+    "revision_timestamp": "2026-11-18T21:03:13Z",
+    "permalink": "https://tr.wikipedia.org/wiki/James_Dewey_Watson?oldid=38625586",
+    "redirected_from": "James Watson",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "James Dewey Watson",
+        "oldid": 38625586,
+        "permalink": "https://tr.wikipedia.org/wiki/James_Dewey_Watson?oldid=38625586"
+      }
+    ]
+  }
+}

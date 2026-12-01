@@ -1,0 +1,62 @@
+{
+  "id": "tractatus-logico-philosophicus",
+  "type": "E5_Event",
+  "title": "Tractatus Logico-Philosophicus",
+  "time_span": {
+    "begin": "1918",
+    "end": "1929"
+  },
+  "actors": [],
+  "place": "Çin",
+  "discipline": "felsefe",
+  "core_sentence": "Tractatus Logico-Philosophicus, Ludwig Wittgenstein'ın ilk ve son eseridir. Gerçeklik ile dil arasındaki ilişkileri tanımlamak ve bilimin sınırlarını betimlemek amacıyla yazılmıştır.",
+  "detail_sentences": [
+    "Tractatus Logico-Philosophicus, Ludwig Wittgenstein'ın ilk ve son eseridir. Gerçeklik ile dil arasındaki ilişkileri tanımlamak ve bilimin sınırlarını betimlemek amacıyla yazılmıştır.",
+    "Tractatus'un Wittgenstein'in dünya, gerçeklik, bilim, etik, mantık, din, mistisizm, felsefe, dil ve düşünce alanında yaptığı önermeler ve bu önermeleri açıklamak için kullandığı alt-önermelerden oluşan bir yapısı vardır. George Edward Moore, kitabın adının Baruch Spinoza'nın Tractatus Theologico-Politicus başlıklı eserine atıfta bulunduğunu söyler.",
+    "Daha sonra 1929 yılında Wittgenstein bu eseri Cambridge Üniversitesi'nden doktora derecesi almak için kullanacaktır.",
+    "Tractatus'ta ideal bir fizik dili kurmanın olanağı tartışılır.",
+    "Kitap 1921'de yayımlanmış, önsözü Bertrand Russell tarafından yazılmıştır.",
+    "Wittgenstein, felsefi hayatının ikinci döneminde bu eseri basit bularak dil oyunlarını temel alan Felsefi Soruşturmalar başlıklı eseriyle uğraşacaktır.",
+    "Eser önermelerin doğruluk koşullarını ve anlam-doğruluk ilişkisini sorgulamaktadır.",
+    "Bu eserde Wittgenstein'a göre dil: fikirleri, dinleri, bilimleri ve metafiziği içinde barındırır.",
+    "Metafizik ve akıl dışı unsurları dışarıda bırakacak, belirsizliklerden arınmış bir dil inşa etmek gerektiğini söyler.",
+    "Yazar bütün dillerin ortak özünü tasvir eder ve gerçekliği dil yoluyla ortaya koyabilmeyi tartışır.",
+    "Bir önerme basit önermelerin doğruluk fonksiyonudur (Basit bir önerme kendinin doğruluk fonksiyonudur).",
+    "Bir doğruluk fonksiyonunun genel biçimi [\\bar p,\\bar\\xi, N(\\bar\\xi)] şeklindedir.",
+    "(Die allgemeine Form der Wahrheitsfunktion ist: [\\bar p,\\bar\\xi, N(\\bar\\xi)] Dies ist die allgemeine Form des Satzes.)",
+    "Eser Wittgenstein'in Gottlob Frege ve Bertrand Russell'ın felsefeleriyle etkileşim içindeki, oldukça sıkı mantık bağlantılarıyla kurulu dil felsefesinin bir özetidir.",
+    "Kitabın anlaşılması kendi deyimiyle \"bu konular üzerinde düşünenlerce\" mümkündür.",
+    "Genel olarak dilin bir görünümünü serimlemek ve mantıksal yapıyı anlamak amacındadır.",
+    "Özellikle Viyana Çevresi'nden Rudolf Carnap ve Moritz Schlick kitap ve Wittgenstein ile bağlantı içerisindeydiler.",
+    "Bu dil, dünyayı yansıtan bir resimden farksız olmalıdır.",
+    "(Was der Fall ist, die Tatsache, ist das Bestehen von Sachverhalten.)",
+    "(Wovon man nicht sprechen kann, darüber muß man schweigen.)",
+    "Rudolf Carnap ise Wittgenstein tarafından fikirlerini intihal etmekle suçlanmıştır.",
+    "Kitap hakkında Macar yönetmen Peter Forgacs'ın bir adet filmi bulunmaktadır.",
+    "Ayrıca Derek Jarman'ın Wittgenstein adlı filmi de kitaptan fikirleri içerir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Tractatus_Logico-Philosophicus?oldid=37215742",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Tractatus Logico-Philosophicus](https://tr.wikipedia.org/wiki/Tractatus_Logico-Philosophicus?oldid=37215742) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Tractatus Logico-Philosophicus",
+    "oldid": 37215742,
+    "revision_timestamp": "2026-05-25T15:18:14Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Tractatus_Logico-Philosophicus?oldid=37215742",
+    "redirected_from": "Tractatus Logico-Philosophicus",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Tractatus Logico-Philosophicus",
+        "oldid": 37215742,
+        "permalink": "https://tr.wikipedia.org/wiki/Tractatus_Logico-Philosophicus?oldid=37215742"
+      }
+    ]
+  }
+}

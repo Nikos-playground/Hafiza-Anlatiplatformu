@@ -1,0 +1,59 @@
+{
+  "id": "antonie-van-leeuwenhoek",
+  "type": "E5_Event",
+  "title": "Antonie van Leeuwenhoek",
+  "time_span": {
+    "begin": "1632",
+    "end": "1723"
+  },
+  "actors": [],
+  "place": "Çin",
+  "discipline": "bilim",
+  "core_sentence": "File:Graf Leeuwenhoek2.jpg|Antonie van Leeuwenhoek'un mezarı, Delft, Hollanda",
+  "detail_sentences": [
+    "File:Graf Leeuwenhoek2.jpg|Antonie van Leeuwenhoek'un mezarı, Delft, Hollanda",
+    "File:Van Leeuwenhoek's microscopes by Henry Baker.jpg|Van Leeuwenhoek mikroskobu",
+    "University of California, Berkeley article on Van Leeuwenhoek",
+    "Instructions on making a Van Leeuwenhoek Microscope Replica by Alan Shinn",
+    "Leeuwenhoek bakteriyi keşfeden ve kendi oluşturduğu mikroskobu ile mikroskobik canlıları inceleyen ilk bilim insanıdır.",
+    "Leeuwenhoek kendi yaptığı mikroskopla kan hücreleri üzerinde araştırmalar yapmıştır. Kılcal damarları inceleyerek kan hücrelerinin geçişini gözlemlemiştir.",
+    "Leeuwenhoek'ten önce hiç kimse kasların liflerden oluştuğunun farkında değildir.",
+    "Leeuwenhoek's letters to the Royal Society",
+    "Lens on Leeuwenhoek (site on Leeuwenhoek's life and observations)",
+    "Bir sepetçinin oğlu olarak dünyaya geldi, 16 yaşında bir kumaş tüccarının yanında staja başladı.",
+    "Gözlükleri büyüteç gibi kullanarak kumaşları incelemeye başlamış ve bu mikro canlıların varlıklarının farkına varınca da başka büyüteçler üretmiş ve nihayet bir mikroskop icat edip canlıları yakından görebilme imkânına sahip olmuştur.",
+    "Mikroskobunun altında liflerin her birini gözlemlemiş ve incelemelerde bulunmuştur.",
+    "Hayvanlar ve bitkilerde beslenme sistemi üreme ve bitkilerde besin transferi gibi konularda da pek çok çalışması olmuştur.",
+    "Bitkilerin birbirinden farklı bölümleri araştırmasının en önemli parçalarındandır.",
+    "Bitkinin kökü gövdesi ve yapraklarının üç boyutlu çizimlerini yapmış ve yapılarının detaylarını ortaya çıkaran ilk bilim insanıdır.",
+    "Genellikle, mikrobiyolojinin babası olarak bilinir.",
+    "En iyi bildiği şey mikroskobuyla çalışmaktı.",
+    "Kendi yaptığı mikroskopla tek hücreli canlıları inceliyordu.",
+    "Yaşamı boyunca ürettiği mikroskop merceklerinin sayısı 550'dir.",
+    "Her biri ile yeni bir inceleme yapmıştır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Antonie_van_Leeuwenhoek?oldid=38143101",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-26T14:06:22Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Antonie van Leeuwenhoek](https://tr.wikipedia.org/wiki/Antonie_van_Leeuwenhoek?oldid=38143101) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Antonie van Leeuwenhoek",
+    "oldid": 38143101,
+    "revision_timestamp": "2026-10-04T09:24:27Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Antonie_van_Leeuwenhoek?oldid=38143101",
+    "redirected_from": "Antonie van Leeuwenhoek",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Antonie van Leeuwenhoek",
+        "oldid": 38143101,
+        "permalink": "https://tr.wikipedia.org/wiki/Antonie_van_Leeuwenhoek?oldid=38143101"
+      }
+    ]
+  }
+}

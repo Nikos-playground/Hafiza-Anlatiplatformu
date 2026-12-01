@@ -1,0 +1,55 @@
+{
+  "id": "duvar-cicegi-kisi",
+  "type": "E5_Event",
+  "title": "Duvar çiçeği (kişi)",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "antropoloji",
+  "core_sentence": "Duvar çiçeği, içe dönük ya da utangaç bir kişilik tipine sahip ya da daha aşırı durumlarda sosyal kaygı yaşayan kişileri tanımlamak için kullanılan bir benzetmedir.",
+  "detail_sentences": [
+    "Duvar çiçeği, içe dönük ya da utangaç bir kişilik tipine sahip ya da daha aşırı durumlarda sosyal kaygı yaşayan kişileri tanımlamak için kullanılan bir benzetmedir.",
+    "Bu kişiler partilere ve sosyal etkinliklere katılırlar, ancak genellikle kalabalıktan uzak dururlar ve ilgi odağı olmaktan aktif olarak kaçınırlar.",
+    "Arkadaşlarının yanında sosyaldirler, ancak yabancılara karşı değildirler; yine de arkadaşlarının arasında olduklarında yabancıların etkisi azalır.",
+    "Bu terimin adı Erysimum bitkisi gibi duvarların çatlak ve boşluklarında gösterdiği sıra dışı büyüme şeklinden gelmektedir.",
+    "Bir kişinin neden duvar çiçeği olduğunu açıklayan birçok teori vardır.",
+    "Bunlar arasında yapısal işlev teorisi, sosyal çatışma teorisi ve sembolik etkileşim teorisi sayılabilir.",
+    "Bu üç teori arasında sembolik etkileşim teorisinin en uygun olduğu söylenmektedir.",
+    "Kenara çekilmiş kişilerin, sembolik etkileşimlerden öteye ilgi duymadıkları belirtilmektedir.",
+    "Beden dilinde duvar çiçekleri genellikle göz teması kurmaktan kaçınırlar ve bu durum anlayışsız kişiler tarafından bazen kaba davranış olarak yanlış yorumlanabilir.",
+    "Oysaki bazı duvar çiçeklerinin bu davranışının nedeni, sosyal anksiyete ve çekingen kişilik bozukluğu gibi ruhsal rahatsızlıklardır.",
+    "Bazılarında ise sosyal fobi görülür.",
+    "Bu kişilerin etkileşimlerden kaçınmaları, olumsuz yargılanma korkusuyla ilişkilidir.",
+    "Bu durum onların sosyal ya da romantik ilişkilerden yoksun kalma olasılığını artırır.",
+    "Yalnızlık ve depresyon duvar çiçekleri arasında özellikle yaygındır.",
+    "Birçok kitapta, şarkıda, filmde wallflower terimiyle ilgili sözler kullanılmaktadır."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında. Artık cümleler denetimde kaldırıldı.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Duvar_%C3%A7i%C3%A7e%C4%9Fi_%28ki%C5%9Fi%29?oldid=38616228",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T18:36:07Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Duvar çiçeği (kişi)](https://tr.wikipedia.org/wiki/Duvar_%C3%A7i%C3%A7e%C4%9Fi_%28ki%C5%9Fi%29?oldid=38616228) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Duvar çiçeği (kişi)",
+    "oldid": 38616228,
+    "revision_timestamp": "2026-11-17T14:38:55Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Duvar_%C3%A7i%C3%A7e%C4%9Fi_%28ki%C5%9Fi%29?oldid=38616228",
+    "redirected_from": "Duvar çiçeği (kişi)",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Duvar çiçeği (kişi)",
+        "oldid": 38616228,
+        "permalink": "https://tr.wikipedia.org/wiki/Duvar_%C3%A7i%C3%A7e%C4%9Fi_%28ki%C5%9Fi%29?oldid=38616228"
+      }
+    ],
+    "record_id": "duvar-cicegi-kisi"
+  }
+}

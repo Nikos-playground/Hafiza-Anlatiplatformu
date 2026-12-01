@@ -1,0 +1,55 @@
+{
+  "id": "kan-alma",
+  "type": "E5_Event",
+  "title": "Kan alma",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "bilim",
+  "core_sentence": "Kan alma, bir hastalığı iyileştirmek için hastadan kan çekme uygulamasıdır.",
+  "detail_sentences": [
+    "Kan alma, bir hastalığı iyileştirmek için hastadan kan çekme uygulamasıdır.",
+    "Uygulama, Antik Çağ ve Orta Çağ'da yaygın olarak kullanılmıştır.",
+    "19. yüzyılda insanlar kullanmayı bırakmıştır.",
+    "Kan alma fikri, Humorism adı verilen eski bir tıp sisteminden gelir: Bu sistem, vücutta farklı sıvıların olduğunu belirtir.",
+    "Sağlıklı kalmak için hastanın bu sıvılarını dengede tutması gerekiyordu.",
+    "Kan alma, antik çağlardan 19. yüzyılın sonlarına kadar doktorlar tarafından neredeyse 2.000 yıl süren en yaygın tıbbi uygulamaydı.",
+    "Sadece çok az vakada bu tedavinin bir hastalığı iyileştirmeye yardımcı olduğu bulundu.",
+    "Uygulama, çok özel birkaç durum dışında artık tamamen terk edilmiştir.",
+    "Hipertansiyon için başka bir tedavi yoktu.",
+    "Kan alma bazen kan hacmini azaltarak kan basıncını geçici olarak düşürmede faydalı bir etkiye sahip olabilirdi.",
+    "Antik çağda, bu etki bilinmeden uygulanıyordu.",
+    "Çoğu durumda, kan almanın geçmişte kullanımı hastalar için zararlıydı.",
+    "Kan almanın gerçekten yardımcı olduğu hastalıklar arasında Polisitemi vera bulunur.",
+    "Bu hastalıkta kırmızı kan hücrelerinin sayısı artarak kanın viskozitesini değiştirir.",
+    "Diğer bir hastalık da, kırmızı kan hücrelerinin sayısının artmasına neden olan Polisitemi'dir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Kan_alma?oldid=38687329",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T19:01:49Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Kan alma](https://tr.wikipedia.org/wiki/Kan_alma?oldid=38687329) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Kan alma",
+    "oldid": 38687329,
+    "revision_timestamp": "2026-11-24T11:31:56Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Kan_alma?oldid=38687329",
+    "redirected_from": "Kan alma",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Kan alma",
+        "oldid": 38687329,
+        "permalink": "https://tr.wikipedia.org/wiki/Kan_alma?oldid=38687329"
+      }
+    ],
+    "record_id": "kan-alma"
+  }
+}

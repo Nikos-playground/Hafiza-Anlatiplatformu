@@ -1,0 +1,59 @@
+{
+  "id": "tokyo-universitesi",
+  "type": "E5_Event",
+  "title": "Tokyo Üniversitesi",
+  "time_span": {
+    "begin": "2021",
+    "end": "2021"
+  },
+  "actors": [],
+  "place": "Japonya",
+  "discipline": "bilim",
+  "core_sentence": "Tokyo Üniversitesi, Japonya'daki öncü araştırma üniversitelerinden biridir.",
+  "detail_sentences": [
+    "Tokyo Üniversitesi, Japonya'daki öncü araştırma üniversitelerinden biridir.",
+    "Üniversite 10 fakülte ve 30.000 öğrenciye sahiptir.",
+    "30.000 öğrencinin 2100 kadarı yabancı uyrukludur.",
+    "Üniversitenin Hongō, Komaba, Kashiwa, Shirokane ve Nakano adlı 5 yerleşkesi vardır.",
+    "Uluslararası Araştırma Üniversiteleri Birliği üyesidir.",
+    "Japonya'nın en seçkin ve prestijli üniversitesi olarak kabul edilir.",
+    "2021 itibarıyla, Tokyo Üniversitesi mezunları, öğretim üyeleri ve araştırmacıları arasında on yedi başbakan, 18 Nobel Ödülü sahibi, dört Pritzker ödüllü, beş astronot ve bir Fields Madalyası sahibi vardır.",
+    "Tıp Bölümü Genel Sağlık Bilimleri Bölümü Mühendislik Fakültesi.",
+    "Altyapı Bölümü Mimarlık Bölümü Şehir Mühendisliği Bölümü Makine Mühendisliği Bölümü Makine-Bilgisayar Mühendisliği Bölümü Havacılık ve Uzay Mühendisliği Bölümü Hassas Cihaz Mühendisliği Bölümü Elektronik İstihbarat Mühendisliği Bölümü Elektrik-Elektronik Mühendisliği Bölümü Fizik Mühendisliği Bölümü Matematik Mühendisliği Bölümü Malzeme Mühendisliği Bölümü Uygulamalı Kimya Bölümü Kimya Mühendisliği Kimya-Biyoteknoloji Bölümü Malzeme Bilimi Bölümü Edebiyat Fakültesi.",
+    "Matematik Bölümü Bilgisayar Bilimleri Bölümü Fizik Bölümü Astronomi Bölümü Jeofizik-Gezegen Fiziği Bölümü Yer ve Gezegen Çevre Bilimi Bölümü Kimya Bölümü Biyokimya Bölümü Biyoloji Bölümü Biyobilişim Bölümü Agronomi Fakültesi.",
+    "Uygulamalı Yaşam Bilimleri Çevre-Kaynak Bilimleri Veterinerlik İktisadi Bilimler Fakültesi.",
+    "Ekonomi Bölümü İşletme Bölümü Maliye Bölümü Genel Kültür Fakültesi.",
+    "Genel Kültür Bölümü Dallararası Bilim Bölüm Doğa Bilimleri Bölümü Eğitim Fakültesi.",
+    "Genel Eğitim Bilimleri Bölümü Eczacılık Fakültesi.",
+    "İlaç Bilimi Bölümü Eczacılık Bölümü Kampüs.",
+    "Ana Hongo kampüsü, Maeda ailesinin, Edo dönemi Kaga Vilayeti'nin feodal lordlarının eski malikanesindedir.",
+    "Üniversitenin en bilinen yerlerinden biri olan Akamon (Kırmızı Kapı), bu dönemin bir kalıntısıdır.",
+    "Üniversitenin sembolü, bölgede bulunan ağaçlardan ginkgo yaprağıdır.",
+    "Hongo kampüsü ayrıca Tokyo Üniversitesi'nin yıllık Mayıs Festivali'ne de ev sahipliği yapar."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Tokyo_%C3%9Cniversitesi?oldid=38413814",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:19:23Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Tokyo Üniversitesi](https://tr.wikipedia.org/wiki/Tokyo_%C3%9Cniversitesi?oldid=38413814) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Tokyo Üniversitesi",
+    "oldid": 38413814,
+    "revision_timestamp": "2026-11-01T20:22:26Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Tokyo_%C3%9Cniversitesi?oldid=38413814",
+    "redirected_from": "Tokyo Üniversitesi",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Tokyo Üniversitesi",
+        "oldid": 38413814,
+        "permalink": "https://tr.wikipedia.org/wiki/Tokyo_%C3%9Cniversitesi?oldid=38413814"
+      }
+    ],
+    "record_id": "tokyo-universitesi"
+  }
+}

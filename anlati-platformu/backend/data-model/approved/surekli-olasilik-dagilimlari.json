@@ -1,0 +1,55 @@
+{
+  "id": "surekli-olasilik-dagilimlari",
+  "type": "E5_Event",
+  "title": "Sürekli olasılık dağılımları",
+  "time_span": {
+    "begin": "bilinmiyor",
+    "end": "bilinmiyor"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "mantik",
+  "core_sentence": "Olasılık kuramı içinde bir olasılık dağılımı, eğer yığmalı dağılım fonksiyonu bir sürekli fonksiyon ise dağılım da sürekli olarak anılır.",
+  "detail_sentences": [
+    "Olasılık kuramı içinde bir olasılık dağılımı, eğer yığmalı dağılım fonksiyonu bir sürekli fonksiyon ise dağılım da sürekli olarak anılır.",
+    "Bu demektir ki incelenmekte olan dağılımı gösteren X rassal değişkeni için; tüm reel sayı olan a için Pr[X = a] = 0 yani herhangi bir a sayısı için, Xın a değerini alması için olasılık sıfırdır.",
+    "Eğer X rassal değişkeni için olasılık dağılımı sürekli ise o halde X sürekli rassal değişken olarak isimlendirilir.",
+    "Bir Aralıklı olasılık dağılımı bir sıfır olasılığı olan bir olayın ortaya çıkması imkânsızdır denilebilme uygun olmakla beraber bunu bir sürekli dağılım için söylemek imkânsızdır; çünkü o halde hiçbir değer bulunması imkân dahilinde değildir.",
+    "Bu bir paradoksdur; ve bunun çözümlenebilmesi X için olasılığın bir sayılamaz sette (örneğin bir aralık matematik uygulanan aralıkta) belirli değerler aldığının ve bunun tek tek olasılıkların toplanması suretiyle elde edilemeyeceğinin farkına varılması ile başarılır.",
+    "Alternatif ve daha güçlü bir tanıma göre sürekli olasılık dağılımları terimi yalnızca olasılık yoğunluk fonksiyonu özelliğine sahip olan dağılımlar için rezerve edilmelidir.",
+    "Bunlar daha dakik olarak mutlak sürekli adı verilen rassal dağılımlardır Bir rassal değişken Xin mutlak sürekli değişken olması demek X'in, Lebesgue ölçümünün 0 olduğu bir aralıkta herhangi bir verilmiş alt set S içinde bir değer almasının olasılığının 0a eşit olması demektir.",
+    "Bu tanım, her bir reel sayı olan a için Pr[X =a]=a olması koşulu ile, aynı değildir.",
+    "Çünkü Lebesgue-ölçümü 0 olan sayılamayan setler bulunmaktadır (örneğin Cantor seti).",
+    "Cantor dağılımı gösteren bir rassal değişken, birinci zayif tanıma göre sürekli bir dağılımdır; ancak ikinci alternatif daha sıkı tanıma göre ise (mutlak) olarak sürekli değildir.",
+    "Bu dağılım aynı zamanda ayrık da değildir ve ayrık ve mutlak sürekli rassal değişkenlerin bir ağırlıklı ortalaması da değildir.",
+    "Ancak genellikle pratik uygulamaları için rassal değişkenler çok defa ya ayrık ya da mutlak süreklilerdir; ama birkaç bileşik dağılım da doğal olarak bulunabilir.",
+    "Normal dağılım, tekdüze dağılım (sürekli), beta dağılımı ve gamma dağılımı çok iyi bilinen mutlak sürekli dağılımlardır.",
+    "Normal dağılım veya Gauss tip dağılım veya çan eğrili dağılım fiziksel doğada çok bulunmakta ve pratik uygulanmalı istatistikte çok zaman kullanılmaktadır.",
+    "Buna neden merkezsel limit teoremidir; bu teoreme göre birçok küçük ve bağımsız değişkenlerin toplamı yaklaşık olarak normal değişken ile modelleştirilmesidir."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/S%C3%BCrekli_olas%C4%B1l%C4%B1k_da%C4%9F%C4%B1l%C4%B1mlar%C4%B1?oldid=35383604",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T21:05:29Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Sürekli olasılık dağılımları](https://tr.wikipedia.org/wiki/S%C3%BCrekli_olas%C4%B1l%C4%B1k_da%C4%9F%C4%B1l%C4%B1mlar%C4%B1?oldid=35383604) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Sürekli olasılık dağılımları",
+    "oldid": 35383604,
+    "revision_timestamp": "2025-05-22T14:27:40Z",
+    "permalink": "https://tr.wikipedia.org/wiki/S%C3%BCrekli_olas%C4%B1l%C4%B1k_da%C4%9F%C4%B1l%C4%B1mlar%C4%B1?oldid=35383604",
+    "redirected_from": "Sürekli olasılık dağılımları",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Sürekli olasılık dağılımları",
+        "oldid": 35383604,
+        "permalink": "https://tr.wikipedia.org/wiki/S%C3%BCrekli_olas%C4%B1l%C4%B1k_da%C4%9F%C4%B1l%C4%B1mlar%C4%B1?oldid=35383604"
+      }
+    ],
+    "record_id": "surekli-olasilik-dagilimlari"
+  }
+}

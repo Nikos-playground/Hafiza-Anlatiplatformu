@@ -1,0 +1,49 @@
+{
+  "record_id": "semsettin-gunaltay",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "ermeni-kirimi-nin-tarihyazimi",
+      "title": "Ermeni Kırımı'nın tarihyazımı",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "hikmet-kivilcimli",
+      "title": "Hikmet Kıvılcımlı",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "ilber-ortayli",
+      "title": "İlber Ortaylı",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "istanbul-universitesi-tarih-bolumu",
+      "title": "İstanbul Üniversitesi Tarih Bölümü",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "kurtulus-savasi-muzesi",
+      "title": "Kurtuluş Savaşı Müzesi",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "milli-turk-talebe-birligi-1916",
+      "title": "Millî Türk Talebe Birliği (1916)",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "populer-tarih",
+      "title": "Popüler Tarih",
+      "score": 0.7,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ],
+  "İlgili Kavramlar": []
+}

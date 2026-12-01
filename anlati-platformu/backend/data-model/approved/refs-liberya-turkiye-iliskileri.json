@@ -1,0 +1,50 @@
+{
+  "record_id": "liberya-turkiye-iliskileri",
+  "status": "approved",
+  "Benzer Olaylar": [
+    {
+      "id": "turkiye-yugoslavya-iliskileri",
+      "title": "Türkiye-Yugoslavya ilişkileri",
+      "score": 0.99,
+      "reason": "Ortak kavram: etti"
+    },
+    {
+      "id": "ekonomik-sosyoloji",
+      "title": "Ekonomik sosyoloji",
+      "score": 0.99,
+      "reason": "Ortak kavram: ekonomik"
+    },
+    {
+      "id": "1515-1577-osmanli-ispanya-savasi",
+      "title": "1515-1577 Osmanlı-İspanya Savaşı",
+      "score": 0.99,
+      "reason": "Ortak kavram: haziran"
+    },
+    {
+      "id": "cin-turkiye-iliskileri",
+      "title": "Çin-Türkiye ilişkileri",
+      "score": 0.99,
+      "reason": "Ortak kavram: ülke"
+    },
+    {
+      "id": "ramazan",
+      "title": "Ramazan",
+      "score": 0.99,
+      "reason": "Ortak kavram: haziran"
+    }
+  ],
+  "İlgili Kavramlar": [
+    {
+      "id": "kategori-teorisi",
+      "title": "Kategori teorisi",
+      "score": 0.98,
+      "reason": "Disiplinler arası bağlantı"
+    },
+    {
+      "id": "bilim-akademisi",
+      "title": "Bilim Akademisi",
+      "score": 0.94,
+      "reason": "Disiplinler arası bağlantı"
+    }
+  ]
+}

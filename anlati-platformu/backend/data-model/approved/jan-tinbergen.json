@@ -1,0 +1,66 @@
+{
+  "id": "jan-tinbergen",
+  "type": "E5_Event",
+  "title": "Jan Tinbergen",
+  "time_span": {
+    "begin": "1960",
+    "end": "1994"
+  },
+  "actors": [],
+  "place": "belirtilmedi",
+  "discipline": "bilim",
+  "core_sentence": "9 Haziran 1994, Lahey), Hollandalı iktisatçı.",
+  "detail_sentences": [
+    "9 Haziran 1994, Lahey), Hollandalı iktisatçı.",
+    "Ragnar Frisch ile birlikte ekonometrinin kurucularından olan ve az gelişmiş ülkelerde ekonomik planlama konusunda yaptığı çalışmalarla tanınmış bir iktisatçıdır.",
+    "İktisat teorisini matematik ve istatistik ile ilk buluşturan iktisatçıdır.",
+    "Beş çocuklu bir ailenin ilk çocuğuydu.",
+    "Hemen tüm aile üyeleri, bilim alanında yetkin kişilerdi.",
+    "Babası bir ortaokulda dilbilim hocasıydı.",
+    "Tinbergen'in bilimsel eserlerinde basit bir dil kullanmasında babasının önemli bir etkisi vardır.",
+    "Ailede politik ilgi de oldukça gelişmişti.",
+    "Jan Tinbergen bu ilgiden etkilenerek önce Sosyalist Gençlik Örgütü'ne, sonra da Sosyal Demokrat Parti'ye girdi.",
+    "Siyasi fikirleri dolayısıyla askerlik yapmayı reddetti ve bunun yerine hükûmet emrinde mecburi hizmete girdi.",
+    "Mecburi hizmetinin bir bölümünü Merkezi İstatistik Bürosu'nda yaptı.",
+    "Bir dönem üniversitede asistanlık yaptıktan sonra, bu büroya yeniden döndü.",
+    "Ancak doktora tezi, “Fizik ve Ekonomide Minimum Problemler” adını taşıyordu.",
+    "Bu tezden sonra ilgisi giderek ekonomi alanına kaydı.",
+    "Ancak gerek üniversite eğitiminin getirdiği matematik bilgisi, gerek istatistik bürosundaki çalışmalarıyla edindiği istatistik tecrübesi ekonomi alanında bu iki bilim dalını uygulamayı denemesine neden oldu.",
+    "Tinbergen bu çalışma tarzını konjonktür dalgalanmaları konusuna uygulamayı denedi.",
+    "Gerek bu dalgalanmaları açıklayan, gerekse konjonktür teorilerini amprik olarak test etmeyi amaçlayan ekonometrik modeller kurdu.",
+    "Bu çalışmalarda Keynes düşüncesinin öğeleri bulunmasına karşın, Keynes'ten hayli eleştiri aldı.",
+    "1960'lara kadar da gereken ilgiyi görmedi.",
+    "Tinbergen daha sonraları refah ekonomisi ve kalkınma planlaması alanında çalıştı.",
+    "Özellikle bu dalda birçok uluslararası kuruluş adına görev yaptı.",
+    "Türkiye'de Devlet Planlama Teşkilatının kuruluşunda aktif görev aldı.",
+    "İlk planların input-output analizlerine dayalı olarak yapılmasında öncü rol oynadı.",
+    "Gelir dağılımının adilleştirilmesi yönünde tavır aldı.",
+    "Ancak analizlerinde gelirin adilleştirilmesinden ziyade refahın adilleştirilmesini işliyordu.",
+    "1969 yılında Ragner Frisch'le birlikte “dinamik modelleri geliştirerek ekonomik analizlere uygulayan” çalışmalarıyla Nobel Ekonomi Ödülü'nü aldı."
+  ],
+  "detail_sentence_note": "Kaynak metinde doğrulanabilir benzersiz cümle sayısı 50'nin altında.",
+  "references": [],
+  "source_url": "https://tr.wikipedia.org/wiki/Jan_Tinbergen?oldid=38050098",
+  "license": "CC-BY-SA-4.0",
+  "license_verified": true,
+  "anonymized": false,
+  "collected_at": "2026-11-28T20:48:56Z",
+  "language": "tr",
+  "attribution_text": "Bu yazıdaki bazı bilgiler [Vikipedi - Jan Tinbergen](https://tr.wikipedia.org/wiki/Jan_Tinbergen?oldid=38050098) sayfasından alınmış olup, CC-BY-SA-4.0 lisansı altında paylaşılmıştır. Bu içerik değiştirilerek kullanılmıştır",
+  "wikipedia": {
+    "article": "Jan Tinbergen",
+    "oldid": 38050098,
+    "revision_timestamp": "2026-09-23T21:11:34Z",
+    "permalink": "https://tr.wikipedia.org/wiki/Jan_Tinbergen?oldid=38050098",
+    "redirected_from": "Jan Tinbergen",
+    "text_modified": true,
+    "sources": [
+      {
+        "article": "Jan Tinbergen",
+        "oldid": 38050098,
+        "permalink": "https://tr.wikipedia.org/wiki/Jan_Tinbergen?oldid=38050098"
+      }
+    ],
+    "record_id": "jan-tinbergen"
+  }
+}
